@@ -1,0 +1,548 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "snorlax",
+  "nationalDex": 143,
+  "pageTitle": "卡比兽",
+  "names": {
+    "zh": "卡比兽",
+    "ja": "カビゴン",
+    "en": "Snorlax"
+  },
+  "category": "瞌睡宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 2.1,
+  "weightKg": 460,
+  "abilities": [
+    {
+      "name": "免疫",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "厚脂肪",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "贪吃鬼",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽"
+  ],
+  "catchRate": 25,
+  "baseExperience": 154,
+  "eggCycles": 40,
+  "genderCode": 31,
+  "color": "黑",
+  "summary": "卡比兽的身体颜色接近蓝色或藏青色，牠的腹部和脚是白色的，脚上长着三根指甲。它的嘴里长着两颗尖牙，眼睛总是眯起来的而且没有人看过牠睁开过。头上有两只竖起来的尖尖的耳朵。在超极巨化之力的影响下，黏在卡比兽肚子上的树果种子和小石子也一起爆发式地成长了，草木茂盛的巨大身姿像山一般雄壮。它主要的特征就是肚子上形成了一个特有的生态圈，有道路、有大树、有树果、有草地。",
+  "baseStats": {
+    "values": {
+      "hp": 160,
+      "attack": 110,
+      "defense": 65,
+      "specialAttack": 65,
+      "specialDefense": 110,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 540
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "每天不吃上４００公斤的食物心里就不畅快。吃饱了就会开始睡觉。",
+        "zhHant": "每天不吃下４００公斤的食物絕不會善罷甘休。吃飽了就會開始睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "好吃懒做，吃完就睡。因此越来越胖，据说也变得越来越懒。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "就算是有些发霉的食物也能毫不在意地吃完，并且完全不会吃坏肚子。",
+        "zhHant": "就算食物有點發霉，也會毫不在意地大吃特吃，從不會因此吃壞肚子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "被认为是叫声的声音，其实有时是鼾声，有时是饿了的肚子叫。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "胃里的消化液能消化掉任何毒。即使吃了掉在地上的东西也没有问题。",
+        "zhHant": "胃裡的消化液能夠消化掉所有的毒。就算吃下掉在地上的東西也沒問題。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "拥有一个结实的胃，即使吃了发霉腐烂的东西，也完全不会吃坏肚子。",
+        "zhHant": "擁有一個結實的胃，即使吃了發霉腐爛的東西，也完全不會吃壞肚子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "每天都在吃吃睡睡的循环中度过。性格温顺到可以让孩子们把它大大的肚皮当游乐场的宝可梦。",
+        "zhHant": "在吃飽睡睡飽吃的循環中度過每一天。性情溫順到可以讓孩子們把牠大大的肚子當成遊樂場的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "每天不吃上４００公斤的食物心里就不畅快。吃饱了就会开始睡觉。",
+        "zhHant": "每天不吃下４００公斤的食物絕不會善罷甘休。吃飽了就會開始睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "好吃懒做，吃完就睡。因此越来越胖，据说也变得越来越懒。"
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "就算发霉腐烂了也没关系。卡比兽的胃能消化任何东西。",
+        "zhHant": "就算發霉腐爛了也沒關係。卡比獸的胃能消化任何東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "睡觉之外的时间都在吃个不停。１天不吃够４００公斤的食物，它的肚子就不会饱。",
+        "zhHant": "除了睡覺外，其餘時間都在進食。１天不吃個４００公斤的食物，牠的肚子是不會飽的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "饱餐之后，就算是动动手指都很困难，所以爬上牠的肚子都没关系。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "被认为是叫声的声音，其实有时是鼾声，有时是饿了的肚子叫。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "胃里的消化液能消化掉任何毒。即使吃了掉在地上的东西也没有问题。",
+        "zhHant": "胃裡的消化液能夠消化掉所有的毒。就算吃下掉在地上的東西也沒問題。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "饱餐之后，就算是动动手指都很困难，所以爬上牠的肚子都没关系。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "饱餐之后，就算是动动手指都很困难，所以爬上牠的肚子都没关系。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "每天不吃上４００公斤的食物心里就不畅快。吃饱了就会开始睡觉。",
+        "zhHant": "每天不吃下４００公斤的食物絕不會善罷甘休。吃飽了就會開始睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "就算发霉腐烂了也没关系。卡比兽的胃能消化任何东西。",
+        "zhHant": "就算發霉腐爛了也沒關係。卡比獸的胃能消化任何東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "每天都在吃吃睡睡的循环中度过。性格温顺到可以让孩子们把它大大的肚皮当游乐场的宝可梦。",
+        "zhHant": "在吃飽睡睡飽吃的循環中度過每一天。性情溫順到可以讓孩子們把牠大大的肚子當成遊樂場的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "据说拥有最强的胃袋。就连臭臭泥的毒对卡比兽的舌头来说也只是调味料而已。",
+        "zhHant": "據說擁有最強的胃袋。就連臭臭泥的毒對卡比獸的舌頭來說也只是調味料而已。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "每天要吃下４００公斤的食物。开吃之后，就会开始打瞌睡，即使是睡着的状态也会继续吃。",
+        "zhHant": "每天要吃下４００公斤的食物。一開始吃就會打瞌睡，即使是睡著的狀態也會繼續吃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "平时不是吃就是睡，但如果因某些事而认真起来的话，好像就会发挥出惊人的力量。",
+        "zhHant": "平常不是吃就是睡，但如果因某種原因認真起來的話，似乎就會發揮驚人的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "只对吃感兴趣。即便是在它睡午觉时跳到它肚子上，它也毫不在意。",
+        "zhHant": "就只對吃感興趣。當牠睡午覺時，就算站上牠的肚子，牠也絲毫不會在意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "就算是有些发霉的食物也能毫不在意地吃完，并且完全不会吃坏肚子。",
+        "zhHant": "就算食物有點發霉，也會毫不在意地大吃特吃，從不會因此吃壞肚子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "每天不吃上４００公斤的食物心里就不畅快。吃饱了就会开始睡觉。",
+        "zhHant": "每天不吃下４００公斤的食物絕不會善罷甘休。吃飽了就會開始睡覺。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "拥有一个结实的胃，即使吃了发霉腐烂的东西，也完全不会吃坏肚子。",
+        "zhHant": "擁有一個結實的胃，即使吃了發霉腐爛的東西，也完全不會吃壞肚子。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "就算发霉腐烂了也没关系。卡比兽的胃能消化任何东西。",
+        "zhHant": "就算發霉腐爛了也沒關係。卡比獸的胃能消化任何東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "睡觉之外的时间都在吃个不停。１天不吃够４００公斤的食物，它的肚子就不会饱。",
+        "zhHant": "除了睡覺外，其餘時間都在進食。１天不吃個４００公斤的食物，牠的肚子是不會飽的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "这个大胃王会突然出现在村庄里，并在转眼间将米仓一扫而空。此种行为自古被视为天灾的一种。",
+        "zhHant": "這個大胃王會突然出現在村莊裡，並在轉眼間將米倉一掃而空。此種行為自古被視為天災的一種。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "是个睡觉之外的时间都在吃个不停的大胃王。１天能吃光４００公斤的食物。",
+        "zhHant": "除了睡著時之外，總是不斷在進食。是個一天能吃光４００公斤食物的大胃王。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "胃里的消化液能消化掉任何毒。即使吃了掉在地上的东西也没有问题。",
+        "zhHant": "胃裡的消化液能夠消化掉所有的毒。就算吃下掉在地上的東西也沒問題。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Incense",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小卡比兽",
+        "sprite": "446Munchlax",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "卡比兽",
+        "sprite": "143Snorlax",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "snorlax-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "东京DX的卡比兽",
+      "levelText": "30",
+      "originalTrainer": "にほんばし",
+      "games": "SMUSUM",
+      "region": "所有版本",
+      "period": "2018年3月14日~2018年4月28日",
+      "details": "挡路Lv. 30、庆祝，携带饱腹薰香",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "东京DX的卡比兽",
+        "30",
+        "にほんばし",
+        "SMUSUM",
+        "所有版本",
+        "2018年3月14日~2018年4月28日",
+        "挡路Lv. 30、庆祝，携带饱腹薰香"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "snorlax-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Jump庆典的超极巨化的卡比兽",
+      "levelText": "50",
+      "originalTrainer": "主角",
+      "games": "SWSH",
+      "region": "所有版本",
+      "period": "2019年11月21日~2019年12月23日",
+      "details": "可超极巨化，自大",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "Jump庆典的超极巨化的卡比兽",
+        "50",
+        "主角",
+        "SWSH",
+        "所有版本",
+        "2019年11月21日~2019年12月23日",
+        "可超极巨化，自大"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "snorlax-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "卡比兽计划的卡比兽",
+      "levelText": "20",
+      "originalTrainer": "プロカビ",
+      "games": "SV",
+      "region": "日本",
+      "period": "2024年2月23日~2024年2月29日",
+      "details": "雄性，悠闲，梦境球",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "卡比兽计划的卡比兽",
+        "20",
+        "プロカビ",
+        "SV",
+        "日本",
+        "2024年2月23日~2024年2月29日",
+        "雄性，悠闲，梦境球"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "snorlax-event-encounter-004",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2019年12月4日~2020年1月9日\n2020年3月9日~2020年3月18日\n2020年3月19日~2020年3月25日\n2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日\n2022年11月1日至今",
+      "details": null,
+      "contextLabels": [
+        "一般",
+        "一般",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "是",
+        "2019年12月4日~2020年1月9日\n2020年3月9日~2020年3月18日\n2020年3月19日~2020年3月25日\n2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日\n2022年11月1日至今"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "snorlax-event-encounter-005",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2019年12月4日~2020年1月9日\n2020年3月9日~2020年3月18日\n2020年3月19日~2020年3月25日",
+      "details": null,
+      "contextLabels": [
+        "一般",
+        "一般",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2019年12月4日~2020年1月9日\n2020年3月9日~2020年3月18日\n2020年3月19日~2020年3月25日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "143Snorlax.png",
+    "143Snorlax-Gigantamax.png",
+    "143Snorlax Dream.png",
+    "143Snorlax Dream 1.png",
+    "143Snorlax Dream 2.png",
+    "143Snorlax Dream 3.png",
+    "143Snorlax Dream 4.png",
+    "143Snorlax Dream 5.png",
+    "143Snorlax Dream 6.png",
+    "143Snorlax Dream 7.png",
+    "143Snorlax Dream 8.png",
+    "143Snorlax Dream 9.png",
+    "143Snorlax Dream 10.png",
+    "143Snorlax Dream 11.png",
+    "143Snorlax Dream 12.png",
+    "143Snorlax Dream 13.png",
+    "143Snorlax Dream 14.png",
+    "143Snorlax Dream 15.png",
+    "143Snorlax Dream 16.png",
+    "143Snorlax Dream 17.png",
+    "143Snorlax Dream 18.png",
+    "143Snorlax Dream 19.png",
+    "143Snorlax Dream 20.png",
+    "143Snorlax Dream 21.png",
+    "143Snorlax Dream 22.png",
+    "143Snorlax-Gigantamax Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 160,
+      "attack": 110,
+      "defense": 65,
+      "specialAttack": 65,
+      "specialDefense": 110,
+      "speed": 30
+    },
+    "baseStatTotal": 540,
+    "abilityPool": [
+      "免疫",
+      "厚脂肪",
+      "贪吃鬼"
+    ],
+    "speciesTags": [
+      "exclusive-z-move",
+      "gigantamax",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "卡比兽",
+    "sourceName": "0143-snorlax.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

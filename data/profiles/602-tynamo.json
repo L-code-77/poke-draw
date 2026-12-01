@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "tynamo",
+  "nationalDex": 602,
+  "pageTitle": "麻麻小鱼",
+  "names": {
+    "zh": "麻麻小魚",
+    "ja": "シビシラス",
+    "en": "Tynamo"
+  },
+  "category": "电鱼宝可梦",
+  "types": [
+    "electric"
+  ],
+  "typeNames": [
+    "电"
+  ],
+  "heightM": 0.2,
+  "weightKg": 0.3,
+  "abilities": [
+    {
+      "name": "飘浮",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "不定形"
+  ],
+  "catchRate": 190,
+  "baseExperience": 55,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "麻麻小鱼是一条白色的小鱼，牠的身侧有波浪形的黄色线，嘴巴是像忍者刀的星状。",
+  "baseStats": {
+    "values": {
+      "hp": 35,
+      "attack": 55,
+      "defense": 40,
+      "specialAttack": 45,
+      "specialDefense": 40,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 275
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "１条的电力虽小，但是许多麻麻小鱼聚在一起，其威力可以比得上雷电。",
+        "zhHant": "１隻的電力雖小，但只要多隻麻麻小魚聚集在一起，威力便可媲美雷電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "会成群行动的宝可梦。拥有制造电力的器官，遇到危机时就会发电。",
+        "zhHant": "集體行動的寶可夢。擁有製造電力的器官，遇到危機時就會發電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "因为只能发出很弱的电，所以要许多麻麻小鱼聚集起来，才能放出强力的电来。",
+        "zhHant": "由於只能放出微弱的電，所以會由許多麻麻小魚聚集起來，放出強大的電流。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "１条的电力虽小，但是许多麻麻小鱼聚在一起，其威力可以比得上雷电。",
+        "zhHant": "１隻的電力雖小，但只要多隻麻麻小魚聚集在一起，威力便可媲美雷電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "因为只能发出很弱的电，所以要许多麻麻小鱼聚集起来，才能放出强力的电来。",
+        "zhHant": "由於只能放出微弱的電，所以會由許多麻麻小魚聚集起來，放出強大的電流。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "１条的电力虽小，但是许多麻麻小鱼聚在一起，其威力可以比得上雷电。",
+        "zhHant": "１隻的電力雖小，但只要多隻麻麻小魚聚集在一起，威力便可媲美雷電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "因为只能发出很弱的电，所以要许多麻麻小鱼聚集起来，才能放出强力的电来。",
+        "zhHant": "由於只能放出微弱的電，所以會由許多麻麻小魚聚集起來，放出強大的電流。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "１条的电力虽小，但是许多麻麻小鱼聚在一起，其威力可以比得上雷电。",
+        "zhHant": "１隻的電力雖小，但只要多隻麻麻小魚聚集在一起，威力便可媲美雷電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会成群行动的宝可梦。拥有制造电力的器官，遇到危机时就会发电。",
+        "zhHant": "集體行動的寶可夢。擁有製造電力的器官，遇到危機時就會發電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "因为只能发出很弱的电，所以要许多麻麻小鱼聚集起来，才能放出强力的电来。",
+        "zhHant": "由於只能放出微弱的電，所以會由許多麻麻小魚聚集起來，放出強大的電流。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "麻麻小鱼",
+        "sprite": "602Tynamo",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "麻麻鳗",
+        "sprite": "603Eelektrik",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 39,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "麻麻鳗鱼王",
+        "sprite": "604Eelektross",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "602Tynamo Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 35,
+      "attack": 55,
+      "defense": 40,
+      "specialAttack": 45,
+      "specialDefense": 40,
+      "speed": 60
+    },
+    "baseStatTotal": 275,
+    "abilityPool": [
+      "飘浮"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "麻麻小鱼",
+    "sourceName": "0602-tynamo.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

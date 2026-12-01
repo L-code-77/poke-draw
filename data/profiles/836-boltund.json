@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "boltund",
+  "nationalDex": 836,
+  "pageTitle": "逐电犬",
+  "names": {
+    "zh": "逐電犬",
+    "ja": "パルスワン",
+    "en": "Boltund"
+  },
+  "category": "狗宝可梦",
+  "types": [
+    "electric"
+  ],
+  "typeNames": [
+    "电"
+  ],
+  "heightM": 1,
+  "weightKg": 34,
+  "abilities": [
+    {
+      "name": "强壮之颚",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "好胜",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 172,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "逐电犬的头部大体为金黄色有一部分延伸到尾部，而腹部和颈下中间部分是白色，身体呈茶色。四肢都有淡黄的环纹，前腿的爪子是白色的而后腿则是金橘色。",
+  "baseStats": {
+    "values": {
+      "hp": 69,
+      "attack": 90,
+      "defense": 60,
+      "specialAttack": 90,
+      "specialDefense": 60,
+      "speed": 121
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 490
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会制造电能，并传送到脚上作为奔跑时的辅助动力。可以不眠不休地奔跑三天三夜。",
+        "zhHant": "會製造電能，並傳送到腳上作為奔跑時的輔助動力。能不眠不休地奔跑三天三夜。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "电力增强了它的脚力。当以最高速度奔跑时，时速可以轻易超过９０公里。",
+        "zhHant": "電力增強了牠的腳力。當以最高速度奔跑時，時速可以輕易超過９０公里。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "来电汪",
+        "sprite": "835Yamper",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "逐电犬",
+        "sprite": "836Boltund",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 25,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "boltund-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年9月1日~2020年9月30日",
+      "details": null,
+      "contextLabels": [
+        "电",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年9月1日~2020年9月30日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "836Boltund Dream.png",
+    "836Boltund Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 69,
+      "attack": 90,
+      "defense": 60,
+      "specialAttack": 90,
+      "specialDefense": 60,
+      "speed": 121
+    },
+    "baseStatTotal": 490,
+    "abilityPool": [
+      "强壮之颚",
+      "好胜"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "逐电犬",
+    "sourceName": "0836-boltund.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "cinderace",
+  "nationalDex": 815,
+  "pageTitle": "闪焰王牌",
+  "names": {
+    "zh": "闪焰王牌",
+    "ja": "エースバーン",
+    "en": "Cinderace"
+  },
+  "category": "前锋宝可梦",
+  "types": [
+    "fire"
+  ],
+  "typeNames": [
+    "火"
+  ],
+  "heightM": 1.4,
+  "weightKg": 33,
+  "abilities": [
+    {
+      "name": "猛火",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "自由者",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "人型"
+  ],
+  "catchRate": 45,
+  "baseExperience": 265,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "白",
+  "summary": "闪焰王牌外形类似于兔子，耳朵中心为黄色的椭圆形。頭上有红色与黄色组成的流线型。眼睛上的瞳孔為紅色。下半身颜色的组合类似于短裤和球鞋。脚下有黄色的肉垫。超极巨化的闪焰王牌的身体没有很大的变化，但是耳朵变得巨大且下垂，且頭上的紅色部分變成火焰狀，脚底踩着一个带有表情的巨大火球。",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 116,
+      "defense": 75,
+      "specialAttack": 65,
+      "specialDefense": 75,
+      "speed": 119
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 530
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会将小石头像足球般用脚挑起，制造出缠绕着火焰的足球。会用猛烈的踢射来燃烧对手。",
+        "zhHant": "會將小石頭像足球般用腳挑起，製造出纏繞著火焰的足球。會用猛烈的踢射來燃燒對手。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "拥有熟练的进攻和防守技巧。只要得到声援就会更有冲劲，但有时会为了出风头而弄巧成拙。",
+        "zhHant": "擁有熟練的進攻和防守技巧。只要得到聲援就會更有衝勁，但有時會為了出風頭而弄巧成拙。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "虽然拥有容易亢奋的性格，但只要有它信赖的训练家在，就能展现毫无破绽的战斗方式。",
+        "zhHant": "雖然擁有容易亢奮的性格，但只要有牠信任的訓練家在，就能展現出毫無破綻的戰鬥方式。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会通过控制由火焰制成的球来牵制对手，或将球用在障眼法上。",
+        "zhHant": "會控制火焰做成的球來牽制對手，或將球用在障眼法上。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "炎兔儿",
+        "sprite": "813Scorbunny",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "腾蹴小将",
+        "sprite": "814Raboot",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "闪焰王牌",
+        "sprite": "815Cinderace",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "cinderace-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的闪焰王牌",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2022年12月30日~2023年1月1日\n2023年1月13日~2023年1月15日\n2026年6月12日~2026年6月19日",
+      "details": "雄性，固执，自由者\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "SV",
+        "最强的闪焰王牌",
+        "格斗",
+        "2022年12月30日~2023年1月1日\n2023年1月13日~2023年1月15日\n2026年6月12日~2026年6月19日",
+        "雄性，固执，自由者\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "815Cinderace.png",
+    "815Cinderace-Gigantamax.png",
+    "815Cinderace Dream.png",
+    "815Cinderace Dream 1.png",
+    "815Cinderace Dream 2.png",
+    "815Cinderace Dream 3.png",
+    "815Cinderace Dream 4.png",
+    "815Cinderace Dream 5.png",
+    "815Cinderace Dream 6.png",
+    "815Cinderace Dream 7.png",
+    "815Cinderace Dream 8.png",
+    "815Cinderace Dream 9.png",
+    "815Cinderace Dream 10.png",
+    "815Cinderace-Gigantamax Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 116,
+      "defense": 75,
+      "specialAttack": 65,
+      "specialDefense": 75,
+      "speed": 119
+    },
+    "baseStatTotal": 530,
+    "abilityPool": [
+      "猛火",
+      "自由者"
+    ],
+    "speciesTags": [
+      "gigantamax",
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "闪焰王牌",
+    "sourceName": "0815-cinderace.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

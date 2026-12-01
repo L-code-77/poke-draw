@@ -1,0 +1,376 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "octillery",
+  "nationalDex": 224,
+  "pageTitle": "章鱼桶",
+  "names": {
+    "zh": "章鱼桶",
+    "ja": "オクタン",
+    "en": "Octillery"
+  },
+  "category": "喷射宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 0.9,
+  "weightKg": 28.5,
+  "abilities": [
+    {
+      "name": "吸盘",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "狙击手",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "心情不定",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "水中2"
+  ],
+  "catchRate": 75,
+  "baseExperience": 164,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "章鱼桶是全身红色，拥有黄色吸盘的章鱼形状宝可梦。它滚圆的头上有两个黄色圆形斑点。每条触手上都有两个吸盘，触手大多集中在身体后侧，前侧为两条较长触手。相比雄性章鱼桶，雌性的吸盤更小。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 105,
+      "defense": 75,
+      "specialAttack": 105,
+      "specialDefense": 75,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 480
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "有着结实的坚硬脑袋。会用带吸盘的脚缠住对手，然后再一个劲地用头猛撞。",
+        "zhHant": "有著堅硬結實的腦袋。會用帶有吸盤的腳纏住對手，然後不停地用頭猛撞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "有着进入岩洞中的习性，想睡觉时便会夺取其他章鱼桶的巢穴。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "有着爱钻洞的习性。会抢夺其他宝可梦筑的巢穴，在里面睡觉。",
+        "zhHant": "有著愛鑽洞的習性。會搶奪其他寶可夢築的巢穴，在裡面睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "会用带吸盘的手臂缠住对手，等对手不能动时就会给其最后一击。打不过就会喷出墨汁逃走。",
+        "zhHant": "會用帶著吸盤的手臂纏住對手，在對手無法動彈時給予致命一擊。打不過對手時會噴出墨汁逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "有着进入岩洞中的习性，想睡觉时便会夺取其他章鱼桶的巢穴。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "有着结实的坚硬脑袋。会用带吸盘的脚缠住对手，然后再一个劲地用头猛撞。",
+        "zhHant": "有著堅硬結實的腦袋。會用帶有吸盤的腳纏住對手，然後不停地用頭猛撞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "栖息在海底岩石的背后或洞穴里。会用吸盘吸住猎物使其无法逃脱。",
+        "zhHant": "將海底的岩石背面或洞穴當作棲身之處。會用吸盤吸住獵物使其無法逃脫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "会从嘴里喷出漆黑的墨汁以蒙蔽对手的视觉。在岩石的背后筑巢。",
+        "zhHant": "會吐出漆黑墨汁來遮蔽對手的視線。會在岩石背面築巢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "喜欢潜伏在岩洞中。有时就这样伸出嘴，喷出墨汁。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "有着结实的坚硬脑袋。会用带吸盘的脚缠住对手，然后再一个劲地用头猛撞。",
+        "zhHant": "有著堅硬結實的腦袋。會用帶有吸盤的腳纏住對手，然後不停地用頭猛撞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "有着进入岩洞中的习性，想睡觉时便会夺取其他章鱼桶的巢穴。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "喜欢潜伏在岩洞中。有时就这样伸出嘴，喷出墨汁。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "有着爱钻洞的习性，喜欢待在岩洞或罐子里，会从那里面喷出墨汁来攻击。",
+        "zhHant": "天生愛往洞穴裡鑽。喜歡待在岩洞或罐子裡，從裡面噴出墨汁來攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "有着爱钻洞的习性，喜欢待在岩洞或罐子里，会从那里面喷出墨汁来攻击。",
+        "zhHant": "天生愛往洞穴裡鑽。喜歡待在岩洞或罐子裡，從裡面噴出墨汁來攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "有着结实的坚硬脑袋。会用带吸盘的脚缠住对手，然后再一个劲地用头猛撞。",
+        "zhHant": "有著堅硬結實的腦袋。會用帶有吸盤的腳纏住對手，然後不停地用頭猛撞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "会用带吸盘的手臂缠住对手，等对手不能动时就会给其最后一击。打不过就会喷出墨汁逃走。",
+        "zhHant": "會用帶著吸盤的手臂纏住對手，在對手無法動彈時給予致命一擊。打不過對手時會噴出墨汁逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "逃跑时吐出来的墨汁很特别。里面有着能让嗅觉变迟钝的成分，连鼻子灵敏的宝可梦也能迷惑。",
+        "zhHant": "逃跑時吐出特別的墨汁，裡頭含有會讓嗅覺變遲鈍的成分，就算是鼻子靈敏的寶可夢也能騙過。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "岩洞是它主要的栖身之所。章鱼桶吐出的漆黑墨汁还会被当成制作料理时的食材。",
+        "zhHant": "岩洞是牠主要的棲身之處。章魚桶吐出的漆黑墨汁也可以用來當成料理用的食材。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "有着爱钻洞的习性。会抢夺其他宝可梦筑的巢穴，在里面睡觉。",
+        "zhHant": "有著愛鑽洞的習性。會搶奪其他寶可夢築的巢穴，在裡面睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "有着结实的坚硬脑袋。会用带吸盘的脚缠住对手，然后再一个劲地用头猛撞。",
+        "zhHant": "有著堅硬結實的腦袋。會用帶有吸盤的腳纏住對手，然後不停地用頭猛撞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "栖息在海底岩石的背后或洞穴里。会用吸盘吸住猎物使其无法逃脱。",
+        "zhHant": "將海底的岩石背面或洞穴當作棲身之處。會用吸盤吸住獵物使其無法逃脫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "会从嘴里喷出漆黑的墨汁以蒙蔽对手的视觉。在岩石的背后筑巢。",
+        "zhHant": "會吐出漆黑墨汁來遮蔽對手的視線。會在岩石背面築巢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "虽然同样能从口中喷射水流，但由于外貌实在天差地远，长久以来人们一直不相信它是由铁炮鱼进化而来。",
+        "zhHant": "雖然同樣能從口中噴射水流，但由於外貌實在天差地遠，長久以來人們一直不相信牠是由鐵炮魚進化而來。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "铁炮鱼",
+        "sprite": "223Remoraid",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "章鱼桶",
+        "sprite": "224Octillery",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 25,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "octillery-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "《宝可梦星期天》节目的章鱼桶",
+      "levelText": "50",
+      "originalTrainer": "ごるこ",
+      "games": "DP",
+      "region": "日版",
+      "period": "2007年10月14日~2007年10月31日",
+      "details": "雌性，携带气势头带",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "《宝可梦星期天》节目的章鱼桶",
+        "50",
+        "ごるこ",
+        "DP",
+        "日版",
+        "2007年10月14日~2007年10月31日",
+        "雌性，携带气势头带"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "octillery-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦牧场的章鱼桶",
+      "levelText": "50",
+      "originalTrainer": "ごるこ",
+      "games": "DP",
+      "region": "日版",
+      "period": "2008年5月13日~2008年5月26日",
+      "details": "雌性，携带气势头带",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "宝可梦牧场的章鱼桶",
+        "50",
+        "ごるこ",
+        "DP",
+        "日版",
+        "2008年5月13日~2008年5月26日",
+        "雌性，携带气势头带"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "224Octillery Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 105,
+      "defense": 75,
+      "specialAttack": 105,
+      "specialDefense": 75,
+      "speed": 45
+    },
+    "baseStatTotal": 480,
+    "abilityPool": [
+      "吸盘",
+      "狙击手",
+      "心情不定"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "章鱼桶",
+    "sourceName": "0224-octillery.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

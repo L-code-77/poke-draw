@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "dudunsparce",
+  "nationalDex": 982,
+  "pageTitle": "土龙节节",
+  "names": {
+    "zh": "土龍節節",
+    "ja": "ノココッチ",
+    "en": "Dudunsparce"
+  },
+  "category": "地蛇宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 3.6,
+  "weightKg": 39.2,
+  "abilities": [
+    {
+      "name": "天恩",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "逃跑",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "胆怯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "土龙节节是一种蛇形的宝可梦。它有黄色身体和蓝色的腹部，背部有着蓝色和奶油色相间的条纹。它的下巴上有三个尖，眼睛上有一对眼睑。它身体的节数增多了，每节身体都有一对翅膀。大多数土龙节节都有两节身体，但少数个体有三节。",
+  "baseStats": {
+    "values": {
+      "hp": 125,
+      "attack": 100,
+      "defense": 80,
+      "specialAttack": 85,
+      "specialDefense": 75,
+      "speed": 55
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 520
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会用坚硬的尾巴来挖穿地下深处的岩盘来筑巢。巢穴长达１０公里。",
+        "zhHant": "會用堅硬的尾巴挖穿地下深處的岩盤來築巢。巢穴可以長達１０公里。",
+        "plain": "（二节形态）（三节形态）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会吸进空气充满细长的肺部，然后掀起强烈的爆炸气浪，将敌人赶出自己的巢穴。",
+        "zhHant": "會吸進空氣充滿細長的肺部，然後掀起強烈的爆炸氣浪將敵人趕出自己的巢穴。",
+        "plain": "（二节形态）（三节形态）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "土龙弟弟",
+        "sprite": "206Dunsparce",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "土龙节节",
+        "sprite": "982Dudunsparce-Two",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Move",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "982Dudunsparce-Two.png",
+    "982Dudunsparce-Three.png",
+    "982Dudunsparce-Three Dream.png",
+    "982Dudunsparce-Three Dream 1.png",
+    "982Dudunsparce-Two Dream.png",
+    "982Dudunsparce-Two Dream 1.png",
+    "982Dudunsparce-Two Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 125,
+      "attack": 100,
+      "defense": 80,
+      "specialAttack": 85,
+      "specialDefense": 75,
+      "speed": 55
+    },
+    "baseStatTotal": 520,
+    "abilityPool": [
+      "天恩",
+      "逃跑",
+      "胆怯"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "土龙节节",
+    "sourceName": "0982-dudunsparce.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

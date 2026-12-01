@@ -1,0 +1,502 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "lapras",
+  "nationalDex": 131,
+  "pageTitle": "拉普拉斯",
+  "names": {
+    "zh": "拉普拉斯",
+    "ja": "ラプラス",
+    "en": "Lapras"
+  },
+  "category": "乘载宝可梦",
+  "types": [
+    "water",
+    "ice"
+  ],
+  "typeNames": [
+    "水",
+    "冰"
+  ],
+  "heightM": 2.5,
+  "weightKg": 220,
+  "abilities": [
+    {
+      "name": "储水",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "硬壳盔甲",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "湿润之躯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "水中1"
+  ],
+  "catchRate": 45,
+  "baseExperience": 219,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "拉普拉斯身体上半部分是蓝色，从下巴到尾尖的下部皮肤则是白色的。它的头上有一个凸起，头两旁有螺旋状的结构。它背上有灰色的壳，壳上有许多凹凸不平的凸起。它有着四个鳍，前两只鳍比较大。它的皮肤滑滑的，摸上去会有点凉。超极巨化拉普拉斯背上的壳发生了改变，其背上的壳变成了多重结构，上方仍然有凸起的部位，而最上方的凸起变得非常大。它壳的四周环绕着一圈冰晶，冰晶上有四条线，就像是五线谱一般。",
+  "baseStats": {
+    "values": {
+      "hp": 130,
+      "attack": 85,
+      "defense": 80,
+      "specialAttack": 85,
+      "specialDefense": 95,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 535
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "有着可以理解人类语言的高智商。喜欢乘载着人在海上前行。",
+        "zhHant": "有著能夠理解人類語言的高度智慧。喜歡載著人在海上前進。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "由于过去被大量捕捉，现在已经濒临灭绝。能让人骑在背上前进。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "它拥有可以理解人类语言的温柔之心。会把人载在背上渡过大海。",
+        "zhHant": "能夠理解人類的語言。有著一顆善良的心，會把人載在背上渡過大海。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "有着温柔的心。由于几乎不参与争斗，因此被大量捕捉，数量骤减。",
+        "zhHant": "有著一顆溫柔的心。由於幾乎從不出手戰鬥，因此被大量捕捉導致數量銳減。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "会让人坐在自己的背上畅游大海。据说当它心情好的时候，有时还会用悦耳的叫声来唱歌。",
+        "zhHant": "會把人類載在背上渡過大海。據說在牠心情好的時候，還會用美妙的叫聲來唱歌。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "最喜欢让人乘在背上在海上前行的温柔的宝可梦。坐在背上，心情会非常棒。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "被人类逼得濒临灭绝。据说到了黄昏会去寻找为数不多的伙伴，并用好似哀伤的声音唱歌。",
+        "zhHant": "被人類逼得瀕臨滅絕。據說每到黃昏便會去尋找為數不多的夥伴，並用充滿哀傷的聲音唱歌。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "有着可以理解人类语言的高智商。喜欢乘载着人在海上前行。",
+        "zhHant": "有著能夠理解人類語言的高度智慧。喜歡載著人在海上前進。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "由于过去被大量捕捉，现在已经濒临灭绝。能让人骑在背上前进。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "喜欢载着人类和宝可梦渡过大海。能够理解人类的语言。",
+        "zhHant": "喜歡載著人類和寶可夢渡過大海。能夠理解人類的語言。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "有着温柔的心。由于几乎不参与争斗，因此被大量捕捉，数量骤减。",
+        "zhHant": "有著一顆溫柔的心。由於幾乎從不出手戰鬥，因此被大量捕捉導致數量銳減。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "会让人坐在自己的背上畅游大海。据说当它心情好的时候，有时还会用悦耳的叫声来唱歌。",
+        "zhHant": "會把人類載在背上渡過大海。據說在牠心情好的時候，還會用美妙的叫聲來唱歌。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "喜欢载着人类和宝可梦渡过大海。能够理解人类的语言。",
+        "zhHant": "喜歡載著人類和寶可夢渡過大海。能夠理解人類的語言。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "拥有能理解人类语言的高智商。是喜欢让人乘在背上畅游大海的宝可梦。",
+        "zhHant": "有著能夠理解人類語言的高度智慧，是喜歡在背上載著人類在大海游泳的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "有着温柔的心。由于几乎不参与争斗，因此被大量捕捉，数量骤减。",
+        "zhHant": "有著一顆溫柔的心。由於幾乎從不出手戰鬥，因此被大量捕捉導致數量銳減。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "有着可以理解人类语言的高智商。喜欢乘载着人在海上前行。",
+        "zhHant": "有著能夠理解人類語言的高度智慧。喜歡載著人在海上前進。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "被人类逼得濒临灭绝。据说到了黄昏会去寻找为数不多的伙伴，并用好似哀伤的声音唱歌。",
+        "zhHant": "被人類逼得瀕臨滅絕。據說每到黃昏便會去尋找為數不多的夥伴，並用充滿哀傷的聲音唱歌。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "拥有很高的智商，理解人类的语言。心情好的时候会用美妙的声音唱歌。",
+        "zhHant": "擁有很高的智商，理解人類的語言。心情好的時候會用美妙的聲音唱歌。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "曾因非法捕捞濒临灭绝。但听说重点保护却反而导致它有点泛滥成灾。",
+        "zhHant": "因違法捕撈而導致瀕臨絕種。但據說在受到重點保護之後，數量反而開始過度增加了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "喜欢乘载着人游泳。在阿罗拉地区，这是重要的水上交通方式。",
+        "zhHant": "喜歡載著人游泳。在阿羅拉地區是重要的水上交通工具。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "重点保护过头导致数量增加太多。据说在拉普拉斯过多的海域，鱼宝可梦的数量已经减少了。",
+        "zhHant": "因為受到過度保護而導致數量激增。據說在拉普拉斯過多的海域，魚寶可夢的數量已漸漸減少了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "它拥有可以理解人类语言的温柔之心。会把人载在背上渡过大海。",
+        "zhHant": "能夠理解人類的語言。有著一顆善良的心，會把人載在背上渡過大海。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "头脑聪慧，心地善良的宝可梦。会一边以优美的声音歌唱，一边畅游于大海之上。",
+        "zhHant": "頭腦聰慧，心地善良的寶可夢。會一邊以優美的聲音歌唱，一邊暢游在大海之上。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "十分耐寒，不畏冰海。皮肤滑滑的，摸上去会有点凉。",
+        "zhHant": "十分耐寒，不畏冰海。皮膚滑滑的，摸起來會有點涼。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "喜欢载着人类和宝可梦渡过大海。能够理解人类的语言。",
+        "zhHant": "喜歡載著人類和寶可夢渡過大海。能夠理解人類的語言。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会让人坐在自己的背上畅游大海。据说当它心情好的时候，有时还会用悦耳的叫声来唱歌。",
+        "zhHant": "會把人類載在背上渡過大海。據說在牠心情好的時候，還會用美妙的叫聲來唱歌。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "拥有能理解人类语言的高智商。是喜欢让人乘在背上畅游大海的宝可梦。",
+        "zhHant": "有著能夠理解人類語言的高度智慧，是喜歡在背上載著人類在大海游泳的寶可夢。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "拉普拉斯",
+        "sprite": "131Lapras",
+        "types": [
+          "water",
+          "ice"
+        ],
+        "typeNames": [
+          "水",
+          "冰"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "lapras-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "WHF2020冬季博览会的超极巨化宝可梦活动#超极巨化的拉普拉斯|WHF2020冬季博览会的超极巨化的拉普拉斯",
+      "levelText": "50",
+      "originalTrainer": "主角",
+      "games": "SWSH",
+      "region": "所有版本",
+      "period": "2020年1月19日~2020年2月9日",
+      "details": "可超极巨化",
+      "contextLabels": [
+        "水",
+        "冰"
+      ],
+      "fields": [
+        "WHF2020冬季博览会的超极巨化宝可梦活动#超极巨化的拉普拉斯|WHF2020冬季博览会的超极巨化的拉普拉斯",
+        "50",
+        "主角",
+        "SWSH",
+        "所有版本",
+        "2020年1月19日~2020年2月9日",
+        "可超极巨化"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "lapras-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年12月1日~2020年12月31日\n2022年11月1日至今",
+      "details": null,
+      "contextLabels": [
+        "水",
+        "冰",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "是",
+        "2020年12月1日~2020年12月31日\n2022年11月1日至今"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "lapras-event-encounter-003",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SW",
+      "region": null,
+      "period": "2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日",
+      "details": null,
+      "contextLabels": [
+        "水",
+        "冰",
+        "超极巨化"
+      ],
+      "fields": [
+        "SW",
+        "旷野地带新闻",
+        "是",
+        "2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "lapras-event-encounter-004",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SH",
+      "region": null,
+      "period": "2020年1月9日~2020年1月31日\n2020年1月31日~2020年2月6日",
+      "details": null,
+      "contextLabels": [
+        "水",
+        "冰",
+        "超极巨化"
+      ],
+      "fields": [
+        "SH",
+        "旷野地带新闻",
+        "是",
+        "2020年1月9日~2020年1月31日\n2020年1月31日~2020年2月6日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "lapras-event-encounter-005",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SH",
+      "region": null,
+      "period": "2020年1月9日~2020年1月31日",
+      "details": null,
+      "contextLabels": [
+        "水",
+        "冰",
+        "超极巨化"
+      ],
+      "fields": [
+        "SH",
+        "旷野地带新闻",
+        "否",
+        "2020年1月9日~2020年1月31日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "131Lapras.png",
+    "131Lapras-Gigantamax.png",
+    "131Lapras Dream.png",
+    "131Lapras Dream 1.png",
+    "131Lapras Dream 2.png",
+    "131Lapras Dream 3.png",
+    "131Lapras Dream 4.png",
+    "131Lapras Dream 5.png",
+    "131Lapras Dream 6.png",
+    "131Lapras Dream 7.png",
+    "131Lapras Dream 8.png",
+    "131Lapras Dream 9.png",
+    "131Lapras Dream 10.png",
+    "131Lapras Dream 11.png",
+    "131Lapras Dream 12.png",
+    "131Lapras Dream 13.png",
+    "131Lapras Dream 14.png",
+    "131Lapras Dream 15.png",
+    "131Lapras Dream 16.png",
+    "131Lapras Dream 17.png",
+    "131Lapras Dream 18.png",
+    "131Lapras Dream 19.png",
+    "131Lapras Dream 20.png",
+    "131Lapras Dream 21.png",
+    "131Lapras Dream 22.png",
+    "131Lapras-Gigantamax Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 130,
+      "attack": 85,
+      "defense": 80,
+      "specialAttack": 85,
+      "specialDefense": 95,
+      "speed": 60
+    },
+    "baseStatTotal": 535,
+    "abilityPool": [
+      "储水",
+      "硬壳盔甲",
+      "湿润之躯"
+    ],
+    "speciesTags": [
+      "gigantamax",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "拉普拉斯",
+    "sourceName": "0131-lapras.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

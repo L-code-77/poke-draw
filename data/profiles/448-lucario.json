@@ -1,0 +1,682 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "lucario",
+  "nationalDex": 448,
+  "pageTitle": "路卡利欧",
+  "names": {
+    "zh": "路卡利欧",
+    "ja": "ルカリオ",
+    "en": "Lucario"
+  },
+  "category": "波导宝可梦",
+  "types": [
+    "fighting",
+    "steel"
+  ],
+  "typeNames": [
+    "格斗",
+    "钢"
+  ],
+  "heightM": 1.2,
+  "weightKg": 54,
+  "abilities": [
+    {
+      "name": "不屈之心",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "精神力",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "正义之心",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "人型"
+  ],
+  "catchRate": 45,
+  "baseExperience": 204,
+  "eggCycles": 25,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "路卡利欧的形象类似现实中的狼，容貌威风凛凛。手背上和胸前长有一根刺，上身瘦小，下身比較强壮。超级路卡利欧表面有更多黑色条纹，头部后面的毛发也变多了，皮肤颜色也变得更深，脚变成红色。身体的乳白色皮毛變得更長，大腿亦變得比较細。手背和脚掌上长出更多刺来。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 110,
+      "defense": 70,
+      "specialAttack": 115,
+      "specialDefense": 70,
+      "speed": 90
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 525
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "拥有侦测所有东西发出的波导的能力。能够理解人类的语言。",
+        "zhHant": "擁有可以偵測所有東西發出的波導的能力。能夠理解人類的語言。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "通过侦测对方发出的波导，就能读取其想法和行动。",
+        "zhHant": "透過捕捉對方發出的波導，能夠讀取對方的想法和行動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "经过锻炼的路卡利欧能使用波导来探测出１公里之外有谁在，还能知道对方的心情。",
+        "zhHant": "經過鍛鍊的路卡利歐能使用波導探測出１公里之外有誰在，還能知道對方當下的心情。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "据说通过捕捉波导，就能看见原本无法见其身影的对手。",
+        "zhHant": "只要透過捕捉波導，據說就能夠看見原本看不見身影的對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "经过锻炼的路卡利欧能使用波导来探测出１公里之外有谁在，还能知道对方的心情。",
+        "zhHant": "經過鍛鍊的路卡利歐能使用波導探測出１公里之外有誰在，還能知道對方當下的心情。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "通过读取所有东西发出的波导，远在１公里以外的对手的情绪也能学会。",
+        "zhHant": "透過讀取所有東西發出的波導，就連遠在１公里以外的對手的情緒也能學會。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "通过侦测对方发出的波导，能读取其想法和行动。",
+        "zhHant": "透過捕捉對方發出的波導，能夠讀取對方的想法和行動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "通过读取所有东西发出的波导，远在１公里以外的对手的情绪也能掌握。",
+        "zhHant": "透過讀取所有東西發出的波導，就連遠在１公里以外的對手的情緒也能掌握。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "通过侦测对方发出的波导，能读取其想法和行动。",
+        "zhHant": "透過捕捉對方發出的波導，能夠讀取對方的想法和行動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "通过读取所有东西发出的波导，远在１公里以外的对手的情绪也能掌握。",
+        "zhHant": "透過讀取所有東西發出的波導，就連遠在１公里以外的對手的情緒也能掌握。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "不仅仅是读取，还获得了操控波导的能力。也会被用于战斗。",
+        "zhHant": "不僅僅是讀取，還獲得了操控波導的能力。也會用於戰鬥。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "能侦测到１公里开外生物的种类和心情。操纵波导以群体形式狩猎。",
+        "zhHant": "能察覺到１公里外生物的種類和心情。操縱波導以群體形式狩獵。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "它集中精神所放出的一种神奇的波，被称为波导，连巨大的岩石都能击得粉碎。",
+        "zhHant": "集中精神後能放出一種被稱為波導的奇異波動，就連巨大的岩石都能粉碎。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "用波导来侦测对手的心情。不想知道的事情也会知道，所以很容易累积压力。",
+        "zhHant": "會用波導來偵測對手的心情。就連不想知道的事也會知道，所以很容易累積壓力。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "操纵一种被称为波导的力量来进行狩猎。这种力量就连巨大的岩石也能击得粉碎。",
+        "zhHant": "操作一種被稱為波導的力量來進行狩獵。這種力量就連巨大的岩石也能擊得粉碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "他能理解人类的想法，因此只会去亲近内心端正的训练家。",
+        "zhHant": "牠能理解人類的想法，因此只會去親近內心端正的訓練家。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "拥有侦测所有东西发出的波导的能力。能够理解人类的语言。",
+        "zhHant": "擁有可以偵測所有東西發出的波導的能力。能夠理解人類的語言。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "通过侦测对方发出的波导，就能读取其想法和行动。",
+        "zhHant": "透過捕捉對方發出的波導，能夠讀取對方的想法和行動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "容貌威风凛凛。能发出气之波动并自在加以引导，借此探知远处对手的虚实。本人将此种能力命名为波导。",
+        "zhHant": "容貌威風凜凜。能發出氣之波動並自在加以引導，藉以探知遠處對手的虛實。吾人將此種能力命名為波導。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "据说通过捕捉波导，就能看见原本无法见其身影的对手。",
+        "zhHant": "只要透過捕捉波導，據說就能夠看見原本看不見身影的對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "经过锻炼的路卡利欧能使用波导来探测出１公里之外有谁在，还能知道对方的心情。",
+        "zhHant": "經過鍛鍊的路卡利歐能使用波導探測出１公里之外有誰在，還能知道對方當下的心情。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "通过读取所有东西发出的波导，远在１公里以外的对手的情绪也能掌握。",
+        "zhHant": "透過讀取所有東西發出的波導，就連遠在１公里以外的對手的情緒也能掌握。",
+        "plain": "（超级路卡利欧）（超级路卡利欧Ｚ）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Baby",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "利欧路",
+        "sprite": "447Riolu",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "路卡利欧",
+        "sprite": "448Lucario",
+        "types": [
+          "fighting",
+          "steel"
+        ],
+        "typeNames": [
+          "格斗",
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "lucario-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "PokéFesta的路卡利欧",
+      "levelText": "50",
+      "originalTrainer": "PALCITY",
+      "games": "DP",
+      "region": "美版",
+      "period": "2007年7月15日~2007年9月2日",
+      "details": "雄性，携带金属膜",
+      "contextLabels": [
+        "格斗",
+        "钢"
+      ],
+      "fields": [
+        "PokéFesta的路卡利欧",
+        "50",
+        "PALCITY",
+        "DP",
+        "美版",
+        "2007年7月15日~2007年9月2日",
+        "雄性，携带金属膜"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "lucario-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "世界冠军的路卡利欧",
+      "levelText": "30",
+      "originalTrainer": "WORLD08",
+      "games": "DP",
+      "region": "美版",
+      "period": "2008年8月17日~2008年8月17日",
+      "details": "雄性，携带吃剩的東西",
+      "contextLabels": [
+        "格斗",
+        "钢"
+      ],
+      "fields": [
+        "世界冠军的路卡利欧",
+        "30",
+        "WORLD08",
+        "DP",
+        "美版",
+        "2008年8月17日~2008年8月17日",
+        "雄性，携带吃剩的東西"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "lucario-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "法米通周刊的路卡利欧",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "日版",
+      "period": "2011年12月22日~2012年1月23日",
+      "details": "雄性，正義之心，连入之森捕捉",
+      "contextLabels": [
+        "格斗",
+        "钢"
+      ],
+      "fields": [
+        "法米通周刊的路卡利欧",
+        "10",
+        "主角",
+        "BW",
+        "日版",
+        "2011年12月22日~2012年1月23日",
+        "雄性，正義之心，连入之森捕捉"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "lucario-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Target的路卡利欧",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "美版",
+      "period": "2012年1月12日~2012年9月27日",
+      "details": "雄性",
+      "contextLabels": [
+        "格斗",
+        "钢"
+      ],
+      "fields": [
+        "Target的路卡利欧",
+        "10",
+        "主角",
+        "BW",
+        "美版",
+        "2012年1月12日~2012年9月27日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "lucario-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "欧洲派送活动的路卡利欧",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "欧版",
+      "period": "2012年3月1日~2012年5月23日",
+      "details": "雄性",
+      "contextLabels": [
+        "格斗",
+        "钢"
+      ],
+      "fields": [
+        "欧洲派送活动的路卡利欧",
+        "10",
+        "主角",
+        "BW",
+        "欧版",
+        "2012年3月1日~2012年5月23日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "lucario-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "强力组队的宝可梦#路卡利欧|强力组队的路卡利欧",
+      "levelText": "50",
+      "originalTrainer": "PC",
+      "games": "BW",
+      "region": "日版",
+      "period": "2012年6月1日~2012年6月22日",
+      "details": "雄性，頑皮，正義之心，携带柿仔果",
+      "contextLabels": [
+        "格斗",
+        "钢"
+      ],
+      "fields": [
+        "强力组队的宝可梦#路卡利欧|强力组队的路卡利欧",
+        "50",
+        "PC",
+        "BW",
+        "日版",
+        "2012年6月1日~2012年6月22日",
+        "雄性，頑皮，正義之心，携带柿仔果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "lucario-gift-007",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "强★可爱 皮卡丘的超宣传活动的路卡利欧",
+      "levelText": "100",
+      "originalTrainer": "ポケセン",
+      "games": "ORAS",
+      "region": "所有版本",
+      "period": "2016年1月1日~2016年1月31日",
+      "details": "携带路卡利欧进化石",
+      "contextLabels": [
+        "格斗",
+        "钢"
+      ],
+      "fields": [
+        "强★可爱 皮卡丘的超宣传活动的路卡利欧",
+        "100",
+        "ポケセン",
+        "ORAS",
+        "所有版本",
+        "2016年1月1日~2016年1月31日",
+        "携带路卡利欧进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "lucario-gift-008",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宗次的路卡利欧",
+      "levelText": "40",
+      "originalTrainer": "ソウジ\n민준",
+      "games": "SM",
+      "region": "日版",
+      "period": "2017年8月1日~2017年8月28日\n2017年8月22日~2017年9月3日\n2017年12月9日~2018年1月31日",
+      "details": "认真",
+      "contextLabels": [
+        "格斗",
+        "钢"
+      ],
+      "fields": [
+        "宗次的路卡利欧",
+        "40",
+        "ソウジ\n민준",
+        "SM",
+        "日版",
+        "2017年8月1日~2017年8月28日\n2017年8月22日~2017年9月3日\n2017年12月9日~2018年1月31日",
+        "认真"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "lucario-gift-009",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "小智的路卡利欧",
+      "levelText": "80",
+      "originalTrainer": "サトシ",
+      "games": "SWSH",
+      "region": "所有版本",
+      "period": "2022年9月16日~2022年9月29日",
+      "details": "雄性，认真",
+      "contextLabels": [
+        "格斗",
+        "钢"
+      ],
+      "fields": [
+        "小智的路卡利欧",
+        "80",
+        "サトシ",
+        "SWSH",
+        "所有版本",
+        "2022年9月16日~2022年9月29日",
+        "雄性，认真"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "lucario-gift-010",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "异色的路卡利欧",
+      "levelText": "75",
+      "originalTrainer": "主角",
+      "games": "SV",
+      "region": "所有版本",
+      "period": "2023年12月7日~2024年1月4日",
+      "details": "雄性，天真",
+      "contextLabels": [
+        "格斗",
+        "钢"
+      ],
+      "fields": [
+        "异色的路卡利欧",
+        "75",
+        "主角",
+        "SV",
+        "所有版本",
+        "2023年12月7日~2024年1月4日",
+        "雄性，天真"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "lucario-gift-011",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "亚朗的路卡利欧#活动赠送宝可梦|亚朗的路卡利欧",
+      "levelText": "50",
+      "originalTrainer": "아론",
+      "games": "SV",
+      "region": "韩国",
+      "period": "2025年1月22日~2025年3月31日",
+      "details": "雄性，天真",
+      "contextLabels": [
+        "格斗",
+        "钢"
+      ],
+      "fields": [
+        "亚朗的路卡利欧#活动赠送宝可梦|亚朗的路卡利欧",
+        "50",
+        "아론",
+        "SV",
+        "韩国",
+        "2025年1月22日~2025年3月31日",
+        "雄性，天真"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "lucario-event-encounter-012",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的甲贺忍蛙",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年1月27日~2023年1月29日\n2023年2月10日~2023年2月12日",
+      "details": null,
+      "contextLabels": [
+        "格斗",
+        "钢"
+      ],
+      "fields": [
+        "SV",
+        "最强的甲贺忍蛙",
+        "随机，钢*",
+        "2023年1月27日~2023年1月29日\n2023年2月10日~2023年2月12日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "448Lucario.png",
+    "448Lucario-Mega.png",
+    "448Lucario-Mega_Z.png",
+    "448Lucario Dream.png",
+    "448Lucario Dream 1.png",
+    "448Lucario Dream 2.png",
+    "448Lucario Dream 3.png",
+    "448Lucario Dream 4.png",
+    "448Lucario Dream 5.png",
+    "448Lucario Dream 6.png",
+    "448Lucario Dream 7.png",
+    "448Lucario Dream 8.png",
+    "448Lucario Dream 9.png",
+    "448Lucario Dream 10.png",
+    "448Lucario Dream 11.png",
+    "448Lucario Dream 12.png",
+    "448Lucario Dream 13.png",
+    "448Lucario Dream 14.png",
+    "448Lucario-Mega Dream.png",
+    "448Lucario-Mega Dream 1.png",
+    "448Lucario-Mega Z Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 110,
+      "defense": 70,
+      "specialAttack": 115,
+      "specialDefense": 70,
+      "speed": 90
+    },
+    "baseStatTotal": 525,
+    "abilityPool": [
+      "不屈之心",
+      "精神力",
+      "正义之心"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "路卡利欧",
+    "sourceName": "0448-lucario.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

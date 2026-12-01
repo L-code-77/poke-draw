@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "escavalier",
+  "nationalDex": 589,
+  "pageTitle": "骑士蜗牛",
+  "names": {
+    "zh": "騎士蝸牛",
+    "ja": "シュバルゴ",
+    "en": "Escavalier"
+  },
+  "category": "骑兵宝可梦",
+  "types": [
+    "bug",
+    "steel"
+  ],
+  "typeNames": [
+    "虫",
+    "钢"
+  ],
+  "heightM": 1,
+  "weightKg": 33,
+  "abilities": [
+    {
+      "name": "蟲之預感",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "硬壳盔甲",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "防尘",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 75,
+  "baseExperience": 173,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "骑士蜗牛有著騎士一般的盔甲，手是兩把騎士長槍，頭上有騎士頭盔。它全身看起来就像是被盔甲裹住，但依然可以从盔甲里看出其身体蓝色皮肤以及黑色脸孔。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 135,
+      "defense": 105,
+      "specialAttack": 60,
+      "specialDefense": 105,
+      "speed": 20
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 495
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "会高速地来回移动，用尖锐的长矛突刺对手。即使在自己处于劣势时也会勇敢地对抗对手。",
+        "zhHant": "會飛快地移動，然後用尖銳的長矛刺擊。居下風時也是勇於對抗對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "通过穿上小嘴蜗的壳进化而成的宝可梦。钢铁的铠甲保护着它的全身。",
+        "zhHant": "穿上小嘴蝸的殼進化的寶可夢。鋼鐵鎧甲保護著全身。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "用从小嘴蜗那里抢来的壳盖住自己的身体，一边防守一边用２根长矛突刺。",
+        "zhHant": "用從小嘴蝸那裡搶來的殼覆蓋身體，一邊防守，一邊用２根長槍突刺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "用从小嘴蜗那里抢来的壳盖住自己的身体，一边防守一边用２根长矛突刺。",
+        "zhHant": "用從小嘴蝸那裡搶來的殼覆蓋身體，一邊防守，一邊用２根長槍突刺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "通过穿上小嘴蜗的壳进化而成的宝可梦。钢铁的铠甲保护着它的全身。",
+        "zhHant": "穿上小嘴蝸的殼進化的寶可夢。鋼鐵鎧甲保護著全身。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "用从小嘴蜗那里抢来的壳盖住自己的身体，一边防守一边用２根长矛突刺。",
+        "zhHant": "用從小嘴蝸那裡搶來的殼覆蓋身體，一邊防守，一邊用２根長槍突刺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "通过穿上小嘴蜗的壳进化而成的宝可梦。钢铁的铠甲保护着它的全身。",
+        "zhHant": "穿上小嘴蝸的殼進化的寶可夢。鋼鐵鎧甲保護著全身。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "抢走小嘴蜗的壳，将自己全副武装。在伽勒尔地区，骑士蜗牛非常受到人们喜爱。",
+        "zhHant": "搶走小嘴蝸的殼，將自己全副武裝。在伽勒爾地區，騎士蝸牛非常受到人們喜愛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会举起长矛突击敌人。有一幅名画描绘着它和葱游兵决斗的场景。",
+        "zhHant": "會舉起長矛突擊敵人。有一幅名畫描繪著牠和蔥遊兵決鬥的場景。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "盖盖虫",
+        "sprite": "588Karrablast",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "虫"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "骑士蜗牛",
+        "sprite": "589Escavalier",
+        "types": [
+          "bug",
+          "steel"
+        ],
+        "typeNames": [
+          "虫",
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "escavalier-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年3月19日~2020年3月25日",
+      "details": null,
+      "contextLabels": [
+        "虫",
+        "钢",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年3月19日~2020年3月25日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "589Escavalier Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 135,
+      "defense": 105,
+      "specialAttack": 60,
+      "specialDefense": 105,
+      "speed": 20
+    },
+    "baseStatTotal": 495,
+    "abilityPool": [
+      "蟲之預感",
+      "硬壳盔甲",
+      "防尘"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "骑士蜗牛",
+    "sourceName": "0589-escavalier.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

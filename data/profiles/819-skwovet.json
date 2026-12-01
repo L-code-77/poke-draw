@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "skwovet",
+  "nationalDex": 819,
+  "pageTitle": "贪心栗鼠",
+  "names": {
+    "zh": "贪心栗鼠",
+    "ja": "ホシガリス",
+    "en": "Skwovet"
+  },
+  "category": "贪吃宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 0.3,
+  "weightKg": 2.5,
+  "abilities": [
+    {
+      "name": "颊囊",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "贪吃鬼",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 255,
+  "baseExperience": 55,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "贪心栗鼠的外观看起来就像是现实的松鼠，有着深灰色和浅灰色的皮毛，鼓鼓囊囊的两颊，尾巴十分巨大。它的个体比较小，有着比较突出的牙齿，尾巴的毛发颜色呈两段分布，而蓬松的皮毛也会炸开来。贪心栗鼠的耳朵很有特色，呈现两段分开的外观，且有不一样颜色的花纹。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 55,
+      "defense": 55,
+      "specialAttack": 35,
+      "specialDefense": 35,
+      "speed": 25
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 275
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "在伽勒尔随处可见。如果不往两边的颊囊里塞满树果，就会感到不安。",
+        "zhHant": "在伽勒爾隨處可見。如果不往兩邊的頰囊裡塞滿樹果，就會感到不安。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "由于它无论何时都在吃树果，使得它比外表看起来还要顽强。会出现在田地里寻找树果。",
+        "zhHant": "由於牠無論何時都在吃樹果，使得牠比外表看起來還要頑強。會出現在田地裡尋找樹果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会把树果囤积在脸颊。嘴馋却又没有树果时，会含着小石子忍过去。",
+        "zhHant": "會把樹果囤積在雙頰裡。沒有樹果而感到嘴裡空虛時，會含著小石子來忍過去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "不管吃得再怎么饱都还是会担心肚子饿，因此会往脸颊和尾巴里储存树果。",
+        "zhHant": "不管吃得再怎麼飽，都還是因為會擔心肚子餓，而往頰囊和尾巴裡儲藏樹果。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "贪心栗鼠",
+        "sprite": "819Skwovet",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "藏饱栗鼠",
+        "sprite": "820Greedent",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 24,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "819Skwovet Dream.png",
+    "819Skwovet Dream 1.png",
+    "819Skwovet Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 55,
+      "defense": 55,
+      "specialAttack": 35,
+      "specialDefense": 35,
+      "speed": 25
+    },
+    "baseStatTotal": 275,
+    "abilityPool": [
+      "颊囊",
+      "贪吃鬼"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "贪心栗鼠",
+    "sourceName": "0819-skwovet.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

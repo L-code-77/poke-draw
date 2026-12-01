@@ -1,0 +1,226 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "galvantula",
+  "nationalDex": 596,
+  "pageTitle": "电蜘蛛",
+  "names": {
+    "zh": "電蜘蛛",
+    "ja": "デンチュラ",
+    "en": "Galvantula"
+  },
+  "category": "电蜘蛛宝可梦",
+  "types": [
+    "bug",
+    "electric"
+  ],
+  "typeNames": [
+    "虫",
+    "电"
+  ],
+  "heightM": 0.8,
+  "weightKg": 14.3,
+  "abilities": [
+    {
+      "name": "复眼",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "紧张感",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "蟲之預感",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 75,
+  "baseExperience": 165,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "电蜘蛛全身黄色，背上有紫色的条纹，腹部也是紫色的。它有六只眼睛，两只大的长在头的两边，四只小的呈正方形排布，长在大眼睛之间。他有六条蓝色的腿，四条较大的支撑着身体，两条较小的长在头的下方。它的身体后方长有蓝色的绒毛。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 77,
+      "defense": 60,
+      "specialAttack": 97,
+      "specialDefense": 60,
+      "speed": 108
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 472
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "被敌人袭击的话，会吐出大量带电的丝，制作成电的屏障。",
+        "zhHant": "遇到敵人襲擊時，會吐出許多帶電的絲，做出電的屏障。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "会用带电的丝设下陷阱。会慢慢地享用触电后无法动弹的猎物。",
+        "zhHant": "用帶電的絲設下陷阱。會慢慢享用觸電後無法動彈的獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "带电丝的线做成的防护罩可以使对手麻痹，因此不仅是防守，也可以作为武器使用。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会用带电的丝设下陷阱。会慢慢地享用触电后无法动弹的猎物。",
+        "zhHant": "用帶電的絲設下陷阱。會慢慢享用觸電後無法動彈的獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "被敌人袭击的话，会吐出大量带电的丝，制作成电的屏障。",
+        "zhHant": "遇到敵人襲擊時，會吐出許多帶電的絲，做出電的屏障。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会用带电的丝设下陷阱。会慢慢地享用触电后无法动弹的猎物。",
+        "zhHant": "用帶電的絲設下陷阱。會慢慢享用觸電後無法動彈的獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "被敌人袭击的话，会吐出大量带电的丝，制作成电的屏障。",
+        "zhHant": "遇到敵人襲擊時，會吐出許多帶電的絲，做出電的屏障。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "发射腹部带电的毛来攻击。要是被它的毛刺中，就会全身麻痹三天三夜。",
+        "zhHant": "發射腹部帶電的毛來攻擊。要是被牠的毛刺中，就會全身麻痺三天三夜。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "为了捕捉不太会飞的幼鸟，会在鸟宝可梦的巢穴附近用带电的丝设下陷阱。",
+        "zhHant": "為了捕捉不太會飛的幼鳥，會在鳥寶可夢的巢穴附近用帶電的絲設下陷阱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会用带电的丝设下陷阱。会慢慢地享用触电后无法动弹的猎物。",
+        "zhHant": "用帶電的絲設下陷阱。會慢慢享用觸電後無法動彈的獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "被敌人袭击的话，会吐出大量带电的丝，制作成电的屏障。",
+        "zhHant": "遇到敵人襲擊時，會吐出許多帶電的絲，做出電的屏障。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "电电虫",
+        "sprite": "595Joltik",
+        "types": [
+          "bug",
+          "electric"
+        ],
+        "typeNames": [
+          "虫",
+          "电"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "电蜘蛛",
+        "sprite": "596Galvantula",
+        "types": [
+          "bug",
+          "electric"
+        ],
+        "typeNames": [
+          "虫",
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "596Galvantula Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 77,
+      "defense": 60,
+      "specialAttack": 97,
+      "specialDefense": 60,
+      "speed": 108
+    },
+    "baseStatTotal": 472,
+    "abilityPool": [
+      "复眼",
+      "紧张感",
+      "蟲之預感"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "电蜘蛛",
+    "sourceName": "0596-galvantula.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

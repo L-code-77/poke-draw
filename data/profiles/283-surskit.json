@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "surskit",
+  "nationalDex": 283,
+  "pageTitle": "溜溜糖球",
+  "names": {
+    "zh": "溜溜糖球",
+    "ja": "アメタマ",
+    "en": "Surskit"
+  },
+  "category": "水黾宝可梦",
+  "types": [
+    "bug",
+    "water"
+  ],
+  "typeNames": [
+    "虫",
+    "水"
+  ],
+  "heightM": 0.5,
+  "weightKg": 1.7,
+  "abilities": [
+    {
+      "name": "悠游自如",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "雨盘",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "虫"
+  ],
+  "catchRate": 200,
+  "baseExperience": 63,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "溜溜糖球有一个圆的蓝色身体，从身体上延伸出四条细长的腿。牠有一顶黄色的帽子，上面有单独的一根黄色触须。溜溜糖球的眼睛暗且圆，下方有一个半圆形的粉色标记。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 30,
+      "defense": 32,
+      "specialAttack": 50,
+      "specialDefense": 52,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 269
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "爪尖会分泌出油来，因此能在水面上像滑行一样行走。以池塘或湖泊里的微生物为食。",
+        "zhHant": "爪尖會分泌出油脂，因此能在水面上像滑行般地行走。以池塘或湖泊裡的微生物為食。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "感觉到危险的时候会从头顶上的尖端处分泌出像糖稀一样的甜甜液体。也有喜欢这液体的宝可梦哦。",
+        "zhHant": "感覺到危險的時候會從頭頂上的尖端處分泌出像麥芽糖一樣的甜甜液體。也有愛吃這種液體的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在傍晚下过雨后会聚集在积水的地方。行走时就像在水面上滑行，并且从头上散发出有香甜甜香气味的蜜汁。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "平时住在池塘里，但傍晚下过雨后，就会出现在街上的小水塘中。",
+        "zhHant": "平時住在池塘裡，午後下過雷陣雨時，會出現在街上的小水窪中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "能在水面上像滑行一样行走。会从头顶释放出甜甜的气味引诱猎物。",
+        "zhHant": "能在水面上像滑行般地行走。會從頭頂釋放出甜甜的氣味引誘獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "从头顶分泌出的液体有着如同麦芽糖浆的甜味。住在有大量水草的池塘里。",
+        "zhHant": "從頭頂分泌出的液體有著如同麥芽糖般的甜味。住在有大量水草的池塘裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "能在水面上像滑行一样行走。会从头顶释放出甜甜的气味引诱猎物。",
+        "zhHant": "能在水面上像滑行般地行走。會從頭頂釋放出甜甜的氣味引誘獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "能在水面上像滑行一样行走。会从头顶释放出甜甜的气味引诱猎物。",
+        "zhHant": "能在水面上像滑行般地行走。會從頭頂釋放出甜甜的氣味引誘獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "平时住在池塘里，但傍晚下过雨后，就会出现在街上的小水塘中。",
+        "zhHant": "平時住在池塘裡，午後下過雷陣雨時，會出現在街上的小水窪中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "能在水面上像滑行一样行走。会从头顶释放出甜甜的气味引诱猎物。",
+        "zhHant": "能在水面上像滑行般地行走。會從頭頂釋放出甜甜的氣味引誘獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "爪尖会分泌出油来，因此能在水面上像滑行一样行走。以池塘或湖泊里的微生物为食。",
+        "zhHant": "爪尖會分泌出油脂，因此能在水面上像滑行般地行走。以池塘或湖泊裡的微生物為食。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "感觉到危险的时候会从头顶上的尖端处分泌出像糖稀一样的甜甜液体。也有喜欢这液体的宝可梦哦。",
+        "zhHant": "感覺到危險的時候會從頭頂上的尖端處分泌出像麥芽糖一樣的甜甜液體。也有愛吃這種液體的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "在水面像滑行一样移动。为了寻找食物，几次三番和滴蛛打架。",
+        "zhHant": "在水面像滑行一樣移動。偶爾會為了爭奪食物而和滴蛛打架。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "危险来临时，会从头的顶端渗出有甜味的液体。鸟宝可梦讨厌它的味道。",
+        "zhHant": "危險來臨時，會從頭的頂端滲出有甜味的液體。是鳥寶可夢討厭的味道。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "如果遇到危险，就会从突起的地方分泌出甜汁。收集它制成糖浆，然后涂抹在面包上就会非常可口。",
+        "zhHant": "遇到危險時會從突起的部分流出甜甜的汁液。把這種汁液製成的糖漿塗在麵包上會很可口。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "栖息在水草丛生的池塘或沼泽里。会经常和栖息地以及食物都与自己相近的滴蛛争斗。",
+        "zhHant": "棲息在水草叢生的池塘或沼澤。經常和棲息地以及食物都與自己相近的滴蛛互相爭鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "能在水面上像滑行一样行走。会从头顶释放出甜甜的气味引诱猎物。",
+        "zhHant": "能在水面上像滑行般地行走。會從頭頂釋放出甜甜的氣味引誘獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "平时住在池塘里，但傍晚下过雨后，就会出现在街上的小水塘中。",
+        "zhHant": "平時住在池塘裡，午後下過雷陣雨時，會出現在街上的小水窪中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "从头顶分泌出的液体有着如同麦芽糖浆的甜味。住在有大量水草的池塘里。",
+        "zhHant": "從頭頂分泌出的液體有著如同麥芽糖般的甜味。住在有大量水草的池塘裡。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "溜溜糖球",
+        "sprite": "283Surskit",
+        "types": [
+          "bug",
+          "water"
+        ],
+        "typeNames": [
+          "虫",
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "雨翅蛾",
+        "sprite": "284Masquerain",
+        "types": [
+          "bug",
+          "flying"
+        ],
+        "typeNames": [
+          "虫",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 22,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "surskit-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可公园的溜溜糖球",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2005年3月18日~2005年5月8日",
+      "details": "蛋活动赠送，玩泥巴",
+      "contextLabels": [
+        "虫",
+        "水"
+      ],
+      "fields": [
+        "宝可公园的溜溜糖球",
+        "10",
+        "主角",
+        "RSEFRLG",
+        "日版",
+        "2005年3月18日~2005年5月8日",
+        "蛋活动赠送，玩泥巴"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "surskit-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Gotta Catch 'Em All第五期的溜溜糖球",
+      "levelText": "10",
+      "originalTrainer": "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年3月21日~2006年4月9日",
+      "details": "雄性",
+      "contextLabels": [
+        "虫",
+        "水"
+      ],
+      "fields": [
+        "Gotta Catch 'Em All第五期的溜溜糖球",
+        "10",
+        "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年3月21日~2006年4月9日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "283Surskit Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 30,
+      "defense": 32,
+      "specialAttack": 50,
+      "specialDefense": 52,
+      "speed": 65
+    },
+    "baseStatTotal": 269,
+    "abilityPool": [
+      "悠游自如",
+      "雨盘"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "溜溜糖球",
+    "sourceName": "0283-surskit.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "maractus",
+  "nationalDex": 556,
+  "pageTitle": "沙铃仙人掌",
+  "names": {
+    "zh": "沙铃仙人掌",
+    "ja": "マラカッチ",
+    "en": "Maractus"
+  },
+  "category": "仙人掌宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 1,
+  "weightKg": 28,
+  "abilities": [
+    {
+      "name": "储水",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "叶绿素",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "引水",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物"
+  ],
+  "catchRate": 255,
+  "baseExperience": 161,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "沙铃仙人掌是类似仙人掌的宝可梦。牠身体大部分都呈黄绿色，牠的瞳孔是黄色的，嘴巴则呈“Ｗ”形，牠巨大的耳朵顶部分别各有朵粉红色的花，花蕊是黄色的。牠的头部、手臂、根部都有深绿色的星形状物，腹部中有一小部分是深绿色的。牠的耳朵、额头和双手上都有一些黄色的刺。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 86,
+      "defense": 67,
+      "specialAttack": 106,
+      "specialDefense": 67,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 461
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "对于那些以花的种子为目标的天敌鸟宝可梦，会用节奏轻快的舞蹈和音乐来驱赶。",
+        "zhHant": "以節奏輕快的舞蹈和聲音趕走來吃花種子的天敵鳥寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "生活在干燥的土地上。如果身体有节奏地动起来，就会奏出沙铃那样的声音。",
+        "zhHant": "在乾燥的土地上生活。透過有節奏的身體擺動，便能奏出沙鈴般的聲響。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "有节奏地摇摆身体时发出沙铃一般的响声，受其惊吓的宝可梦都会逃跑。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "对于那些以花的种子为目标的天敌鸟宝可梦，会用节奏轻快的舞蹈和音乐来驱赶。",
+        "zhHant": "以節奏輕快的舞蹈和聲音趕走來吃花種子的天敵鳥寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "生活在干燥的土地上。如果身体有节奏地动起来，就会奏出沙铃那样的声音。",
+        "zhHant": "在乾燥的土地上生活。透過有節奏的身體擺動，便能奏出沙鈴般的聲響。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "对于那些以花的种子为目标的天敌鸟宝可梦，会用节奏轻快的舞蹈和音乐来驱赶。",
+        "zhHant": "以節奏輕快的舞蹈和聲音趕走來吃花種子的天敵鳥寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "生活在干燥的土地上。如果身体有节奏地动起来，就会奏出沙铃那样的声音。",
+        "zhHant": "在乾燥的土地上生活。透過有節奏的身體擺動，便能奏出沙鈴般的聲響。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会发出沙铃般的声音。鸟宝可梦会因那轻快的节奏而受惊飞走。",
+        "zhHant": "會發出沙鈴般的聲音。鳥寶可夢會因那輕快的節奏而受驚飛走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "一年散播一次种子。花的种子营养十足，是沙漠中贵重的食粮。",
+        "zhHant": "一年散播一次種子。花的種子營養十足，是沙漠中貴重的食糧。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "none",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "沙铃仙人掌",
+        "sprite": "556Maractus",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "556Maractus Dream.png",
+    "556Maractus Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 86,
+      "defense": 67,
+      "specialAttack": 106,
+      "specialDefense": 67,
+      "speed": 60
+    },
+    "baseStatTotal": 461,
+    "abilityPool": [
+      "储水",
+      "叶绿素",
+      "引水"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "沙铃仙人掌",
+    "sourceName": "0556-maractus.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

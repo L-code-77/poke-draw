@@ -1,0 +1,448 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "zubat",
+  "nationalDex": 41,
+  "pageTitle": "超音蝠",
+  "names": {
+    "zh": "超音蝠",
+    "ja": "ズバット",
+    "en": "Zubat"
+  },
+  "category": "蝙蝠宝可梦",
+  "types": [
+    "poison",
+    "flying"
+  ],
+  "typeNames": [
+    "毒",
+    "飞行"
+  ],
+  "heightM": 0.8,
+  "weightKg": 7.5,
+  "abilities": [
+    {
+      "name": "精神力",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "穿透",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 255,
+  "baseExperience": 54,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "超音蝠通体深蓝色，耳蜗和翼膜是紫色的。它没有双眼，张得大大的嘴巴里可以看见四颗白色的牙。超音蝠有两根细长的尾巴，呈V字形。雌性超音蝠的牙齿较小。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 35,
+      "specialAttack": 30,
+      "specialDefense": 40,
+      "speed": 55
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 245
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "没有双眼。会从嘴里发出超音波在黑暗中飞来飞去。",
+        "zhHant": "沒有雙眼。會從口中發出超音波，在黑暗中飛來飛去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "由于需要调查前方的状况，它会一边从嘴里发出超音波一边飞行。",
+        "zhHant": "會一邊飛行一邊從口中發出超音波，這麼做是為了在飛行時探查前方有什麼東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "成群地出现在黑暗的地方。发出超音波来逐渐靠近目标。"
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "当飞行的时候，牠不断从口中發射超音波来确认周围的环境。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "之所以在暗处也能飞来飞去，因为牠是靠超音波来探测周围的情况。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "白天聚集在一起，悬挂在旧建筑的天花板上，或者山洞顶部。"
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "之所以白天一直待在阴暗的地方，是因为长时间受到阳光照射，全身就会被轻微灼伤。",
+        "zhHant": "白天之所以一直待在陰暗的地方，是因為長時間受到陽光照射，全身就會被輕微灼傷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "受到阳光照射身体就会不适，所以白天它会倒挂在洞窟里或老房子的屋檐下睡觉。",
+        "zhHant": "被陽光照到時身體會不舒服，所以白天牠會倒掛在洞窟裡或老房子的屋簷下睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "由于长久在漆黑的洞窟里生活使得双眼紧闭过久而看不见。能利用超音波来探测障碍物。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "没有双眼。会从嘴里发出超音波在黑暗中飞来飞去。",
+        "zhHant": "沒有雙眼。會從口中發出超音波，在黑暗中飛來飛去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "成群地出现在黑暗的地方。发出超音波来逐渐靠近目标。"
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "即使没有双眼，也能靠嘴里发出的超音波探察周围的障碍物。",
+        "zhHant": "靠著口中發出的超音波，就算沒有雙眼也能探查周圍的障礙物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "讨厌太阳光，会在洞窟里或森林深处一直睡到太阳下山。",
+        "zhHant": "討厭太陽光。會一直在洞窟或森林深處睡覺，直到太陽下山。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "使用嘴里发出的超音波的反射来探测周围并定位。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "当飞行的时候，牠不断从口中發射超音波来确认周围的环境。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "之所以在暗处也能飞来飞去，因为牠是靠超音波来探测周围的情况。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "使用嘴里发出的超音波的反射来探测周围并定位。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "一边发射超音波确认周围的情况一边飞行，所以就算失去双眼也没关系。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "即使没有双眼，也能靠嘴里发出的超音波探察周围的障碍物。",
+        "zhHant": "靠著口中發出的超音波，就算沒有雙眼也能探查周圍的障礙物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "没有双眼。会从嘴里发出超音波在黑暗中飞来飞去。",
+        "zhHant": "沒有雙眼。會從口中發出超音波，在黑暗中飛來飛去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "之所以白天一直待在阴暗的地方，是因为长时间受到阳光照射，全身就会被轻微灼伤。",
+        "zhHant": "白天之所以一直待在陰暗的地方，是因為長時間受到陽光照射，全身就會被輕微灼傷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "受到阳光照射身体就会不适，所以白天它会倒挂在洞窟里或老房子的屋檐下睡觉。",
+        "zhHant": "被陽光照到時身體會不舒服，所以白天牠會倒掛在洞窟裡或老房子的屋簷下睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "白天在洞穴里睡觉。因为没有眼睛，所以用超音波一边探测周围，一边飞行。",
+        "zhHant": "白天在洞穴裡睡覺。由於沒有眼睛，會利用超音波一邊確認周圍環境一邊飛行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "如果被阳光照射到就会灼伤。所使用的超音波的振动会因群体不同而有细微差异。",
+        "zhHant": "如果被陽光照射到就會灼傷。所使用的超音波的振動會因群體不同而有細微差異。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "因为没有眼珠，所以无法视物。会从口中发出超音波来探测周围的情况。",
+        "zhHant": "因為沒有眼珠所以看不見東西。會從口中發出超音波來探測周圍的狀況。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "皮肤薄到只要被阳光照射到就会晒伤。天气变冷后，就会抱团取暖。",
+        "zhHant": "皮膚薄到只要被陽光照射到就會曬傷。當天氣變冷時，會成群靠在一起互相取暖。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "由于需要调查前方的状况，它会一边从嘴里发出超音波一边飞行。",
+        "zhHant": "會一邊飛行一邊從口中發出超音波，這麼做是為了在飛行時探查前方有什麼東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "通过嘴里发出的超音波来探查周围的情况。就算在狭窄的洞窟里也能灵活地飞行。",
+        "zhHant": "會利用從口中發出的超音波探查周圍的狀況。在狹窄的洞窟裡也能靈巧地飛來飛去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "栖息在晒不到阳光的洞窟里。到了早晨便会和同伴聚集起来，一边互相取暖一边睡觉。",
+        "zhHant": "棲息在陽光照射不到的洞窟裡。到了早上就會和夥伴相聚，一邊互相取暖一邊睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "即使没有双眼，也能靠嘴里发出的超音波探察周围的障碍物。",
+        "zhHant": "靠著口中發出的超音波，就算沒有雙眼也能探查周圍的障礙物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "讨厌太阳光，会在洞窟里或森林深处一直睡到太阳下山。",
+        "zhHant": "討厭太陽光。會一直在洞窟或森林深處睡覺，直到太陽下山。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "以阴暗的洞穴为巢。两眼退化无法视物，但能够口吐音波，用以在飞行时探查四周。",
+        "zhHant": "以陰暗的洞穴為巢。兩眼退化無法視物，但能夠口吐音波，用以在飛行時探查四周。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "白天在洞穴里睡觉。因为没有眼睛，所以用超音波一边探测周围，一边飞行。",
+        "zhHant": "白天在洞穴裡睡覺。由於沒有眼睛，會利用超音波一邊確認周圍環境一邊飛行。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "超音蝠",
+        "sprite": "041Zubat",
+        "types": [
+          "poison",
+          "flying"
+        ],
+        "typeNames": [
+          "毒",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "大嘴蝠",
+        "sprite": "042Golbat",
+        "types": [
+          "poison",
+          "flying"
+        ],
+        "typeNames": [
+          "毒",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 22,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "叉字蝠",
+        "sprite": "169Crobat",
+        "types": [
+          "poison",
+          "flying"
+        ],
+        "typeNames": [
+          "毒",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "zubat-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的超音蝠",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "GSC",
+      "region": "美版",
+      "period": "2002年12月13日~2002年12月19日",
+      "details": "抓狂",
+      "contextLabels": [
+        "毒",
+        "飞行"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的超音蝠",
+        "5",
+        "主角",
+        "GSC",
+        "美版",
+        "2002年12月13日~2002年12月19日",
+        "抓狂"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "041Zubat Dream.png",
+    "041Zubat Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 35,
+      "specialAttack": 30,
+      "specialDefense": 40,
+      "speed": 55
+    },
+    "baseStatTotal": 245,
+    "abilityPool": [
+      "精神力",
+      "穿透"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "超音蝠",
+    "sourceName": "0041-zubat.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

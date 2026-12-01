@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "toedscool",
+  "nationalDex": 948,
+  "pageTitle": "原野水母",
+  "names": {
+    "zh": "原野水母",
+    "ja": "ノノクラゲ",
+    "en": "Toedscool"
+  },
+  "category": "木耳宝可梦",
+  "types": [
+    "ground",
+    "grass"
+  ],
+  "typeNames": [
+    "地面",
+    "草"
+  ],
+  "heightM": 0.9,
+  "weightKg": 33,
+  "abilities": [
+    {
+      "name": "菌丝之力",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "植物"
+  ],
+  "catchRate": 190,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "原野水母看起来像玛瑙水母，其实是截然不同的种类。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 40,
+      "defense": 35,
+      "specialAttack": 50,
+      "specialDefense": 100,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 335
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "栖息在潮湿的森林里。它身上脱落的薄片富有嚼劲，非常美味。",
+        "zhHant": "棲息在潮濕的森林裡。從身體上剝落的薄片富有嚼勁，極為美味。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "看起来像玛瑙水母，其实是截然不同的种类。虽然脚很细，但是跑起来能达到时速５０公里。",
+        "zhHant": "看起來像瑪瑙水母，其實是截然不同的種類。雖然腳很細，但跑起來能達到時速５０公里。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "原野水母",
+        "sprite": "948Toedscool",
+        "types": [
+          "ground",
+          "grass"
+        ],
+        "typeNames": [
+          "地面",
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "陆地水母",
+        "sprite": "949Toedscruel",
+        "types": [
+          "ground",
+          "grass"
+        ],
+        "typeNames": [
+          "地面",
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "toedscool-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦世界锦标赛的原野水母",
+      "levelText": "50",
+      "originalTrainer": "WCS25\nWorlds25",
+      "games": "SV",
+      "region": "所有版本",
+      "period": "2025年8月15日~2025年8月17日",
+      "details": "庆祝，携带黑色眼镜",
+      "contextLabels": [
+        "地面",
+        "草"
+      ],
+      "fields": [
+        "宝可梦世界锦标赛的原野水母",
+        "50",
+        "WCS25\nWorlds25",
+        "SV",
+        "所有版本",
+        "2025年8月15日~2025年8月17日",
+        "庆祝，携带黑色眼镜"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "948Toedscool Dream.png",
+    "948Toedscool Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 40,
+      "defense": 35,
+      "specialAttack": 50,
+      "specialDefense": 100,
+      "speed": 70
+    },
+    "baseStatTotal": 335,
+    "abilityPool": [
+      "菌丝之力"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "原野水母",
+    "sourceName": "0948-toedscool.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,625 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "manaphy",
+  "nationalDex": 490,
+  "pageTitle": "玛纳霏",
+  "names": {
+    "zh": "玛纳霏",
+    "ja": "マナフィ",
+    "en": "Manaphy"
+  },
+  "category": "回游宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 0.3,
+  "weightKg": 1.4,
+  "abilities": [
+    {
+      "name": "湿润之躯",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "妖精"
+  ],
+  "catchRate": 3,
+  "baseExperience": 215,
+  "eggCycles": 10,
+  "genderCode": 255,
+  "color": "蓝",
+  "summary": "玛纳霏是一只小小的蓝色的宝可梦，牠头顶的两只触角很长，末端为球形。牠的虹膜是深蓝色的，巩膜是黄色的，并从眼睛的睫毛处衍生出两条线，连接着两个黄色的圆点。牠的胸口有一颗红宝石，宝石下有一个黄点。牠的胳膊长于身子，腿却又粗又短。它的身体的８０％由水组成，是种体质容易受周围环境影响的宝可梦。",
+  "baseStats": {
+    "values": {
+      "hp": 100,
+      "attack": 100,
+      "defense": 100,
+      "specialAttack": 100,
+      "specialDefense": 100,
+      "speed": 100
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 600
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "出生于冰冷的海底。为了回到自己出生的海底，它会游上非常长的距离。",
+        "zhHant": "出生於冰冷的海底。會游上一段很長的距離，來回到自己出生的海底。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "身体的８０％由水组成。是种体质容易受周围环境影响的宝可梦。",
+        "zhHant": "身體的８０％是水分。是種容易受到周遭環境影響的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "如果使用与生俱来的神奇力量，就可以和任何宝可梦心意相通。",
+        "zhHant": "只要使用與生俱來的神奇力量，就能與任何寶可夢心意相通。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "拥有神奇的能力，能与任何宝可梦心意相通。",
+        "zhHant": "有著能與任何寶可夢心意相通的神奇能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "如果使用与生俱来的神奇力量，就可以和任何宝可梦心意相通。",
+        "zhHant": "只要使用與生俱來的神奇力量，就能與任何寶可夢心意相通。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "如果使用与生俱来的神奇力量，就可以和任何宝可梦心意相通。",
+        "zhHant": "只要使用與生俱來的神奇力量，就能與任何寶可夢心意相通。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "如果使用与生俱来的神奇力量，就可以和任何宝可梦心意相通。",
+        "zhHant": "只要使用與生俱來的神奇力量，就能與任何寶可夢心意相通。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "拥有神奇的能力，能与任何宝可梦心意相通。",
+        "zhHant": "有著能與任何寶可夢心意相通的神奇能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "如果使用与生俱来的神奇力量，就可以和任何宝可梦心意相通。",
+        "zhHant": "只要使用與生俱來的神奇力量，就能與任何寶可夢心意相通。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "拥有神奇的能力，能与任何宝可梦心意相通。",
+        "zhHant": "有著能與任何寶可夢心意相通的神奇能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "出生于冰冷的海底。为了回到自己出生的海底，它会游上非常长的距离。",
+        "zhHant": "出生於冰冷的海底。會游上一段很長的距離，來回到自己出生的海底。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "身体的８０％由水组成。是种体质容易受周围环境影响的宝可梦。",
+        "zhHant": "身體的８０％是水分。是種容易受到周遭環境影響的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "洄游在大洋中，有传闻说它在极少数情况下会来到洗翠近海。外形与霏欧纳相似，但有许多不同之处，两者之间关系不明。",
+        "zhHant": "迴游在大洋中，有傳聞說牠在極少數情況下會來到洗翠近海。外型與霏歐納相似，但有許多不同之處，兩者之間關係不明。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Breedonly",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "霏欧纳",
+        "sprite": "489Phione",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "玛纳霏",
+        "sprite": "490Manaphy",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "None",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "manaphy-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦巡护员的玛纳霏",
+      "levelText": "1",
+      "originalTrainer": "主角",
+      "games": "DPPtHGSS",
+      "region": "日版",
+      "period": "2006年6月17日~2006年8月31日",
+      "details": "通过線下電影活動领取任務\n通關後完成任务取得\n玛纳霏的蛋",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "宝可梦巡护员的玛纳霏",
+        "1",
+        "主角",
+        "DPPtHGSS",
+        "日版",
+        "2006年6月17日~2006年8月31日",
+        "通过線下電影活動领取任務\n通關後完成任务取得\n玛纳霏的蛋"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "manaphy-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "PokéFesta的玛纳霏",
+      "levelText": "50",
+      "originalTrainer": "パルシティ",
+      "games": "DP",
+      "region": "日版",
+      "period": "2007年7月15日～2007年9月2日",
+      "details": null,
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "PokéFesta的玛纳霏",
+        "50",
+        "パルシティ",
+        "DP",
+        "日版",
+        "2007年7月15日～2007年9月2日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "manaphy-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "玩具反斗城的玛纳霏",
+      "levelText": "50",
+      "originalTrainer": "TRU",
+      "games": "DP",
+      "region": "美版",
+      "period": "2007年9月29日",
+      "details": "携带红色头巾",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "玩具反斗城的玛纳霏",
+        "50",
+        "TRU",
+        "DP",
+        "美版",
+        "2007年9月29日",
+        "携带红色头巾"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "manaphy-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "任天堂世界的玛纳霏",
+      "levelText": "50",
+      "originalTrainer": "NWS",
+      "games": "DP",
+      "region": "美版",
+      "period": "2007年10月1日~2007年10月31日",
+      "details": "携带红色头巾",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "任天堂世界的玛纳霏",
+        "50",
+        "NWS",
+        "DP",
+        "美版",
+        "2007年10月1日~2007年10月31日",
+        "携带红色头巾"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "manaphy-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "E for All节目的玛纳霏",
+      "levelText": "50",
+      "originalTrainer": "E4ALL",
+      "games": "DP",
+      "region": "美版",
+      "period": "2007年10月19日",
+      "details": "携带红色头巾",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "E for All节目的玛纳霏",
+        "50",
+        "E4ALL",
+        "DP",
+        "美版",
+        "2007年10月19日",
+        "携带红色头巾"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "manaphy-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦巡护员风涌篇的玛纳霏",
+      "levelText": "1",
+      "originalTrainer": "主角",
+      "games": "DPPtHGSS",
+      "region": "日美欧版",
+      "period": "2008年3月20日~2008年6月15日\n2008年11月10日~2009年1月31日\n2008年11月21日~2009年2月14日\n2008年12月1日~2009年1月15日",
+      "details": "通过Wi-Fi领取任務\n完成任务後取得\n玛纳霏的蛋",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "宝可梦巡护员风涌篇的玛纳霏",
+        "1",
+        "主角",
+        "DPPtHGSS",
+        "日美欧版",
+        "2008年3月20日~2008年6月15日\n2008年11月10日~2009年1月31日\n2008年11月21日~2009年2月14日\n2008年12月1日~2009年1月15日",
+        "通过Wi-Fi领取任務\n完成任务後取得\n玛纳霏的蛋"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "manaphy-gift-007",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Wi-Fi活动的玛纳霏",
+      "levelText": "50",
+      "originalTrainer": "NZ",
+      "games": "DPPtHGSS",
+      "region": "日版",
+      "period": "2010年8月14日~2010年9月12日",
+      "details": "淘气，携带兰萨果",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "Wi-Fi活动的玛纳霏",
+        "50",
+        "NZ",
+        "DPPtHGSS",
+        "日版",
+        "2010年8月14日~2010年9月12日",
+        "淘气，携带兰萨果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "manaphy-gift-008",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦巡护员光之轨迹的玛纳霏",
+      "levelText": "1",
+      "originalTrainer": "主角",
+      "games": "DPPtHGSS",
+      "region": "日美欧版",
+      "period": "2010年3月6日~2010年5月12日\n2010年10月4日~2011年1月11日\n2010年11月5日~2011年1月11日\n2008年12月1日~2009年1月15日",
+      "details": "通过Wi-Fi领取任務\n完成任务後取得\n玛纳霏的蛋",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "宝可梦巡护员光之轨迹的玛纳霏",
+        "1",
+        "主角",
+        "DPPtHGSS",
+        "日美欧版",
+        "2010年3月6日~2010年5月12日\n2010年10月4日~2011年1月11日\n2010年11月5日~2011年1月11日\n2008年12月1日~2009年1月15日",
+        "通过Wi-Fi领取任務\n完成任务後取得\n玛纳霏的蛋"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "manaphy-gift-009",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "海之民的玛纳霏",
+      "levelText": "1",
+      "originalTrainer": "물의일족",
+      "games": "ORAS",
+      "region": "韩版",
+      "period": "2015年7月18日～2015年8月31日",
+      "details": null,
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "海之民的玛纳霏",
+        "1",
+        "물의일족",
+        "ORAS",
+        "韩版",
+        "2015年7月18日～2015年8月31日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "manaphy-gift-010",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "20周年的玛纳霏",
+      "levelText": "100",
+      "originalTrainer": "GF",
+      "games": "XYORAS",
+      "region": "美欧版",
+      "period": "2016年6月1日～2016年6月24日",
+      "details": "携带王者之证",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "20周年的玛纳霏",
+        "100",
+        "GF",
+        "XYORAS",
+        "美欧版",
+        "2016年6月1日～2016年6月24日",
+        "携带王者之证"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "manaphy-gift-011",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "究极全力的玛纳霏",
+      "levelText": "15",
+      "originalTrainer": "ゼンリョク",
+      "games": "SMUSUM",
+      "region": "日版",
+      "period": "2017年12月1日~2018年4月30日",
+      "details": null,
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "究极全力的玛纳霏",
+        "15",
+        "ゼンリョク",
+        "SMUSUM",
+        "日版",
+        "2017年12月1日~2018年4月30日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "manaphy-gift-012",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "夏天的玛纳霏",
+      "levelText": "15",
+      "originalTrainer": "여름",
+      "games": "SMUSUM",
+      "region": "所有版本",
+      "period": "2018年7月13日~2018年7月22日",
+      "details": "携带神秘水滴",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "夏天的玛纳霏",
+        "15",
+        "여름",
+        "SMUSUM",
+        "所有版本",
+        "2018年7月13日~2018年7月22日",
+        "携带神秘水滴"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "manaphy-gift-013",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "玛纳霏的蛋的玛纳霏",
+      "levelText": "1",
+      "originalTrainer": "主角",
+      "games": "BDSP",
+      "region": "所有版本",
+      "period": "2021年11月19日~2022年2月21日",
+      "details": "通过Wi-Fi领取\n玛纳霏的蛋",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "玛纳霏的蛋的玛纳霏",
+        "1",
+        "主角",
+        "BDSP",
+        "所有版本",
+        "2021年11月19日~2022年2月21日",
+        "通过Wi-Fi领取\n玛纳霏的蛋"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "manaphy-gift-014",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "软件图鉴完成纪念的玛纳霏",
+      "levelText": "50",
+      "originalTrainer": "HOME",
+      "games": "HOME",
+      "region": "所有版本",
+      "period": "2025年1月28日至今",
+      "details": "异色，温和",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "软件图鉴完成纪念的玛纳霏",
+        "50",
+        "HOME",
+        "HOME",
+        "所有版本",
+        "2025年1月28日至今",
+        "异色，温和"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "490Manaphy Dream.png",
+    "490Manaphy Dream 1.png",
+    "490Manaphy Dream 2.png",
+    "490Manaphy Dream 3.png",
+    "490Manaphy Dream 4.png",
+    "490Manaphy Dream 5.png",
+    "490Manaphy Dream 6.png",
+    "490Manaphy Dream 7.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 100,
+      "attack": 100,
+      "defense": 100,
+      "specialAttack": 100,
+      "specialDefense": 100,
+      "speed": 100
+    },
+    "baseStatTotal": 600,
+    "abilityPool": [
+      "湿润之躯"
+    ],
+    "speciesTags": [
+      "mythical",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "玛纳霏",
+    "sourceName": "0490-manaphy.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

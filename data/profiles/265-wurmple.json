@@ -1,0 +1,281 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "wurmple",
+  "nationalDex": 265,
+  "pageTitle": "刺尾虫",
+  "names": {
+    "zh": "刺尾虫",
+    "ja": "ケムッソ",
+    "en": "Wurmple"
+  },
+  "category": "虫宝宝宝可梦",
+  "types": [
+    "bug"
+  ],
+  "typeNames": [
+    "虫"
+  ],
+  "heightM": 0.3,
+  "weightKg": 3.6,
+  "abilities": [
+    {
+      "name": "鳞粉",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "逃跑",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 255,
+  "baseExperience": 54,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "刺尾虫的身体由红色和白色组成，有着一双大眼睛。它红色的背部长有利刺，尾部与头上也有黄色利刺。它的脚上有着吸盘，即使在玻璃上也不会打滑。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 45,
+      "defense": 35,
+      "specialAttack": 20,
+      "specialDefense": 30,
+      "speed": 20
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 195
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "会用尾部的刺剥开树皮，以渗出的树汁为食。有着吸盘的脚即使在玻璃上也不会打滑。",
+        "zhHant": "會用尾部的刺剝開樹皮，以滲出的樹汁為食糧。長著吸盤的腳即使在玻璃上也不會打滑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "会把尾部的刺对准想捉自己当食物的大王燕进行抵抗。能用渗出的毒来削弱对方。",
+        "zhHant": "會把尾部的刺對準想捉自己當食物的大王燕進行抵抗。能用滲出的毒來削弱對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "攀附在树枝上面吃树叶，从嘴里吐出的丝一旦接触到空气，就会变得粘粘的，让敌人的行动变得迟缓。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "栖息在草丛和森林里。被敌人攻击时，用毒刺指向对手抵抗。"
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "非常喜欢吃叶子。受到姆克儿的袭击时，会用尾部的刺击退对方。",
+        "zhHant": "最喜歡吃葉子。受到姆克兒的襲擊時，會用尾部的刺擊退對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "从嘴里吐出的白丝只要接触到空气就会变得黏糊糊的，以此来封住对手的行动。",
+        "zhHant": "從嘴裡吐出的白絲，只要接觸到空氣就會變得黏答答，以此來封住對手的行動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "经常被鸟宝可梦盯上，会从尾部的尖刺里释放毒素拼死抵抗。"
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "栖息在森林和草丛里。受到敌人的袭击时，会用尾部的毒刺来对抗。",
+        "zhHant": "棲息在森林和草叢裡。受到敵人的襲擊時，會用尾部的毒刺來對抗。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "经常被鸟宝可梦盯上，会从尾部的尖刺里释放毒素拼死抵抗。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "经常被鸟宝可梦盯上，会从尾部的尖刺里释放毒素拼死抵抗。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "非常喜欢吃叶子。受到姆克儿的袭击时，会用尾部的刺击退对方。",
+        "zhHant": "最喜歡吃葉子。受到姆克兒的襲擊時，會用尾部的刺擊退對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "栖息在森林和草丛里。受到敌人的袭击时，会用尾部的毒刺来对抗。",
+        "zhHant": "棲息在森林和草叢裡。受到敵人的襲擊時，會用尾部的毒刺來對抗。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会用尾部的刺剥开树皮，以渗出的树汁为食。有着吸盘的脚即使在玻璃上也不会打滑。",
+        "zhHant": "會用尾部的刺剝開樹皮，以滲出的樹汁為食糧。長著吸盤的腳即使在玻璃上也不會打滑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会把尾部的刺对准想捉自己当食物的大王燕进行抵抗。能用渗出的毒来削弱对方。",
+        "zhHant": "會把尾部的刺對準想捉自己當食物的大王燕進行抵抗。能用滲出的毒來削弱對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "非常喜欢吃叶子。受到姆克儿的袭击时，会用尾部的刺击退对方。",
+        "zhHant": "最喜歡吃葉子。受到姆克兒的襲擊時，會用尾部的刺擊退對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "从嘴里吐出的白丝只要接触到空气就会变得黏糊糊的，以此来封住对手的行动。",
+        "zhHant": "從嘴裡吐出的白絲，只要接觸到空氣就會變得黏答答，以此來封住對手的行動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "嗜食树液，大量生息于山野之中。进化成不同形态的理由不明，且无法从外观判断其进化方式。",
+        "zhHant": "嗜食樹液，大量生息於山野之中。進化成不同形態的理由不明，且無法從外觀判斷其進化方式。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "刺尾虫",
+        "sprite": "265Wurmple",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "虫"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "甲壳茧",
+        "sprite": "266Silcoon",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "虫"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 7,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "狩猎凤蝶",
+        "sprite": "267Beautifly",
+        "types": [
+          "bug",
+          "flying"
+        ],
+        "typeNames": [
+          "虫",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 10,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "265Wurmple Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 45,
+      "defense": 35,
+      "specialAttack": 20,
+      "specialDefense": 30,
+      "speed": 20
+    },
+    "baseStatTotal": 195,
+    "abilityPool": [
+      "鳞粉",
+      "逃跑"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "刺尾虫",
+    "sourceName": "0265-wurmple.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

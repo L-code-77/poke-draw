@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "grotle",
+  "nationalDex": 388,
+  "pageTitle": "树林龟",
+  "names": {
+    "zh": "树林龟",
+    "ja": "ハヤシガメ",
+    "en": "Grotle"
+  },
+  "category": "树丛宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 1.1,
+  "weightKg": 97,
+  "abilities": [
+    {
+      "name": "茂盛",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "硬壳盔甲",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "植物"
+  ],
+  "catchRate": 45,
+  "baseExperience": 141,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "绿",
+  "summary": "树林龟的龜殼變成黃色，分成了好幾塊。背部長成了小樹，偶爾會結出看起來像橡實的褐色堅果。樹林龜的殼上有三條長長的咖啡色隆起物。樹林龜的黃色下顎從兩頰延伸，形成兩個三角形。樹林龜的腳也是黃色的，每隻腳上有三根爪子。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 89,
+      "defense": 85,
+      "specialAttack": 55,
+      "specialDefense": 65,
+      "speed": 36
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 405
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "生活在森林中的水边。白天会去森林的外面，让甲壳上的树木晒晒阳光。",
+        "zhHant": "生活在森林中的水邊。白天會去森林的外面，讓甲殼上的樹木曬曬太陽。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "它的甲壳是泥土变硬后形成的。有些宝可梦会来啄食甲壳上树木所结的果子。",
+        "zhHant": "牠的甲殼是泥土硬化而成的。也有些寶可夢會前來啄食牠甲殼上的樹木結出的果實。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "知道哪里会涌出清澈的水，会让伙伴宝可梦骑在它背上，将其运到那个地方。",
+        "zhHant": "知道哪裡會湧出清澈的泉水，會讓夥伴寶可夢騎在牠背上，運到那個地方去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "据说生活在森林的树林龟有着自己才知道位置的清澈涌泉。",
+        "zhHant": "據說生活在森林裡的樹林龜會有只有自己才知道位置的清澈湧泉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "知道哪里会涌出清澈的水，会让伙伴宝可梦骑在它背上，将其运到那个地方。",
+        "zhHant": "知道哪裡會湧出清澈的泉水，會讓夥伴寶可夢騎在牠背上，運到那個地方去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "知道哪里会涌出清澈的水，会让伙伴宝可梦骑在它背上，将其运到那个地方。",
+        "zhHant": "知道哪裡會湧出清澈的泉水，會讓夥伴寶可夢騎在牠背上，運到那個地方去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "生活在森林中的水边。白天会去森林的外面，让甲壳上的树木晒晒阳光。",
+        "zhHant": "生活在森林中的水邊。白天會去森林的外面，讓甲殼上的樹木曬曬太陽。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "知道哪里会涌出清澈的水，会让伙伴宝可梦骑在它背上，将其运到那个地方。",
+        "zhHant": "知道哪裡會湧出清澈的泉水，會讓夥伴寶可夢騎在牠背上，運到那個地方去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "生活在森林中的水边。白天会去森林的外面，让甲壳上的树木晒晒阳光。",
+        "zhHant": "生活在森林中的水邊。白天會去森林的外面，讓甲殼上的樹木曬曬太陽。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "知道哪里会涌出清澈的水，会让伙伴宝可梦骑在它背上，将其运到那个地方。",
+        "zhHant": "知道哪裡會湧出清澈的泉水，會讓夥伴寶可夢騎在牠背上，運到那個地方去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "生活在森林中的水边。白天会去森林的外面，让甲壳上的树木晒晒阳光。",
+        "zhHant": "生活在森林中的水邊。白天會去森林的外面，讓甲殼上的樹木曬曬太陽。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "它的甲壳是泥土变硬后形成的。有些宝可梦会来啄食甲壳上树木所结的果子。",
+        "zhHant": "牠的甲殼是泥土硬化而成的。也有些寶可夢會前來啄食牠甲殼上的樹木結出的果實。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "出现在清泉涌出的地方。壳上树木所生的果实滋味甘甜且营养丰富，十分美味。",
+        "zhHant": "出現在清泉湧出的地方。殼上樹木所生的果實滋味甘甜且營養豐富，十分美味。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "据说生活在森林的树林龟有着自己才知道位置的清澈涌泉。",
+        "zhHant": "據說生活在森林裡的樹林龜會有只有自己才知道位置的清澈湧泉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "知道哪里会涌出清澈的水，会让伙伴宝可梦骑在它背上，将其运到那个地方。",
+        "zhHant": "知道哪裡會湧出清澈的泉水，會讓夥伴寶可夢騎在牠背上，運到那個地方去。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "草苗龟",
+        "sprite": "387Turtwig",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "树林龟",
+        "sprite": "388Grotle",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 18,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "土台龟",
+        "sprite": "389Torterra",
+        "types": [
+          "grass",
+          "ground"
+        ],
+        "typeNames": [
+          "草",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "388Grotle Dream.png",
+    "388Grotle Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 89,
+      "defense": 85,
+      "specialAttack": 55,
+      "specialDefense": 65,
+      "speed": 36
+    },
+    "baseStatTotal": 405,
+    "abilityPool": [
+      "茂盛",
+      "硬壳盔甲"
+    ],
+    "speciesTags": [
+      "starter"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "树林龟",
+    "sourceName": "0388-grotle.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

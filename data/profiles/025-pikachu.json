@@ -1,0 +1,2074 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "pikachu",
+  "nationalDex": 25,
+  "pageTitle": "皮卡丘",
+  "names": {
+    "zh": "皮卡丘",
+    "ja": "ピカチュウ",
+    "en": "Pikachu"
+  },
+  "category": "鼠宝可梦",
+  "types": [
+    "electric"
+  ],
+  "typeNames": [
+    "电"
+  ],
+  "heightM": 0.4,
+  "weightKg": 6,
+  "abilities": [
+    {
+      "name": "静电",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "避雷针",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "妖精"
+  ],
+  "catchRate": 190,
+  "baseExperience": 82,
+  "eggCycles": 10,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "皮卡丘是一只電氣鼠，全身的皮毛都是黄色的，背上有两条褐色的条纹，尾巴是像锯齿状的闪电，与身体相接的部分也有一片褐色的皮毛。它有小小的嘴巴，以及黑色的眼睛，脸颊上有着红色的电力袋，长长的耳朵尖端是黑色的。牠的前爪短而粗，有五趾，后爪则只有三趾。越是能制造出强大电流的皮卡丘，脸颊上的囊就越柔软，同时也越有伸展性。由于它脸颊上的袋子中储存了电能，触摸了之后会觉得麻麻的。它跑动的时候是用四条腿着地快速地奔跑，但是更多时候牠是站立着的并用两只后脚走路。雌性皮卡丘的尾巴末端为心形，而雄性的则没有缺口。不同地区的皮卡丘在皮毛光泽上有细微差异。关都地区的皮卡丘在阳光下有星星点点的细小光斑，而阿罗拉地区的皮卡丘则皮毛润泽。在{{SM|91}}中，皮卡菈通过这一特点认出小智的皮卡丘来自关都地区。",
+  "baseStats": {
+    "values": {
+      "hp": 35,
+      "attack": 55,
+      "defense": 40,
+      "specialAttack": 50,
+      "specialDefense": 50,
+      "speed": 90
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 320
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "脸颊两边有着小小的电力袋。遇到危险时就会放电。",
+        "zhHant": "臉頰兩側有著小小的電力袋。遇到危險時就會放電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "据说当好几只聚在一起时，那里就会凝聚强烈的电力，还可能会落下闪电。",
+        "zhHant": "據說同一處有好幾隻的時候，那裡就會凝集起強烈的電力，還可能造成閃電落於該處。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "會將尾巴豎起來，去感覺周圍是否安全。所以，如果隨便去拉牠的尾巴，會被咬喔。"
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "擁有將生硬的果實，用電擊烤軟後再吃的生存智慧。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "竖起尾巴探察周围的情况时，偶尔会有雷电落到它的尾巴上。",
+        "zhHant": "豎起尾巴探查周圍的狀況時，偶爾會有雷電落到尾巴上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "两颊上有储存电力的囊袋。一旦生气就会把储存的电力一口气释放出来。",
+        "zhHant": "雙頰上有儲存電力的囊袋。一旦生氣就會把儲存的電力一口氣釋放出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "会用电去电击它第一次看到的东西。如果有烧焦的树果落下，那就是它搞错了电击强度的证明哦。",
+        "zhHant": "會對第一次看見的東西發出電擊。當有燒焦的樹果落下時，就是牠搞錯了電擊強度的證明。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "两颊电力袋里的电力好像是在它夜晚睡着的时候储存起来的哦。有时也会睡糊涂了把电放光。",
+        "zhHant": "兩頰的電力袋裡的電力好像是在夜晚睡著的期間儲存起來的。有時會在半夢半醒間不小心放電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "能将电力储存在脸颊上的电力袋里。只要一鼓作气放电的话，就能放出足以招来闪电的电力。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "脸颊两边有着小小的电力袋。遇到危险时就会放电。",
+        "zhHant": "臉頰兩側有著小小的電力袋。遇到危險時就會放電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "据说当好几只聚在一起时，那里就会凝聚强烈的电力，还可能会落下闪电。",
+        "zhHant": "據說同一處有好幾隻的時候，那裡就會凝集起強烈的電力，還可能造成閃電落於該處。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "在森林里和同伴们一起生活。会把电力储存在两颊的电囊里。",
+        "zhHant": "在森林裡和夥伴們一起生活。會把電力儲存在兩頰的電囊裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "当它从脸颊上的电囊噼里啪啦地放出电流时，表示它正在警戒对手。",
+        "zhHant": "當牠從兩頰的電囊劈哩啪啦地放出電流時，表示牠正在警戒對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "有时会对虚弱的同伴施以电流和电击，把自己的精力分给同伴。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "擁有將生硬的果實，用電擊烤軟後再吃的生存智慧。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "竖起尾巴探察周围的情况时，偶尔会有雷电落到它的尾巴上。",
+        "zhHant": "豎起尾巴探查周圍的狀況時，偶爾會有雷電落到尾巴上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwb2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "有时会对虚弱的同伴施以电流和电击，把自己的精力分给同伴。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "竖起尾巴探察周围的情况时，偶尔会有雷电落到它的尾巴上。",
+        "zhHant": "豎起尾巴探查周圍的狀況時，偶爾會有雷電落到尾巴上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "脸颊两边有着小小的电力袋。遇到危险时就会放电。",
+        "zhHant": "臉頰兩側有著小小的電力袋。遇到危險時就會放電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会用电去电击它第一次看到的东西。如果有烧焦的树果落下，那就是它搞错了电击强度的证明哦。",
+        "zhHant": "會對第一次看見的東西發出電擊。當有燒焦的樹果落下時，就是牠搞錯了電擊強度的證明。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "两颊电力袋里的电力好像是在它夜晚睡着的时候储存起来的哦。有时也会睡糊涂了把电放光。",
+        "zhHant": "兩頰的電力袋裡的電力好像是在夜晚睡著的期間儲存起來的。有時會在半夢半醒間不小心放電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "最近发表了聚集大量皮卡丘，建造发电厂的计划。",
+        "zhHant": "最近發表了聚集大量皮卡丘來建造發電廠的計畫。",
+        "plain": "（初始帽子/丰缘帽子/神奥帽子/合众帽子/卡洛斯帽子/阿罗拉帽子）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "有积聚电力的特质。不时常尽情释放电力的话，就会倍感压力。",
+        "zhHant": "有積聚電力的特質。不時常盡情釋放電力的話，就會倍感壓力。",
+        "plain": "（初始帽子/丰缘帽子/神奥帽子/合众帽子/卡洛斯帽子/阿罗拉帽子）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "有积存电力的特质。在皮卡丘群居的森林里会落雷不断，十分危险。",
+        "zhHant": "擁有儲蓄電力的特性。皮卡丘群居的森林裡會不斷落雷，十分危險。",
+        "plain": "（初始帽子/丰缘帽子/神奥帽子/合众帽子/卡洛斯帽子/阿罗拉帽子/就決定是你了之帽子）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "会在睡着时用脸颊上的袋子制造电力。如果睡眠不足，就只能放出微弱的电力。",
+        "zhHant": "會在睡覺時用臉頰上的囊製造電力。如果睡眠不足，就只能放出微弱的電力。",
+        "plain": "（初始帽子/丰缘帽子/神奥帽子/合众帽子/卡洛斯帽子/阿罗拉帽子/就決定是你了之帽子）"
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "栖息在森林中的宝可梦。由于它脸颊上的袋子中储存了电能，触摸了之后会觉得麻麻的。",
+        "zhHant": "棲息在森林裡的寶可夢。臉頰上的囊能夠儲存電力，用手去摸會被電得麻麻的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "越是能制造出强大电流的皮卡丘，脸颊上的囊就越柔软，同时也越有伸展性。",
+        "zhHant": "越是能製造出強大電流的皮卡丘，臉頰上的囊就越柔軟，同時也越有伸展性。",
+        "plain": "（初始帽子）（丰缘帽子）（神奥帽子）（合众帽子）（卡洛斯帽子）（阿罗拉帽子）（就决定是你了之帽子）（世界帽子）（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "皮卡丘们把尾巴贴在一起交换电流，其实是在互相打招呼。",
+        "zhHant": "皮卡丘們把尾巴貼在一起交換電流，其實是在互相打招呼。",
+        "plain": "（初始帽子）（丰缘帽子）（神奥帽子）（合众帽子）（卡洛斯帽子）（阿罗拉帽子）（就决定是你了之帽子）（世界帽子）（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "在森林里和同伴们一起生活。会把电力储存在两颊的电囊里。",
+        "zhHant": "在森林裡和夥伴們一起生活。會把電力儲存在兩頰的電囊裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "当它从脸颊上的电囊噼里啪啦地放出电流时，表示它正在警戒对手。",
+        "zhHant": "當牠從兩頰的電囊劈哩啪啦地放出電流時，表示牠正在警戒對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "双颊有囊，用以积蓄电力。栖息在森林，性情聪慧，会以电击烧灼坚硬的树果食用。",
+        "zhHant": "雙頰有囊，用以積蓄電力。棲息在森林，性情聰慧，會以電擊燒灼堅硬的樹果食用。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "两颊上有储存电力的囊袋。一旦生气就会把储存的电力一口气释放出来。",
+        "zhHant": "雙頰上有儲存電力的囊袋。一旦生氣就會把儲存的電力一口氣釋放出來。",
+        "plain": "（初始帽子）（丰缘帽子）（神奥帽子）（合众帽子）（卡洛斯帽子）（阿罗拉帽子）（就决定是你了之帽子）（世界帽子）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "据说当好几只聚在一起时，那里就会凝聚强烈的电力，还可能会落下闪电。",
+        "zhHant": "據說同一處有好幾隻的時候，那裡就會凝集起強烈的電力，還可能造成閃電落於該處。",
+        "plain": "（初始帽子）（丰缘帽子）（神奥帽子）（合众帽子）（卡洛斯帽子）（阿罗拉帽子）（就决定是你了之帽子）（世界帽子）"
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "脸颊两边有着小小的电力袋。遇到危险时就会放电。",
+        "zhHant": "臉頰兩側有著小小的電力袋。遇到危險時就會放電。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Baby",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "皮丘",
+        "sprite": "172Pichu",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "皮卡丘",
+        "sprite": "025Pikachu",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "雷丘",
+        "sprite": "026Raichu",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "pikachu-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "COROCORO的皮卡丘",
+      "levelText": "5",
+      "originalTrainer": "コロコロ",
+      "games": "RGB",
+      "region": "日版",
+      "period": "1997年5月15日~1997年6月12日\n1997年8月30日~1997年10月14日\n1997年10月15日~1997年11月29日",
+      "details": "冲浪/飞翔，携带果实",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "COROCORO的皮卡丘",
+        "5",
+        "コロコロ",
+        "RGB",
+        "日版",
+        "1997年5月15日~1997年6月12日\n1997年8月30日~1997年10月14日\n1997年10月15日~1997年11月29日",
+        "冲浪/飞翔，携带果实"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "任天堂64的皮卡丘",
+      "levelText": "5",
+      "originalTrainer": "ニンテン",
+      "games": "RGB",
+      "region": "日版",
+      "period": "1997年9月21日~1997年10月31日",
+      "details": "冲浪，携带果实",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "任天堂64的皮卡丘",
+        "5",
+        "ニンテン",
+        "RGB",
+        "日版",
+        "1997年9月21日~1997年10月31日",
+        "冲浪，携带果实"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "对战之旅的皮卡丘",
+      "levelText": "5",
+      "originalTrainer": "イマクニ",
+      "games": "RGB",
+      "region": "日版",
+      "period": "1998年7月19日~1998年8月23日",
+      "details": "冲浪，携带果实",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "对战之旅的皮卡丘",
+        "5",
+        "イマクニ",
+        "RGB",
+        "日版",
+        "1998年7月19日~1998年8月23日",
+        "冲浪，携带果实"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "任天堂力量的皮卡丘",
+      "levelText": "5",
+      "originalTrainer": "？",
+      "games": "RBY",
+      "region": "美版",
+      "period": "1999年10月~1999年11月1日",
+      "details": "冲浪，携带果实RGB/电气球Y",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "任天堂力量的皮卡丘",
+        "5",
+        "？",
+        "RBY",
+        "美版",
+        "1999年10月~1999年11月1日",
+        "冲浪，携带果实RGB/电气球Y"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "进化之石推广活动#周期活动的皮卡丘|周期活动的皮卡丘",
+      "levelText": "50",
+      "originalTrainer": "PCNYb\nPCNYc",
+      "games": "RS",
+      "region": "美版",
+      "period": "2003年8月30日~2003年9月4日",
+      "details": "携带雷之石",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "进化之石推广活动#周期活动的皮卡丘|周期活动的皮卡丘",
+        "50",
+        "PCNYb\nPCNYc",
+        "RS",
+        "美版",
+        "2003年8月30日~2003年9月4日",
+        "携带雷之石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "竞技场的皮卡丘",
+      "levelText": "10",
+      "originalTrainer": "コロシアム",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2003年11月21日~至今",
+      "details": null,
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "竞技场的皮卡丘",
+        "10",
+        "コロシアム",
+        "RSEFRLG",
+        "日版",
+        "2003年11月21日~至今"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-007",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "全日空的皮卡丘",
+      "levelText": "10",
+      "originalTrainer": "ＡＮＡ",
+      "games": "RSEFRLG\nBW",
+      "region": "日版",
+      "period": "2004年12月5日~2004年12月25日RSEFRLG\n2011年7月18日~2011年9月30日BW",
+      "details": "飞翔，携带电气球RSEFRLG",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "全日空的皮卡丘",
+        "10",
+        "ＡＮＡ",
+        "RSEFRLG\nBW",
+        "日版",
+        "2004年12月5日~2004年12月25日RSEFRLG\n2011年7月18日~2011年9月30日BW",
+        "飞翔，携带电气球RSEFRLG"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-008",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦中心开业的皮卡丘",
+      "levelText": "10",
+      "originalTrainer": "ヨコハマ\nサッポロ",
+      "games": "RSEFRLG\nDPPt",
+      "region": "日版",
+      "period": "2005年3月19日~2005年4月3日RSEFRLG\n2005年7月1日~2005年8月21日RSEFRLG\n2008年10月10日~2008年11月3日DPPt",
+      "details": "冲浪横滨/飞翔札幌\n携带电气球RSEFRLG/贝壳之铃DPPt",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "宝可梦中心开业的皮卡丘",
+        "10",
+        "ヨコハマ\nサッポロ",
+        "RSEFRLG\nDPPt",
+        "日版",
+        "2005年3月19日~2005年4月3日RSEFRLG\n2005年7月1日~2005年8月21日RSEFRLG\n2008年10月10日~2008年11月3日DPPt",
+        "冲浪横滨/飞翔札幌\n携带电气球RSEFRLG/贝壳之铃DPPt"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-009",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "黄金周的皮卡丘",
+      "levelText": "10",
+      "originalTrainer": "ＧＷ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2005年4月25日~2005年5月8日",
+      "details": "飞翔 ， 携带电气球",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "黄金周的皮卡丘",
+        "10",
+        "ＧＷ",
+        "RSEFRLG",
+        "日版",
+        "2005年4月25日~2005年5月8日",
+        "飞翔 ， 携带电气球"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-010",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的皮卡丘",
+      "levelText": "10",
+      "originalTrainer": "トウキョー\nオーサカ\nナゴヤ\nフクオカ\nヨコハマ\nサッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年1月14日~2006年1月29日\n2006年3月21日~2006年4月9日\n2006年4月22日~2006年5月8日",
+      "details": null,
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的皮卡丘",
+        "10",
+        "トウキョー\nオーサカ\nナゴヤ\nフクオカ\nヨコハマ\nサッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年1月14日~2006年1月29日\n2006年3月21日~2006年4月9日\n2006年4月22日~2006年5月8日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-011",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "10周年的皮卡丘",
+      "levelText": "70",
+      "originalTrainer": "美国\n英国，法国，荷兰\n意大利\n西班牙\n德国",
+      "games": "RSEFRLG",
+      "region": "美欧版",
+      "period": "美国\n美国布莱恩特公园\n欧洲",
+      "details": "携带电气球",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "10周年的皮卡丘",
+        "70",
+        "美国\n英国，法国，荷兰\n意大利\n西班牙\n德国",
+        "RSEFRLG",
+        "美欧版",
+        "美国\n美国布莱恩特公园\n欧洲",
+        "携带电气球"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-012",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦卡牌世锦赛的皮卡丘",
+      "levelText": "50",
+      "originalTrainer": "TCGWC",
+      "games": "DP",
+      "region": "美版",
+      "period": "2007年8月10日~2007年8月12日",
+      "details": "雄性，冲浪，携带电气球",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "宝可梦卡牌世锦赛的皮卡丘",
+        "50",
+        "TCGWC",
+        "DP",
+        "美版",
+        "2007年8月10日~2007年8月12日",
+        "雄性，冲浪，携带电气球"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-013",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "任天堂地带的皮卡丘",
+      "levelText": "20\n40",
+      "originalTrainer": "マック\nNzone\nアリオ",
+      "games": "DPPtHGSS",
+      "region": "日美欧版",
+      "period": "2008年5月30日~2008年6月19日DP\n2008年11月17日~2008年12月31日DP\n2009年11月21日~2009年11月23日DPPtHGSS\n2010年7月31日~2010年8月27日DPPtHGSS",
+      "details": "雌性，害羞，礼物，携带电气球",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "任天堂地带的皮卡丘",
+        "20\n40",
+        "マック\nNzone\nアリオ",
+        "DPPtHGSS",
+        "日美欧版",
+        "2008年5月30日~2008年6月19日DP\n2008年11月17日~2008年12月31日DP\n2009年11月21日~2009年11月23日DPPtHGSS\n2010年7月31日~2010年8月27日DPPtHGSS",
+        "雌性，害羞，礼物，携带电气球"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-014",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "生日的皮卡丘",
+      "levelText": "40\n10",
+      "originalTrainer": "ヨコハマ\nポケセン♪\nポケセン",
+      "games": "DPPtHGSS\nXYORAS\nSMUSUM",
+      "region": "日版",
+      "period": "2008年12月26日~2009年12月25日DPPt\n2009年12月26日~2010年11月3日DPPtHGSS\n2013年10月12日~2014年9月30日XY\n2014年10月1日~2015年9月30日XYORAS\n2015年10月1日~2016年9月30日XYORAS\n2016年10月1日~2016年12月31日XYORAS\n2016年11月18日~2017年10月31日SM\n2017年11月1日~2018年11月15日USUM",
+      "details": "雄性DPPt\n内敛DPPt/慢吞吞DPPtHGSS/\n爽朗SMUSUM\n冲浪DPPt/庆祝XYORASSMUSUM\n携带幸运蛋DPPt",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "生日的皮卡丘",
+        "40\n10",
+        "ヨコハマ\nポケセン♪\nポケセン",
+        "DPPtHGSS\nXYORAS\nSMUSUM",
+        "日版",
+        "2008年12月26日~2009年12月25日DPPt\n2009年12月26日~2010年11月3日DPPtHGSS\n2013年10月12日~2014年9月30日XY\n2014年10月1日~2015年9月30日XYORAS\n2015年10月1日~2016年9月30日XYORAS\n2016年10月1日~2016年12月31日XYORAS\n2016年11月18日~2017年10月31日SM\n2017年11月1日~2018年11月15日USUM",
+        "雄性DPPt\n内敛DPPt/慢吞吞DPPtHGSS/\n爽朗SMUSUM\n冲浪DPPt/庆祝XYORASSMUSUM\n携带幸运蛋DPPt"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-015",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "睡觉的皮卡丘",
+      "levelText": "50",
+      "originalTrainer": "おねむり",
+      "games": "DPPt",
+      "region": "日版",
+      "period": "2009年2月7日~2009年3月15日",
+      "details": "雄性，哈欠，携带零余果",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "睡觉的皮卡丘",
+        "50",
+        "おねむり",
+        "DPPt",
+        "日版",
+        "2009年2月7日~2009年3月15日",
+        "雄性，哈欠，携带零余果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-016",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "心跳冒险的皮卡丘",
+      "levelText": "30",
+      "originalTrainer": "캐릭터페어",
+      "games": "DPPt",
+      "region": "韩版",
+      "period": "2009年7月24日~2009年7月26日",
+      "details": "雄性，勇敢，伏特攻击，携带电气球",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "心跳冒险的皮卡丘",
+        "30",
+        "캐릭터페어",
+        "DPPt",
+        "韩版",
+        "2009年7月24日~2009年7月26日",
+        "雄性，勇敢，伏特攻击，携带电气球"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-017",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "京都体验展的皮卡丘",
+      "levelText": "30",
+      "originalTrainer": "キョウト",
+      "games": "DPPtHGSS",
+      "region": "日版",
+      "period": "2009年10月3日~2009年10月4日",
+      "details": "雄性，顽皮，珍藏，礼物，携带安抚之铃",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "京都体验展的皮卡丘",
+        "30",
+        "キョウト",
+        "DPPtHGSS",
+        "日版",
+        "2009年10月3日~2009年10月4日",
+        "雄性，顽皮，珍藏，礼物，携带安抚之铃"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-018",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "小智的皮卡丘",
+      "levelText": "50",
+      "originalTrainer": "サトシ\nAsh",
+      "games": "DPPtHGSS\nBWB2W2\nXYORAS",
+      "region": "日美版",
+      "period": "2010年7月15日~2010年8月10日DPPtHGSS\n2011年1月30日~2011年2月13日DPPtHGSS\n2011年2月8日~2011年2月20日DPPtHGSS\n2013年8月10日~2013年9月6日BWB2W2\n2015年7月18日~2015年7月31日XYORAS\n2015年8月24日~2015年8月30日XYORAS",
+      "details": "雄性，伏特攻击，携带电气球",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "小智的皮卡丘",
+        "50",
+        "サトシ\nAsh",
+        "DPPtHGSS\nBWB2W2\nXYORAS",
+        "日美版",
+        "2010年7月15日~2010年8月10日DPPtHGSS\n2011年1月30日~2011年2月13日DPPtHGSS\n2011年2月8日~2011年2月20日DPPtHGSS\n2013年8月10日~2013年9月6日BWB2W2\n2015年7月18日~2015年7月31日XYORAS\n2015年8月24日~2015年8月30日XYORAS",
+        "雄性，伏特攻击，携带电气球"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-019",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "7-11的皮卡丘",
+      "levelText": "20",
+      "originalTrainer": "セブン",
+      "games": "DPPtHGSS",
+      "region": "日版",
+      "period": "2010年8月20日~2010年9月5日",
+      "details": "雄性，坦率，礼物，携带电气球",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "7-11的皮卡丘",
+        "20",
+        "セブン",
+        "DPPtHGSS",
+        "日版",
+        "2010年8月20日~2010年9月5日",
+        "雄性，坦率，礼物，携带电气球"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-020",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "唱歌的皮卡丘",
+      "levelText": "30",
+      "originalTrainer": "ＡＡＡ\nＳＫＥ４８\nチサ\nアミーゴ\nＥＬＴ\nわっしょい\nいえるかな\nちゅるの",
+      "games": "BW",
+      "region": "日版",
+      "period": "2011年7月30日~2011年8月21日\n2011年8月27日~2011年8月28日\n2011年9月3日~2011年9月4日",
+      "details": "雌性，避雷针，唱歌，摇晃舞\n携带电气球",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "唱歌的皮卡丘",
+        "30",
+        "ＡＡＡ\nＳＫＥ４８\nチサ\nアミーゴ\nＥＬＴ\nわっしょい\nいえるかな\nちゅるの",
+        "BW",
+        "日版",
+        "2011年7月30日~2011年8月21日\n2011年8月27日~2011年8月28日\n2011年9月3日~2011年9月4日",
+        "雌性，避雷针，唱歌，摇晃舞\n携带电气球"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-021",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "新干线800的皮卡丘",
+      "levelText": "50",
+      "originalTrainer": "さくら",
+      "games": "BW",
+      "region": "日版",
+      "period": "2012年3月1日~2012年5月6日",
+      "details": "雌性，神速，有可能异色",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "新干线800的皮卡丘",
+        "50",
+        "さくら",
+        "BW",
+        "日版",
+        "2012年3月1日~2012年5月6日",
+        "雌性，神速，有可能异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-022",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "节日的皮卡丘",
+      "levelText": "100",
+      "originalTrainer": "トウホク\nFes\nSMR2012\nÉTÉ2012\nEST2012\nVER2012",
+      "games": "BW",
+      "region": "日新欧版",
+      "period": "2012年3月23日~2012年4月8日\n2012年5月11日~2012年5月20日\n2012年7月5日~2012年7月8日\n2012年7月14日~2012年7月15日\n2012年8月18日~2012年9月29日",
+      "details": "雌性，伏特攻击，携带电气球",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "节日的皮卡丘",
+        "100",
+        "トウホク\nFes\nSMR2012\nÉTÉ2012\nEST2012\nVER2012",
+        "BW",
+        "日新欧版",
+        "2012年3月23日~2012年4月8日\n2012年5月11日~2012年5月20日\n2012年7月5日~2012年7月8日\n2012年7月14日~2012年7月15日\n2012年8月18日~2012年9月29日",
+        "雌性，伏特攻击，携带电气球"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-023",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "世锦赛的皮卡丘",
+      "levelText": "50",
+      "originalTrainer": "WORLD12",
+      "games": "BW",
+      "region": "所有版本",
+      "period": "2012年8月12日",
+      "details": "雌性，胆小，避雷针，飞翔，携带电气球",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "世锦赛的皮卡丘",
+        "50",
+        "WORLD12",
+        "BW",
+        "所有版本",
+        "2012年8月12日",
+        "雌性，胆小，避雷针，飞翔，携带电气球"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-024",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "全球连接的皮卡丘",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "B2W2",
+      "region": "日欧版",
+      "period": "2012年7月6日~2012年9月2日\n2012年9月19日~2013年1月31日\n2012年11月8日~2013年5月30日",
+      "details": "雄性，避雷针，连入之森捕捉",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "全球连接的皮卡丘",
+        "10",
+        "主角",
+        "B2W2",
+        "日欧版",
+        "2012年7月6日~2012年9月2日\n2012年9月19日~2013年1月31日\n2012年11月8日~2013年5月30日",
+        "雄性，避雷针，连入之森捕捉"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-025",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "东京宝可梦中心15周年的皮卡丘",
+      "levelText": "100",
+      "originalTrainer": "ＰＣＴ",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2013年5月29日~2013年6月4日\n2013年7月3日~2013年7月7日",
+      "details": "雄性，避雷针，伏特攻击，携带电气球",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "东京宝可梦中心15周年的皮卡丘",
+        "100",
+        "ＰＣＴ",
+        "BWB2W2",
+        "日版",
+        "2013年5月29日~2013年6月4日\n2013年7月3日~2013年7月7日",
+        "雄性，避雷针，伏特攻击，携带电气球"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-026",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "最强等级的皮卡丘",
+      "levelText": "100",
+      "originalTrainer": "イベント",
+      "games": "BWB2W2",
+      "region": "台港版",
+      "period": "2013年7月26日~2013年7月30日\n2013年8月15日~2013年8月20日",
+      "details": "雌性，伏特攻击，携带电气球",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "最强等级的皮卡丘",
+        "100",
+        "イベント",
+        "BWB2W2",
+        "台港版",
+        "2013年7月26日~2013年7月30日\n2013年8月15日~2013年8月20日",
+        "雌性，伏特攻击，携带电气球"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-027",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "内田笃人的皮卡丘",
+      "levelText": "22",
+      "originalTrainer": "ウチダアツト",
+      "games": "XY",
+      "region": "日版",
+      "period": "2014年6月15日",
+      "details": "雄性，百万吨重踢，携带电气球",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "内田笃人的皮卡丘",
+        "22",
+        "ウチダアツト",
+        "XY",
+        "日版",
+        "2014年6月15日",
+        "雄性，百万吨重踢，携带电气球"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-028",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "横滨港未来的皮卡丘",
+      "levelText": "10",
+      "originalTrainer": "みなとみらい",
+      "games": "XY",
+      "region": "日版",
+      "period": "2014年8月9日~8月17日",
+      "details": "雄性/雌性♥♥ピカ♥♥\n冲浪、牵手\n治愈球，爱心印章、牵手\n携带气球ランドマーク/海潮薰香あかレンガ/\n彗星碎片コスモW/丝绸围巾せんちょう/\n气势头带パシフィコ/心之鳞片♥♥ピカ♥♥",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "横滨港未来的皮卡丘",
+        "10",
+        "みなとみらい",
+        "XY",
+        "日版",
+        "2014年8月9日~8月17日",
+        "雄性/雌性♥♥ピカ♥♥\n冲浪、牵手\n治愈球，爱心印章、牵手\n携带气球ランドマーク/海潮薰香あかレンガ/\n彗星碎片コスモW/丝绸围巾せんちょう/\n气势头带パシフィコ/心之鳞片♥♥ピカ♥♥"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-029",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "超级东京宝可梦中心的皮卡丘",
+      "levelText": "36",
+      "originalTrainer": "メガトウキョ",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2014年12月12日~2015年1月16日",
+      "details": "异色，避雷针，牵手",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "超级东京宝可梦中心的皮卡丘",
+        "36",
+        "メガトウキョ",
+        "XYORAS",
+        "日版",
+        "2014年12月12日~2015年1月16日",
+        "异色，避雷针，牵手"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-030",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "咖啡厅的皮卡丘",
+      "levelText": "10",
+      "originalTrainer": "Ｐ－Ｃａｆｅ\nSatay King",
+      "games": "ORAS",
+      "region": "日港新版",
+      "period": "2015年1月9日~2015年3月15日\n2015年8月9日~2015年9月30日\n2016年5月27日~2016年7月31日",
+      "details": "雌性，蹭蹭脸颊Lv. 10、天使之吻\n携带心形甜点",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "咖啡厅的皮卡丘",
+        "10",
+        "Ｐ－Ｃａｆｅ\nSatay King",
+        "ORAS",
+        "日港新版",
+        "2015年1月9日~2015年3月15日\n2015年8月9日~2015年9月30日\n2016年5月27日~2016年7月31日",
+        "雌性，蹭蹭脸颊Lv. 10、天使之吻\n携带心形甜点"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-031",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "游行跳舞的皮卡丘",
+      "levelText": "10",
+      "originalTrainer": "ヨコハマ\n초보트레이너",
+      "games": "XYORAS",
+      "region": "日韩版",
+      "period": "2015年8月8日~2015年8月16日XYORAS\n2015年10月9日~2015年10月11日ORAS\n2015年10月17日~2015年10月18日ORAS",
+      "details": "异色，摇晃舞、蹭蹭脸颊Lv. 10\n携带柿仔果",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "游行跳舞的皮卡丘",
+        "10",
+        "ヨコハマ\n초보트레이너",
+        "XYORAS",
+        "日韩版",
+        "2015年8月8日~2015年8月16日XYORAS\n2015年10月9日~2015年10月11日ORAS\n2015年10月17日~2015年10月18日ORAS",
+        "异色，摇晃舞、蹭蹭脸颊Lv. 10\n携带柿仔果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-032",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "皮卡丘对战赛的皮卡丘",
+      "levelText": "10",
+      "originalTrainer": "ＰＧＬ",
+      "games": "ORAS",
+      "region": "日版",
+      "period": "2015年8月21日~2015年8月23日",
+      "details": "避雷针，伏特攻击，蛮干，携带电气球",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "皮卡丘对战赛的皮卡丘",
+        "10",
+        "ＰＧＬ",
+        "ORAS",
+        "日版",
+        "2015年8月21日~2015年8月23日",
+        "避雷针，伏特攻击，蛮干，携带电气球"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-033",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "与你同在的皮卡丘",
+      "levelText": "99",
+      "originalTrainer": "トウホク",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2015年12月20日\n2016年2月2日~2016年2月11日",
+      "details": "欢乐时光、牵手，携带神奇糖果",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "与你同在的皮卡丘",
+        "99",
+        "トウホク",
+        "XYORAS",
+        "日版",
+        "2015年12月20日\n2016年2月2日~2016年2月11日",
+        "欢乐时光、牵手，携带神奇糖果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-034",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦中心网店的皮卡丘",
+      "levelText": "10",
+      "originalTrainer": "オンライン",
+      "games": "ORAS",
+      "region": "日版",
+      "period": "2016年2月16日~2016年5月22日",
+      "details": "飞翔，冲浪，庆祝，高速移动Lv. 10\n携带电气球",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "宝可梦中心网店的皮卡丘",
+        "10",
+        "オンライン",
+        "ORAS",
+        "日版",
+        "2016年2月16日~2016年5月22日",
+        "飞翔，冲浪，庆祝，高速移动Lv. 10\n携带电气球"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-035",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "募捐的皮卡丘",
+      "levelText": "10",
+      "originalTrainer": "トウホク\nトウホク１８",
+      "games": "XYORAS\nSMUSUM",
+      "region": "日版",
+      "period": "2016年3月11日~2016年3月31日XYORAS\n2017年3月11日~2017年3月31日SM\n2018年3月5日~2018年4月3日SMUSUM",
+      "details": "治愈球，牵手，携带心形甜点",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "募捐的皮卡丘",
+        "10",
+        "トウホク\nトウホク１８",
+        "XYORAS\nSMUSUM",
+        "日版",
+        "2016年3月11日~2016年3月31日XYORAS\n2017年3月11日~2017年3月31日SM\n2018年3月5日~2018年4月3日SMUSUM",
+        "治愈球，牵手，携带心形甜点"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-036",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "水上乐园的皮卡丘",
+      "levelText": "10",
+      "originalTrainer": "포켓몬스파",
+      "games": "XYORAS",
+      "region": "韩版",
+      "period": "2016年7月2日~2016年8月31日",
+      "details": "冲浪，牵手，携带电气球",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "水上乐园的皮卡丘",
+        "10",
+        "포켓몬스파",
+        "XYORAS",
+        "韩版",
+        "2016年7月2日~2016年8月31日",
+        "冲浪，牵手，携带电气球"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-037",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "戴着帽子的皮卡丘",
+      "levelText": "1\n6\n9\n10\n13\n14\n17\n19\n20\n25",
+      "originalTrainer": "サトシ\nSatoshi\nAsh\nSacha\n지우\n小智",
+      "games": "SMUSUM\nSWSH",
+      "region": "所有版本",
+      "period": "2017年4月15日~2017年5月1日SM初始帽\n2017年5月3日~2017年5月15日SM丰缘帽\n2017年5月17日~2017年5月29日SM神奥帽\n2017年5月31日~2017年6月12日SM合众帽\n2017年6月14日~2017年6月26日SM卡洛斯帽\n2017年6月28日~2017年7月17日SM阿罗拉帽\n2017年7月19日~2017年7月31日SM初始帽\n2017年8月2日~2017年8月14日SM丰缘帽\n2017年8月16日~2017年8月28日SM神奥帽\n2017年8月30日~2017年9月11日SM合众帽\n{{tt|2017年9月13日~2017年9月25日|日本}}{{sup/7|SM}}卡洛斯帽\n{{tt|2017年9月19日~2017年9月25日|美国、欧洲、澳大利亚}}{{sup/7|SM}}初始帽\n{{tt|2017年9月26日~2017年10月2日|美国、欧洲、澳大利亚}}{{sup/7|SM}}丰缘帽\n{{tt|2017年9月27日~2017年10月9日|日本}}{{sup/7|SM}}阿罗拉帽\n{{tt|2017年10月3日~2017年10月9日|美国、欧洲、澳大利亚}}{{sup/7|SM}}神奥帽\n{{tt|2017年10月10日~2017年10月16日|美国、欧洲、澳大利亚}}{{sup/7|SM}}合众帽\n{{tt|2017年10月17日~2017年10月23日|美国、欧洲、澳大利亚}}{{sup/7|SM}}卡洛斯帽\n{{tt|2017年10月19日~2017年11月23日|台湾}}{{sup/7|SM}}初始帽\n{{tt|2017年10月24日~2017年10月30日|美国、欧洲、澳大利亚}}{{sup/7|SM}}阿罗拉帽\n{{tt|2017年11月10日~2017年11月23日|新加坡}}{{sup/7|SM}}初始帽\n{{tt|2017年12月21日~2018年2月28日|韩国}}{{sup/7|SMUSUM}}丰缘帽\n{{tt|2018年3月29日~2018年5月31日|美国、欧洲、澳大利亚、港台}}{{sup/7|USUM}}初始帽\n{{tt|2018年11月9日~2018年12月1日|美国、欧洲、澳大利亚、港台}}{{sup/7|USUM}}非初始帽\n{{tt|2020年9月29日~2020年11月30日|全球}}{{sup/8|SWSH}}初始/电影\n{{tt|2020年10月2日~2020年11月30日|全球}}{{sup/8|SWSH}}丰缘帽\n{{tt|2020年10月9日~2020年11月30日|全球}}{{sup/8|SWSH}}神奥帽\n{{tt|2020年10月16日~2020年11月30日|全球}}{{sup/8|SWSH}}合众帽\n{{tt|2020年10月18日~2020年11月30日|全球}}{{sup/8|SWSH}}卡洛斯帽\n{{tt|2020年10月23日~2020年11月30日|全球}}{{sup/8|SWSH}}阿罗拉帽\n{{tt|2020年10月30日~2020年11月30日|全球}}{{sup/8|SWSH}}世界帽",
+      "details": "雄性，勤奋\n电光一闪、高速移动初始帽\n电光一闪丰缘帽\n伏特攻击非初始帽\n不可进化或培育",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "戴着帽子的皮卡丘",
+        "1\n6\n9\n10\n13\n14\n17\n19\n20\n25",
+        "サトシ\nSatoshi\nAsh\nSacha\n지우\n小智",
+        "SMUSUM\nSWSH",
+        "所有版本",
+        "2017年4月15日~2017年5月1日SM初始帽\n2017年5月3日~2017年5月15日SM丰缘帽\n2017年5月17日~2017年5月29日SM神奥帽\n2017年5月31日~2017年6月12日SM合众帽\n2017年6月14日~2017年6月26日SM卡洛斯帽\n2017年6月28日~2017年7月17日SM阿罗拉帽\n2017年7月19日~2017年7月31日SM初始帽\n2017年8月2日~2017年8月14日SM丰缘帽\n2017年8月16日~2017年8月28日SM神奥帽\n2017年8月30日~2017年9月11日SM合众帽\n{{tt|2017年9月13日~2017年9月25日|日本}}{{sup/7|SM}}卡洛斯帽\n{{tt|2017年9月19日~2017年9月25日|美国、欧洲、澳大利亚}}{{sup/7|SM}}初始帽\n{{tt|2017年9月26日~2017年10月2日|美国、欧洲、澳大利亚}}{{sup/7|SM}}丰缘帽\n{{tt|2017年9月27日~2017年10月9日|日本}}{{sup/7|SM}}阿罗拉帽\n{{tt|2017年10月3日~2017年10月9日|美国、欧洲、澳大利亚}}{{sup/7|SM}}神奥帽\n{{tt|2017年10月10日~2017年10月16日|美国、欧洲、澳大利亚}}{{sup/7|SM}}合众帽\n{{tt|2017年10月17日~2017年10月23日|美国、欧洲、澳大利亚}}{{sup/7|SM}}卡洛斯帽\n{{tt|2017年10月19日~2017年11月23日|台湾}}{{sup/7|SM}}初始帽\n{{tt|2017年10月24日~2017年10月30日|美国、欧洲、澳大利亚}}{{sup/7|SM}}阿罗拉帽\n{{tt|2017年11月10日~2017年11月23日|新加坡}}{{sup/7|SM}}初始帽\n{{tt|2017年12月21日~2018年2月28日|韩国}}{{sup/7|SMUSUM}}丰缘帽\n{{tt|2018年3月29日~2018年5月31日|美国、欧洲、澳大利亚、港台}}{{sup/7|USUM}}初始帽\n{{tt|2018年11月9日~2018年12月1日|美国、欧洲、澳大利亚、港台}}{{sup/7|USUM}}非初始帽\n{{tt|2020年9月29日~2020年11月30日|全球}}{{sup/8|SWSH}}初始/电影\n{{tt|2020年10月2日~2020年11月30日|全球}}{{sup/8|SWSH}}丰缘帽\n{{tt|2020年10月9日~2020年11月30日|全球}}{{sup/8|SWSH}}神奥帽\n{{tt|2020年10月16日~2020年11月30日|全球}}{{sup/8|SWSH}}合众帽\n{{tt|2020年10月18日~2020年11月30日|全球}}{{sup/8|SWSH}}卡洛斯帽\n{{tt|2020年10月23日~2020年11月30日|全球}}{{sup/8|SWSH}}阿罗拉帽\n{{tt|2020年10月30日~2020年11月30日|全球}}{{sup/8|SWSH}}世界帽",
+        "雄性，勤奋\n电光一闪、高速移动初始帽\n电光一闪丰缘帽\n伏特攻击非初始帽\n不可进化或培育"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-038",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "皮卡丘嘉年华游行的皮卡丘",
+      "levelText": "10",
+      "originalTrainer": "カーニバル",
+      "games": "SM",
+      "region": "日版",
+      "period": "2017年8月9日~2017年8月15日\n2017年8月14日",
+      "details": "牵手，摇晃舞，欢乐时光",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "皮卡丘嘉年华游行的皮卡丘",
+        "10",
+        "カーニバル",
+        "SM",
+        "日版",
+        "2017年8月9日~2017年8月15日\n2017年8月14日",
+        "牵手，摇晃舞，欢乐时光"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-039",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "咖啡厅开业的皮卡丘",
+      "levelText": "5",
+      "originalTrainer": "ポケカフェ",
+      "games": "SMUSUM",
+      "region": "日版",
+      "period": "2018年3月14日~2018年4月22日",
+      "details": "庆祝，甜甜香气，双倍奉还，焕然一新\n携带果汁牛奶",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "咖啡厅开业的皮卡丘",
+        "5",
+        "ポケカフェ",
+        "SMUSUM",
+        "日版",
+        "2018年3月14日~2018年4月22日",
+        "庆祝，甜甜香气，双倍奉还，焕然一新\n携带果汁牛奶"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-040",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "《精灵宝可梦 Let's Go！伊布》的皮卡丘",
+      "levelText": "10",
+      "originalTrainer": "베스트프렌드\nBullseye",
+      "games": "LE",
+      "region": "韩美版",
+      "period": "2019年5月3日~2019年5月12日\n2019年5月11日~2019年6月23日",
+      "details": "异色",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "《精灵宝可梦 Let's Go！伊布》的皮卡丘",
+        "10",
+        "베스트프렌드\nBullseye",
+        "LE",
+        "韩美版",
+        "2019年5月3日~2019年5月12日\n2019年5月11日~2019年6月23日",
+        "异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-041",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "生日的宝可梦（第八世代）#生日的皮卡丘|生日的皮卡丘（第八世代）",
+      "levelText": "5",
+      "originalTrainer": "ポケセン\nPCSG",
+      "games": "SWSH",
+      "region": "日新版",
+      "period": "2019年11月15日~2020年10月31日\n2020年3月1日~2020年11月5日",
+      "details": "雄性，认真，庆祝",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "生日的宝可梦（第八世代）#生日的皮卡丘|生日的皮卡丘（第八世代）",
+        "5",
+        "ポケセン\nPCSG",
+        "SWSH",
+        "日新版",
+        "2019年11月15日~2020年10月31日\n2020年3月1日~2020年11月5日",
+        "雄性，认真，庆祝"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-042",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "希望号的皮卡丘",
+      "levelText": "21",
+      "originalTrainer": "KIBO",
+      "games": "SWSH",
+      "region": "所有版本",
+      "period": "2021年1月1日至2021年1月15日",
+      "details": "雄性，勇敢，祈愿，庆祝，携带彗星碎片",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "希望号的皮卡丘",
+        "21",
+        "KIBO",
+        "SWSH",
+        "所有版本",
+        "2021年1月1日至2021年1月15日",
+        "雄性，勇敢，祈愿，庆祝，携带彗星碎片"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-043",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "25周年的皮卡丘",
+      "levelText": "25",
+      "originalTrainer": "GF",
+      "games": "SWSH",
+      "region": "所有版本",
+      "period": "2021年2月25日至2021年3月25日",
+      "details": "唱歌，庆祝，携带电气球",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "25周年的皮卡丘",
+        "25",
+        "GF",
+        "SWSH",
+        "所有版本",
+        "2021年2月25日至2021年3月25日",
+        "唱歌，庆祝，携带电气球"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-044",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "25周年电影祭活动#电影祭的皮卡丘|25周年电影祭的皮卡丘",
+      "levelText": "80",
+      "originalTrainer": "サトシ",
+      "games": "SWSH",
+      "region": "日版",
+      "period": "2022年8月11日~2022年9月30日",
+      "details": "雄性，勤奋，携带电气球",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "25周年电影祭活动#电影祭的皮卡丘|25周年电影祭的皮卡丘",
+        "80",
+        "サトシ",
+        "SWSH",
+        "日版",
+        "2022年8月11日~2022年9月30日",
+        "雄性，勤奋，携带电气球"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-045",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "飞行太晶属性的皮卡丘",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "SV",
+      "region": "所有版本",
+      "period": "2022年11月18日~2023年2月28日",
+      "details": "飞翔",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "飞行太晶属性的皮卡丘",
+        "5",
+        "主角",
+        "SV",
+        "所有版本",
+        "2022年11月18日~2023年2月28日",
+        "飞翔"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-gift-046",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦中心25周年的皮卡丘",
+      "levelText": "25",
+      "originalTrainer": "ポケセン",
+      "games": "SV",
+      "region": "日版",
+      "period": "2023年4月22日~2023年6月30日",
+      "details": "雄性，庆祝，携带硬撑",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "宝可梦中心25周年的皮卡丘",
+        "25",
+        "ポケセン",
+        "SV",
+        "日版",
+        "2023年4月22日~2023年6月30日",
+        "雄性，庆祝，携带硬撑"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pikachu-event-encounter-047",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年5月12日~2020年5月18日",
+      "details": null,
+      "contextLabels": [
+        "电",
+        "电",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "是",
+        "2020年5月12日~2020年5月18日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "pikachu-event-encounter-048",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的皮卡丘",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年2月24日~2023年2月27日\n2024年7月12日~2024年7月26日",
+      "details": "雄性，冷静，避雷针，携带电气球\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "电",
+        "电"
+      ],
+      "fields": [
+        "SV",
+        "最强的皮卡丘",
+        "水",
+        "2023年2月24日~2023年2月27日\n2024年7月12日~2024年7月26日",
+        "雄性，冷静，避雷针，携带电气球\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "pikachu-event-encounter-049",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "夏日活动第1弹！寻找皮卡丘与伙伴们吧！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年7月12日~2024年7月26日",
+      "details": null,
+      "contextLabels": [
+        "电",
+        "电",
+        "活动地点"
+      ],
+      "fields": [
+        "SV",
+        "夏日活动第1弹！寻找皮卡丘与伙伴们吧！",
+        "北上乡",
+        "2024年7月12日~2024年7月26日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "025Pikachu.png",
+    "025Pikachu-Pop Star.png",
+    "025Pikachu-PhD.png",
+    "025Pikachu-Libre.png",
+    "025Pikachu-Belle.png",
+    "025Pikachu-Rock Star.png",
+    "025Pikachu-Original.png",
+    "025Pikachu-Hoenn.png",
+    "025Pikachu-Sinnoh.png",
+    "025Pikachu-Unova.png",
+    "025Pikachu-Kalos.png",
+    "025Pikachu-Alola.png",
+    "025Pikachu-Partner.png",
+    "025Pikachu-World.png",
+    "025Pikachu Partner.png",
+    "025Pikachu-Gigantamax.png",
+    "025Pikachu Dream.png",
+    "025Pikachu Dream 1.png",
+    "025Pikachu Dream 2.png",
+    "025Pikachu Dream 3.png",
+    "025Pikachu Dream 4.png",
+    "025Pikachu Dream 5.png",
+    "025Pikachu Dream 6.png",
+    "025Pikachu Dream 7.png",
+    "025Pikachu Dream 8.png",
+    "025Pikachu Dream 9.png",
+    "025Pikachu Dream 10.png",
+    "025Pikachu Dream 11.png",
+    "025Pikachu Dream 12.png",
+    "025Pikachu Dream 13.png",
+    "025Pikachu Dream 14.png",
+    "025Pikachu Dream 15.png",
+    "025Pikachu Dream 16.png",
+    "025Pikachu Dream 17.png",
+    "025Pikachu Dream 18.png",
+    "025Pikachu Dream 19.png",
+    "025Pikachu Dream 20.png",
+    "025Pikachu Dream 21.png",
+    "025Pikachu Dream 22.png",
+    "025Pikachu Dream 23.png",
+    "025Pikachu Dream 24.png",
+    "025Pikachu Dream 25.png",
+    "025Pikachu Dream 26.png",
+    "025Pikachu Dream 27.png",
+    "025Pikachu Dream 28.png",
+    "025Pikachu Dream 29.png",
+    "025Pikachu Dream 30.png",
+    "025Pikachu Dream 31.png",
+    "025Pikachu Dream 32.png",
+    "025Pikachu Dream 33.png",
+    "025Pikachu Dream 34.png",
+    "025Pikachu Dream 35.png",
+    "025Pikachu Dream 36.png",
+    "025Pikachu Dream 37.png",
+    "025Pikachu Dream 38.png",
+    "025Pikachu Dream 39.png",
+    "025Pikachu Dream 40.png",
+    "025Pikachu Dream 41.png",
+    "025Pikachu Dream 42.png",
+    "025Pikachu Dream 43.png",
+    "025Pikachu Dream 44.png",
+    "025Pikachu Dream 45.png",
+    "025Pikachu Dream 46.png",
+    "025Pikachu Dream 47.png",
+    "025Pikachu Dream 48.png",
+    "025Pikachu Dream 49.png",
+    "025Pikachu Dream 50.png",
+    "025Pikachu Dream 51.png",
+    "025Pikachu Dream 52.png",
+    "025Pikachu Dream 53.png",
+    "025Pikachu Dream 54.png",
+    "025Pikachu Dream 55.png",
+    "025Pikachu Dream 56.png",
+    "025Pikachu Dream 57.png",
+    "025Pikachu Dream 58.png",
+    "025Pikachu Dream 59.png",
+    "025Pikachu Dream 60.png",
+    "025Pikachu Dream 61.png",
+    "025Pikachu Dream 62.png",
+    "025Pikachu Dream 63.png",
+    "025Pikachu Dream 64.png",
+    "025Pikachu Dream 65.png",
+    "025Pikachu Dream 66.png",
+    "025Pikachu Dream 67.png",
+    "025Pikachu Dream 68.png",
+    "025Pikachu Dream 69.png",
+    "025Pikachu Dream 70.png",
+    "025Pikachu Dream 71.png",
+    "025Pikachu Dream 72.png",
+    "025Pikachu Dream 73.png",
+    "025Pikachu Dream 74.png",
+    "025Pikachu Dream 75.png",
+    "025Pikachu Dream 76.png",
+    "025Pikachu Dream 77.png",
+    "025Pikachu Dream 78.png",
+    "025Pikachu Dream 79.png",
+    "025Pikachu Dream 80.png",
+    "025Pikachu Dream 81.png",
+    "025Pikachu Dream 82.png",
+    "025Pikachu Dream 83.png",
+    "025Pikachu Dream 84.png",
+    "025Pikachu Dream 85.png",
+    "025Pikachu Dream 86.png",
+    "025Pikachu Dream 87.png",
+    "025Pikachu Dream 88.png",
+    "025Pikachu Dream 89.png",
+    "025Pikachu Dream 90.png",
+    "025Pikachu Dream 91.png",
+    "025Pikachu Dream 92.png",
+    "025Pikachu Dream 93.png",
+    "025Pikachu Dream 94.png",
+    "025Pikachu Dream 95.png",
+    "025Pikachu Dream 96.png",
+    "025Pikachu Dream 97.png",
+    "025Pikachu Dream 98.png",
+    "025Pikachu Dream 99.png",
+    "025Pikachu Dream 100.png",
+    "025Pikachu Dream 101.png",
+    "025Pikachu Dream 102.png",
+    "025Pikachu Dream 103.png",
+    "025Pikachu Dream 104.png",
+    "025Pikachu Dream 105.png",
+    "025Pikachu Dream 106.png",
+    "025Pikachu Dream 107.png",
+    "025Pikachu Dream 108.png",
+    "025Pikachu Dream 109.png",
+    "025Pikachu Dream 110.png",
+    "025Pikachu Dream 111.png",
+    "025Pikachu Dream 112.png",
+    "025Pikachu Dream 113.png",
+    "025Pikachu Dream 114.png",
+    "025Pikachu Dream 115.png",
+    "025Pikachu Dream 116.png",
+    "025Pikachu Dream 117.png",
+    "025Pikachu Dream 118.png",
+    "025Pikachu Dream 119.png",
+    "025Pikachu Dream 120.png",
+    "025Pikachu Dream 121.png",
+    "025Pikachu Dream 122.png",
+    "025Pikachu Dream 123.png",
+    "025Pikachu Dream 124.png",
+    "025Pikachu Dream 125.png",
+    "025Pikachu Dream 126.png",
+    "025Pikachu Dream 127.png",
+    "025Pikachu Dream 128.png",
+    "025Pikachu Dream 129.png",
+    "025Pikachu Dream 130.png",
+    "025Pikachu Dream 131.png",
+    "025Pikachu Dream 132.png",
+    "025Pikachu Dream 133.png",
+    "025Pikachu Dream 134.png",
+    "025Pikachu Dream 135.png",
+    "025Pikachu Dream 136.png",
+    "025Pikachu Dream 137.png",
+    "025Pikachu Dream 138.png",
+    "025Pikachu Dream 139.png",
+    "025Pikachu Dream 140.png",
+    "025Pikachu Dream 141.png",
+    "025Pikachu Dream 142.png",
+    "025Pikachu Dream 143.png",
+    "025Pikachu Dream 144.png",
+    "025Pikachu Dream 145.png",
+    "025Pikachu Dream 146.png",
+    "025Pikachu Dream 147.png",
+    "025Pikachu Dream 148.png",
+    "025Pikachu Dream 149.png",
+    "025Pikachu Dream 150.png",
+    "025Pikachu Dream 151.png",
+    "025Pikachu Dream 152.png",
+    "025Pikachu Dream 153.png",
+    "025Pikachu Dream 154.png",
+    "025Pikachu Dream 155.png",
+    "025Pikachu Dream 156.png",
+    "025Pikachu Dream 157.png",
+    "025Pikachu Dream 158.png",
+    "025Pikachu Dream 159.png",
+    "025Pikachu Dream 160.png",
+    "025Pikachu Dream 161.png",
+    "025Pikachu Dream 162.png",
+    "025Pikachu Dream 163.png",
+    "025Pikachu Dream 164.png",
+    "025Pikachu Dream 165.png",
+    "025Pikachu Dream 166.png",
+    "025Pikachu Dream 167.png",
+    "025Pikachu Dream 168.png",
+    "025Pikachu Dream 169.png",
+    "025Pikachu Dream 170.png",
+    "025Pikachu Dream 171.png",
+    "025Pikachu Dream 172.png",
+    "025Pikachu Dream 173.png",
+    "025Pikachu Dream 174.png",
+    "025Pikachu Dream 175.png",
+    "025Pikachu Dream 176.png",
+    "025Pikachu Dream 177.png",
+    "025Pikachu Dream 178.png",
+    "025Pikachu Dream 179.png",
+    "025Pikachu Dream 180.png",
+    "025Pikachu Dream 181.png",
+    "025Pikachu Dream 182.png",
+    "025Pikachu Dream 183.png",
+    "025Pikachu Dream 184.png",
+    "025Pikachu Dream 185.png",
+    "025Pikachu Dream 186.png",
+    "025Pikachu Dream 187.png",
+    "025Pikachu Dream 188.png",
+    "025Pikachu Dream 189.png",
+    "025Pikachu Dream 190.png",
+    "025Pikachu Dream 191.png",
+    "025Pikachu Dream 192.png",
+    "025Pikachu Dream 193.png",
+    "025Pikachu Dream 194.png",
+    "025Pikachu Dream 195.png",
+    "025Pikachu Dream 196.png",
+    "025Pikachu Dream 197.png",
+    "025Pikachu Dream 198.png",
+    "025Pikachu Dream 199.png",
+    "025Pikachu Dream 200.png",
+    "025Pikachu Dream 201.png",
+    "025Pikachu Dream 202.png",
+    "025Pikachu Dream 203.png",
+    "025Pikachu Dream 204.png",
+    "025Pikachu Dream 205.png",
+    "025Pikachu Dream 206.png",
+    "025Pikachu Dream 207.png",
+    "025Pikachu Dream 208.png",
+    "025Pikachu Dream 209.png",
+    "025Pikachu Dream 210.png",
+    "025Pikachu Dream 211.png",
+    "025Pikachu Dream 212.png",
+    "025Pikachu Dream 213.png",
+    "025Pikachu Dream 214.png",
+    "025Pikachu Dream 215.png",
+    "025Pikachu-Female Dream.png",
+    "025Pikachu-Female Dream 1.png",
+    "025Pikachu-Female Dream 2.png",
+    "025Pikachu-Female Dream 3.png",
+    "025Pikachu-Female Dream 4.png",
+    "025Pikachu-Female Dream 5.png",
+    "025Pikachu-Female Dream 6.png",
+    "025Pikachu-PhD Dream.png",
+    "025Pikachu-Pop Star Dream.png",
+    "025Pikachu-Rock Star Dream.png",
+    "025Pikachu-Belle Dream.png",
+    "025Pikachu-Libre Dream.png",
+    "025Pikachu-Gigantamax Dream.png",
+    "025Pikachu-Gigantamax Dream 1.png",
+    "025Pikachu-Original Dream.png",
+    "025Pikachu-Hoenn Dream.png",
+    "025Pikachu-Sinnoh Dream.png",
+    "025Pikachu-Unova Dream.png",
+    "025Pikachu-Kalos Dream.png",
+    "025Pikachu-Alola Dream.png",
+    "025Pikachu aviator Dream.png",
+    "025Pikachu christmas Dream.png",
+    "025Pikachu flower Dream 1.png",
+    "025Pikachu flower Dream 2.png",
+    "025Pikachu flower-couple-2 Dream.png",
+    "025Pikachu flower-couple Dream 1.png",
+    "025Pikachu flower Dream.png",
+    "025Pikachu gargle Dream.png",
+    "025Pikachu halloween Dream 1.png",
+    "025Pikachu halloween Dream 2.png",
+    "025Pikachu halloween Dream.png",
+    "025Pikachu life-vest Dream.png",
+    "025Pikachu mail-carrier Dream.png",
+    "025Pikachu paleontologist Dream 2.png",
+    "025Pikachu paleontologist Dream 1.png",
+    "025Pikachu paleontologist Dream.png",
+    "025Pikachu pilot Dream 1.png",
+    "025Pikachu pilot Dream 4.png",
+    "025Pikachu pilot Dream 3.png",
+    "025Pikachu pilot Dream 2.png",
+    "025Pikachu pilot Dream.png",
+    "025Pikachu robe-couple Dream.png",
+    "025Pikachu robe-female Dream.png",
+    "025Pikachu robe-male Dream.png",
+    "025Pikachu robe Dream.png",
+    "025Pikachu sack Dream 1.png",
+    "025Pikachu sack Dream.png",
+    "025Pikachu santa Dream.png",
+    "025Pikachu snowman Dream.png",
+    "025Pikachu stewardess Dream.png",
+    "025Pikachu surfer-2 Dream.png",
+    "025Pikachu surfer-3 Dream.png",
+    "025Pikachu surfer Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 35,
+      "attack": 55,
+      "defense": 40,
+      "specialAttack": 50,
+      "specialDefense": 50,
+      "speed": 90
+    },
+    "baseStatTotal": 320,
+    "abilityPool": [
+      "静电",
+      "避雷针"
+    ],
+    "speciesTags": [
+      "gigantamax",
+      "starter",
+      "exclusive-z-move",
+      "electric-cheek-pouch",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "皮卡丘",
+    "sourceName": "0025-pikachu.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

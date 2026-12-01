@@ -1,0 +1,360 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "vileplume",
+  "nationalDex": 45,
+  "pageTitle": "霸王花",
+  "names": {
+    "zh": "霸王花",
+    "ja": "ラフレシア",
+    "en": "Vileplume"
+  },
+  "category": "花宝可梦",
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "typeNames": [
+    "草",
+    "毒"
+  ],
+  "heightM": 1.2,
+  "weightKg": 18.6,
+  "abilities": [
+    {
+      "name": "叶绿素",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "孢子",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物"
+  ],
+  "catchRate": 45,
+  "baseExperience": 184,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "霸王花是双足的花型宝可梦，有靛蓝色的类似球根的身体和双腿，头上有一朵更大的花。头上的花由五片鲜红的带白色圆斑点的巨大花瓣和中间橙色的主轴构成，每个花瓣中间部分都有一条锯齿边缘的浅红色带状花纹，连接起来形成了一个环。它有红色的小眼睛和一张小嘴，手和脚在花的对比下显得很小。雌性霸王花花瓣上的斑点更大更少。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 80,
+      "defense": 85,
+      "specialAttack": 110,
+      "specialDefense": 90,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 490
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "会从世界上最大的花瓣疯狂散播能引起过敏的花粉。",
+        "zhHant": "會從那全世界最大的花瓣瘋狂地散播能引起過敏反應的花粉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "虽然花瓣越大，就能放出越多的花粉，但这样脑袋会变沉，容易疲倦。",
+        "zhHant": "雖然花瓣越大就能放出越多的花粉，但頭部也會變重而容易疲倦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "为了散布有毒的花粉而摇动其巨大的花瓣，同时发出震耳的响声。",
+        "zhHant": "當牠為了散佈有毒的花粉而搖晃大大的花瓣時，會發出震耳欲聾的聲響。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "它有着世界上最大的花瓣。每走一步，花瓣都会跟着摇动，同时撒出大量的毒花粉。",
+        "zhHant": "身上那些全世界最大的花瓣會隨著牠的每個步伐搖動，散播大量的毒花粉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "当花苞伴随“砰”的一声绽放时，就会开始散播能引起过敏的毒花粉。",
+        "zhHant": "當花苞隨著「砰！」的聲響綻放後，就會開始散播能引起過敏反應的毒花粉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "晃动巨大的花瓣，散播大量的花粉，把周围的空气都变成黄色。"
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "毒花粉会引起严重的过敏反应。在丛林里就算发现了美丽的花朵，也不要随便接近比较好哦。",
+        "zhHant": "毒花粉會引起嚴重的過敏反應。在叢林裡就算發現了美麗的花朵，也不要隨便接近比較好哦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "会用世界上最大的花瓣引诱猎物靠近，然后将毒花粉撒在它的身上。等猎物不能动后，就会将它抓起来吃掉。",
+        "zhHant": "會用世界上最大的花瓣引誘獵物靠近，然後將毒花粉撒在獵物的身上，並把無法動彈的獵物捉起來吃掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在散播花粉的季节里，霸王花一走路，周围的空气都会变成黄色的。花粉是可以让身体麻痹的剧毒。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "会从世界上最大的花瓣疯狂散播能引起过敏的花粉。",
+        "zhHant": "會從那全世界最大的花瓣瘋狂地散播能引起過敏反應的花粉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "虽然花瓣越大，就能放出越多的花粉，但这样脑袋会变沉，容易疲倦。",
+        "zhHant": "雖然花瓣越大就能放出越多的花粉，但頭部也會變重而容易疲倦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "它的花瓣是世界上最大的。走路时会散播引起严重过敏反应的毒花粉。",
+        "zhHant": "牠的花瓣是世界上最大的。走動時會散播出能引起嚴重過敏反應的毒花粉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "它有着世界上最大的花瓣。每走一步，花瓣都会跟着摇动，同时撒出大量的毒花粉。",
+        "zhHant": "身上那些全世界最大的花瓣會隨著牠的每個步伐搖動，散播大量的毒花粉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "当花苞伴随“砰”的一声绽放时，就会开始散播能引起过敏的毒花粉。",
+        "zhHant": "當花苞隨著「砰！」的聲響綻放後，就會開始散播能引起過敏反應的毒花粉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "它的花瓣是世界上最大的。走路时会散播引起严重过敏反应的毒花粉。",
+        "zhHant": "牠的花瓣是世界上最大的。走動時會散播出能引起嚴重過敏反應的毒花粉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "它的花瓣是世界上最大的。走路时会散播引起严重过敏反应的毒花粉。",
+        "zhHant": "牠的花瓣是世界上最大的。走動時會散播出能引起嚴重過敏反應的毒花粉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "虽然花瓣越大，就能放出越多的花粉，但这样脑袋会变沉，容易疲倦。",
+        "zhHant": "雖然花瓣越大就能放出越多的花粉，但頭部也會隨之變重而容易疲倦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "它有着世界上最大的花瓣。每走一步，花瓣都会跟着摇动，同时撒出大量的毒花粉。",
+        "zhHant": "身上那些全世界最大的花瓣會隨著牠的每個步伐搖動，散播大量的毒花粉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "毒花粉会引起严重的过敏反应。在丛林里就算发现了美丽的花朵，也不要随便接近比较好哦。",
+        "zhHant": "毒花粉會引起嚴重的過敏反應。在叢林裡就算發現了美麗的花朵，也不要隨便接近比較好哦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会用世界上最大的花瓣引诱猎物靠近，然后将毒花粉撒在它的身上。等猎物不能动后，就会将它抓起来吃掉。",
+        "zhHant": "會用世界上最大的花瓣引誘獵物靠近，然後將毒花粉撒在獵物的身上，並把無法動彈的獵物捉起來吃掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "为了散布有毒的花粉而摇动其巨大的花瓣，同时发出震耳的响声。",
+        "zhHant": "當牠為了散佈有毒的花粉而搖晃大大的花瓣時，會發出震耳欲聾的聲響。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "它有着世界上最大的花瓣。每走一步，花瓣都会跟着摇动，同时撒出大量的毒花粉。",
+        "zhHant": "身上那些全世界最大的花瓣會隨著牠的每個步伐搖動，散播大量的毒花粉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "虽然花瓣越大，就能放出越多的花粉，但这样脑袋会变沉，容易疲倦。",
+        "zhHant": "雖然花瓣越大就能放出越多的花粉，但頭部也會隨之變重而容易疲倦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "它的花瓣是世界上最大的。走路时会散播引起严重过敏反应的毒花粉。",
+        "zhHant": "牠的花瓣是世界上最大的。走動時會散播出能引起嚴重過敏反應的毒花粉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "当花苞伴随“砰”的一声绽放时，就会开始散播能引起过敏的毒花粉。",
+        "zhHant": "當花苞隨著「砰！」的聲響綻放後，就會開始散播能引起過敏反應的毒花粉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会从世界上最大的花瓣疯狂散播能引起过敏的花粉。",
+        "zhHant": "會從那全世界最大的花瓣瘋狂地散播能引起過敏反應的花粉。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "走路草",
+        "sprite": "043Oddish",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "臭臭花",
+        "sprite": "044Gloom",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 21,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "霸王花",
+        "sprite": "045Vileplume",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "045Vileplume Dream.png",
+    "045Vileplume Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 80,
+      "defense": 85,
+      "specialAttack": 110,
+      "specialDefense": 90,
+      "speed": 50
+    },
+    "baseStatTotal": 490,
+    "abilityPool": [
+      "叶绿素",
+      "孢子"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "霸王花",
+    "sourceName": "0045-vileplume.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

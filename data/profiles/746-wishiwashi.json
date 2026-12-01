@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "wishiwashi",
+  "nationalDex": 746,
+  "pageTitle": "弱丁鱼",
+  "names": {
+    "zh": "弱丁鱼",
+    "ja": "ヨワシ",
+    "en": "Wishiwashi"
+  },
+  "category": "小鱼宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 0.2,
+  "weightKg": 0.3,
+  "abilities": [
+    {
+      "name": "鱼群",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "水中2"
+  ],
+  "catchRate": 60,
+  "baseExperience": 61,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "弱丁鱼通体为白色，身上有蓝色的鱼鳍，有微张的小口。眼睛是圆形，主要以蓝色与淡蓝色为主，中间淡蓝色形成类似于风扇的形状，如水波在眼中游荡一样美丽。变成鱼群的样子后的身体是深海蓝色，像一只不知道该怎么形容的大鱼，身上绽放着的蓝色光点是由弱丁鱼的眼睛反射出来的光芒点缀，犹如大海中的舞者。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 20,
+      "defense": 20,
+      "specialAttack": 25,
+      "specialDefense": 25,
+      "speed": 40
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 175
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "一旦陷入危机，眼睛就会变得湿润并发光。和汇聚在这光亮中的伙伴们一起对抗敌人。",
+        "zhHant": "一旦陷入危機，眼睛就會變得濕潤並發光。和被光亮召集來的夥伴們一起對抗敵人。",
+        "plain": "（單獨的樣子）（魚群的樣子）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "因为非常弱小，又非常美味，所以谁都会袭击它，但如果欺负它，就会吃苦头哦。",
+        "zhHant": "牠非常弱小，又非常美味，所以總是成為被攻擊的目標，不過若欺負牠，只會吃苦頭哦。",
+        "plain": "（單獨的樣子）（魚群的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "因为很弱小，所以会群体行动。但也经常能见到走散后独自１只在游泳的样子。",
+        "zhHant": "因為很弱小，總是以群體行動。但也能經常見到與群體走散了的弱丁魚單獨游動的樣子。",
+        "plain": "（單獨的樣子）（魚群的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "遇到危机时，会让瞳孔发光来呼唤伙伴。那光线能抵达４０公里开外的地方。",
+        "zhHant": "遇到危機時會讓眼睛發光來呼喚夥伴。那種光能夠傳到４０公里遠的地方。",
+        "plain": "（單獨的樣子）（魚群的樣子）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "单独１只十分弱小，所以学会了通过群体行动来对抗敌人的能力。",
+        "zhHant": "單獨１隻十分弱小，所以學會了透過群體行動，來對抗敵人的能力。",
+        "plain": "（單獨的樣子）（魚群的樣子）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "感觉到危险时眼睛就会变得湿润。眼泪的光亮会成为召集伙伴的信号，让许多的弱丁鱼聚在一起。",
+        "zhHant": "感覺到危險時眼睛就會變得濕潤。眼淚的光亮會成為召集夥伴的信號，讓許多的弱丁魚聚在一起。",
+        "plain": "（單獨的樣子）（魚群的樣子）"
+      }
+    }
+  ],
+  "evolution": null,
+  "eventDistributions": [],
+  "artworks": [
+    "746Wishiwashi-Solo.png",
+    "746Wishiwashi-School.png",
+    "746Wishiwashi-School Dream.png",
+    "746Wishiwashi-Solo Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 20,
+      "defense": 20,
+      "specialAttack": 25,
+      "specialDefense": 25,
+      "speed": 40
+    },
+    "baseStatTotal": 175,
+    "abilityPool": [
+      "鱼群"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "弱丁鱼",
+    "sourceName": "0746-wishiwashi.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

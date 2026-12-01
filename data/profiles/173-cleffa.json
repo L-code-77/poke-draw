@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "cleffa",
+  "nationalDex": 173,
+  "pageTitle": "皮宝宝",
+  "names": {
+    "zh": "皮宝宝",
+    "ja": "ピィ",
+    "en": "Cleffa"
+  },
+  "category": "星形宝可梦",
+  "types": [
+    "fairy"
+  ],
+  "typeNames": [
+    "妖精"
+  ],
+  "heightM": 0.3,
+  "weightKg": 3,
+  "abilities": [
+    {
+      "name": "迷人之躯",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "魔法防守",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "友情防守",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 150,
+  "baseExperience": 37,
+  "eggCycles": 10,
+  "genderCode": 191,
+  "color": "粉红",
+  "summary": "皮宝宝有着星星一样的轮廓，身体是粉色的。牠的耳朵是褐色的，有两个小小的黑眼睛，一个小嘴巴。牠的前额上有一个小小的卷曲，尾巴也有弯曲。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 25,
+      "defense": 28,
+      "specialAttack": 45,
+      "specialDefense": 55,
+      "speed": 15
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 218
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "有着星星一样的轮廓。由于那外形，人们相信它是乘着流星而来的。",
+        "zhHant": "有著如同星星一般的輪廓。因為這樣的外型，人們相信牠是乘著流星而來的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "流星很多的夜里，不可思议地，可以看到的皮宝宝也变多了。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "如果找到了流星坠落的地点，在那里也一定能发现皮宝宝。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "在流星很多的夜晚，能看到皮宝宝们围成一圈跳舞的身影。会一直跳到日出并用夜露润喉。",
+        "zhHant": "在流星很多的夜晚，能看到皮寶寶們圍成一圈跳舞的身影。會一直跳到日出再用昨夜的露水解渴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "流星很多的夜里，不可思议地，可以看到的皮宝宝也变多了。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "有着星星一样的轮廓。由于那外形，人们相信它是乘着流星而来的。",
+        "zhHant": "有著如同星星一般的輪廓。因為這樣的外型，人們相信牠是乘著流星而來的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "轮廓像夜空的星星。人们相信皮宝宝是乘着流星而来的。",
+        "zhHant": "輪廓就像是夜空中的星星。人們相信牠是乘著流星而來的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "在流星很多的夜晚能看到众多皮宝宝的身影。早晨太阳升起后，它们就不见了。",
+        "zhHant": "在流星很多的夜晚能看到眾多皮寶寶的身影。早晨太陽升起後就會消失無蹤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "因为在流星很多的夜晚经常能发现皮宝宝，所以人们说它们是乘着星星而来的。",
+        "zhHant": "在流星很多的夜晚經常能看到皮寶寶，因此被認為牠們是乘著星星來的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "有着星星一样的轮廓。由于那外形，人们相信它是乘着流星而来的。",
+        "zhHant": "有著如同星星一般的輪廓。因為這樣的外型，人們相信牠是乘著流星而來的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "流星很多的夜里，不可思议地，可以看到的皮宝宝也变多了。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "因为在流星很多的夜晚经常能发现皮宝宝，所以人们说它们是乘着星星而来的。",
+        "zhHant": "在流星很多的夜晚經常能看到皮寶寶，因此被認為牠們是乘著星星來的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "根据当地的传说，皮宝宝经常出没的地方就是流星陨落之处。",
+        "zhHant": "根據當地的傳說，皮寶寶經常出沒的地方就是流星隕落之處。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "有着星星一样的轮廓。由于那外形，人们相信它是乘着流星而来的。",
+        "zhHant": "有著如同星星一般的輪廓。因為這樣的外型，人們相信牠是乘著流星而來的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "在流星很多的夜晚能看到众多皮宝宝的身影。早晨太阳升起后，它们就不见了。",
+        "zhHant": "在流星很多的夜晚能看到眾多皮寶寶的身影。早晨太陽升起後就會消失無蹤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "在流星很多的夜晚，能看到皮宝宝们围成一圈跳舞的身影。会一直跳到日出并用夜露润喉。",
+        "zhHant": "在流星很多的夜晚，能看到皮寶寶們圍成一圈跳舞的身影。會一直跳到日出再用昨夜的露水解渴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "在流星闪耀的深夜里凝望着天空的样子，似乎是在怀念故乡。",
+        "zhHant": "在流星閃耀的深夜裡凝望著天空的樣子，似乎是在緬懷故鄉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "从它的轮廓判断，被认为是星星的转世。不知为何很喜欢小陨星。",
+        "zhHant": "因為外表輪廓的關係，被認為是星星的轉世。不知為何很喜歡小隕星。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "在流星众多的晚上，它们会聚集起来并围成一圈跳舞．如果能在那时看到它们，就会遇到一些好事情哦。",
+        "zhHant": "會在流星多的夜裡聚集起來，圍成一圈跳舞。如果能看見牠們跳舞的樣子，就會遇上好事。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "据说是乘着流星而来。皮宝宝好像会出现在以前有陨石坠落过的地方。",
+        "zhHant": "據說是乘著流星而來。皮寶寶似乎會出現在過去有過隕石墜落的地方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "根据当地的传说，皮宝宝经常出没的地方就是流星陨落之处。",
+        "zhHant": "根據當地的傳說，皮寶寶經常出沒的地方就是流星隕落之處。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "有着星星一样的轮廓。由于那外形，人们相信它是乘着流星而来的。",
+        "zhHant": "有著如同星星一般的輪廓。因為這樣的外型，人們相信牠是乘著流星而來的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "轮廓像夜空的星星。人们相信皮宝宝是乘着流星而来的。",
+        "zhHant": "輪廓就像是夜空中的星星。人們相信牠是乘著流星而來的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "在流星很多的夜晚能看到众多皮宝宝的身影。早晨太阳升起后，它们就不见了。",
+        "zhHant": "在流星很多的夜晚能看到眾多皮寶寶的身影。早晨太陽升起後就會消失無蹤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "身体形貌如同闪烁的星芒。在流星倾注的夜里与同胞们一起舞动的模样宛如星星的化身。",
+        "zhHant": "身體形貌如同閃爍的星芒。在流星傾注的夜裡與同胞們一起舞動的模樣宛如星星的化身。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "在流星闪耀的深夜里凝望着天空的样子，似乎是在怀念故乡。",
+        "zhHant": "在流星閃耀的深夜裡凝望著天空的樣子，似乎是在緬懷故鄉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "因为在流星很多的夜晚经常能发现皮宝宝，所以人们说它们是乘着星星而来的。",
+        "zhHant": "在流星很多的夜晚經常能看到皮寶寶，因此被認為牠們是乘著星星來的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "根据当地的传说，皮宝宝经常出没的地方就是流星陨落之处。",
+        "zhHant": "根據當地的傳說，皮寶寶經常出沒的地方就是流星隕落之處。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Baby",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "皮宝宝",
+        "sprite": "173Cleffa",
+        "types": [
+          "fairy"
+        ],
+        "typeNames": [
+          "妖精"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "皮皮",
+        "sprite": "035Clefairy",
+        "types": [
+          "fairy"
+        ],
+        "typeNames": [
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "皮可西",
+        "sprite": "036Clefable",
+        "types": [
+          "fairy"
+        ],
+        "typeNames": [
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "cleffa-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年4月10日~2020年4月15日",
+      "details": null,
+      "contextLabels": [
+        "妖精",
+        "妖精",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年4月10日~2020年4月15日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "173Cleffa Dream.png",
+    "173Cleffa Dream 1.png",
+    "173Cleffa Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 25,
+      "defense": 28,
+      "specialAttack": 45,
+      "specialDefense": 55,
+      "speed": 15
+    },
+    "baseStatTotal": 218,
+    "abilityPool": [
+      "迷人之躯",
+      "魔法防守",
+      "友情防守"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "皮宝宝",
+    "sourceName": "0173-cleffa.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

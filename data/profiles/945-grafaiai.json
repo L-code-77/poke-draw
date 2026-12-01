@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "grafaiai",
+  "nationalDex": 945,
+  "pageTitle": "涂标客",
+  "names": {
+    "zh": "塗標客",
+    "ja": "タギングル",
+    "en": "Grafaiai"
+  },
+  "category": "毒猴宝可梦",
+  "types": [
+    "poison",
+    "normal"
+  ],
+  "typeNames": [
+    "毒",
+    "一般"
+  ],
+  "heightM": 0.7,
+  "weightKg": 27.2,
+  "abilities": [
+    {
+      "name": "轻装",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "毒手",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "恶作剧之心",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 90,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "涂标客具有夜行性，它的唾液会因食物种类而变色。太阳落山之后，它会舔舐手指并涂上毒液，然后在地盘内各处的树木上画图案，设下有毒的陷阱。毒液会散发甜美的芳香，受其吸引而来的虫宝可梦们会被麻痹。等到快天亮时，涂标客就会去捕捉无法动弹的宝可梦们。它画出的图案会随个体而有所不同，一生都持续画着相同的图案。它擅长使用随着自己所吃食物而变色的毒液来进行攻击，例如从口中喷出毒液，或是用沾有毒液的利爪撕裂对手。一旦感觉到危险，体内的毒素浓度就会急剧提升，毒唾液的毒性会更加剧烈，成为吸入后整整三天都无法动弹的剧毒。<!--",
+  "baseStats": {
+    "values": {
+      "hp": 63,
+      "attack": 95,
+      "defense": 65,
+      "specialAttack": 80,
+      "specialDefense": 72,
+      "speed": 110
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 485
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "它会把随着自己所吃食物而变色的毒唾液涂在指头上，然后在森林的树木上画图案。",
+        "zhHant": "會將能隨著吃下的食物而變色的毒唾液塗在指頭上，在森林的樹木描繪上圖案。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "涂标客画出的图案会随个体而有所不同。一生都持续画着相同的图案。",
+        "zhHant": "塗標客畫的圖案會依個體而有所不同。一生不斷畫著相同圖案。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "使用会因食物种类而变色的唾液，在石头和树上画图来守卫地盘。",
+        "zhHant": "使用會隨著吃下的食物種類而變色的唾液，在石頭或樹木上畫圖案來保護地盤。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "滋汁鼹",
+        "sprite": "944Shroodle",
+        "types": [
+          "poison",
+          "normal"
+        ],
+        "typeNames": [
+          "毒",
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "涂标客",
+        "sprite": "945Grafaiai",
+        "types": [
+          "poison",
+          "normal"
+        ],
+        "typeNames": [
+          "毒",
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 28,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "945Grafaiai Dream.png",
+    "945Grafaiai Dream 2.png",
+    "945Grafaiai Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 63,
+      "attack": 95,
+      "defense": 65,
+      "specialAttack": 80,
+      "specialDefense": 72,
+      "speed": 110
+    },
+    "baseStatTotal": 485,
+    "abilityPool": [
+      "轻装",
+      "毒手",
+      "恶作剧之心"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "涂标客",
+    "sourceName": "0945-grafaiai.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "fletchinder",
+  "nationalDex": 662,
+  "pageTitle": "火箭雀",
+  "names": {
+    "zh": "火箭雀",
+    "ja": "ヒノヤコマ",
+    "en": "Fletchinder"
+  },
+  "category": "火花宝可梦",
+  "types": [
+    "fire",
+    "flying"
+  ],
+  "typeNames": [
+    "火",
+    "飛行"
+  ],
+  "heightM": 0.7,
+  "weightKg": 16,
+  "abilities": [
+    {
+      "name": "火焰之軀",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "疾风之翼",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 120,
+  "baseExperience": 134,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "火箭雀是一只红色的鸟宝可梦。它的肚皮是蓝灰色的，有着一对后部黑色，前部黄色的翅膀，尾巴也是黑色的，有两个\"V\"形白色条纹。火箭雀的眼睛后面有黄色的花纹，胸口有类似月牙的形状。腿部是黑色的。牠的爪两趾朝前，一趾朝后。",
+  "baseStats": {
+    "values": {
+      "hp": 62,
+      "attack": 73,
+      "defense": 55,
+      "specialAttack": 56,
+      "specialDefense": 52,
+      "speed": 84
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 382
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "从鸟嘴里喷出火花，将草丛烧焦，捕捉因受惊而蹿出的猎物。",
+        "zhHant": "從鳥嘴裡噴出火花來燒焦草叢，捕捉受到驚嚇而逃出來的獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "腹部火袋的火力越强，飞得越快。但是点着火需要花些时间。",
+        "zhHant": "腹部火袋的火力越強，就能飛得越快，但點火需要花點時間。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "从鸟嘴里喷出火花，将草丛烧焦，捕捉因受惊而蹿出的猎物。",
+        "zhHant": "從鳥嘴裡噴出火花來燒焦草叢，捕捉受到驚嚇而逃出來的獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "腹部火袋的火力越强，飞得越快。但是点着火需要花些时间。",
+        "zhHant": "腹部火袋的火力越強，就能飛得越快，但點火需要花點時間。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "从鸟嘴里喷出火花击中猎物。捉到的猎物烧了之后就会享用。",
+        "zhHant": "從鳥嘴裡噴出火花擊向獵物。會把捉到的獵物烤過之後再享用。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "拥有半径数公里的领地，不允许其他火箭雀进入。",
+        "zhHant": "擁有半徑達數公里的地盤，並且不允許其他火箭雀進入。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "向草丛挥撒火花。然后大口吞食被火焰吓到从草丛跳出来的虫宝可梦。",
+        "zhHant": "會向草叢撒出火花，然後趁蟲寶可夢被火焰嚇到從草叢跳出來時大口吞食。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "刚起飞后的速度，在所有鸟宝可梦中也是顶级的。",
+        "zhHant": "剛起飛時的速度在所有的鳥寶可夢之中是數一數二的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会向猎物的巢穴中喷射火花，然后用锐利的爪子了结受惊而出的猎物。",
+        "zhHant": "會朝著獵物的巢穴中噴射火花，再用銳利的爪子解決掉受驚嚇而跑出來的獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "领地意识很强，性格好战。火箭雀彼此之间会为了觅食的地方发生争斗。",
+        "zhHant": "地盤意識很強，且性情好戰。火箭雀彼此之間也會為了爭奪覓食的地方而戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "往可能潜伏着虫宝可梦的草丛洒出火花，接着趁它们跳出来时捕猎。",
+        "zhHant": "會朝著似乎潛伏著蟲寶可夢的草叢灑出火花，然後趁牠們跳出來時獵捕。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "拥有半径２～３公里的地盘。对于任何进到地盘里的鸟宝可梦，它绝不轻饶。",
+        "zhHant": "擁有半徑２～３公里的地盤。絕不會輕饒任何進到地盤裡的鳥寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "腹部火袋的火力越强，飞得越快。但是点着火需要花些时间。",
+        "zhHant": "腹部火袋的火力越強，就能飛得越快，但點火需要花點時間。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小箭雀",
+        "sprite": "661Fletchling",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "火箭雀",
+        "sprite": "662Fletchinder",
+        "types": [
+          "fire",
+          "flying"
+        ],
+        "typeNames": [
+          "火",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 17,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "烈箭鹰",
+        "sprite": "663Talonflame",
+        "types": [
+          "fire",
+          "flying"
+        ],
+        "typeNames": [
+          "火",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "662Fletchinder Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 62,
+      "attack": 73,
+      "defense": 55,
+      "specialAttack": 56,
+      "specialDefense": 52,
+      "speed": 84
+    },
+    "baseStatTotal": 382,
+    "abilityPool": [
+      "火焰之軀",
+      "疾风之翼"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "火箭雀",
+    "sourceName": "0662-fletchinder.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

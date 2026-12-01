@@ -1,0 +1,306 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "venonat",
+  "nationalDex": 48,
+  "pageTitle": "毛球",
+  "names": {
+    "zh": "毛球",
+    "ja": "コンパン",
+    "en": "Venonat"
+  },
+  "category": "昆虫宝可梦",
+  "types": [
+    "bug",
+    "poison"
+  ],
+  "typeNames": [
+    "虫",
+    "毒"
+  ],
+  "heightM": 1,
+  "weightKg": 30,
+  "abilities": [
+    {
+      "name": "复眼",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "有色眼镜",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "逃跑",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 190,
+  "baseExperience": 75,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "毛球是球状的昆虫幼虫宝可梦。牠全身被紫色的毛所覆蓋。牠有着钳状的口器，眼睛為紅色的複眼且非常大，還有兩根白色的觸鬚和灰褐色的手腳。在明亮的地方你便能发现它具有雷达功能的大眼其实是由许多个小眼睛聚集而成的。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 55,
+      "defense": 50,
+      "specialAttack": 40,
+      "specialDefense": 55,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 305
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "在黑暗中也能让眼睛发挥雷达的作用来活动。会从眼睛射出光束。",
+        "zhHant": "眼睛會發揮雷達的作用，使牠在黑暗中也能活動。會從眼睛發射出光束。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "它好像住在大树下，会吃虫子之类的东西。晚上会到有光的地方去。",
+        "zhHant": "似乎住在大樹下，吃蟲子之類的東西。夜裡會到有亮光的地方去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "在明亮的地方你便能发现它具有雷达功能的大眼其实是由许多个小眼睛聚集而成的。",
+        "zhHant": "在明亮的地方看就會發現那對有著雷達作用的大眼睛，是由許多小眼睛聚集而成的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "双眼都具有雷达的功能，可以捕获藏身于黑暗之中的小虫子并吃掉。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "全身上下都会渗出毒物。天黑之后聚在一起抓小虫子吃。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "作为饵食的小虫只在夜里活动，在那之前就躲在树洞之类的地方睡觉。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "据说为了保护自己，变得全身长满了坚硬细小的体毛。有着不会放跑任何小猎物的眼睛。",
+        "zhHant": "據說為了保護自己，變得全身長滿了堅硬細小的體毛。有著不會放過任何小獵物的眼睛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "在黑暗中也能让眼睛发挥雷达的作用来活动。会从眼睛射出光束。",
+        "zhHant": "眼睛會發揮雷達的作用，使牠在黑暗中也能活動。會從眼睛發射出光束。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "它好像住在大树下，会吃虫子之类的东西。晚上会到有光的地方去。",
+        "zhHant": "似乎住在大樹下，吃蟲子之類的東西。夜裡會到有亮光的地方去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "大大的眼睛是由许多小眼睛汇聚在一起形成的。到了晚上会聚集在亮光下。",
+        "zhHant": "大大的眼睛是由許多小眼睛集合在一起形成的。到了晚上會聚集在有亮光的地方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "双眼都具有雷达的功能，可以捕获藏身于黑暗之中的小虫子并吃掉。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "全身上下都会渗出毒物。天黑之后聚在一起抓小虫子吃。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "大大的眼睛是由许多小眼睛汇聚在一起形成的。到了晚上会聚集在亮光下。",
+        "zhHant": "大大的眼睛是由許多小眼睛集合在一起形成的。到了晚上會聚集在有亮光的地方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "大大的眼睛是由许多小眼睛汇聚在一起形成的。到了晚上会聚集在亮光下。",
+        "zhHant": "大大的眼睛是由許多小眼睛集合在一起形成的。到了晚上會聚集在有亮光的地方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "大大的眼睛是由许多小眼睛汇聚在一起形成的。到了晚上会聚集在亮光下。",
+        "zhHant": "大大的眼睛是由許多小眼睛集合在一起形成的。到了晚上會聚集在有亮光的地方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "它好像住在大树下，会吃虫子之类的东西。晚上会到有光的地方去。",
+        "zhHant": "似乎住在大樹下，吃蟲子之類的東西。夜裡會到有亮光的地方去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "据说为了保护自己，变得全身长满了坚硬细小的体毛。有着不会放跑任何小猎物的眼睛。",
+        "zhHant": "據說為了保護自己，變得全身長滿了堅硬細小的體毛。有著不會放過任何小獵物的眼睛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "在明亮的地方你便能发现它具有雷达功能的大眼其实是由许多个小眼睛聚集而成的。",
+        "zhHant": "在明亮的地方看就會發現那對有著雷達作用的大眼睛，是由許多小眼睛聚集而成的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "大大的眼睛是由许多小眼睛汇聚在一起形成的。到了晚上会聚集在亮光下。",
+        "zhHant": "大大的眼睛是由許多小眼睛集合在一起形成的。到了晚上會聚集在有亮光的地方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "全身上下都会渗出毒物。天黑后就会去捕捉聚在灯光处的小型虫宝可梦。",
+        "zhHant": "全身上下都會滲出毒素。天黑後就會去捕捉聚在燈光處的小型蟲寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "在黑暗中也能让眼睛发挥雷达的作用来活动。会从眼睛射出光束。",
+        "zhHant": "眼睛會發揮雷達的作用，使牠在黑暗中也能活動。會從眼睛發射出光束。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "毛球",
+        "sprite": "048Venonat",
+        "types": [
+          "bug",
+          "poison"
+        ],
+        "typeNames": [
+          "虫",
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "摩魯蛾",
+        "sprite": "049Venomoth",
+        "types": [
+          "bug",
+          "poison"
+        ],
+        "typeNames": [
+          "虫",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 31,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "048Venonat Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 55,
+      "defense": 50,
+      "specialAttack": 40,
+      "specialDefense": 55,
+      "speed": 45
+    },
+    "baseStatTotal": 305,
+    "abilityPool": [
+      "复眼",
+      "有色眼镜",
+      "逃跑"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "毛球",
+    "sourceName": "0048-venonat.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

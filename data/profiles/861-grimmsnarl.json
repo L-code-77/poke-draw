@@ -1,0 +1,363 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "grimmsnarl",
+  "nationalDex": 861,
+  "pageTitle": "长毛巨魔",
+  "names": {
+    "zh": "长毛巨魔",
+    "ja": "オーロンゲ",
+    "en": "Grimmsnarl"
+  },
+  "category": "健美宝可梦",
+  "types": [
+    "dark",
+    "fairy"
+  ],
+  "typeNames": [
+    "恶",
+    "妖精"
+  ],
+  "heightM": 1.5,
+  "weightKg": 61,
+  "abilities": [
+    {
+      "name": "恶作剧之心",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "察觉",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "顺手牵羊",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "妖精",
+    "人型"
+  ],
+  "catchRate": 45,
+  "baseExperience": 255,
+  "eggCycles": 20,
+  "genderCode": 0,
+  "color": "紫",
+  "summary": "长毛巨魔就如同它的名字一样，外表被长长的毛发所覆盖，它的毛发覆盖住头部，让其看起来有一头长发，它的身形健硕，有着比较发达的胸部和四肢，其耳朵以及鼻子很尖，有很长的牙齿。长毛巨魔只有雄性，对应的雌性宝可梦为布莉姆温。超极巨化之后的长毛巨魔四肢变得很长，它头部的毛发翘起，全身的毛发也更加旺盛。",
+  "baseStats": {
+    "values": {
+      "hp": 95,
+      "attack": 120,
+      "defense": 65,
+      "specialAttack": 95,
+      "specialDefense": 75,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 510
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "通过用头发裹住全身，让肌肉的力量向上提升。能发挥出足以压倒怪力的力量。",
+        "zhHant": "透過用頭髮裹住全身，讓肌肉的力量向上提升。能發揮出足以壓倒怪力的力量。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "毛发能发挥肌肉纤维般的作用。伸展开来时会像触手那样把对手缠绕起来。",
+        "zhHant": "毛髮能發揮肌肉纖維般的作用。伸展開來時會像觸手那樣把對手纏繞起來。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "能够自由自在地操作头发。平时会用头发裹住全身，借此来辅助自己的肌肉。",
+        "zhHant": "能自由自在地操縱頭髮。平時會把頭髮裹住全身以輔助自己的肌肉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "生活在森林深处。即使进化后变得挺拔强壮，还是会继续做无聊的坏事和恶作剧。",
+        "zhHant": "生活在森林深處。即使因進化而變得強壯挺拔，也改不掉做無謂的壞事和惡作劇的習慣。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "捣蛋小妖",
+        "sprite": "859Impidimp",
+        "types": [
+          "dark",
+          "fairy"
+        ],
+        "typeNames": [
+          "恶",
+          "妖精"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "诈唬魔",
+        "sprite": "860Morgrem",
+        "types": [
+          "dark",
+          "fairy"
+        ],
+        "typeNames": [
+          "恶",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "长毛巨魔",
+        "sprite": "861Grimmsnarl",
+        "types": [
+          "dark",
+          "fairy"
+        ],
+        "typeNames": [
+          "恶",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 42,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "grimmsnarl-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦训练家杯的长毛巨魔",
+      "levelText": "50",
+      "originalTrainer": "정원석",
+      "games": "SWSH",
+      "region": "所有版本",
+      "period": "2022年6月11日~2022年6月12日",
+      "details": "雄性，慎重，携带逃脱按键",
+      "contextLabels": [
+        "恶",
+        "妖精"
+      ],
+      "fields": [
+        "宝可梦训练家杯的长毛巨魔",
+        "50",
+        "정원석",
+        "SWSH",
+        "所有版本",
+        "2022年6月11日~2022年6月12日",
+        "雄性，慎重，携带逃脱按键"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "grimmsnarl-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Nontaro的长毛巨魔",
+      "levelText": "50",
+      "originalTrainer": "Nontaro",
+      "games": "SV",
+      "region": "所有版本",
+      "period": "2023年7月28日~2023年8月18日",
+      "details": "雄性，异色，温和，携带光之黏土",
+      "contextLabels": [
+        "恶",
+        "妖精"
+      ],
+      "fields": [
+        "Nontaro的长毛巨魔",
+        "50",
+        "Nontaro",
+        "SV",
+        "所有版本",
+        "2023年7月28日~2023年8月18日",
+        "雄性，异色，温和，携带光之黏土"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "grimmsnarl-event-encounter-003",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年10月1日~2020年10月31日\n2022年11月1日至今",
+      "details": null,
+      "contextLabels": [
+        "恶",
+        "妖精",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "是",
+        "2020年10月1日~2020年10月31日\n2022年11月1日至今"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "grimmsnarl-event-encounter-004",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SW",
+      "region": null,
+      "period": "2020年2月7日~2020年2月16日\n2020年2月16日~2020年3月8日\n2020年2月27日~2020年3月1日\n2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日",
+      "details": null,
+      "contextLabels": [
+        "恶",
+        "妖精",
+        "超极巨化"
+      ],
+      "fields": [
+        "SW",
+        "旷野地带新闻",
+        "是",
+        "2020年2月7日~2020年2月16日\n2020年2月16日~2020年3月8日\n2020年2月27日~2020年3月1日\n2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "grimmsnarl-event-encounter-005",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SW",
+      "region": null,
+      "period": "2020年2月16日~2020年3月8日",
+      "details": null,
+      "contextLabels": [
+        "恶",
+        "妖精",
+        "超极巨化"
+      ],
+      "fields": [
+        "SW",
+        "旷野地带新闻",
+        "否",
+        "2020年2月16日~2020年3月8日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "grimmsnarl-event-encounter-006",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "闪耀吧，支援手！热身备战最强的超梦！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年8月18日~2023年9月1日\n2023年9月1日~2023年9月18日",
+      "details": null,
+      "contextLabels": [
+        "恶",
+        "妖精"
+      ],
+      "fields": [
+        "SV",
+        "闪耀吧，支援手！热身备战最强的超梦！",
+        "随机",
+        "2023年8月18日~2023年9月1日\n2023年9月1日~2023年9月18日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "861Grimmsnarl.png",
+    "861Grimmsnarl-Gigantamax.png",
+    "861Grimmsnarl Dream.png",
+    "861Grimmsnarl Dream 1.png",
+    "861Grimmsnarl-Gigantamax Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 95,
+      "attack": 120,
+      "defense": 65,
+      "specialAttack": 95,
+      "specialDefense": 75,
+      "speed": 60
+    },
+    "baseStatTotal": 510,
+    "abilityPool": [
+      "恶作剧之心",
+      "察觉",
+      "顺手牵羊"
+    ],
+    "speciesTags": [
+      "gigantamax",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "长毛巨魔",
+    "sourceName": "0861-grimmsnarl.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

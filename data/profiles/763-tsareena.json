@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "tsareena",
+  "nationalDex": 763,
+  "pageTitle": "甜冷美后",
+  "names": {
+    "zh": "甜冷美后",
+    "ja": "アマージョ",
+    "en": "Tsareena"
+  },
+  "category": "水果宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 1.2,
+  "weightKg": 21.4,
+  "abilities": [
+    {
+      "name": "叶子防守",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "女王的威严",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "甜幕",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物"
+  ],
+  "catchRate": 45,
+  "baseExperience": 230,
+  "eggCycles": 20,
+  "genderCode": 254,
+  "color": "紫",
+  "summary": "从外表上来看，甜冷美后看起来就像是一个成年女子，它类似裙子的部位依然可以看出来是{{wp|山竹}}，而其头发的部位其实是类似叶子的部位，也是甜冷美后坚硬的壳盖，它呈现多条垂直下来，并且上面有着黄色的颗粒花纹，甜冷美后还有显著的细长的双腿。甜冷美后只有雌性，也没有对应的雄性宝可梦与牠配对。",
+  "baseStats": {
+    "values": {
+      "hp": 72,
+      "attack": 120,
+      "defense": 98,
+      "specialAttack": 50,
+      "specialDefense": 98,
+      "speed": 72
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 510
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "擅长运用自己的脚来踢。用脚踩住已被打倒的对手，大笑着炫耀自己的胜利。",
+        "zhHant": "擅長運用自己的腳使出踢擊。會狠狠教訓被打倒的對手，大笑著炫耀自己的勝利。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "作为腿部优美的宝可梦为人所知，成为了美容沙龙等广告的吉祥物。",
+        "zhHant": "以擁有美腿的寶可夢為人所知，成了美容沙龍等廣告的吉祥物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "优美的脚踢招式的行家。就连搏击冠军也能用一招脚踢将对方击倒。",
+        "zhHant": "動作優美的踢技高手。就算是面對搏擊冠軍，也能一擊將對方打倒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "是具有攻击性的宝可梦，也是脚踢的高手。每次踢起对手时都会高声大笑。",
+        "zhHant": "攻擊性很強的寶可夢，同時也是踢腿高手。每次踢飛對手時都會高聲大笑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "让人畏惧的宝可梦。拥有苗条的双腿和残忍的心，会毫不留情地狠踩敌人。",
+        "zhHant": "讓人畏懼的寶可夢。擁有苗條的雙腿和殘忍的心，會毫不留情地狠踩敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "用又尖又硬的脚尖施展脚踢，朝对手的身体和心灵留下无法磨灭的创伤。",
+        "zhHant": "用又尖又硬的腳尖施展踢擊，朝對手的身體和心靈留下無法磨滅的創傷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "虽然性情高傲且具有攻击性，但据说只要摸摸它果蒂的冠，它就会立刻变得很温顺。",
+        "zhHant": "雖然性情高傲且攻擊性強，但據說只要摸摸牠果蒂的冠，牠立刻會變得很溫順。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "用苗条的双腿施展优雅而猛烈的踢技。敌视狂欢浪舞鸭。",
+        "zhHant": "會用苗條的雙腿使出優雅而猛烈的踢技招呼對手。對狂歡浪舞鴨採敵視的態度。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "甜竹竹",
+        "sprite": "761Bounsweet",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "甜舞妮",
+        "sprite": "762Steenee",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 18,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "甜冷美后",
+        "sprite": "763Tsareena",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Move",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "763Tsareena Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 72,
+      "attack": 120,
+      "defense": 98,
+      "specialAttack": 50,
+      "specialDefense": 98,
+      "speed": 72
+    },
+    "baseStatTotal": 510,
+    "abilityPool": [
+      "叶子防守",
+      "女王的威严",
+      "甜幕"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "甜冷美后",
+    "sourceName": "0763-tsareena.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

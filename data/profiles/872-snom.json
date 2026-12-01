@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "snom",
+  "nationalDex": 872,
+  "pageTitle": "雪吞虫",
+  "names": {
+    "zh": "雪吞虫",
+    "ja": "ユキハミ",
+    "en": "Snom"
+  },
+  "category": "虫宝宝宝可梦",
+  "types": [
+    "ice",
+    "bug"
+  ],
+  "typeNames": [
+    "冰",
+    "虫"
+  ],
+  "heightM": 0.3,
+  "weightKg": 3.8,
+  "abilities": [
+    {
+      "name": "鳞粉",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "冰鳞粉",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 190,
+  "baseExperience": 37,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "雪吞蟲是一隻類似蛾類幼蟲的寶可夢，渾身雪白，眼睛是兩個黑點。雪吞蟲的身上覆蓋着冰晶，有兩個肉球狀的口器。",
+  "baseStats": {
+    "values": {
+      "hp": 30,
+      "attack": 25,
+      "defense": 35,
+      "specialAttack": 45,
+      "specialDefense": 30,
+      "speed": 20
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 185
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "能吐出带着冷气的丝。会用丝把自己挂在树枝上一边装成冰柱一边睡觉。",
+        "zhHant": "能吐出帶著冷氣的絲。會用絲把自己掛在樹枝上，一邊裝成冰柱一邊睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会吃地面上的积雪。吃得越多，背上的刺就会长得越挺拔。",
+        "zhHant": "會吃地面上的積雪。吃得越多，背上的刺就會長得越挺拔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "地面的积雪是它的食物。尤其喜爱刚下的松软白雪，会朝着山顶一路吃过去。",
+        "zhHant": "地面的積雪是牠的主食。對新下的鬆軟白雪情有獨鍾，會朝著山頂一路吃過去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会吃掉雪来获得寒气，并利用体内的器官加强冰冷的程度，以此来制作如冰柱般的尖刺。",
+        "zhHant": "會吃掉雪來獲得寒氣，並利用體內的器官使其變得更加冰冷，好讓牠能做出如冰柱般的尖刺。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "雪吞虫",
+        "sprite": "872Snom",
+        "types": [
+          "ice",
+          "bug"
+        ],
+        "typeNames": [
+          "冰",
+          "虫"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "雪绒蛾",
+        "sprite": "873Frosmoth",
+        "types": [
+          "ice",
+          "bug"
+        ],
+        "typeNames": [
+          "冰",
+          "虫"
+        ],
+        "evolutionMethod": {
+          "type": "Affection",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "872Snom Dream.png",
+    "872Snom Dream 1.png",
+    "872Snom Dream 2.png",
+    "872Snom Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 30,
+      "attack": 25,
+      "defense": 35,
+      "specialAttack": 45,
+      "specialDefense": 30,
+      "speed": 20
+    },
+    "baseStatTotal": 185,
+    "abilityPool": [
+      "鳞粉",
+      "冰鳞粉"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "雪吞虫",
+    "sourceName": "0872-snom.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

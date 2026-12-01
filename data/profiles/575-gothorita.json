@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "gothorita",
+  "nationalDex": 575,
+  "pageTitle": "哥德小童",
+  "names": {
+    "zh": "哥德小童",
+    "ja": "ゴチミル",
+    "en": "Gothorita"
+  },
+  "category": "操纵宝可梦",
+  "types": [
+    "psychic"
+  ],
+  "typeNames": [
+    "超能力"
+  ],
+  "heightM": 0.7,
+  "weightKg": 18,
+  "abilities": [
+    {
+      "name": "察觉",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "好勝",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "踩影",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "人型"
+  ],
+  "catchRate": 100,
+  "baseExperience": 137,
+  "eggCycles": 20,
+  "genderCode": 191,
+  "color": "紫",
+  "summary": "哥德小童的身体大部分由黑色组成，脸部是浅紫色的。牠的瞳孔呈亮蓝色，拥有一个红色的小嘴。头部两旁都有一个類似黑色髮髻的球形結構，上面分别有四个蝴蝶结，颈部与腹部中也都有白色的蝴蝶结。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 45,
+      "defense": 70,
+      "specialAttack": 75,
+      "specialDefense": 85,
+      "speed": 55
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 390
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "会用催眠术来操纵宝可梦和人类。各地都留有在睡梦中被哥德小童带走的民间故事。",
+        "zhHant": "會用催眠術操縱寶可夢和人類。各地都有著在睡夢之中被哥德小童帶走的民間故事。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "星光是其力量的来源。到了夜里就会用精神力量让石头浮起，按星星的分布排列。",
+        "zhHant": "星光是力量的泉源。一到夜晚就會以精神力量讓石頭浮起，按星星的分布排列。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "世间流传着很多这样的说法，它们会在星光闪烁的夜晚，操纵睡着的孩子，耍着玩。",
+        "zhHant": "在過去留下的許多傳聞中，牠會在星光閃耀的夜裡，控制沉沉睡去的小孩來玩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "星光是其力量的来源。到了夜里就会用精神力量让石头浮起，按星星的分布排列。",
+        "zhHant": "星光是力量的泉源。一到夜晚就會以精神力量讓石頭浮起，按星星的分布排列。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "世间流传着很多这样的说法，它们会在星光闪烁的夜晚，操纵睡着的孩子，耍着玩。",
+        "zhHant": "在過去留下的許多傳聞中，牠會在星光閃耀的夜裡，控制沉沉睡去的小孩來玩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "星光是其力量的来源。到了夜里就会用精神力量让石头浮起，按星星的分布排列。",
+        "zhHant": "星光是力量的泉源。一到夜晚就會以精神力量讓石頭浮起，按星星的分布排列。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "世间流传着很多这样的说法，它们会在星光闪烁的夜晚，操纵睡着的孩子，耍着玩。",
+        "zhHant": "在過去留下的許多傳聞中，牠會在星光閃耀的夜裡，控制沉沉睡去的小孩來玩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "据说会在星光闪耀的夜晚把睡着的孩子们带走。也有人称它为惩罚魔女。",
+        "zhHant": "據說會在星光閃耀的夜裡把睡著的孩子們帶走。也有人稱牠為制裁魔女。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "哥德小童的精神力量似乎会在星光闪耀的夜晚达到最高点。它与宇宙的关系至今不明。",
+        "zhHant": "哥德小童的精神力量似乎會在星光閃耀的夜晚達到最高點。牠與宇宙的關係至今不明。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "一定要当心星光闪耀的夜晚。因为它会使用催眠术让小孩睡着并把对方带走。",
+        "zhHant": "一定要小心星光閃閃的夜晚。因為牠會帶走被牠施了催眠術而睡著的小孩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会使用精神力量把小石子排列成星座的形状。有些人认为它是从宇宙来的。",
+        "zhHant": "會使用精神力量把小石子排列成星座的形狀。有些人認為牠是從宇宙來的。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "哥德宝宝",
+        "sprite": "574Gothita",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "哥德小童",
+        "sprite": "575Gothorita",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "哥德小姐",
+        "sprite": "576Gothitelle",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 41,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "gothorita-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "《黑2白2》攻略书的哥德小童",
+      "levelText": "32",
+      "originalTrainer": "主角",
+      "games": "B2W2",
+      "region": "所有版本",
+      "period": "2012年8月9日~2013年7月31日\n2012年11月11日~2013年7月31日\n2012年11月22日~2013年7月25日\n2012年12月14日~2013年8月31日",
+      "details": "雄性，踩影，封印*，连入之森捕捉",
+      "contextLabels": [
+        "超能力",
+        "超能力"
+      ],
+      "fields": [
+        "《黑2白2》攻略书的哥德小童",
+        "32",
+        "主角",
+        "B2W2",
+        "所有版本",
+        "2012年8月9日~2013年7月31日\n2012年11月11日~2013年7月31日\n2012年11月22日~2013年7月25日\n2012年12月14日~2013年8月31日",
+        "雄性，踩影，封印*，连入之森捕捉"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "575Gothorita Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 45,
+      "defense": 70,
+      "specialAttack": 75,
+      "specialDefense": 85,
+      "speed": 55
+    },
+    "baseStatTotal": 390,
+    "abilityPool": [
+      "察觉",
+      "好勝",
+      "踩影"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "哥德小童",
+    "sourceName": "0575-gothorita.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

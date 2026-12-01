@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "morelull",
+  "nationalDex": 755,
+  "pageTitle": "睡睡菇",
+  "names": {
+    "zh": "睡睡菇",
+    "ja": "ネマシュ",
+    "en": "Morelull"
+  },
+  "category": "发光宝可梦",
+  "types": [
+    "grass",
+    "fairy"
+  ],
+  "typeNames": [
+    "草",
+    "妖精"
+  ],
+  "heightM": 0.2,
+  "weightKg": 1.5,
+  "abilities": [
+    {
+      "name": "发光",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "孢子",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "雨盘",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物"
+  ],
+  "catchRate": 190,
+  "baseExperience": 57,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "睡睡菇是一只小蘑菇。牠的白色菌体是牠的头部，长着一双黑色的小眼睛。菌体上方生长着一大二小三只伞盖，伞盖边缘是紫色的，呈波浪形纹路，小伞盖的其余部分为淡淡的紫色，大伞盖的则相对偏红。牠身体下部有着微微显绿色的根，有三个分叉与大地相连，这是牠用来行动和吸收营养的部分。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 35,
+      "defense": 55,
+      "specialAttack": 65,
+      "specialDefense": 75,
+      "speed": 15
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 285
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "在周围到处撒播一闪一闪发着光的孢子。看到这个光的都会陷入沉睡中。",
+        "zhHant": "在周圍到處散播一閃一閃發著光的孢子。看到這個光的都會陷入沉睡中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "白天一边睡觉一边从树根吸取养分。会在晚上醒来，走路寻找新的树木。",
+        "zhHant": "在白天會一邊睡覺一邊從樹根吸取養分。到了晚上醒來，出走尋找新的樹木。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "在周围到处撒发光的孢子。虽然危险，但去睡睡菇居住的森林进行夜巡很受人们欢迎。",
+        "zhHant": "會向四周散佈發光的孢子。雖然危險，但在睡睡菇棲息的森林舉行的夜遊行程很受人們歡迎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "喜欢阴暗潮湿的地方。到了夜里，蘑菇伞下储满的孢子就会发光。",
+        "zhHant": "喜歡陰暗潮濕的地方。到了夜裡，菇傘下塞得滿滿的孢子就會發光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "头上的蘑菇伞非常好吃，虽然会被森林中的宝可梦吃掉，但是过了一晚上就会再生。",
+        "zhHant": "頭上的蘑菇傘非常好吃，雖然會被森林中的寶可夢吃掉，但是過了一晚上就會再生。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "白天也生活在昏暗的森林里。会一边闪烁一边散播发光的孢子来让敌人陷入沉睡。",
+        "zhHant": "白天也生活在昏暗的森林裡。會一邊閃爍一邊散播發著光的孢子來讓敵人陷入沉睡。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "睡睡菇",
+        "sprite": "755Morelull",
+        "types": [
+          "grass",
+          "fairy"
+        ],
+        "typeNames": [
+          "草",
+          "妖精"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "燈罩夜菇",
+        "sprite": "756Shiinotic",
+        "types": [
+          "grass",
+          "fairy"
+        ],
+        "typeNames": [
+          "草",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 24,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "755Morelull Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 35,
+      "defense": 55,
+      "specialAttack": 65,
+      "specialDefense": 75,
+      "speed": 15
+    },
+    "baseStatTotal": 285,
+    "abilityPool": [
+      "发光",
+      "孢子",
+      "雨盘"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "睡睡菇",
+    "sourceName": "0755-morelull.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

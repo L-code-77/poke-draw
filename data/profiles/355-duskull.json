@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "duskull",
+  "nationalDex": 355,
+  "pageTitle": "夜巡灵",
+  "names": {
+    "zh": "夜巡灵",
+    "ja": "ヨマワル",
+    "en": "Duskull"
+  },
+  "category": "渡魂宝可梦",
+  "types": [
+    "ghost"
+  ],
+  "typeNames": [
+    "幽灵"
+  ],
+  "heightM": 0.8,
+  "weightKg": 15,
+  "abilities": [
+    {
+      "name": "飘浮",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "察觉",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "不定形"
+  ],
+  "catchRate": 190,
+  "baseExperience": 97,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "黑",
+  "summary": "夜巡灵有一個類似人類顱骨的面具，面具頂端為尖端，有三顆牙齒和兩個大眼窩，眼窩裡有著黑色的身體和一隻紅色的眼睛。牠頭上有著鬼火狀的部分連著頭部，背後有兩個形似股骨狀的白色印記，兩手較短闊且一直貼著身後。在牠身體下方有著雲朵狀的腳。",
+  "baseStats": {
+    "values": {
+      "hp": 20,
+      "attack": 40,
+      "defense": 90,
+      "specialAttack": 30,
+      "specialDefense": 90,
+      "speed": 25
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 295
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "无论多厚的墙壁都能穿过。一旦被盯上，就会一直被追着，直到第二天早上太阳升起。",
+        "zhHant": "無論多厚的牆壁都能穿過。一旦被牠盯上，就會一直被追著，直到第二天早上太陽升起。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "隐匿在深夜的黑暗中，四处游荡着。传说，那些被妈妈斥责的坏孩子会被夜巡灵给拐走。",
+        "zhHant": "在深夜的黑暗中遊蕩著。傳說那些會被媽媽罵的壞孩子會被夜巡靈給拐走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "会让身体变透明，然后偷偷地靠近猎物。拥有穿过厚墙壁的能力。",
+        "zhHant": "會讓身體變透明，然後偷偷地靠近獵物。擁有穿過厚牆壁的能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "被牠那鲜红的独眼一瞪，即使是强壮的大人，身体也会瞬间无法动弹。会隐身在黑夜中到处游走，具有夜行习惯。"
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "会无止境地追逐猎物。性格十分执着，但是太阳升起后就会放弃。",
+        "zhHant": "會無止境地追逐獵物。個性非常執著，但是當太陽出來時就會放棄。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "非常喜欢小孩子的哭声。能够穿过厚厚的墙壁，把屋里的坏孩子吓哭。"
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "据说，一旦发现不听话的孩子，就会在深夜将其带去某个地方。",
+        "zhHant": "據說一旦發現不聽話的孩子，牠就會在深夜裡把那個孩子帶去某個不知名的地方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "非常喜欢小孩子的哭声。能够穿过厚厚的墙壁，把屋里的坏孩子吓哭。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "非常喜欢小孩子的哭声。能够穿过厚厚的墙壁，把屋里的坏孩子吓哭。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会无止境地追逐猎物。性格十分执着，但是太阳升起后就会放弃。",
+        "zhHant": "會無止盡地追逐獵物。個性非常執著，但是當太陽出來時就會放棄。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "据说，一旦发现不听话的孩子，就会在深夜将其带去某个地方。",
+        "zhHant": "據說一旦發現不聽話的孩子，牠就會在深夜裡把那個孩子帶去某個不知名的地方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "无论多厚的墙壁都能穿过。一旦被盯上，就会一直被追着，直到第二天早上太阳升起。",
+        "zhHant": "無論多厚的牆壁都能穿過。一旦被牠盯上，就會一直被追著，直到第二天早上太陽升起。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "隐匿在深夜的黑暗中，四处游荡着。传说，那些被妈妈斥责的坏孩子会被夜巡灵给拐走。",
+        "zhHant": "在深夜的黑暗中遊蕩著。傳說那些會被媽媽罵的壞孩子會被夜巡靈給拐走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "据说，一旦发现不听话的孩子，就会在深夜将其带去某个地方。",
+        "zhHant": "據說一旦發現不聽話的孩子，牠就會在深夜裡把那個孩子帶去某個不知名的地方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会让身体变透明，然后偷偷地靠近猎物。拥有穿过厚墙壁的能力。",
+        "zhHant": "會讓身體變透明，然後偷偷地靠近獵物。擁有穿過厚牆壁的能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会无止境地追逐猎物。性格十分执着，但是太阳升起后就会放弃。",
+        "zhHant": "會無止境地追逐獵物。個性非常執著，但是當太陽出來時就會放棄。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "洗翠的孩子们个个都相信夜巡灵会在丑时四处徘徊拐走恶童的怪谈。这让他们学会了改正自己的过错。",
+        "zhHant": "洗翠的孩子們個個都相信，夜巡靈會在丑時四處徘徊拐走惡童的怪談。這讓他們學會了改正自己的過錯。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "最爱小孩的生物能量。会为了寻找孩子而在深夜的街上四处徘徊。",
+        "zhHant": "小孩的生物能量是牠的最愛。會為了尋找小孩而在深夜的街上四處徘徊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "被它鲜红的独眼瞪着吸收生物能量时，就会受到恶寒侵袭。",
+        "zhHant": "遭到牠鮮紅的獨眼瞪視並且被吸取生物能量時，會受到嚴重的寒氣侵襲。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "夜巡灵",
+        "sprite": "355Duskull",
+        "types": [
+          "ghost"
+        ],
+        "typeNames": [
+          "幽灵"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "彷徨夜灵",
+        "sprite": "356Dusclops",
+        "types": [
+          "ghost"
+        ],
+        "typeNames": [
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 37,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "黑夜魔灵",
+        "sprite": "477Dusknoir",
+        "types": [
+          "ghost"
+        ],
+        "typeNames": [
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "duskull-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2003年纽约ＰＣ的夜巡灵",
+      "levelText": "45",
+      "originalTrainer": "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+      "games": "RS",
+      "region": "美版",
+      "period": "2003年10月18日~2003年10月24日",
+      "details": null,
+      "contextLabels": [
+        "幽灵"
+      ],
+      "fields": [
+        "2003年纽约ＰＣ的夜巡灵",
+        "45",
+        "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+        "RS",
+        "美版",
+        "2003年10月18日~2003年10月24日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "355Duskull Dream.png",
+    "355Duskull Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 20,
+      "attack": 40,
+      "defense": 90,
+      "specialAttack": 30,
+      "specialDefense": 90,
+      "speed": 25
+    },
+    "baseStatTotal": 295,
+    "abilityPool": [
+      "飘浮",
+      "察觉"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "夜巡灵",
+    "sourceName": "0355-duskull.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

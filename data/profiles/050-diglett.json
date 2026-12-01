@@ -1,0 +1,388 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "diglett",
+  "nationalDex": 50,
+  "pageTitle": "地鼠",
+  "names": {
+    "zh": "地鼠",
+    "ja": "ディグダ",
+    "en": "Diglett"
+  },
+  "category": "鼹鼠宝可梦",
+  "types": [
+    "ground"
+  ],
+  "typeNames": [
+    "地面"
+  ],
+  "heightM": 0.2,
+  "weightKg": 0.8,
+  "abilities": [
+    {
+      "name": "沙隐",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "沙穴",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "沙之力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 255,
+  "baseExperience": 81,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "地鼠的身體只有橢圓形的褐色頭部和紅色的鼻子，地下部分仍然不为人知。它的皮肤非常薄，所以被光照射后，就会因血液升温而变得虚弱。帕底亚地区的海地鼠乍看之下曾被认为是帕底亚的样子的地鼠。阿罗拉地鼠的外貌和至今为止已经发现的地鼠类似，但它的头部生长着像头发一样的金属质地的胡须。胡须坚硬但可弯曲，发挥着感应器的功能。",
+  "baseStats": {
+    "values": {
+      "hp": 10,
+      "attack": 55,
+      "defense": 25,
+      "specialAttack": 35,
+      "specialDefense": 45,
+      "speed": 95
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 265
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "在地下较浅的地方移动。被它挖掘过的地面会鼓起来，所以非常容易发现。",
+        "zhHant": "在地下較淺的地方移動。被牠挖掘過的地面會鼓起來，所以非常容易發現。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "在地下１米左右的地方挖洞前进，靠啃食树根之类的东西生存。偶尔会到地面上露个脸。",
+        "zhHant": "在大約１公尺深的地底挖洞前進，靠啃食樹根之類的東西生存。偶爾會到地面上露個臉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "喜欢阴暗的地方。大部分时间都待在地下，只有在洞窟里会经常探头出来。",
+        "zhHant": "喜歡待在陰暗的地方。大部分時間都待在地下，只有在洞窟裡會經常探頭出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "皮肤非常薄，所以被光照射后，就会因血液升温而变得虚弱。",
+        "zhHant": "皮膚非常薄，所以被光照到時，會因為血液溫度升高而變得虛弱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "地鼠经过之后的土壤会得到适当的翻动，成为最适合耕种的田地。",
+        "zhHant": "地鼠經過之後的土壤會得到適當的翻動，成為最適合耕種的田地。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在地下挖洞前进，咬食树根。在阳光不刺眼的时候也会出现在地面上。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "几乎所有农户都在培育地鼠。因为被地鼠挖过洞的土地等于已经被很好地耕耘了一遍，所以能长出美味的蔬菜。",
+        "zhHant": "幾乎所有的農家都有培育地鼠。因為被地鼠挖過洞的土地等於經過了適度的耕耘，能夠種出美味的蔬菜。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "在地下较浅的地方移动。被它挖掘过的地面会鼓起来，所以非常容易发现。",
+        "zhHant": "在地下較淺的地方移動。被牠挖掘過的地面會鼓起來，所以非常容易發現。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "在地下１米左右的地方挖洞前进，靠啃食树根之类的东西生存。偶尔会到地面上露个脸。",
+        "zhHant": "在大約１公尺深的地底挖洞前進，靠啃食樹根之類的東西生存。偶爾會到地面上露個臉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "在地下生活的宝可梦。由于长年待在阴暗的地下，所以不喜欢明亮的太阳光。",
+        "zhHant": "生活在地底下的寶可夢。由於一直待在陰暗的地下，所以不喜歡明亮的太陽光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "皮肤非常薄，所以被光照射后，就会因血液升温而变得虚弱。",
+        "zhHant": "皮膚非常薄，所以被光照到時，會因為血液溫度升高而變得虛弱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "地鼠经过之后的土壤会得到适当的翻动，成为最适合耕种的田地。",
+        "zhHant": "地鼠經過之後的土壤會得到適當的翻動，成為最適合耕種的田地。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "在地下生活的宝可梦。由于长年待在阴暗的地下，所以不喜欢明亮的太阳光。",
+        "zhHant": "生活在地底下的寶可夢。由於一直待在陰暗的地下，所以不喜歡明亮的太陽光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "在地下生活的宝可梦。由于长年待在阴暗的地下，所以不喜欢明亮的太阳光。",
+        "zhHant": "生活在地底下的寶可夢。由於一直待在陰暗的地下，所以不喜歡明亮的太陽光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "在地下１米左右的地方挖洞前进，靠啃食树根之类的东西生存。偶尔会到地面上露个脸。",
+        "zhHant": "在大約１公尺深的地底挖洞前進，靠啃食樹根之類的東西生存。偶爾會到地面上露個臉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "皮肤非常薄，所以被光照射后，就会因血液升温而变得虚弱。",
+        "zhHant": "皮膚非常薄，所以被光照到時，會因為血液溫度升高而變得虛弱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "几乎所有农户都在培育地鼠。因为被地鼠挖过洞的土地等于已经被很好地耕耘了一遍，所以能长出美味的蔬菜。",
+        "zhHant": "幾乎所有的農家都有培育地鼠。因為被地鼠挖過洞的土地等於經過了適度的耕耘，能夠種出美味的蔬菜。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "在地下啃食树根。因有些品种的蔬菜会遭其啃食，是可能对农户造成灾害的宝可梦。",
+        "zhHant": "會在地下嚼食樹根。根據種植的蔬菜品種不同，有時會對農家造成災害的寶可夢。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "地鼠会疏松栖息的土地，其粪便也会让土壤肥沃，所以很多农户会精心培育它们。",
+        "zhHant": "地鼠棲息的土地會被翻掘，並因糞便而變得肥沃，所以很多農戶把牠們當成寶貝培育著。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "会在地下挖掘隧道移动。由于讨厌光线，所以会在太阳落山后来到地上。",
+        "zhHant": "會在地下挖隧道來移動。由於討厭陽光，所以總是在太陽下山後才來到地上。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "农户会在农作物周围种上地鼠喜食的树木，并以此来让它们耕作土地哦。",
+        "zhHant": "農民們會在農作物周圍種上地鼠喜歡的樹木，藉此讓牠們來耕作土地。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "喜欢阴暗的地方。大部分时间都待在地下，只有在洞窟里会经常探头出来。",
+        "zhHant": "喜歡待在陰暗的地方。大部分時間都待在地下，只有在洞窟裡會經常探頭出來。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "地鼠经过之后的土壤会得到适当的翻动，成为最适合耕种的田地。",
+        "zhHant": "地鼠經過之後的土壤會得到適當的翻動，成為最適合耕種的田地。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "在地下较浅的地方移动。被它挖掘过的地面会鼓起来，所以非常容易发现。",
+        "zhHant": "在地下較淺的地方移動。被牠挖掘過的地面會鼓起來，所以非常容易發現。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "在地下生活的宝可梦。由于长年待在阴暗的地下，所以不喜欢明亮的太阳光。",
+        "zhHant": "生活在地底下的寶可夢。由於一直待在陰暗的地下，所以不喜歡明亮的太陽光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "在地下１米左右的地方挖洞前进，靠啃食树根之类的东西生存。偶尔会到地面上露个脸。",
+        "zhHant": "在大約１公尺深的地底挖洞前進，靠啃食樹根之類的東西生存。偶爾會到地面上露個臉。",
+        "plain": "（阿罗拉的样子）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "皮肤非常薄，所以被光照射后，就会因血液升温而变得虚弱。",
+        "zhHant": "皮膚非常薄，所以被光照到時，會因為血液溫度升高而變得虛弱。",
+        "plain": "（阿罗拉的样子）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "地鼠",
+        "sprite": "050Diglett",
+        "types": [
+          "ground"
+        ],
+        "typeNames": [
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "三地鼠",
+        "sprite": "051Dugtrio",
+        "types": [
+          "ground"
+        ],
+        "typeNames": [
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 26,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "diglett-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "电视台的地鼠",
+      "levelText": "10",
+      "originalTrainer": "썬문",
+      "games": "SM",
+      "region": "韓版",
+      "period": "2017年5月2日~2017年6月30日",
+      "details": "阿罗拉的样子",
+      "contextLabels": [
+        "地面",
+        "钢"
+      ],
+      "fields": [
+        "电视台的地鼠",
+        "10",
+        "썬문",
+        "SM",
+        "韓版",
+        "2017年5月2日~2017年6月30日",
+        "阿罗拉的样子"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "050Diglett.png",
+    "050Diglett-Alola.png",
+    "050Diglett Dream.png",
+    "050Diglett Dream 3.png",
+    "050Diglett Dream 4.png",
+    "050Diglett Dream 1.png",
+    "050Diglett Dream 2.png",
+    "050Diglett-Alola Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 10,
+      "attack": 55,
+      "defense": 25,
+      "specialAttack": 35,
+      "specialDefense": 45,
+      "speed": 95
+    },
+    "baseStatTotal": 265,
+    "abilityPool": [
+      "沙隐",
+      "沙穴",
+      "沙之力"
+    ],
+    "speciesTags": [
+      "regional-form",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "地鼠",
+    "sourceName": "0050-diglett.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

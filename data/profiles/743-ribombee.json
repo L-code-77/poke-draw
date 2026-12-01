@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "ribombee",
+  "nationalDex": 743,
+  "pageTitle": "蝶结萌虻",
+  "names": {
+    "zh": "蝶结萌虻",
+    "ja": "アブリボン",
+    "en": "Ribombee"
+  },
+  "category": "蜂虻宝可梦",
+  "types": [
+    "bug",
+    "fairy"
+  ],
+  "typeNames": [
+    "虫",
+    "妖精"
+  ],
+  "heightM": 0.2,
+  "weightKg": 0.5,
+  "abilities": [
+    {
+      "name": "采蜜",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "鳞粉",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "甜幕",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫",
+    "妖精"
+  ],
+  "catchRate": 75,
+  "baseExperience": 162,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "蝶结萌虻是一只小精灵一样的、体型小巧的宝可梦。牠拥有一双黑色的大眼睛，眼里有方形的瞳孔。身体大部分是淡黄色的，而脸和腹部是奶油色的，脸上的奶油色构成了类似于心形的样子。牠脖子上有一圈咖啡色的绒毛，如同一条长围巾，而两端类似于缎带。一对大大的翅膀形似蝶翼，通体透明，靠近身体的一端有花瓣状的可可色花纹。四只脚尤为细长，形状酷似音符，而头顶有一对梭子状的触角。相比萌虻，牠的翅膀更像蝴蝶的翅膀，而原本尖锐的口器变成了小妖精一样小巧的嘴。整体上看，牠更像一只蝴蝶，而不像{{wp|虻}}。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 55,
+      "defense": 60,
+      "specialAttack": 95,
+      "specialDefense": 70,
+      "speed": 124
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 464
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "把花粉做成圆形的团子。可以食用或战斗中使用，有许多的种类哦。",
+        "zhHant": "把花粉揉成圓形，做成花粉團。花粉團從食用到戰鬥用，分成很多種類哦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "蝶结萌虻的花粉团里也有富含营养的东西。有时候也作为营养补给品出售。",
+        "zhHant": "蝶結萌虻做出來的花粉團中有些含有豐富的營養。有時還會被當成營養補給品出售。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "因为花粉会湿，所以讨厌下雨。如果开始阴云密布了，就会静静地躲在树洞里不行动。",
+        "zhHant": "討厭下雨，因為花粉會濕掉。當天上烏雲密佈的時候，牠會靜靜地躲在樹洞裡不動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "能够从湿度和风向预测天气状况。只有在持续晴天的时候才能看见它的样子。",
+        "zhHant": "能從濕度及風向預測天氣。只有在天氣持續放晴的時候才能見到牠的身影。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "用花粉和花蜜制作团子。依调配的种类和剂量不同，团子的效果也不一样。",
+        "zhHant": "用花粉和花蜜製作團子。依調配的種類和劑量不同，團子的效果也不一樣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "最讨厌雨水弄湿自己。因为伽勒尔地区阴天居多，所以很难见得到它的身影。",
+        "zhHant": "最討厭雨水弄濕自己。因為伽勒爾地區陰天居多，所以很難見得到牠的身影。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "只要感受到人和宝可梦失落的情绪，便会送上自制的花粉团来为其打气。",
+        "zhHant": "只要感覺到人類或寶可夢沮喪的情緒，就會送上自製的花粉團來為其打氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "被称为高手的蝶结萌虻所制作的花粉团能消除疲倦，因此是很受欢迎的商品。",
+        "zhHant": "有高手之稱的蝶結萌虻所製作的花粉團能消除疲勞，因此是很受歡迎的商品。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "萌虻",
+        "sprite": "742Cutiefly",
+        "types": [
+          "bug",
+          "fairy"
+        ],
+        "typeNames": [
+          "虫",
+          "妖精"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "蝶结萌虻",
+        "sprite": "743Ribombee",
+        "types": [
+          "bug",
+          "fairy"
+        ],
+        "typeNames": [
+          "虫",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 25,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "743Ribombee Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 55,
+      "defense": 60,
+      "specialAttack": 95,
+      "specialDefense": 70,
+      "speed": 124
+    },
+    "baseStatTotal": 464,
+    "abilityPool": [
+      "采蜜",
+      "鳞粉",
+      "甜幕"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "蝶结萌虻",
+    "sourceName": "0743-ribombee.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,436 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "golduck",
+  "nationalDex": 55,
+  "pageTitle": "哥达鸭",
+  "names": {
+    "zh": "哥达鸭",
+    "ja": "ゴルダック",
+    "en": "Golduck"
+  },
+  "category": "鸭宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 1.7,
+  "weightKg": 76.6,
+  "abilities": [
+    {
+      "name": "湿气",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "无关天气",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "悠游自如",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "陆上"
+  ],
+  "catchRate": 75,
+  "baseExperience": 174,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "哥達鴨的身体是蓝色的，额头有个红色的珠子，眼睛虽小但炯炯有神。它的鴨嘴窄且尖，頭頂長出了四根尖刺狀凸起。它的四肢修長，手有三根指頭，腳有四根趾其中一根朝後。手指和腳趾間的蹼呈白色，有着长长的尾巴。",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 82,
+      "defense": 78,
+      "specialAttack": 95,
+      "specialDefense": 80,
+      "speed": 85
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 500
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "因为手掌变成了蹼，所以它很擅长游泳。能在湖泊之类的地方看到它优雅的身姿。",
+        "zhHant": "因為手掌上長著蹼，所以很擅長游泳。能在湖泊之類的地方看到牠優雅的身影。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "傍晚时分，它在湖边优雅游泳的身影，被人误认为是河童。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "它靠修长的四肢和发达的大脚蹼在湖里优雅地游泳。",
+        "zhHant": "會用修長的四肢以及功能發達的巨大水蹼在湖面上優雅地游泳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "当它靠着带有蹼的修长手脚全力游泳时，不知为何额头会闪闪发光。",
+        "zhHant": "當牠用帶有水蹼的修長手腳全力游泳時，不知為何額頭會閃閃發光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "黄昏时会在水边出没。据说额头奇异地发光时，它就能自如地使用神通力。",
+        "zhHant": "黃昏時會在水邊出沒。據說當額頭發出奇異光亮時，牠就能自如地使用神力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "喜欢水流平稳的河川与湖泊。它游泳的姿态非常优雅。",
+        "zhHant": "喜歡水流平穩的河川和湖泊。泳姿相當地優雅。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "手脚上的蹼和流线型的身体使它能以惊人的速度在水里游动。速度绝对比金牌运动员快得多。",
+        "zhHant": "手腳上的蹼和流線型的身體使牠能以驚人的速度在水中游動。速度絕對比金牌運動員快得多。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "游动的速度在宝可梦里是最快的。即使是在狂风巨浪的大海里也不怕。有时也会去救遭遇船难的人们。",
+        "zhHant": "游動的速度是寶可夢裡最快的。即使在狂風巨浪的大海裡也不怕。有時也會去拯救遭遇船難的人們。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "非常擅长游泳的哥达鸭，曾经陪游泳选手一起特训。当额头闪耀光芒时就能使出神通力。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "因为手掌变成了蹼，所以它很擅长游泳。能在湖泊之类的地方看到它优雅的身姿。",
+        "zhHant": "因為手掌上長著蹼，所以很擅長游泳。能在湖泊之類的地方看到牠優雅的身影。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "傍晚时分，它在湖边优雅游泳的身影，被人误认为是河童。"
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "栖息在湖里的宝可梦。游泳速度快过世界级的游泳运动员。",
+        "zhHant": "棲息在湖裡的寶可夢。游泳的速度比世界級的游泳選手還要快。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "手脚上发达的蹼赐予了它惊人的速度。是最擅长游泳的宝可梦。",
+        "zhHant": "手腳上的水蹼功能發達，讓牠在游泳時能發揮出驚人的速度。是最擅長游泳的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "经常可以看到牠使用手掌上发达的蹼有活力且优美地游泳的姿态。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "当它靠着带有蹼的修长手脚全力游泳时，不知为何额头会闪闪发光。",
+        "zhHant": "當牠用帶有水蹼的修長手腳全力游泳時，不知為何額頭會閃閃發光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "黄昏时会在水边出没。据说额头奇异地发光时，它就能自如地使用神通力。",
+        "zhHant": "黃昏時會在水邊出沒。據說當額頭發出奇異光亮時，牠就能自如地使用神力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "经常可以看到牠使用手掌上发达的蹼有活力且优美地游泳的姿态。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "额头发出怪异的光芒时，哥达鸭身上的力量就会100%释放出来。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "黄昏时会在水边出没。据说额头奇异地发光时，它就能自如地使用神通力。",
+        "zhHant": "黃昏時會在水邊出沒。據說當額頭發出奇異光亮時，牠就能自如地使用神力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "因为手掌变成了蹼，所以它很擅长游泳。能在湖泊之类的地方看到它优雅的身姿。",
+        "zhHant": "因為手掌上長著蹼，所以很擅長游泳。能在湖泊之類的地方看到牠優雅的身影。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "手脚上的蹼和流线型的身体使它能以惊人的速度在水里游动。速度绝对比金牌运动员快得多。",
+        "zhHant": "手腳上的蹼和流線型的身體使牠能以驚人的速度在水中游動。速度絕對比金牌運動員快得多。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "游动的速度在宝可梦里是最快的。即使是在狂风巨浪的大海里也不怕。有时也会去救遭遇船难的人们。",
+        "zhHant": "游動的速度是寶可夢裡最快的。即使在狂風巨浪的大海裡也不怕。有時也會去拯救遭遇船難的人們。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "据说戴着额头红色的部分就会被赋予神通力，过去也曾因此被人类过度捕捉。",
+        "zhHant": "據說只有持有牠前額的紅色部分就會被授予神通力。這讓牠曾有過被濫捕的過去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "在湖边游来游去，在岸边静静地啃食捕捉到的鱼宝可梦。",
+        "zhHant": "在湖邊游來游去，在岸邊靜靜地吃著捕捉到的魚寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "即便是游得很快的鱼宝可梦，它也能用定身法定住其行动，并轻易地进行捕捉。",
+        "zhHant": "即使面對游得很快的魚寶可夢，也能用定身法停住對方的動作，輕易地捕捉獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "游泳专家。能灵活地摇摆长尾巴，游上整整２天。",
+        "zhHant": "游泳專家。能靈活地擺動長長的尾巴，連續游上整整２天。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "它靠修长的四肢和发达的大脚蹼在湖里优雅地游泳。",
+        "zhHant": "會用修長的四肢以及功能發達的巨大水蹼在湖面上優雅地游泳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "生活在水流平稳的河里。会用长长的手脚划水，展现自己优雅的泳姿。",
+        "zhHant": "生活在水流平穩的河川裡。會用長長的手腳划水，展現自己優雅的泳姿。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "古老的故事中说，它会把污染河水的人类拖进水中带走。",
+        "zhHant": "民間故事裡相傳，牠會把弄髒河川的人類拖進水裡帶走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "栖息在湖里的宝可梦。游泳速度快过世界级的游泳运动员。",
+        "zhHant": "棲息在湖裡的寶可夢。游泳的速度比世界級的游泳選手還要快。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "手脚上发达的蹼赐予了它惊人的速度。是最擅长游泳的宝可梦。",
+        "zhHant": "手腳上的水蹼功能發達，讓牠在游泳時能發揮出驚人的速度。是最擅長游泳的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "躯体强健，且手脚皆生有蹼，因此得以不惧汹涌波涛，在海中破浪悠游。",
+        "zhHant": "軀體強健，且手腳皆生有蹼，因此得以不懼洶湧波濤，在海中破浪悠游。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "当它靠着带有蹼的修长手脚全力游泳时，不知为何额头会闪闪发光。",
+        "zhHant": "當牠用帶有水蹼的修長手腳全力游泳時，不知為何額頭會閃閃發光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "喜欢水流平稳的河川与湖泊。它游泳的姿态非常优雅。",
+        "zhHant": "喜歡水流平穩的河川和湖泊。泳姿相當地優雅。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "可达鸭",
+        "sprite": "054Psyduck",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "哥达鸭",
+        "sprite": "055Golduck",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 33,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "golduck-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "日本锦标赛的哥达鸭",
+      "levelText": "50",
+      "originalTrainer": "ルイ",
+      "games": "SMUSUM",
+      "region": "日版",
+      "period": "2018年6月9日~2018年6月10日",
+      "details": "雄性，悠游自如，再来一次",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "日本锦标赛的哥达鸭",
+        "50",
+        "ルイ",
+        "SMUSUM",
+        "日版",
+        "2018年6月9日~2018年6月10日",
+        "雄性，悠游自如，再来一次"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "055Golduck Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 82,
+      "defense": 78,
+      "specialAttack": 95,
+      "specialDefense": 80,
+      "speed": 85
+    },
+    "baseStatTotal": 500,
+    "abilityPool": [
+      "湿气",
+      "无关天气",
+      "悠游自如"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "哥达鸭",
+    "sourceName": "0055-golduck.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

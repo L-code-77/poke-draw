@@ -1,0 +1,322 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "corphish",
+  "nationalDex": 341,
+  "pageTitle": "龙虾小兵",
+  "names": {
+    "zh": "龙虾小兵",
+    "ja": "ヘイガニ",
+    "en": "Corphish"
+  },
+  "category": "无赖宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 0.6,
+  "weightKg": 11.5,
+  "abilities": [
+    {
+      "name": "怪力钳",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "硬壳盔甲",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "适应力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "水中3"
+  ],
+  "catchRate": 205,
+  "baseExperience": 111,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "龙虾小兵上体大部分是橙色，腹部是白色，头上有三个尖状突起。",
+  "baseStats": {
+    "values": {
+      "hp": 43,
+      "attack": 80,
+      "defense": 65,
+      "specialAttack": 50,
+      "specialDefense": 35,
+      "speed": 35
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 308
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "原本是生活在国外的宝可梦，后被当做宠物带回国并回归了野性。由于生命力强大，所以数量不断增长。",
+        "zhHant": "原本生活在外國的寶可夢，被當成寵物帶回來後回歸野外。頑強的生命力使得數量不斷增加。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "会用锋利的钳子捕捉猎物。不挑食，所以什么都吃。住在脏水里也无所谓的宝可梦。",
+        "zhHant": "會用鋒利的鉗子捕捉獵物。不挑食，什麼都吃。是住在髒水裡也毫不在意的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "一旦被牠的大钳子给夹到的猎物，不管发生什么事都绝不会放掉。无论在什么场所都很有精神。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "来自外国。生命力很强，即使是在很脏的河川里，数量也会不断增加。",
+        "zhHant": "來自外國，有著頑強生命力的寶可夢。即使河水很髒，也能接連不斷地繁衍後代。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "可以适应任何环境，有着强大生命力的宝可梦。不会放开夹到的猎物。",
+        "zhHant": "能夠適應任何環境，有著頑強生命力的寶可夢。一夾到獵物就不會放手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "从外国引进的宝可梦，现在已经野生化了。不管多么污浊的河水都能适应。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "可以适应任何环境，有着强大生命力的宝可梦。不会放开夹到的猎物。",
+        "zhHant": "能夠適應任何環境，有著頑強生命力的寶可夢。一夾到獵物就不會放手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "有着顽强生命力的宝可梦。不管河里的水有多脏，它都能适应并在那里繁衍生息。",
+        "zhHant": "有著頑強生命力的寶可夢。不論河裡的水有多髒都能適應並繁衍後代。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "有着顽强生命力的宝可梦。不管河里的水有多脏，它都能适应并在那里繁衍生息。",
+        "zhHant": "有著頑強生命力的寶可夢。不論河裡的水有多髒都能適應並繁衍後代。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "可以适应任何环境，有着强大生命力的宝可梦。不会放开夹到的猎物。",
+        "zhHant": "能夠適應任何環境，有著頑強生命力的寶可夢。一夾到獵物就不會放手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "原本是生活在国外的宝可梦，后被当做宠物带回国并回归了野性。由于生命力强大，所以数量不断增长。",
+        "zhHant": "原本生活在外國的寶可夢，被當成寵物帶回來後回歸野外。頑強的生命力使得數量不斷增加。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会用锋利的钳子捕捉猎物。不挑食，所以什么都吃。住在脏水里也无所谓的宝可梦。",
+        "zhHant": "會用鋒利的鉗子捕捉獵物。不挑食，什麼都吃。是住在髒水裡也毫不在意的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "被没有坚持培育的训练家放生了的个体在增加，即使在阿罗拉也变得时常能见到了。",
+        "zhHant": "培育到一半就被訓練家放生的個體越來越多，如今在阿羅拉也能經常見到。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "对环境的适应力非常强。呆在浑浊臭水沟里的大概就是丑丑鱼和这家伙。",
+        "zhHant": "對環境的適應力非常強。會待在混濁的臭水溝裡的，大概只有醜醜魚和這傢伙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "有着顽强生命力的宝可梦。不管河里的水有多脏，它都能适应并在那里繁衍生息。",
+        "zhHant": "有著頑強生命力的寶可夢。不論河裡的水有多髒都能適應並繁衍後代。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "来自于外国的宝可梦，现在已经回归了野生环境。不管多么污浊的河水都能适应。",
+        "zhHant": "來自外國的寶可夢，現在已經回歸了野生環境。不管多麼污濁的河水都能適應。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "可以适应任何环境，有着强大生命力的宝可梦。不会放开夹到的猎物。",
+        "zhHant": "能夠適應任何環境，有著頑強生命力的寶可夢。一夾到獵物就不會放手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "来自外国。生命力很强，即使是在很脏的河川里，数量也会不断增加。",
+        "zhHant": "來自外國，有著頑強生命力的寶可夢。即使河水很髒，也能接連不斷地繁衍後代。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "即使水质很差也不在乎，因此没有其他水宝可梦和它争夺食物，导致其数量不断增加。",
+        "zhHant": "即使水質惡劣也不以為意，因此不會和其他水寶可夢爭奪食物，使得牠們的數量不斷增加。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "龙虾小兵",
+        "sprite": "341Corphish",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "铁螯龙虾",
+        "sprite": "342Crawdaunt",
+        "types": [
+          "water",
+          "dark"
+        ],
+        "typeNames": [
+          "水",
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "corphish-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可公园的龙虾小兵",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2005年3月18日~2005年5月8日",
+      "details": "蛋活动赠送，玩水",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "宝可公园的龙虾小兵",
+        "5",
+        "主角",
+        "RSEFRLG",
+        "日版",
+        "2005年3月18日~2005年5月8日",
+        "蛋活动赠送，玩水"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "341Corphish Dream.png",
+    "341Corphish Dream 1.png",
+    "341Corphish Dream 2.png",
+    "341Corphish Dream 3.png",
+    "341Corphish Dream 4.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 43,
+      "attack": 80,
+      "defense": 65,
+      "specialAttack": 50,
+      "specialDefense": 35,
+      "speed": 35
+    },
+    "baseStatTotal": 308,
+    "abilityPool": [
+      "怪力钳",
+      "硬壳盔甲",
+      "适应力"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "龙虾小兵",
+    "sourceName": "0341-corphish.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

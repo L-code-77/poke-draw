@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "avalugg",
+  "nationalDex": 713,
+  "pageTitle": "冰岩怪",
+  "names": {
+    "zh": "冰岩怪",
+    "ja": "クレベース",
+    "en": "Avalugg"
+  },
+  "category": "冰山宝可梦",
+  "types": [
+    "ice"
+  ],
+  "typeNames": [
+    "冰"
+  ],
+  "heightM": 2,
+  "weightKg": 505,
+  "abilities": [
+    {
+      "name": "我行我素",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "冰冻之躯",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "结实",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "矿物"
+  ],
+  "catchRate": 55,
+  "baseExperience": 180,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "冰岩怪外貌和形体酷似乌龟，全身为冰山所制。它的身体看上去和流冰一样，只要漂在湖上就能拟态。有着一對琥珀色的瞳仁。身体的上半部分总体是平整的，表面有三个裂缝，腹部有很多冰柱。腿部为圆柱形， 脚上有一个尖刺的爪子。洗翠冰岩怪腿部不为冰，而是棕色岩块，嘴边有两片巨大的冰刃。",
+  "baseStats": {
+    "values": {
+      "hp": 95,
+      "attack": 117,
+      "defense": 184,
+      "specialAttack": 44,
+      "specialDefense": 46,
+      "speed": 28
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 514
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "冻住的身体像钢铁一样坚硬。用巨大身躯压碎挡道的东西移动。",
+        "zhHant": "結凍的身體有如鋼鐵般堅硬。用巨大的身體壓碎擋路的東西前進。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "背上驮着几只冰宝生活的样子，简直就像是冰之航空母舰。",
+        "zhHant": "背上背著幾隻冰寶生活的模樣，有如冰打造的航空母艦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "冻住的身体像钢铁一样坚硬。用巨大身躯压碎挡道的东西移动。",
+        "zhHant": "結凍的身體有如鋼鐵般堅硬。用巨大的身體壓碎擋路的東西前進。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "背上驮着几只冰宝生活的样子，简直就像是冰之航空母舰。",
+        "zhHant": "背上背著幾隻冰寶生活的模樣，有如冰打造的航空母艦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "把好几只冰宝驮在背上，混进众多冰山之间，在高纬度的寒冷大海里游动。",
+        "zhHant": "把好幾隻冰寶馱在背上，混進眾多冰山之間，在高緯度的寒冷大海裡游動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "虽然身体的裂缝会因白天的活动而变大，但只要一晚就能全部长好。",
+        "zhHant": "雖然身體的裂縫會因白天的活動而變大，但只要一晚就能全部長好。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "包覆下颚的冰块装甲硬度更胜钢铁，能轻易地击碎岩石。冰岩怪借此铲开厚重积雪，在险峻的山路上猛冲。",
+        "zhHant": "包覆下顎的冰塊裝甲硬度更勝鋼鐵，能輕易地擊碎岩石。冰岩怪藉此剷開厚重積雪，在險峻的山路上猛衝。",
+        "plain": "（洗翠的样子）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "把冰宝驮在背上走动时，即使碰上浩大鲸的群体也会为了避免争斗而让它们先通过。",
+        "zhHant": "把冰寶馱在背上走動時，即使碰上浩大鯨的群體，也會避免爭鬥而讓牠們先通過。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会用巨大的冰之身躯压扁所有碍事的家伙。它漂在海上的样子就像浮冰一样。",
+        "zhHant": "會用巨大的冰之身軀壓扁所有礙事的傢伙。漂在海上的樣子和浮冰沒兩樣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "冻住的身体像钢铁一样坚硬。用巨大身躯压碎挡道的东西移动。",
+        "zhHant": "結凍的身體有如鋼鐵般堅硬。用巨大的身體壓碎擋路的東西前進。",
+        "plain": "（洗翠的样子）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "冰宝",
+        "sprite": "712Bergmite",
+        "types": [
+          "ice"
+        ],
+        "typeNames": [
+          "冰"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "冰岩怪",
+        "sprite": "713Avalugg",
+        "types": [
+          "ice"
+        ],
+        "typeNames": [
+          "冰"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 37,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "713Avalugg.png",
+    "713Avalugg-Hisui.png",
+    "713Avalugg Dream.png",
+    "713Avalugg-Hisui Dream.png",
+    "713Avalugg-Hisui Dream 1.png",
+    "713Avalugg-Hisui Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 95,
+      "attack": 117,
+      "defense": 184,
+      "specialAttack": 44,
+      "specialDefense": 46,
+      "speed": 28
+    },
+    "baseStatTotal": 514,
+    "abilityPool": [
+      "我行我素",
+      "冰冻之躯",
+      "结实"
+    ],
+    "speciesTags": [
+      "regional-form"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "冰岩怪",
+    "sourceName": "0713-avalugg.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,327 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "numel",
+  "nationalDex": 322,
+  "pageTitle": "呆火驼",
+  "names": {
+    "zh": "呆火驼",
+    "ja": "ドンメル",
+    "en": "Numel"
+  },
+  "category": "迟钝宝可梦",
+  "types": [
+    "fire",
+    "ground"
+  ],
+  "typeNames": [
+    "火",
+    "地面"
+  ],
+  "heightM": 0.7,
+  "weightKg": 24,
+  "abilities": [
+    {
+      "name": "迟钝",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "单纯",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "我行我素",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 255,
+  "baseExperience": 88,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "呆火駝全身以黃色為主，腹部和嘴巴則是較淺的黃色，背上的駝峰頂端附近則有綠色斑塊。它的頭上有兩個黃色的小耳朵，中間夾著一小撮黃色毛髮。它的眼睛外框有咖啡色的圓圈，眼皮總是半閉的。雌性呆火驼的駝峰更大。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 60,
+      "defense": 40,
+      "specialAttack": 65,
+      "specialDefense": 45,
+      "speed": 35
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 305
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "虽然迟钝到被人敲打也不会察觉，但是对于饥饿１秒都无法忍耐。体内的熔岩一直在沸腾。",
+        "zhHant": "雖然遲鈍到被人打也不會察覺，但對於飢餓卻是１秒都無法忍耐。體內的熔岩隨時都在沸騰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "体内储存了１２００度的熔岩。一旦被水淋湿，熔岩就会冷凝、变重。动作也会因此变得迟缓。",
+        "zhHant": "體內儲存著１２００度的熔岩。一旦被水淋濕，熔岩就會凝固變重，動作也會因此變得遲緩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在牠背里积累着热滚滚的熔岩。拥有能搬运100公斤重货物的力量。长久以来一直在帮助人类工作。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "体内燃烧着１２００度的熔岩。一旦气温变低，熔岩就会凝固。动作也会因此变得迟缓。",
+        "zhHant": "體內燃燒著１２００度的熔岩。一旦氣溫變低，熔岩就會凝固，動作也會因此變得遲緩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "会把灼热的熔岩储存在背上的驼峰里。一旦淋了雨，熔岩就会冷却，动作也会变得迟缓。",
+        "zhHant": "會把灼熱的熔岩儲存在背上的駝峰裡。一旦淋到雨，熔岩就會冷卻，動作也會變得遲緩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "背上的驼峰里燃烧的熔岩会转换成能量，发挥出惊人的力量。",
+        "zhHant": "背上的駝峰裡燃燒的熔岩會轉變成能量，發揮出驚人的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会把灼热的熔岩储存在背上的驼峰里。一旦淋了雨，熔岩就会冷却，动作也会变得迟缓。",
+        "zhHant": "會把灼熱的熔岩儲存在背上的駝峰裡。一旦淋到雨，熔岩就會冷卻，動作也會變得遲緩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "体内储存了１２００度的熔岩。使用火属性的招式后，驼峰就会瘪下去。",
+        "zhHant": "體內儲存著１２００度的熔岩。使用火屬性的招式後，駝峰就會縮小。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会把灼热的熔岩储存在背上的驼峰里。一旦淋了雨，熔岩就会冷却，动作也会变得迟缓。",
+        "zhHant": "會把灼熱的熔岩儲存在背上的駝峰裡。一旦淋到雨，熔岩就會冷卻，動作也會變得遲緩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "体内储存了１２００度的熔岩。使用火属性的招式后，驼峰就会瘪下去。",
+        "zhHant": "體內儲存著１２００度的熔岩。使用火屬性的招式後，駝峰就會縮小。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "虽然迟钝到被人敲打也不会察觉，但是对于饥饿１秒都无法忍耐。体内的熔岩一直在沸腾。",
+        "zhHant": "雖然遲鈍到被人打也不會察覺，但對於飢餓卻是１秒都無法忍耐。體內的熔岩隨時都在沸騰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "体内储存了１２００度的熔岩。一旦被水淋湿，熔岩就会冷凝、变重。动作也会因此变得迟缓。",
+        "zhHant": "體內儲存著１２００度的熔岩。一旦被水淋濕，熔岩就會凝固變重，動作也會因此變得遲緩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会把灼热的熔岩储存在背上的驼峰里。一旦淋了雨，熔岩就会冷却，动作也会变得迟缓。",
+        "zhHant": "會把灼熱的熔岩儲存在背上的駝峰裡。一旦淋到雨，熔岩就會冷卻，動作也會變得遲緩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "体内燃烧着１２００度的熔岩。一旦气温变低，熔岩就会凝固。动作也会因此变得迟缓。",
+        "zhHant": "體內燃燒著１２００度的熔岩。一旦氣溫變低，熔岩就會凝固，動作也會因此變得遲緩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "背上的驼峰里燃烧的熔岩会转换成能量，发挥出惊人的力量。",
+        "zhHant": "背上的駝峰裡燃燒的熔岩會轉變成能量，發揮出驚人的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "体内储存了１２００度的熔岩。使用火属性的招式后，驼峰就会瘪下去。",
+        "zhHant": "體內儲存著１２００度的熔岩。使用火屬性的招式後，駝峰就會縮小。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "呆火驼",
+        "sprite": "322Numel",
+        "types": [
+          "fire",
+          "ground"
+        ],
+        "typeNames": [
+          "火",
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "喷火驼",
+        "sprite": "323Camerupt",
+        "types": [
+          "fire",
+          "ground"
+        ],
+        "typeNames": [
+          "火",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 33,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "numel-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "超级东京宝可梦中心的呆火驼",
+      "levelText": "1",
+      "originalTrainer": "主角",
+      "games": "ORAS",
+      "region": "日版",
+      "period": "2015年1月17日~2015年3月1日",
+      "details": "蛋活动赠送，单纯",
+      "contextLabels": [
+        "火",
+        "地面"
+      ],
+      "fields": [
+        "超级东京宝可梦中心的呆火驼",
+        "1",
+        "主角",
+        "ORAS",
+        "日版",
+        "2015年1月17日~2015年3月1日",
+        "蛋活动赠送，单纯"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "numel-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "广岛ＰＣ的呆火驼",
+      "levelText": "1",
+      "originalTrainer": "主角",
+      "games": "ORAS",
+      "region": "日版",
+      "period": "2016年4月1日~2016年4月30日",
+      "details": "蛋活动赠送，单纯",
+      "contextLabels": [
+        "火",
+        "地面"
+      ],
+      "fields": [
+        "广岛ＰＣ的呆火驼",
+        "1",
+        "主角",
+        "ORAS",
+        "日版",
+        "2016年4月1日~2016年4月30日",
+        "蛋活动赠送，单纯"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "322Numel Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 60,
+      "defense": 40,
+      "specialAttack": 65,
+      "specialDefense": 45,
+      "speed": 35
+    },
+    "baseStatTotal": 305,
+    "abilityPool": [
+      "迟钝",
+      "单纯",
+      "我行我素"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "呆火驼",
+    "sourceName": "0322-numel.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

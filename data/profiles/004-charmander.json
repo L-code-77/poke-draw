@@ -1,0 +1,569 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "charmander",
+  "nationalDex": 4,
+  "pageTitle": "小火龙",
+  "names": {
+    "zh": "小火龙",
+    "ja": "ヒトカゲ",
+    "en": "Charmander"
+  },
+  "category": "蜥蜴宝可梦",
+  "types": [
+    "fire"
+  ],
+  "typeNames": [
+    "火"
+  ],
+  "heightM": 0.6,
+  "weightKg": 8.5,
+  "abilities": [
+    {
+      "name": "猛火",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "太阳之力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "龙"
+  ],
+  "catchRate": 45,
+  "baseExperience": 65,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "红",
+  "summary": "小火龙的身体呈橙色，肚子和尾巴下方是奶油色的，尾巴上有燃烧的火焰。牠的眼睛呈蓝色，四颗小小的牙齿分立在上下颚。牠四肢短小，有四根极短的手指和三根脚爪。",
+  "baseStats": {
+    "values": {
+      "hp": 39,
+      "attack": 52,
+      "defense": 43,
+      "specialAttack": 60,
+      "specialDefense": 50,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 309
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "生下来的时候，尾巴上就有火焰在燃烧。火焰熄灭时，它的生命也会结束。",
+        "zhHant": "從出生時開始尾巴上就有火焰在燃燒。火焰熄滅時，生命也會結束。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "天生喜欢热热的东西。据说当它被雨淋湿的时候，尾巴的末端会冒出烟来。",
+        "zhHant": "天生喜歡熱熱的東西。據說當牠被雨淋濕的時候，尾巴的末端會冒出煙來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "要是把它带到安静的地方，就能听到它的尾巴燃烧时发出的微小的声音。",
+        "zhHant": "要是把牠帶到安靜的地方，就能聽見牠的尾巴燃燒時發出的微小聲音。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "在尾巴上燃烧的火焰是它生命力的象征。没有活力时火焰就会变弱。",
+        "zhHant": "尾巴上燃燒的火焰是小火龍生命力的象徵。在牠沒有活力時，火勢會變弱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "尾巴上的火焰是小火龙生命力的象征。如果精神不错，火焰就会熊熊燃烧。",
+        "zhHant": "尾巴上的火焰是小火龍生命力的象徵。如果活力十足，火焰就會熊熊燃燒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "只要它精力充沛，尾巴尖端的火焰即使被稍微弄湿也会猛烈燃烧，而不会熄灭。",
+        "zhHant": "如果小火龍的活力十足，那麼尾巴前端的火焰即使稍微淋溼也會熊熊燃燒，不會熄滅。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "尾巴上的火焰代表着它的心情。当它开心时，火焰会摇曳晃动。而当它生气时，火焰就会剧烈燃烧。",
+        "zhHant": "尾巴上的火焰代表牠的心情。開心時火焰會搖曳晃動，生氣時火焰則會猛烈燃燒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "生下来的时候，尾巴上就有火焰在燃烧。火焰熄灭时，它的生命也会结束。",
+        "zhHant": "從出生時開始尾巴上就有火焰在燃燒。火焰熄滅時，生命也會結束。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "天生喜欢热热的东西。据说当它被雨淋湿的时候，尾巴的末端会冒出烟来。",
+        "zhHant": "天生喜歡熱熱的東西。據說當牠被雨淋濕的時候，尾巴的末端會冒出煙來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "小火龙尾巴上的火焰是它生命的灯火。精神好的时候火焰也会烧得更旺。",
+        "zhHant": "小火龍尾巴上的火焰是牠生命的燈火。充滿活力時火焰也會燃燒得更加旺盛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "在尾巴上燃烧的火焰是它生命力的象征。没有活力时火焰就会变弱。",
+        "zhHant": "尾巴上燃燒的火焰是小火龍生命力的象徵。在牠沒有活力時，火勢會變弱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "尾巴上的火焰是小火龙生命力的象征。如果精神不错，火焰就会熊熊燃烧。",
+        "zhHant": "尾巴上的火焰是小火龍生命力的象徵。如果活力十足，火焰就會熊熊燃燒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwb2w2dex",
+      "text": {
+        "zhHans": "小火龙尾巴上的火焰是它生命的灯火。精神好的时候火焰也会烧得更旺。",
+        "zhHant": "小火龍尾巴上的火焰是牠生命的燈火。充滿活力時火焰也會燃燒得更加旺盛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "尾巴上的火焰是小火龙生命力的象征。如果精神不错，火焰就会熊熊燃烧。",
+        "zhHant": "尾巴上的火焰是小火龍生命力的象徵。如果活力十足，火焰就會熊熊燃燒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "生下来的时候，尾巴上就有火焰在燃烧。火焰熄灭时，它的生命也会结束。",
+        "zhHant": "從出生時開始尾巴上就有火焰在燃燒。火焰熄滅時，生命也會結束。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "尾巴上的火焰代表着它的心情。当它开心时，火焰会摇曳晃动。而当它生气时，火焰就会剧烈燃烧。",
+        "zhHant": "尾巴上的火焰代表牠的心情。開心時火焰會搖曳晃動，生氣時火焰則會猛烈燃燒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "要是把它带到安静的地方，就能听到它的尾巴燃烧时发出的微小的声音。",
+        "zhHant": "要是把牠帶到安靜的地方，就能聽見牠的尾巴燃燒時發出的微小聲音。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "天生喜欢热热的东西。据说当它被雨淋湿的时候，尾巴的末端会冒出烟来。",
+        "zhHant": "天生喜歡熱熱的東西。據說當牠被雨淋濕的時候，尾巴的末端會冒出煙來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "生下来的时候，尾巴上就有火焰在燃烧。火焰熄灭时，它的生命也会结束。",
+        "zhHant": "從出生時開始尾巴上就有火焰在燃燒。火焰熄滅時，生命也會結束。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "小火龙尾巴上的火焰是它生命的灯火。精神好的时候火焰也会烧得更旺。",
+        "zhHant": "小火龍尾巴上的火焰是牠生命的燈火。充滿活力時火焰也會燃燒得更加旺盛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "在尾巴上燃烧的火焰是它生命力的象征。没有活力时火焰就会变弱。",
+        "zhHant": "尾巴上燃燒的火焰是小火龍生命力的象徵。在牠沒有活力時，火勢會變弱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "只要它精力充沛，尾巴尖端的火焰即使被稍微弄湿也会猛烈燃烧，而不会熄灭。",
+        "zhHant": "如果小火龍的活力十足，那麼尾巴前端的火焰即使稍微淋濕也會熊熊燃燒，不會熄滅。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "尾巴上的火焰是小火龙生命力的象征。如果精神不错，火焰就会熊熊燃烧。",
+        "zhHant": "尾巴上的火焰是小火龍生命力的象徵。如果活力十足，火焰就會熊熊燃燒。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小火龙",
+        "sprite": "004Charmander",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "火恐龙",
+        "sprite": "005Charmeleon",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "喷火龙",
+        "sprite": "006Charizard",
+        "types": [
+          "fire",
+          "flying"
+        ],
+        "typeNames": [
+          "火",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "charmander-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的小火龙",
+      "levelText": "5\n10",
+      "originalTrainer": "主角\nトウキョー\nオーサカ\nナゴヤ\nフクオカ\nヨコハマ\nサッポロ",
+      "games": "GSC\nRSEFRLG",
+      "region": "美日版",
+      "period": "2001年12月28日~2002年1月31日GSC\n2003年1月17日~2003年1月23日GSC\n2006年2月11日~2006年2月28日RSEFRLG",
+      "details": "雄性RSEFRLG，咬碎GSC",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的小火龙",
+        "5\n10",
+        "主角\nトウキョー\nオーサカ\nナゴヤ\nフクオカ\nヨコハマ\nサッポロ",
+        "GSC\nRSEFRLG",
+        "美日版",
+        "2001年12月28日~2002年1月31日GSC\n2003年1月17日~2003年1月23日GSC\n2006年2月11日~2006年2月28日RSEFRLG",
+        "雄性RSEFRLG，咬碎GSC"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "charmander-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "神秘之蛋的小火龙",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "GSC",
+      "region": "日版",
+      "period": "2002年4月27日~2002年5月12日",
+      "details": "蛋活动赠送，咬碎",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "神秘之蛋的小火龙",
+        "5",
+        "主角",
+        "GSC",
+        "日版",
+        "2002年4月27日~2002年5月12日",
+        "蛋活动赠送，咬碎"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "charmander-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "生日的小火龙",
+      "levelText": "40",
+      "originalTrainer": "トウキョー",
+      "games": "DPPtHGSS",
+      "region": "日版",
+      "period": "2007年7月20日~2008年7月19日DP\n2008年7月20日~2009年7月19日DP\n2009年7月20日~2010年7月19日DPPtHGSS\n2010年7月20日~2010年11月3日DPPtHGSS",
+      "details": "雄性，电光一闪，长嚎，携带幸运蛋",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "生日的小火龙",
+        "40",
+        "トウキョー",
+        "DPPtHGSS",
+        "日版",
+        "2007年7月20日~2008年7月19日DP\n2008年7月20日~2009年7月19日DP\n2009年7月20日~2010年7月19日DPPtHGSS\n2010年7月20日~2010年11月3日DPPtHGSS",
+        "雄性，电光一闪，长嚎，携带幸运蛋"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "charmander-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "全球连接的小火龙",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "日韩版",
+      "period": "2010年10月14日~2011年3月31日\n2011年5月11日",
+      "details": "雄性，连入之森捕捉，太阳之力",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "全球连接的小火龙",
+        "10",
+        "主角",
+        "BW",
+        "日韩版",
+        "2010年10月14日~2011年3月31日\n2011年5月11日",
+        "雄性，连入之森捕捉，太阳之力"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "charmander-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "关都最初的宝可梦的小火龙",
+      "levelText": "1",
+      "originalTrainer": "主角",
+      "games": "BWB2W2",
+      "region": "日韩版",
+      "period": "2012年9月1日~2012年9月30日B2W2\n2012年11月8日~2012年11月11日BWB2W2\n2013年2月14日~2013年3月31日BWB2W2",
+      "details": "蛋活动赠送，点到为止，挡路，爆炸烈焰，杂技",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "关都最初的宝可梦的小火龙",
+        "1",
+        "主角",
+        "BWB2W2",
+        "日韩版",
+        "2012年9月1日~2012年9月30日B2W2\n2012年11月8日~2012年11月11日BWB2W2\n2013年2月14日~2013年3月31日BWB2W2",
+        "蛋活动赠送，点到为止，挡路，爆炸烈焰，杂技"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "charmander-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦研究所的小火龙",
+      "levelText": "5",
+      "originalTrainer": "ポケモンラボ",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2015年7月8日~2015年11月31日",
+      "details": "雄性，携带喷火龙进化石Ｙ",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "宝可梦研究所的小火龙",
+        "5",
+        "ポケモンラボ",
+        "XYORAS",
+        "日版",
+        "2015年7月8日~2015年11月31日",
+        "雄性，携带喷火龙进化石Ｙ"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "charmander-gift-007",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "世锦赛的小火龙",
+      "levelText": "5",
+      "originalTrainer": "WORLDS16",
+      "games": "ORAS",
+      "region": "所有版本",
+      "period": "2016年8月19日~2016年8月21日",
+      "details": "太阳之力，庆祝，携带喷火龙进化石Ｘ",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "世锦赛的小火龙",
+        "5",
+        "WORLDS16",
+        "ORAS",
+        "所有版本",
+        "2016年8月19日~2016年8月21日",
+        "太阳之力，庆祝，携带喷火龙进化石Ｘ"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "charmander-event-encounter-008",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年2月27日~2020年3月1日\n2020年3月26日~2020年4月28日",
+      "details": null,
+      "contextLabels": [
+        "火",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年2月27日~2020年3月1日\n2020年3月26日~2020年4月28日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "004Charmander Dream.png",
+    "004Charmander Dream 1.png",
+    "004Charmander Dream 2.png",
+    "004Charmander Dream 3.png",
+    "004Charmander Dream 4.png",
+    "004Charmander Dream 5.png",
+    "004Charmander Dream 6.png",
+    "004Charmander Dream 7.png",
+    "004Charmander Dream 8.png",
+    "004Charmander Dream 9.png",
+    "004Charmander Dream 10.png",
+    "004Charmander Dream 11.png",
+    "004Charmander Dream 12.png",
+    "004Charmander Dream 13.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 39,
+      "attack": 52,
+      "defense": 43,
+      "specialAttack": 60,
+      "specialDefense": 50,
+      "speed": 65
+    },
+    "baseStatTotal": 309,
+    "abilityPool": [
+      "猛火",
+      "太阳之力"
+    ],
+    "speciesTags": [
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "小火龙",
+    "sourceName": "0004-charmander.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

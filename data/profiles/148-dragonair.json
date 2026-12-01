@@ -1,0 +1,375 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "dragonair",
+  "nationalDex": 148,
+  "pageTitle": "哈克龙",
+  "names": {
+    "zh": "哈克龙",
+    "ja": "ハクリュー",
+    "en": "Dragonair"
+  },
+  "category": "龙宝可梦",
+  "types": [
+    "dragon"
+  ],
+  "typeNames": [
+    "龙"
+  ],
+  "heightM": 4,
+  "weightKg": 16.5,
+  "abilities": [
+    {
+      "name": "蜕皮",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "神奇鱗片",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "龙"
+  ],
+  "catchRate": 45,
+  "baseExperience": 144,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "哈克龙是一种长蛇形宝可梦，身体细长，全身覆盖着蓝宝石色的鳞片，腹部为亮白色。牠有一双黑亮的眼睛，前额长了一根小小的白角，头部两侧长有两个小型的羽翅。哈克龙身上有三颗水晶般的蓝色珠子，一颗在脖子下端，另两颗在尾巴末端。",
+  "baseStats": {
+    "values": {
+      "hp": 61,
+      "attack": 84,
+      "defense": 65,
+      "specialAttack": 70,
+      "specialDefense": 70,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 420
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "据说生活在海或者湖中，虽然没有翅膀，但偶尔会被目击到在空中飞行。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "好像是被气场笼罩的神圣生物。据说有着改变天气的力量。",
+        "zhHant": "好像是被氣場籠罩的神聖生物。據說有著改變天氣的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "根据目击者的描述，哈克龙的身上散发着一种神秘的气场。",
+        "zhHant": "根據目擊者的說法，牠的全身上下散發著一種神秘的氣場。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "据说它全身散发出气场时，周围的天气会在转眼间发生突变。",
+        "zhHant": "據說牠全身上下散發出氣場時，周圍的天氣就會在轉眼間為之一變。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "在水晶一样的珠子里，好像蕴含着能自由操纵天气的能力。",
+        "zhHant": "水晶一般的珠子裡，似乎蘊含著能夠自由操縱天氣的能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "被称为是神圣的宝可梦。当它全身开始微微发光时，周围的天气也会随之改变。",
+        "zhHant": "被稱作是神聖的寶可夢。當全身開始微微發光，周圍天氣也會為之一變。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "体内储存着巨大的能量。据说会从脖子和尾巴的水晶中释放能量，改变周围的天气。",
+        "zhHant": "體內儲存著巨大的能量。據說會從脖子和尾巴的水晶中釋放能量，改變周圍的天氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "据说生活在海或者湖中，虽然没有翅膀，但偶尔会被目击到在空中飞行。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "好像是被气场笼罩的神圣生物。据说有着改变天气的力量。",
+        "zhHant": "好像是被氣場籠罩的神聖生物。據說有著改變天氣的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "全身被气场所笼罩时，周围的天气会发生突变。据说栖息在海洋或湖泊里。",
+        "zhHant": "當全身被氣場籠罩時，周圍的天氣會發生劇烈變化。據說棲息在大海或湖泊裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "据说它全身散发出气场时，周围的天气会在转眼间发生突变。",
+        "zhHant": "據說牠全身上下散發出氣場時，周圍的天氣就會在轉眼間為之一變。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "在水晶一样的珠子里，好像蕴含着能自由操纵天气的能力。",
+        "zhHant": "水晶一般的珠子裡，似乎蘊含著能夠自由操縱天氣的能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "全身被气场所笼罩时，周围的天气会发生突变。据说栖息在海洋或湖泊里。",
+        "zhHant": "當全身被氣場籠罩時，周圍的天氣會發生劇烈變化。據說棲息在大海或湖泊裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "全身被气场所笼罩时，周围的天气会发生突变。据说栖息在海洋或湖泊里。",
+        "zhHant": "當全身被氣場籠罩時，周圍的天氣會發生劇烈變化。據說棲息在大海或湖泊裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "在水晶一样的珠子里，好像蕴含着能自由操纵天气的能力。",
+        "zhHant": "水晶一般的珠子裡，似乎蘊含著能夠自由操縱天氣的能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "好像是被气场笼罩的神圣生物。据说有着改变天气的力量。",
+        "zhHant": "好像是被氣場籠罩的神聖生物。據說有著改變天氣的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "体内储存着巨大的能量。据说会从脖子和尾巴的水晶中释放能量，改变周围的天气。",
+        "zhHant": "體內儲存著巨大的能量。據說會從脖子和尾巴的水晶中釋放能量，改變周圍的天氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "据说，在水晶般的珠子里蕴含着操纵天气的力量。",
+        "zhHant": "據說，在水晶般的珠子裡蘊含著操縱天氣的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "自太古时代起就被从事农业的人们当做掌管天气者而崇拜着。",
+        "zhHant": "自太古時代就被從事農業的人們當做掌管天氣者而崇拜著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "人们相信它能操纵天气，所以在哈克龙栖息的湖里，供品总是源源不断。",
+        "zhHant": "人們相信牠能操縱天氣，所以哈克龍居住的湖裡總是不乏人們獻上的供品。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "据说在新年时，如果能看到它扭动着身子在空中飞翔的样子，那么这一年就能健健康康的。",
+        "zhHant": "據說如果能在新年時看見牠扭動身子在空中飛翔的樣子，這一年就能過得很健康。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "根据目击者的描述，哈克龙的身上散发着一种神秘的气场。",
+        "zhHant": "根據目擊者的說法，牠的全身上下散發著一種神秘的氣場。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "栖息在美丽的大海或湖泊。可以通过操纵天气的力量驾风升上天空。",
+        "zhHant": "棲息在清澈的海洋或湖泊。能利用操縱天氣的力量，乘著風升上天空。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "把力量集中在尾巴的珠子上操纵天气。散发气场的样子非常神秘。",
+        "zhHant": "能將力量集中在尾巴的珠子，藉此操縱天氣。全身散發著氣場的樣子非常神秘。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "全身被气场所笼罩时，周围的天气会发生突变。据说栖息在海洋或湖泊里。",
+        "zhHant": "當全身被氣場籠罩時，周圍的天氣會發生劇烈變化。據說棲息在大海或湖泊裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "据说它全身散发出气场时，周围的天气会在转眼间发生突变。",
+        "zhHant": "據說牠全身上下散發出氣場時，周圍的天氣就會在轉眼間為之一變。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "被称为是神圣的宝可梦。当它全身开始微微发光时，周围的天气也会随之改变。",
+        "zhHant": "被稱作是神聖的寶可夢。當全身開始微微發光，周圍天氣也會為之一變。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "在水晶一样的珠子里，好像蕴含着能自由操纵天气的能力。",
+        "zhHant": "水晶一般的珠子裡，似乎蘊含著能夠自由操縱天氣的能力。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "迷你龙",
+        "sprite": "147Dratini",
+        "types": [
+          "dragon"
+        ],
+        "typeNames": [
+          "龙"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "哈克龙",
+        "sprite": "148Dragonair",
+        "types": [
+          "dragon"
+        ],
+        "typeNames": [
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "快龙",
+        "sprite": "149Dragonite",
+        "types": [
+          "dragon",
+          "flying"
+        ],
+        "typeNames": [
+          "龙",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 55,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "148Dragonair Dream.png",
+    "148Dragonair Dream 1.png",
+    "148Dragonair Dream 2.png",
+    "148Dragonair Dream 3.png",
+    "148Dragonair Dream 4.png",
+    "148Dragonair Dream 5.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 61,
+      "attack": 84,
+      "defense": 65,
+      "specialAttack": 70,
+      "specialDefense": 70,
+      "speed": 70
+    },
+    "baseStatTotal": 420,
+    "abilityPool": [
+      "蜕皮",
+      "神奇鱗片"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "哈克龙",
+    "sourceName": "0148-dragonair.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

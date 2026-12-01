@@ -1,0 +1,301 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "anorith",
+  "nationalDex": 347,
+  "pageTitle": "太古羽虫",
+  "names": {
+    "zh": "太古羽虫",
+    "ja": "アノプス",
+    "en": "Anorith"
+  },
+  "category": "古虾宝可梦",
+  "types": [
+    "rock",
+    "bug"
+  ],
+  "typeNames": [
+    "岩石",
+    "虫"
+  ],
+  "heightM": 0.7,
+  "weightKg": 12.5,
+  "abilities": [
+    {
+      "name": "战斗盔甲",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "悠游自如",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中3"
+  ],
+  "catchRate": 45,
+  "baseExperience": 99,
+  "eggCycles": 30,
+  "genderCode": 31,
+  "color": "灰",
+  "summary": "太古羽虫是一种既扁又长的化石宝可梦。它有一对钳，身体两侧有四对翅膀。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 95,
+      "defense": 50,
+      "specialAttack": 40,
+      "specialDefense": 50,
+      "speed": 75
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 355
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "从远古化石中复活的宝可梦。栖息在温暖的海里，会用２只发达的爪子紧紧抓住猎物。",
+        "zhHant": "從遠古化石裡甦醒的寶可夢。棲息在溫暖的海裡，會用發達的２隻爪子緊緊抓住獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "据说是宝可梦的某个先祖。会通过扭动长在体侧的８根翅膀在远古的大海里游动。",
+        "zhHant": "據說是寶可夢祖先的一種。會扭動體側的８片翅膀在遠古的海裡游動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "以科学的力量从化石中再度复活。会以摆动左右的8片羽毛的方式游动。居住在海里的时候脚变成了羽毛。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "宝可梦的某个先祖。会伸长爪子去捉那些藏在海底岩石堆里的猎物。",
+        "zhHant": "寶可夢祖先的一種。會用能伸縮的角獵捕躲在海底岩堆中的獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "从化石中复活的，宝可梦的某个先祖。在海中生活，会用爪子捕捉猎物。",
+        "zhHant": "從化石裡復活的寶可夢祖先的一種。生活在海裡，會用爪子捕捉獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "宝可梦祖先的一种，在海中生活期间八只足退化成了翅膀。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "从化石中复活的，宝可梦的某个先祖。在海中生活，会用爪子捕捉猎物。",
+        "zhHant": "從化石裡復活的寶可夢祖先的一種。生活在海裡，會用爪子捕捉獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "从化石中复活的，宝可梦的某个先祖。在海中生活，会用爪子捕捉猎物。",
+        "zhHant": "從化石裡復活的寶可夢祖先的一種。生活在海裡，會用爪子捕捉獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "宝可梦的某个先祖。会伸长爪子去捉那些藏在海底岩石堆里的猎物。",
+        "zhHant": "寶可夢祖先的一種。會用能伸縮的角獵捕躲在海底岩堆中的獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "从化石中复活的，宝可梦的某个先祖。在海中生活，会用爪子捕捉猎物。",
+        "zhHant": "從化石裡復活的寶可夢祖先的一種。生活在海裡，會用爪子捕捉獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "从远古化石中复活的宝可梦。栖息在温暖的海里，会用２只发达的爪子紧紧抓住猎物。",
+        "zhHant": "從遠古化石裡甦醒的寶可夢。棲息在溫暖的海裡，會用發達的２隻爪子緊緊抓住獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "据说是宝可梦的某个先祖。会通过扭动长在体侧的８根翅膀在远古的大海里游动。",
+        "zhHant": "據說是寶可夢祖先的一種。會扭動體側的８片翅膀在遠古的海裡游動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "从化石复原而来的太古羽虫即使放到海里，也不会有精神。因为现在的水质已和当时不同了。",
+        "zhHant": "從化石復原而來的太古羽蟲就算放進海裡也不會有活力，因為現在的水質和當年是不同的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "古代虫宝可梦中的一种。好像会使用８根翅膀游泳，速度意外的快。",
+        "zhHant": "是古代的蟲寶可夢的一種。會用８片翅膀游動，速度出乎意料地快。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "从化石复原而来的宝可梦。曾经生活在大约１亿年前的大海，用２只爪子捕捉猎物。",
+        "zhHant": "從化石復原而來的寶可夢。曾經生活在大約１億年前的大海，用２隻爪子捕捉獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会把８根翅膀当做船桨划水，并且游泳的速度相当快。是虫宝可梦的一种祖先。",
+        "zhHant": "會像船槳般划動８片翅膀在水中快速游動。是蟲寶可夢祖先的一種。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "从化石中复活的，宝可梦的某个先祖。在海中生活，会用爪子捕捉猎物。",
+        "zhHant": "從化石裡復活的寶可夢祖先的一種。生活在海裡，會用爪子捕捉獵物。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "太古羽虫",
+        "sprite": "347Anorith",
+        "types": [
+          "rock",
+          "bug"
+        ],
+        "typeNames": [
+          "岩石",
+          "虫"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "太古盔甲",
+        "sprite": "348Armaldo",
+        "types": [
+          "rock",
+          "bug"
+        ],
+        "typeNames": [
+          "岩石",
+          "虫"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 40,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "anorith-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦冒险营地的太古羽虫",
+      "levelText": "15",
+      "originalTrainer": "キャンプ",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2012年7月21日",
+      "details": "雄性，携带草蚕果",
+      "contextLabels": [
+        "岩石",
+        "虫"
+      ],
+      "fields": [
+        "宝可梦冒险营地的太古羽虫",
+        "15",
+        "キャンプ",
+        "BWB2W2",
+        "日版",
+        "2012年7月21日",
+        "雄性，携带草蚕果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "347Anorith Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 95,
+      "defense": 50,
+      "specialAttack": 40,
+      "specialDefense": 50,
+      "speed": 75
+    },
+    "baseStatTotal": 355,
+    "abilityPool": [
+      "战斗盔甲",
+      "悠游自如"
+    ],
+    "speciesTags": [
+      "fossil",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "太古羽虫",
+    "sourceName": "0347-anorith.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

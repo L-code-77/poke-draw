@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "popplio",
+  "nationalDex": 728,
+  "pageTitle": "球球海狮",
+  "names": {
+    "zh": "球球海獅",
+    "ja": "アシマリ",
+    "en": "Popplio"
+  },
+  "category": "海狮宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 0.4,
+  "weightKg": 7.5,
+  "abilities": [
+    {
+      "name": "激流",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "湿润之声",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 64,
+  "eggCycles": 15,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "球球海獅是藍色海獅類的寶可夢，牠的嘴部呈白色， 帶有鬍鬚以及粉色球狀的鼻子。一圈淡藍色的頸圈環繞在牠的頸部，牠的身體平滑，前後各有一對前肢和尾鰭。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 54,
+      "defense": 54,
+      "specialAttack": 66,
+      "specialDefense": 56,
+      "speed": 40
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 320
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "因为勤奋的性格而有名。用鼻子将体液吹成气球，扔向敌人。",
+        "zhHant": "因勤奮的性格而聞名。會用鼻子將體液吹成氣球，然後扔向敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "操纵水做的气球。为了制作大大的球，孜孜不倦地反复练习。",
+        "zhHant": "操縱水做的氣球。為了製造大大的氣球，孜孜不倦地反復練習。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "通过每天不断地重复练习，用鼻子吹起来的气球一点点地变大起来。",
+        "zhHant": "靠著每天不斷地練習，用鼻子吹出的氣球會一點一滴地漸漸變大。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "乘着有弹性的水做的气球，进行大大的跳跃。会像表演杂技那样战斗。",
+        "zhHant": "會乘著有彈性的水球做出大大的跳躍，像表演雜技般地戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "能吹出特别的气球。靠富有弹力的气球破裂时产生的冲击力来痛击对手。",
+        "zhHant": "能吹出特別的氣球。靠富有彈力的氣球破裂時產生的衝擊力來痛擊對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "每天拼命地练习，才终于能够制造出又大又好用的气球。",
+        "zhHant": "每天拼命地練習，才終於能夠製造出又大又好用的氣球。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "操纵水做的气球。为了制作大大的球，孜孜不倦地反复练习。",
+        "zhHant": "操縱水做的氣球。為了製造大大的氣球，孜孜不倦地反復練習。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "通过每天不断地重复练习，用鼻子吹起来的气球一点点地变大起来。",
+        "zhHant": "靠著每天不斷地練習，用鼻子吹出的氣球會一點一滴地漸漸變大。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "球球海狮",
+        "sprite": "728Popplio",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "花漾海狮",
+        "sprite": "729Brionne",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 17,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "西狮海壬",
+        "sprite": "730Primarina",
+        "types": [
+          "water",
+          "fairy"
+        ],
+        "typeNames": [
+          "水",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 34,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "popplio-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2021年10月1日~2021年10月3日",
+      "details": null,
+      "contextLabels": [
+        "水",
+        "水",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2021年10月1日~2021年10月3日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "728Popplio Dream.png",
+    "728Popplio Dream 1.png",
+    "728Popplio Dream 2.png",
+    "728Popplio Dream 3.png",
+    "728Popplio Dream 4.png",
+    "728Popplio Dream 5.png",
+    "728Popplio Dream 6.png",
+    "728Popplio Dream 7.png",
+    "728Popplio Dream 8.png",
+    "728Popplio Dream 9.png",
+    "728Popplio Dream 10.png",
+    "728Popplio Dream 11.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 54,
+      "defense": 54,
+      "specialAttack": 66,
+      "specialDefense": 56,
+      "speed": 40
+    },
+    "baseStatTotal": 320,
+    "abilityPool": [
+      "激流",
+      "湿润之声"
+    ],
+    "speciesTags": [
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "球球海狮",
+    "sourceName": "0728-popplio.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

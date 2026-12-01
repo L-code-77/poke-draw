@@ -1,0 +1,440 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "zoroark",
+  "nationalDex": 571,
+  "pageTitle": "索罗亚克",
+  "names": {
+    "zh": "索罗亚克",
+    "ja": "ゾロアーク",
+    "en": "Zoroark"
+  },
+  "category": "妖狐宝可梦",
+  "types": [
+    "dark"
+  ],
+  "typeNames": [
+    "恶"
+  ],
+  "heightM": 1.6,
+  "weightKg": 81.1,
+  "abilities": [
+    {
+      "name": "幻觉",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 179,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "灰",
+  "summary": "索罗亚克的外貌如同一只双脚行走的灰色狐狸，头上深红色的鬃毛覆盖了后背，同时，牠的鬃毛上还有深灰色的毛发，而在接近鬃毛末端的地方还有一种类似头花的蓝色珍珠状物体。索罗亚克胸口处的黑色毛发覆盖至肩部，牠的爪子、耳朵为红色，而嘴角、眼的附近的毛发也同样是红色，牠的手有三个手指，与腿一样也只有三个脚趾。洗翠索罗亚克身体颜色为灰色，且多处有红色椭圆形花纹，耳朵顶端为红色，散乱的头发为白色和红色。眼眶为红色，眼睛为黄色。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 105,
+      "defense": 60,
+      "specialAttack": 120,
+      "specialDefense": 60,
+      "speed": 105
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 510
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "是能够通过迷惑对手来保护族群安全的宝可梦。同类伙伴之间非常团结。",
+        "zhHant": "透過迷惑對手來保護族群安全的寶可夢。同類夥伴間非常團結。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "拥有一下子迷惑许多人的力量。展现出虚幻的景色来保护自己的住所。",
+        "zhHant": "有著一口氣迷惑許多人的力量。會讓人看見虛幻的景色，以保護自己的居所。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "据说索罗亚克会把企图捕捉它的人关在虚幻的场景里并给予惩罚。",
+        "zhHant": "據說索羅亞克會把企圖捕捉牠的人關在虛幻的景色裡給予教訓。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "拥有一下子迷惑许多人的力量。展现出虚幻的景色来保护自己的住所。",
+        "zhHant": "有著一口氣迷惑許多人的力量。會讓人看見虛幻的景色，以保護自己的居所。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "是能够通过迷惑对手来保护族群安全的宝可梦。同类伙伴之间非常团结。",
+        "zhHant": "透過迷惑對手來保護族群安全的寶可夢。同類夥伴間非常團結。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "拥有一下子迷惑许多人的力量。展现出虚幻的景色来保护自己的住所。",
+        "zhHant": "有著一口氣迷惑許多人的力量。會讓人看見虛幻的景色，以保護自己的居所。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "是能够通过迷惑对手来保护族群安全的宝可梦。同类伙伴之间非常团结。",
+        "zhHant": "透過迷惑對手來保護族群安全的寶可夢。同類夥伴間非常團結。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "不只是幻化成其他东西，还拥有让几百人看见幻像的力量。",
+        "zhHant": "不只會幻化成其他東西，還擁有能夠讓數百人看見幻象的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "据说，栖息地快要暴露在人类面前时，它就会制造出幻象，让人在森林里不断徘徊。",
+        "zhHant": "據說當牠的棲息地快要暴露在人類面前時，牠會製造出幻影，讓人在森林裡不斷徘徊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "时刻为伙伴着想的宝可梦。为保护自己的栖息地和族群，会让敌人看到恐怖的幻象。",
+        "zhHant": "是時刻為夥伴著想的寶可夢。為了保護棲息地和族群的安全，會讓敵人看到恐怖的幻影。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "孤独的训练家会命令索罗亚克为自己展现幻像，借以排遣孤身一人的寂寞。",
+        "zhHant": "孤獨的訓練家會命令索羅亞克讓他看見幻影，藉此紓解一個人的寂寞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "疯狂舞动白发的姿态如同死神。在足以撕裂自身的深刻仇怨驱使下，抱定同归于尽之心袭杀仇敌。",
+        "zhHant": "瘋狂舞動白髮的姿態如同死神。在足以撕裂己身的深刻仇怨驅使下，抱定同歸於盡之心襲殺仇敵。",
+        "plain": "（洗翠的样子）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "据说索罗亚克会把企图捕捉它的人关在虚幻的场景里并给予惩罚。",
+        "zhHant": "據說索羅亞克會把企圖捕捉牠的人關在虛幻的景色裡給予教訓。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "拥有一下子迷惑许多人的力量。展现出虚幻的景色来保护自己的住所。",
+        "zhHant": "有著一口氣迷惑許多人的力量。會讓人看見虛幻的景色，以保護自己的居所。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "索罗亚",
+        "sprite": "570Zorua",
+        "types": [
+          "dark"
+        ],
+        "typeNames": [
+          "恶"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "索罗亚克",
+        "sprite": "571Zoroark",
+        "types": [
+          "dark"
+        ],
+        "typeNames": [
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "zoroark-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "World Hobby Fair的索罗亚克",
+      "levelText": "50",
+      "originalTrainer": "ポケスマ!",
+      "games": "BW",
+      "region": "日版",
+      "period": "2011年1月16日~2011年2月6日",
+      "details": "雄性，浮躁",
+      "contextLabels": [
+        "恶"
+      ],
+      "fields": [
+        "World Hobby Fair的索罗亚克",
+        "50",
+        "ポケスマ!",
+        "BW",
+        "日版",
+        "2011年1月16日~2011年2月6日",
+        "雄性，浮躁"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "zoroark-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "明星大乱斗的索罗亚克",
+      "levelText": "50",
+      "originalTrainer": "ポケスマ!",
+      "games": "BW",
+      "region": "日版",
+      "period": "2011年2月15日~2011年3月14日",
+      "details": "雄性，浮躁",
+      "contextLabels": [
+        "恶"
+      ],
+      "fields": [
+        "明星大乱斗的索罗亚克",
+        "50",
+        "ポケスマ!",
+        "BW",
+        "日版",
+        "2011年2月15日~2011年3月14日",
+        "雄性，浮躁"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "zoroark-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦日的索罗亚克",
+      "levelText": "50",
+      "originalTrainer": "SMR2011\néTé2011",
+      "games": "BW",
+      "region": "欧版",
+      "period": "2011年6月11日~2011年6月19日\n2011年6月20日~2011年8月20日\n2011年6月18日~2011年6月19日\n2011年8月27日~2011年8月28日",
+      "details": "雄性，浮躁",
+      "contextLabels": [
+        "恶"
+      ],
+      "fields": [
+        "宝可梦日的索罗亚克",
+        "50",
+        "SMR2011\néTé2011",
+        "BW",
+        "欧版",
+        "2011年6月11日~2011年6月19日\n2011年6月20日~2011年8月20日\n2011年6月18日~2011年6月19日\n2011年8月27日~2011年8月28日",
+        "雄性，浮躁"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "zoroark-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "玩具反斗城的索罗亚克",
+      "levelText": "50",
+      "originalTrainer": "EVENT11",
+      "games": "BW",
+      "region": "美澳版",
+      "period": "2011年9月18日~2011年9月25日",
+      "details": "雄性，浮躁",
+      "contextLabels": [
+        "恶"
+      ],
+      "fields": [
+        "玩具反斗城的索罗亚克",
+        "50",
+        "EVENT11",
+        "BW",
+        "美澳版",
+        "2011年9月18日~2011年9月25日",
+        "雄性，浮躁"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "zoroark-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Sly的索罗亚克",
+      "levelText": "50",
+      "originalTrainer": "Sly",
+      "games": "ORAS",
+      "region": "美欧版",
+      "period": "2015年11月4日~2015年11月20日",
+      "details": "污泥炸弹",
+      "contextLabels": [
+        "恶"
+      ],
+      "fields": [
+        "Sly的索罗亚克",
+        "50",
+        "Sly",
+        "ORAS",
+        "美欧版",
+        "2015年11月4日~2015年11月20日",
+        "污泥炸弹"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "zoroark-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "EXPO道馆的索罗亚克",
+      "levelText": "45",
+      "originalTrainer": "サダ",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2015年11月19日~2015年12月7日",
+      "details": "雄性，顽皮，携带达人带",
+      "contextLabels": [
+        "恶"
+      ],
+      "fields": [
+        "EXPO道馆的索罗亚克",
+        "45",
+        "サダ",
+        "XYORAS",
+        "日版",
+        "2015年11月19日~2015年12月7日",
+        "雄性，顽皮，携带达人带"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "zoroark-gift-007",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "洗翠的样子的索罗亚克",
+      "levelText": "50",
+      "originalTrainer": "主角",
+      "games": "SV",
+      "region": "所有版本",
+      "period": "2023年2月28日~2023年10月31日",
+      "details": "雄性，洗翠的样子，欢乐时光",
+      "contextLabels": [
+        "恶"
+      ],
+      "fields": [
+        "洗翠的样子的索罗亚克",
+        "50",
+        "主角",
+        "SV",
+        "所有版本",
+        "2023年2月28日~2023年10月31日",
+        "雄性，洗翠的样子，欢乐时光"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "571Zoroark.png",
+    "571Zoroark-Hisui.png",
+    "571Zoroark Dream.png",
+    "571Zoroark Dream 1.png",
+    "571Zoroark Dream 2.png",
+    "571Zoroark Dream 3.png",
+    "571Zoroark Dream 4.png",
+    "571Zoroark Dream 5.png",
+    "571Zoroark-Hisui Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 105,
+      "defense": 60,
+      "specialAttack": 120,
+      "specialDefense": 60,
+      "speed": 105
+    },
+    "baseStatTotal": 510,
+    "abilityPool": [
+      "幻觉"
+    ],
+    "speciesTags": [
+      "regional-form",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "索罗亚克",
+    "sourceName": "0571-zoroark.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

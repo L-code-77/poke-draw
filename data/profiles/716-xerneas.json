@@ -1,0 +1,266 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "xerneas",
+  "nationalDex": 716,
+  "pageTitle": "哲尔尼亚斯",
+  "names": {
+    "zh": "哲尔尼亚斯",
+    "ja": "ゼルネアス",
+    "en": "Xerneas"
+  },
+  "category": "生命宝可梦",
+  "types": [
+    "fairy"
+  ],
+  "typeNames": [
+    "妖精"
+  ],
+  "heightM": 3,
+  "weightKg": 215,
+  "abilities": [
+    {
+      "name": "妖精气场",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 45,
+  "baseExperience": 306,
+  "eggCycles": 121,
+  "genderCode": 255,
+  "color": "蓝",
+  "summary": "哲尔尼亚斯是一隻外型似鹿的，藍黑相間的寶可夢，頭上有八根如同樹枝的角伸出，每根角末端各有兩個分枝。每根角均是米色的，並以橙、紅、紫、水藍四色繽紛的突起物纏繞點綴，左右色澤相反。顏色從底部的光亮漸漸變為末梢的暗淡。它頭部皮膚是深藍色的，兩角各生長在面頰兩側，角的根部一直延伸到牠的眼睛下和鼻子上。牠眼睛與毛皮的顏色相同。牠的瞳孔呈英文字母X的形狀，身體從正面看也呈X狀。身體藍色的部分從牠胸部上的毛皮向外伸展並在末端向上翹起，就像兩個藍色的角一樣。牠身體的其他部分是黑色的，有一條藍色條紋在脊柱上，一條細小而蓬鬆的黑色尾巴在藍色條紋結束的位置。牠的四肢像是在尖端長有向前指出的鉤壯的蹄子，其主要邊緣和角一樣是米色，形成十字架狀；前肢下半的邊緣更顯示出美麗的圖案。平時，哲爾尼亞斯全身並不是色彩斑斕的，而當哲尔尼亚斯戰鬥時，角的顏色會從一般時的淺藍色轉變為彩色，使用招式时背上会出现色彩斑斕的斑点。哲尔尼亚斯沒有性別。",
+  "baseStats": {
+    "values": {
+      "hp": 126,
+      "attack": 131,
+      "defense": 95,
+      "specialAttack": 131,
+      "specialDefense": 98,
+      "speed": 99
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 680
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "据说，能够分享出永恒的生命。以树木的样子睡了１０００年后复活。",
+        "zhHant": "據說會分享永恆的生命。以樹木的模樣沉睡１０００年後復活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "据说，当头上的角闪着七色光时，会分享永恒的生命。",
+        "zhHant": "據說當頭上的角閃耀七色光芒時，就會分享永恆的生命。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "据说，能够分享出永恒的生命。以树木的样子睡了１０００年后复活。",
+        "zhHant": "據說會分享永恆的生命。以樹木的模樣沉睡１０００年後復活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "据说，当头上的角闪着七色光时，会分享永恒的生命。",
+        "zhHant": "據說當頭上的角閃耀七色光芒時，就會分享永恆的生命。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "据说，当头上的角闪着七色光时，会分享永恒的生命。",
+        "zhHant": "據說當頭上的角閃耀七色光芒時，就會分享永恆的生命。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "哲尔尼亚斯",
+        "sprite": "716Xerneas",
+        "types": [
+          "fairy"
+        ],
+        "typeNames": [
+          "妖精"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "xerneas-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ＸＹ＆Ｚ的哲尔尼亚斯",
+      "levelText": "100",
+      "originalTrainer": "日韩\n美国",
+      "games": "XYΩRαS",
+      "region": "日韩美版",
+      "period": "2015年10月29日~2016年1月12日\n2016年3月22日~2016年6月30日\n2016年5月11日~2016年5月17日",
+      "details": "异色",
+      "contextLabels": [
+        "妖精"
+      ],
+      "fields": [
+        "ＸＹ＆Ｚ的哲尔尼亚斯",
+        "100",
+        "日韩\n美国",
+        "XYΩRαS",
+        "日韩美版",
+        "2015年10月29日~2016年1月12日\n2016年3月22日~2016年6月30日\n2016年5月11日~2016年5月17日",
+        "异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "xerneas-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "笛卡尔的哲尔尼亚斯",
+      "levelText": "100",
+      "originalTrainer": "欧洲",
+      "games": "XYΩRαS",
+      "region": "欧版",
+      "period": "瑞典、芬兰、挪威\n葡萄牙",
+      "details": "异色",
+      "contextLabels": [
+        "妖精"
+      ],
+      "fields": [
+        "笛卡尔的哲尔尼亚斯",
+        "100",
+        "欧洲",
+        "XYΩRαS",
+        "欧版",
+        "瑞典、芬兰、挪威\n葡萄牙",
+        "异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "xerneas-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2018年传说的哲尔尼亚斯",
+      "levelText": "60M\n100UM",
+      "originalTrainer": "2018 Legends\nLégendes2018\nLegenden2018\nLeggende2018\nLeyendas2018",
+      "games": "MUM",
+      "region": "所有版本",
+      "period": "2018年5月4日~2018年8月28日",
+      "details": "携带金色王冠UM",
+      "contextLabels": [
+        "妖精"
+      ],
+      "fields": [
+        "2018年传说的哲尔尼亚斯",
+        "60M\n100UM",
+        "2018 Legends\nLégendes2018\nLegenden2018\nLeggende2018\nLeyendas2018",
+        "MUM",
+        "所有版本",
+        "2018年5月4日~2018年8月28日",
+        "携带金色王冠UM"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "xerneas-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "异色的哲尔尼亚斯",
+      "levelText": "100",
+      "originalTrainer": "卡洛斯",
+      "games": "ZA",
+      "region": "所有版本",
+      "period": "2026年11月12日~2027年1月7日",
+      "details": "异色",
+      "contextLabels": [
+        "妖精"
+      ],
+      "fields": [
+        "异色的哲尔尼亚斯",
+        "100",
+        "卡洛斯",
+        "ZA",
+        "所有版本",
+        "2026年11月12日~2027年1月7日",
+        "异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "716Xerneas.png",
+    "716Xerneas2.png",
+    "716 Tree XY OD.png",
+    "716Xerneas Dream.png",
+    "716Xerneas Dream 1.png",
+    "716Xerneas Dream 2.png",
+    "716Xerneas Dream 3.png",
+    "716Xerneas Dream 4.png",
+    "716Xerneas Neutral Mode Dream.png",
+    "716Xerneas Neutral Mode Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 126,
+      "attack": 131,
+      "defense": 95,
+      "specialAttack": 131,
+      "specialDefense": 98,
+      "speed": 99
+    },
+    "baseStatTotal": 680,
+    "abilityPool": [
+      "妖精气场"
+    ],
+    "speciesTags": [
+      "legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "哲尔尼亚斯",
+    "sourceName": "0716-xerneas.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

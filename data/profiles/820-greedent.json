@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "greedent",
+  "nationalDex": 820,
+  "pageTitle": "藏饱栗鼠",
+  "names": {
+    "zh": "藏飽栗鼠",
+    "ja": "ヨクバリス",
+    "en": "Greedent"
+  },
+  "category": "贪欲宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 0.6,
+  "weightKg": 6,
+  "abilities": [
+    {
+      "name": "颊囊",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "贪吃鬼",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 90,
+  "baseExperience": 161,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "藏饱栗鼠的外观看起来就和贪心栗鼠一样都类似于现实的松鼠，不过它的个子更加大一点，体型也变得肥硕，其尾巴的比例甚至大过了身体。藏饱栗鼠有两颗很明显的门牙，它的脸颊有着类似雀斑之类的花纹。",
+  "baseStats": {
+    "values": {
+      "hp": 120,
+      "attack": 95,
+      "defense": 95,
+      "specialAttack": 55,
+      "specialDefense": 75,
+      "speed": 20
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 460
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "在尾巴里囤积树果。虽然囤过头了就会掉出来，但是迟钝的它不会发现。",
+        "zhHant": "在尾巴裡囤積樹果。雖然囤過頭了就會掉出來，但遲鈍的牠不會發現。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "无论多么坚硬的树果壳都能用引以为傲的大牙咬碎。在伽勒尔是很常见的宝可梦。",
+        "zhHant": "無論多麼堅硬的樹果殼都能用引以為傲的大牙咬碎。在伽勒爾是很常見的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "只要发现长有树果的树，即使是在对战当中也会一溜烟地前去采集。",
+        "zhHant": "只要發現長有樹果的樹，即使是在對戰當中，也會一溜煙地前去採集。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会用约有身体２倍长的尾巴把树上掉下来的树果全部裹起来带走。",
+        "zhHant": "會用約有身體２倍長的尾巴把樹上掉下來的樹果全都裹起來帶走。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "贪心栗鼠",
+        "sprite": "819Skwovet",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "藏饱栗鼠",
+        "sprite": "820Greedent",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 24,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "820Greedent Dream.png",
+    "820Greedent Dream 1.png",
+    "820Greedent Dream 2.png",
+    "820Greedent Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 120,
+      "attack": 95,
+      "defense": 95,
+      "specialAttack": 55,
+      "specialDefense": 75,
+      "speed": 20
+    },
+    "baseStatTotal": 460,
+    "abilityPool": [
+      "颊囊",
+      "贪吃鬼"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "藏饱栗鼠",
+    "sourceName": "0820-greedent.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

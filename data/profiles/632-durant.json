@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "durant",
+  "nationalDex": 632,
+  "pageTitle": "铁蚁",
+  "names": {
+    "zh": "鐵蟻",
+    "ja": "アイアント",
+    "en": "Durant"
+  },
+  "category": "铁蚁宝可梦",
+  "types": [
+    "bug",
+    "steel"
+  ],
+  "typeNames": [
+    "虫",
+    "钢"
+  ],
+  "heightM": 0.3,
+  "weightKg": 33,
+  "abilities": [
+    {
+      "name": "虫之预感",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "活力",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "懒惰",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 90,
+  "baseExperience": 169,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "铁蚁就像是蚂蚁，全身是灰色的。它身上裹着钢铁的铠甲，身体有着圆圈花纹。它有着一对巨大的獠牙以及结构分明的眼睛。",
+  "baseStats": {
+    "values": {
+      "hp": 58,
+      "attack": 109,
+      "defense": 112,
+      "specialAttack": 48,
+      "specialDefense": 48,
+      "speed": 109
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 484
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "身上裹着钢铁的铠甲。以群体之力防御并反击天敌熔蚁兽的攻击。",
+        "zhHant": "身上包著鋼鐵鎧甲。會團結起來抵抗天敵熔蟻獸的攻擊並加以反擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "挖山造巢穴。复杂的隧道是鐵蟻制造的迷宫。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "面对天敌熔蚁兽时，大家会分工合作进行反击，把它从巢穴中驱赶出去。",
+        "zhHant": "對於天敵的熔蟻獸，大家會分工合作反擊，將其逐出巢穴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "面对天敌熔蚁兽时，大家会分工合作进行反击，把它从巢穴中驱赶出去。",
+        "zhHant": "對於天敵的熔蟻獸，大家會分工合作反擊，將其逐出巢穴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "身上裹着钢铁的铠甲。以群体之力防御并反击天敌熔蚁兽的攻击。",
+        "zhHant": "身上包著鋼鐵鎧甲。會團結起來抵抗天敵熔蟻獸的攻擊並加以反擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "面对天敌熔蚁兽时，大家会分工合作进行反击，把它从巢穴中驱赶出去。",
+        "zhHant": "對於天敵的熔蟻獸，大家會分工合作反擊，將其逐出巢穴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "身上裹着钢铁的铠甲。以群体之力防御并反击天敌熔蚁兽的攻击。",
+        "zhHant": "身上包著鋼鐵鎧甲。會團結起來抵抗天敵熔蟻獸的攻擊並加以反擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "在巢穴的深处产卵。受到熔蚁兽的袭击时会用大大的颚部咬住对方进行反击。",
+        "zhHant": "在巢穴的深處產卵。受到熔蟻獸的襲擊時會用大大的顎部咬住對方進行反擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "巨大的颚部能咬碎岩石。为了不让沙螺蟒把蛋抢走，会和其他同类一起并肩战斗。",
+        "zhHant": "巨大的顎部能咬碎岩石。為了不讓沙螺蟒把蛋搶走，會和其他同類一起並肩戰鬥。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "none",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "铁蚁",
+        "sprite": "632Durant",
+        "types": [
+          "bug",
+          "steel"
+        ],
+        "typeNames": [
+          "虫",
+          "钢"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "632Durant Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 58,
+      "attack": 109,
+      "defense": 112,
+      "specialAttack": 48,
+      "specialDefense": 48,
+      "speed": 109
+    },
+    "baseStatTotal": 484,
+    "abilityPool": [
+      "虫之预感",
+      "活力",
+      "懒惰"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "铁蚁",
+    "sourceName": "0632-durant.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

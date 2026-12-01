@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "probopass",
+  "nationalDex": 476,
+  "pageTitle": "大朝北鼻",
+  "names": {
+    "zh": "大朝北鼻",
+    "ja": "ダイノーズ",
+    "en": "Probopass"
+  },
+  "category": "罗盘宝可梦",
+  "types": [
+    "rock",
+    "steel"
+  ],
+  "typeNames": [
+    "岩石",
+    "钢"
+  ],
+  "heightM": 1.4,
+  "weightKg": 340,
+  "abilities": [
+    {
+      "name": "结实",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "磁力",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "沙之力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 60,
+  "baseExperience": 198,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "大朝北鼻看起来像个1米高的石雕人头像，能自在操纵像浓密胡子般积蓄在身上的大量铁沙。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 55,
+      "defense": 145,
+      "specialAttack": 75,
+      "specialDefense": 150,
+      "speed": 40
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 525
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "从全身放出强大的磁力。操纵被称为小朝北鼻的３个部件。",
+        "zhHant": "從全身發出強烈的磁力。操縱著３個被稱為小朝北鼻的組件。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "能用磁力自由地操纵被称为小朝北鼻的３个小部件。",
+        "zhHant": "會以磁力自在地操縱３個被稱為小朝北鼻的組件。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "会用磁力操纵３个被称为小朝北鼻的组件，从３个方向干掉对手。",
+        "zhHant": "會以磁力操縱３個被稱為小朝北鼻的組件，從３個方向解決對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "能用磁力自由地操纵被称为小朝北鼻的３个小部件。",
+        "zhHant": "會以磁力自在地操縱３個被稱為小朝北鼻的組件。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "使用磁力自由地操纵着被称为小朝北鼻的３个部件。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "从全身放出强大的磁力。操纵被称为小朝北鼻的３个部件。",
+        "zhHant": "從全身發出強烈的磁力。操縱著３個被稱為小朝北鼻的組件。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "能用磁力自由地操纵被称为小朝北鼻的３个小部件。",
+        "zhHant": "會以磁力自在地操縱３個被稱為小朝北鼻的組件。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "从全身放出强大的磁力。操纵被称为小朝北鼻的３个部件。",
+        "zhHant": "從全身發出強烈的磁力。操縱著３個被稱為小朝北鼻的組件。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "能用磁力自由地操纵被称为小朝北鼻的３个小部件。",
+        "zhHant": "會以磁力自在地操縱３個被稱為小朝北鼻的組件。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "因为会释放强大的磁力，所以导致附近的电器都变得无法使用。",
+        "zhHant": "因為會釋放強大的磁力，導致附近的電器都變得無法使用。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "可以本体不动，自由操纵被称为小朝北鼻的３个部件来捕捉猎物。",
+        "zhHant": "可以本體不動，自由操縱被稱為小朝北鼻的３個組件來捕捉獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "操纵着被称为小朝北鼻的部件，但这些部件好像偶尔也会迷路，没法回来。",
+        "zhHant": "會操縱被稱為小朝北鼻的組件。但這些組件有時似乎會因為迷路而無法回來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "使用３个小部件获取食物，或是和敌人战斗。本体基本上只负责下命令。",
+        "zhHant": "會驅使３個小組件去獲取食物或與敵人戰鬥。本體基本上只負責下命令。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "从全身放出强大的磁力。操纵被称为小朝北鼻的３个部件。",
+        "zhHant": "從全身發出強烈的磁力。操縱著３個被稱為小朝北鼻的組件。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "能发出强大的磁力，自在操纵像浓密胡子般积蓄在身上的大量铁沙。会发射坚硬的块状物攻击猎物。",
+        "zhHant": "能發出強大的磁力，自在操縱像濃密鬍子般積蓄在身上的大量鐵沙。會發射堅硬的塊狀物攻擊獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会用磁力操纵３个被称为小朝北鼻的组件，从３个方向干掉对手。",
+        "zhHant": "會以磁力操縱３個被稱為小朝北鼻的組件，從３個方向解決對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "因为会释放强大的磁力，所以导致附近的电器都变得无法使用。",
+        "zhHant": "因為會釋放強大的磁力，導致附近的電器都變得無法使用。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "朝北鼻",
+        "sprite": "299Nosepass",
+        "types": [
+          "rock"
+        ],
+        "typeNames": [
+          "岩石"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "大朝北鼻",
+        "sprite": "476Probopass",
+        "types": [
+          "rock",
+          "steel"
+        ],
+        "typeNames": [
+          "岩石",
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Location",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "476Probopass Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 55,
+      "defense": 145,
+      "specialAttack": 75,
+      "specialDefense": 150,
+      "speed": 40
+    },
+    "baseStatTotal": 525,
+    "abilityPool": [
+      "结实",
+      "磁力",
+      "沙之力"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "大朝北鼻",
+    "sourceName": "0476-probopass.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

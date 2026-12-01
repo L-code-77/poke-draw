@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "monferno",
+  "nationalDex": 391,
+  "pageTitle": "猛火猴",
+  "names": {
+    "zh": "猛火猴",
+    "ja": "モウカザル",
+    "en": "Monferno"
+  },
+  "category": "顽皮宝可梦",
+  "types": [
+    "fire",
+    "fighting"
+  ],
+  "typeNames": [
+    "火",
+    "格斗"
+  ],
+  "heightM": 0.9,
+  "weightKg": 22,
+  "abilities": [
+    {
+      "name": "猛火",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "铁拳",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "人型"
+  ],
+  "catchRate": 45,
+  "baseExperience": 142,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "褐",
+  "summary": "猛火猴是橙色的猴类宝可梦，它的耳朵、嘴巴、手脚和腹部都是偏暗的肉色。猛火猴的脸上有红色和蓝色的类似脸谱的花纹，脸上蓝色越深，实力越是强横。它的脖子周围有一圈白色的毛发，腹部有漩涡花纹。",
+  "baseStats": {
+    "values": {
+      "hp": 64,
+      "attack": 78,
+      "defense": 52,
+      "specialAttack": 78,
+      "specialDefense": 52,
+      "speed": 81
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 405
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "通过拉长尾部的火焰使自己看起来更加高大，以此威吓来袭的敌人。",
+        "zhHant": "會拉長尾部的火焰讓身體看起來更加高大，以此威嚇襲擊自己的敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "利用天花板和墙壁使出空中攻击。尾部的火焰也是武器之一。",
+        "zhHant": "利用天花板和牆壁使出空中攻擊。尾巴上的火焰也是武器之一。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "能熟练控制尾部火焰的大小，以自己擅长的距离进行战斗。",
+        "zhHant": "能熟練地控制尾部火焰的火勢，以自己擅長的距離進行戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "尾巴上的火焰越大，蓝色脸谱的色泽越鲜艳，在群体中的地位就越高。",
+        "zhHant": "尾巴上的火焰越大且藍色臉譜越鮮豔的猛火猴，在群體中的地位就越高。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "能熟练控制尾部火焰的大小，以自己擅长的距离进行战斗。",
+        "zhHant": "能熟練地控制尾部火焰的火勢，以自己擅長的距離進行戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "能熟练控制尾部火焰的大小，以自己擅长的距离进行战斗。",
+        "zhHant": "能熟練地控制尾部火焰的火勢，以自己擅長的距離進行戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "能熟练控制尾部火焰的大小，以自己擅长的距离进行战斗。",
+        "zhHant": "能熟練地控制尾部火焰的火勢，以自己擅長的距離進行戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "利用天花板和墙壁使出空中攻击。尾部的火焰也是武器之一。",
+        "zhHant": "利用天花板和牆壁使出空中攻擊。尾巴上的火焰也是武器之一。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "能熟练控制尾部火焰的大小，以自己擅长的距离进行战斗。",
+        "zhHant": "能熟練地控制尾部火焰的火勢，以自己擅長的距離進行戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "利用天花板和墙壁使出空中攻击。尾部的火焰也是武器之一。",
+        "zhHant": "利用天花板和牆壁使出空中攻擊。尾巴上的火焰也是武器之一。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "通过拉长尾部的火焰使自己看起来更加高大，以此威吓来袭的敌人。",
+        "zhHant": "會拉長尾部的火焰讓身體看起來更加高大，以此威嚇襲擊自己的敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "利用天花板和墙壁使出空中攻击。尾部的火焰也是武器之一。",
+        "zhHant": "利用天花板和牆壁使出空中攻擊。尾巴上的火焰也是武器之一。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "脸上蓝色越深，实力越是强横。会灵活地在四周上窜下跳，并以尾上的火焰猛击敌手。",
+        "zhHant": "臉上藍色越深，實力越是強橫。會靈活地在四周上竄下躍，並以尾上火焰猛擊敵手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "能熟练控制尾部火焰的大小，以自己擅长的距离进行战斗。",
+        "zhHant": "能熟練地控制尾部火焰的火勢，以自己擅長的距離進行戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "尾巴上的火焰越大，蓝色脸谱的色泽越鲜艳，在群体中的地位就越高。",
+        "zhHant": "尾巴上的火焰越大且藍色臉譜越鮮豔的猛火猴，在群體中的地位就越高。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小火焰猴",
+        "sprite": "390Chimchar",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "猛火猴",
+        "sprite": "391Monferno",
+        "types": [
+          "fire",
+          "fighting"
+        ],
+        "typeNames": [
+          "火",
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 14,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "烈焰猴",
+        "sprite": "392Infernape",
+        "types": [
+          "fire",
+          "fighting"
+        ],
+        "typeNames": [
+          "火",
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "391Monferno Dream.png",
+    "391Monferno Dream 1.png",
+    "391Monferno Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 64,
+      "attack": 78,
+      "defense": 52,
+      "specialAttack": 78,
+      "specialDefense": 52,
+      "speed": 81
+    },
+    "baseStatTotal": 405,
+    "abilityPool": [
+      "猛火",
+      "铁拳"
+    ],
+    "speciesTags": [
+      "starter"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "猛火猴",
+    "sourceName": "0391-monferno.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

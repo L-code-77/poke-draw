@@ -1,0 +1,344 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "treecko",
+  "nationalDex": 252,
+  "pageTitle": "木守宫",
+  "names": {
+    "zh": "木守宫",
+    "ja": "キモリ",
+    "en": "Treecko"
+  },
+  "category": "林蜥宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 0.5,
+  "weightKg": 5,
+  "abilities": [
+    {
+      "name": "茂盛",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "轻装",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "龙"
+  ],
+  "catchRate": 45,
+  "baseExperience": 65,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "绿",
+  "summary": "木守宫的身体是草绿色的，尾巴的颜色较深。它的肚皮是玫瑰红的，眼睛很大，是黄色的。手上有三根手指，脚上长着三根圆形的脚趾。头顶有两道起伏。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 35,
+      "specialAttack": 65,
+      "specialDefense": 55,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 310
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "能够用脚底的小刺钩住垂直的墙壁攀爬。会甩动粗粗的尾巴进行摔打。",
+        "zhHant": "能夠用腳底的小刺鉤住垂直的牆壁攀爬。會甩動粗粗的尾巴擊打對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "沉着冷静，对任何事都能镇定自若。就算被体型很大的宝可梦瞪住，也会毫不退让地瞪回去。",
+        "zhHant": "沉著冷靜，面對任何事都能鎮定自若。就算被體型很大的寶可夢瞪著，也會毫不退讓地瞪回去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在森林里的大树中筑巢而居。会激烈地威吓侵入地盘的敌人。被称作保护森林之树的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "在垂直的墙壁上也能轻快地攀爬。会用尾巴感知空气的湿度，以此来判断明天的天气。",
+        "zhHant": "在垂直的牆壁上也能輕快地攀爬。會用尾巴感知空氣的濕度，以此來判斷明天的天氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "脚底长有许多小刺，所以能够在墙壁和天花板上行走。",
+        "zhHant": "腳底長有許多小刺，所以能夠在牆壁和天花板上行走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "脚底的小刺能钩在墙壁或天花板上，所以就算倒挂着也不会掉下来。",
+        "zhHant": "腳底的小刺能鉤在牆壁或天花板上，所以就算倒掛著也不會掉下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "脚底长有许多小刺，所以能够在墙壁和天花板上行走。",
+        "zhHant": "腳底長有許多小刺，所以能夠在牆壁和天花板上行走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "脚底长有许多小刺，所以能够在墙壁和天花板上行走。",
+        "zhHant": "腳底長有許多小刺，所以能夠在牆壁和天花板上行走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "在垂直的墙壁上也能轻快地攀爬。会用尾巴感知空气的湿度，以此来判断明天的天气。",
+        "zhHant": "在垂直的牆壁上也能輕快地攀爬。會用尾巴感知空氣的濕度，以此來判斷明天的天氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "脚底的小刺能钩在墙壁或天花板上，所以就算倒挂着也不会掉下来。",
+        "zhHant": "腳底的小刺能鉤在牆壁或天花板上，所以就算倒掛著也不會掉下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "能够用脚底的小刺钩住垂直的墙壁攀爬。会甩动粗粗的尾巴进行摔打。",
+        "zhHant": "能夠用腳底的小刺鉤住垂直的牆壁攀爬。會甩動粗粗的尾巴擊打對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "沉着冷静，对任何事都能镇定自若。就算被体型很大的宝可梦瞪住，也会毫不退让地瞪回去。",
+        "zhHant": "沉著冷靜，面對任何事都能鎮定自若。就算被體型很大的寶可夢瞪著，也會毫不退讓地瞪回去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "脚底长有许多小刺，所以能够在墙壁和天花板上行走。",
+        "zhHant": "腳底長有許多小刺，所以能夠在牆壁和天花板上行走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "脚底的小刺能钩在墙壁或天花板上，所以就算倒挂着也不会掉下来。",
+        "zhHant": "腳底的小刺能鉤在牆壁或天花板上，所以就算倒掛著也不會掉下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "在垂直的墙壁上也能轻快地攀爬。会用尾巴感知空气的湿度，以此来判断明天的天气。",
+        "zhHant": "在垂直的牆壁上也能輕快地攀爬。會用尾巴感知空氣的濕度，以此來判斷明天的天氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "在垂直的墙壁上也能轻快地攀爬。会用尾巴感知湿度，以此来判断明天的天气。",
+        "zhHant": "在垂直的牆壁上也能輕快地攀爬。會用尾巴感知濕度，以此來判斷明天的天氣。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "木守宫",
+        "sprite": "252Treecko",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "森林蜥蜴",
+        "sprite": "253Grovyle",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "蜥蜴王",
+        "sprite": "254Sceptile",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "treecko-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的木守宫",
+      "levelText": "10",
+      "originalTrainer": "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2005年11月26日~2005年12月11日",
+      "details": "雄性",
+      "contextLabels": [
+        "草"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的木守宫",
+        "10",
+        "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2005年11月26日~2005年12月11日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "treecko-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦黑白指南的木守宫",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "日版",
+      "period": "2010年11月24日~2011年8月31日",
+      "details": "雄性，輕裝",
+      "contextLabels": [
+        "草"
+      ],
+      "fields": [
+        "宝可梦黑白指南的木守宫",
+        "10",
+        "主角",
+        "BW",
+        "日版",
+        "2010年11月24日~2011年8月31日",
+        "雄性，輕裝"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "252Treecko Dream.png",
+    "252Treecko Dream 1.png",
+    "252Treecko Dream 2.png",
+    "252Treecko Dream 3.png",
+    "252Treecko Dream 4.png",
+    "252Treecko Dream 5.png",
+    "252Treecko Dream 6.png",
+    "252Treecko Dream 7.png",
+    "252Treecko Dream 8.png",
+    "252Treecko Dream 9.png",
+    "252Treecko Dream 10.png",
+    "252Treecko Dream 11.png",
+    "252Treecko Dream 12.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 35,
+      "specialAttack": 65,
+      "specialDefense": 55,
+      "speed": 70
+    },
+    "baseStatTotal": 310,
+    "abilityPool": [
+      "茂盛",
+      "轻装"
+    ],
+    "speciesTags": [
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "木守宫",
+    "sourceName": "0252-treecko.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

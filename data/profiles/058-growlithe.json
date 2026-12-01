@@ -1,0 +1,462 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "growlithe",
+  "nationalDex": 58,
+  "pageTitle": "卡蒂狗",
+  "names": {
+    "zh": "卡蒂狗",
+    "ja": "ガーディ",
+    "en": "Growlithe"
+  },
+  "category": "小狗宝可梦",
+  "types": [
+    "fire"
+  ],
+  "typeNames": [
+    "火"
+  ],
+  "heightM": 0.7,
+  "weightKg": 19,
+  "abilities": [
+    {
+      "name": "威吓",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "引火",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "正义之心",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 190,
+  "baseExperience": 91,
+  "eggCycles": 20,
+  "genderCode": 63,
+  "color": "褐",
+  "summary": "卡蒂狗是一种小型的犬宝可梦。牠全身底色橙黄，吻部、腹面及尾巴为乳黄色，背面及四肢有黑色纵纹，头、颈长有乳黄色鬃毛。卡蒂狗吻部较短，鼻子为黑色，耳朵大而圆，前足2趾，后足3趾，脚掌有棕色肉垫。在洗翠地区能看到的卡蒂狗，比起至今为止所发现的卡蒂狗，体毛要更长，毛量也更多。由于体毛柔软并且十分保暖，因此即使在寒冷的洗翠地区也能精力充沛地进行活动。受到火山活动的影响，体毛中混有火成岩的成分。由岩石构成的角虽然坚硬锐利，但却容易缺损，因此似乎只有在关键时刻才会用来攻击。",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 70,
+      "defense": 45,
+      "specialAttack": 70,
+      "specialDefense": 50,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 350
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "性格诚实，容易和人亲近。对于敌人，它会吼叫追咬，并试着把其赶跑。",
+        "zhHant": "性格誠實，容易和人親近。遇到敵人時牠會吼叫追咬，試著把敵人趕走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "对自己的领土严加保衛，会又吠又咬地将入侵者赶离自己的地盘。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "性格很容易和人亲近，但是会对进入自己领地的敌人狂吠。",
+        "zhHant": "雖然性情友善容易親近，但當敵人侵入自己的地盤時，會朝著敵人放聲大吼。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "能毫无畏惧地去对抗比自己更强更大的对手。性格勇敢非常可靠。",
+        "zhHant": "能毫不畏懼地去對抗比自己更強更大的對手。性格非常勇敢可靠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "性格忠诚。为了保护自己的训练家，会拼命地朝对手狂吠。",
+        "zhHant": "性格忠誠。為了保護自己的訓練家，會拼命地朝對手狂吠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "有着宽广的领地，发现不知道的味道就会向对方狂吠轰出去。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "嗅觉灵敏，只要是闻过的味道，不管发生什么都不会忘记。会通过闻气味来察觉对方的情绪。",
+        "zhHant": "嗅覺靈敏，只要是聞過的味道，不管發生什麼都不會忘記。會靠氣味來察覺對手的情緒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "性格诚实，容易和人亲近。对于敌人，它会吼叫追咬，并试着把其赶跑。",
+        "zhHant": "性格誠實，容易和人親近。遇到敵人時牠會吼叫追咬，試著把敵人趕走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "对自己的领土严加保衛，会又吠又咬地将入侵者赶离自己的地盘。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "性格忠诚的宝可梦。如果没有训练家的指示，它连一步都不会动。",
+        "zhHant": "性格忠誠的寶可夢。在訓練家下達指令前，牠一步也不會動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "能毫无畏惧地去对抗比自己更强更大的对手。性格勇敢非常可靠。",
+        "zhHant": "能毫不畏懼地去對抗比自己更強更大的對手。性格非常勇敢可靠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "性格忠诚。为了保护自己的训练家，会拼命地朝对手狂吠。",
+        "zhHant": "性格忠誠。為了保護自己的訓練家，會拼命地朝對手狂吠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "性格忠诚的宝可梦。如果没有训练家的指示，它连一步都不会动。",
+        "zhHant": "性格忠誠的寶可夢。在訓練家下達指令前，牠一步也不會動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "对训练家非常忠诚，如果不小心接近牠，会被牠大吼着追到大街上。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "性格诚实，容易和人亲近。对于敌人，它会吼叫追咬，并试着把其赶跑。",
+        "zhHant": "性格誠實，容易和人親近。遇到敵人時牠會吼叫追咬，試著把敵人趕走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "能毫无畏惧地去对抗比自己更强更大的对手。性格勇敢非常可靠。",
+        "zhHant": "能毫不畏懼地去對抗比自己更強更大的對手。性格非常勇敢可靠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "嗅觉灵敏，只要是闻过的味道，不管发生什么都不会忘记。会通过闻气味来察觉对方的情绪。",
+        "zhHant": "嗅覺靈敏，只要是聞過的味道，不管發生什麼都不會忘記。會靠氣味來察覺對手的情緒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "机灵而忠诚。但是对于不认识的或是侵犯领地的，会狂吠不停并作出威吓。",
+        "zhHant": "聰明而忠誠。但是遇到不認識或是侵犯領地的對手，會不停狂吠來威嚇。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "虽说很可爱，但如果靠近不认识的训练家的卡蒂狗，是会被狂吠撕咬的。",
+        "zhHant": "雖說很可愛，但如果靠近不認識的訓練家的卡蒂狗，是會被狂吠撕咬的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "熟悉后便会与人亲近，但野生的卡蒂狗会和岩狗狗就领地而展开激烈的争夺。",
+        "zhHant": "與人熟悉之後會表現得很親近，但野生的卡蒂狗會為了爭奪地盤，與岩狗狗展開激烈的鬥爭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "很久很久以前就和人类一起生活。从石器时代的遗迹中出土过它的骨头。",
+        "zhHant": "很久以前開始就和人類一起生活。從石器時代的遺跡中出土過牠的骨頭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "性格很容易和人亲近，但是会对进入自己领地的敌人狂吠。",
+        "zhHant": "雖然性情友善容易親近，但當敵人侵入自己的地盤時，會朝著敵人放聲大吼。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "能毫无畏惧地去对抗比自己更强更大的对手。性格勇敢非常可靠。",
+        "zhHant": "能毫不畏懼地去對抗比自己更強更大的對手。性格非常勇敢可靠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "性格忠诚。为了保护自己的训练家，会拼命地朝对手狂吠。",
+        "zhHant": "性格忠誠。為了保護自己的訓練家，會拼命地朝對手狂吠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "性格忠诚的宝可梦。如果没有训练家的指示，它连一步都不会动。",
+        "zhHant": "性格忠誠的寶可夢。在訓練家下達指令前，牠一步也不會動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "两只一组共同负责地盘的警卫工作。体毛中混有火成岩的成分，可以推想这是受到火山活动的影响。",
+        "zhHant": "兩隻一組共同負責地盤的警戒工作。體毛中混有火成岩的成分，可以推想這是受到火山活動的影響。",
+        "plain": "（洗翠的样子）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "能毫无畏惧地去对抗比自己更强更大的对手。性格勇敢非常可靠。",
+        "zhHant": "能毫不畏懼地去對抗比自己更強更大的對手。性格非常勇敢可靠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "性格诚实，容易和人亲近。对于敌人，它会吼叫追咬，并试着把其赶跑。",
+        "zhHant": "性格誠實，容易和人親近。遇到敵人時牠會吼叫追咬，試著把敵人趕走。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "卡蒂狗",
+        "sprite": "058Growlithe",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "风速狗",
+        "sprite": "059Arcanine",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "growlithe-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "交换对战日的卡蒂狗",
+      "levelText": "32",
+      "originalTrainer": "JEREMY",
+      "games": "FRLG",
+      "region": "美版",
+      "period": "2004年9月25日",
+      "details": null,
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "交换对战日的卡蒂狗",
+        "32",
+        "JEREMY",
+        "FRLG",
+        "美版",
+        "2004年9月25日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "growlithe-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的卡蒂狗",
+      "levelText": "10",
+      "originalTrainer": "トウキョー\nオーサカ\nナゴヤ\nフクオカ\nヨコハマ\nサッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年1月14日~2006年1月29日",
+      "details": "雄性",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的卡蒂狗",
+        "10",
+        "トウキョー\nオーサカ\nナゴヤ\nフクオカ\nヨコハマ\nサッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年1月14日~2006年1月29日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "growlithe-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "洗翠的卡蒂狗",
+      "levelText": "26",
+      "originalTrainer": "Teresa Roca",
+      "games": "LA",
+      "region": "美欧版",
+      "period": "2022年2月25日~2022年3月12日\n2022年3月4日~2022年4月4日",
+      "details": "洗翠的样子，正义之心",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "洗翠的卡蒂狗",
+        "26",
+        "Teresa Roca",
+        "LA",
+        "美欧版",
+        "2022年2月25日~2022年3月12日\n2022年3月4日~2022年4月4日",
+        "洗翠的样子，正义之心"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "058Growlithe.png",
+    "058Growlithe-Hisui.png",
+    "058Growlithe Dream.png",
+    "058Growlithe Dream 1.png",
+    "058Growlithe Dream 2.png",
+    "058Growlithe Dream 3.png",
+    "058Growlithe Dream 4.png",
+    "058Growlithe Dream 5.png",
+    "058Growlithe Dream 6.png",
+    "058Growlithe Dream 7.png",
+    "058Growlithe Dream 8.png",
+    "058Growlithe Dream 9.png",
+    "058Growlithe Dream 10.png",
+    "058Growlithe Dream 11.png",
+    "058Growlithe Dream 12.png",
+    "058Growlithe Dream 13.png",
+    "058Growlithe Dream 14.png",
+    "058Growlithe Dream 15.png",
+    "058Growlithe-Hisui Dream.png",
+    "058Growlithe-Hisui Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 70,
+      "defense": 45,
+      "specialAttack": 70,
+      "specialDefense": 50,
+      "speed": 60
+    },
+    "baseStatTotal": 350,
+    "abilityPool": [
+      "威吓",
+      "引火",
+      "正义之心"
+    ],
+    "speciesTags": [
+      "regional-form",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "卡蒂狗",
+    "sourceName": "0058-growlithe.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

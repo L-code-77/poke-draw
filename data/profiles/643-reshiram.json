@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "reshiram",
+  "nationalDex": 643,
+  "pageTitle": "莱希拉姆",
+  "names": {
+    "zh": "莱希拉姆",
+    "ja": "レシラム",
+    "en": "Reshiram"
+  },
+  "category": "白阳宝可梦",
+  "types": [
+    "dragon",
+    "fire"
+  ],
+  "typeNames": [
+    "龙",
+    "火"
+  ],
+  "heightM": 3.2,
+  "weightKg": 330,
+  "abilities": [
+    {
+      "name": "涡轮火焰",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": 306,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "白",
+  "summary": "萊希拉姆整體呈白色調，外貌像是白鳥與巨大翼爪的西方龍的結合體。它有著亮藍色的瞳色與漆黑的巩膜，頭部飄著長長的毛髮，全身被羽毛般的柔軟白色體毛覆蓋。它的臉部酷似白狼，頸部有兩條金屬光澤的圓環。萊希拉姆的頸部與雙臂更加纖細修長，通常會高舉有著巨大白色羽翼的翼爪示人。萊希拉姆的腹部被柔軟的白毛所包裹。雙足有著清晰紋理的堅硬突出部分，小腿整體形狀較為骨感，前足的銀色爪子長而尖銳，後足爪支起。與頸部一樣，萊希拉姆的尾根部也被兩條金屬光澤的圓環圍著，在圓環之下有一層類似於發動機形狀的物體，尾巴的末端輕輕飄起。",
+  "baseStats": {
+    "values": {
+      "hp": 100,
+      "attack": 120,
+      "defense": 100,
+      "specialAttack": 150,
+      "specialDefense": 120,
+      "speed": 90
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 680
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "神話中登場的寶可夢。從尾部噴出火焰，將萬物燃燒殆盡。"
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "莱希拉姆的尾部燃烧的话，就会产生热能令大气运动，让世界的天气发生变化。",
+        "zhHant": "一旦萊希拉姆的尾部燃燒，產生的熱能將會影響大氣，使世界的天氣發生變化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "用火焰让世界燃烧殆尽的传说的宝可梦。会帮助构筑真实世界的人。",
+        "zhHant": "能以火焰將世界燃燒殆盡的傳說的寶可夢。會幫助建構真實世界的人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "用火焰让世界燃烧殆尽的传说的宝可梦。会帮助构筑真实世界的人。",
+        "zhHant": "能以火焰將世界燃燒殆盡的傳說的寶可夢。會幫助建構真實世界的人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "莱希拉姆的尾部燃烧的话，就会产生热能令大气运动，让世界的天气发生变化。",
+        "zhHant": "一旦萊希拉姆的尾部燃燒，產生的熱能將會影響大氣，使世界的天氣發生變化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "用火焰让世界燃烧殆尽的传说的宝可梦。会帮助构筑真实世界的人。",
+        "zhHant": "能以火焰將世界燃燒殆盡的傳說的寶可夢。會幫助建構真實世界的人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "莱希拉姆的尾部燃烧的话，就会产生热能令大气运动，让世界的天气发生变化。",
+        "zhHant": "一旦萊希拉姆的尾部燃燒，產生的熱能將會影響大氣，使世界的天氣發生變化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "从尾部喷出火焰，像喷气式飞机那样飞翔。据说它能让世界燃烧殆尽。",
+        "zhHant": "從尾部噴出火焰，像噴射機那樣飛翔。據說牠能將世界燃燒殆盡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "在神话的叙述里，如果人类蔑视真实、放纵欲望，它就会用火焰烧尽他们的王国。",
+        "zhHant": "在神話的敘述裡，如果人類蔑視真實、放縱欲望，牠就會用火焰燒盡他們的王國。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "莱希拉姆",
+        "sprite": "643Reshiram",
+        "types": [
+          "dragon",
+          "fire"
+        ],
+        "typeNames": [
+          "龙",
+          "火"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "reshiram-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "电影院的莱希拉姆",
+      "levelText": "100",
+      "originalTrainer": "サトシ\nSPR2012\nPRI2012\nFRü2012",
+      "games": "W",
+      "region": "所有版本",
+      "period": "2011年7月16日~2011年9月30日\n2012年3月10日~2012年4月8日",
+      "details": "白雾，携带龙之宝石",
+      "contextLabels": [
+        "龙",
+        "火"
+      ],
+      "fields": [
+        "电影院的莱希拉姆",
+        "100",
+        "サトシ\nSPR2012\nPRI2012\nFRü2012",
+        "W",
+        "所有版本",
+        "2011年7月16日~2011年9月30日\n2012年3月10日~2012年4月8日",
+        "白雾，携带龙之宝石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "reshiram-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "V&D商店的莱希拉姆",
+      "levelText": "100",
+      "originalTrainer": "SPR2012",
+      "games": "W",
+      "region": "荷兰版",
+      "period": "2012年2月18日",
+      "details": "白雾，携带龙之宝石",
+      "contextLabels": [
+        "龙",
+        "火"
+      ],
+      "fields": [
+        "V&D商店的莱希拉姆",
+        "100",
+        "SPR2012",
+        "W",
+        "荷兰版",
+        "2012年2月18日",
+        "白雾，携带龙之宝石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "reshiram-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2018年传说的莱希拉姆",
+      "levelText": "60M\n100UM",
+      "originalTrainer": "2018 Legends\nLégendes2018\nLegenden2018\nLeggende2018\nLeyendas2018",
+      "games": "MUM",
+      "region": "所有版本",
+      "period": "2018年10月5日~2018年10月21日\n2018年10月5日~2018年10月21日\n2018年10月12日~2019年1月28日",
+      "details": "携带金色王冠UM",
+      "contextLabels": [
+        "龙",
+        "火"
+      ],
+      "fields": [
+        "2018年传说的莱希拉姆",
+        "60M\n100UM",
+        "2018 Legends\nLégendes2018\nLegenden2018\nLeggende2018\nLeyendas2018",
+        "MUM",
+        "所有版本",
+        "2018年10月5日~2018年10月21日\n2018年10月5日~2018年10月21日\n2018年10月12日~2019年1月28日",
+        "携带金色王冠UM"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "reshiram-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦联盟的莱希拉姆",
+      "levelText": "100",
+      "originalTrainer": "코리안리그",
+      "games": "UM",
+      "region": "韩版",
+      "period": "2019年6月8日~2019年6月9日",
+      "details": "携带金色王冠",
+      "contextLabels": [
+        "龙",
+        "火"
+      ],
+      "fields": [
+        "宝可梦联盟的莱希拉姆",
+        "100",
+        "코리안리그",
+        "UM",
+        "韩版",
+        "2019年6月8日~2019年6月9日",
+        "携带金色王冠"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "643Reshiram.png",
+    "643Reshiram-Activated.png",
+    "643Reshiram Dream.png",
+    "643Reshiram Dream 1.png",
+    "643Reshiram Dream 2.png",
+    "643Reshiram Dream 3.png",
+    "643Reshiram Dream 4.png",
+    "643Reshiram Dream 5.png",
+    "643Reshiram Dream 6.png",
+    "643Reshiram-Activated Dream.png",
+    "643Reshiram-Activated Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 100,
+      "attack": 120,
+      "defense": 100,
+      "specialAttack": 150,
+      "specialDefense": 120,
+      "speed": 90
+    },
+    "baseStatTotal": 680,
+    "abilityPool": [
+      "涡轮火焰"
+    ],
+    "speciesTags": [
+      "legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "莱希拉姆",
+    "sourceName": "0643-reshiram.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

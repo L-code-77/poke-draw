@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "slakoth",
+  "nationalDex": 287,
+  "pageTitle": "懒人獭",
+  "names": {
+    "zh": "懒人獭",
+    "ja": "ナマケロ",
+    "en": "Slakoth"
+  },
+  "category": "懒人宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 0.8,
+  "weightKg": 24,
+  "abilities": [
+    {
+      "name": "懒惰",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 255,
+  "baseExperience": 83,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "懒人獭有褐灰色的毛发，背上有褐色的纹路，每一肢都有两个小爪子。牠有着粉色的鼻子，眼圈为褐色。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 60,
+      "defense": 60,
+      "specialAttack": 35,
+      "specialDefense": 35,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 280
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "每天会趴上２０小时以上。因为它的身体几乎一动不动，所以１天只要吃３片叶子就吃饱了。",
+        "zhHant": "每天會趴上２０小時以上的時間。因為身體幾乎動也不動，所以１天只要吃３片葉子就吃飽了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "心脏每分钟只跳动１次。因为是不管怎样都会一直趴着的宝可梦，所以几乎不会看到它动的样子。",
+        "zhHant": "心臟每分鐘只跳動１次。因為是只會一直趴著不動的寶可夢，所以幾乎沒有機會看到牠動的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "一整天里绝大部分时间都在睡觉，虽然一生都不会改变巢穴，但是偶尔会在河里游泳作长距离移动。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "１天要睡２０个小时。它还有一种能力是让看着自己的对手睡意渐浓。",
+        "zhHant": "１天會睡上２０個小時。使看著自己的對手睡意漸濃也是牠的能力之一。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "一天内绝大部分时间都躺着不动。一直看着它这副懒样会让人昏昏欲睡。",
+        "zhHant": "一天內絕大部分時間都會躺著度過。一直看著牠那副樣子會讓人睡意漸濃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "懒人獭慵懒的样子会深深地刺激看着它的人的懒惰之心。",
+        "zhHant": "懶人獺慵懶的樣子會深深地刺激看著牠的人的懶惰之心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "一天内绝大部分时间都躺着不动。一直看着它这副懒样会让人昏昏欲睡。",
+        "zhHant": "一天內絕大部分時間都會躺著度過。一直看著牠那副樣子會讓人睡意漸濃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "每天只要能吃上３片叶子就满足了。除此之外，它还能睡上２０个小时。",
+        "zhHant": "每天只要能吃上３片葉子就滿足了。除此之外，牠還能睡上２０個小時。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "懒人獭慵懒的样子会深深地刺激看着它的人的懒惰之心。",
+        "zhHant": "懶人獺慵懶的樣子會深深地刺激看著牠的人的懶惰之心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "每天只要能吃上３片叶子就满足了。除此之外，它还能睡上２０个小时。",
+        "zhHant": "每天只要能吃上３片葉子就滿足了。除此之外，牠還能睡上２０個小時。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "每天会趴上２０小时以上。因为它的身体几乎一动不动，所以１天只要吃３片叶子就吃饱了。",
+        "zhHant": "每天會趴上２０小時以上的時間。因為身體幾乎動也不動，所以１天只要吃３片葉子就吃飽了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "心脏每分钟只跳动１次。因为是不管怎样都会一直趴着的宝可梦，所以几乎不会看到它动的样子。",
+        "zhHant": "心臟每分鐘只跳動１次。因為是只會一直趴著不動的寶可夢，所以幾乎沒有機會看到牠動的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "一天内绝大部分时间都躺着不动。一直看着它这副懒样会让人昏昏欲睡。",
+        "zhHant": "一天內絕大部分時間都會躺著度過。一直看著牠那副樣子會讓人睡意漸濃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "１天要睡２０个小时。它还有一种能力是让看着自己的对手睡意渐浓。",
+        "zhHant": "１天會睡上２０個小時。使看著自己的對手睡意漸濃也是牠的能力之一。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "懒人獭慵懒的样子会深深地刺激看着它的人的懒惰之心。",
+        "zhHant": "懶人獺慵懶的樣子會深深地刺激看著牠的人的懶惰之心。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "懒人獭",
+        "sprite": "287Slakoth",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "过动猿",
+        "sprite": "288Vigoroth",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 18,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "请假王",
+        "sprite": "289Slaking",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "287Slakoth Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 60,
+      "defense": 60,
+      "specialAttack": 35,
+      "specialDefense": 35,
+      "speed": 30
+    },
+    "baseStatTotal": 280,
+    "abilityPool": [
+      "懒惰"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "懒人獭",
+    "sourceName": "0287-slakoth.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

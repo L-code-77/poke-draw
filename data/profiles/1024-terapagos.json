@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "terapagos",
+  "nationalDex": 1024,
+  "pageTitle": "太乐巴戈斯",
+  "names": {
+    "zh": "太樂巴戈斯",
+    "ja": "テラパゴス",
+    "en": "Terapagos"
+  },
+  "category": "太晶宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 0.2,
+  "weightKg": 6.5,
+  "abilities": [
+    {
+      "name": "太晶变形",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 255,
+  "baseExperience": null,
+  "eggCycles": null,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "太乐巴戈斯曾栖息在古代帕底亚地区，人们过去认为它在大约200万年前因地壳变动而招致灭绝。但它似乎把体内能量变为坚硬的结晶，并在休眠状态下保护了自身，是堪称太晶之源的宝可梦。太乐巴戈斯拥有一种太晶的能力，一旦察觉到危险，能够将体内制出的能量于体外结晶化。通过这个能力制出的结晶能形成坚硬的甲壳，而太乐巴戈斯将这种结晶罩在身上的样子便是“太晶形态”。若太晶的甲壳受到对手招式的攻击，就会将其能量吸收，供自己使用。“星晶形态”似乎是在“太晶形态”下接触“{{i|太晶珠}}”时能看到的样子，是太乐巴戈斯太晶能量异常增强后的样子。此时的太晶能量被认为会异常增强。还有传闻称这与刊登在《朱之书》或《紫之书》上的“{{tt|■盘的宝■梦|圆盘的宝可梦}}？”相似。星晶形态与古代人所认为的世界很像。跟据古老的探险记记载，它被掩埋在地底的样子就像浮在宇宙的星星一样。",
+  "baseStats": {
+    "values": {
+      "hp": 90,
+      "attack": 65,
+      "defense": 85,
+      "specialAttack": 65,
+      "specialDefense": 85,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 450
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "通过将能量变为坚硬的结晶来保护自身。堪称太晶之源的宝可梦。",
+        "zhHant": "會用將能量變為堅硬結晶的能力來保護自己。是太晶之源的寶可夢。",
+        "plain": "（普通形态）（太晶形态）（星晶形态）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "人们以前一直认为它们曾生活在古代帕底亚，但因地壳变动影响而灭绝。",
+        "zhHant": "人們認為牠曾經棲息在古代的帕底亞，但卻受到地殼變動的影響而滅絕了。",
+        "plain": "（普通形态）（太晶形态）（星晶形态）"
+      }
+    }
+  ],
+  "evolution": null,
+  "eventDistributions": [],
+  "artworks": [
+    "1024Terapagos-Normal.png",
+    "1024Terapagos-Terastal.png",
+    "1024Terapagos-Stellar Form Dream.png",
+    "1024Terapagos-Terastal2.png",
+    "1024Terapagos-Normal Dream.png",
+    "1024Terapagos-Normal Dream 1.png",
+    "1024Terapagos-Normal Dream 2.png",
+    "1024Terapagos-Normal Dream 3.png",
+    "1024Terapagos-Normal Dream 4.png",
+    "1024Terapagos-Normal Dream 5.png",
+    "1024Terapagos-Normal Dream 6.png",
+    "1024Terapagos-Normal Dream 7.png",
+    "1024Terapagos-Normal Dream 8.png",
+    "1024Terapagos-Terastal Dream.png",
+    "1024Terapagos-Terastal Dream 1.png",
+    "1024Terapagos-Terastal Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 90,
+      "attack": 65,
+      "defense": 85,
+      "specialAttack": 65,
+      "specialDefense": 85,
+      "speed": 60
+    },
+    "baseStatTotal": 450,
+    "abilityPool": [
+      "太晶变形"
+    ],
+    "speciesTags": [
+      "legendary"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "太乐巴戈斯",
+    "sourceName": "1024-terapagos.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

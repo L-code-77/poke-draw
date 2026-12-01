@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "capsakid",
+  "nationalDex": 951,
+  "pageTitle": "热辣娃",
+  "names": {
+    "zh": "熱辣娃",
+    "ja": "カプサイジ",
+    "en": "Capsakid"
+  },
+  "category": "热辣宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 0.3,
+  "weightKg": 3,
+  "abilities": [
+    {
+      "name": "叶绿素",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "不眠",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "笨拙",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物"
+  ],
+  "catchRate": 190,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "沐浴在太阳下越久，热辣娃体内的辣味成分就会变得越多，招式也会变得越来越辣。或许是受辣味成分影响，它的情绪起伏非常剧烈。若不满便会直接咬过去。帕底亚的当地特色菜会用热辣娃掉落的门牙来做料理，因此味道极其辛辣。\n{|class=\"bd-草 bgl-草 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-草 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-草 bw-2\"|64px||class=\"bgwhite roundy bl-草 bw-2\"|64px||class=\"bgwhite roundy bl-草 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 62,
+      "defense": 40,
+      "specialAttack": 62,
+      "specialDefense": 40,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 304
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "沐浴在太阳下越久，体内的辣味成分就会变得越多，招式也会变得越来越辣。",
+        "zhHant": "沐浴在太陽下越久，體內的辣味成分就會增加得越多，招式也會變得越來越辣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "帕底亚的当地特色菜会用热辣娃掉落的门牙来做料理，因此味道极其辛辣。",
+        "zhHant": "帕底亞當地會用熱辣娃掉落的門牙來做料理，所以超級無敵霹靂辣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "或许是受辣味成分影响，它的情绪起伏非常剧烈。若不满便会直接咬过去。",
+        "zhHant": "也許是辣味成分的影響，牠的情緒起伏非常激烈。只要不順心就會咬上來。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "热辣娃",
+        "sprite": "951Capsakid",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "狠辣椒",
+        "sprite": "952Scovillain",
+        "types": [
+          "grass",
+          "fire"
+        ],
+        "typeNames": [
+          "草",
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Item",
+          "level": null,
+          "item": "火之石",
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "951Capsakid Dream.png",
+    "951Capsakid Dream 1.png",
+    "951Capsakid Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 62,
+      "defense": 40,
+      "specialAttack": 62,
+      "specialDefense": 40,
+      "speed": 50
+    },
+    "baseStatTotal": 304,
+    "abilityPool": [
+      "叶绿素",
+      "不眠",
+      "笨拙"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "热辣娃",
+    "sourceName": "0951-capsakid.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

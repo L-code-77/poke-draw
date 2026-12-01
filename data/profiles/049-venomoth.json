@@ -1,0 +1,306 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "venomoth",
+  "nationalDex": 49,
+  "pageTitle": "摩鲁蛾",
+  "names": {
+    "zh": "摩魯蛾",
+    "ja": "モルフォン",
+    "en": "Venomoth"
+  },
+  "category": "毒蛾宝可梦",
+  "types": [
+    "bug",
+    "poison"
+  ],
+  "typeNames": [
+    "虫",
+    "毒"
+  ],
+  "heightM": 1.5,
+  "weightKg": 12.5,
+  "abilities": [
+    {
+      "name": "鳞粉",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "有色眼镜",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "奇迹皮肤",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 75,
+  "baseExperience": 138,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "摩鲁蛾有着淡紫色的身子和覆盖白色绒毛的腹部。牠的眼睛像水泡一样，里面有黑色的眼珠。口器为两颗尖牙。牠的头顶有三根细长凸起，胸部长有三对细小的足。牠有两对巨大翅膀。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 65,
+      "defense": 60,
+      "specialAttack": 90,
+      "specialDefense": 75,
+      "speed": 90
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 450
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "翅膀上附着着鳞粉，每次翩翩扇动翅膀，就会播撒剧毒的粉末。",
+        "zhHant": "翅膀上附著鱗粉，每次翩翩拍動翅膀，就會散播劇毒的粉末。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "附着在翅膀上的鳞粉，根据颜色的不同，似乎含有不同的毒素。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "如果不小心把它翅膀上的鳞粉沾到了身上，那不但会很难去除，更糟的是毒素也会从那里渗入。",
+        "zhHant": "翅膀上的鱗粉一旦沾到身上就很難甩掉，而且鱗粉帶有的毒素還會逐漸滲入體內。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "会激烈地拍动大大的翅膀，并且撒下毒粉来发动攻击。",
+        "zhHant": "會激烈地拍動大大的翅膀以及散播毒粉來發動攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "翅膀上的磷粉颜色浓的会使人中毒，淡的会使人麻痹，起效效果不同。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "碰到它播撒的鳞粉后，身体的感觉就会失常，变得无法笔直站立。",
+        "zhHant": "一旦接觸到牠散播的鱗粉，身體的感覺就會失常，變得無法筆直站立。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "具有夜行性，会在夜间开始活动。喜欢捕食被路灯灯光吸引而聚集在一起的小虫子。",
+        "zhHant": "具有夜行性，會在夜間開始活動。喜歡捕食被路燈的燈光吸引而聚集在一起的小蟲子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "翅膀上附着着鳞粉，每次翩翩扇动翅膀，就会播撒剧毒的粉末。",
+        "zhHant": "翅膀上附著鱗粉，每次翩翩拍動翅膀，就會散播劇毒的粉末。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "附着在翅膀上的鳞粉，根据颜色的不同，似乎含有不同的毒素。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "扇动翅膀时会把鳞粉散布出去。如果鳞粉沾到了身上，毒素会从皮肤渗入身体。",
+        "zhHant": "會拍動翅膀散播鱗粉。一旦沾到身上，鱗粉帶有的毒素會逐漸滲入皮膚內。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "会激烈地拍动大大的翅膀，并且撒下毒粉来发动攻击。",
+        "zhHant": "會激烈地拍動大大的翅膀以及散播毒粉來發動攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "翅膀上的磷粉颜色浓的会使人中毒，淡的会使人麻痹，起效效果不同。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "扇动翅膀时会把鳞粉散布出去。如果鳞粉沾到了身上，毒素会从皮肤渗入身体。",
+        "zhHant": "會拍動翅膀散播鱗粉。一旦沾到身上，鱗粉帶有的毒素會逐漸滲入皮膚內。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "扇动翅膀时会把鳞粉散布出去。如果鳞粉沾到了身上，毒素会从皮肤渗入身体。",
+        "zhHant": "會拍動翅膀散播鱗粉。一旦沾到身上，鱗粉帶有的毒素會逐漸滲入皮膚內。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "碰到它播撒的鳞粉后，身体的感觉就会失常，变得无法笔直站立。",
+        "zhHant": "一旦接觸到牠散播的鱗粉，身體的感覺就會失常，變得無法筆直站立。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "翅膀上附着着鳞粉，每次翩翩扇动翅膀，就会播撒剧毒的粉末。",
+        "zhHant": "翅膀上附著鱗粉，每次翩翩拍動翅膀，就會散播劇毒的粉末。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "具有夜行性，会在夜间开始活动。喜欢捕食被路灯灯光吸引而聚集在一起的小虫子。",
+        "zhHant": "具有夜行性，會在夜間開始活動。喜歡捕食被路燈的燈光吸引而聚集在一起的小蟲子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "如果不小心把它翅膀上的鳞粉沾到了身上，那不但会很难去除，更糟的是毒素也会从那里渗入。",
+        "zhHant": "翅膀上的鱗粉一旦沾到身上就很難甩掉，而且鱗粉帶有的毒素還會逐漸滲入體內。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "扇动翅膀时会把鳞粉散布出去。如果鳞粉沾到了身上，毒素会从皮肤渗入身体。",
+        "zhHant": "會拍動翅膀散播鱗粉。一旦沾到身上，鱗粉帶有的毒素會逐漸滲入皮膚內。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "翅膀上附着着鳞粉，每次翩翩扇动翅膀，就会播撒剧毒的粉末。",
+        "zhHant": "翅膀上附著鱗粉，每次翩翩拍動翅膀，就會散播劇毒的粉末。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会激烈地拍动大大的翅膀，并且撒下毒粉来发动攻击。",
+        "zhHant": "會激烈地拍動大大的翅膀以及散播毒粉來發動攻擊。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "毛球",
+        "sprite": "048Venonat",
+        "types": [
+          "bug",
+          "poison"
+        ],
+        "typeNames": [
+          "虫",
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "摩鲁蛾",
+        "sprite": "049Venomoth",
+        "types": [
+          "bug",
+          "poison"
+        ],
+        "typeNames": [
+          "虫",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 31,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "049Venomoth Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 65,
+      "defense": 60,
+      "specialAttack": 90,
+      "specialDefense": 75,
+      "speed": 90
+    },
+    "baseStatTotal": 450,
+    "abilityPool": [
+      "鳞粉",
+      "有色眼镜",
+      "奇迹皮肤"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "摩鲁蛾",
+    "sourceName": "0049-venomoth.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

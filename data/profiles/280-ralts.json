@@ -1,0 +1,468 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "ralts",
+  "nationalDex": 280,
+  "pageTitle": "拉鲁拉丝",
+  "names": {
+    "zh": "拉鲁拉丝",
+    "ja": "ラルトス",
+    "en": "Ralts"
+  },
+  "category": "心情宝可梦",
+  "types": [
+    "psychic",
+    "fairy"
+  ],
+  "typeNames": [
+    "超能力",
+    "妖精"
+  ],
+  "heightM": 0.4,
+  "weightKg": 6.6,
+  "abilities": [
+    {
+      "name": "同步",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "复制",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "心灵感应",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "人型",
+    "不定形"
+  ],
+  "catchRate": 235,
+  "baseExperience": 70,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "拉鲁拉丝有白色的身体，它绿色的头发遮住了拉鲁拉丝大半的脸。牠的头发被两个在中间插下去的平坦的红色的角分开，一个大一点的朝前方，一个小一点的在后面。拉鲁拉丝的眼睛是红色的。",
+  "baseStats": {
+    "values": {
+      "hp": 28,
+      "attack": 25,
+      "defense": 25,
+      "specialAttack": 45,
+      "specialDefense": 35,
+      "speed": 40
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 198
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "能用头上的角感知人的情绪。虽然几乎不会出现在人的面前，但感受到积极向上的情绪后就会靠过来。",
+        "zhHant": "能用頭上的角感應人的情緒。雖然幾乎不會出現在人的面前，但感知到積極樂觀的情緒時會靠近過來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "此宝可梦有着可以察觉人类感情的力量。在训练家心情开朗的时候，它也会随着训练家一起开心。",
+        "zhHant": "有著察覺人類情感的力量，在訓練家心情愉快的時候，會和訓練家一起開心的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "能用头上的角捕捉人和宝可梦的情感的宝可梦。一感受到敌意就会躲藏起来。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "能敏锐地捕捉人和宝可梦的感情。感受到敌意后就会躲进暗处。",
+        "zhHant": "能敏銳地感知人和寶可夢的感情。一旦感受到敵意就會躲進暗處。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "能用头上的角感知人的情绪。据说它会出现在心情愉快的人面前。",
+        "zhHant": "能用頭上的角感應人的情緒。據說牠會出現在心情愉快的人面前。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "用红色的角捕捉到人和宝可梦的温情后，全身也会稍稍变暖起来。",
+        "zhHant": "用紅色的角感知到人和寶可夢的溫情後，全身也會變得有點暖暖的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "用红色的角捕捉到人和宝可梦的温情后，全身也会稍稍变暖起来。",
+        "zhHant": "用紅色的角感知到人和寶可夢的溫情後，全身也會變得有點暖暖的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "它可以使用头上红色的角来敏锐地捕捉到人类的情感。",
+        "zhHant": "擁有使用頭上的紅角就可以敏銳察覺人類感情的能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "用红色的角捕捉到人和宝可梦的温情后，全身也会稍稍变暖起来。",
+        "zhHant": "用紅色的角感知到人和寶可夢的溫情後，全身也會變得有點暖暖的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "用红色的角捕捉到人和宝可梦的温情后，全身也会稍稍变暖起来。",
+        "zhHant": "用紅色的角感知到人和寶可夢的溫情後，全身也會變得有點暖暖的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "能敏锐地捕捉人和宝可梦的感情。感受到敌意后就会躲进暗处。",
+        "zhHant": "能敏銳地感知人和寶可夢的感情。一旦感受到敵意就會躲進暗處。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "能用头上的角感知人的情绪。虽然几乎不会出现在人的面前，但感受到积极向上的情绪后就会靠过来。",
+        "zhHant": "能用頭上的角感應人的情緒。雖然幾乎不會出現在人的面前，但感知到積極樂觀的情緒時會靠近過來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "此宝可梦有着可以察觉人类感情的力量。在训练家心情开朗的时候，它也会随着训练家一起开心。",
+        "zhHant": "有著察覺人類情感的力量，在訓練家心情愉快的時候，會和訓練家一起開心的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "能敏锐地捕捉人和宝可梦的感情。感受到敌意后就会躲进暗处。",
+        "zhHant": "能敏銳地感知人和寶可夢的感情。一旦感受到敵意就會躲進暗處。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "用红色的角捕捉到人和宝可梦的温情后，全身也会稍稍变暖起来。",
+        "zhHant": "用紅色的角感知到人和寶可夢的溫情後，全身也會變得有點暖暖的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "能用头上的角感知人的情绪。据说它会出现在心情愉快的人面前。",
+        "zhHant": "能用頭上的角感應人的情緒。據說牠會出現在心情愉快的人面前。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "倾向于亲近心情开朗之人而非心情低落之人，且无男女老少之分。更深入的调查乃是当前课题。",
+        "zhHant": "傾向於親近心情開朗之人而非心情低落之人，且無男女老少之分。更深入的調查乃是當前課題。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "它可以使用头上红色的角来敏锐地捕捉到人类的情感。",
+        "zhHant": "擁有使用頭上的紅角就可以敏銳察覺人類感情的能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "能敏锐地捕捉人和宝可梦的感情。感受到敌意后就会躲进暗处。",
+        "zhHant": "能敏銳地感知人和寶可夢的感情。一旦感受到敵意就會躲進暗處。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "用红色的角捕捉到人和宝可梦的温情后，全身也会稍稍变暖起来。",
+        "zhHant": "用紅色的角感知到人和寶可夢的溫情後，全身也會變得有點暖暖的。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "拉鲁拉丝",
+        "sprite": "280Ralts",
+        "types": [
+          "psychic",
+          "fairy"
+        ],
+        "typeNames": [
+          "超能力",
+          "妖精"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "奇鲁莉安",
+        "sprite": "281Kirlia",
+        "types": [
+          "psychic",
+          "fairy"
+        ],
+        "typeNames": [
+          "超能力",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "沙奈朵",
+        "sprite": "282Gardevoir",
+        "types": [
+          "psychic",
+          "fairy"
+        ],
+        "typeNames": [
+          "超能力",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "ralts-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ＰＣ5周年的拉鲁拉丝|ＰＣ5周年的撒娇拉鲁拉丝",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "RS",
+      "region": "日版",
+      "period": "2003年4月25日~2003年5月18日",
+      "details": "蛋活动赠送，撒娇",
+      "contextLabels": [
+        "超能力",
+        "妖精"
+      ],
+      "fields": [
+        "ＰＣ5周年的拉鲁拉丝|ＰＣ5周年的撒娇拉鲁拉丝",
+        "5",
+        "主角",
+        "RS",
+        "日版",
+        "2003年4月25日~2003年5月18日",
+        "蛋活动赠送，撒娇"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "ralts-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ＰＣ5周年的拉鲁拉丝|ＰＣ5周年的祈愿拉鲁拉丝",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "RS",
+      "region": "日版",
+      "period": "2003年4月25日~2003年5月18日",
+      "details": "蛋活动赠送，祈愿",
+      "contextLabels": [
+        "超能力",
+        "妖精"
+      ],
+      "fields": [
+        "ＰＣ5周年的拉鲁拉丝|ＰＣ5周年的祈愿拉鲁拉丝",
+        "5",
+        "主角",
+        "RS",
+        "日版",
+        "2003年4月25日~2003年5月18日",
+        "蛋活动赠送，祈愿"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "ralts-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "超级东京宝可梦中心的拉鲁拉丝",
+      "levelText": "1",
+      "originalTrainer": "主角",
+      "games": "ORAS",
+      "region": "日版",
+      "period": "2015年1月17日~2015年3月1日",
+      "details": "蛋活动赠送，心灵感应",
+      "contextLabels": [
+        "超能力",
+        "妖精"
+      ],
+      "fields": [
+        "超级东京宝可梦中心的拉鲁拉丝",
+        "1",
+        "主角",
+        "ORAS",
+        "日版",
+        "2015年1月17日~2015年3月1日",
+        "蛋活动赠送，心灵感应"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "ralts-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "广岛ＰＣ的拉鲁拉丝",
+      "levelText": "1",
+      "originalTrainer": "主角",
+      "games": "ORAS",
+      "region": "日版",
+      "period": "2016年4月1日~2016年4月30日",
+      "details": "蛋活动赠送，心灵感应",
+      "contextLabels": [
+        "超能力",
+        "妖精"
+      ],
+      "fields": [
+        "广岛ＰＣ的拉鲁拉丝",
+        "1",
+        "主角",
+        "ORAS",
+        "日版",
+        "2016年4月1日~2016年4月30日",
+        "蛋活动赠送，心灵感应"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "ralts-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "拥有沙奈朵进化石的拉鲁拉丝",
+      "levelText": "6",
+      "originalTrainer": "主角",
+      "games": "ZA",
+      "region": "所有版本",
+      "period": "2025年10月16日~2026年2月28日",
+      "details": "雌性，携带沙奈朵进化石",
+      "contextLabels": [
+        "超能力",
+        "妖精"
+      ],
+      "fields": [
+        "拥有沙奈朵进化石的拉鲁拉丝",
+        "6",
+        "主角",
+        "ZA",
+        "所有版本",
+        "2025年10月16日~2026年2月28日",
+        "雌性，携带沙奈朵进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "280Ralts Dream.png",
+    "280Ralts Dream 1.png",
+    "280Ralts Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 28,
+      "attack": 25,
+      "defense": 25,
+      "specialAttack": 45,
+      "specialDefense": 35,
+      "speed": 40
+    },
+    "baseStatTotal": 198,
+    "abilityPool": [
+      "同步",
+      "复制",
+      "心灵感应"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "拉鲁拉丝",
+    "sourceName": "0280-ralts.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

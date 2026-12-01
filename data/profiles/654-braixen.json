@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "braixen",
+  "nationalDex": 654,
+  "pageTitle": "长尾火狐",
+  "names": {
+    "zh": "長尾火狐",
+    "ja": "テールナー",
+    "en": "Braixen"
+  },
+  "category": "狐狸宝可梦",
+  "types": [
+    "fire"
+  ],
+  "typeNames": [
+    "火"
+  ],
+  "heightM": 1,
+  "weightKg": 14.5,
+  "abilities": [
+    {
+      "name": "猛火",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "魔术师",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 143,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "红",
+  "summary": "长尾火狐的面部、手、颈部和胸口的毛发是白色的，额头、耳朵与尾巴都是黄色的。腰部的黄色毛发长成类似裙子的形状，牠的脚是黑的，耳朵里长出了一些红色毛发，尾巴整体为黄色，末端有少量红色。牠的眼瞳是红色的。",
+  "baseStats": {
+    "values": {
+      "hp": 59,
+      "attack": 59,
+      "defense": 58,
+      "specialAttack": 90,
+      "specialDefense": 70,
+      "speed": 73
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 409
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "尾巴上插着树枝。通过尾巴上的毛摩擦生热，点燃树枝来战斗。",
+        "zhHant": "尾巴上插有樹枝。用樹枝和尾巴上的毛摩擦生熱，點燃樹枝應戰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "将树枝从尾巴上拔出时，会因为摩擦而起火。挥动树枝的火焰向伙伴传递信号。",
+        "zhHant": "將樹枝從尾巴拔出時，會因摩擦而起火。會揮動樹枝，以樹枝上面的火焰向夥伴發送信號。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "尾巴上插着树枝。通过尾巴上的毛摩擦生热，点燃树枝来战斗。",
+        "zhHant": "尾巴上插有樹枝。用樹枝和尾巴上的毛摩擦生熱，點燃樹枝應戰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "将树枝从尾巴上拔出时，会因为摩擦而起火。挥动树枝的火焰向伙伴传递信号。",
+        "zhHant": "將樹枝從尾巴拔出時，會因摩擦而起火。會揮動樹枝，以樹枝上面的火焰向夥伴發送信號。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会点燃尾巴上的树枝并挥动它向伙伴传递信号。遇到危险时会转动树枝画圈。",
+        "zhHant": "會揮動尾巴的樹枝點燃的火焰，向夥伴發送信號。身陷危險時會轉動樹枝畫圈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "从尾巴拔出树枝时会起火。能将这道火焰作为火种使出强而有力的招式。",
+        "zhHant": "將樹枝從尾巴拔出時就會著火。牠會用點燃的火當火種，使出強力的招式。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "尾巴上插着树枝。通过尾巴上的毛摩擦生热，点燃树枝来战斗。",
+        "zhHant": "尾巴上插有樹枝。用樹枝和尾巴上的毛摩擦生熱，點燃樹枝應戰。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "火狐狸",
+        "sprite": "653Fennekin",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "长尾火狐",
+        "sprite": "654Braixen",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "妖火红狐",
+        "sprite": "655Delphox",
+        "types": [
+          "fire",
+          "psychic"
+        ],
+        "typeNames": [
+          "火",
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "654Braixen Dream.png",
+    "654Braixen Dream 1.png",
+    "654Braixen Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 59,
+      "attack": 59,
+      "defense": 58,
+      "specialAttack": 90,
+      "specialDefense": 70,
+      "speed": 73
+    },
+    "baseStatTotal": 409,
+    "abilityPool": [
+      "猛火",
+      "魔术师"
+    ],
+    "speciesTags": [
+      "starter"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "长尾火狐",
+    "sourceName": "0654-braixen.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

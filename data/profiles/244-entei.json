@@ -1,0 +1,486 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "entei",
+  "nationalDex": 244,
+  "pageTitle": "炎帝",
+  "names": {
+    "zh": "炎帝",
+    "ja": "エンテイ",
+    "en": "Entei"
+  },
+  "category": "火山宝可梦",
+  "types": [
+    "fire"
+  ],
+  "typeNames": [
+    "火"
+  ],
+  "heightM": 2.1,
+  "weightKg": 198,
+  "abilities": [
+    {
+      "name": "压迫感",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "精神力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": 217,
+  "eggCycles": 80,
+  "genderCode": 255,
+  "color": "褐",
+  "summary": "炎帝拥有橘红色的毛发，强壮的四肢上戴着铁环。它的脸颊上长有红色六芒星状的结构，额头上嵌有三叶草一般的金黄色发壳。它的背后还有飘逸的白烟。",
+  "baseStats": {
+    "values": {
+      "hp": 115,
+      "attack": 115,
+      "defense": 85,
+      "specialAttack": 90,
+      "specialDefense": 75,
+      "speed": 100
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 580
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "吼叫之时火山便会喷发，据说是因为无法完全抑制涨满的力量而在路上来回奔跑。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "据传是每次新火山形成时都会出生的，会在大地上四处奔跑的宝可梦。",
+        "zhHant": "傳聞中每次新火山形成時都會誕生，會在大地上四處奔馳的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "吹出比火山的熔岩更炽热的火焰，同时在大地上奔跑的健壮的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "体内蕴藏着熔岩般热情的宝可梦。被认为是从火山的喷发中诞生，能喷出燃尽一切的火焰。",
+        "zhHant": "體內蘊藏著熔岩般熱情的寶可夢。被認為是從火山的爆發中誕生，能噴出燃盡一切的火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "据传是每次新火山形成时都会出生的，会在大地上四处奔跑的宝可梦。",
+        "zhHant": "傳聞中每次新火山形成時都會誕生，會在大地上四處奔馳的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "吼叫之时火山便会喷发，据说是因为无法完全抑制涨满的力量而在路上来回奔跑。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "据说如果炎帝吼叫的话，世界上的某处火山就会喷发。",
+        "zhHant": "據說如果炎帝吼叫的話，世界上的某處火山就會爆發。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "吼叫之时火山便会喷发，据说是因为无法完全抑制涨满的力量而在路上来回奔跑。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "据传是每次新火山形成时都会出生的，会在大地上四处奔跑的宝可梦。",
+        "zhHant": "傳聞中每次新火山形成時都會誕生，會在大地上四處奔馳的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "据说如果炎帝吼叫的话，世界上的某处火山就会喷发。",
+        "zhHant": "據說如果炎帝吼叫的話，世界上的某處火山就會爆發。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "据说如果炎帝吼叫的话，世界上的某处火山就会喷发。",
+        "zhHant": "據說如果炎帝吼叫的話，世界上的某處火山就會爆發。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "据传是每次新火山形成时都会出生的，会在大地上四处奔跑的宝可梦。",
+        "zhHant": "傳聞中每次新火山形成時都會誕生，會在大地上四處奔馳的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "据说如果炎帝吼叫的话，世界上的某处火山就会喷发。",
+        "zhHant": "據說如果炎帝吼叫的話，世界上的某處火山就會爆發。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "体内蕴藏着熔岩般热情的宝可梦。被认为是从火山的喷发中诞生，能喷出燃尽一切的火焰。",
+        "zhHant": "體內蘊藏著熔岩般熱情的寶可夢。被認為是從火山的爆發中誕生，能噴出燃盡一切的火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "据说如果炎帝吼叫的话，世界上的某处火山就会喷发。",
+        "zhHant": "據說如果炎帝吼叫的話，世界上的某處火山就會爆發。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "炎帝",
+        "sprite": "244Entei",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "entei-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的炎帝",
+      "levelText": "40",
+      "originalTrainer": "美国\n美国\n美国\n美国",
+      "games": "GSC",
+      "region": "美版",
+      "period": "美国\n美国\n美国\n美国\n美国",
+      "details": null,
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的炎帝",
+        "40",
+        "美国\n美国\n美国\n美国",
+        "GSC",
+        "美版",
+        "美国\n美国\n美国\n美国\n美国"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "entei-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "10周年的炎帝",
+      "levelText": "70",
+      "originalTrainer": "美国\n英国，法国，荷兰\n意大利\n西班牙\n德国",
+      "games": "RSEFRLG",
+      "region": "美欧澳版",
+      "period": "美国\n美国布莱恩特公园\n欧版",
+      "details": null,
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "10周年的炎帝",
+        "70",
+        "美国\n英国，法国，荷兰\n意大利\n西班牙\n德国",
+        "RSEFRLG",
+        "美欧澳版",
+        "美国\n美国布莱恩特公园\n欧版"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "entei-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "电影的炎帝",
+      "levelText": "30",
+      "originalTrainer": "クラウン",
+      "games": "DPPtHGSS",
+      "region": "日版",
+      "period": "2010年6月18日~2010年8月31日",
+      "details": "异色，闪焰冲锋，撕裂爪，长嚎，神速，携带释陀果",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "电影的炎帝",
+        "30",
+        "クラウン",
+        "DPPtHGSS",
+        "日版",
+        "2010年6月18日~2010年8月31日",
+        "异色，闪焰冲锋，撕裂爪，长嚎，神速，携带释陀果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "entei-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Gamestop游戏店的炎帝",
+      "levelText": "30",
+      "originalTrainer": "GAMESTP",
+      "games": "DPPtHGSS",
+      "region": "美欧版",
+      "period": "2011年1月17日~2011年1月23日",
+      "details": "异色，携带释陀果",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "Gamestop游戏店的炎帝",
+        "30",
+        "GAMESTP",
+        "DPPtHGSS",
+        "美欧版",
+        "2011年1月17日~2011年1月23日",
+        "异色，携带释陀果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "entei-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Wi-Fi赠送的炎帝",
+      "levelText": "30",
+      "originalTrainer": "WIN2011\nINV2011\nHVR2011",
+      "games": "DPPtHGSS",
+      "region": "美欧版",
+      "period": "2011年2月14日~2011年2月20日",
+      "details": "异色，携带释陀果",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "Wi-Fi赠送的炎帝",
+        "30",
+        "WIN2011\nINV2011\nHVR2011",
+        "DPPtHGSS",
+        "美欧版",
+        "2011年2月14日~2011年2月20日",
+        "异色，携带释陀果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "entei-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2018年传说的炎帝",
+      "levelText": "60S\n100US",
+      "originalTrainer": "2018 Legends\nLégendes2018\nLeyendas2018",
+      "games": "SUS",
+      "region": "美版",
+      "period": "2018年4月2日~2018年7月23日",
+      "details": "携带金色王冠US",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "2018年传说的炎帝",
+        "60S\n100US",
+        "2018 Legends\nLégendes2018\nLeyendas2018",
+        "SUS",
+        "美版",
+        "2018年4月2日~2018年7月23日",
+        "携带金色王冠US"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "entei-gift-007",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2018年传说的炎帝",
+      "levelText": "60S\n100US",
+      "originalTrainer": "2018 Legends",
+      "games": "SUS",
+      "region": "台湾·香港版",
+      "period": "2018年4月4日~2018年4月25日",
+      "details": "携带金色王冠US",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "2018年传说的炎帝",
+        "60S\n100US",
+        "2018 Legends",
+        "SUS",
+        "台湾·香港版",
+        "2018年4月4日~2018年4月25日",
+        "携带金色王冠US"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "entei-gift-008",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2018年传说的炎帝",
+      "levelText": "60S\n100US",
+      "originalTrainer": "2018 Legends\nLégendes2018\nLegenden2018\nLeggende2018\nLeyendas2018",
+      "games": "SUS",
+      "region": "歐澳版",
+      "period": "2018年4月4日~2018年4月25日",
+      "details": "携带金色王冠US",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "2018年传说的炎帝",
+        "60S\n100US",
+        "2018 Legends\nLégendes2018\nLegenden2018\nLeggende2018\nLeyendas2018",
+        "SUS",
+        "歐澳版",
+        "2018年4月4日~2018年4月25日",
+        "携带金色王冠US"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "entei-gift-009",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦联盟的炎帝",
+      "levelText": "100",
+      "originalTrainer": "코리안리그",
+      "games": "UM",
+      "region": "所有版本",
+      "period": "2018年12月22日~2018年12月23日",
+      "details": "携带金色王冠",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "宝可梦联盟的炎帝",
+        "100",
+        "코리안리그",
+        "UM",
+        "所有版本",
+        "2018年12月22日~2018年12月23日",
+        "携带金色王冠"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "244Entei Dream.png",
+    "244Entei Dream 1.png",
+    "244Entei Dream 2.png",
+    "244Entei Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 115,
+      "attack": 115,
+      "defense": 85,
+      "specialAttack": 90,
+      "specialDefense": 75,
+      "speed": 100
+    },
+    "baseStatTotal": 580,
+    "abilityPool": [
+      "压迫感",
+      "精神力"
+    ],
+    "speciesTags": [
+      "legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "炎帝",
+    "sourceName": "0244-entei.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

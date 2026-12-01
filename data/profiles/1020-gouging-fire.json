@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "gouging-fire",
+  "nationalDex": 1020,
+  "pageTitle": "破空焰",
+  "names": {
+    "zh": "破空焰",
+    "ja": "ウガツホムラ",
+    "en": "Gouging Fire"
+  },
+  "category": "悖谬宝可梦",
+  "types": [
+    "fire",
+    "dragon"
+  ],
+  "typeNames": [
+    "火",
+    "龙"
+  ],
+  "heightM": 3.5,
+  "weightKg": 590,
+  "abilities": [
+    {
+      "name": "古代活性",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 10,
+  "baseExperience": null,
+  "eggCycles": null,
+  "genderCode": 255,
+  "color": "褐",
+  "summary": "长有刺的巨大头部是这种宝可梦的特征。它与可疑的杂志上被当作从化石中复原的炎帝而刊登的宝可梦很相似，但真相无人知晓。",
+  "baseStats": {
+    "values": {
+      "hp": 105,
+      "attack": 115,
+      "defense": 121,
+      "specialAttack": 65,
+      "specialDefense": 93,
+      "speed": 91
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 590
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "目击报告十分少。有把它喷出火柱大闹的样子拍摄下来的短片存在。",
+        "zhHant": "目擊報告極為稀少。有將牠噴出火柱大鬧的樣子拍攝下來的短片。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "与超自然杂志所刊登的可疑的宝可梦很相似。该杂志声称那是从化石中复原的炎帝。",
+        "zhHant": "與超自然雜誌刊登的可疑寶可夢長得很相似。報導中的寶可夢據說是從化石復原的炎帝。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "破空焰",
+        "sprite": "1020Gouging Fire",
+        "types": [
+          "fire",
+          "dragon"
+        ],
+        "typeNames": [
+          "火",
+          "龙"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "1020Gouging Fire Dream.png",
+    "1020Gouging Fire Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 105,
+      "attack": 115,
+      "defense": 121,
+      "specialAttack": 65,
+      "specialDefense": 93,
+      "speed": 91
+    },
+    "baseStatTotal": 590,
+    "abilityPool": [
+      "古代活性"
+    ],
+    "speciesTags": [
+      "paradox"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "破空焰",
+    "sourceName": "1020-gouging-fire.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

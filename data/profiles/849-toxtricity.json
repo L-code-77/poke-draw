@@ -1,0 +1,413 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "toxtricity",
+  "nationalDex": 849,
+  "pageTitle": "颤弦蝾螈",
+  "names": {
+    "zh": "顫弦蠑螈",
+    "ja": "ストリンダー",
+    "en": "Toxtricity"
+  },
+  "category": "庞克宝可梦",
+  "types": [
+    "electric",
+    "poison"
+  ],
+  "typeNames": [
+    "电",
+    "毒"
+  ],
+  "heightM": 1.6,
+  "weightKg": 40,
+  "abilities": [
+    {
+      "name": "庞克摇滚",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "正电",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "技术高手",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "人型"
+  ],
+  "catchRate": 45,
+  "baseExperience": 176,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "栖息在伽勒尔地区的颤弦蝾螈有著两种不同的姿态，分别是高调的样子和低调的样子。它是深紫色的类人蝾螈，高调的样子的颤弦蝾螈从下巴到腹部、手掌脚掌和腿上的斑纹是黄色的，头上有一片黄色的闪电，手腕和腰部，背后都有刺状突起，胸口有六条弦。低调的样子的颤弦蝾螈则不同，它从下巴到腹部、手掌脚掌和腿上的斑纹是蓝色的，头上的闪电也是蓝色的，胸口只有四条弦。超极巨化之后的颤弦蝾螈身体趴下，身上长出了不少的尖刺。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 98,
+      "defense": 70,
+      "specialAttack": 114,
+      "specialDefense": 70,
+      "speed": 75
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 502
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "当它用力抓挠胸部的突起物来制造电力时，四周会响起如同吉他演奏般的声音。",
+        "zhHant": "當牠用力抓撓胸部的突起物來製造電力時，四周會響起如同吉他演奏般的聲音。",
+        "plain": "（高调的样子）（低调的样子）（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "气势汹汹的急性子。会大口喝下浑浊的水，吸收其中所含的毒素。",
+        "zhHant": "氣勢洶洶的急性子。會大口喝下混濁的水，吸收其中所含的毒素。",
+        "plain": "（高调的样子）（低调的样子）（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "当它一边排出带毒的汗水一边放电时，周围会响起仿佛吉他般的旋律。",
+        "zhHant": "當牠一邊排出毒汗一邊放電的時候，周圍會響起如同吉他般的旋律。",
+        "plain": "（高调的样子）（低调的样子）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会凶暴地弹奏胸部的突起物。弹奏时释放出的电击可轻易超过１５０００伏特。",
+        "zhHant": "會激烈地彈奏胸部的突起物。彈奏時釋放出的電擊，可以輕易超過１５０００伏特。",
+        "plain": "（高调的样子）（低调的样子）"
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "当它用力抓挠胸部的突起物来制造电力时，四周会响起如同吉他演奏般的声音。",
+        "zhHant": "當牠用力抓撓胸部的突起物來製造電力時，四周會響起如同吉他演奏般的聲音。",
+        "plain": "（高调的样子）（低调的样子）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Baby",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "毒电婴",
+        "sprite": "848Toxel",
+        "types": [
+          "electric",
+          "poison"
+        ],
+        "typeNames": [
+          "电",
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "颤弦蠑螈",
+        "sprite": "849Toxtricity",
+        "types": [
+          "electric",
+          "poison"
+        ],
+        "typeNames": [
+          "电",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "toxtricity-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦通行证的异色的颤弦蝾螈",
+      "levelText": "50",
+      "originalTrainer": "Rock Star",
+      "games": "SWSH",
+      "region": "美欧版",
+      "period": "2021年2月19日~2021年6月30日",
+      "details": "马虎，高调的样子，携带爽喉喷雾",
+      "contextLabels": [
+        "电",
+        "毒"
+      ],
+      "fields": [
+        "宝可梦通行证的异色的颤弦蝾螈",
+        "50",
+        "Rock Star",
+        "SWSH",
+        "美欧版",
+        "2021年2月19日~2021年6月30日",
+        "马虎，高调的样子，携带爽喉喷雾"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "toxtricity-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2022年11月1日至今",
+      "details": null,
+      "contextLabels": [
+        "电",
+        "毒",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "是",
+        "2022年11月1日至今"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "toxtricity-event-encounter-003",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SW",
+      "region": null,
+      "period": "2020年2月7日~2020年2月16日\n2020年2月16日~2020年3月8日\n2020年2月27日~2020年3月1日\n2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日",
+      "details": "高调的样子",
+      "contextLabels": [
+        "电",
+        "毒",
+        "超极巨化"
+      ],
+      "fields": [
+        "SW",
+        "旷野地带新闻",
+        "是",
+        "2020年2月7日~2020年2月16日\n2020年2月16日~2020年3月8日\n2020年2月27日~2020年3月1日\n2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日",
+        "高调的样子"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "toxtricity-event-encounter-004",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SW",
+      "region": null,
+      "period": "2020年9月1日~2020年9月30日",
+      "details": "低调的样子",
+      "contextLabels": [
+        "电",
+        "毒",
+        "超极巨化"
+      ],
+      "fields": [
+        "SW",
+        "旷野地带新闻",
+        "是",
+        "2020年9月1日~2020年9月30日",
+        "低调的样子"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "toxtricity-event-encounter-005",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SW",
+      "region": null,
+      "period": "2020年2月16日~2020年3月8日\n2020年2月27日~2020年3月1日",
+      "details": "高调的样子",
+      "contextLabels": [
+        "电",
+        "毒",
+        "超极巨化"
+      ],
+      "fields": [
+        "SW",
+        "旷野地带新闻",
+        "否",
+        "2020年2月16日~2020年3月8日\n2020年2月27日~2020年3月1日",
+        "高调的样子"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "toxtricity-event-encounter-006",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SH",
+      "region": null,
+      "period": "2020年2月7日~2020年2月16日\n2020年2月16日~2020年3月8日\n2020年2月27日~2020年3月1日\n2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日",
+      "details": "低调的样子",
+      "contextLabels": [
+        "电",
+        "毒",
+        "超极巨化"
+      ],
+      "fields": [
+        "SH",
+        "旷野地带新闻",
+        "是",
+        "2020年2月7日~2020年2月16日\n2020年2月16日~2020年3月8日\n2020年2月27日~2020年3月1日\n2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日",
+        "低调的样子"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "toxtricity-event-encounter-007",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SH",
+      "region": null,
+      "period": "2020年9月1日~2020年9月30日",
+      "details": "高调的样子",
+      "contextLabels": [
+        "电",
+        "毒",
+        "超极巨化"
+      ],
+      "fields": [
+        "SH",
+        "旷野地带新闻",
+        "是",
+        "2020年9月1日~2020年9月30日",
+        "高调的样子"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "toxtricity-event-encounter-008",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SH",
+      "region": null,
+      "period": "2020年2月16日~2020年3月8日\n2020年2月27日~2020年3月1日",
+      "details": "低调的样子",
+      "contextLabels": [
+        "电",
+        "毒",
+        "超极巨化"
+      ],
+      "fields": [
+        "SH",
+        "旷野地带新闻",
+        "否",
+        "2020年2月16日~2020年3月8日\n2020年2月27日~2020年3月1日",
+        "低调的样子"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "849Toxtricity.png",
+    "849Toxtricity Low key.png",
+    "849Toxtricity-Gigantamax.png",
+    "849Toxtricity Dream.png",
+    "849Toxtricity Dream 1.png",
+    "849Toxtricity Low key Dream.png",
+    "849Toxtricity Low Key Dream 1.png",
+    "849Toxtricity-Gigantamax Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 98,
+      "defense": 70,
+      "specialAttack": 114,
+      "specialDefense": 70,
+      "speed": 75
+    },
+    "baseStatTotal": 502,
+    "abilityPool": [
+      "庞克摇滚",
+      "正电",
+      "技术高手"
+    ],
+    "speciesTags": [
+      "gigantamax",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "颤弦蝾螈",
+    "sourceName": "0849-toxtricity.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

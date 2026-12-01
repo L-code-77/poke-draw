@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "kommo-o",
+  "nationalDex": 784,
+  "pageTitle": "杖尾鳞甲龙",
+  "names": {
+    "zh": "杖尾鱗甲龍",
+    "ja": "ジャラランガ",
+    "en": "Kommo-o"
+  },
+  "category": "鳞片宝可梦",
+  "types": [
+    "dragon",
+    "fighting"
+  ],
+  "typeNames": [
+    "龍",
+    "格鬥"
+  ],
+  "heightM": 1.6,
+  "weightKg": 78.2,
+  "abilities": [
+    {
+      "name": "防弹",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "隔音",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "防尘",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "龙"
+  ],
+  "catchRate": 45,
+  "baseExperience": 270,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "杖尾鱗甲龙覆蓋着鱗片狀盔甲。大部分身體是灰色的，上下顎兩側各有一個小的齒狀尖刺。它的頂部由精細的鱗片排列覆蓋。它直立行走，尾巴和头部上的鳞片数目变得非常多。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 110,
+      "defense": 125,
+      "specialAttack": 100,
+      "specialDefense": 105,
+      "speed": 85
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 600
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "看到敌人后，会让尾部的鳞片发出哐啷哐啷的声音进行威吓。弱小的家伙听到声音就会逃走。",
+        "zhHant": "看到敵人後，會讓尾部的鱗片發出噹啷噹啷的聲音進行威嚇。弱小的傢伙聽到聲音就會逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "坚硬的鳞片集攻防于一体。过去曾被加工成武器和日用品来使用。",
+        "zhHant": "堅硬的鱗片集攻防於一體。過去曾被加工成武器和日用品來使用。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "一招制住猎物，发出长嚎后，伙伴们祝福的金属音会从各个地方回荡起来。",
+        "zhHant": "當解決掉獵物後發出嚎叫時，四周各處會迴盪起夥伴們表示祝福之意的金屬聲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "挥动着裹满钢的鳞片的拳头，勇敢地战斗。引以为豪的特技是上勾拳。",
+        "zhHant": "揮舞包裹著鋼鐵鱗片的拳頭勇敢地戰鬥。上勾拳是牠引以為傲的特技。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "遇到敌人便会敲响尾部的鳞片来威吓对方。只会与不畏惧自己的强者战斗。",
+        "zhHant": "遇到敵人便會敲響尾部的鱗片來威嚇對方。只會與不畏懼自己的強者戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "遗迹壁画中古代战士身上穿着的盔甲是用杖尾鳞甲龙的鳞片制成的。",
+        "zhHant": "遺跡壁畫中古代戰士身上穿著的盔甲是用杖尾鱗甲龍的鱗片製成的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会瞬间挥起垂下的手臂，用擅长的拳击将对手击飞至高空。",
+        "zhHant": "會瞬間揮起垂下的手臂使出拿手的拳擊，把對手打飛到高空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会敲响鳞片来测试对手胆量。弱小的家伙会被那声音吓跑。",
+        "zhHant": "會敲響鱗片來測試對手的膽量。弱小的傢伙聽到那聲音就會嚇得逃之夭夭。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "心鳞宝",
+        "sprite": "782Jangmo-o",
+        "types": [
+          "dragon"
+        ],
+        "typeNames": [
+          "龍"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "鳞甲龙",
+        "sprite": "783Hakamo-o",
+        "types": [
+          "dragon",
+          "fighting"
+        ],
+        "typeNames": [
+          "龍",
+          "格鬥"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "杖尾鳞甲龙",
+        "sprite": "784Kommo-o",
+        "types": [
+          "dragon",
+          "fighting"
+        ],
+        "typeNames": [
+          "龍",
+          "格鬥"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 45,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "kommo-o-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的杖尾鳞甲龙",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2025年7月11日~2025年7月14日\n2025年7月18日~2025年7月21日\n2026年11月13日～2026年11月20日",
+      "details": "雄性，顽皮，隔音\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "龙",
+        "格斗"
+      ],
+      "fields": [
+        "SV",
+        "最强的杖尾鳞甲龙",
+        "格斗",
+        "2025年7月11日~2025年7月14日\n2025年7月18日~2025年7月21日\n2026年11月13日～2026年11月20日",
+        "雄性，顽皮，隔音\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "784Kommo-o Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 110,
+      "defense": 125,
+      "specialAttack": 100,
+      "specialDefense": 105,
+      "speed": 85
+    },
+    "baseStatTotal": 600,
+    "abilityPool": [
+      "防弹",
+      "隔音",
+      "防尘"
+    ],
+    "speciesTags": [
+      "exclusive-z-move",
+      "pseudo-legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "杖尾鳞甲龙",
+    "sourceName": "0784-kommo-o.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "sceptile",
+  "nationalDex": 254,
+  "pageTitle": "蜥蜴王",
+  "names": {
+    "zh": "蜥蜴王",
+    "ja": "ジュカイン",
+    "en": "Sceptile"
+  },
+  "category": "密林宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 1.7,
+  "weightKg": 52.2,
+  "abilities": [
+    {
+      "name": "茂盛",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "轻装",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "龙"
+  ],
+  "catchRate": 45,
+  "baseExperience": 208,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "绿",
+  "summary": "蜥蜴王身体的颜色为绿色。它有着大大的尾巴，两腕上长出的叶子像刀刃般锋利。它背上的种子里贮存了许多能让树木生机盎然的营养。腹部有一道红色条纹，下巴也是红色的。超级蜥蜴王的胸前长出绿色的护甲状物体，全身的叶子变得更加锋利了并且末端变为红色。尾巴的巨大叶片上也多了锋利的尖端，背后多了一对橙色和一对红色的球体，尾部的花纹跟颜色也有了颜色上的改变。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 85,
+      "defense": 65,
+      "specialAttack": 105,
+      "specialDefense": 85,
+      "speed": 120
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 530
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "体内长出的叶子非常锋利。会用敏捷的动作在树枝间跳来跳去，从敌人的头上或背后猛扑过去。",
+        "zhHant": "身上長出的葉子非常鋒利。會用敏捷的動作在樹枝間跳來跳去，從敵人的頭上或背後猛撲過去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "据说背上的种子里贮存了许多能让树木生机盎然的营养。是会小心培育森林里树木的宝可梦。",
+        "zhHant": "據說背上的種子裡儲存著許多能讓樹木生機盎然的營養。是會小心培育林中樹木的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在雨林中强悍得无人能敌。小心培育草木的宝可梦，会晒太阳来调节体温。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "手臂上长出的叶子锋利如刀。能轻巧地在树枝之间跳跃，向敌人发起袭击。",
+        "zhHant": "長在手臂上的葉子鋒利如刀。會在枝頭間輕巧地跳躍移動，飛撲襲擊敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "手臂上长出的叶子锋利得连大树都能唰地一刀砍倒。在密林中战斗无人能敌。",
+        "zhHant": "長在手臂上的葉子鋒利得連大樹都能一刀砍倒。在密林的戰鬥中無人能敵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "会轻快地在丛林里跑来跑去，并用手臂上长出的锋利叶子解决猎物。",
+        "zhHant": "會輕快地在叢林裡跑來跑去，用長在手臂上的鋒利葉子解決獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "手臂上长出的叶子锋利得连大树都能“唰”地一刀砍倒。在密林中战斗无人能敌。",
+        "zhHant": "長在手臂上的葉子鋒利得連大樹都能一刀砍倒。在密林的戰鬥中無人能敵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "手臂上长出的叶子锋利得连大树都能“唰”地一刀砍倒。在密林中战斗无人能敌。",
+        "zhHant": "長在手臂上的葉子鋒利得連大樹都能一刀砍倒。在密林的戰鬥中無人能敵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "手臂上长出的叶子锋利得连大树都能“唰”地一刀砍倒。在密林中战斗无人能敌。",
+        "zhHant": "長在手臂上的葉子鋒利得連大樹都能一刀砍倒。在密林的戰鬥中無人能敵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会轻快地在丛林里跑来跑去，并用手臂上长出的锋利叶子解决猎物。",
+        "zhHant": "會輕快地在叢林裡跑來跑去，用長在手臂上的鋒利葉子解決獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "体内长出的叶子非常锋利。会用敏捷的动作在树枝间跳来跳去，从敌人的头上或背后猛扑过去。",
+        "zhHant": "身上長出的葉子非常鋒利。會用敏捷的動作在樹枝間跳來跳去，從敵人的頭上或背後猛撲過去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "据说背上的种子里贮存了许多能让树木生机盎然的营养。是会小心培育森林里树木的宝可梦。",
+        "zhHant": "據說背上的種子裡儲存著許多能讓樹木生機盎然的營養。是會小心培育林中樹木的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "手臂上长出的叶子锋利得连大树都能“唰”地一刀砍倒。在密林中战斗无人能敌。",
+        "zhHant": "長在手臂上的葉子鋒利得連大樹都能一刀砍倒。在密林的戰鬥中無人能敵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会轻快地在丛林里跑来跑去，并用手臂上长出的锋利叶子解决猎物。",
+        "zhHant": "會輕快地在叢林裡跑來跑去，用長在手臂上的鋒利葉子解決獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "手臂上长出的叶子锋利如刀。能轻巧地在树枝之间跳跃，向敌人发起袭击。",
+        "zhHant": "長在手臂上的葉子鋒利如刀。會在枝頭間輕巧地跳躍移動，飛撲襲擊敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "手臂上长出的叶子锋利得连大树都能“唰”地一刀砍倒。在密林中战斗无人能敌。",
+        "zhHant": "長在手臂上的葉子鋒利得連大樹都能一刀砍倒。在密林的戰鬥中無人能敵。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "木守宫",
+        "sprite": "252Treecko",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "森林蜥蜴",
+        "sprite": "253Grovyle",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "蜥蜴王",
+        "sprite": "254Sceptile",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "sceptile-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "福冈列车活动的蜥蜴王",
+      "levelText": "50",
+      "originalTrainer": "さが，こくら，ながさき，くまもと，\nさせぼ，べっぷ，みやざき，かごしま",
+      "games": "BW",
+      "region": "日版",
+      "period": "2012年3月17日~2012年4月1日",
+      "details": "有可能异色",
+      "contextLabels": [
+        "草"
+      ],
+      "fields": [
+        "福冈列车活动的蜥蜴王",
+        "50",
+        "さが，こくら，ながさき，くまもと，\nさせぼ，べっぷ，みやざき，かごしま",
+        "BW",
+        "日版",
+        "2012年3月17日~2012年4月1日",
+        "有可能异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "sceptile-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的蜥蜴王",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年6月28日~2024年7月1日\n2024年7月5日~2024年7月8日\n2026年2月20日～2026年2月27日",
+      "details": "雄性，急躁，轻装\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "草"
+      ],
+      "fields": [
+        "SV",
+        "最强的蜥蜴王",
+        "龙",
+        "2024年6月28日~2024年7月1日\n2024年7月5日~2024年7月8日\n2026年2月20日～2026年2月27日",
+        "雄性，急躁，轻装\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "254Sceptile.png",
+    "254Sceptile-Mega.png",
+    "254Sceptile Dream.png",
+    "254Sceptile Dream 1.png",
+    "254Sceptile Dream 2.png",
+    "254Sceptile Dream 3.png",
+    "254Sceptile Mega Dream.png",
+    "254Sceptile Mega Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 85,
+      "defense": 65,
+      "specialAttack": 105,
+      "specialDefense": 85,
+      "speed": 120
+    },
+    "baseStatTotal": 530,
+    "abilityPool": [
+      "茂盛",
+      "轻装"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "蜥蜴王",
+    "sourceName": "0254-sceptile.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,322 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "raticate",
+  "nationalDex": 20,
+  "pageTitle": "拉达",
+  "names": {
+    "zh": "拉达",
+    "ja": "ラッタ",
+    "en": "Raticate"
+  },
+  "category": "鼠宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 0.7,
+  "weightKg": 18.5,
+  "abilities": [
+    {
+      "name": "逃跑",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "毅力",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "活力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 127,
+  "baseExperience": 116,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "拉达是大型老鼠。虽然牠们仍然是四足动物，但拉达通常用两条腿走路。拉达体型比小拉达大得多。其身体主要呈黄褐色，脸颊至腹部为奶油色。同小拉达一样，拉达的最突出的特点是其快速生长的大门牙。三排奶油色的胡子从牠的脸两侧伸出来，可以用来保持平衡。雌性的胡须较短。牠的后脚上各有三根指头，上面附著小小的蹼，能在水中游泳并越过河流，有时还会渡过大海。拉达的尾巴比小拉达更长，也更像老鼠的尾巴。牠的耳朵有些粗糙。阿罗拉拉达的身体颜色变为黑色，嘴巴周围和鼻子还是原来的白色，不过腹部有一块类似于向日葵花的褐色花纹。阿罗拉拉达比目前为止被发现的拉达进食着更高卡路里的食物，所以长得肥胖。两个脸颊鼓成了圆球，鼻子略微肿起，肚子也是浑圆的，身上的毛也更加蓬松。脸颊上端长着两排胡须，下颔有四根胡须。",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 81,
+      "defense": 60,
+      "specialAttack": 50,
+      "specialDefense": 70,
+      "speed": 97
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 413
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "後腳上各有三根指頭，上面附著小小的蹼，能在水中游泳並越過河流。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "它用鬍鬚來維持平衡，若是被切掉的話，就會變得行動遲緩。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "它的后脚上长着小蹼，以便它在水中游泳寻找食物。",
+        "zhHant": "為了取得水中的食物，牠會利用後腳上的小蹼在河裡游泳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "擁有堅硬的牙齒，能啃食各種東西，就算是鋼筋水泥建成的大樓，碰上牠的利牙也會倒塌。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "臉上的鬍鬚是為了平衡用的，牙齒越長越長時，只要啃點東西，就能磨短。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "会用后脚上带有的蹼渡过河流，在广阔的范围内觅食。",
+        "zhHant": "會用後腳上的蹼渡過河流，在廣大的範圍內覓食。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "坚硬的牙齿越长越长，所以会通过啃咬岩石或大树来磨牙。有时也会啃咬房屋的墙壁哦。",
+        "zhHant": "堅硬的牙齒會不斷生長，所以會透過啃咬岩石或大樹來磨牙。房屋的牆壁有時也會變成牠的啃咬對象。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "後腳上各有三根指頭，上面附著小小的蹼，能在水中游泳並越過河流。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "它用鬍鬚來維持平衡，若是被切掉的話，就會變得行動遲緩。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "为了磨平不断生长的门牙，它有着啃咬硬物的习性。连水泥围墙也能咬坏。",
+        "zhHant": "為了磨平不斷生長的門牙，有著啃咬堅硬東西的習性。連磚牆也能咬壞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "擁有堅硬的牙齒，能啃食各種東西，就算是鋼筋水泥建成的大樓，碰上牠的利牙也會倒塌。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "臉上的鬍鬚是為了平衡用的，牙齒越長越長時，只要啃點東西，就能磨短。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "为了磨平不断生长的门牙，它有着啃咬硬物的习性。连水泥围墙也能咬坏。",
+        "zhHant": "為了磨平不斷生長的門牙，有著啃咬堅硬東西的習性。連磚牆也能咬壞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "凶残得出乎意料。长长的门牙就连厚厚的混凝土块也能轻松啃磨。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "为了磨平不断生长的门牙，它有着啃咬硬物的习性。连水泥围墙也能咬坏。",
+        "zhHant": "為了磨平不斷生長的門牙，有著啃咬堅硬東西的習性。連磚牆也能咬壞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会用后脚上带有的蹼渡过河流，在广阔的范围内觅食。",
+        "zhHant": "會用後腳上的蹼渡過河流，在廣大的範圍內覓食。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "坚硬的牙齿越长越长，所以会通过啃咬岩石或大树来磨牙。有时也会啃咬房屋的墙壁哦。",
+        "zhHant": "堅硬的牙齒會不斷生長，所以會透過啃咬岩石或大樹來磨牙。房屋的牆壁有時也會變成牠的啃咬對象。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "游泳很在行。后脚带有小小的蹼，会渡过河流，有时还会渡过大海。",
+        "zhHant": "擅長游泳。後腳帶有小小的足蹼，會游過河流，有時還會渡過大海。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "性格比外表看起来凶残得多。如果把手伸到面前，或许会被一口咬断。",
+        "zhHant": "性格比外表看來殘暴得多。如果把手伸到牠面前，或許會被一口咬斷。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "据说会用后脚上小小的蹼泅水渡海，穿越岛屿来躲避敌人的追击。",
+        "zhHant": "據說牠為了躲避敵人，會用後腳的小蹼在海中游泳，渡海逃往別的島嶼。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "胡须是用来保持平衡的重要器官。即使感情再好，只要摸了它的胡须，它就会发火咬你。",
+        "zhHant": "鬍鬚是用來保持平衡的重要器官。就算感情再好，如果摸了牠的鬍鬚，牠都會生氣地咬過來。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "它的后脚上长着小蹼，以便它在水中游泳寻找食物。",
+        "zhHant": "為了取得水中的食物，牠會利用後腳上的小蹼在河裡游泳。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "为了磨平不断生长的门牙，它有着啃咬硬物的习性。连水泥围墙也能咬坏。",
+        "zhHant": "為了磨平不斷生長的門牙，有著啃咬堅硬東西的習性。連磚牆也能咬壞。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小拉达",
+        "sprite": "019Rattata",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "拉达",
+        "sprite": "020Raticate",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "020Raticate.png",
+    "020Raticate-Alola.png",
+    "020Raticate Dream.png",
+    "020Raticate Dream 1.png",
+    "020Raticate-Alola Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 81,
+      "defense": 60,
+      "specialAttack": 50,
+      "specialDefense": 70,
+      "speed": 97
+    },
+    "baseStatTotal": 413,
+    "abilityPool": [
+      "逃跑",
+      "毅力",
+      "活力"
+    ],
+    "speciesTags": [
+      "regional-form"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "拉达",
+    "sourceName": "0020-raticate.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

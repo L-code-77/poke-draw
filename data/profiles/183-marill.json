@@ -1,0 +1,363 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "marill",
+  "nationalDex": 183,
+  "pageTitle": "玛力露",
+  "names": {
+    "zh": "玛力露",
+    "ja": "マリル",
+    "en": "Marill"
+  },
+  "category": "水鼠宝可梦",
+  "types": [
+    "water",
+    "fairy"
+  ],
+  "typeNames": [
+    "水",
+    "妖精"
+  ],
+  "heightM": 0.4,
+  "weightKg": 8.5,
+  "abilities": [
+    {
+      "name": "厚脂肪",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "大力士",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "食草",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "妖精"
+  ],
+  "catchRate": 190,
+  "baseExperience": 58,
+  "eggCycles": 10,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "玛力露的身体是蓝色的，腹部是白色的。牠有大大的圆形耳朵，耳朵内部为红色。牠的身体大，手脚短，尾巴黑色部分是弯来弯去的，在尾巴末端有一个蓝色球体。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 20,
+      "defense": 50,
+      "specialAttack": 20,
+      "specialDefense": 50,
+      "speed": 40
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 250
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "尾巴的末端充满了比水还轻的油脂，因此即使游过河川也不会溺水。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "尾巴的末端起到救生圈的作用，就算身处激流也不会溺水。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "全身的体毛有着能将水弹开的特性，所以就算碰到水也不会弄湿。",
+        "zhHant": "全身的體毛有著能將水彈開的特性，所以就算碰到水也不會弄濕。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "充满油的尾巴能用来替代救生圈。只有尾巴浮在水面上的时候，就表示它正潜在水中吃水草。",
+        "zhHant": "裝滿油的尾巴能用來代替救生圈。如果只有尾巴浮在水面上，就表示牠正潛在水中吃水草。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "在水流湍急的河中捕食的时候，会用尾巴缠住岸边的树干。尾巴有弹性，有着可以伸长的构造。",
+        "zhHant": "在水流湍急的河中捕食的時候，會用尾巴纏住岸邊的樹幹。尾巴有彈性，有著可以伸長的構造。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "由于身上包覆着能将水弹开的体毛，所以在水中能不受水的阻力所影响，以极快的速度游泳。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "尾巴的末端起到救生圈的作用，就算身处激流也不会溺水。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "尾巴的末端充满了比水还轻的油脂，因此即使游过河川也不会溺水。"
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "尾巴可以当作潜入水中时所需的浮囊来用。喜欢吃河底的水草。",
+        "zhHant": "會將尾巴當成浮囊潛入水中。喜歡吃河底的水草。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "尾巴前端贮满了比水还轻的油，因此能用它来代替浮囊。",
+        "zhHant": "尾巴前端儲滿了比水還輕的油，可以用來代替浮囊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "充满尾巴末端的脂肪会浮在水面上，因此就算在再湍急的河流中也不会溺水。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "尾巴的末端充满了比水还轻的油脂，因此即使游过河川也不会溺水。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "尾巴的末端起到救生圈的作用，就算身处激流也不会溺水。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "充满尾巴末端的脂肪会浮在水面上，因此就算在再湍急的河流中也不会溺水。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "存满了油脂的尾巴能用来代替浮囊，因此面对湍急的河流也不成问题。",
+        "zhHant": "儲滿了油脂的尾巴能用來代替浮囊，因此即使河川的流速再急也不成問題。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "全身的体毛有着能将水弹开的特性，所以就算碰到水也不会弄湿。",
+        "zhHant": "全身的體毛有著能將水彈開的特性，所以就算碰到水也不會弄濕。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "尾巴前端贮满了比水还轻的油，因此能用它来代替浮囊。",
+        "zhHant": "尾巴前端儲滿了比水還輕的油，可以用來代替浮囊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "充满油的尾巴能用来替代救生圈。只有尾巴浮在水面上的时候，就表示它正潜在水中吃水草。",
+        "zhHant": "裝滿油的尾巴能用來代替救生圈。如果只有尾巴浮在水面上，就表示牠正潛在水中吃水草。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "在水流湍急的河中捕食的时候，会用尾巴缠住岸边的树干。尾巴有弹性，有着可以伸长的构造。",
+        "zhHant": "在水流湍急的河中捕食的時候，會用尾巴纏住岸邊的樹幹。尾巴有彈性，有著可以伸長的構造。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "圆圆的尾巴拥有救生圈的功能。球里满是转变为了油脂的营养。",
+        "zhHant": "圓圓的尾巴能用來代替救生圈。球裡面滿滿都是轉換成油脂的營養。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "体毛的防水性能很好，就算是从冰冷的海里上岸，身体也会立刻干掉，一点都不冷。",
+        "zhHant": "很能彈開水的體毛就算是從寒冷的海裡上岸時也能立刻乾掉，一點都不冷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "尾巴可以当作潜入水中时所需的浮囊来用。喜欢吃河底的水草。",
+        "zhHant": "會將尾巴當成浮囊潛入水中。喜歡吃河底的水草。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "尾巴前端贮满了比水还轻的油，因此能用它来代替浮囊。",
+        "zhHant": "尾巴前端儲滿了比水還輕的油，可以用來代替浮囊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "全身的体毛有着能将水弹开的特性，所以就算碰到水也不会弄湿。",
+        "zhHant": "全身的體毛有著能將水彈開的特性，所以就算碰到水也不會弄濕。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "存满了油脂的尾巴能用来代替浮囊，因此面对湍急的河流也不成问题。",
+        "zhHant": "儲滿了油脂的尾巴能用來代替浮囊，因此即使河川的流速再急也不成問題。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Incense",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "露力丽",
+        "sprite": "298Azurill",
+        "types": [
+          "normal",
+          "fairy"
+        ],
+        "typeNames": [
+          "一般",
+          "妖精"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "玛力露",
+        "sprite": "183Marill",
+        "types": [
+          "water",
+          "fairy"
+        ],
+        "typeNames": [
+          "水",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "玛力露丽",
+        "sprite": "184Azumarill",
+        "types": [
+          "water",
+          "fairy"
+        ],
+        "typeNames": [
+          "水",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 18,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "183Marill Dream.png",
+    "183Marill Dream 1.png",
+    "183Marill Dream 2.png",
+    "183Marill Dream 3.png",
+    "183Marill Dream 4.png",
+    "183Marill Dream 5.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 20,
+      "defense": 50,
+      "specialAttack": 20,
+      "specialDefense": 50,
+      "speed": 40
+    },
+    "baseStatTotal": 250,
+    "abilityPool": [
+      "厚脂肪",
+      "大力士",
+      "食草"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "玛力露",
+    "sourceName": "0183-marill.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

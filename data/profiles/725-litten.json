@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "litten",
+  "nationalDex": 725,
+  "pageTitle": "火斑喵",
+  "names": {
+    "zh": "火斑喵",
+    "ja": "ニャビー",
+    "en": "Litten"
+  },
+  "category": "火猫宝可梦",
+  "types": [
+    "fire"
+  ],
+  "typeNames": [
+    "火"
+  ],
+  "heightM": 0.4,
+  "weightKg": 4.3,
+  "abilities": [
+    {
+      "name": "猛火",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "威吓",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 64,
+  "eggCycles": 15,
+  "genderCode": 31,
+  "color": "红",
+  "summary": "火斑喵是小貓型的寶可夢，全身毛髮為黑色。牠的面部長著紅色的斑紋和鬍鬚，四肢也有紅色條紋。火斑喵有一雙黃色的眼睛，尾巴末端有些許刺狀的毛。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 65,
+      "defense": 40,
+      "specialAttack": 60,
+      "specialDefense": 40,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 320
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "通过理毛然后将积在腹中的落毛燃烧，喷出火焰。根据吐毛的方式不同，火焰也会变化。",
+        "zhHant": "將理毛時屯積在肚子裡的落毛引燃並吐出火焰。火焰會隨著吐毛的方式不同而變化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "喜欢不流露感情，独自生活。要取得它的信任，得花点时间。",
+        "zhHant": "不喜歡流露感情，喜歡獨處。要取得牠的信任，需要花不少時間。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "如果被纠缠不休，就不会再打开心扉。即使亲近起来，过多的亲密接触也是禁忌。",
+        "zhHant": "如果被糾纏不休，就會變得不肯打開心扉。就算和牠變得親近了，也嚴禁與牠有過度的親密接觸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "１年要换２次毛。到了换毛的时候，就会用火点燃自己的身体，烧掉旧毛。",
+        "zhHant": "每年會換２次毛。當換毛的時期到來時，會用火點燃自己的身體，把舊的毛燒掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "一有时间就会去舔身体整理毛发。会燃烧积在腹中的落毛来使出火属性招式。",
+        "zhHant": "一有時間就會去舔身體整理毛髮。會燃燒積在腹中的落毛來使出火屬性招式。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "如果在得到火斑喵的信任前就想抚摸它的话，要小心它用尖锐的爪子抓你。",
+        "zhHant": "如果在得到火斑喵的信任前就想撫摸牠的話，要小心牠用尖銳的爪子抓你。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "如果被纠缠不休，就不会再打开心扉。即使亲近起来，过多的亲密接触也是禁忌。",
+        "zhHant": "如果被糾纏不休，就會變得不肯打開心扉。就算和牠變得親近了，也嚴禁與牠有過度的親密接觸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "通过理毛然后将积在腹中的落毛燃烧，喷出火焰。根据吐毛的方式不同，火焰也会变化。",
+        "zhHant": "將理毛時屯積在肚子裡的落毛引燃並吐出火焰。火焰會隨著吐毛的方式不同而變化。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "火斑喵",
+        "sprite": "725Litten",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "炎热喵",
+        "sprite": "726Torracat",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 17,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "熾焰咆哮虎",
+        "sprite": "727Incineroar",
+        "types": [
+          "fire",
+          "dark"
+        ],
+        "typeNames": [
+          "火",
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 34,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "litten-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2021年10月1日~2021年10月3日",
+      "details": null,
+      "contextLabels": [
+        "火",
+        "火",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2021年10月1日~2021年10月3日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "725Litten Dream.png",
+    "725Litten Dream 1.png",
+    "725Litten Dream 2.png",
+    "725Litten Dream 3.png",
+    "725Litten Dream 4.png",
+    "725Litten Dream 5.png",
+    "725Litten Dream 6.png",
+    "725Litten Dream 7.png",
+    "725Litten Dream 8.png",
+    "725Litten Dream 9.png",
+    "725Litten Dream 10.png",
+    "725Litten Dream 11.png",
+    "725Litten Dream 12.png",
+    "725Litten Dream 13.png",
+    "725Litten Dream 14.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 65,
+      "defense": 40,
+      "specialAttack": 60,
+      "specialDefense": 40,
+      "speed": 70
+    },
+    "baseStatTotal": 320,
+    "abilityPool": [
+      "猛火",
+      "威吓"
+    ],
+    "speciesTags": [
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "火斑喵",
+    "sourceName": "0725-litten.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

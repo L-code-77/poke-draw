@@ -1,0 +1,305 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "oshawott",
+  "nationalDex": 501,
+  "pageTitle": "水水獭",
+  "names": {
+    "zh": "水水獭",
+    "ja": "ミジュマル",
+    "en": "Oshawott"
+  },
+  "category": "海獭宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 0.5,
+  "weightKg": 5.9,
+  "abilities": [
+    {
+      "name": "激流",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "硬壳盔甲",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 28,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "水水獭是海獭类的宝可梦。牠的头和爪子都是白色，身体是蓝色，支撐身體的小腳是深藍色。牠的头上有两个深蓝色的尖状物，眼睛下面有类似于雀斑的黑点，还有一个褐色的椭圆形鼻子。牠的腹部有贝壳状的扇贝贝，可以摘下来使用。",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 55,
+      "defense": 45,
+      "specialAttack": 63,
+      "specialDefense": 45,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 308
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "用腹部的扇贝贝战斗。抵挡住攻击后，会立马切斩反击。",
+        "zhHant": "用腹部的扇貝貝戰鬥。擋住攻擊後，能迅速地斬切對手反擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "腹部的扇貝貝成分和爪子相同。可以拿下来当小刀使用。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "腹部长出的扇贝贝不只是战斗时使用，还能用来割开坚硬的树果。",
+        "zhHant": "長在腹部的扇貝貝不僅可在戰鬥中使用，要敲開堅硬樹果時也能派上用場。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "腹部长出的扇贝贝不只是战斗时使用，还能用来割开坚硬的树果。",
+        "zhHant": "長在腹部的扇貝貝不僅可在戰鬥中使用，要敲開堅硬樹果時也能派上用場。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "用腹部的扇贝贝战斗。抵挡住攻击后，会立马切斩反击。",
+        "zhHant": "用腹部的扇貝貝戰鬥。擋住攻擊後，能迅速地斬切對手反擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "腹部长出的扇贝贝不只是战斗时使用，还能用来割开坚硬的树果。",
+        "zhHant": "長在腹部的扇貝貝不僅可在戰鬥中使用，要敲開堅硬樹果時也能派上用場。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "用腹部的扇贝贝战斗。抵挡住攻击后，会立马切斩反击。",
+        "zhHant": "用腹部的扇貝貝戰鬥。擋住攻擊後，能迅速地斬切對手反擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "栖息在合众地区的宝可梦。会将腹部贝壳作为兵刃斩击敌手，因而本人将此贝壳命名为扇贝贝刀。",
+        "zhHant": "棲息在合眾地區的寶可夢。會將腹部貝殼作為兵刃斬擊敵手，因而吾人將此貝殼命名為扇貝貝刀。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会把腹部的扇贝贝如同小刀般使用，接了敌人的招式后会立马切斩反击。",
+        "zhHant": "會將腹部的扇貝貝如同小刀般使用，在接下敵方招式後迅速地切斬反擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "据说它模仿了人类使用磨刀石的样子，变得会用河滩上的石头保养扇贝贝了。",
+        "zhHant": "據說牠是模仿了人類使用磨刀石的樣子，於是變得會用河灘上的石頭來保養扇貝貝。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "水水獭",
+        "sprite": "501Oshawott",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "双刃丸",
+        "sprite": "502Dewott",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 17,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "大剑鬼",
+        "sprite": "503Samurott",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "oshawott-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "《宝可梦传说 阿尔宙斯》关联纪念的水水獭",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "HOME",
+      "region": "所有版本",
+      "period": "2022年5月18日~至今",
+      "details": "雄性，马虎，硬壳盔甲",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "《宝可梦传说 阿尔宙斯》关联纪念的水水獭",
+        "5",
+        "主角",
+        "HOME",
+        "所有版本",
+        "2022年5月18日~至今",
+        "雄性，马虎，硬壳盔甲"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "501Oshawott Dream.png",
+    "501Oshawott Dream 1.png",
+    "501Oshawott Dream 2.png",
+    "501Oshawott Dream 3.png",
+    "501Oshawott Dream 4.png",
+    "501Oshawott Dream 5.png",
+    "501Oshawott Dream 6.png",
+    "501Oshawott Dream 7.png",
+    "501Oshawott Dream 8.png",
+    "501Oshawott Dream 9.png",
+    "501Oshawott Dream 10.png",
+    "501Oshawott Dream 11.png",
+    "501Oshawott Dream 12.png",
+    "501Oshawott Dream 13.png",
+    "501Oshawott Dream 14.png",
+    "501Oshawott Dream 15.png",
+    "501Oshawott Dream 16.png",
+    "501Oshawott Dream 17.png",
+    "501Oshawott Dream 18.png",
+    "501Oshawott Dream 19.png",
+    "501Oshawott Dream 20.png",
+    "501Oshawott Dream 21.png",
+    "501Oshawott Dream 22.png",
+    "501Oshawott Dream 23.png",
+    "501Oshawott Dream 24.png",
+    "501Oshawott Dream 25.png",
+    "501Oshawott Dream 26.png",
+    "501Oshawott Dream 27.png",
+    "501Oshawott Dream 28.png",
+    "501Oshawott Dream 29.png",
+    "501Oshawott Dream 30.png",
+    "501Oshawott Dream 31.png",
+    "501Oshawott Dream 32.png",
+    "501Oshawott Dream 33.png",
+    "501Oshawott Dream 34.png",
+    "501Oshawott Dream 35.png",
+    "501Oshawott Dream 36.png",
+    "501Oshawott Dream 37.png",
+    "501Oshawott Dream 38.png",
+    "501Oshawott Dream 39.png",
+    "501Oshawott Dream 40.png",
+    "501Oshawott Dream 41.png",
+    "501Oshawott Dream 42.png",
+    "501Oshawott Dream 43.png",
+    "501Oshawott Dream 44.png",
+    "501Oshawott Dream 45.png",
+    "501Oshawott Dream 46.png",
+    "501Oshawott Dream 47.png",
+    "501Oshawott Dream 48.png",
+    "501Oshawott Dream 49.png",
+    "501Oshawott Dream 50.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 55,
+      "defense": 45,
+      "specialAttack": 63,
+      "specialDefense": 45,
+      "speed": 45
+    },
+    "baseStatTotal": 308,
+    "abilityPool": [
+      "激流",
+      "硬壳盔甲"
+    ],
+    "speciesTags": [
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "水水獭",
+    "sourceName": "0501-oshawott.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

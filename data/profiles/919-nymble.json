@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "nymble",
+  "nationalDex": 919,
+  "pageTitle": "豆蟋蟀",
+  "names": {
+    "zh": "豆蟋蟀",
+    "ja": "マメバッタ",
+    "en": "Nymble"
+  },
+  "category": "蝗虫宝可梦",
+  "types": [
+    "bug"
+  ],
+  "typeNames": [
+    "虫"
+  ],
+  "heightM": 0.2,
+  "weightKg": 1,
+  "abilities": [
+    {
+      "name": "虫之预感",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "有色眼镜",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 190,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "豆蟋蟀的身体是白色的，分为三段，其余部分大部分是黑色。它的第三对脚折叠在身体上方，上面有一个白色圆环图案。他的眼睛周围有四瓣花瓣一样的橙色花纹，眼睛的形状与花纹形状一致，为黑色。",
+  "baseStats": {
+    "values": {
+      "hp": 33,
+      "attack": 46,
+      "defense": 40,
+      "specialAttack": 21,
+      "specialDefense": 25,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 210
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "总是将第３双脚折起来。拥有陷入危机时能够跳跃１０米以上的脚力。",
+        "zhHant": "總是將第３對腳折起來。擁有在遇到危機時能夠跳超過１０公尺的跳躍力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "活用跳跃力来闪避攻击，并同时给予对手伤害，是它很擅长的战斗方式。",
+        "zhHant": "活用跳躍力閃避攻擊並同時給予對手傷害，是牠很擅長的戰鬥方式。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "豆蟋蟀",
+        "sprite": "919Nymble",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "虫"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "烈腿蝗",
+        "sprite": "920Lokix",
+        "types": [
+          "bug",
+          "dark"
+        ],
+        "typeNames": [
+          "虫",
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 24,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "919Nymble Dream.png",
+    "919Nymble Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 33,
+      "attack": 46,
+      "defense": 40,
+      "specialAttack": 21,
+      "specialDefense": 25,
+      "speed": 45
+    },
+    "baseStatTotal": 210,
+    "abilityPool": [
+      "虫之预感",
+      "有色眼镜"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "豆蟋蟀",
+    "sourceName": "0919-nymble.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

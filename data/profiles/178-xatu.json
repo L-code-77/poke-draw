@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "xatu",
+  "nationalDex": 178,
+  "pageTitle": "天然鸟",
+  "names": {
+    "zh": "天然鸟",
+    "ja": "ネイティオ",
+    "en": "Xatu"
+  },
+  "category": "神秘宝可梦",
+  "types": [
+    "psychic",
+    "flying"
+  ],
+  "typeNames": [
+    "超能力",
+    "飞行"
+  ],
+  "heightM": 1.5,
+  "weightKg": 15,
+  "abilities": [
+    {
+      "name": "同步",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "早起",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "魔法镜",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 75,
+  "baseExperience": 171,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "天然鸟有一对长长的白色翅膀，翅膀顶端有红黑两色条纹。牠的脖子为黑色，胸前的图案像红色的一双眼睛。牠的头后有两根长长的红色羽毛，腰部有两圈黄色的条纹。牠的脚爪是红色的，脚尖为白色。雌性天然鸟身上有两条斑纹，而雄性有三条。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 75,
+      "defense": 70,
+      "specialAttack": 95,
+      "specialDefense": 70,
+      "speed": 95
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 470
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "人们相信它之所以会几乎一动不动，也不鸣叫，就那么呆着，是因为它在注视着过去和未来。",
+        "zhHant": "人們相信牠之所以幾乎不動也不叫地靜靜待著，是因為牠正注視著過去和未來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在南美流传着其右眼能看见未来、左眼能看见过去的说法。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "静静地注视早晨升起的太阳并献上祈祷后，就会几乎一动不动地度过一整天。",
+        "zhHant": "會靜靜地注視著早晨升起的太陽並獻上祈禱，然後幾乎動也不動地度過一整天。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "人们相信天然鸟之所以会整天一动不动，是因为它被预知到的未来要发生的可怕事情吓到了。",
+        "zhHant": "人們相信天然鳥之所以整天一動不動，是因為牠被自己預知到的未來裡將發生的可怕事情嚇到了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "会整天注视着太阳一动不动。人们相信它有着看穿未来的力量，有些人会供奉它为神圣的宝可梦。",
+        "zhHant": "整天注視著太陽一動也不動。有些人相信牠有著看穿未來的力量，把牠奉為神聖的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "拥有能预知未来的不可思议力量。从以前在外国就有很多人相信牠是被神所差使的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在南美流传着其右眼能看见未来、左眼能看见过去的说法。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "人们相信它之所以会几乎一动不动，也不鸣叫，就那么呆着，是因为它在注视着过去和未来。",
+        "zhHant": "人們相信牠之所以幾乎不動也不叫地靜靜待著，是因為牠正注視著過去和未來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "能够看穿过去和未来。日复一日注视着太阳动向的奇异宝可梦。",
+        "zhHant": "能夠看穿過去和未來。日復一日注視著太陽動向的奇異寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "人们相信它之所以会几乎一动不动，也不鸣叫，就那么呆着，是因为它在注视着过去和未来。",
+        "zhHant": "人們相信牠之所以幾乎不動也不叫地靜靜待著，是因為牠正注視著過去和未來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在南美流传着其右眼能看见未来、左眼能看见过去的说法。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "能够看穿过去和未来。日复一日注视着太阳动向的奇异宝可梦。",
+        "zhHant": "能夠看穿過去和未來。日復一日注視著太陽動向的奇異寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "能够看穿过去和未来。日复一日注视着太阳动向的奇异宝可梦。",
+        "zhHant": "能夠看穿過去和未來。日復一日注視著太陽動向的奇異寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "静静地注视早晨升起的太阳并献上祈祷后，就会几乎一动不动地度过一整天。",
+        "zhHant": "會靜靜地注視著早晨升起的太陽並獻上祈禱，然後幾乎動也不動地度過一整天。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "人们相信它之所以会几乎一动不动，也不鸣叫，就那么呆着，是因为它在注视着过去和未来。",
+        "zhHant": "人們相信牠之所以幾乎不動也不叫地靜靜待著，是因為牠正注視著過去和未來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "人们相信天然鸟之所以会整天一动不动，是因为它被预知到的未来要发生的可怕事情吓到了。",
+        "zhHant": "人們相信天然鳥之所以整天一動不動，是因為牠被自己預知到的未來裡將發生的可怕事情嚇到了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会整天注视着太阳一动不动。人们相信它有着看穿未来的力量，有些人会供奉它为神圣的宝可梦。",
+        "zhHant": "整天注視著太陽一動也不動。有些人相信牠有著看穿未來的力量，把牠奉為神聖的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "据说该宝可梦虽然有着能预知未来的力量，但却没有能改变未来的力量。",
+        "zhHant": "據說這種寶可夢擁有能夠預知未來的能力，但是沒有足以改變未來的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "能够看穿未来，但可能是因为未来的那些变化并不是自己想要的，所以它会待着一动不动。",
+        "zhHant": "能夠看見未來，但似乎因為未來的變化不符合期望，所以牠一動也不動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "人们相信它之所以会几乎一动不动，也不鸣叫，就那么呆着，是因为它在注视着过去和未来。",
+        "zhHant": "人們相信牠之所以幾乎不動也不叫地靜靜待著，是因為牠正注視著過去和未來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "能够看穿过去和未来。日复一日注视着太阳动向的奇异宝可梦。",
+        "zhHant": "能夠看穿過去和未來。日復一日注視著太陽動向的奇異寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "能够看穿过去和未来。日复一日注视着太阳动向的奇异宝可梦。",
+        "zhHant": "能夠看穿過去和未來。日復一日注視著太陽動向的奇異寶可夢。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "天然雀",
+        "sprite": "177Natu",
+        "types": [
+          "psychic",
+          "flying"
+        ],
+        "typeNames": [
+          "超能力",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "天然鸟",
+        "sprite": "178Xatu",
+        "types": [
+          "psychic",
+          "flying"
+        ],
+        "typeNames": [
+          "超能力",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 25,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "178Xatu Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 75,
+      "defense": 70,
+      "specialAttack": 95,
+      "specialDefense": 70,
+      "speed": 95
+    },
+    "baseStatTotal": 470,
+    "abilityPool": [
+      "同步",
+      "早起",
+      "魔法镜"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "天然鸟",
+    "sourceName": "0178-xatu.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

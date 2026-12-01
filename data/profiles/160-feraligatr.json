@@ -1,0 +1,355 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "feraligatr",
+  "nationalDex": 160,
+  "pageTitle": "大力鳄",
+  "names": {
+    "zh": "大力鳄",
+    "ja": "オーダイル",
+    "en": "Feraligatr"
+  },
+  "category": "大颚宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 2.3,
+  "weightKg": 88.8,
+  "abilities": [
+    {
+      "name": "激流",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "强行",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "水中1"
+  ],
+  "catchRate": 45,
+  "baseExperience": 210,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "大力鳄全身上下的鳞片呈蓝色，并且有长方形鳞甲凸出，前肢也变得更加强壮。其下颚和腹部骨甲为米色，头部、背部和尾部长着锯齿状的红色骨板。",
+  "baseStats": {
+    "values": {
+      "hp": 85,
+      "attack": 105,
+      "defense": 100,
+      "specialAttack": 79,
+      "specialDefense": 83,
+      "speed": 78
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 530
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "会用大而有力的颚咬住对手，然后就那样甩动脖子将对手撕得粉碎。",
+        "zhHant": "會用大而有力的雙顎咬住對手然後甩動脖子，將對手撕成碎片。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在地上支撑身体很辛苦，但匍匐下来能以很快的速度移动。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "虽然身体庞大，但在陆地上也能使用强壮的后腿敏捷行动。",
+        "zhHant": "雖然擁有龐大的身體，但強而有力的後腳使牠在陸地上也能迅速行動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "会张开大嘴威吓对手。能用强韧的后脚蹬地，并以惊人的速度猛撞过来。",
+        "zhHant": "會張開大嘴威嚇對手。能用強韌的後腳蹬地，以驚人的速度猛撞過來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在地上支撑身体很辛苦，但匍匐下来能以很快的速度移动。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "会用大而有力的颚咬住对手，然后就那样甩动脖子将对手撕得粉碎。",
+        "zhHant": "會用大而有力的雙顎咬住對手然後甩動脖子，將對手撕成碎片。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "虽然平时动作慢慢悠悠，但在扑咬猎物的时候，速度却快得无法看清。",
+        "zhHant": "雖然平時動作慢吞吞的，但在撲咬獵物的時候，速度卻快到無法看清。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "会用大而有力的颚咬住对手，然后就那样甩动脖子将对手撕得粉碎。",
+        "zhHant": "會用大而有力的雙顎咬住對手然後甩動脖子，將對手撕成碎片。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在地上支撑身体很辛苦，但匍匐下来能以很快的速度移动。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "虽然平时动作慢慢悠悠，但在扑咬猎物的时候，速度却快得无法看清。",
+        "zhHant": "雖然平時動作慢吞吞的，但在撲咬獵物的時候，速度卻快到無法看清。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "虽然平时动作慢慢悠悠，但在扑咬猎物的时候，速度却快得无法看清。",
+        "zhHant": "雖然平時動作慢吞吞的，但在撲咬獵物的時候，速度卻快到無法看清。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "虽然平时动作慢慢悠悠，但在扑咬猎物的时候，速度却快得无法看清。",
+        "zhHant": "雖然平時動作慢吞吞的，但在撲咬獵物的時候，速度卻快到無法看清。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会用大而有力的颚咬住对手，然后就那样甩动脖子将对手撕得粉碎。",
+        "zhHant": "會用大而有力的雙顎咬住對手然後甩動脖子，將對手撕成碎片。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "会张开大嘴威吓对手。能用强韧的后脚蹬地，并以惊人的速度猛撞过来。",
+        "zhHant": "會張開大嘴威嚇對手。能用強韌的後腳蹬地，以驚人的速度猛撞過來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "虽然平时动作慢慢悠悠，但在扑咬猎物的时候，速度却快得无法看清。",
+        "zhHant": "雖然平時動作慢吞吞的，但在撲咬獵物的時候，速度卻快到無法看清。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会用大而有力的颚咬住对手，然后就那样甩动脖子将对手撕得粉碎。",
+        "zhHant": "會用大而有力的雙顎咬住對手然後甩動脖子，將對手撕成碎片。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "虽然身体庞大，但在陆地上也能使用强壮的后腿敏捷行动。",
+        "zhHant": "雖然擁有龐大的身體，但強而有力的後腳使牠在陸地上也能迅速行動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "虽然平时动作慢慢悠悠，但在扑咬猎物的时候，速度却快得无法看清。",
+        "zhHant": "雖然平時動作慢吞吞的，但在撲咬獵物的時候，速度卻快到無法看清。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小锯鳄",
+        "sprite": "158Totodile",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "蓝鳄",
+        "sprite": "159Croconaw",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 18,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "大力鳄",
+        "sprite": "160Feraligatr",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "feraligatr-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦虚拟银行的大力鳄",
+      "levelText": "50",
+      "originalTrainer": "主角",
+      "games": "XYORAS",
+      "region": "所有版本",
+      "period": "2015年2月27日~2015年11月30日",
+      "details": "强行",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "宝可梦虚拟银行的大力鳄",
+        "50",
+        "主角",
+        "XYORAS",
+        "所有版本",
+        "2015年2月27日~2015年11月30日",
+        "强行"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "feraligatr-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的大力鳄",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年11月1日~2024年11月4日\n2024年11月8日~2024年11月11日\n2026年2月13日~2026年2月20日",
+      "details": "雄性，固执，强行\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "水",
+        "水"
+      ],
+      "fields": [
+        "SV",
+        "最强的大力鳄",
+        "恶",
+        "2024年11月1日~2024年11月4日\n2024年11月8日~2024年11月11日\n2026年2月13日~2026年2月20日",
+        "雄性，固执，强行\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "160Feraligatr.png",
+    "160Feraligatr-Mega.png",
+    "160Feraligatr Dream.png",
+    "160Feraligatr Dream 1.png",
+    "160Feraligatr Dream 2.png",
+    "160Feraligatr-Mega Dream.png",
+    "160Feraligatr-Mega Dream 1.png",
+    "160Feraligatr-Mega Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 85,
+      "attack": 105,
+      "defense": 100,
+      "specialAttack": 79,
+      "specialDefense": 83,
+      "speed": 78
+    },
+    "baseStatTotal": 530,
+    "abilityPool": [
+      "激流",
+      "强行"
+    ],
+    "speciesTags": [
+      "starter",
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "大力鳄",
+    "sourceName": "0160-feraligatr.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

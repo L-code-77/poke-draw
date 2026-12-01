@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "hawlucha",
+  "nationalDex": 701,
+  "pageTitle": "摔角鹰人",
+  "names": {
+    "zh": "摔角鹰人",
+    "ja": "ルチャブル",
+    "en": "Hawlucha"
+  },
+  "category": "摔角宝可梦",
+  "types": [
+    "fighting",
+    "flying"
+  ],
+  "typeNames": [
+    "格鬥",
+    "飛行"
+  ],
+  "heightM": 0.8,
+  "weightKg": 21.5,
+  "abilities": [
+    {
+      "name": "柔软",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "轻装",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "破格",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行",
+    "人型"
+  ],
+  "catchRate": 100,
+  "baseExperience": 175,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "摔角鹰人是一只鸟形的宝可梦，它拥有多彩的羽毛。它的头部前端弯曲成喙的形状，但嘴巴位于“喙”的下方，被白色的羽毛包围着。它的脸部有蓝绿色的面具状图案，而它的头顶是橙色的，还有一个由三根羽毛组成的冠。它的斗篷状翅膀外侧为红色，内侧为蓝绿色，在每个翼尖附近有一只爪。它的腹部是白色的，它有黄色的小脚。",
+  "baseStats": {
+    "values": {
+      "hp": 78,
+      "attack": 92,
+      "defense": 75,
+      "specialAttack": 74,
+      "specialDefense": 63,
+      "speed": 118
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 500
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "体型虽小，却是个技术高手。与怪力和铁掌力士等大型宝可梦战斗起来都难分伯仲。",
+        "zhHant": "體型雖小，但卻是個技術高手。能與怪力或鐵掌力士等大型寶可夢打得不相上下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "使用翅膀控制在空中的姿势。会从很难防御的头顶发起攻击。",
+        "zhHant": "用翅膀在空中調整姿勢。從難以防禦的頭頂上發動攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "体型虽小，却是个技术高手。与怪力和铁掌力士等大型宝可梦战斗起来都难分伯仲。",
+        "zhHant": "體型雖小，但卻是個技術高手。能與怪力或鐵掌力士等大型寶可夢打得不相上下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "使用翅膀控制在空中的姿势。会从很难防御的头顶发起攻击。",
+        "zhHant": "用翅膀在空中調整姿勢。從難以防禦的頭頂上發動攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "用速度快的招式压倒对手。使出必杀技时的展示时间过长，有时候会陷入危机。",
+        "zhHant": "用速度快的招式壓倒對手。由於使出必殺技時的前置動作太長，有時會因此陷入危機。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "会用轻巧的跳跃跳到对手的死角来战斗。也很擅长华丽的关节招式。",
+        "zhHant": "會用輕盈的跳躍跳到對手的死角來戰鬥。也很擅長華麗的關節技。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "利用发挥轻盈体型优势的战法，在消耗了对手的体力之后使用华丽的绝招分出胜负。",
+        "zhHant": "利用發揮輕盈體型優勢的戰法，在消耗了對手的體力之後使用華麗的絕招分出勝負。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "在使出致命的绝招之前一定要先摆出华丽的姿势。有时也会在这一刻遭到反击。",
+        "zhHant": "在使出致命的絕招之前一定要先擺出華麗的姿勢。有時也會在這一刻遭到反擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "利用翅膀轻盈起跳后华丽地给予对手致命一击，这种招式是在它生长的森林中磨炼出来的。",
+        "zhHant": "使用翅膀輕盈地跳起後，華麗地置對手於死地的招式是在出生的森林磨練出來的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "不集结成群，静静地生活。天敌是喜欢集体大闹的火暴猴，它们时不时就会起争执。",
+        "zhHant": "不集結成群，過著靜靜的生活。天敵是喜歡集體大鬧的火爆猴，時不時就會起爭執。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "使用翅膀控制在空中的姿势。会从很难防御的头顶发起攻击。",
+        "zhHant": "用翅膀在空中調整姿勢。從難以防禦的頭頂上發動攻擊。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "摔角鹰人",
+        "sprite": "701Hawlucha",
+        "types": [
+          "fighting",
+          "flying"
+        ],
+        "typeNames": [
+          "格鬥",
+          "飛行"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "701Hawlucha.png",
+    "701Hawlucha-Mega.png",
+    "701Hawlucha Dream.png",
+    "701Hawlucha Dream 1.png",
+    "701Hawlucha-Mega Dream.png",
+    "701Hawlucha-Mega Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 78,
+      "attack": 92,
+      "defense": 75,
+      "specialAttack": 74,
+      "specialDefense": 63,
+      "speed": 118
+    },
+    "baseStatTotal": 500,
+    "abilityPool": [
+      "柔软",
+      "轻装",
+      "破格"
+    ],
+    "speciesTags": [
+      "mega-evolution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "摔角鹰人",
+    "sourceName": "0701-hawlucha.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

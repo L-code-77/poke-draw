@@ -1,0 +1,411 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "happiny",
+  "nationalDex": 440,
+  "pageTitle": "小福蛋",
+  "names": {
+    "zh": "小福蛋",
+    "ja": "ピンプク",
+    "en": "Happiny"
+  },
+  "category": "家家酒宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 0.6,
+  "weightKg": 24.4,
+  "abilities": [
+    {
+      "name": "自然回复",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "天恩",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "友情防守",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 130,
+  "baseExperience": 255,
+  "eggCycles": 40,
+  "genderCode": 254,
+  "color": "粉红",
+  "summary": "小福蛋有着粉红色外表，下半身像是穿着裤子，而头部的位置则看起来像是绑着辫子一般。在它胸前的只是形似蛋的卵石。它很在意自己卷毛的形状。小福蛋只有雌性，没有与它对应的雄性宝可梦。",
+  "baseStats": {
+    "values": {
+      "hp": 100,
+      "attack": 5,
+      "defense": 5,
+      "specialAttack": 15,
+      "specialDefense": 65,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 220
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "非常喜欢又白又圆的东西。它学吉利蛋的样子，抱着一块很像蛋的石头。",
+        "zhHant": "非常喜歡白白圓圓的東西。會模仿吉利蛋，抱著和蛋長得一模一樣的石頭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "把很像蛋的浑圆石头放入腹部的袋子中。会把石头交给喜爱的那位。",
+        "zhHant": "腹部的袋子裡放著很像蛋的渾圓石頭。會把石頭交給喜歡的對象。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "喜欢抱着小小的石块。在对手的脚下不停绕着圈，有时不知不觉就让对手摔倒。"
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "深信白白圆圆的石头是蛋，很小心翼翼地拿着。很在意自己卷毛的形状。",
+        "zhHant": "深信白白圓圓的石頭是蛋，很小心翼翼地拿著。很在意自己捲毛的形狀。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "喜欢抱着小小的石块。在对手的脚下不停绕着圈，有时不知不觉就让对手摔倒。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "喜欢抱着小小的石块。在对手的脚下不停绕着圈，有时不知不觉就让对手摔倒。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "把很像蛋的浑圆石头放入腹部的袋子中。会把石头交给喜爱的那位。",
+        "zhHant": "腹部的袋子裡放著很像蛋的渾圓石頭。會把石頭交給喜歡的對象。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "深信白白圆圆的石头是蛋，很小心翼翼地拿着。很在意自己卷毛的形状。",
+        "zhHant": "深信白白圓圓的石頭是蛋，很小心翼翼地拿著。很在意自己捲毛的形狀。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "把很像蛋的浑圆石头放入腹部的袋子中。会把石头交给喜爱的那位。",
+        "zhHant": "腹部的袋子裡放著很像蛋的渾圓石頭。會把石頭交給喜歡的對象。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "深信白白圆圆的石头是蛋，很小心翼翼地拿着。很在意自己卷毛的形状。",
+        "zhHant": "深信白白圓圓的石頭是蛋，很小心翼翼地拿著。很在意自己捲毛的形狀。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "腹部的袋子里装着白色的圆形石头。如果关系变好，也可能会分给你哦。",
+        "zhHant": "腹部的袋子裡裝著白色的圓形石頭。如果和牠變得友好，也可能會分一點給你哦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "因为很小，还不能生蛋。会寻找白白的圆圆的石头来作为替代。",
+        "zhHant": "因為很小，還不能生蛋。會尋找白白圓圓的石頭來代替。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "是非常温顺的宝可梦，但如果被夺走了腹部的圆石头，就会哭着大吵大闹。",
+        "zhHant": "性情溫馴的寶可夢，但如果肚子上的圓形石頭被搶走，就會哭著大吵大鬧。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "如果看到又白又圆的东西就会放到腹部的袋子里。有时甚至会放得太多而动弹不得。",
+        "zhHant": "只要看見又白又圓的東西就會放進腹部的袋裡。有時甚至會放得太多而動彈不得。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "模仿吉利蛋，把很像蛋的浑圆石头放入腹部的袋子中用心保管着。",
+        "zhHant": "會模仿吉利蛋的樣子，把很像蛋的渾圓石頭放在腹部的袋子裡寶貝著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会把自己珍贵的浑圆石头借给关系变得很要好的对象。如果不还给它，它便会大哭大闹。",
+        "zhHant": "會把寶貝的渾圓石頭借給變得友好的對象。如果不還給牠的話，就會哭著大鬧。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "非常喜欢又白又圆的东西。它学吉利蛋的样子，抱着一块很像蛋的石头。",
+        "zhHant": "非常喜歡白白圓圓的東西。會模仿吉利蛋，抱著和蛋長得一模一樣的石頭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "把很像蛋的浑圆石头放入腹部的袋子中。会把石头交给喜爱的那位。",
+        "zhHant": "腹部的袋子裡放著很像蛋的渾圓石頭。會把石頭交給喜歡的對象。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "会模仿吉利蛋，将圆石藏于腹部袋中悉心爱惜。容易亲近孩童，还会一起玩过家家。",
+        "zhHant": "會模仿吉利蛋，將圓石藏於腹部的袋中悉心愛惜。容易親近孩童，還會一起玩扮家家酒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "腹部的袋子里装着白色的圆形石头。如果关系变好，也可能会分给你哦。",
+        "zhHant": "腹部的袋子裡裝著白色的圓形石頭。如果和牠變得友好，也可能會分一點給你哦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "深信白白圆圆的石头是蛋，很小心翼翼地拿着。很在意自己卷毛的形状。",
+        "zhHant": "深信白白圓圓的石頭是蛋，很小心翼翼地拿著。很在意自己捲毛的形狀。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Incense",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小福蛋",
+        "sprite": "440Happiny",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "吉利蛋",
+        "sprite": "113Chansey",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Held",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "幸福蛋",
+        "sprite": "242Blissey",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "happiny-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "生日的宝可梦（第八世代）#生日的小福蛋|生日的小福蛋",
+      "levelText": "5",
+      "originalTrainer": "ポケセン\nPoké Center",
+      "games": "SWSH",
+      "region": "所有版本",
+      "period": "2021年11月1日至2022年10月31日",
+      "details": "雌性，友情防守，礼物",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "生日的宝可梦（第八世代）#生日的小福蛋|生日的小福蛋",
+        "5",
+        "ポケセン\nPoké Center",
+        "SWSH",
+        "所有版本",
+        "2021年11月1日至2022年10月31日",
+        "雌性，友情防守，礼物"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "happiny-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "生日的宝可梦（第八世代）#生日的小福蛋|生日的小福蛋",
+      "levelText": "5",
+      "originalTrainer": "ポケセン\nPoké Center",
+      "games": "BdSp",
+      "region": "所有版本",
+      "period": "2021年11月19日至2022年10月31日",
+      "details": "雌性，友情防守，礼物",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "生日的宝可梦（第八世代）#生日的小福蛋|生日的小福蛋",
+        "5",
+        "ポケセン\nPoké Center",
+        "BdSp",
+        "所有版本",
+        "2021年11月19日至2022年10月31日",
+        "雌性，友情防守，礼物"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "happiny-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "生日的宝可梦（第八世代）#生日的小福蛋|生日的小福蛋",
+      "levelText": "5",
+      "originalTrainer": "ポケセン\nPoké Center",
+      "games": "LA",
+      "region": "所有版本",
+      "period": "2022年1月28日至2022年10月31日",
+      "details": "雌性，友情防守",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "生日的宝可梦（第八世代）#生日的小福蛋|生日的小福蛋",
+        "5",
+        "ポケセン\nPoké Center",
+        "LA",
+        "所有版本",
+        "2022年1月28日至2022年10月31日",
+        "雌性，友情防守"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "440Happiny Dream.png",
+    "440Happiny Dream 1.png",
+    "440Happiny Dream 2.png",
+    "440Happiny Dream 3.png",
+    "440Happiny Dream 4.png",
+    "440Happiny Dream 5.png",
+    "440Happiny Dream 6.png",
+    "440Happiny Dream 7.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 100,
+      "attack": 5,
+      "defense": 5,
+      "specialAttack": 15,
+      "specialDefense": 65,
+      "speed": 30
+    },
+    "baseStatTotal": 220,
+    "abilityPool": [
+      "自然回复",
+      "天恩",
+      "友情防守"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "小福蛋",
+    "sourceName": "0440-happiny.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

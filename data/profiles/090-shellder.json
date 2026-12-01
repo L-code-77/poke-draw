@@ -1,0 +1,410 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "shellder",
+  "nationalDex": 90,
+  "pageTitle": "大舌贝",
+  "names": {
+    "zh": "大舌贝",
+    "ja": "シェルダー",
+    "en": "Shellder"
+  },
+  "category": "双壳贝宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 0.3,
+  "weightKg": 4,
+  "abilities": [
+    {
+      "name": "硬壳盔甲",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "连续攻击",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "防尘",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中3"
+  ],
+  "catchRate": 190,
+  "baseExperience": 97,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "大舌贝与蛤蜊的构造相似，内部被尖硬的壳包住了，上下两只壳各有两个尖刺，里面意外的相当柔软。眼睛位于壳内的黑色软体中，不管什么时候大大的舌头都一直露在外面。",
+  "baseStats": {
+    "values": {
+      "hp": 30,
+      "attack": 65,
+      "defense": 100,
+      "specialAttack": 45,
+      "specialDefense": 25,
+      "speed": 40
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 305
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "被比钻石还坚硬的壳所包裹。不过内部却是超乎意料的柔软。",
+        "zhHant": "包覆著身體的是比鑽石還硬的殼。不過殼裡面卻比想像中的還要柔軟。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "坚硬的壳能反弹任何攻击。壳打开时，如果里面的部分受到攻击，就会变得很脆弱。",
+        "zhHant": "堅硬的殼能反彈任何攻擊。如果在殼張開時被攻擊到內部，就會變得十分脆弱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "它的硬壳可以承受任何攻击，但是一旦硬壳打开，它柔软的内部就会完全暴露。",
+        "zhHant": "堅硬的外殼能夠抵擋任何攻擊。然而只要外殼一打開，就會露出裡頭柔軟的身體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "通过２片贝壳的不断开合来向后方游动。游动的速度相当快。",
+        "zhHant": "透過２片貝殼的不斷開合來向後方游動。游動的速度相當快。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "贝壳里积攒的沙粒与大舌贝的体液混合在一起会形成美丽的珍珠。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "用贝壳夹击的时候，里面柔软的部分就会暴露出来，所以这也是孤注一掷的攻击方式。",
+        "zhHant": "用貝殼夾擊的時候，裡面柔軟的部分就會暴露出來，所以這算是孤注一擲的攻擊方式。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "到了夜里会用大舌头在海底的沙子上挖洞并在里面睡觉。虽然睡觉时会紧闭贝壳，但舌头却伸在了外面。",
+        "zhHant": "每到夜裡就會用大舌頭在海底的沙子上挖洞並在裡面睡覺。雖然睡覺時會緊閉貝殼，但舌頭卻伸在外面。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "被比钻石还坚硬的壳所包裹。不过内部却是超乎意料的柔软。",
+        "zhHant": "包覆著身體的是比鑽石還硬的殼。不過殼裡面卻比想像中的還要柔軟。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "坚硬的壳能反弹任何攻击。壳打开时，如果里面的部分受到攻击，就会变得很脆弱。",
+        "zhHant": "堅硬的殼能反彈任何攻擊。如果在殼張開時被攻擊到內部，就會變得十分脆弱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "通过２片贝壳的不断开合来向后方游动。不管什么时候大大的舌头都一直露在外面。",
+        "zhHant": "透過２片貝殼的不斷開合來向後方游動。不管什麼時候，大大的舌頭都會一直露在外面。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "通过２片贝壳的不断开合来向后方游动。游动的速度相当快。",
+        "zhHant": "透過２片貝殼的不斷開合來向後方游動。游動的速度相當快。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "贝壳里积攒的沙粒与大舌贝的体液混合在一起会形成美丽的珍珠。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "通过２片贝壳的不断开合来向后方游动。不管什么时候大大的舌头都一直露在外面。",
+        "zhHant": "透過２片貝殼的不斷開合來向後方游動。不管什麼時候，大大的舌頭都會一直露在外面。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "通过２片贝壳的不断开合来向后方游动。不管什么时候大大的舌头都一直露在外面。",
+        "zhHant": "透過２片貝殼的不斷開合來向後方游動。不管什麼時候，大大的舌頭都會一直露在外面。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "坚硬的壳能反弹任何攻击。壳打开时，如果里面的部分受到攻击，就会变得很脆弱。",
+        "zhHant": "堅硬的殼能反彈任何攻擊。如果在殼張開時被攻擊到內部，就會變得十分脆弱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "用贝壳夹击的时候，里面柔软的部分就会暴露出来，所以这也是孤注一掷的攻击方式。",
+        "zhHant": "用貝殼夾擊的時候，裡面柔軟的部分就會暴露出來，所以這算是孤注一擲的攻擊方式。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "到了夜里会用大舌头在海底的沙子上挖洞并在里面睡觉。虽然睡觉时会紧闭贝壳，但舌头却伸在了外面。",
+        "zhHant": "每到夜裡就會用大舌頭在海底的沙子上挖洞並在裡面睡覺。雖然睡覺時會緊閉貝殼，但舌頭卻伸在外面。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "壳的硬度超过钻石。过去，人们会收集壳来做成盾牌。",
+        "zhHant": "殼的硬度超越鑽石。古時的人會收集殼來做成盾牌。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "灵活地运用一直伸着的舌头挖掘海底的沙子，寻找食物。",
+        "zhHant": "靈活運用總是伸出的舌頭挖掘海底的沙子，尋找食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "虽然留在壳里的沙子终会变成珍珠，但会因为碍事而被它吐掉。",
+        "zhHant": "堆積在殼中的沙子最後會變成珍珠，但會因為佔空間而被牠吐掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "就算是在紧闭贝壳的时候，舌头也会一直露在外面。如果强行拉拽舌头，它就会吓得打开贝壳哦。",
+        "zhHant": "就算是在緊閉貝殼的時候，舌頭部分也會一直露出來。如果用力拉舌頭，牠就會嚇得把殼打開。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "它的硬壳可以承受任何攻击，但是一旦硬壳打开，它柔软的内部就会完全暴露。",
+        "zhHant": "堅硬的外殼能夠抵擋任何攻擊。然而只要外殼一打開，就會露出裡頭柔軟的身體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "通过２片贝壳的不断开合来向后方游动。游动的速度相当快。",
+        "zhHant": "透過２片貝殼的不斷開合來向後方游動。游動的速度相當快。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "坚硬的壳能反弹任何攻击。壳打开时，如果里面的部分受到攻击，就会变得很脆弱。",
+        "zhHant": "堅硬的殼能反彈任何攻擊。如果在殼張開時被攻擊到內部，就會變得十分脆弱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "通过２片贝壳的不断开合来向后方游动。不管什么时候大大的舌头都一直露在外面。",
+        "zhHant": "透過２片貝殼的不斷開合來向後方游動。不管什麼時候，大大的舌頭都會一直露在外面。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "被比钻石还坚硬的壳所包裹。不过内部却是超乎意料的柔软。",
+        "zhHant": "包覆著身體的是比鑽石還硬的殼。不過殼裡面卻比想像中的還要柔軟。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "用贝壳夹击的时候，里面柔软的部分就会暴露出来，所以这也是孤注一掷的攻击方式。",
+        "zhHant": "用貝殼夾擊的時候，裡面柔軟的部分就會暴露出來，所以這算是孤注一擲的攻擊方式。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "大舌贝",
+        "sprite": "090Shellder",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "刺甲贝",
+        "sprite": "091Cloyster",
+        "types": [
+          "water",
+          "ice"
+        ],
+        "typeNames": [
+          "水",
+          "冰"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "shellder-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "交换对战日的大舌贝",
+      "levelText": "24",
+      "originalTrainer": "JEREMY",
+      "games": "FRLG",
+      "region": "美版",
+      "period": "2004年9月25日",
+      "details": null,
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "交换对战日的大舌贝",
+        "24",
+        "JEREMY",
+        "FRLG",
+        "美版",
+        "2004年9月25日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "shellder-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的大舌贝",
+      "levelText": "10",
+      "originalTrainer": "トウキョー\nオーサカ\nナゴヤ\nフクオカ\nヨコハマ\nサッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年1月14日~2006年1月29日",
+      "details": "雄性",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的大舌贝",
+        "10",
+        "トウキョー\nオーサカ\nナゴヤ\nフクオカ\nヨコハマ\nサッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年1月14日~2006年1月29日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "090Shellder Dream.png",
+    "090Shellder Dream 1.png",
+    "090Shellder Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 30,
+      "attack": 65,
+      "defense": 100,
+      "specialAttack": 45,
+      "specialDefense": 25,
+      "speed": 40
+    },
+    "baseStatTotal": 305,
+    "abilityPool": [
+      "硬壳盔甲",
+      "连续攻击",
+      "防尘"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "大舌贝",
+    "sourceName": "0090-shellder.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

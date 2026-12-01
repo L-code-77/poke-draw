@@ -1,0 +1,414 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "heracross",
+  "nationalDex": 214,
+  "pageTitle": "赫拉克罗斯",
+  "names": {
+    "zh": "赫拉克罗斯",
+    "ja": "ヘラクロス",
+    "en": "Heracross"
+  },
+  "category": "独角宝可梦",
+  "types": [
+    "bug",
+    "fighting"
+  ],
+  "typeNames": [
+    "虫",
+    "格斗"
+  ],
+  "heightM": 1.5,
+  "weightKg": 54,
+  "abilities": [
+    {
+      "name": "蟲之預感",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "毅力",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "自信过度",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 45,
+  "baseExperience": 200,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "赫拉克罗斯形似一只巨大的独角仙，全身被宛如铁一样坚硬的皮肤所包覆。它额头上长有一根粗壮的大角，大角的两侧各有一根触角。牠全身包覆着深蓝色的甲壳，背部覆盖着一对翅膀。牠的眼睛呈椭圆形，为黄色，前臂类似独角仙的开掘足，比后腿更为粗壮，腕部、大腿长有尖刺。雌性赫拉克罗斯的长角为心形。超级赫拉克罗斯外形则变得类似长戟大兜虫。牠额头的大角长成了一个粗壮的尖角，双眼中间长出了一个向上弯曲的较小尖角，两根触角也变得更长。牠的前臂远比进化前粗壮，原本的尖刺也消失了，头部出现了橙色的斑块，手部、大腿和肩部也出现了橙色纹路，背部呈黄色，失去了翅膀。",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 125,
+      "defense": 75,
+      "specialAttack": 40,
+      "specialDefense": 95,
+      "speed": 85
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 500
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "能将引以为豪的角强行顶入对手的腹部下方，然后将其一口气举起并扔出去的大力士。",
+        "zhHant": "會把引以為傲的角強行頂入對手的腹部下方，然後一口氣舉起來扔出去的大力士。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "虽然平常十分温顺，但吸食花蜜被人打扰的话，就会用角去驱赶。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "有着十分惊人的怪力。即使是自己体重１００倍的重量也能轻松扔飞。",
+        "zhHant": "擁有十分驚人的怪力。就連重量是自己體重１００倍的物體也能輕鬆扔飛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "会笔直地钻进对手的怀里，然后用强壮的角将其顶起后再抛出去。有着连大树都可以连根拔起的力量。",
+        "zhHant": "會筆直地鑽進對手的懷裡，然後用強壯的角頂起對手並拋出去。有著連大樹都可以連根拔起的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "手脚上的利爪会深深地插入地面或树里，因此在用引以为豪的角将对手扔出去时，能够用爪子牢牢抓稳。",
+        "zhHant": "手腳上的利爪會深深插入地面或樹幹，因此在用引以為傲的角將對手扔出去時，能夠用爪子牢牢抓穩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "为了寻找甜美的树汁而聚集在森林里。全身被宛如铁一样坚硬的皮肤所包覆。以其最自豪的角将对手抛出去。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "虽然平常十分温顺，但吸食花蜜被人打扰的话，就会用角去驱赶。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "能将引以为豪的角强行顶入对手的腹部下方，然后将其一口气举起并扔出去的大力士。",
+        "zhHant": "會把引以為傲的角強行頂入對手的腹部下方，然後一口氣舉起來扔出去的大力士。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "为了吃喜欢的树液而聚集到森林里。力大无比，强壮的角能将对手扔飞。",
+        "zhHant": "為了尋找愛吃的樹液而聚集在森林裡。會用強壯的角把對手扔飛的大力士。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "强健的下盘与锐利的爪子使它拥有能将对手扔至天边的力量。",
+        "zhHant": "強韌的下盤和銳利的爪子，帶給牠足以把對手拋向遠方的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "非常喜爱甜甜蜜，为了全部占为己有，会用引以为豪的角扔飞对手。",
+        "zhHant": "對甜甜蜜愛不釋手，為了全都佔為己有，會用引以為傲的角扔飛對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "能将引以为豪的角强行顶入对手的腹部下方，然后将其一口气举起并扔出去的大力士。",
+        "zhHant": "會把引以為傲的角強行頂入對手的腹部下方，然後一口氣舉起來扔出去的大力士。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "虽然平常十分温顺，但吸食花蜜被人打扰的话，就会用角去驱赶。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "非常喜爱甜甜蜜，为了全部占为己有，会用引以为豪的角扔飞对手。",
+        "zhHant": "對甜甜蜜愛不釋手，為了全都佔為己有，會用引以為傲的角扔飛對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "不论面对多重的对手，都能用自己引以为傲的角连地面一起抛到远处。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "能将引以为豪的角强行顶入对手的腹部下方，然后将其一口气举起并扔出去的大力士。",
+        "zhHant": "會把引以為傲的角強行頂入對手的腹部下方，然後一口氣舉起來扔出去的大力士。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "有着十分惊人的怪力。即使是自己体重１００倍的重量也能轻松扔飞。",
+        "zhHant": "擁有十分驚人的怪力。就連重量是自己體重１００倍的物體也能輕鬆扔飛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会笔直地钻进对手的怀里，然后用强壮的角将其顶起后再抛出去。有着连大树都可以连根拔起的力量。",
+        "zhHant": "會筆直地鑽進對手的懷裡，然後用強壯的角頂起對手並拋出去。有著連大樹都可以連根拔起的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "手脚上的利爪会深深地插入地面或树里，因此在用引以为豪的角将对手扔出去时，能够用爪子牢牢抓稳。",
+        "zhHant": "手腳上的利爪會深深插入地面或樹幹，因此在用引以為傲的角將對手扔出去時，能夠用爪子牢牢抓穩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "粗粗的角是其骄傲。在阿罗拉，锹农炮虫是它最大的竞争者，双方经常大打出手。",
+        "zhHant": "以擁有粗壯的角為傲。在阿羅拉，鍬農炮蟲是牠最大的競爭者，雙方經常大打出手。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "会在森林中四处寻找甜甜蜜。虽然对于自己的一身怪力很是自豪，但却不怎么擅长飞行。",
+        "zhHant": "會在森林中四處尋找甜甜蜜。雖然以擁有一身怪力為傲，但卻不是很擅長飛行。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "用２只触角来感知气味，以此在整片森林中寻找自己超爱的甘甜树汁。",
+        "zhHant": "非常喜歡甘甜的樹液。會用２隻觸角偵測氣味，在森林中四處覓食。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "能轻轻松松地举起比自己体重还重１００倍的东西，是以一身怪力为傲的宝可梦。",
+        "zhHant": "能夠輕輕鬆鬆舉起比自己體重還要重１００倍的物體，是以一身怪力為傲的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "为了吃喜欢的树液而聚集到森林里。力大无比，强壮的角能将对手扔飞。",
+        "zhHant": "為了尋找愛吃的樹液而聚集在森林裡。會用強壯的角把對手扔飛的大力士。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "强健的下盘与锐利的爪子使它拥有能将对手扔至天边的力量。",
+        "zhHant": "強韌的下盤和銳利的爪子，帶給牠足以把對手拋向遠方的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "头顶的巨角强健无比。论起力气，它刚猛的劲力足以将数名熟习传统武艺的大力士一并摔出老远。",
+        "zhHant": "頭頂的巨角強健無匹。論起力氣，牠剛猛的勁力足以將數名熟習傳統武藝的大力士一併摔出老遠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "非常喜爱甜甜蜜，为了全部占为己有，会用引以为豪的角扔飞对手。",
+        "zhHant": "對甜甜蜜愛不釋手，為了全都佔為己有，會用引以為傲的角扔飛對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "有着十分惊人的怪力。即使是自己体重１００倍的重量也能轻松扔飞。",
+        "zhHant": "擁有十分驚人的怪力。就連重量是自己體重１００倍的物體也能輕鬆扔飛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "能将引以为豪的角强行顶入对手的腹部下方，然后将其一口气举起并扔出去的大力士。",
+        "zhHant": "會把引以為傲的角強行頂入對手的腹部下方，然後一口氣舉起來扔出去的大力士。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "赫拉克罗斯",
+        "sprite": "214Heracross",
+        "types": [
+          "bug",
+          "fighting"
+        ],
+        "typeNames": [
+          "蟲",
+          "格鬥"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "heracross-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "世锦赛选拔赛的赫拉克罗斯",
+      "levelText": "50",
+      "originalTrainer": "WCSK2014",
+      "games": "X",
+      "region": "韩版",
+      "period": "2014年7月6日",
+      "details": "携带赫拉克罗斯进化石",
+      "contextLabels": [
+        "虫"
+      ],
+      "fields": [
+        "世锦赛选拔赛的赫拉克罗斯",
+        "50",
+        "WCSK2014",
+        "X",
+        "韩版",
+        "2014年7月6日",
+        "携带赫拉克罗斯进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "heracross-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "超级进化活动的赫拉克罗斯",
+      "levelText": "50",
+      "originalTrainer": "SUM2014",
+      "games": "X",
+      "region": "美版",
+      "period": "2014年8月13日~2014年9月17日",
+      "details": "雌性",
+      "contextLabels": [
+        "虫"
+      ],
+      "fields": [
+        "超级进化活动的赫拉克罗斯",
+        "50",
+        "SUM2014",
+        "X",
+        "美版",
+        "2014年8月13日~2014年9月17日",
+        "雌性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "214Heracross.png",
+    "214Heracross-Mega.png",
+    "214Heracross Dream.png",
+    "214Heracross-Mega Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 125,
+      "defense": 75,
+      "specialAttack": 40,
+      "specialDefense": 95,
+      "speed": 85
+    },
+    "baseStatTotal": 500,
+    "abilityPool": [
+      "蟲之預感",
+      "毅力",
+      "自信过度"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "赫拉克罗斯",
+    "sourceName": "0214-heracross.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

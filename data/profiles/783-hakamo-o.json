@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "hakamo-o",
+  "nationalDex": 783,
+  "pageTitle": "鳞甲龙",
+  "names": {
+    "zh": "鳞甲龙",
+    "ja": "ジャランゴ",
+    "en": "Hakamo-o"
+  },
+  "category": "鳞片宝可梦",
+  "types": [
+    "dragon",
+    "fighting"
+  ],
+  "typeNames": [
+    "龍",
+    "格鬥"
+  ],
+  "heightM": 1.2,
+  "weightKg": 47,
+  "abilities": [
+    {
+      "name": "防弹",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "隔音",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "防尘",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "龙"
+  ],
+  "catchRate": 45,
+  "baseExperience": 147,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "心鳞宝进化成为鳞甲龙之后，由四肢行走变成了双脚行走，它头顶的鳞片不再是心形，但是依然可以在这个大大的鳞片上看到心鳞宝时期留下来的心形图案，比起心鳞宝，鳞甲龙身上的鳞片更多了，它的整只手臂都被鳞片所包裹着，身上的鳞片随着身体位置的不同也有不一样的颜色。鱗甲龍的鱗片雖常常剝落，但因為馬上又會長出來，所以牠並不在意。",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 75,
+      "defense": 90,
+      "specialAttack": 65,
+      "specialDefense": 70,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 420
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "伴随着战吼猛扑猎物。用布满鳞片的拳头将对手撕成碎片。",
+        "zhHant": "伴隨著吼叫聲猛撲獵物。用鱗片的拳頭將對手撕成碎片。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "鳞片会不断更替。随着每次崭新蜕变，鳞片会变得坚硬又锋利。",
+        "zhHant": "鱗片會不斷更替。隨著每次嶄新蛻變，鱗片會變得堅硬又鋒利。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "让鳞片互相敲击，发出声响。在节奏达到最高潮的时候发动袭击。",
+        "zhHant": "會讓鱗片互相撞擊來發出聲響，並在節奏達到最高潮的時候發動襲擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "敲打脱落的鳞片，可以加工成炒锅或煎锅。因导热性良好，易于使用而受到好评。",
+        "zhHant": "脫落的鱗片經過搥打可以加工成湯鍋或平底鍋。這些鍋子導熱性好又容易使用，因此廣受好評。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会向输给自己的对手展示自己鳞片脱落、满是伤痕的身体，来证明自己的强者地位。",
+        "zhHant": "會向輸給自己的對手展示自己鱗片脫落、滿是傷痕的身體，來證明自己的強者地位。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "敲响鳞片，发出吼声，接着向对手发起挑战，并用锋利的爪子撕裂对手。",
+        "zhHant": "敲響鱗片、發出吼聲，接著向對手發起挑戰，並用鋒利的爪子撕裂對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会发起激烈得连手臂的鳞片也会脱落的搏斗。脱落鳞片的手臂是勇者的证明。",
+        "zhHant": "會挑起激烈得甚至讓手臂鱗片脫落的互毆戰。鱗片斑剝的手臂是勇者的證明。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会大力敲打鳞片并跳起舞来鼓舞自己。战吼是战斗的信号。",
+        "zhHant": "會強而有勁地敲擊鱗片並且跳起舞來激勵自己。戰吼聲是牠開戰的信號。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "心鳞宝",
+        "sprite": "782Jangmo-o",
+        "types": [
+          "dragon"
+        ],
+        "typeNames": [
+          "龍"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "鳞甲龙",
+        "sprite": "783Hakamo-o",
+        "types": [
+          "dragon",
+          "fighting"
+        ],
+        "typeNames": [
+          "龍",
+          "格鬥"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "杖尾鳞甲龙",
+        "sprite": "784Kommo-o",
+        "types": [
+          "dragon",
+          "fighting"
+        ],
+        "typeNames": [
+          "龍",
+          "格鬥"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 45,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "783Hakamo-o Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 75,
+      "defense": 90,
+      "specialAttack": 65,
+      "specialDefense": 70,
+      "speed": 65
+    },
+    "baseStatTotal": 420,
+    "abilityPool": [
+      "防弹",
+      "隔音",
+      "防尘"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "鳞甲龙",
+    "sourceName": "0783-hakamo-o.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

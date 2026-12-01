@@ -1,0 +1,265 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "loudred",
+  "nationalDex": 294,
+  "pageTitle": "吼爆弹",
+  "names": {
+    "zh": "吼爆弹",
+    "ja": "ドゴーム",
+    "en": "Loudred"
+  },
+  "category": "大声宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 1,
+  "weightKg": 40.5,
+  "abilities": [
+    {
+      "name": "隔音",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "胆量",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "陆上"
+  ],
+  "catchRate": 120,
+  "baseExperience": 126,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "吼爆弹全身为紫色，头上有一对类似音箱的耳朵，两只脚上分别有两个白色的脚趾。它有着一个巨大的嘴巴，嘴巴对应有四颗牙齿，它的手脚很短。",
+  "baseStats": {
+    "values": {
+      "hp": 84,
+      "attack": 71,
+      "defense": 43,
+      "specialAttack": 71,
+      "specialDefense": 43,
+      "speed": 48
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 360
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "会发出能将木质房屋吹成碎片的大叫声痛击对手。圆圆的耳朵有着扬声器的功能。",
+        "zhHant": "會發出能將木造房屋震成碎片的巨大叫聲來折磨對手。圓圓的耳朵具有擴音器的功能。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "会一边跺脚一边大叫。大叫后的一段时间内无法听到任何声音是其弱点。",
+        "zhHant": "會一邊跺腳一邊大叫。弱點是大叫後的一段時間內會變得無法聽見任何聲音。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "转动头部的圆形喇叭，以大音量的超音波重击敌人，会用脚强行重踩来累积威力哦。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "用脚踩踏地面发出很大的声音，产生的超声波具有能够吹飞一栋房子的威力。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "大叫所产生的冲击波会掀翻卡车。会通过跺脚来提高威力。",
+        "zhHant": "巨大的叫聲產生的衝擊波會掀翻卡車。會利用跺腳來提高威力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "深深吸入空气后，会靠发达的腹肌将其吐出，并以此来发出大叫声。",
+        "zhHant": "會靠發達的腹肌吐出深深吸入的大量空氣，藉此發出巨大的叫聲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "大叫所产生的冲击波会掀翻卡车。会通过跺脚来提高威力。",
+        "zhHant": "巨大的叫聲產生的衝擊波會掀翻卡車。會利用跺腳來提高威力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "大叫所产生的冲击波会掀翻卡车。会通过跺脚来提高威力。",
+        "zhHant": "巨大的叫聲產生的衝擊波會掀翻卡車。會利用跺腳來提高威力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "深深吸入空气后，会靠发达的腹肌将其吐出，并以此来发出大叫声。",
+        "zhHant": "會靠發達的腹肌吐出深深吸入的大量空氣，藉此發出巨大的叫聲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "大叫所产生的冲击波会掀翻卡车。会通过跺脚来提高威力。",
+        "zhHant": "巨大的叫聲產生的衝擊波會掀翻卡車。會利用跺腳來提高威力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会发出能将木质房屋吹成碎片的大叫声痛击对手。圆圆的耳朵有着扬声器的功能。",
+        "zhHant": "會發出能將木造房屋震成碎片的巨大叫聲來折磨對手。圓圓的耳朵具有擴音器的功能。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会一边跺脚一边大叫。大叫后的一段时间内无法听到任何声音是其弱点。",
+        "zhHant": "會一邊跺腳一邊大叫。弱點是大叫後的一段時間內會變得無法聽見任何聲音。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "它的耳朵有着扬声器的功能。会从耳朵中发射出威力足以掀翻一整座房子的音波。",
+        "zhHant": "耳朵具有擴音器的功能。會從耳朵發射出威力足以震飛一棟房子的音波。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "它发出的大叫声不仅会刺激听觉，还会压缩空气造成冲击波将敌人吹飞给予伤害。",
+        "zhHant": "巨大的叫聲不只會傷害聽覺，還會壓縮空氣造成衝擊波將對手震飛造成傷害。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "大叫所产生的冲击波会掀翻卡车。会通过跺脚来提高威力。",
+        "zhHant": "巨大的叫聲產生的衝擊波會掀翻卡車。會利用跺腳來提高威力。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "咕妞妞",
+        "sprite": "293Whismur",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "吼爆弹",
+        "sprite": "294Loudred",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "爆音怪",
+        "sprite": "295Exploud",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 40,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "294Loudred Dream.png",
+    "294Loudred Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 84,
+      "attack": 71,
+      "defense": 43,
+      "specialAttack": 71,
+      "specialDefense": 43,
+      "speed": 48
+    },
+    "baseStatTotal": 360,
+    "abilityPool": [
+      "隔音",
+      "胆量"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "吼爆弹",
+    "sourceName": "0294-loudred.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

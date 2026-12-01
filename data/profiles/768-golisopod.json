@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "golisopod",
+  "nationalDex": 768,
+  "pageTitle": "具甲武者",
+  "names": {
+    "zh": "具甲武者",
+    "ja": "グソクムシャ",
+    "en": "Golisopod"
+  },
+  "category": "装甲宝可梦",
+  "types": [
+    "bug",
+    "water"
+  ],
+  "typeNames": [
+    "蟲",
+    "水"
+  ],
+  "heightM": 2,
+  "weightKg": 108,
+  "abilities": [
+    {
+      "name": "危险回避",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "虫",
+    "水中3"
+  ],
+  "catchRate": 45,
+  "baseExperience": 186,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "具甲武者的外形看起来就像是一只站起来的巨大的具足虫，它依然有着坚硬的外壳以及很多的脚，不过腹部中间的脚相对来说比较小，它的身体依然呈现节状分布，两侧的壳向上伸起，手臂的爪子很锋利。覆盖着身体的坚硬外壳拥有媲美钻石的强度。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 125,
+      "defense": 140,
+      "specialAttack": 60,
+      "specialDefense": 90,
+      "speed": 40
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 530
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "用锐利而巨大的爪子一挥而下。连空气和海水都能一分为二的本事。",
+        "zhHant": "本領高強，當銳利而巨大的爪子一揮而下，連空氣和海水都能一分為二。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "用６条手臂灵活地战斗。平常就在深海的岩洞里好像冥想一般静静地生活。",
+        "zhHant": "用６條手臂靈活地戰鬥。平時就在深海的岩洞裡像在冥想一般靜靜地生活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "覆盖着身体的坚硬外壳拥有媲美钻石的强度。为了胜利会不择手段。",
+        "zhHant": "覆蓋著身體的堅硬外殼有著不遜於鑽石的強度。為了勝利會不擇手段。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "会自由伸缩的爪子是它最大的武器。有时也会带领着胆小虫。",
+        "zhHant": "能自由伸縮的爪子是牠最大的武器。有時也會帶著膽小蟲當手下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "为了胜利会不择手段。看准敌人疏忽的时机，用前脚上的小爪子解决对方。",
+        "zhHant": "為了勝利不擇手段。會看準敵人疏忽的時機，用前腳上的小爪子解決對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "生活在海底的洞窟或沉船里。会去和八爪武师决战，输掉的一方便会成为对方的食物。",
+        "zhHant": "生活在海底的洞窟或沉船裡。會去和八爪武師決戰，輸掉的一方便會成為對方的食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "用锐利而巨大的爪子一挥而下。连空气和海水都能一分为二的本事。",
+        "zhHant": "本領高強，當銳利而巨大的爪子一揮而下，連空氣和海水都能一分為二。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "胆小虫",
+        "sprite": "767Wimpod",
+        "types": [
+          "bug",
+          "water"
+        ],
+        "typeNames": [
+          "蟲",
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "具甲武者",
+        "sprite": "768Golisopod",
+        "types": [
+          "bug",
+          "water"
+        ],
+        "typeNames": [
+          "蟲",
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "768Golisopod.png",
+    "768Golisopod-Mega.png",
+    "768Golisopod Dream.png",
+    "768Golisopod-Mega Dream.png",
+    "768Golisopod-Mega Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 125,
+      "defense": 140,
+      "specialAttack": 60,
+      "specialDefense": 90,
+      "speed": 40
+    },
+    "baseStatTotal": 530,
+    "abilityPool": [
+      "危险回避"
+    ],
+    "speciesTags": [
+      "mega-evolution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "具甲武者",
+    "sourceName": "0768-golisopod.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

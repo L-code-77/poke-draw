@@ -1,0 +1,332 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "garbodor",
+  "nationalDex": 569,
+  "pageTitle": "灰尘山",
+  "names": {
+    "zh": "灰塵山",
+    "ja": "ダストダス",
+    "en": "Garbodor"
+  },
+  "category": "垃圾场宝可梦",
+  "types": [
+    "poison"
+  ],
+  "typeNames": [
+    "毒"
+  ],
+  "heightM": 1.9,
+  "weightKg": 107.3,
+  "abilities": [
+    {
+      "name": "恶臭",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "碎裂铠甲",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "引爆",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 60,
+  "baseExperience": 166,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "灰尘山外形酷似垃圾堆，牠身上还附着许多垃圾袋，牠的右手上的三个管子可以喷射泥浆。牠的身上附着许多的红色与蓝色的物体，拥有尖利的牙齿。牠也拥有一双又粗又又短的腿。超极巨化灰尘山在外形上也似一个垃圾堆，但是在它身上可以看到小轮船、小汽车、飞机、大楼、{{i|大师球}}、{{i|皮皮玩偶}}等各种各样的遗弃玩具，在它背后还可以看到鱼骨头之类的垃圾。",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 95,
+      "defense": 82,
+      "specialAttack": 60,
+      "specialDefense": 82,
+      "speed": 75
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 474
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "用左臂勒住对手，并用嘴里吐出的恶臭毒瓦斯置对手于绝境。",
+        "zhHant": "用左臂勒住對手，並從嘴裡吐出帶有惡臭的毒氣給予致命一擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "吸取垃圾当作身体的一部分。右手的指尖喷射毒液。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "不断吸入垃圾，在体内产生出新种类的毒瓦斯和毒液。",
+        "zhHant": "不斷吸入垃圾，在體內製造新種類的毒氣與毒液。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "用左臂勒住对手，并用嘴里吐出的恶臭毒瓦斯置对手于绝境。",
+        "zhHant": "用左臂勒住對手，並從嘴裡吐出帶有惡臭的毒氣給予致命一擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "不断吸入垃圾，在体内产生出新种类的毒瓦斯和毒液。",
+        "zhHant": "不斷吸入垃圾，在體內製造新種類的毒氣與毒液。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "用左臂勒住对手，并用嘴里吐出的恶臭毒瓦斯置对手于绝境。",
+        "zhHant": "用左臂勒住對手，並從嘴裡吐出帶有惡臭的毒氣給予致命一擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "不断吸入垃圾，在体内产生出新种类的毒瓦斯和毒液。",
+        "zhHant": "不斷吸入垃圾，在體內製造新種類的毒氣與毒液。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "要注意从右臂喷出的毒液。只要沾到一点点，就会被未知的毒素侵袭。",
+        "zhHant": "要注意從右臂噴出的毒液。只要沾到一點點，就會被未知的毒素侵襲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "某个时期在阿罗拉呈爆发式增长，但是臭泥来了之后，数量一下子减少了。",
+        "zhHant": "在阿羅拉的數量從某個時期開始爆炸性增加，但是自從臭泥來了之後，數量一下子便減少了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "用左臂锁住敌人后，会将有毒的液体泼向对方全身，封住其行动。",
+        "zhHant": "用左臂鎖住敵人後，會將毒液灑向敵人全身，使對方無法動彈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "阿罗拉的灰尘山有点儿魁梧，据说是因为有臭臭泥这个天敌的缘故。",
+        "zhHant": "阿羅拉的灰塵山之所以比較強壯一點，據說是因為有臭臭泥這個天敵在的緣故。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "吃掉的垃圾会在体内转化为毒素。毒素的成分会随着吃掉的垃圾而不同。",
+        "zhHant": "吃掉的垃圾會在體內轉化為毒素。毒素的成分會隨著吃掉的垃圾而不同。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "从右臂喷出的毒液十分危险，虚弱的生物只要一沾到，立刻就会丢掉性命。",
+        "zhHant": "從右臂噴出的毒液十分危險，虛弱的生物只要一沾到，立刻就會丟掉性命。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "不断吸入垃圾，在体内产生出新种类的毒瓦斯和毒液。",
+        "zhHant": "不斷吸入垃圾，在體內製造新種類的毒氣與毒液。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "破破袋",
+        "sprite": "568Trubbish",
+        "types": [
+          "poison"
+        ],
+        "typeNames": [
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "灰尘山",
+        "sprite": "569Garbodor",
+        "types": [
+          "poison"
+        ],
+        "typeNames": [
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "garbodor-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年3月26日~2020年4月27日\n2020年11月2日~2020年11月30日\n2022年11月1日至今",
+      "details": null,
+      "contextLabels": [
+        "毒",
+        "毒",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "是",
+        "2020年3月26日~2020年4月27日\n2020年11月2日~2020年11月30日\n2022年11月1日至今"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "garbodor-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SW",
+      "region": null,
+      "period": "2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日",
+      "details": null,
+      "contextLabels": [
+        "毒",
+        "毒",
+        "超极巨化"
+      ],
+      "fields": [
+        "SW",
+        "旷野地带新闻",
+        "是",
+        "2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "garbodor-event-encounter-003",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SH",
+      "region": null,
+      "period": "2020年4月10日~2020年4月15日",
+      "details": null,
+      "contextLabels": [
+        "毒",
+        "毒",
+        "超极巨化"
+      ],
+      "fields": [
+        "SH",
+        "旷野地带新闻",
+        "是",
+        "2020年4月10日~2020年4月15日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "569Garbodor.png",
+    "569Garbodor-Gigantamax.png",
+    "569Garbodor Dream.png",
+    "569Garbodor-Gigantamax Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 95,
+      "defense": 82,
+      "specialAttack": 60,
+      "specialDefense": 82,
+      "speed": 75
+    },
+    "baseStatTotal": 474,
+    "abilityPool": [
+      "恶臭",
+      "碎裂铠甲",
+      "引爆"
+    ],
+    "speciesTags": [
+      "gigantamax",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "灰尘山",
+    "sourceName": "0569-garbodor.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,464 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "moltres",
+  "nationalDex": 146,
+  "pageTitle": "火焰鸟",
+  "names": {
+    "zh": "火焰鸟",
+    "ja": "ファイヤー",
+    "en": "Moltres"
+  },
+  "category": "火焰宝可梦",
+  "types": [
+    "fire",
+    "flying"
+  ],
+  "typeNames": [
+    "火",
+    "飞行"
+  ],
+  "heightM": 2,
+  "weightKg": 60,
+  "abilities": [
+    {
+      "name": "压迫感",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "火焰之躯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": 217,
+  "eggCycles": 80,
+  "genderCode": 255,
+  "color": "黄",
+  "summary": "火焰鸟是一种长有紅色羽毛的鸟型宝可梦。其喙直而尖，是近褐色的皮膚色。牠有长的流线型头冠和如火焰般翻腾的尾巴，均由火焰构成；翅膀也由火焰状的羽毛覆盖。分趾的足部为褐色。伽勒尔的样子的火焰鸟背上覆盖黑色羽毛，腹部有红色羽毛。其喙弯曲，呈红色。他有着黑色与红色交错的火焰状的尾巴，头冠；翅膀前端为黑色，后面呈红色。足部为赤红色，爪子则是黑色。",
+  "baseStats": {
+    "values": {
+      "hp": 90,
+      "attack": 100,
+      "defense": 90,
+      "specialAttack": 125,
+      "specialDefense": 85,
+      "speed": 90
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 580
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "传说的鸟宝可梦，橙色的如燃烧一般的翅膀凌驾看到的一切。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "从很久以前就因火鸟传说而闻名。每次拍动翅膀，羽毛都会明亮地燃烧起来，非常美丽。",
+        "zhHant": "從古時候就因火鳥傳說而聞名。每當牠拍動翅膀，羽毛就會閃亮地燃燒起來，非常美麗。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "传说的鸟宝可梦。当它挥舞起剧烈燃烧着的双翅，哪怕是夜空也会被点亮。",
+        "zhHant": "傳說的鳥寶可夢。當牠揮舞熾熱燃燒的翅膀，就連夜空都會映上一片紅光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "振翅即刻火星闪耀，有着令见过的人都心神激荡之美丽，传说的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "据说火焰鸟现身过的雪国都能先一步进入春天的传说的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "被称为是和春日一同从南国飞来的传说的鸟宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "操控火的传说的鸟宝可梦。据说身体受伤后，会进入火山口的熔岩里，燃烧全身治愈伤口。",
+        "zhHant": "操縱火的傳說的鳥寶可夢。據說受傷時會鑽進火山口的熔岩裡，燃燒全身來治癒身上的傷口。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "传说的鸟宝可梦，橙色的如燃烧一般的翅膀凌驾看到的一切。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "从很久以前就因火鸟传说而闻名。每次拍动翅膀，羽毛都会明亮地燃烧起来，非常美丽。",
+        "zhHant": "從古時候就因火鳥傳說而聞名。每當牠拍動翅膀，羽毛就會閃亮地燃燒起來，非常美麗。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "传说的鸟宝可梦中的１只。据说只要火焰鸟现身，春天就会到来。",
+        "zhHant": "傳說的鳥寶可夢之一。據說只要火焰鳥現身，春天就會到來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "振翅即刻火星闪耀，有着令见过的人都心神激荡之美丽，传说的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "据说火焰鸟现身过的雪国都能先一步进入春天的传说的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "传说的鸟宝可梦中的１只。据说只要火焰鸟现身，春天就会到来。",
+        "zhHant": "傳說的鳥寶可夢之一。據說只要火焰鳥現身，春天就會到來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "传说的鸟宝可梦中的１只。据说只要火焰鸟现身，春天就会到来。",
+        "zhHant": "傳說的鳥寶可夢之一。據說只要火焰鳥現身，春天就會到來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "从很久以前就因火鸟传说而闻名。每次拍动翅膀，羽毛都会明亮地燃烧起来，非常美丽。",
+        "zhHant": "從古時候就因火鳥傳說而聞名。每當牠拍動翅膀，羽毛就會閃亮地燃燒起來，非常美麗。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "传说的鸟宝可梦中的１只。据说只要火焰鸟现身，春天就会到来。",
+        "zhHant": "傳說的鳥寶可夢之一。據說只要火焰鳥現身，春天就會到來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "操控火的传说的鸟宝可梦。据说身体受伤后，会进入火山口的熔岩里，燃烧全身治愈伤口。",
+        "zhHant": "操縱火的傳說的鳥寶可夢。據說受傷時會鑽進火山口的熔岩裡，燃燒全身來治癒身上的傷口。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "传说的鸟宝可梦。当它挥舞起剧烈燃烧着的双翅，哪怕是夜空也会被点亮。",
+        "zhHant": "傳說的鳥寶可夢。當牠揮舞熾熱燃燒的翅膀，就連夜空都會映上一片紅光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "只要拍动翅膀，羽毛就会闪现出红色的火焰，非常美丽。传说的鸟宝可梦中的１只。",
+        "zhHant": "每當牠拍動翅膀，羽毛就會閃爍出美麗的赤紅火焰。是傳說的鳥寶可夢之一。",
+        "plain": "（伽勒爾的樣子）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "相传它会用燃烧着的美丽翅膀照亮山道，救助在此遇险的人。",
+        "zhHant": "相傳牠會以美麗燃燒的翅膀照亮山路，救助在山中遇險的人。",
+        "plain": "（伽勒爾的樣子）"
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "传说的鸟宝可梦中的１只。据说只要火焰鸟现身，春天就会到来。",
+        "zhHant": "傳說的鳥寶可夢之一。據說只要火焰鳥現身，春天就會到來。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "火焰鸟",
+        "sprite": "146Moltres",
+        "types": [
+          "fire",
+          "flying"
+        ],
+        "typeNames": [
+          "火",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "moltres-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "10周年的火焰鸟",
+      "levelText": "70",
+      "originalTrainer": "美国",
+      "games": "RSEFRLG",
+      "region": "美版",
+      "period": "美国\n美国布莱恩特公园",
+      "details": null,
+      "contextLabels": [
+        "火",
+        "飞行"
+      ],
+      "fields": [
+        "10周年的火焰鸟",
+        "70",
+        "美国",
+        "RSEFRLG",
+        "美版",
+        "美国\n美国布莱恩特公园"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "moltres-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Ｐスクラップ的火焰鸟",
+      "levelText": "70",
+      "originalTrainer": "Ｐスクラップ",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2016年3月1日至2016年8月31日",
+      "details": "火焰之躯",
+      "contextLabels": [
+        "火",
+        "飞行"
+      ],
+      "fields": [
+        "Ｐスクラップ的火焰鸟",
+        "70",
+        "Ｐスクラップ",
+        "XYORAS",
+        "日版",
+        "2016年3月1日至2016年8月31日",
+        "火焰之躯"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "moltres-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "天赐的火焰鸟",
+      "levelText": "70",
+      "originalTrainer": "Aldora",
+      "games": "XYORAS",
+      "region": "欧美版",
+      "period": "2016年3月11日~2016年9月30日",
+      "details": "火焰之躯",
+      "contextLabels": [
+        "火",
+        "飞行"
+      ],
+      "fields": [
+        "天赐的火焰鸟",
+        "70",
+        "Aldora",
+        "XYORAS",
+        "欧美版",
+        "2016年3月11日~2016年9月30日",
+        "火焰之躯"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "moltres-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "传说的火焰鸟",
+      "levelText": "70",
+      "originalTrainer": "포켓몬영화",
+      "games": "ORAS",
+      "region": "韩版",
+      "period": "2016年5月2日~2016年6月31日",
+      "details": "火焰之躯，密语：MOVIE2",
+      "contextLabels": [
+        "火",
+        "飞行"
+      ],
+      "fields": [
+        "传说的火焰鸟",
+        "70",
+        "포켓몬영화",
+        "ORAS",
+        "韩版",
+        "2016年5月2日~2016年6月31日",
+        "火焰之躯，密语：MOVIE2"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "moltres-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦训练家俱乐部的传说的鸟宝可梦#宝可梦训练家俱乐部的火焰鸟|宝可梦训练家俱乐部的火焰鸟",
+      "levelText": "70",
+      "originalTrainer": "Aldora",
+      "games": "XYORAS",
+      "region": "美版",
+      "period": "2016年5月3日~2016年6月31日",
+      "details": "火焰之躯\n需要先订阅宝可梦训练家俱乐部网站的邮件获得",
+      "contextLabels": [
+        "火",
+        "飞行"
+      ],
+      "fields": [
+        "宝可梦训练家俱乐部的传说的鸟宝可梦#宝可梦训练家俱乐部的火焰鸟|宝可梦训练家俱乐部的火焰鸟",
+        "70",
+        "Aldora",
+        "XYORAS",
+        "美版",
+        "2016年5月3日~2016年6月31日",
+        "火焰之躯\n需要先订阅宝可梦训练家俱乐部网站的邮件获得"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "moltres-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "异色的传说的鸟宝可梦活动#异色的火焰鸟|异色的火焰鸟",
+      "levelText": "70",
+      "originalTrainer": "铠甲",
+      "games": "SWSH",
+      "region": "所有版本",
+      "period": "2022年4月18日~",
+      "details": "异色，伽勒尔的样子",
+      "contextLabels": [
+        "火",
+        "飞行"
+      ],
+      "fields": [
+        "异色的传说的鸟宝可梦活动#异色的火焰鸟|异色的火焰鸟",
+        "70",
+        "铠甲",
+        "SWSH",
+        "所有版本",
+        "2022年4月18日~",
+        "异色，伽勒尔的样子"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "146Moltres.png",
+    "146Moltres-Galar.png",
+    "146Moltres Dream.png",
+    "146Moltres Dream 1.png",
+    "146Moltres-Galar Dream.png",
+    "146Moltres-Galar Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 90,
+      "attack": 100,
+      "defense": 90,
+      "specialAttack": 125,
+      "specialDefense": 85,
+      "speed": 90
+    },
+    "baseStatTotal": 580,
+    "abilityPool": [
+      "压迫感",
+      "火焰之躯"
+    ],
+    "speciesTags": [
+      "legendary",
+      "regional-form",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "火焰鸟",
+    "sourceName": "0146-moltres.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "banette",
+  "nationalDex": 354,
+  "pageTitle": "诅咒娃娃",
+  "names": {
+    "zh": "诅咒娃娃",
+    "ja": "ジュペッタ",
+    "en": "Banette"
+  },
+  "category": "布偶宝可梦",
+  "types": [
+    "ghost"
+  ],
+  "typeNames": [
+    "幽灵"
+  ],
+  "heightM": 1.1,
+  "weightKg": 12.5,
+  "abilities": [
+    {
+      "name": "不眠",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "察觉",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "诅咒之躯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "不定形"
+  ],
+  "catchRate": 45,
+  "baseExperience": 179,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "黑",
+  "summary": "诅咒娃娃像一隻嘴上有拉鍊的普通布偶。超级诅咒娃娃全身像是穿上了拉链服。",
+  "baseStats": {
+    "values": {
+      "hp": 64,
+      "attack": 115,
+      "defense": 65,
+      "specialAttack": 83,
+      "specialDefense": 63,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 455
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "用针刺伤自己的身体时，就会产生强烈的诅咒能量。原本是个被丢弃的可怜玩偶。",
+        "zhHant": "用針刺傷自己的身體時，就會有強烈的詛咒能量產生。原本是個被丟棄的可憐玩偶。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "诅咒的能量渗入被丢弃玩偶的棉花里，变成了宝可梦。如果张开嘴，能量就会逃走。",
+        "zhHant": "詛咒的能量滲入被丟棄玩偶的棉花裡變成了寶可夢。如果張開嘴巴，能量就會外洩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "由被丢弃的布偶所变成的宝可梦。以垃圾场作为栖息地，据说会寻找遗弃牠的小孩，并在他周围到处走动。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "怨念附在被丢弃的玩偶身上，变成了宝可梦。会一直寻找丢弃自己的孩子。",
+        "zhHant": "怨念附在被丟棄的玩偶上變成了寶可夢。不斷尋找著丟棄自己的孩子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "怨念积存在被丢弃的布偶里，从而变为了宝可梦。可以在昏暗的巷子里发现它。",
+        "zhHant": "怨念積存在被丟棄的布偶裡而變成了寶可夢。可以在昏暗的巷子裡發現牠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "怨念附在被丢弃的玩偶身上，变成了宝可梦。会一直寻找丢弃自己的孩子。",
+        "zhHant": "怨念附在被丟棄的玩偶上變成了寶可夢。不斷尋找著丟棄自己的孩子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "强烈的怨念将玩偶变成了宝可梦。如果张开嘴，诅咒的能量就会从口中逃走。",
+        "zhHant": "強烈的怨念將玩偶變成了寶可夢。當張開嘴巴的時候，詛咒的能量會從口中流出。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "怨念在被遗弃的布偶中积聚形成的宝可梦。一直在寻找抛弃自己的孩子。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "怨念附在被丢弃的玩偶身上，变成了宝可梦。会一直寻找丢弃自己的孩子。",
+        "zhHant": "怨念附在被丟棄的玩偶上變成了寶可夢。不斷尋找著丟棄自己的孩子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "强烈的怨念将玩偶变成了宝可梦。如果张开嘴，诅咒的能量就会从口中逃走。",
+        "zhHant": "強烈的怨念將玩偶變成了寶可夢。當張開嘴巴的時候，詛咒的能量會從口中流出。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "用针刺伤自己的身体时，就会产生强烈的诅咒能量。原本是个被丢弃的可怜玩偶。",
+        "zhHant": "用針刺傷自己的身體時，就會有強烈的詛咒能量產生。原本是個被丟棄的可憐玩偶。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "诅咒的能量渗入被丢弃玩偶的棉花里，变成了宝可梦。如果张开嘴，能量就会逃走。",
+        "zhHant": "詛咒的能量滲入被丟棄玩偶的棉花裡變成了寶可夢。如果張開嘴巴，能量就會外洩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "怨念附在被丢弃的玩偶身上，打算寻找丢弃自己的人来报仇。",
+        "zhHant": "怨念附在被丟棄的玩偶上，不斷尋找著丟棄自己的人，想要為自己報仇。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "因被丢弃的怨念而诞生。听说，如果满足它受重视的需求，就会变回原来的玩偶。",
+        "zhHant": "誕生自遭到捨棄時的怨念。據說只要讓牠感覺自己受到重視，牠就會滿意地變回原本的玩偶。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "怨念附在被丢弃的玩偶身上，变成了宝可梦。会一直寻找丢弃自己的孩子。",
+        "zhHant": "怨念附在被丟棄的玩偶上變成了寶可夢。不斷尋找著丟棄自己的孩子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "怨念积存在被丢弃的布偶里，从而变为了宝可梦。可以在昏暗的巷子里发现它。",
+        "zhHant": "怨念積存在被丟棄的布偶裡而變成了寶可夢。可以在昏暗的巷子裡發現牠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "强烈的怨念将玩偶变成了宝可梦。如果张开嘴，诅咒的能量就会从口中逃走。",
+        "zhHant": "強烈的怨念將玩偶變成了寶可夢。當張開嘴巴的時候，詛咒的能量會從口中流出。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "怨念附在被丢弃的玩偶身上，变成了宝可梦。会一直寻找丢弃自己的孩子。",
+        "zhHant": "怨念附在被丟棄的玩偶上變成了寶可夢。不斷尋找著丟棄自己的孩子。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "怨影娃娃",
+        "sprite": "353Shuppet",
+        "types": [
+          "ghost"
+        ],
+        "typeNames": [
+          "幽灵"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "诅咒娃娃",
+        "sprite": "354Banette",
+        "types": [
+          "ghost"
+        ],
+        "typeNames": [
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 37,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "banette-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "全球连接的诅咒娃娃",
+      "levelText": "37",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "所有版本",
+      "period": "2011年9月13日~2011年12月7日\n2011年9月15日~2012年3月1日\n2011年9月28日~2011年10月31日",
+      "details": "雌性，棉花防守",
+      "contextLabels": [
+        "幽灵",
+        "幽灵"
+      ],
+      "fields": [
+        "全球连接的诅咒娃娃",
+        "37",
+        "主角",
+        "BW",
+        "所有版本",
+        "2011年9月13日~2011年12月7日\n2011年9月15日~2012年3月1日\n2011年9月28日~2011年10月31日",
+        "雌性，棉花防守"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "354Banette.png",
+    "354Banette-Mega.png",
+    "354Banette Dream.png",
+    "354Banette Dream 1.png",
+    "354Banette Dream 2.png",
+    "354Banette-Mega Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 64,
+      "attack": 115,
+      "defense": 65,
+      "specialAttack": 83,
+      "specialDefense": 63,
+      "speed": 65
+    },
+    "baseStatTotal": 455,
+    "abilityPool": [
+      "不眠",
+      "察觉",
+      "诅咒之躯"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "诅咒娃娃",
+    "sourceName": "0354-banette.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "arctovish",
+  "nationalDex": 883,
+  "pageTitle": "鳃鱼海兽",
+  "names": {
+    "zh": "鰓魚海獸",
+    "ja": "ウオチルドン",
+    "en": "Arctovish"
+  },
+  "category": "化石宝可梦",
+  "types": [
+    "water",
+    "ice"
+  ],
+  "typeNames": [
+    "水",
+    "冰"
+  ],
+  "heightM": 2,
+  "weightKg": 175,
+  "abilities": [
+    {
+      "name": "储水",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "冰冻之躯",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "拨雪",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 45,
+  "baseExperience": 177,
+  "eggCycles": 35,
+  "genderCode": 255,
+  "color": "蓝",
+  "summary": "鳃鱼海兽的头被反着融合出来，头的主要色调为淡蓝色，部分地方是白色和较深的蓝色，形状和盾十分相似，两只鳍则向它头颅的反方向延伸一小段。腹部以上头部以下的部位有一圈浅蓝的和一圈天蓝色的鳞甲。尾部有两只和头颅上的鳍完全不同的宽鳍，呈蓝色而鳍延伸处则是白色的，以及一个向上的鳍。",
+  "baseStats": {
+    "values": {
+      "hp": 90,
+      "attack": 90,
+      "defense": 100,
+      "specialAttack": 80,
+      "specialDefense": 90,
+      "speed": 55
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 505
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "虽然能通过冻结四周来捕捉猎物，但由于嘴长在头顶上，所以吃起东西来不太方便。",
+        "zhHant": "雖然能透過凍結四周來捕捉獵物，但由於嘴長在頭頂上，所以吃起東西來不太方便。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "面部的皮肤无论受到什么攻击都不会受伤，但由于呼吸起来不方便而灭绝了。",
+        "zhHant": "面部的皮膚無論受到什麼攻擊都不會受傷，但由於呼吸起來不方便而滅絕了。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "鳃鱼海兽",
+        "sprite": "883Arctovish",
+        "types": [
+          "water",
+          "ice"
+        ],
+        "typeNames": [
+          "水",
+          "冰"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "883Arctovish Dream.png",
+    "883Arctovish Dream 1.png",
+    "883Arctovish Dream 2.png",
+    "883Arctovish Dream 4.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 90,
+      "attack": 90,
+      "defense": 100,
+      "specialAttack": 80,
+      "specialDefense": 90,
+      "speed": 55
+    },
+    "baseStatTotal": 505,
+    "abilityPool": [
+      "储水",
+      "冰冻之躯",
+      "拨雪"
+    ],
+    "speciesTags": [
+      "fossil"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "鳃鱼海兽",
+    "sourceName": "0883-arctovish.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

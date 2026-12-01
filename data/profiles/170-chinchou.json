@@ -1,0 +1,347 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "chinchou",
+  "nationalDex": 170,
+  "pageTitle": "灯笼鱼",
+  "names": {
+    "zh": "灯笼鱼",
+    "ja": "チョンチー",
+    "en": "Chinchou"
+  },
+  "category": "琵琶鱼宝可梦",
+  "types": [
+    "water",
+    "electric"
+  ],
+  "typeNames": [
+    "水",
+    "电"
+  ],
+  "heightM": 0.5,
+  "weightKg": 12,
+  "abilities": [
+    {
+      "name": "蓄电",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "发光",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "储水",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中2"
+  ],
+  "catchRate": 190,
+  "baseExperience": 90,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "灯笼鱼全身都是蓝色，长有一双小脚。牠的眼睛是黄色的，瞳孔则是一个黑色的十字，牠的嘴巴很小。一对触手从它的尾部向前伸出，每条触手的末端都有一个黄色的水滴状发光器。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 38,
+      "defense": 38,
+      "specialAttack": 56,
+      "specialDefense": 56,
+      "speed": 67
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 330
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "会从２根触手的前端释放正负电来电麻对手。",
+        "zhHant": "會從２根觸手的前端釋放正負電流來麻痺對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "在黑暗的海底，触手上不断闪烁着的光是它们唯一的通信手段。",
+        "zhHant": "在黑暗的海底，觸手上不斷閃爍的亮光是牠唯一的通訊手段。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "从鳍变化而来的触手之中，分别流通着正电以及负电。",
+        "zhHant": "從鰭變化而來的觸手之中，分別流通著正電以及負電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "会从２根触手释放正负电来电晕猎物。电光是和伙伴之间的信号。",
+        "zhHant": "會從２根觸手釋放正負電流來電暈獵物。電光是和夥伴之間的信號。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "２根触手中长满了可以产生强电的细胞。好像连它自己也会感觉有点麻麻的。",
+        "zhHant": "２根觸手中滿是可以產生強烈電流的細胞。好像連牠自己也會感覺有點麻麻的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "一旦察觉有危险时就会从两只触手释放出正负电。在光所照不到的海底生活着。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "在黑暗的海底，触手上不断闪烁着的光是它们唯一的通信手段。",
+        "zhHant": "在黑暗的海底，觸手上不斷閃爍的亮光是牠唯一的通訊手段。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "会从２根触手的前端释放正负电来电麻对手。",
+        "zhHant": "會從２根觸手的前端釋放正負電流來麻痺對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "从触手的前端释放正负电流，以此让敌人触电。",
+        "zhHant": "會從觸手的前端釋放出正負電流來讓敵人觸電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "会从２根触手的前端释放正负电来电麻对手。",
+        "zhHant": "會從２根觸手的前端釋放正負電流來麻痺對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "在黑暗的海底，触手上不断闪烁着的光是它们唯一的通信手段。",
+        "zhHant": "在黑暗的海底，觸手上不斷閃爍的亮光是牠唯一的通訊手段。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "从触手的前端释放正负电流，以此让敌人触电。",
+        "zhHant": "會從觸手的前端釋放出正負電流來讓敵人觸電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "从触手的前端释放正负电流，以此让敌人触电。",
+        "zhHant": "會從觸手的前端釋放出正負電流來讓敵人觸電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "在黑暗的海底，触手上不断闪烁着的光是它们唯一的通信手段。",
+        "zhHant": "在黑暗的海底，觸手上不斷閃爍的亮光是牠唯一的通訊手段。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会从２根触手的前端释放正负电来电麻对手。",
+        "zhHant": "會從２根觸手的前端釋放正負電流來麻痺對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会从２根触手释放正负电来电晕猎物。电光是和伙伴之间的信号。",
+        "zhHant": "會從２根觸手釋放正負電流來電暈獵物。電光是和夥伴之間的信號。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "２根触手中长满了可以产生强电的细胞。好像连它自己也会感觉有点麻麻的。",
+        "zhHant": "２根觸手中滿是可以產生強烈電流的細胞。好像連牠自己也會感覺有點麻麻的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "２根触手原本是鳍。释放电力让猎物麻痹后进行袭击。",
+        "zhHant": "２根觸手原本是鰭。會釋放電力讓獵物麻痺後進行襲擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "在光线都无法到达的海底生活。让触手发光来与伙伴们交流。",
+        "zhHant": "在光線無法觸及的海底生活。讓觸手發光來與夥伴們交流。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "会通过２根触手发出微光来吸引猎物。是一种在夜钓时很有用的宝可梦。",
+        "zhHant": "會讓２根觸手微微發光，藉此引誘獵物靠近。是種在夜釣時很好用的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "灯笼鱼之间会通过发光触手上发出的闪光来宣示各自的领地。",
+        "zhHant": "燈籠魚們會透過發光觸手的閃爍來宣示彼此的地盤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "从鳍变化而来的触手之中，分别流通着正电以及负电。",
+        "zhHant": "從鰭變化而來的觸手之中，分別流通著正電以及負電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "在黑暗的海底，触手上不断闪烁着的光是它们唯一的通信手段。",
+        "zhHant": "在黑暗的海底，觸手上不斷閃爍的亮光是牠唯一的通訊手段。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "从触手的前端释放正负电流，以此让敌人触电。",
+        "zhHant": "會從觸手的前端釋放出正負電流來讓敵人觸電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "在光线都无法到达的海底生活。让触手发光来与伙伴们交流。",
+        "zhHant": "在光線無法觸及的海底生活。讓觸手發光來與夥伴們交流。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会从２根触手的前端释放正负电来电麻对手。",
+        "zhHant": "會從２根觸手的前端釋放正負電流來麻痺對手。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "灯笼鱼",
+        "sprite": "170Chinchou",
+        "types": [
+          "water",
+          "electric"
+        ],
+        "typeNames": [
+          "水",
+          "电"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "电灯怪",
+        "sprite": "171Lanturn",
+        "types": [
+          "water",
+          "electric"
+        ],
+        "typeNames": [
+          "水",
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 27,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "170Chinchou Dream.png",
+    "170Chinchou Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 38,
+      "defense": 38,
+      "specialAttack": 56,
+      "specialDefense": 56,
+      "speed": 67
+    },
+    "baseStatTotal": 330,
+    "abilityPool": [
+      "蓄电",
+      "发光",
+      "储水"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "灯笼鱼",
+    "sourceName": "0170-chinchou.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "helioptile",
+  "nationalDex": 694,
+  "pageTitle": "伞电蜥",
+  "names": {
+    "zh": "伞电蜥",
+    "ja": "エリキテル",
+    "en": "Helioptile"
+  },
+  "category": "发电宝可梦",
+  "types": [
+    "electric",
+    "normal"
+  ],
+  "typeNames": [
+    "电",
+    "一般"
+  ],
+  "heightM": 0.5,
+  "weightKg": 6,
+  "abilities": [
+    {
+      "name": "干燥皮肤",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "沙隐",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "太阳之力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "龙"
+  ],
+  "catchRate": 190,
+  "baseExperience": 58,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "伞电蜥像一只有大脑袋和耳朵的蜥蜴，全身和耳垂都是黄色的，只有头顶、耳朵、尾巴尖和脚都是黑色的。",
+  "baseStats": {
+    "values": {
+      "hp": 44,
+      "attack": 38,
+      "defense": 33,
+      "specialAttack": 61,
+      "specialDefense": 43,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 289
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "在沙漠生活。只要能沐浴着阳光发电，即使不吃食物也安然无恙。",
+        "zhHant": "生活在沙漠裡。只要暴露在陽光下發電，即使不吃東西也沒問題。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "在头部两侧的褶边里，有沐浴阳光来发电的细胞。",
+        "zhHant": "在頭兩側的褶子裡，有著只要暴露在陽光下就能發電的細胞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "在沙漠生活。只要能沐浴着阳光发电，即使不吃食物也安然无恙。",
+        "zhHant": "生活在沙漠裡。只要暴露在陽光下發電，即使不吃東西也沒問題。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "在头部两侧的褶边里，有沐浴阳光来发电的细胞。",
+        "zhHant": "在頭兩側的褶子裡，有著只要暴露在陽光下就能發電的細胞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "当它张开头部的褶边用太阳光发电，就能使出威力强大的电属性招式。",
+        "zhHant": "當牠張開頭部的褶邊用太陽光發電，就能使出威力強大的電屬性招式。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "拥有太阳能发电的结构。如果有人打扰它发电，它就会因心理压力而衰弱。",
+        "zhHant": "擁有太陽能發電的結構。如果有人打擾牠發電，牠就會因心理壓力而衰弱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "在头部两侧的褶边里，有沐浴阳光来发电的细胞。",
+        "zhHant": "在頭兩側的褶子裡，有著只要暴露在陽光下就能發電的細胞。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "伞电蜥",
+        "sprite": "694Helioptile",
+        "types": [
+          "electric",
+          "normal"
+        ],
+        "typeNames": [
+          "电",
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "光电伞蜥",
+        "sprite": "695Heliolisk",
+        "types": [
+          "electric",
+          "normal"
+        ],
+        "typeNames": [
+          "电",
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "694Helioptile Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 44,
+      "attack": 38,
+      "defense": 33,
+      "specialAttack": 61,
+      "specialDefense": 43,
+      "speed": 70
+    },
+    "baseStatTotal": 289,
+    "abilityPool": [
+      "干燥皮肤",
+      "沙隐",
+      "太阳之力"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "伞电蜥",
+    "sourceName": "0694-helioptile.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

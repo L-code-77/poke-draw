@@ -1,0 +1,448 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "alakazam",
+  "nationalDex": 65,
+  "pageTitle": "胡地",
+  "names": {
+    "zh": "胡地",
+    "ja": "フーディン",
+    "en": "Alakazam"
+  },
+  "category": "念力宝可梦",
+  "types": [
+    "psychic"
+  ],
+  "typeNames": [
+    "超能力"
+  ],
+  "heightM": 1.5,
+  "weightKg": 48,
+  "abilities": [
+    {
+      "name": "同步",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "精神力",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "魔法防守",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "人型"
+  ],
+  "catchRate": 50,
+  "baseExperience": 186,
+  "eggCycles": 20,
+  "genderCode": 63,
+  "color": "褐",
+  "summary": "胡地是身体是黄色的，它的胡子很长，相较于雄性，雌性的胡子较短。它的耳朵也又尖又长，额头宽阔且光亮，越是年老的胡地越是会有巨大的脑袋。胸部和肩部如同包裹在褐色的盔甲中，手腕部分多了两个状似护腕的褐色物体，手长着三根手指，双手均持有一把勺子。足部变得更为粗壮，膝盖上有类似护膝的褐色部分。超级胡地身上的铠甲部分变为了紫色的法袍。额头正中出现了一块红色的晶体，头顶生长出尖角，黄色的长胡子变成了苍白的巨大胡子。两只脚拼在一起，并运用超能力使自己浮在空中。勺子的数量增到了五把，不再握在手中，而是被超能力托举在空中。",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 50,
+      "defense": 45,
+      "specialAttack": 135,
+      "specialDefense": 95,
+      "speed": 120
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 500
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "不怎么喜欢力量招式，自在地操纵超能力把对手打倒。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "有着比超级计算机的计算速度更快的头脑。其智商大概是５０００。",
+        "zhHant": "擁有運算速度比超級電腦更快的頭腦。智商大約是５０００。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "什么事情都能记住。只要是曾经体验过的事情就绝对不会忘记，头脑非常聪明。",
+        "zhHant": "能夠記下一切的事物。頭腦很聰明，不會忘記自己經驗過的任何一件事。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "闭上双眼全身的感觉就会变得非常敏锐，能使出最强的能力。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "因为脑细胞会不断分裂，并且其数量至死都在增加，所以它能记住任何事情。",
+        "zhHant": "因為腦細胞會不斷分裂，數量至死都在增加，所以牠能記住一切的事情。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "智商5000。一边计算一切事情一边把战斗向有利推进。"
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "因为脑袋不断变大，重得连脖子都无法支撑，所以它一直在用超能力支撑着脑袋。",
+        "zhHant": "因為腦袋不斷變大，頭重到連脖子都無法支撐，所以牠是用超能力來支撐自己的頭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "无限增多的脑细胞造就了智商高达５０００的超级大脑。会记住世上发生的所有事。",
+        "zhHant": "無限增多的腦細胞造就了智商高達５０００的超級大腦。會記住世上發生的一切事情。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "虽然拥有强大超能力与高度的智能，但力气非常小。会用超能力来移动自己的身体。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "不怎么喜欢力量招式，自在地操纵超能力把对手打倒。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "有着比超级计算机的计算速度更快的头脑。其智商大概是５０００。",
+        "zhHant": "擁有運算速度比超級電腦更快的頭腦。智商大約是５０００。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "记忆力超群，据说它能记住自出生起经历过的每一件事。其智商超过了５０００。",
+        "zhHant": "記憶力驚人，能記下從出生起所經驗過的任何一件事。智商超過５０００。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "其头脑堪比超级计算机。发达的头脑使它能够自在使用各种超能力。",
+        "zhHant": "擁有媲美超級電腦的頭腦。功能發達的頭腦讓牠能自在地操控各種超能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "据说胡地双手握着的汤匙是用牠的超能力创造出来的物体。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "闭上双眼全身的感觉就会变得非常敏锐，能使出最强的能力。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "因为脑细胞会不断分裂，并且其数量至死都在增加，所以它能记住任何事情。",
+        "zhHant": "因為腦細胞會不斷分裂，數量至死都在增加，所以牠能記住一切的事情。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "据说胡地双手握着的汤匙是用牠的超能力创造出来的物体。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "据说胡地双手握着的汤匙是用牠的超能力创造出来的物体。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "因为脑细胞会不断分裂，并且其数量至死都在增加，所以它能记住任何事情。",
+        "zhHant": "因為腦細胞會不斷分裂，數量至死都在增加，所以牠能記住一切的事情。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "有着比超级计算机的计算速度更快的头脑。其智商大概是５０００。",
+        "zhHant": "擁有運算速度比超級電腦更快的頭腦。智商大約是５０００。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "因为脑袋不断变大，重得连脖子都无法支撑，所以它一直在用超能力支撑着脑袋。",
+        "zhHant": "因為腦袋不斷變大，頭重到連脖子都無法支撐，所以牠是用超能力來支撐自己的頭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "无限增多的脑细胞造就了智商高达５０００的超级大脑。会记住世上发生的所有事。",
+        "zhHant": "無限增多的腦細胞造就了智商高達５０００的超級大腦。會記住世上發生的一切事情。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "智商大约有５０００。强大的念力满溢出来，光是呆在旁边就会头痛不已。",
+        "zhHant": "智商大約有５０００。滿溢著強大的念力，光是在牠身旁就會頭痛不已。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "脑细胞会终生不断增长。越是年老的胡地越是会有巨大的脑袋。",
+        "zhHant": "腦細胞到死前都會不斷地增加。越年老的胡地頭部就越巨大。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "手中的汤匙是胡地用超能力生成的。每把汤匙都是这世上独一无二的。",
+        "zhHant": "手中的湯匙是胡地用超能力製造出來的，是全世界獨一無二的作品。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "会把汤匙交给自己信任的对象。如果用这把汤匙吃东西的话，不管吃什么好像都会觉得很美味。",
+        "zhHant": "會把湯匙交給自己打從心裡信任的對象。如果用這種湯匙吃東西，不管是什麼吃起來似乎都會很美味。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "什么事情都能记住。只要是曾经体验过的事情就绝对不会忘记，头脑非常聪明。",
+        "zhHant": "能夠記下一切的事物。頭腦很聰明，不會忘記自己經驗過的任何一件事。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "拥有非常高的智力。据说它记得从生到死发生过的所有事情。",
+        "zhHant": "擁有非常高的智商。據說牠能記住從出生到死一輩子發生過的所有事情。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会操纵强大的超能力。据说它双手握着的汤勺就是用那力量制造出来的。",
+        "zhHant": "能操控強大的超能力。雙手中的湯匙據說就是用牠的力量創造出來的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "记忆力超群，据说它能记住自出生起经历过的每一件事。其智商超过了５０００。",
+        "zhHant": "記憶力驚人，能記下從出生起所經驗過的任何一件事。智商超過５０００。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "其头脑堪比超级计算机。发达的头脑使它能够自在使用各种超能力。",
+        "zhHant": "擁有媲美超級電腦的頭腦。功能發達的頭腦讓牠能自在地操控各種超能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "越是长寿，头部越是巨大沉重。测定结果指出，其超能力的强度与头部的重量成正比。",
+        "zhHant": "越是長壽，頭部越是巨大沉重。測定結果指出，其超能力的強度與頭部的重量成正比。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "因为脑细胞会不断分裂，并且其数量至死都在增加，所以它能记住任何事情。",
+        "zhHant": "因為腦細胞會不斷分裂，數量至死都在增加，所以牠能記住一切的事情。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "凯西",
+        "sprite": "063Abra",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "勇基拉",
+        "sprite": "064Kadabra",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "胡地",
+        "sprite": "065Alakazam",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "alakazam-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "10周年的胡地",
+      "levelText": "70",
+      "originalTrainer": "10 ANIV",
+      "games": "RSEFRLG",
+      "region": "美版",
+      "period": "2006年2月25日~2006年7月23日\n2006年8月8日",
+      "details": null,
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "10周年的胡地",
+        "70",
+        "10 ANIV",
+        "RSEFRLG",
+        "美版",
+        "2006年2月25日~2006年7月23日\n2006年8月8日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "065Alakazam.png",
+    "065Alakazam-Mega.png",
+    "065Alakazam Dream.png",
+    "065Alakazam Dream 1.png",
+    "065Alakazam-Mega Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 50,
+      "defense": 45,
+      "specialAttack": 135,
+      "specialDefense": 95,
+      "speed": 120
+    },
+    "baseStatTotal": 500,
+    "abilityPool": [
+      "同步",
+      "精神力",
+      "魔法防守"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "胡地",
+    "sourceName": "0065-alakazam.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

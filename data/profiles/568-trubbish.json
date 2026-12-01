@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "trubbish",
+  "nationalDex": 568,
+  "pageTitle": "破破袋",
+  "names": {
+    "zh": "破破袋",
+    "ja": "ヤブクロン",
+    "en": "Trubbish"
+  },
+  "category": "垃圾袋宝可梦",
+  "types": [
+    "poison"
+  ],
+  "typeNames": [
+    "毒"
+  ],
+  "heightM": 0.6,
+  "weightKg": 31,
+  "abilities": [
+    {
+      "name": "恶臭",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "黏着",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "引爆",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 190,
+  "baseExperience": 66,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "破破袋貌似一袋装满的深绿色垃圾，上面绑了一个结。牠的头上的结犹如一双耳朵。破破袋有着一双椭圆形的眼睛，一张似破碎玻璃的牙齿。然后牠那双手和一般垃圾袋溢出一些蓝色与粉红色的垃圾碎片一样。破破袋的深绿色双脚又粗又短。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 50,
+      "defense": 62,
+      "specialAttack": 40,
+      "specialDefense": 62,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 329
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "喜欢不卫生的地方。如果吸入它像打嗝那样吐出的瓦斯，会整整１个星期卧病不起。",
+        "zhHant": "喜歡不乾淨的地方。一旦吸入牠像打嗝般吐出的氣體，就會臥病不起１整個星期。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "垃圾袋通过与工业垃圾发生化学变化，转而诞生了宝可梦。",
+        "zhHant": "垃圾袋與工業廢棄物起了化學變化，因而誕生出的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "为了得到更多的垃圾，会始终尾随乱丢垃圾的人。总是冒着毒瓦斯。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "垃圾袋通过与工业垃圾发生化学变化，转而诞生了宝可梦。",
+        "zhHant": "垃圾袋與工業廢棄物起了化學變化，因而誕生出的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "喜欢不卫生的地方。如果吸入它像打嗝那样吐出的瓦斯，会整整１个星期卧病不起。",
+        "zhHant": "喜歡不乾淨的地方。一旦吸入牠像打嗝般吐出的氣體，就會臥病不起１整個星期。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "垃圾袋通过与工业垃圾发生化学变化，转而诞生了宝可梦。",
+        "zhHant": "垃圾袋與工業廢棄物起了化學變化，因而誕生出的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "喜欢不卫生的地方。如果吸入它像打嗝那样吐出的瓦斯，会整整１个星期卧病不起。",
+        "zhHant": "喜歡不乾淨的地方。一旦吸入牠像打嗝般吐出的氣體，就會臥病不起１整個星期。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "喜欢不卫生的场所。在阿罗拉经常可以发现被臭泥追着到处跑的样子。",
+        "zhHant": "喜歡不衛生的地方。在阿羅拉經常可以看見牠被臭泥追著到處跑的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "吃垃圾吃到肚子鼓鼓之后，从嘴里喷出毒瓦斯来。不小心闻到的话要立即进医院。",
+        "zhHant": "吃垃圾吃到肚子鼓鼓之後，便會從嘴裡噴出毒瓦斯來。不小心聞到的話就得立即進醫院。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "呼吸的时候会有毒瓦斯漏出。臭臭泥闻到气味就会流着口水赶过来。",
+        "zhHant": "呼吸時會有毒氣漏出，聞到這個味道的臭臭泥會流著口水跑過來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "像打嗝一样吐出的瓦斯，一旦被小孩子吸入，就会有性命攸关的危险。",
+        "zhHant": "像打嗝一樣吐出的氣體一旦被小孩子吸進去，就會造成生命危險。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "喜欢不卫生的地方。如果不及时清理家里的垃圾，破破袋就会过来居住。",
+        "zhHant": "喜歡不衛生的地方。如果不及時清理家裡的垃圾，破破袋就會過來居住。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "诞生于塞满垃圾的垃圾袋里。它嘴里喷出的毒气是伽勒尔双弹瓦斯的最爱。",
+        "zhHant": "誕生自塞滿垃圾的垃圾袋裡。牠嘴裡噴出的毒氣是伽勒爾雙彈瓦斯的最愛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "垃圾袋通过与工业垃圾发生化学变化，转而诞生了宝可梦。",
+        "zhHant": "垃圾袋與工業廢棄物起了化學變化，因而誕生出的寶可夢。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "破破袋",
+        "sprite": "568Trubbish",
+        "types": [
+          "poison"
+        ],
+        "typeNames": [
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "灰尘山",
+        "sprite": "569Garbodor",
+        "types": [
+          "poison"
+        ],
+        "typeNames": [
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "568Trubbish Dream.png",
+    "568Trubbish Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 50,
+      "defense": 62,
+      "specialAttack": 40,
+      "specialDefense": 62,
+      "speed": 65
+    },
+    "baseStatTotal": 329,
+    "abilityPool": [
+      "恶臭",
+      "黏着",
+      "引爆"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "破破袋",
+    "sourceName": "0568-trubbish.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "poltchageist",
+  "nationalDex": 1012,
+  "pageTitle": "斯魔茶",
+  "names": {
+    "zh": "斯魔茶",
+    "ja": "チャデス",
+    "en": "Poltchageist"
+  },
+  "category": "抹茶宝可梦",
+  "types": [
+    "grass",
+    "ghost"
+  ],
+  "typeNames": [
+    "草",
+    "幽灵"
+  ],
+  "heightM": 0.1,
+  "weightKg": 1.1,
+  "abilities": [
+    {
+      "name": "款待",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "耐热",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物",
+    "不定形"
+  ],
+  "catchRate": 120,
+  "baseExperience": 62,
+  "eggCycles": 20,
+  "genderCode": 255,
+  "color": "绿",
+  "summary": "斯魔茶的头部是个黑白相间的破损茶罐，茶罐上白色的部分构成其脸部，并有类似黑色涂鸦的双眼与嘴部。其右额头上有三点黑色图案，左侧额头部分的茶罐有绿色裂痕。茶罐左右两侧有破洞，从中伸出绿色茶粉构成的手部，右手执茶杓。斯魔茶的部分身体可以顶开头上的盖子从茶罐中冒出，身体也由绿色茶粉构成，呈圆头状，具有黄色漩涡。斯魔茶所拥有的漩涡和被认为是来悲茶弱点的漩涡很像，但不同的一点是这个漩涡似乎并非斯魔茶的弱点。它看似是来悲茶的地区形态，但最近被发现其实两者之间毫无关系。高档货的样子的斯魔茶住在昂贵茶罐中的样子，虽然与便宜货不同，但外行人分辨不出来。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 45,
+      "specialAttack": 74,
+      "specialDefense": 54,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 308
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "据说是死前未能在茶道上登峰造极的茶道家的遗恨附到抹茶上所变成的宝可梦。",
+        "zhHant": "據說是未能將茶道鑽研到極致就死去的茶道家的悔恨附在抹茶上，於是就成為了寶可夢。",
+        "plain": "（冒牌货的样子）（高档货的样子）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "看似是来悲茶的地区形态，但最近被发现其实两者之间毫无关系。",
+        "zhHant": "雖然這種寶可夢看起來像是來悲茶的地區形態，但最近被發現其實兩者毫無關係。",
+        "plain": "（冒牌货的样子）（高档货的样子）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "斯魔茶",
+        "sprite": "1012Poltchageist",
+        "types": [
+          "grass",
+          "ghost"
+        ],
+        "typeNames": [
+          "草",
+          "幽灵"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "来悲粗茶",
+        "sprite": "1013Sinistcha",
+        "types": [
+          "grass",
+          "ghost"
+        ],
+        "typeNames": [
+          "草",
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Item",
+          "level": null,
+          "item": "凡作茶碗",
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "1012Poltchageist Dream.png",
+    "1012Poltchageist Dream 1.png",
+    "1012Poltchageist Dream 2.png",
+    "1012Poltchageist-Artisan Form Dream.png",
+    "1012Poltchageist-Artisan Form Dream 1.png",
+    "1012Poltchageist-Counterfeit Form Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 45,
+      "specialAttack": 74,
+      "specialDefense": 54,
+      "speed": 50
+    },
+    "baseStatTotal": 308,
+    "abilityPool": [
+      "款待",
+      "耐热"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "斯魔茶",
+    "sourceName": "1012-poltchageist.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

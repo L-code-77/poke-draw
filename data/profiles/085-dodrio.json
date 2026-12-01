@@ -1,0 +1,330 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "dodrio",
+  "nationalDex": 85,
+  "pageTitle": "嘟嘟利",
+  "names": {
+    "zh": "嘟嘟利",
+    "ja": "ドードリオ",
+    "en": "Dodrio"
+  },
+  "category": "三头鸟宝可梦",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "typeNames": [
+    "一般",
+    "飞行"
+  ],
+  "heightM": 1.8,
+  "weightKg": 85.2,
+  "abilities": [
+    {
+      "name": "逃跑",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "早起",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "蹒跚",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 45,
+  "baseExperience": 158,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "嘟嘟利有三个头，每个头上有两根黑色的羽毛，眼睛是三角形的。雄性的脖子是黑色的，雌性的是米色的。它大腿部分覆盖了黑色的羽毛，拥有粉红色的尾巴。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 110,
+      "defense": 70,
+      "specialAttack": 60,
+      "specialDefense": 60,
+      "speed": 110
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 470
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "极少见的珍稀物种。３个脑袋会各自表现出愉快、悲伤和愤怒之情。",
+        "zhHant": "極為少見的珍稀物種。３顆頭會各自表現出愉快、悲傷和憤怒的情緒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "３个头能运用复杂的战术。据说睡觉时，也总有１个头保持清醒。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "由嘟嘟的某个头分裂出的变种。以60千米的时速在草原上奔跑。",
+        "zhHant": "嘟嘟的其中一個頭分裂形成的變種。能以60公里的時速在草原上奔馳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "收集三倍的情报从而推敲高级作战，偶尔也会因为考虑太多而动弹不得。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "如果其中的某一个头吃东西的话，其余的头也会被满足而不会发生纠纷。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "在３个脑袋的注视下，只要被发现一点空当，就会遭到鸟嘴的猛烈啄击。",
+        "zhHant": "在３顆頭的注視下，只要被發現一點空檔，就會遭到鳥嘴的猛烈啄擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "３个脑袋朝着不同方向时，就是它在进行警戒的证明。不小心靠近的话就会被鸟嘴啄。",
+        "zhHant": "３顆頭分別朝著不同方向時，就是牠正處於警戒狀態的證明。不小心靠近牠的話就會被鳥嘴啄。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "有３个的好像不仅仅是脑袋。心和肺也有３个，所以它可以毫不喘气地跑上很长的距离。",
+        "zhHant": "好像不只是擁有３顆頭，心和肺也有３個，所以就算跑上很長的距離也不會喘不過氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "拥有3个头的珍稀物种宝可梦。在不下雨的干燥季节也会很精神地在草原上到处跑。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "极少见的珍稀物种。３个脑袋会各自表现出愉快、悲伤和愤怒之情。",
+        "zhHant": "極為少見的珍稀物種。３顆頭會各自表現出愉快、悲傷和憤怒的情緒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "３个头能运用复杂的战术。据说睡觉时，也总有１个头保持清醒。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "在进化时嘟嘟的某个头分裂后形成的珍稀物种。能以时速６０公里以上的速度奔跑。",
+        "zhHant": "進化時從嘟嘟的其中一個頭分裂而形成的珍稀物種。能以時速６０公里以上的速度奔跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "收集三倍的情报从而推敲高级作战，偶尔也会因为考虑太多而动弹不得。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "如果其中的某一个头吃东西的话，其余的头也会被满足而不会发生纠纷。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "在进化时嘟嘟的某个头分裂后形成的珍稀物种。能以时速６０公里以上的速度奔跑。",
+        "zhHant": "進化時從嘟嘟的其中一個頭分裂而形成的珍稀物種。能以時速６０公里以上的速度奔跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "在进化时嘟嘟的某个头分裂后形成的珍稀物种。能以时速６０公里以上的速度奔跑。",
+        "zhHant": "進化時從嘟嘟的其中一個頭分裂而形成的珍稀物種。能以時速６０公里以上的速度奔跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "在３个脑袋的注视下，只要被发现一点空当，就会遭到鸟嘴的猛烈啄击。",
+        "zhHant": "在３顆頭的注視下，只要被發現一點空檔，就會遭到鳥嘴的猛烈啄擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "极少见的珍稀物种。３个脑袋会各自表现出愉快、悲伤和愤怒之情。",
+        "zhHant": "極為少見的珍稀物種。３顆頭會各自表現出愉快、悲傷和憤怒的情緒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "３个脑袋朝着不同方向时，就是它在进行警戒的证明。不小心靠近的话就会被鸟嘴啄。",
+        "zhHant": "３顆頭分別朝著不同方向時，就是牠正處於警戒狀態的證明。不小心靠近牠的話就會被鳥嘴啄。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "有３个的好像不仅仅是脑袋。心和肺也有３个，所以它可以毫不喘气地跑上很长的距离。",
+        "zhHant": "好像不只是擁有３顆頭，心和肺也有３個，所以就算跑上很長的距離也不會喘不過氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "由嘟嘟的某个头分裂出的变种。以６０千米的时速在草原上奔跑。",
+        "zhHant": "嘟嘟的其中一個頭分裂形成的變種。能以60公里的時速在草原上奔馳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "在进化时嘟嘟的某个头分裂后形成的珍稀物种。能以时速６０公里以上的速度奔跑。",
+        "zhHant": "進化時從嘟嘟的其中一個頭分裂而形成的珍稀物種。能以時速６０公里以上的速度奔跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "肺和心脏增加至３个。虽然比嘟嘟跑得慢，但能够长时间持续奔跑。",
+        "zhHant": "肺和心臟都增加為３個。雖然跑起來比嘟嘟慢，但卻能長時間持續奔跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "脖子最粗，力量最强的脑袋会作为首领掌握身体的主导权。",
+        "zhHant": "頸部最粗且力量最強的那顆頭會成為首領，掌握身體的主導權。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "嘟嘟",
+        "sprite": "084Doduo",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "嘟嘟利",
+        "sprite": "085Dodrio",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 31,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "085Dodrio Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 110,
+      "defense": 70,
+      "specialAttack": 60,
+      "specialDefense": 60,
+      "speed": 110
+    },
+    "baseStatTotal": 470,
+    "abilityPool": [
+      "逃跑",
+      "早起",
+      "蹒跚"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "嘟嘟利",
+    "sourceName": "0085-dodrio.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

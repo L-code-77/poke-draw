@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "maschiff",
+  "nationalDex": 942,
+  "pageTitle": "偶叫獒",
+  "names": {
+    "zh": "偶叫獒",
+    "ja": "オラチフ",
+    "en": "Maschiff"
+  },
+  "category": "小辈宝可梦",
+  "types": [
+    "dark"
+  ],
+  "typeNames": [
+    "恶"
+  ],
+  "heightM": 0.5,
+  "weightKg": 16,
+  "abilities": [
+    {
+      "name": "威吓",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "逃跑",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "蹲守",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 150,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "偶叫獒为了不被对手看扁而总是皱着一张脸，却反而会让哭泣的孩子破涕为笑。它群体的凝聚力非常强。为了不被看扁，会露出不悦的表情威慑对手。它发达的颚部和獠牙拥有能咬碎岩石的强大威力。厚厚脂肪的防御力相当突出。<!--",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 78,
+      "defense": 60,
+      "specialAttack": 40,
+      "specialDefense": 51,
+      "speed": 51
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 340
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "为了不被对手看扁而总是皱着一张脸，却反而会让哭泣的孩子破涕为笑。",
+        "zhHant": "為了不被對手看扁而總是皺著的那張臉，卻反而會讓哭泣的孩子破涕為笑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "发达的颚部和獠牙拥有能咬碎岩石的强大威力。厚厚脂肪的防御力相当突出。",
+        "zhHant": "發達的顎部和獠牙擁有能咬碎岩石的強大威力。厚厚的脂肪使牠防禦力超群。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "群体的凝聚力非常强。为了不被看扁，会露出不悦的表情威慑对手。",
+        "zhHant": "群體的團結力非常牢固。為了避免被看扁而擺出不悅的表情來威嚇對手。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "偶叫獒",
+        "sprite": "942Maschiff",
+        "types": [
+          "dark"
+        ],
+        "typeNames": [
+          "恶"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "獒教父",
+        "sprite": "943Mabosstiff",
+        "types": [
+          "dark"
+        ],
+        "typeNames": [
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "942Maschiff Dream.png",
+    "942Maschiff Dream 1.png",
+    "942Maschiff Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 78,
+      "defense": 60,
+      "specialAttack": 40,
+      "specialDefense": 51,
+      "speed": 51
+    },
+    "baseStatTotal": 340,
+    "abilityPool": [
+      "威吓",
+      "逃跑",
+      "蹲守"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "偶叫獒",
+    "sourceName": "0942-maschiff.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

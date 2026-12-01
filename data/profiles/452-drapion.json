@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "drapion",
+  "nationalDex": 452,
+  "pageTitle": "龙王蝎",
+  "names": {
+    "zh": "龙王蝎",
+    "ja": "ドラピオン",
+    "en": "Drapion"
+  },
+  "category": "蝎怪宝可梦",
+  "types": [
+    "poison",
+    "dark"
+  ],
+  "typeNames": [
+    "毒",
+    "恶"
+  ],
+  "heightM": 1.3,
+  "weightKg": 61.5,
+  "abilities": [
+    {
+      "name": "战斗盔甲",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "狙击手",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "锐利目光",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫",
+    "水中3"
+  ],
+  "catchRate": 45,
+  "baseExperience": 204,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "龙王蝎全身是深浅紫色相间，前肢和尾巴上有蓝点。它全身都覆盖有坚硬的甲壳。头部可以旋转180度，在它面前不存在死角。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 90,
+      "defense": 110,
+      "specialAttack": 60,
+      "specialDefense": 75,
+      "speed": 95
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 500
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "双臂的钩爪有着能把汽车扯成废铁的破坏力。会从钩爪的前端放出毒素。",
+        "zhHant": "雙臂的鉤爪有著能把汽車扯成廢鐵的破壞力。會從鉤爪的前端放出毒素。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "全身都覆盖有坚硬的甲壳。头部可以旋转１８０度，在它面前不存在死角。",
+        "zhHant": "全身被堅硬的甲殼覆蓋著。頭部可以１８０度旋轉，因此沒有任何死角。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "体质非常强健，就算不用剧毒，也能凭借自己引以为豪的力量让对手涣散。"
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "因为经常袭击穿越沙漠的人类和宝可梦，因而被人们视为恶魔畏惧着。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "体质非常强健，就算不用剧毒，也能凭借自己引以为豪的力量让对手涣散。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "用引以为傲的力量把对手打得七零八落，而且还要用剧毒给对手致命一击。",
+        "zhHant": "光是靠引以為傲的力量就能把對手打得七零八落，但還是會用劇毒給對手致命一擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "用引以为傲的力量把对手打得七零八落，而且还要用剧毒给对手致命一击。",
+        "zhHant": "光是靠引以為傲的力量就能把對手打得七零八落，但還是會用劇毒給對手致命一擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "双臂的钩爪有着能把汽车扯成废铁的破坏力。会从钩爪的前端放出毒素。",
+        "zhHant": "雙臂的鉤爪有著能把汽車扯成廢鐵的破壞力。會從鉤爪的前端放出毒素。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "用引以为傲的力量把对手打得七零八落，而且还要用剧毒给对手致命一击。",
+        "zhHant": "光是靠引以為傲的力量就能把對手打得七零八落，但還是會用劇毒給對手致命一擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "双臂的钩爪有着能把汽车扯成废铁的破坏力。会从钩爪的前端放出毒素。",
+        "zhHant": "雙臂的鉤爪有著能把汽車扯成廢鐵的破壞力。會從鉤爪的前端放出毒素。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "虽然拥有剧毒，但只有在极少数的情况下才会使用。会用能敲烂汽车的怪力乱打一通。",
+        "zhHant": "雖然擁有劇毒，但只有在極少數的情況下才會使用。會用能敲爛汽車的怪力亂打一通。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "虽然狰狞凶猛到被人们称为沙之恶魔，但在河马兽面前却表现得低调温顺。",
+        "zhHant": "雖然猙獰凶猛到被人們稱為沙之惡魔，但在河馬獸面前卻表現得低調溫順。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "双臂的钩爪有着能把汽车扯成废铁的破坏力。会从钩爪的前端放出毒素。",
+        "zhHant": "雙臂的鉤爪有著能把汽車扯成廢鐵的破壞力。會從鉤爪的前端放出毒素。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "全身都覆盖有坚硬的甲壳。头部可以旋转１８０度，在它面前不存在死角。",
+        "zhHant": "全身被堅硬的甲殼覆蓋著。頭部可以１８０度旋轉，因此沒有任何死角。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "性情凶猛残暴。靠着能够弹开刀剑的坚固甲壳与强劲的力量四处大闹，为祸一方。",
+        "zhHant": "性情凶猛殘暴。靠著能夠彈開刀劍的堅固甲殼與強橫的勁力四處大鬧，為禍一方。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "钳尾蝎",
+        "sprite": "451Skorupi",
+        "types": [
+          "poison",
+          "bug"
+        ],
+        "typeNames": [
+          "毒",
+          "虫"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "龙王蝎",
+        "sprite": "452Drapion",
+        "types": [
+          "poison",
+          "dark"
+        ],
+        "typeNames": [
+          "毒",
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 40,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "452Drapion Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 90,
+      "defense": 110,
+      "specialAttack": 60,
+      "specialDefense": 75,
+      "speed": 95
+    },
+    "baseStatTotal": 500,
+    "abilityPool": [
+      "战斗盔甲",
+      "狙击手",
+      "锐利目光"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "龙王蝎",
+    "sourceName": "0452-drapion.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

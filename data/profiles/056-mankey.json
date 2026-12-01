@@ -1,0 +1,360 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "mankey",
+  "nationalDex": 56,
+  "pageTitle": "猴怪",
+  "names": {
+    "zh": "猴怪",
+    "ja": "マンキー",
+    "en": "Mankey"
+  },
+  "category": "猪猴宝可梦",
+  "types": [
+    "fighting"
+  ],
+  "typeNames": [
+    "格斗"
+  ],
+  "heightM": 0.5,
+  "weightKg": 28,
+  "abilities": [
+    {
+      "name": "干劲",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "愤怒穴位",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "不服输",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 190,
+  "baseExperience": 74,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "猴怪全身披淡黄色的毛，四肢末端变为褐色。它拥有一只粉红色类似猪鼻子的鼻子和三角形的眼睛。它的双手与双脚分为三指，一条长长又灵活的尾巴末端也是褐色的。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 80,
+      "defense": 35,
+      "specialAttack": 35,
+      "specialDefense": 45,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 305
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "身体很灵活，性格很凶暴。暴怒后的大闹很难去制止。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "平时就算心情再怎么好，也会因为一点小事就突然暴怒，十分可怕。",
+        "zhHant": "平時就算心情再怎麼好，也會因為一點芝麻小事而突然暴怒，令人害怕。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "身体轻盈，在树上生活。常因鸡毛蒜皮的小事发火而飞扑到周围的东西上。",
+        "zhHant": "體態輕盈的牠居住在樹上。常因為一些小事而生氣，往身邊的東西飛撲過去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "它总是在发怒。一发现合适的猎物，就成群结队地发动袭击。",
+        "zhHant": "時時刻刻都在發怒。見到合適的獵物，就會成群襲擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "无缘无故发火暴怒后，甚至会变得敌我不分，这时靠近它会非常危险。",
+        "zhHant": "會無緣無故地暴怒失控。這時牠會變得敵我不分，靠近牠會非常危險。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "在树上群居的宝可梦。和伙伴分散的猴怪会因寂寞而动不动就生气。",
+        "zhHant": "在樹上群居的寶可夢。和夥伴走散的猴怪會因為按捺不住寂寞而動不動就生氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "虽然身体颤抖，鼻息急促是它发怒的前兆，但因为是瞬间暴怒，所以根本来不及逃跑。",
+        "zhHant": "身體顫抖，鼻息變得急促是牠即將發怒的前兆，但因為總是瞬間暴怒，所以根本來不及逃跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "身体很灵活，性格很凶暴。暴怒后的大闹很难去制止。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "平时就算心情再怎么好，也会因为一点小事就突然暴怒，十分可怕。",
+        "zhHant": "平時就算心情再怎麼好，也會因為一點芝麻小事而突然暴怒，令人害怕。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "在树上生活。如果群体中有１只发起火来，整个群体都会无缘无故地暴怒起来。",
+        "zhHant": "在樹上生活。如果群體中有１隻發起火來，整個群體都會無緣無故開始暴怒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "它总是在发怒。一发现合适的猎物，就成群结队地发动袭击。",
+        "zhHant": "時時刻刻都在發怒。見到合適的獵物，就會成群襲擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "无缘无故发火暴怒后，甚至会变得敌我不分，这时靠近它会非常危险。",
+        "zhHant": "會無緣無故地暴怒失控。這時牠會變得敵我不分，靠近牠會非常危險。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "在树上生活。如果群体中有１只发起火来，整个群体都会无缘无故地暴怒起来。",
+        "zhHant": "在樹上生活。如果群體中有１隻發起火來，整個群體都會無緣無故開始暴怒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "在树上生活。如果群体中有１只发起火来，整个群体都会无缘无故地暴怒起来。",
+        "zhHant": "在樹上生活。如果群體中有１隻發起火來，整個群體都會無緣無故開始暴怒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "无缘无故发火暴怒后，甚至会变得敌我不分，这时靠近它会非常危险。",
+        "zhHant": "會無緣無故地暴怒失控。這時牠會變得敵我不分，靠近牠會非常危險。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "在树上生活。如果群体中有１只发起火来，整个群体都会无缘无故地暴怒起来。",
+        "zhHant": "在樹上生活。如果群體中有１隻發起火來，整個群體都會無緣無故開始暴怒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "虽然身体颤抖，鼻息急促是它发怒的前兆，但因为是瞬间暴怒，所以根本来不及逃跑。",
+        "zhHant": "身體顫抖，鼻息變得急促是牠即將發怒的前兆，但因為總是瞬間暴怒，所以根本來不及逃跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "会没有任何征兆突然发怒。如果大肆胡闹后谁都不在了的话，又会因无法忍受孤独而再次发怒。",
+        "zhHant": "會沒有任何徵兆突然發怒。大肆胡鬧把周圍的一切都趕走之後，又會因受不了孤獨而再次發怒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "发泄完怒气后累得睡着了，却在梦里发怒而醒来，于是又因为醒来而再次发怒了。",
+        "zhHant": "發洩完怒氣後累得睡著了，但卻在夢裡生氣而醒來，然後又因為醒來而再次發怒了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "该宝可梦会因一点小事而立刻动怒。由于不会积累压力，所以能活相当长的时间。",
+        "zhHant": "遇到一點小事就會發怒。因為從不累積壓力，因此這種寶可夢相當長壽。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "只要有１只发怒，周围的猴怪也会跟着发怒，所以猴怪群里没有一刻是安静的。",
+        "zhHant": "只要有１隻發怒，周圍的猴怪也會跟著開始發起怒來，所以猴怪群從沒有一刻是安靜的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "身体轻盈，在树上生活。常因鸡毛蒜皮的小事发火而飞扑到周围的东西上。",
+        "zhHant": "體態輕盈的牠居住在樹上。常因為一些小事而生氣，往身邊的東西飛撲過去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "在树上生活。如果群体中有１只发起火来，整个群体都会无缘无故地暴怒起来。",
+        "zhHant": "在樹上生活。如果群體中有１隻發起火來，整個群體都會無緣無故開始暴怒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "在树上群居的宝可梦。和伙伴分散的猴怪会因寂寞而动不动就生气。",
+        "zhHant": "在樹上群居的寶可夢。和夥伴走散的猴怪會因為按捺不住寂寞而動不動就生氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "平时就算心情再怎么好，也会因为一点小事就突然暴怒，十分可怕。",
+        "zhHant": "平時就算心情再怎麼好，也會因為一點芝麻小事而突然暴怒，令人害怕。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "它总是在发怒。一发现合适的猎物，就成群结队地发动袭击。",
+        "zhHant": "時時刻刻都在發怒。見到合適的獵物，就會成群襲擊。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "猴怪",
+        "sprite": "056Mankey",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "火暴猴",
+        "sprite": "057Primeape",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 28,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "弃世猴",
+        "sprite": "979Annihilape",
+        "types": [
+          "fighting",
+          "ghost"
+        ],
+        "typeNames": [
+          "格斗",
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Movetimes",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "056Mankey Dream.png",
+    "056Mankey Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 80,
+      "defense": 35,
+      "specialAttack": 35,
+      "specialDefense": 45,
+      "speed": 70
+    },
+    "baseStatTotal": 305,
+    "abilityPool": [
+      "干劲",
+      "愤怒穴位",
+      "不服输"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "猴怪",
+    "sourceName": "0056-mankey.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

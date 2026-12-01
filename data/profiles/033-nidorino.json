@@ -1,0 +1,320 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "nidorino",
+  "nationalDex": 33,
+  "pageTitle": "尼多力诺",
+  "names": {
+    "zh": "尼多力诺",
+    "ja": "ニドリーノ",
+    "en": "Nidorino"
+  },
+  "category": "毒针宝可梦",
+  "types": [
+    "poison"
+  ],
+  "typeNames": [
+    "毒"
+  ],
+  "heightM": 0.9,
+  "weightKg": 19.5,
+  "abilities": [
+    {
+      "name": "毒刺",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "斗争心",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "活力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "陆上"
+  ],
+  "catchRate": 120,
+  "baseExperience": 118,
+  "eggCycles": 20,
+  "genderCode": 0,
+  "color": "紫",
+  "summary": "尼多力诺的身体为紫色的，并带有深紫色的斑块。牠额头上的角和耳朵变大了，背上有一排参差不齐的毒刺，牙齿露出了小尖牙。牠前面的爪子有三个趾，而后爪仍是两个趾。尼多力诺只有雄性，与牠对应的雌性宝可梦是尼多娜。",
+  "baseStats": {
+    "values": {
+      "hp": 61,
+      "attack": 72,
+      "defense": 57,
+      "specialAttack": 55,
+      "specialDefense": 55,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 365
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "性格易怒，發達的尖角在揮動的時候，可以刺穿鑽石。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "容易发怒并想要进行战斗。而且头上的角在刺中对手后，就会释放出强烈的毒素。",
+        "zhHant": "容易發怒，一生氣就想戰鬥。而且頭上的角在刺中對手後，會釋放出強烈的毒素。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "头上的犄角里含有毒素，当犄角撞穿了什么东西时，毒素就会随着冲击而流出。",
+        "zhHant": "頭上的角含有毒素，當角撞穿了什麼東西時，毒素就會隨著衝擊而流出。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "会竖起发达的耳朵探察周围的情况。一旦发现什么就会立刻扑过去。",
+        "zhHant": "會豎起發達的耳朵探查周圍的狀況。一旦發現什麼就會立刻撲過去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "性格十分暴躁，只要處於激動的狀態，就會以爪刺向對方，並注入劇毒。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "很容易兴奋的性格。察觉到敌人之后会伸出尖角立刻扑过去。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "有着比钻石还要坚硬的角。感觉到敌人的气息时，背上的刺就会一起竖起来全力迎敌。",
+        "zhHant": "有著比鑽石還要堅硬的角。感覺到敵人的氣息時，背上的刺會一起豎起來全力迎敵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "性格易怒，發達的尖角在揮動的時候，可以刺穿鑽石。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "容易发怒并想要进行战斗。而且头上的角在刺中对手后，就会释放出强烈的毒素。",
+        "zhHant": "容易發怒，一生氣就想戰鬥。而且頭上的角在刺中對手後，會釋放出強烈的毒素。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "性情粗暴的宝可梦。在刺中对手后，角会因受到冲击而渗出剧毒。",
+        "zhHant": "性情粗暴的寶可夢。當角刺中對手時，劇毒就會隨著衝擊而流出。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "会竖起发达的耳朵探察周围的情况。一旦发现什么就会立刻扑过去。",
+        "zhHant": "會豎起發達的耳朵探查周圍的狀況。一旦發現什麼就會立刻撲過去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "性格十分暴躁，只要處於激動的狀態，就會以爪刺向對方，並注入劇毒。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "性情粗暴的宝可梦。在刺中对手后，角会因受到冲击而渗出剧毒。",
+        "zhHant": "性情粗暴的寶可夢。當角刺中對手時，劇毒就會隨著衝擊而流出。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "性情粗暴的宝可梦。在刺中对手后，角会因受到冲击而渗出剧毒。",
+        "zhHant": "性情粗暴的寶可夢。當角刺中對手時，劇毒就會隨著衝擊而流出。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会竖起发达的耳朵探察周围的情况。一旦发现什么就会立刻扑过去。",
+        "zhHant": "會豎起發達的耳朵探查周圍的狀況。一旦發現什麼就會立刻撲過去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "容易发怒并想要进行战斗。而且头上的角在刺中对手后，就会释放出强烈的毒素。",
+        "zhHant": "容易發怒，一生氣就想戰鬥。而且頭上的角在刺中對手後，會釋放出強烈的毒素。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "有着比钻石还要坚硬的角。感觉到敌人的气息时，背上的刺就会一起竖起来全力迎敌。",
+        "zhHant": "有著比鑽石還要堅硬的角。感覺到敵人的氣息時，背上的刺會一起豎起來全力迎敵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "头上的犄角里含有毒素，当犄角撞穿了什么东西时，毒素就会随着冲击而流出。",
+        "zhHant": "頭上的角含有毒素，當角撞穿了什麼東西時，毒素就會隨著衝擊而流出。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "见着岩石，就会用自己比钻石还硬的角将其弄碎。它这么做是为了寻找月之石。",
+        "zhHant": "會用比鑽石還要堅硬的角到處擊碎岩石，藉此尋找月之石。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "神经敏感，动不动就打架。体内的肾上腺素一增加，毒素的浓度也会提高。",
+        "zhHant": "神經質且容易發脾氣打架。當體內的腎上腺素增加時，毒素的濃度也會提升。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "性情粗暴的宝可梦。在刺中对手后，角会因受到冲击而渗出剧毒。",
+        "zhHant": "性情粗暴的寶可夢。當角刺中對手時，劇毒就會隨著衝擊而流出。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "尼多朗",
+        "sprite": "032Nidoran♂",
+        "types": [
+          "poison"
+        ],
+        "typeNames": [
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "尼多力诺",
+        "sprite": "033Nidorino",
+        "types": [
+          "poison"
+        ],
+        "typeNames": [
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "尼多王",
+        "sprite": "034Nidoking",
+        "types": [
+          "poison",
+          "ground"
+        ],
+        "typeNames": [
+          "毒",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "033Nidorino Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 61,
+      "attack": 72,
+      "defense": 57,
+      "specialAttack": 55,
+      "specialDefense": 55,
+      "speed": 65
+    },
+    "baseStatTotal": 365,
+    "abilityPool": [
+      "毒刺",
+      "斗争心",
+      "活力"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "尼多力诺",
+    "sourceName": "0033-nidorino.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

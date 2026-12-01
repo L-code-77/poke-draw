@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "regieleki",
+  "nationalDex": 894,
+  "pageTitle": "雷吉艾勒奇",
+  "names": {
+    "zh": "雷吉艾勒奇",
+    "ja": "レジエレキ",
+    "en": "Regieleki"
+  },
+  "category": "电子宝可梦",
+  "types": [
+    "electric"
+  ],
+  "typeNames": [
+    "电"
+  ],
+  "heightM": 1.2,
+  "weightKg": 145,
+  "abilities": [
+    {
+      "name": "电晶体",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": 290,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "黄",
+  "summary": "雷吉艾勒奇是通体黄色的宝可梦，全身由电离子组成。两肩各有一个蓝色的圆环，腹部也有着三个依次变小的圆环。它的头上有七个粉橙色的圆点，四个尖角。双臂共由十二个黄色长条组成一个充斥着电离子的长条状椭圆锥形肢体，两条腿上各有两个尖角，双腿在弹跳时会弯曲成闪电形，正常时为倒三角形。它是靠吸收电子为生的宝可梦，身体的绝大部分都是由电能构成的，整个身体都是制造电能的器官。可以制造出伽勒尔全域所需的电力。",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 100,
+      "defense": 50,
+      "specialAttack": 100,
+      "specialDefense": 50,
+      "speed": 200
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 580
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "由电能聚集而成。据说在解开身上的圆环后会释放出隐藏的力量。",
+        "zhHant": "由電能凝聚而成的寶可夢。據說拿下牠身上的圓環後，就會解放牠潛藏的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "整个身体是制造电能的器官。可以制造出伽勒尔全域所需的电力。",
+        "zhHant": "全身都是能發電的器官。牠製造的電能可以滿足伽勒爾全域的電力需求。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "雷吉艾勒奇",
+        "sprite": "894Regieleki",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "894Regieleki Dream.png",
+    "894Regieleki Dream 1.png",
+    "894Regieleki Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 100,
+      "defense": 50,
+      "specialAttack": 100,
+      "specialDefense": 50,
+      "speed": 200
+    },
+    "baseStatTotal": 580,
+    "abilityPool": [
+      "电晶体"
+    ],
+    "speciesTags": [
+      "legendary"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "雷吉艾勒奇",
+    "sourceName": "0894-regieleki.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

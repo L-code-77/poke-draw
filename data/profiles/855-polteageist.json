@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "polteageist",
+  "nationalDex": 855,
+  "pageTitle": "怖思壶",
+  "names": {
+    "zh": "怖思壶",
+    "ja": "ポットデス",
+    "en": "Polteageist"
+  },
+  "category": "红茶宝可梦",
+  "types": [
+    "ghost"
+  ],
+  "typeNames": [
+    "幽灵"
+  ],
+  "heightM": 0.2,
+  "weightKg": 0.4,
+  "abilities": [
+    {
+      "name": "碎裂铠甲",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "诅咒之躯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物",
+    "不定形"
+  ],
+  "catchRate": 60,
+  "baseExperience": 178,
+  "eggCycles": 20,
+  "genderCode": 255,
+  "color": "紫",
+  "summary": "怖思壶的头上有一个类似漩涡状的斑纹。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 65,
+      "defense": 65,
+      "specialAttack": 134,
+      "specialDefense": 114,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 508
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "住在古董茶壶里。虽然大多数都是赝品，但偶尔也能发现真货。",
+        "zhHant": "住在古董茶壺裡。雖然大多數都是贗品，但偶爾也能發現真貨。",
+        "plain": "（贗品形態）（真品形態）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "每当发现喝剩的红茶，它就会把自己的身体倒进去，让那壶红茶变成怖思壶。",
+        "zhHant": "每當發現喝剩的紅茶，牠就會把自己的身體倒進去，讓那壺紅茶變成怖思壺。",
+        "plain": "（贗品形態）（真品形態）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "由红茶组成的身体风味独特又不失美味，但饮用过量可能会致死。",
+        "zhHant": "以紅茶構成的身體風味獨特卻不失美味，但飲用過量可能致死。",
+        "plain": "（赝品形态）（真品形态）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会潜入茶壶里，然后把自己倒进喝到一半的红茶里来增加份量。",
+        "zhHant": "會潛入茶壺裡，然後把自己倒進喝到一半的紅茶裡來使茶量變多。",
+        "plain": "（赝品形态）（真品形态）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "来悲茶",
+        "sprite": "854Sinistea",
+        "types": [
+          "ghost"
+        ],
+        "typeNames": [
+          "幽灵"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "怖思壶",
+        "sprite": "855Polteageist",
+        "types": [
+          "ghost"
+        ],
+        "typeNames": [
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Item",
+          "level": null,
+          "item": "破裂的茶壶",
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "polteageist-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年10月30日~2020年11月1日",
+      "details": "赝品形态",
+      "contextLabels": [
+        "幽灵",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年10月30日~2020年11月1日",
+        "赝品形态"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "855Polteageist Dream.png",
+    "855Polteageist Dream 1.png",
+    "855Polteageist Dream 2.png",
+    "855Polteageist Dream 3.png",
+    "855Polteageist Dream 4.png",
+    "855Polteageist-Antique Form Dream.png",
+    "855Polteageist-Antique Form Dream 1.png",
+    "855Polteageist-Antique Form Dream 2.png",
+    "855Polteageist-Antique Form Dream 3.png",
+    "855Polteageist-Phony Form Dream.png",
+    "855Polteageist-Phony Form Dream 1.png",
+    "855Polteageist-Phony Form Dream 2.png",
+    "855Polteageist-Phony Form Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 65,
+      "defense": 65,
+      "specialAttack": 134,
+      "specialDefense": 114,
+      "speed": 70
+    },
+    "baseStatTotal": 508,
+    "abilityPool": [
+      "碎裂铠甲",
+      "诅咒之躯"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "怖思壶",
+    "sourceName": "0855-polteageist.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

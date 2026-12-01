@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "sunflora",
+  "nationalDex": 192,
+  "pageTitle": "向日花怪",
+  "names": {
+    "zh": "向日花怪",
+    "ja": "キマワリ",
+    "en": "Sunflora"
+  },
+  "category": "太阳宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 0.8,
+  "weightKg": 8.5,
+  "abilities": [
+    {
+      "name": "叶绿素",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "太阳之力",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "早起",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物"
+  ],
+  "catchRate": 120,
+  "baseExperience": 146,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "向日花怪看上去特别像现实中的植物向日葵，有两片很大的叶子。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 75,
+      "defense": 55,
+      "specialAttack": 105,
+      "specialDefense": 85,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 425
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "能将阳光转换成能量，太阳下山后便会闭合花瓣伫立着。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "白天总是精力充沛，随心所欲地到处活动，但太阳下山后却一动不动。",
+        "zhHant": "白天時總是充滿精神，隨心所欲地四處行動，但太陽下山後卻是一動也不動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "随着炎热季节的临近，脸上的花瓣会变得更加鲜艳，同时它也会活动得更加频繁。",
+        "zhHant": "隨著炎熱季節的接近，活動會變得頻繁，臉上的花瓣也會變得更加鮮豔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "会从太阳的能量中制造出营养。在气温高的白天会频繁地活动，太阳下山后会突然变得一动不动。",
+        "zhHant": "會從太陽的能量中製造出營養。在氣溫高的白天會頻繁地活動，太陽下山後會突然變得一動也不動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "白天总是精力充沛，随心所欲地到处活动，但太阳下山后却一动不动。",
+        "zhHant": "白天時總是充滿精神，隨心所欲地四處行動，但太陽下山後卻是一動也不動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "能将阳光转换成能量，太阳下山后便会闭合花瓣伫立着。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "温暖的阳光就是它的能量。以追着太阳移动的习性闻名。",
+        "zhHant": "溫暖的陽光就是牠的能量。以追著太陽移動的習性聞名。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "能将阳光转换成能量，太阳下山后便会闭合花瓣伫立着。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "白天总是精力充沛，随心所欲地到处活动，但太阳下山后却一动不动。",
+        "zhHant": "白天時總是充滿精神，隨心所欲地四處行動，但太陽下山後卻是一動也不動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "温暖的阳光就是它的能量。以追着太阳移动的习性闻名。",
+        "zhHant": "溫暖的陽光就是牠的能量。以追著太陽移動的習性聞名。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "由于要把沐浴到的阳光转换成能量，因此白天总是面朝着太阳的方向。",
+        "zhHant": "由於會將沐浴到的陽光轉換成能量，因此白天總是一直面向著太陽。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "随着炎热季节的临近，脸上的花瓣会变得更加鲜艳，同时它也会活动得更加频繁。",
+        "zhHant": "隨著炎熱季節的接近，活動會變得頻繁，臉上的花瓣也會變得更加鮮豔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "温暖的阳光就是它的能量。以追着太阳移动的习性闻名。",
+        "zhHant": "溫暖的陽光就是牠的能量。以追著太陽移動的習性聞名。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "会从太阳的能量中制造出营养。在气温高的白天会频繁地活动，太阳下山后会突然变得一动不动。",
+        "zhHant": "會從太陽的能量中製造出營養。在氣溫高的白天會頻繁地活動，太陽下山後會突然變得一動也不動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "温暖的阳光就是它的能量。以追着太阳移动的习性闻名。",
+        "zhHant": "溫暖的陽光就是牠的能量。以追著太陽移動的習性聞名。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "白天总是精力充沛，随心所欲地到处活动，但太阳下山后却一动不动。",
+        "zhHant": "白天時總是充滿精神，隨心所欲地四處行動，但太陽下山後卻是一動也不動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "由于要把沐浴到的阳光转换成能量，因此白天总是面朝着太阳的方向。",
+        "zhHant": "由於會將沐浴到的陽光轉換成能量，因此白天總是一直面向著太陽。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "向日种子",
+        "sprite": "191Sunkern",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "向日花怪",
+        "sprite": "192Sunflora",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "192Sunflora Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 75,
+      "defense": 55,
+      "specialAttack": 105,
+      "specialDefense": 85,
+      "speed": 30
+    },
+    "baseStatTotal": 425,
+    "abilityPool": [
+      "叶绿素",
+      "太阳之力",
+      "早起"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "向日花怪",
+    "sourceName": "0192-sunflora.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

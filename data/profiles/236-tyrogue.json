@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "tyrogue",
+  "nationalDex": 236,
+  "pageTitle": "无畏小子",
+  "names": {
+    "zh": "无畏小子",
+    "ja": "バルキー",
+    "en": "Tyrogue"
+  },
+  "category": "打斗宝可梦",
+  "types": [
+    "fighting"
+  ],
+  "typeNames": [
+    "格斗"
+  ],
+  "heightM": 0.7,
+  "weightKg": 21,
+  "abilities": [
+    {
+      "name": "毅力",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "不屈之心",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "干劲",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 75,
+  "baseExperience": 91,
+  "eggCycles": 25,
+  "genderCode": 0,
+  "color": "紫",
+  "summary": "无畏小子有着粉色的头和身体，牠的臀部和鞋子是褐色的，手上和肚子上缠着白色的胶布，牠的眼瞳是金色的。它的头上有三个凸起的部位，无畏小子没有毛发。无畏小子只有雄性，没有雌性宝可梦与牠对应。",
+  "baseStats": {
+    "values": {
+      "hp": 35,
+      "attack": 35,
+      "defense": 35,
+      "specialAttack": 35,
+      "specialDefense": 35,
+      "speed": 35
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 210
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "永远都是精力充沛的样子。为了变强，就算输了一次又一次，也会不断地站起来迎战对手。",
+        "zhHant": "無論何時都充滿活力。為了變強，就算輸了一次又一次，也會不斷重新站起來迎戰對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "体型偏小却不可轻视，因为它只要发现合适的对手便会马上扑上去大打出手。",
+        "zhHant": "體型雖小卻不可輕視，因為牠只要發現合適的對手，就會馬上撲上去大打出手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "为了磨练格斗的感觉，会去迎战各种对手。非常争强好胜。",
+        "zhHant": "為了磨練格鬥的天分，會去迎戰各種對手。性格非常爭強好勝。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "如果每天不去锻炼，压力就会积攒下来，所以训练家在培育它的时候，需要在日程管理上好好下番功夫。",
+        "zhHant": "如果不每天鍛鍊就會累積壓力。所以訓練家在培育牠的時候，必須在日程管理上多費一些功夫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "体型偏小却不可轻视，因为它只要发现合适的对手便会马上扑上去大打出手。",
+        "zhHant": "體型雖小卻不可輕視，因為牠只要發現合適的對手，就會馬上撲上去大打出手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "永远都是精力充沛的样子。为了变强，就算输了一次又一次，也会不断地站起来迎战对手。",
+        "zhHant": "無論何時都充滿活力。為了變強，就算輸了一次又一次，也會不斷重新站起來迎戰對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "以性格冲动而闻名。就算对方比自己高大也会上前挑战，因此身上伤痕不断。",
+        "zhHant": "以性格衝動而聞名。會上前挑戰比自己高大的對手，因此身上總是傷痕不斷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "永远都是精力充沛的样子。为了变强，就算输了一次又一次，也会不断地站起来迎战对手。",
+        "zhHant": "無論何時都充滿活力。為了變強，就算輸了一次又一次，也會不斷重新站起來迎戰對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "体型偏小却不可轻视，因为它只要发现合适的对手便会马上扑上去大打出手。",
+        "zhHant": "體型雖小卻不可輕視，因為牠只要發現合適的對手，就會馬上撲上去大打出手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "以性格冲动而闻名。就算对方比自己高大也会上前挑战，因此身上伤痕不断。",
+        "zhHant": "以性格衝動而聞名。會上前挑戰比自己高大的對手，因此身上總是傷痕不斷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "以性格冲动而闻名。就算对方比自己高大也会上前挑战，因此身上伤痕不断。",
+        "zhHant": "以性格衝動而聞名。會上前挑戰比自己高大的對手，因此身上總是傷痕不斷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "永远都是精力充沛的样子。为了变强，就算输了一次又一次，也会不断地站起来迎战对手。",
+        "zhHant": "無論何時都充滿活力。為了變強，就算輸了一次又一次，也會不斷重新站起來迎戰對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "为了磨练格斗的感觉，会去迎战各种对手。非常争强好胜。",
+        "zhHant": "為了磨練格鬥的天分，會去迎戰各種對手。性格非常爭強好勝。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "如果每天不去锻炼，压力就会积攒下来，所以训练家在培育它的时候，需要在日程管理上好好下番功夫。",
+        "zhHant": "如果不每天鍛鍊就會累積壓力。所以訓練家在培育牠的時候，必須在日程管理上多費一些功夫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "永远都是精力充沛的样子。为了变强，就算输了一次又一次，也会不断地站起来迎战对手。",
+        "zhHant": "無論何時都充滿活力。為了變強，就算輸了一次又一次，也會不斷重新站起來迎戰對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "体型偏小却不可轻视，因为它只要发现合适的对手便会马上扑上去大打出手。",
+        "zhHant": "體型雖小卻不可輕視，因為牠只要發現合適的對手，就會馬上撲上去大打出手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "以性格冲动而闻名。就算对方比自己高大也会上前挑战，因此身上伤痕不断。",
+        "zhHant": "以性格衝動而聞名。會上前挑戰比自己高大的對手，因此身上總是傷痕不斷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "做事一心一意的宝可梦。会在与各种对手战斗的过程中摸索出适合自己的格斗风格。",
+        "zhHant": "會透過與各式各樣的對手戰鬥，來摸索出適合自己的格鬥風格。是總是全力以赴的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "因为想要变得更强，所以会疯狂锻炼身体，遇到谁都会上前挑战。",
+        "zhHant": "想讓自己變得更強更壯，因此一昧地猛鍛鍊身體，逢見任何對手都會發起對戰。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": null,
+  "eventDistributions": [],
+  "artworks": [
+    "236Tyrogue Dream.png",
+    "236Tyrogue Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 35,
+      "attack": 35,
+      "defense": 35,
+      "specialAttack": 35,
+      "specialDefense": 35,
+      "speed": 35
+    },
+    "baseStatTotal": 210,
+    "abilityPool": [
+      "毅力",
+      "不屈之心",
+      "干劲"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "无畏小子",
+    "sourceName": "0236-tyrogue.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

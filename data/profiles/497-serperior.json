@@ -1,0 +1,305 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "serperior",
+  "nationalDex": 497,
+  "pageTitle": "君主蛇",
+  "names": {
+    "zh": "君主蛇",
+    "ja": "ジャローダ",
+    "en": "Serperior"
+  },
+  "category": "皇家宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 3.3,
+  "weightKg": 63,
+  "abilities": [
+    {
+      "name": "茂盛",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "唱反调",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "植物"
+  ],
+  "catchRate": 45,
+  "baseExperience": 238,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "绿",
+  "summary": "君主蛇是一只蛇形的宝可梦。它的身体背部为深绿色，腹部则是浅绿色。进化后的君主蛇失去了後肢，前肢退化只剩下小小的叶子手，尾巴末端附近长出了三片深绿色的叶子。牠的身上有着黄色的花纹，如同皇家的高贵纹路一般。脖子附近的两个卷开的叶藤，就像西装的领子袖口，内部为黄色。君主蛇的眼睛是红色的，透露着不屑，给人一种高贵又盛氣的感觉。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 75,
+      "defense": 95,
+      "specialAttack": 75,
+      "specialDefense": 95,
+      "speed": 113
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 528
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "仅仅是盯着，就能令对手动弹不得。能让太阳能量在体内增强。",
+        "zhHant": "只要一瞪，就能止住對手的行動。在體內讓太陽能量增幅。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "抬高头颅威吓对方。只有在与强敌交手时才会动真格。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "君主蛇只会对那些即使被它高贵的眼眸盯着，也毫不畏惧的强大对手动真格。",
+        "zhHant": "君主蛇只會對那些即使被牠高貴的眼神看透，也毫不畏懼的強敵拿出真本領。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "君主蛇只会对那些即使被它高贵的眼眸盯着，也毫不畏惧的强大对手动真格。",
+        "zhHant": "君主蛇只會對那些即使被牠高貴的眼神看透，也毫不畏懼的強敵拿出真本領。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "仅仅是盯着，就能令对手动弹不得。能让太阳能量在体内增强。",
+        "zhHant": "只要一瞪，就能止住對手的行動。在體內讓太陽能量增幅。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "君主蛇只会对那些即使被它高贵的眼眸盯着，也毫不畏惧的强大对手动真格。",
+        "zhHant": "君主蛇只會對那些即使被牠高貴的眼神看透，也毫不畏懼的強敵拿出真本領。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "仅仅是盯着，就能令对手动弹不得。能让太阳能量在体内增强。",
+        "zhHant": "只要一瞪，就能止住對手的行動。在體內讓太陽能量增幅。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "能将由阳光制造出的能量在长长的身体内增强至原本的数十倍。",
+        "zhHant": "利用陽光製造出能量後，會在長長的身體裡將其增強到原本的數十倍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "它拥有能让对手畏惧的眼神和威风凛凛的样子，因此被称为森林的君主。",
+        "zhHant": "擁有能讓對手畏怯的眼神以及威風凜凜的身姿，因此被稱為森林的君主。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "藤藤蛇",
+        "sprite": "495Snivy",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "青藤蛇",
+        "sprite": "496Servine",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 17,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "君主蛇",
+        "sprite": "497Serperior",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "serperior-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "15周年东北的君主蛇",
+      "levelText": "50",
+      "originalTrainer": "PCTH",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2013年6月5日~2013年6月11日",
+      "details": "雄性，携带吃剩的东西",
+      "contextLabels": [
+        "草"
+      ],
+      "fields": [
+        "15周年东北的君主蛇",
+        "50",
+        "PCTH",
+        "BWB2W2",
+        "日版",
+        "2013年6月5日~2013年6月11日",
+        "雄性，携带吃剩的东西"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "serperior-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "隱藏特性的君主蛇",
+      "levelText": "50",
+      "originalTrainer": "プレゼント\nPresent\nRegalo\nGeschenk",
+      "games": "ORAS",
+      "region": "所有版本",
+      "period": "2015年1月9日~2015年11月30日\n2015年1月22日~2015年11月30日",
+      "details": "唱反调，手下留情\n密语：POKEMON497",
+      "contextLabels": [
+        "草"
+      ],
+      "fields": [
+        "隱藏特性的君主蛇",
+        "50",
+        "プレゼント\nPresent\nRegalo\nGeschenk",
+        "ORAS",
+        "所有版本",
+        "2015年1月9日~2015年11月30日\n2015年1月22日~2015年11月30日",
+        "唱反调，手下留情\n密语：POKEMON497"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "serperior-event-encounter-003",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的君主蛇",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年9月20日~2024年9月23日\n2024年9月27日~2024年9月30日\n2026年4月3日～2026年4月10日",
+      "details": "雄性，内敛，唱反调\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "草"
+      ],
+      "fields": [
+        "SV",
+        "最强的君主蛇",
+        "草",
+        "2024年9月20日~2024年9月23日\n2024年9月27日~2024年9月30日\n2026年4月3日～2026年4月10日",
+        "雄性，内敛，唱反调\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "497Serperior Dream.png",
+    "497Serperior Dream 1.png",
+    "497Serperior Dream 2.png",
+    "497Serperior Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 75,
+      "defense": 95,
+      "specialAttack": 75,
+      "specialDefense": 95,
+      "speed": 113
+    },
+    "baseStatTotal": 528,
+    "abilityPool": [
+      "茂盛",
+      "唱反调"
+    ],
+    "speciesTags": [
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "君主蛇",
+    "sourceName": "0497-serperior.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

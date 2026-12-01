@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "cyndaquil",
+  "nationalDex": 155,
+  "pageTitle": "火球鼠",
+  "names": {
+    "zh": "火球鼠",
+    "ja": "ヒノアラシ",
+    "en": "Cyndaquil"
+  },
+  "category": "火鼠宝可梦",
+  "types": [
+    "fire"
+  ],
+  "typeNames": [
+    "火"
+  ],
+  "heightM": 0.5,
+  "weightKg": 7.9,
+  "abilities": [
+    {
+      "name": "猛火",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "引火",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 65,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "黄",
+  "summary": "火球鼠的头部除长吻外呈球形。火球鼠的颜色可以分成两部分：背部及头部上方为墨蓝色；头部下方、胸部、腹部及四肢则为奶黄色。牠背部上的四个红色的小孔会喷出火柱。",
+  "baseStats": {
+    "values": {
+      "hp": 39,
+      "attack": 52,
+      "defense": 43,
+      "specialAttack": 60,
+      "specialDefense": 50,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 309
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "胆小怯懦，总是将身体缩成球形。受到袭击时会猛烈燃烧背上的火焰保护自己。",
+        "zhHant": "非常膽小，總是把身體縮成球形。遭到襲擊時會讓背上的火焰熊熊燃燒來保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "平时会将背部蜷起。但当它发怒或受惊时，会从背部喷出火焰。",
+        "zhHant": "總是蜷起背把身體縮成一團。生氣或受到驚嚇的時候，背上就會噴出火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "背上喷出的火焰在它生气时燃烧得最为强烈，能够用来吓唬敌人。",
+        "zhHant": "從背上噴出的火焰會在生氣時燃燒得最強烈，令敵手大嚇一跳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "会从背上喷出火焰保护自己。虽然生气时的火焰势头猛烈，但疲惫时就会不完全燃烧。",
+        "zhHant": "會從背上噴出火焰保護自己。雖然生氣時的火焰勢頭猛烈，但疲憊時就會不完全燃燒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "平时会将背部蜷起。但当它发怒或受惊时，会从背部喷出火焰。",
+        "zhHant": "總是蜷起背把身體縮成一團。生氣或受到驚嚇的時候，背上就會噴出火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "胆小怯懦，总是将身体缩成球形。受到袭击时会猛烈燃烧背上的火焰保护自己。",
+        "zhHant": "非常膽小，總是把身體縮成球形。遭到襲擊時會讓背上的火焰熊熊燃燒來保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "性格胆小怯懦。受到惊吓时，背上的火焰就会燃烧得更加强烈。",
+        "zhHant": "性格膽小怯懦。一旦受到驚嚇，背上的火焰就會燃燒得更加強烈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "胆小怯懦，总是将身体缩成球形。受到袭击时会猛烈燃烧背上的火焰保护自己。",
+        "zhHant": "非常膽小，總是把身體縮成球形。遭到襲擊時會讓背上的火焰熊熊燃燒來保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "平时会将背部蜷起。但当它发怒或受惊时，会从背部喷出火焰。",
+        "zhHant": "總是蜷起背把身體縮成一團。生氣或受到驚嚇的時候，背上就會噴出火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "性格胆小怯懦。受到惊吓时，背上的火焰就会燃烧得更加强烈。",
+        "zhHant": "性格膽小怯懦。一旦受到驚嚇，背上的火焰就會燃燒得更加強烈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "性格胆小怯懦。受到惊吓时，背上的火焰就会燃烧得更加强烈。",
+        "zhHant": "性格膽小怯懦。一旦受到驚嚇，背上的火焰就會燃燒得更加強烈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "胆小怯懦，总是将身体缩成球形。受到袭击时会猛烈燃烧背上的火焰保护自己。",
+        "zhHant": "非常膽小，總是把身體縮成球形。遭到襲擊時會讓背上的火焰熊熊燃燒來保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "性格胆小怯懦。受到惊吓时，背上的火焰就会燃烧得更加强烈。",
+        "zhHant": "性格膽小怯懦。一旦受到驚嚇，背上的火焰就會燃燒得更加強烈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "会从背上喷出火焰保护自己。虽然生气时的火焰势头猛烈，但疲惫时就会不完全燃烧。",
+        "zhHant": "會從背上噴出火焰保護自己。雖然生氣時的火焰勢頭猛烈，但疲憊時就會不完全燃燒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "性格胆小怯懦。受到惊吓时，背上的火焰就会燃烧得更加强烈。",
+        "zhHant": "性格膽小怯懦。一旦受到驚嚇，背上的火焰就會燃燒得更加強烈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "栖息在城都地区的宝可梦。生性胆小，总是将身子缩成一团，但其实体内蕴藏着强大的火力。",
+        "zhHant": "棲息在城都地區的寶可夢。生性膽小，總是將身子縮成一團，但其實體內蘊藏著強大的火力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "平时会将背部蜷起。但当它发怒或受惊时，会从背部喷出火焰。",
+        "zhHant": "總是蜷起背把身體縮成一團。生氣或受到驚嚇的時候，背上就會噴出火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "背上喷出的火焰在它生气时燃烧得最为强烈，能够用来吓唬敌人。",
+        "zhHant": "從背上噴出的火焰會在生氣時燃燒得最強烈，令敵手大嚇一跳。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "火球鼠",
+        "sprite": "155Cyndaquil",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "火岩鼠",
+        "sprite": "156Quilava",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 14,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "火暴兽",
+        "sprite": "157Typhlosion",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "cyndaquil-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的火球鼠",
+      "levelText": "10",
+      "originalTrainer": "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2005年12月17日~2005年12月31日",
+      "details": "雄性",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的火球鼠",
+        "10",
+        "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2005年12月17日~2005年12月31日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "cyndaquil-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦研究所的火球鼠",
+      "levelText": "5",
+      "originalTrainer": "ポケモンラボ",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2015年12月23日~2016年3月6日",
+      "details": null,
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "宝可梦研究所的火球鼠",
+        "5",
+        "ポケモンラボ",
+        "XYORAS",
+        "日版",
+        "2015年12月23日~2016年3月6日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "cyndaquil-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "《宝可梦传说 阿尔宙斯》关联纪念的火球鼠",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "HOME",
+      "region": "所有版本",
+      "period": "2022年5月18日~至今",
+      "details": "雄性，内敛，引火",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "《宝可梦传说 阿尔宙斯》关联纪念的火球鼠",
+        "5",
+        "主角",
+        "HOME",
+        "所有版本",
+        "2022年5月18日~至今",
+        "雄性，内敛，引火"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "155Cyndaquil Dream.png",
+    "155Cyndaquil Dream 1.png",
+    "155Cyndaquil Dream 2.png",
+    "155Cyndaquil Dream 3.png",
+    "155Cyndaquil Dream 4.png",
+    "155Cyndaquil Dream 5.png",
+    "155Cyndaquil Dream 6.png",
+    "155Cyndaquil Dream 7.png",
+    "155Cyndaquil Dream 8.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 39,
+      "attack": 52,
+      "defense": 43,
+      "specialAttack": 60,
+      "specialDefense": 50,
+      "speed": 65
+    },
+    "baseStatTotal": 309,
+    "abilityPool": [
+      "猛火",
+      "引火"
+    ],
+    "speciesTags": [
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "火球鼠",
+    "sourceName": "0155-cyndaquil.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

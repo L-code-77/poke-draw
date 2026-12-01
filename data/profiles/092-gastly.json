@@ -1,0 +1,401 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "gastly",
+  "nationalDex": 92,
+  "pageTitle": "鬼斯",
+  "names": {
+    "zh": "鬼斯",
+    "ja": "ゴース",
+    "en": "Gastly"
+  },
+  "category": "气体状宝可梦",
+  "types": [
+    "ghost",
+    "poison"
+  ],
+  "typeNames": [
+    "幽灵",
+    "毒"
+  ],
+  "heightM": 1.3,
+  "weightKg": 0.1,
+  "abilities": [
+    {
+      "name": "飘浮",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "不定形"
+  ],
+  "catchRate": 190,
+  "baseExperience": 95,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "鬼斯是稀薄的瓦斯状生命体，核心呈黑色球形。它有白色的大眼睛、黑色的小瞳孔和长着一对獠牙的嘴巴。它的样子几乎看不到，但鬼斯一旦出现，附近就会发出淡淡的甜香味。",
+  "baseStats": {
+    "values": {
+      "hp": 30,
+      "attack": 35,
+      "defense": 30,
+      "specialAttack": 100,
+      "specialDefense": 35,
+      "speed": 80
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 310
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "稀薄的瓦斯状生命体，被瓦斯包围的话连印度大象也会在2秒内倒下。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "几乎看不见的气体宝可梦，会无声无息地包围目标，使之沉睡。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "它似乎会在没人居住的旧屋子里出现。形状不清，仿佛就像是气体一样。",
+        "zhHant": "似乎會從老舊無人居住的建築物中出現。看起來像是一團氣體，沒有明確的形體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "能用稀薄气体状的身体潜入任何地方，但只要起风就会被吹跑。",
+        "zhHant": "能用稀薄氣體狀的身體潛入任何地方，但只要起風就會被吹跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "不管对手的体型多大，由气体构成的轻盈身体都可以将其裹住并结束它的性命。",
+        "zhHant": "不管對手的體型多大，由氣體構成的輕薄身體都能裹住對手並結束其性命。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "利用气体状的身体缠住猎物，从皮肤缓缓注入毒素，使猎物变得虚弱。",
+        "zhHant": "會用氣體狀的身體纏住獵物，再從皮膚緩緩地注入毒素，使對手變得虛弱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "遇到强风后，气体状的身体转眼间就会被吹散变小。躲过风吹后的鬼斯会聚集在屋檐下。",
+        "zhHant": "遇到強風時，氣體狀的身體轉眼間就會被吹散變小。躲過了風吹的鬼斯會聚集在屋簷下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "稀薄的瓦斯状生命体，被瓦斯包围的话连印度大象也会在2秒内倒下。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "几乎看不见的气体宝可梦，会无声无息地包围目标，使之沉睡。"
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "身体成分的９５％是由瓦斯组成的宝可梦。一旦强风吹过，就会被吹飞。",
+        "zhHant": "身體的９５％是由氣體構成的寶可夢。會被強風吹跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "从毒瓦斯中诞生的宝可梦。即使对手体型庞大，也能用瓦斯将其裹住后打倒。",
+        "zhHant": "從毒氣中誕生的寶可夢。即使是碰上體型大的對手，也能用毒氣裹住將其打倒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "从气体中诞生的生命体。如果被含毒的气体状身体裹住的话，不管是谁都会昏迷过去。",
+        "zhHant": "從氣體中誕生的生命體。若被牠那有毒氣體形成的身體裹住，不管是誰都會昏迷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "能用稀薄气体状的身体潜入任何地方，但只要起风就会被吹跑。",
+        "zhHant": "能用稀薄氣體狀的身體潛入任何地方，但只要起風就會被吹跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "不管对手的体型多大，由气体构成的轻盈身体都可以将其裹住并结束它的性命。",
+        "zhHant": "不管對手的體型多大，由氣體構成的輕薄身體都能裹住對手並結束其性命。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "从气体中诞生的生命体。如果被含毒的气体状身体裹住的话，不管是谁都会昏迷过去。",
+        "zhHant": "從氣體中誕生的生命體。若被牠那有毒氣體形成的身體裹住，不管是誰都會昏迷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "从气体中诞生的生命体。如果被含毒的气体状身体裹住的话，不管是谁都会昏迷过去。",
+        "zhHant": "從氣體中誕生的生命體。若被牠那有毒氣體形成的身體裹住，不管是誰都會昏迷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "不管对手的体型多大，由气体构成的轻盈身体都可以将其裹住并结束它的性命。",
+        "zhHant": "不管對手的體型多大，由氣體構成的輕薄身體都能裹住對手並結束其性命。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "从气体中诞生的生命体。如果被含毒的气体状身体裹住的话，不管是谁都会昏迷过去。",
+        "zhHant": "從氣體中誕生的生命體。若被牠那有毒氣體形成的身體裹住，不管是誰都會昏迷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "遇到强风后，气体状的身体转眼间就会被吹散变小。躲过风吹后的鬼斯会聚集在屋檐下。",
+        "zhHant": "遇到強風時，氣體狀的身體轉眼間就會被吹散變小。躲過了風吹的鬼斯會聚集在屋簷下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "如果在已成废墟的建筑物里亮着怪异的光，说明那里潜藏着鬼斯。",
+        "zhHant": "如果在已成廢墟的建築物裡亮著怪異的光，代表那裡潛藏著鬼斯。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "它的样子几乎看不到，但鬼斯一旦出现，附近就会发出淡淡的甜香味。",
+        "zhHant": "幾乎沒人能看到鬼斯的模樣，但牠在近處出現時，會聞到淡淡的甜香味。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "据说是怨念寄宿在了墓地散发出的气体中，并最终变成了宝可梦。",
+        "zhHant": "據說怨念寄宿在墳場產生的瓦斯裡，最後變成了寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "身体的９５％是毒瓦斯。剩下的５％据说是死于毒瓦斯的死者的灵魂。",
+        "zhHant": "身體的９５％是由毒氣構成。剩下的５％據說是死於毒氣的死者的靈魂。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "它似乎会在没人居住的旧屋子里出现。形状不清，仿佛就像是气体一样。",
+        "zhHant": "似乎會從老舊無人居住的建築物中出現。看起來像是一團氣體，沒有明確的形體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "从气体中诞生的生命体。如果被含毒的气体状身体裹住的话，不管是谁都会昏迷过去。",
+        "zhHant": "從氣體中誕生的生命體。若被牠那有毒氣體形成的身體裹住，不管是誰都會昏迷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "能用稀薄气体状的身体潜入任何地方，但只要起风就会被吹跑。",
+        "zhHant": "能用稀薄氣體狀的身體潛入任何地方，但只要起風就會被吹跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "身体成分的９５％是由瓦斯组成的宝可梦。一旦强风吹过，就会被吹飞。",
+        "zhHant": "身體的９５％是由氣體構成的寶可夢。會被強風吹跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "从毒瓦斯中诞生的宝可梦。即使对手体型庞大，也能用瓦斯将其裹住后打倒。",
+        "zhHant": "從毒氣中誕生的寶可夢。即使是碰上體型大的對手，也能用毒氣裹住將其打倒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "气体状的生命体，难以捉摸。毒性强烈，若吸入它身体的一部分就会立即失去意识，极其危险。",
+        "zhHant": "氣體狀的生物，沒有實體可以捉摸。毒性強烈，若吸入牠身體的一部分就會立即失去意識，極其危險。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "利用气体状的身体缠住猎物，从皮肤缓缓注入毒素，使猎物变得虚弱。",
+        "zhHant": "會用氣體狀的身體纏住獵物，再從皮膚緩緩地注入毒素，使對手變得虛弱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "不管对手的体型多大，由气体构成的轻盈身体都可以将其裹住并结束它的性命。",
+        "zhHant": "不管對手的體型多大，由氣體構成的輕薄身體都能裹住對手並結束其性命。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "从气体中诞生的生命体。如果被含毒的气体状身体裹住的话，不管是谁都会昏迷过去。",
+        "zhHant": "從氣體中誕生的生命體。若被牠那有毒氣體形成的身體裹住，不管是誰都會昏迷。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "鬼斯",
+        "sprite": "092Gastly",
+        "types": [
+          "ghost",
+          "poison"
+        ],
+        "typeNames": [
+          "幽灵",
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "鬼斯通",
+        "sprite": "093Haunter",
+        "types": [
+          "ghost",
+          "poison"
+        ],
+        "typeNames": [
+          "幽灵",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 25,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "耿鬼",
+        "sprite": "094Gengar",
+        "types": [
+          "ghost",
+          "poison"
+        ],
+        "typeNames": [
+          "幽灵",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "092Gastly Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 30,
+      "attack": 35,
+      "defense": 30,
+      "specialAttack": 100,
+      "specialDefense": 35,
+      "speed": 80
+    },
+    "baseStatTotal": 310,
+    "abilityPool": [
+      "飘浮"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "鬼斯",
+    "sourceName": "0092-gastly.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

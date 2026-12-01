@@ -1,0 +1,278 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "sandaconda",
+  "nationalDex": 844,
+  "pageTitle": "沙螺蟒",
+  "names": {
+    "zh": "沙螺蟒",
+    "ja": "サダイジャ",
+    "en": "Sandaconda"
+  },
+  "category": "沙蛇宝可梦",
+  "types": [
+    "ground"
+  ],
+  "typeNames": [
+    "地面"
+  ],
+  "heightM": 3.8,
+  "weightKg": 65.5,
+  "abilities": [
+    {
+      "name": "吐沙",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "蜕皮",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "沙隐",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "龙"
+  ],
+  "catchRate": 120,
+  "baseExperience": 179,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "沙螺蟒外形是一条盘成螺旋形的大蛇，爬行时依然保持打卷的姿态，仅使用身体着地的部位向前推进。颈部颜色较深并呈轮胎状，这是它储存沙子的沙囊。双管枪一样的鼻子可以喷射沙子来抵御敌人。超极巨化的沙螺蟒依然是盘旋的身体，但是它的身子直立了起来，沙囊也变得巨大无比。储存在沙囊中的沙子溢了出来，围绕在它的颈部周围。与卷起的沙子相结合，围绕着身体的沙子超过了100万吨，那身姿仿佛是巨大的龙卷风一样。",
+  "baseStats": {
+    "values": {
+      "hp": 72,
+      "attack": 107,
+      "defense": 125,
+      "specialAttack": 65,
+      "specialDefense": 70,
+      "speed": 71
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 510
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "蜷缩身体后从鼻孔里喷射出１００公斤的沙子。没有了沙子就会变得很懦弱。",
+        "zhHant": "蜷縮身體後從鼻孔裡噴射出１００公斤的沙子。沒有了沙子就會變得很懦弱。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "它之所以会以独特的方式盘绕自己的身体，是为了能更高效地喷射砂囊中的沙子。",
+        "zhHant": "牠之所以會以獨特的方式盤繞自己的身體，是為了能更有效率地噴射沙囊中的沙子。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会把身体伸展到极限，用足以冲走翻斗车的气势喷射出沙子。",
+        "zhHant": "會把身體伸長到極限後，用足以沖走大卡車的氣勢噴射出沙子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "喷出的沙子里混着尖锐的沙砾，那是它用唾液凝固了沙子而成的，形状千奇百怪。",
+        "zhHant": "牠噴出的沙子裡會混著用唾液凝固沙子後形成的尖銳沙礫，形狀千奇百怪。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "沙包蛇",
+        "sprite": "843Silicobra",
+        "types": [
+          "ground"
+        ],
+        "typeNames": [
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "沙螺蟒",
+        "sprite": "844Sandaconda",
+        "types": [
+          "ground"
+        ],
+        "typeNames": [
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "sandaconda-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年8月1日~2020年8月31日\n2022年11月1日至今",
+      "details": null,
+      "contextLabels": [
+        "地面",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "是",
+        "2020年8月1日~2020年8月31日\n2022年11月1日至今"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "sandaconda-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SW",
+      "region": null,
+      "period": "2019年11月15日~2019年12月4日\n2019年12月4日~2020年1月9日\n2019年12月20日~2019年12月25日\n2019年12月31日~2020年1月3日",
+      "details": null,
+      "contextLabels": [
+        "地面",
+        "超极巨化"
+      ],
+      "fields": [
+        "SW",
+        "旷野地带新闻",
+        "是",
+        "2019年11月15日~2019年12月4日\n2019年12月4日~2020年1月9日\n2019年12月20日~2019年12月25日\n2019年12月31日~2020年1月3日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "sandaconda-event-encounter-003",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SW",
+      "region": null,
+      "period": "2019年11月15日~2019年12月4日",
+      "details": null,
+      "contextLabels": [
+        "地面",
+        "超极巨化"
+      ],
+      "fields": [
+        "SW",
+        "旷野地带新闻",
+        "否",
+        "2019年11月15日~2019年12月4日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "sandaconda-event-encounter-004",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SH",
+      "region": null,
+      "period": "2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日",
+      "details": null,
+      "contextLabels": [
+        "地面",
+        "超极巨化"
+      ],
+      "fields": [
+        "SH",
+        "旷野地带新闻",
+        "是",
+        "2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "844Sandaconda.png",
+    "844Sandaconda-Gigantamax.png",
+    "844Sandaconda Dream.png",
+    "844Sandaconda Dream 1.png",
+    "844Sandaconda Dream 2.png",
+    "844Sandaconda-Gigantamax Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 72,
+      "attack": 107,
+      "defense": 125,
+      "specialAttack": 65,
+      "specialDefense": 70,
+      "speed": 71
+    },
+    "baseStatTotal": 510,
+    "abilityPool": [
+      "吐沙",
+      "蜕皮",
+      "沙隐"
+    ],
+    "speciesTags": [
+      "gigantamax",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "沙螺蟒",
+    "sourceName": "0844-sandaconda.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "wynaut",
+  "nationalDex": 360,
+  "pageTitle": "小果然",
+  "names": {
+    "zh": "小果然",
+    "ja": "ソーナノ",
+    "en": "Wynaut"
+  },
+  "category": "开朗宝可梦",
+  "types": [
+    "psychic"
+  ],
+  "typeNames": [
+    "超能力"
+  ],
+  "heightM": 0.6,
+  "weightKg": 14,
+  "abilities": [
+    {
+      "name": "踩影",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "心灵感应",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 125,
+  "baseExperience": 44,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "小果然的身体是蓝色的，身上长着看起来像裙子的长长的毛。还有一个黑色尾巴，尾巴上有个类似眼睛的东西。它有着锯齿状的上唇，眼睛看起来像是眯着。在它的额头上长着蓝色球状物，头的两边有一对长得像耳朵的双手，身下有两个球形的脚。",
+  "baseStats": {
+    "values": {
+      "hp": 95,
+      "attack": 23,
+      "defense": 48,
+      "specialAttack": 23,
+      "specialDefense": 48,
+      "speed": 23
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 260
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "小果然总是一脸笑眯眯的。生气的时候，注意看尾巴，会啪嗒啪嗒地敲击地面。",
+        "zhHant": "小果然總是一臉笑瞇瞇的。當牠生氣的時候，注意看尾巴會發現尾巴啪噠啪噠地敲擊著地面。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "在月夜和伙伴们进行互推游戏。紧紧的推挤会使它的忍耐力变强。这项训练能让它使出猛烈的双倍奉还。",
+        "zhHant": "在月夜和夥伴們玩互相推擠的遊戲。緊緊的推擠會讓牠的忍耐力變強。這是為了使出猛烈的雙倍奉還的訓練。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "最喜欢吃甜的零食，能以长得像耳朵的双手灵活地拿取。会被香味引诱而聚集在果园里。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "通过与伙伴们进行互推游戏，练就了很强的忍耐力。非常喜欢吃甘甜的水果。",
+        "zhHant": "透過和夥伴們玩互相推擠的遊戲，練就了很強的忍耐力。最喜歡吃香甜的水果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "和大群伙伴一起行动，通过和伙伴彼此推挤来锻炼自己的忍耐力。",
+        "zhHant": "和大群夥伴一起行動，透過和夥伴彼此推擠來鍛鍊自己的忍耐力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "通过与伙伴们进行互推游戏，练就了很强的忍耐力。非常喜欢吃甘甜的水果。",
+        "zhHant": "透過和夥伴們玩互相推擠的遊戲，練就了很強的忍耐力。最喜歡吃香甜的水果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "具有集体行动的习性。睡觉的时候会聚集在洞窟中，和伙伴们把身体挨在一起。",
+        "zhHant": "具有集體行動的習性。睡覺的時候會在洞窟中和夥伴們把身體挨在一起。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "通过与伙伴们进行互推游戏，练就了很强的忍耐力。非常喜欢吃甘甜的水果。",
+        "zhHant": "透過和夥伴們玩互相推擠的遊戲，練就了很強的忍耐力。最喜歡吃香甜的水果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "具有集体行动的习性。睡觉的时候会聚集在洞窟中，和伙伴们把身体挨在一起。",
+        "zhHant": "具有集體行動的習性。睡覺的時候會在洞窟中和夥伴們把身體挨在一起。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "通过与伙伴们进行互推游戏，练就了很强的忍耐力。非常喜欢吃甘甜的水果。",
+        "zhHant": "透過和夥伴們玩互相推擠的遊戲，練就了很強的忍耐力。最喜歡吃香甜的水果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "小果然总是一脸笑眯眯的。生气的时候，注意看尾巴，会啪嗒啪嗒地敲击地面。",
+        "zhHant": "小果然總是一臉笑瞇瞇的。當牠生氣的時候，注意看尾巴會發現尾巴啪噠啪噠地敲擊著地面。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "在月夜和伙伴们进行互推游戏。紧紧的推挤会使它的忍耐力变强。这项训练能让它使出猛烈的双倍奉还。",
+        "zhHant": "在月夜和夥伴們玩互相推擠的遊戲。緊緊的推擠會讓牠的忍耐力變強。這是為了使出猛烈的雙倍奉還的訓練。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "和大群伙伴一起行动，通过和伙伴彼此推挤来锻炼自己的忍耐力。",
+        "zhHant": "和大群夥伴一起行動，透過和夥伴彼此推擠來鍛鍊自己的忍耐力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "具有集体行动的习性。睡觉的时候会聚集在洞窟中，和伙伴们把身体挨在一起。",
+        "zhHant": "具有集體行動的習性。睡覺的時候會在洞窟中和夥伴們把身體挨在一起。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "通过与伙伴们进行互推游戏，练就了很强的忍耐力。非常喜欢吃甘甜的水果。",
+        "zhHant": "透過和夥伴們玩互相推擠的遊戲，練就了很強的忍耐力。最喜歡吃香甜的水果。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Incense",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小果然",
+        "sprite": "360Wynaut",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "果然翁",
+        "sprite": "202Wobbuffet",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 15,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "wynaut-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可公园的小果然",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2005年3月18日~2005年5月8日",
+      "details": "蛋活动赠送，挠痒",
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "宝可公园的小果然",
+        "5",
+        "主角",
+        "RSEFRLG",
+        "日版",
+        "2005年3月18日~2005年5月8日",
+        "蛋活动赠送，挠痒"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "360Wynaut Dream.png",
+    "360Wynaut Dream 1.png",
+    "360Wynaut Dream 2.png",
+    "360Wynaut Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 95,
+      "attack": 23,
+      "defense": 48,
+      "specialAttack": 23,
+      "specialDefense": 48,
+      "speed": 23
+    },
+    "baseStatTotal": 260,
+    "abilityPool": [
+      "踩影",
+      "心灵感应"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "小果然",
+    "sourceName": "0360-wynaut.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

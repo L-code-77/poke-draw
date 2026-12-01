@@ -1,0 +1,639 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "machamp",
+  "nationalDex": 68,
+  "pageTitle": "怪力",
+  "names": {
+    "zh": "怪力",
+    "ja": "カイリキー",
+    "en": "Machamp"
+  },
+  "category": "怪力宝可梦",
+  "types": [
+    "fighting"
+  ],
+  "typeNames": [
+    "格斗"
+  ],
+  "heightM": 1.6,
+  "weightKg": 130,
+  "abilities": [
+    {
+      "name": "毅力",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "无防守",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "不屈之心",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "人型"
+  ],
+  "catchRate": 45,
+  "baseExperience": 193,
+  "eggCycles": 20,
+  "genderCode": 63,
+  "color": "灰",
+  "summary": "怪力为外表和人类相似的宝可梦。牠有着浅蓝色的皮肤，骨骼和肌肉的结构与人类十分接近。它也佩戴了金色的腰带，并且拥有类似三角短裤的黑色花纹。它手臂上的红色痕迹消失了，多了一双手，脚分为两趾。它头上仍有三片瓦状凸起。眼睛为红褐色并有黑色的瞳孔，长着白色的厚嘴唇，没有耳朵和鼻子。超极巨化怪力依然是四只手臂，但是四只手臂的前段有了纹路，同时超极巨化怪力的皮肤颜色也变得暗淡起来，它的腿部基本上变成了黑色，腰带上的图案也发生了变化，它的头部变化不大，但是眼睛散发着光芒，超极巨化怪力体型变得更加强壮，超极巨化的云朵缠绕在腰间。",
+  "baseStats": {
+    "values": {
+      "hp": 90,
+      "attack": 130,
+      "defense": 80,
+      "specialAttack": 65,
+      "specialDefense": 85,
+      "speed": 55
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 505
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "发达的４条手臂能在２秒内打出１０００拳。",
+        "zhHant": "發達的４條手臂能在２秒內打出１０００拳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "浑身上下都是傲人的肌肉，可以一拳就让倒霉的对手飞越地平线。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "仅靠１只手臂的力量便可推动一座山。４只手一起可以打出极为强力的拳击。",
+        "zhHant": "每隻手臂都有著足以推動一座山的力量，會用４隻手臂使出威力驚人的拳擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "能够迅速活动４只手臂，从各个角度毫不停歇地使出拳击或手刀。",
+        "zhHant": "能夠迅速活動４隻手臂，從各種角度毫不停歇地使出拳擊或手刀。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "用４条手臂摁住对手的手脚，并剥夺对方的自由后，就会将其扔飞到地平线的另一端。",
+        "zhHant": "會用４條手臂按住對手的手腳，讓對方失去行動自由，然後把對手扔飛到地平線的另一端。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "４只手臂在思考之前就会反射性地行动，使出多发拳击。",
+        "zhHant": "４隻手臂在思考之前就會反射性地行動，使出多發拳擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "有着可以扔飞一切东西的力量，但如果是做细活，手臂就会缠在一起。身体会比大脑先一步行动。",
+        "zhHant": "有著能夠扔飛一切東西的力量，但要做細微的動作時手臂會纏在一起。身體會比大腦先一步行動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "精通了所有格斗技的宝可梦。如果被它的４条手臂抓住就完了。会被扔飞到地平线的另一端。",
+        "zhHant": "精通了所有格鬥技的寶可夢。如果被牠的４條手臂抓住就完了。會被扔飛到地平線的另一端。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "由4支手臂所使出的拳击与空手劈，想要抵挡是不可能的事。遇到强敌就会燃起斗志。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "发达的４条手臂能在２秒内打出１０００拳。",
+        "zhHant": "發達的４條手臂能在２秒內打出１０００拳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "浑身上下都是傲人的肌肉，可以一拳就让倒霉的对手飞越地平线。"
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "能用快到看不清的速度挥动４条手臂，在２秒内打出１０００拳。",
+        "zhHant": "能夠用迅雷不及掩耳的速度活動４隻手臂，在２秒內打出１０００拳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "虽然它能使出只要一击就能打飞电车的拳击，但却很不擅长需要用到手指的工作。",
+        "zhHant": "雖然牠的拳擊擁有一發就能打飛電車的威力，但卻相當不擅長需要用到手指的工作。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "用４只强有力的手臂以令人目不暇接的速度出拳、空手劈。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "能够迅速活动４只手臂，从各个角度毫不停歇地使出拳击或手刀。",
+        "zhHant": "能夠迅速活動４隻手臂，從各種角度毫不停歇地使出拳擊或手刀。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "用４条手臂摁住对手的手脚，并剥夺对方的自由后，就会将其扔飞到地平线的另一端。",
+        "zhHant": "會用４條手臂按住對手的手腳，讓對方失去行動自由，然後把對手扔飛到地平線的另一端。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "用４只强有力的手臂以令人目不暇接的速度出拳、空手劈。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "用４只强有力的手臂以令人目不暇接的速度出拳、空手劈。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "发达的４条手臂能在２秒内打出１０００拳。",
+        "zhHant": "發達的４條手臂能在２秒內打出１０００拳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "用４条手臂摁住对手的手脚，并剥夺对方的自由后，就会将其扔飞到地平线的另一端。",
+        "zhHant": "會用４條手臂按住對手的手腳，讓對方失去行動自由，然後把對手扔飛到地平線的另一端。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "有着可以扔飞一切东西的力量，但如果是做细活，手臂就会缠在一起。身体会比大脑先一步行动。",
+        "zhHant": "有著能夠扔飛一切東西的力量，但要做細微的動作時手臂會纏在一起。身體會比大腦先一步行動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "精通了所有格斗技的宝可梦。如果被它的４条手臂抓住就完了。会被扔飞到地平线的另一端。",
+        "zhHant": "精通了所有格鬥技的寶可夢。如果被牠的４條手臂抓住就完了。會被扔飛到地平線的另一端。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "使出百万吨级的拳击，将阻挡的敌人击飞到地平线的另一端。",
+        "zhHant": "能使出百萬噸級的拳擊，將擋路的敵人擊飛到地平線的另一端。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "即使是翻斗车也能轻松举起。但是手指很笨拙，所以细微的工作完全不行。",
+        "zhHant": "即使是大卡車也能輕鬆舉起。但是手指很笨拙，所以細微的工作完全不行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "会用４只手臂捉住对手，并将其勒成一个复杂的形状。人称怪力式固定技。",
+        "zhHant": "會用４隻手臂捉住對手，把對手扭成複雜的姿勢，人們稱呼這招為怪力特技。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "４只手臂攻守兼备。据说它精通这世上所有的格斗技。",
+        "zhHant": "４隻手臂能夠同時兼顧進攻與防守。據說牠精通這世上所有的格鬥技。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "仅靠１只手臂的力量便可推动一座山。４只手一起可以打出极为强力的拳击。",
+        "zhHant": "每隻手臂都有著足以推動一座山的力量，會用４隻手臂使出威力驚人的拳擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "能够迅速活动４只手臂，从各个角度毫不停歇地使出拳击或手刀。",
+        "zhHant": "能夠迅速活動４隻手臂，從各種角度毫不停歇地使出拳擊或手刀。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "４只手臂在思考之前就会反射性地行动，使出多发拳击。",
+        "zhHant": "４隻手臂在思考之前就會反射性地行動，使出多發拳擊。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "能用快到看不清的速度挥动４条手臂，在２秒内打出１０００拳。",
+        "zhHant": "能夠用迅雷不及掩耳的速度活動４隻手臂，在２秒內打出１０００拳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "虽然它能使出只要一击就能打飞电车的拳击，但却很不擅长需要用到手指的工作。",
+        "zhHant": "雖然牠的拳擊擁有一發就能打飛電車的威力，但卻相當不擅長需要用到手指的工作。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "四只手臂在肉搏战中毫无死角。能在瞬间击出千发以上的拳击压倒对手，是当之无愧的豪杰。",
+        "zhHant": "四隻手臂在肉搏戰中毫無死角。能在瞬間擊出千發以上的拳擊壓倒對手，是當之無愧的豪傑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "用４条手臂摁住对手的手脚，并剥夺对方的自由后，就会将其扔飞到地平线的另一端。",
+        "zhHant": "會用４條手臂按住對手的手腳，讓對方失去行動自由，然後把對手扔飛到地平線的另一端。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "腕力",
+        "sprite": "066Machop",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "豪力",
+        "sprite": "067Machoke",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 28,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "怪力",
+        "sprite": "068Machamp",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "machamp-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "交换&自然之力周活动#周期活动的怪力|周期活动的怪力",
+      "levelText": "30",
+      "originalTrainer": "PCNYc\nPCNYd",
+      "games": "RS",
+      "region": "美版",
+      "period": "2004年8月21日~2004年8月27日",
+      "details": "5%概率携带讲究头带",
+      "contextLabels": [
+        "格斗"
+      ],
+      "fields": [
+        "交换&自然之力周活动#周期活动的怪力|周期活动的怪力",
+        "30",
+        "PCNYc\nPCNYd",
+        "RS",
+        "美版",
+        "2004年8月21日~2004年8月27日",
+        "5%概率携带讲究头带"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "machamp-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "EXPO道馆的怪力",
+      "levelText": "39",
+      "originalTrainer": "Ｄｒ．シャイ",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2015年11月19日~2015年12月7日",
+      "details": "雄性，勤奋，携带星星碎片",
+      "contextLabels": [
+        "格斗"
+      ],
+      "fields": [
+        "EXPO道馆的怪力",
+        "39",
+        "Ｄｒ．シャイ",
+        "XYORAS",
+        "日版",
+        "2015年11月19日~2015年12月7日",
+        "雄性，勤奋，携带星星碎片"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "machamp-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "世锦赛的怪力",
+      "levelText": "50",
+      "originalTrainer": "ScreenPeekaz",
+      "games": "ORAS",
+      "region": "欧美版",
+      "period": "2016年5月14日~2016年5月15日\n2016年5月21日~2016年5月22日\n2016年6月11日~2016年6月12日\n2016年7月1日~2016年7月3日\n2016年7月2日~2016年7月3日",
+      "details": "雄性，异色，固执，携带文柚果",
+      "contextLabels": [
+        "格斗"
+      ],
+      "fields": [
+        "世锦赛的怪力",
+        "50",
+        "ScreenPeekaz",
+        "ORAS",
+        "欧美版",
+        "2016年5月14日~2016年5月15日\n2016年5月21日~2016年5月22日\n2016年6月11日~2016年6月12日\n2016年7月1日~2016年7月3日\n2016年7月2日~2016年7月3日",
+        "雄性，异色，固执，携带文柚果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "machamp-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "吉田沙保里的怪力",
+      "levelText": "34",
+      "originalTrainer": "サオリ",
+      "games": "SM",
+      "region": "日版",
+      "period": "2017年2月8日~2017年2月28日",
+      "details": "雌性",
+      "contextLabels": [
+        "格斗"
+      ],
+      "fields": [
+        "吉田沙保里的怪力",
+        "34",
+        "サオリ",
+        "SM",
+        "日版",
+        "2017年2月8日~2017年2月28日",
+        "雌性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "machamp-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "企划活动礼物的怪力",
+      "levelText": "--",
+      "originalTrainer": "Champions",
+      "games": "所有版本",
+      "region": "2026年4月8日~2026年8月31日",
+      "period": "雄性，固执",
+      "details": null,
+      "contextLabels": [
+        "格斗"
+      ],
+      "fields": [
+        "企划活动礼物的怪力",
+        "--",
+        "Champions",
+        "所有版本",
+        "2026年4月8日~2026年8月31日",
+        "雄性，固执"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "machamp-event-encounter-006",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年3月9日~2020年3月18日\n2020年3月19日~2020年3月25日\n2021年2月1日~2021年2月3日\n2021年2月27日~2021年2月28日\n2022年11月1日至今",
+      "details": null,
+      "contextLabels": [
+        "格斗",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "是",
+        "2020年3月9日~2020年3月18日\n2020年3月19日~2020年3月25日\n2021年2月1日~2021年2月3日\n2021年2月27日~2021年2月28日\n2022年11月1日至今"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "machamp-event-encounter-007",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年3月9日~2020年3月18日",
+      "details": null,
+      "contextLabels": [
+        "格斗",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年3月9日~2020年3月18日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "machamp-event-encounter-008",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SH",
+      "region": null,
+      "period": "2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日",
+      "details": null,
+      "contextLabels": [
+        "格斗",
+        "超极巨化"
+      ],
+      "fields": [
+        "SH",
+        "旷野地带新闻",
+        "是",
+        "2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "068Machamp.png",
+    "068Machamp-Gigantamax.png",
+    "068Machamp Dream.png",
+    "068Machamp Dream 1.png",
+    "068Machamp Dream 2.png",
+    "068Machamp-Gigantamax Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 90,
+      "attack": 130,
+      "defense": 80,
+      "specialAttack": 65,
+      "specialDefense": 85,
+      "speed": 55
+    },
+    "baseStatTotal": 505,
+    "abilityPool": [
+      "毅力",
+      "无防守",
+      "不屈之心"
+    ],
+    "speciesTags": [
+      "gigantamax",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "怪力",
+    "sourceName": "0068-machamp.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

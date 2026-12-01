@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "seviper",
+  "nationalDex": 336,
+  "pageTitle": "饭匙蛇",
+  "names": {
+    "zh": "饭匙蛇",
+    "ja": "ハブネーク",
+    "en": "Seviper"
+  },
+  "category": "牙蛇宝可梦",
+  "types": [
+    "poison"
+  ],
+  "typeNames": [
+    "毒"
+  ],
+  "heightM": 2.7,
+  "weightKg": 52.5,
+  "abilities": [
+    {
+      "name": "蜕皮",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "穿透",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "龙"
+  ],
+  "catchRate": 90,
+  "baseExperience": 165,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黑",
+  "summary": "饭匙蛇是一条黑色的蛇，它的下颚是金色的。饭匙蛇的头部和背部分布有金色的铠甲，腹部有六个金色小钮。它有着锐利的红色獠牙和刀锋一般的尾巴。",
+  "baseStats": {
+    "values": {
+      "hp": 73,
+      "attack": 100,
+      "defense": 60,
+      "specialAttack": 100,
+      "specialDefense": 60,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 458
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "祖祖辈辈与猫鼬斩战斗至今。身上的伤痕是激战的印记。会用锋利的尾巴进行攻击。",
+        "zhHant": "代代與貓鼬斬交戰至今。身上的傷痕是激戰的印記。會用鋒利的尾巴進行攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "在用如刀刃般的尾巴切开敌人的同时，会将渗出的剧毒撒向对方。一直在和宿敌猫鼬斩战斗。",
+        "zhHant": "用刀刃般的尾巴劈裂敵人的同時，將滲出的劇毒灑向對方。與宿敵貓鼬斬不停交戰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "与猫鼬斩是永远的死对头。牠会以那能分泌剧毒的尾部刀刃，来与行动十分迅速的猫鼬斩对抗。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "会用坚硬的岩石来打磨刀刃般的尾巴。会躲在草丛里，趁猎物靠近时用毒牙袭击。",
+        "zhHant": "平時都用堅硬的岩石來打磨刀刃般的尾巴。會躲在樹叢裡，然後趁獵物靠近時用毒牙襲擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "祖祖辈辈与猫鼬斩战斗至今。用岩石打磨尾巴上的刀刃，为战斗做好准备。",
+        "zhHant": "代代與貓鼬斬交戰至今。會用岩石打磨尾巴上的刀刃，為對戰做好準備。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "会用渗出剧毒的锋利尾巴来对抗敏捷的猫鼬斩。",
+        "zhHant": "用滲出劇毒的鋒利尾巴來對抗敏捷的貓鼬斬。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "祖祖辈辈与猫鼬斩战斗至今。用岩石打磨尾巴上的刀刃，为战斗做好准备。",
+        "zhHant": "代代與貓鼬斬交戰至今。會用岩石打磨尾巴上的刀刃，為對戰做好準備。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "因为一直在用岩石打磨尾巴上的刀刃，所以异常锋利。和猫鼬斩是死对头。",
+        "zhHant": "總是用岩石打磨尾巴上的刀刃，所以刀刃非常鋒利。和貓鼬斬是死對頭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会用渗出剧毒的锋利尾巴来对抗敏捷的猫鼬斩。",
+        "zhHant": "用滲出劇毒的鋒利尾巴來對抗敏捷的貓鼬斬。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "因为一直在用岩石打磨尾巴上的刀刃，所以异常锋利。和猫鼬斩是死对头。",
+        "zhHant": "總是用岩石打磨尾巴上的刀刃，所以刀刃非常鋒利。和貓鼬斬是死對頭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "祖祖辈辈与猫鼬斩战斗至今。身上的伤痕是激战的印记。会用锋利的尾巴进行攻击。",
+        "zhHant": "代代與貓鼬斬交戰至今。身上的傷痕是激戰的印記。會用鋒利的尾巴進行攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "在用如刀刃般的尾巴切开敌人的同时，会将渗出的剧毒撒向对方。一直在和宿敌猫鼬斩战斗。",
+        "zhHant": "用刀刃般的尾巴劈裂敵人的同時，將滲出的劇毒灑向對方。與宿敵貓鼬斬不停交戰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "祖祖辈辈与猫鼬斩战斗至今。用岩石打磨尾巴上的刀刃，为战斗做好准备。",
+        "zhHant": "代代與貓鼬斬交戰至今。會用岩石打磨尾巴上的刀刃，為對戰做好準備。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会用坚硬的岩石来打磨刀刃般的尾巴。会躲在草丛里，趁猎物靠近时用毒牙袭击。",
+        "zhHant": "平時都用堅硬的岩石來打磨刀刃般的尾巴。會躲在樹叢裡，然後趁獵物靠近時用毒牙襲擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "因为一直在用岩石打磨尾巴上的刀刃，所以异常锋利。和猫鼬斩是死对头。",
+        "zhHant": "總是用岩石打磨尾巴上的刀刃，所以刀刃非常鋒利。和貓鼬斬是死對頭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会用渗出剧毒的锋利尾巴来对抗敏捷的猫鼬斩。",
+        "zhHant": "用滲出劇毒的鋒利尾巴來對抗敏捷的貓鼬斬。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "饭匙蛇",
+        "sprite": "336Seviper",
+        "types": [
+          "poison"
+        ],
+        "typeNames": [
+          "毒"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "seviper-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "纽约ＰＣ的饭匙蛇",
+      "levelText": "18",
+      "originalTrainer": "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+      "games": "RS",
+      "region": "美版",
+      "period": "2003年12月25日",
+      "details": null,
+      "contextLabels": [
+        "毒"
+      ],
+      "fields": [
+        "纽约ＰＣ的饭匙蛇",
+        "18",
+        "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+        "RS",
+        "美版",
+        "2003年12月25日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "seviper-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的饭匙蛇",
+      "levelText": "10",
+      "originalTrainer": "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年3月21日~2006年4月9日",
+      "details": "雄性",
+      "contextLabels": [
+        "毒"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的饭匙蛇",
+        "10",
+        "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年3月21日~2006年4月9日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "336Seviper Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 73,
+      "attack": 100,
+      "defense": 60,
+      "specialAttack": 100,
+      "specialDefense": 60,
+      "speed": 65
+    },
+    "baseStatTotal": 458,
+    "abilityPool": [
+      "蜕皮",
+      "穿透"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "饭匙蛇",
+    "sourceName": "0336-seviper.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

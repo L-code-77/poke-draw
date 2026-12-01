@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "forretress",
+  "nationalDex": 205,
+  "pageTitle": "佛烈托斯",
+  "names": {
+    "zh": "佛烈托斯",
+    "ja": "フォレトス",
+    "en": "Forretress"
+  },
+  "category": "蓑衣虫宝可梦",
+  "types": [
+    "bug",
+    "steel"
+  ],
+  "typeNames": [
+    "虫",
+    "钢"
+  ],
+  "heightM": 1.2,
+  "weightKg": 125.8,
+  "abilities": [
+    {
+      "name": "结实",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "防尘",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 75,
+  "baseExperience": 118,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "佛烈托斯没有可见的四肢，被两个粉红色的外壳包裹着，上面有不平的凹槽。牠外壳下还有第二个红色的壳，红色的壳沿着中线有着一条小缝可以看到它的眼睛。四个管子一样的突起从佛烈托斯的红色外壳的四角处伸出。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 90,
+      "defense": 140,
+      "specialAttack": 60,
+      "specialDefense": 60,
+      "speed": 40
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 465
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "全身包裹着如钢铁般坚硬的壳。内部的真面目无人知晓。",
+        "zhHant": "全身覆蓋著有如鋼鐵般堅硬的殼。殼裡的真面目至今不明。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "紧紧贴在树上一动不动。会撒出坚硬的外壳碎片赶走接近者。",
+        "zhHant": "緊緊貼在樹上一動也不動。會撒出堅硬外殼的碎片趕走接近者。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "会贴在粗大的树干上。一旦察觉到了什么，就会射出外壳的碎片。",
+        "zhHant": "總是貼著在粗大的樹幹上。一旦察覺到了什麼，就會射出外殼的碎片。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "本体在钢铁外壳的里面。虽然捕捉猎物时会打开外壳，但速度太快无法看清里面的正身。",
+        "zhHant": "本體在鋼鐵外殼的裡面。雖然捕捉獵物時會打開外殼，但速度太快無法看清裡面的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "全身包裹着如钢铁般坚硬的壳。内部的真面目无人知晓。",
+        "zhHant": "全身覆蓋著有如鋼鐵般堅硬的殼。殼裡的真面目至今不明。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "紧紧贴在树上一动不动。会撒出坚硬的外壳碎片赶走接近者。",
+        "zhHant": "緊緊貼在樹上一動也不動。會撒出堅硬外殼的碎片趕走接近者。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "被钢铁外壳保护着。虽然眼睛会从缝隙里向外窥视，但里面的正身是什么仍是个谜。",
+        "zhHant": "被鋼鐵外殼保護著。雖然眼睛會從縫隙裡向外窺視，但殼的裡面到底是什麼樣子仍是個謎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "全身包裹着如钢铁般坚硬的壳。内部的真面目无人知晓。",
+        "zhHant": "全身覆蓋著有如鋼鐵般堅硬的殼。殼裡的真面目至今不明。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "紧紧贴在树上一动不动。会撒出坚硬的外壳碎片赶走接近者。",
+        "zhHant": "緊緊貼在樹上一動也不動。會撒出堅硬外殼的碎片趕走接近者。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "被钢铁外壳保护着。虽然眼睛会从缝隙里向外窥视，但里面的正身是什么仍是个谜。",
+        "zhHant": "被鋼鐵外殼保護著。雖然眼睛會從縫隙裡向外窺視，但殼的裡面到底是什麼樣子仍是個謎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "被钢铁外壳保护着。虽然眼睛会从缝隙里向外窥视，但里面的正身是什么仍是个谜。",
+        "zhHant": "被鋼鐵外殼保護著。雖然眼睛會從縫隙裡向外窺視，但殼的裡面到底是什麼樣子仍是個謎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "被钢铁外壳保护着。虽然眼睛会从缝隙里向外窥视，但里面的正身是什么仍是个谜。",
+        "zhHant": "被鋼鐵外殼保護著。雖然眼睛會從縫隙裡向外窺視，但殼的裡面到底是什麼樣子仍是個謎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "紧紧贴在树上一动不动。会撒出坚硬的外壳碎片赶走接近者。",
+        "zhHant": "緊緊貼在樹上一動也不動。會撒出堅硬外殼的碎片趕走接近者。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "本体在钢铁外壳的里面。虽然捕捉猎物时会打开外壳，但速度太快无法看清里面的正身。",
+        "zhHant": "本體在鋼鐵外殼的裡面。雖然捕捉獵物時會打開外殼，但速度太快無法看清裡面的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "只要一有东西靠近，它就会射出钢铁外壳的碎片进行攻击。这是一种无意识的条件反射。",
+        "zhHant": "只要有東西靠近，牠就會發射鋼鐵外殼的碎片來攻擊。這是一種與意識無關的條件反射。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "仅在吞下猎物的瞬间，壳里面的身体才会出现，但至今仍未有人或宝可梦见过其真面目。",
+        "zhHant": "只有在吞下獵物的瞬間，殼裡的身體才會出現。至今還沒有人見過牠的真面目。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "被钢铁外壳保护着。虽然眼睛会从缝隙里向外窥视，但里面的正身是什么仍是个谜。",
+        "zhHant": "被鋼鐵外殼保護著。雖然眼睛會從縫隙裡向外窺視，但殼的裡面到底是什麼樣子仍是個謎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会贴在粗大的树干上。一旦察觉到了什么，就会射出外壳的碎片。",
+        "zhHant": "總是貼著在粗大的樹幹上。一旦察覺到了什麼，就會射出外殼的碎片。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "全身包裹着如钢铁般坚硬的壳。内部的真面目无人知晓。",
+        "zhHant": "全身覆蓋著有如鋼鐵般堅硬的殼。殼裡的真面目至今不明。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "榛果球",
+        "sprite": "204Pineco",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "虫"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "佛烈托斯",
+        "sprite": "205Forretress",
+        "types": [
+          "bug",
+          "steel"
+        ],
+        "typeNames": [
+          "虫",
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 31,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "205Forretress Dream.png",
+    "205Forretress Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 90,
+      "defense": 140,
+      "specialAttack": 60,
+      "specialDefense": 60,
+      "speed": 40
+    },
+    "baseStatTotal": 465,
+    "abilityPool": [
+      "结实",
+      "防尘"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "佛烈托斯",
+    "sourceName": "0205-forretress.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

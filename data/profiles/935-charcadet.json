@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "charcadet",
+  "nationalDex": 935,
+  "pageTitle": "炭小侍",
+  "names": {
+    "zh": "炭小侍",
+    "ja": "カルボウ",
+    "en": "Charcadet"
+  },
+  "category": "小火星宝可梦",
+  "types": [
+    "fire"
+  ],
+  "typeNames": [
+    "火"
+  ],
+  "heightM": 0.6,
+  "weightKg": 10.5,
+  "abilities": [
+    {
+      "name": "引火",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "火焰之躯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "人型"
+  ],
+  "catchRate": 90,
+  "baseExperience": null,
+  "eggCycles": 35,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "炭小侍是生命寄宿在燃烧的木炭上而变成的宝可梦。它会使用操纵火焰的招式，自古以来就一直都是深受人类重视的宝可梦。它喜欢吃油脂含量高的树果。即使面对强敌，它也会以燃烧的斗志来迎战。一旦进入战斗状态，火力就会上升至1000摄氏度。\n{|class=\"bd-火 bgl-火 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-火 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-火 bw-2\"|64px||class=\"bgwhite roundy bl-火 bw-2\"|64px||class=\"bgwhite roundy bl-火 bw-2\"|64px||class=\"bgwhite roundy bl-火 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 50,
+      "defense": 40,
+      "specialAttack": 50,
+      "specialDefense": 40,
+      "speed": 35
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 255
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "生命寄宿在燃烧的木炭上，变成了宝可梦。即使面对强敌，也会以燃烧的斗志来迎战。",
+        "zhHant": "生命寄宿在燃燒的木炭上變成了寶可夢。即使敵人再強，也會以燃燒的鬥志迎面而戰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "一旦进入战斗状态，火力就会上升至摄氏１０００度。喜欢吃油脂含量高的树果。",
+        "zhHant": "在進入戰鬥狀態後，火力會上升至攝氏１０００度。喜歡吃油脂含量高的樹果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会使用操纵火焰的招式，自古以来就一直都是深受人类重视的宝可梦。",
+        "zhHant": "擁有操縱火焰的招式，是從遙遠的過去就備受人們珍惜的寶可夢。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "炭小侍",
+        "sprite": "935Charcadet",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "红莲铠骑",
+        "sprite": "936Armarouge",
+        "types": [
+          "fire",
+          "psychic"
+        ],
+        "typeNames": [
+          "火",
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Item",
+          "level": null,
+          "item": "庆祝之铠",
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "charcadet-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "生日的宝可梦（第九世代）#生日的炭小侍|生日的炭小侍",
+      "levelText": "5",
+      "originalTrainer": "ポケセン\nPokéCenter\n寶可夢中心",
+      "games": "SV",
+      "region": "所有版本",
+      "period": "2023年11月1日~2024年10月31日",
+      "details": null,
+      "contextLabels": [
+        "火",
+        "火"
+      ],
+      "fields": [
+        "生日的宝可梦（第九世代）#生日的炭小侍|生日的炭小侍",
+        "5",
+        "ポケセン\nPokéCenter\n寶可夢中心",
+        "SV",
+        "所有版本",
+        "2023年11月1日~2024年10月31日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "935Charcadet Dream.png",
+    "935Charcadet Dream 1.png",
+    "935Charcadet Dream 2.png",
+    "935Charcadet Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 50,
+      "defense": 40,
+      "specialAttack": 50,
+      "specialDefense": 40,
+      "speed": 35
+    },
+    "baseStatTotal": 255,
+    "abilityPool": [
+      "引火",
+      "火焰之躯"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "炭小侍",
+    "sourceName": "0935-charcadet.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

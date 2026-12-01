@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "blitzle",
+  "nationalDex": 522,
+  "pageTitle": "斑斑马",
+  "names": {
+    "zh": "斑斑馬",
+    "ja": "シママ",
+    "en": "Blitzle"
+  },
+  "category": "带电宝可梦",
+  "types": [
+    "electric"
+  ],
+  "typeNames": [
+    "电"
+  ],
+  "heightM": 0.8,
+  "weightKg": 29.8,
+  "abilities": [
+    {
+      "name": "避雷针",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "电气引擎",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "食草",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 190,
+  "baseExperience": 59,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黑",
+  "summary": "斑斑马全身的皮肤是黑色的，有着白色的锯齿状花纹。斑斑马有著黄色眼白，蓝色瞳仁的眼睛。嘴上方明显凸出的黑色部分是斑斑马的鼻子。白色的锯齿状背刺般的鬃毛從後背一直延伸到頭頂，仿佛一条电光状的白角。頭頂一雙立起的黑边耳朵，在耳朵的内部是蓝色的皮肤颜色。斑斑马的身上有纵横均匀的白色条纹，多分布于脖子于身体交接的部位，同样其的后腿上也有两条白色斑纹。短小的刺状白色的尾巴長在身後，身体下方是四条修长的腿，脚尖处的蹄子是白色的，蹄子顶端为黑色。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 60,
+      "defense": 32,
+      "specialAttack": 50,
+      "specialDefense": 32,
+      "speed": 76
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 295
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "如果放电，鬃毛就会发光。会通过鬃毛的发光方式来和伙伴进行沟通。",
+        "zhHant": "放電時鬃毛會發光。利用鬃毛發光方式的變化和夥伴們交流。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "天空雷雨云密布时就会出现。用鬃毛捕捉雷电，储存电力。",
+        "zhHant": "當天空雷雲密佈時就會出現。會用鬃毛捕捉雷電，儲存電力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "如果放电，鬃毛就会发光。通过鬃毛闪耀的次数和节奏与伙伴对话。",
+        "zhHant": "放電時鬃毛會發光。利用鬃毛閃爍的次數及節奏與夥伴交談。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "天空雷雨云密布时就会出现。用鬃毛捕捉雷电，储存电力。",
+        "zhHant": "當天空雷雲密佈時就會出現。會用鬃毛捕捉雷電，儲存電力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "如果放电，鬃毛就会发光。通过鬃毛闪耀的次数和节奏与伙伴对话。",
+        "zhHant": "放電時鬃毛會發光。利用鬃毛閃爍的次數及節奏與夥伴交談。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "天空雷雨云密布时就会出现。用鬃毛捕捉雷电，储存电力。",
+        "zhHant": "當天空雷雲密佈時就會出現。會用鬃毛捕捉雷電，儲存電力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "如果放电，鬃毛就会发光。通过鬃毛闪耀的次数和节奏与伙伴对话。",
+        "zhHant": "放電時鬃毛會發光。利用鬃毛閃爍的次數及節奏與夥伴交談。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "用心跳来发电。受惊导致心跳加速时，电压也会随之上升。",
+        "zhHant": "用心跳來發電。因受驚導致心跳加快時，電壓也會跟著上升。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "喜欢经常发生落雷的地方。会用鬃毛接住雷电，将电力储存到身体中。",
+        "zhHant": "喜歡經常發生落雷的土地。會用鬃毛接下雷電，把電力儲存到體內。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "斑斑马",
+        "sprite": "522Blitzle",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "雷电斑马",
+        "sprite": "523Zebstrika",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 27,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "522Blitzle Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 60,
+      "defense": 32,
+      "specialAttack": 50,
+      "specialDefense": 32,
+      "speed": 76
+    },
+    "baseStatTotal": 295,
+    "abilityPool": [
+      "避雷针",
+      "电气引擎",
+      "食草"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "斑斑马",
+    "sourceName": "0522-blitzle.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

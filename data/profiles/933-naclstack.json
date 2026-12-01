@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "naclstack",
+  "nationalDex": 933,
+  "pageTitle": "盐石垒",
+  "names": {
+    "zh": "鹽石壘",
+    "ja": "ジオヅム",
+    "en": "Naclstack"
+  },
+  "category": "岩盐宝可梦",
+  "types": [
+    "rock"
+  ],
+  "typeNames": [
+    "岩石"
+  ],
+  "heightM": 0.6,
+  "weightKg": 105,
+  "abilities": [
+    {
+      "name": "洁净之盐",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "结实",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "恒净之躯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 120,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "盐石垒能在体内压缩岩盐，以此形成坚硬的盐弹，发射后的威力连铁板都能贯穿。它会朝着猎物喷出盐，并将其做成盐腌物。猎物体内的水分会在此过程中被夺走。它性格健忘，别说自己盐腌的猎物了，连训练家的指示也经常忘记。<!--",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 60,
+      "defense": 100,
+      "specialAttack": 35,
+      "specialDefense": 65,
+      "speed": 35
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 355
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "朝着猎物喷出盐，并将其做成盐腌物。猎物体内的水分会在此过程中被夺走。",
+        "zhHant": "會將鹽噴向獵物，將其做成醃漬物。獵物體內的水分會在醃漬過程中被奪走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "在体内压缩岩盐，以此形成坚硬的盐弹，发射后的威力连铁板都能贯穿。",
+        "zhHant": "會在體內壓縮岩鹽形成硬梆梆的鹽彈。一旦發射，其威力就連鐵板都能貫穿。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "性格健忘。别说自己盐腌的猎物了，连训练家的指示也经常忘记。",
+        "zhHant": "有著忘東忘西的健忘性格。不僅會忘了自己醃漬的獵物，連訓練家的指示都常會忘記。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "盐石宝",
+        "sprite": "932Nacli",
+        "types": [
+          "rock"
+        ],
+        "typeNames": [
+          "岩石"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "盐石垒",
+        "sprite": "933Naclstack",
+        "types": [
+          "rock"
+        ],
+        "typeNames": [
+          "岩石"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 24,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "盐石巨灵",
+        "sprite": "934Garganacl",
+        "types": [
+          "rock"
+        ],
+        "typeNames": [
+          "岩石"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 38,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "933Naclstack Dream.png",
+    "933Naclstack Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 60,
+      "defense": 100,
+      "specialAttack": 35,
+      "specialDefense": 65,
+      "speed": 35
+    },
+    "baseStatTotal": 355,
+    "abilityPool": [
+      "洁净之盐",
+      "结实",
+      "恒净之躯"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "盐石垒",
+    "sourceName": "0933-naclstack.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

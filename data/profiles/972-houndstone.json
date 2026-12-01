@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "houndstone",
+  "nationalDex": 972,
+  "pageTitle": "墓扬犬",
+  "names": {
+    "zh": "墓揚犬",
+    "ja": "ハカドッグ",
+    "en": "Houndstone"
+  },
+  "category": "鬼犬宝可梦",
+  "types": [
+    "ghost"
+  ],
+  "typeNames": [
+    "幽灵"
+  ],
+  "heightM": 2,
+  "weightKg": 15,
+  "abilities": [
+    {
+      "name": "拨沙",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "毛茸茸",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 60,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "墓扬犬披着几乎覆盖全身的白色毛发，但头顶和背部却是紫色的，弯曲的末端也有紫色条纹，毛发下被遮住的部分犹如生物的骨架。眼睛的部分被毛发盖住，一颗颗牙齿总体呈梯形，鼻孔则像是一个向上的箭头。四肢形似骨头，脚掌部分有三节，中间较细，末端则有些尖锐。在较细的尾巴中间有连接，疑似是由两部分组成。头顶紫色毛发上顶着墓碑一样的突起物，上面写着许些文字。",
+  "baseStats": {
+    "values": {
+      "hp": 72,
+      "attack": 101,
+      "defense": 100,
+      "specialAttack": 50,
+      "specialDefense": 97,
+      "speed": 68
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 488
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "平时都在墓地里睡觉。在为数众多的犬宝可梦中，它是对主人最为忠诚的。",
+        "zhHant": "平時都在墳場裡睡覺。在為數眾多的犬寶可夢中，牠是對主人最為忠實的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "被深深悼念的宝可梦转生而成的样子。不喜欢被摸到头上的突起物。",
+        "zhHant": "受到深摯悼念的寶可夢轉生而成的樣子。不喜歡被摸到頭上的突起物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "多年来不断守护与其死别的主人的墓地，在这个过程中转生成了幽灵宝可梦。",
+        "zhHant": "在不斷守著死別的主人的墳墓多年的歲月中，轉生變成了幽靈寶可夢。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "墓仔狗",
+        "sprite": "971Greavard",
+        "types": [
+          "ghost"
+        ],
+        "typeNames": [
+          "幽灵"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "墓扬犬",
+        "sprite": "972Houndstone",
+        "types": [
+          "ghost"
+        ],
+        "typeNames": [
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "972Houndstone Dream.png",
+    "972Houndstone Dream 1.png",
+    "972Houndstone Dream 2.png",
+    "972Houndstone Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 72,
+      "attack": 101,
+      "defense": 100,
+      "specialAttack": 50,
+      "specialDefense": 97,
+      "speed": 68
+    },
+    "baseStatTotal": 488,
+    "abilityPool": [
+      "拨沙",
+      "毛茸茸"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "墓扬犬",
+    "sourceName": "0972-houndstone.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

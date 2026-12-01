@@ -1,0 +1,594 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "celebi",
+  "nationalDex": 251,
+  "pageTitle": "时拉比",
+  "names": {
+    "zh": "時拉比",
+    "ja": "セレビィ",
+    "en": "Celebi"
+  },
+  "category": "时空穿越宝可梦",
+  "types": [
+    "psychic",
+    "grass"
+  ],
+  "typeNames": [
+    "超能力",
+    "草"
+  ],
+  "heightM": 0.6,
+  "weightKg": 5,
+  "abilities": [
+    {
+      "name": "自然回复",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 45,
+  "baseExperience": 64,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "绿",
+  "summary": "时拉比的上半身为浅绿色，下半身为草绿色。头部为圆形，并呈弧线状汇聚在脑后且末端为草绿色。它的后背上有一对翅膀，前额上长有带蓝色尖端的绿色触角。它有淡蓝色的眼睛和浓浓的黑色眼圈。它还有圆形的脚和有三根手指的手。",
+  "baseStats": {
+    "values": {
+      "hp": 100,
+      "attack": 100,
+      "defense": 100,
+      "specialAttack": 100,
+      "specialDefense": 100,
+      "speed": 100
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 600
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "会穿越时光在各地游荡。据说在时拉比出现过的森林里，草木会生长得非常茂盛。",
+        "zhHant": "會穿越時光在各地徘徊。據說時拉比出現過的森林裡的草木會生長得非常茂盛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "时拉比消失踪迹后的森林深处所留下的蛋据说似乎是从未来带过来的东西。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "作为森林的神明而受人供奉。时拉比会在有美丽森林的地方现身。",
+        "zhHant": "被奉為森林之神。時拉比會在有著美麗森林的地方現身。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "从未来穿越时光而来的宝可梦。一般认为只要时拉比出现，就会有光明的未来在等着我们。",
+        "zhHant": "從未來穿越時光而來的寶可夢。一般認為只要時拉比出現，就會有光明的未來在等著我們。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "时拉比消失踪迹后的森林深处所留下的蛋据说似乎是从未来带过来的东西。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "会穿越时光在各地游荡。据说在时拉比出现过的森林里，草木会生长得非常茂盛。",
+        "zhHant": "會穿越時光在各地徘徊。據說時拉比出現過的森林裡的草木會生長得非常茂盛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "能够使用穿越时光的力量。据说只会出现在和平的时代。",
+        "zhHant": "能夠使用穿越時光的力量。據說只會在和平的時代出現。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "会穿越时光在各地游荡。据说在时拉比出现过的森林里，草木会生长得非常茂盛。",
+        "zhHant": "會穿越時光在各地徘徊。據說時拉比出現過的森林裡的草木會生長得非常茂盛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "时拉比消失踪迹后的森林深处所留下的蛋据说似乎是从未来带过来的东西。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "能够使用穿越时光的力量。据说只会出现在和平的时代。",
+        "zhHant": "能夠使用穿越時光的力量。據說只會在和平的時代出現。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "能够使用穿越时光的力量。据说只会出现在和平的时代。",
+        "zhHant": "能夠使用穿越時光的力量。據說只會在和平的時代出現。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会穿越时光在各地游荡。据说在时拉比出现过的森林里，草木会生长得非常茂盛。",
+        "zhHant": "會穿越時光在各地徘徊。據說時拉比出現過的森林裡的草木會生長得非常茂盛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "能够使用穿越时光的力量。据说只会在和平时代出现。",
+        "zhHant": "能夠使用穿越時光的力量。據說只會在和平的時代出現。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "从未来穿越时光而来的宝可梦。一般认为只要时拉比出现，就会有光明的未来在等着我们。",
+        "zhHant": "從未來穿越時光而來的寶可夢。一般認為只要時拉比出現，就會有光明的未來在等著我們。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "拥有能够穿越时光的力量。在许多时代都留下了将它视为森林之神的记录。",
+        "zhHant": "擁有能夠穿越時光的力量。在許多時代都留下了將牠視為森林之神的紀錄。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "从未来穿越时光而来。能够治愈伤痛，也会把自己的力量分给草木。",
+        "zhHant": "從未來穿越時光而來。能夠治癒傷痛，也會把自己的力量分給草木。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "能够使用穿越时光的力量。据说只会出现在和平的时代。",
+        "zhHant": "能夠使用穿越時光的力量。據說只會在和平的時代出現。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "时拉比",
+        "sprite": "251Celebi",
+        "types": [
+          "psychic",
+          "grass"
+        ],
+        "typeNames": [
+          "超能力",
+          "草"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "celebi-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "WHF的时拉比",
+      "levelText": "5",
+      "originalTrainer": "トウキョー",
+      "games": "GSC",
+      "region": "日版",
+      "period": "2001年1月13日~2001年2月4日",
+      "details": null,
+      "contextLabels": [
+        "超能力",
+        "草"
+      ],
+      "fields": [
+        "WHF的时拉比",
+        "5",
+        "トウキョー",
+        "GSC",
+        "日版",
+        "2001年1月13日~2001年2月4日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "celebi-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "竞技场的时拉比",
+      "levelText": "10",
+      "originalTrainer": "アゲト",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2003年11月21日~至今",
+      "details": null,
+      "contextLabels": [
+        "超能力",
+        "草"
+      ],
+      "fields": [
+        "竞技场的时拉比",
+        "10",
+        "アゲト",
+        "RSEFRLG",
+        "日版",
+        "2003年11月21日~至今"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "celebi-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "10周年的时拉比",
+      "levelText": "70",
+      "originalTrainer": "10 ANIV",
+      "games": "RSEFRLG",
+      "region": "美版",
+      "period": "2006年2月25日~2006年7月23日",
+      "details": null,
+      "contextLabels": [
+        "超能力",
+        "草"
+      ],
+      "fields": [
+        "10周年的时拉比",
+        "70",
+        "10 ANIV",
+        "RSEFRLG",
+        "美版",
+        "2006年2月25日~2006年7月23日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "celebi-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可公园的时拉比",
+      "levelText": "30",
+      "originalTrainer": "ポケパ－ク",
+      "games": "RSEFRLG",
+      "region": "台版",
+      "period": "2006年6月23日~2006年9月24日",
+      "details": null,
+      "contextLabels": [
+        "超能力",
+        "草"
+      ],
+      "fields": [
+        "宝可公园的时拉比",
+        "30",
+        "ポケパ－ク",
+        "RSEFRLG",
+        "台版",
+        "2006年6月23日~2006年9月24日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "celebi-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "丛林的时拉比",
+      "levelText": "10",
+      "originalTrainer": "ミツリン",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年7月20日~2006年9月30日",
+      "details": null,
+      "contextLabels": [
+        "超能力",
+        "草"
+      ],
+      "fields": [
+        "丛林的时拉比",
+        "10",
+        "ミツリン",
+        "RSEFRLG",
+        "日版",
+        "2006年7月20日~2006年9月30日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "celebi-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "电影院的时拉比",
+      "levelText": "50",
+      "originalTrainer": "えいがかん",
+      "games": "DPPtHGSS",
+      "region": "日版",
+      "period": "2010年7月10日~2010年9月30日",
+      "details": "诡计、飞叶风暴Lv. 50、治愈之愿Lv. 50，携带嘉珍果",
+      "contextLabels": [
+        "超能力",
+        "草"
+      ],
+      "fields": [
+        "电影院的时拉比",
+        "50",
+        "えいがかん",
+        "DPPtHGSS",
+        "日版",
+        "2010年7月10日~2010年9月30日",
+        "诡计、飞叶风暴Lv. 50、治愈之愿Lv. 50，携带嘉珍果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "celebi-gift-007",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2011年冬天的时拉比",
+      "levelText": "10",
+      "originalTrainer": "WIN2011\nINV2011\nHVR2011",
+      "games": "DPPtHGSS",
+      "region": "美欧澳版",
+      "period": "欧澳版\n美版",
+      "details": "诡计、飞叶风暴Lv. 50、治愈之愿Lv. 50，携带嘉珍果",
+      "contextLabels": [
+        "超能力",
+        "草"
+      ],
+      "fields": [
+        "2011年冬天的时拉比",
+        "10",
+        "WIN2011\nINV2011\nHVR2011",
+        "DPPtHGSS",
+        "美欧澳版",
+        "欧澳版\n美版",
+        "诡计、飞叶风暴Lv. 50、治愈之愿Lv. 50，携带嘉珍果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "celebi-gift-008",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦虚拟银行的时拉比",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "XY",
+      "region": "所有版本",
+      "period": "2013年12月25日~2014年9月30日\n2014年2月4日~2014年9月30日\n2014年2月5日~2014年9月30日",
+      "details": "手下留情",
+      "contextLabels": [
+        "超能力",
+        "草"
+      ],
+      "fields": [
+        "宝可梦虚拟银行的时拉比",
+        "10",
+        "主角",
+        "XY",
+        "所有版本",
+        "2013年12月25日~2014年9月30日\n2014年2月4日~2014年9月30日\n2014年2月5日~2014年9月30日",
+        "手下留情"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "celebi-gift-009",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "20周年的时拉比",
+      "levelText": "100",
+      "originalTrainer": "GF",
+      "games": "XYORAS",
+      "region": "美澳台湾·香港版",
+      "period": "2016年3月1日~2016年3月24日",
+      "details": null,
+      "contextLabels": [
+        "超能力",
+        "草"
+      ],
+      "fields": [
+        "20周年的时拉比",
+        "100",
+        "GF",
+        "XYORAS",
+        "美澳台湾·香港版",
+        "2016年3月1日~2016年3月24日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "celebi-gift-010",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "虛擬主機版金／銀的時拉比",
+      "levelText": "30",
+      "originalTrainer": "ウバメ\nIlex\n너도밤나무",
+      "games": "SMUSUM",
+      "region": "日美欧澳韩版",
+      "period": "2017年9月22日~2018年9月21日\n2017年9月22日~2018年9月28日",
+      "details": "预知未来Lv. 30",
+      "contextLabels": [
+        "超能力",
+        "草"
+      ],
+      "fields": [
+        "虛擬主機版金／銀的時拉比",
+        "30",
+        "ウバメ\nIlex\n너도밤나무",
+        "SMUSUM",
+        "日美欧澳韩版",
+        "2017年9月22日~2018年9月21日\n2017年9月22日~2018年9月28日",
+        "预知未来Lv. 30"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "celebi-gift-011",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "奥可雅森林的时拉比",
+      "levelText": "60",
+      "originalTrainer": "对应游戏语言",
+      "games": "SWSH",
+      "region": "所有版本",
+      "period": "2020年8月7日~2020年12月24日\n2021年9月15日~2021年11月30日\n2021年10月7日~2021年12月31日",
+      "details": "异色，浮躁，携带幸运蛋\n通过电影预售票上的序列码获得\n通过电影票上的序列码获得\n需要先在2021年9月25日前订阅宝可梦训练师俱乐部网站的电子邮件",
+      "contextLabels": [
+        "超能力",
+        "草"
+      ],
+      "fields": [
+        "奥可雅森林的时拉比",
+        "60",
+        "对应游戏语言",
+        "SWSH",
+        "所有版本",
+        "2020年8月7日~2020年12月24日\n2021年9月15日~2021年11月30日\n2021年10月7日~2021年12月31日",
+        "异色，浮躁，携带幸运蛋\n通过电影预售票上的序列码获得\n通过电影票上的序列码获得\n需要先在2021年9月25日前订阅宝可梦训练师俱乐部网站的电子邮件"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "celebi-gift-012",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "软件图鉴完成纪念的时拉比",
+      "levelText": "50",
+      "originalTrainer": "HOME\nミツリン",
+      "games": "HOME",
+      "region": "所有版本",
+      "period": "2026年10月7日至今",
+      "details": "完成了Switch版FRLG的关都图鉴",
+      "contextLabels": [
+        "超能力",
+        "草"
+      ],
+      "fields": [
+        "软件图鉴完成纪念的时拉比",
+        "50",
+        "HOME\nミツリン",
+        "HOME",
+        "所有版本",
+        "2026年10月7日至今",
+        "完成了Switch版FRLG的关都图鉴"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "251Celebi Dream.png",
+    "251Celebi Dream 1.png",
+    "251Celebi Dream 2.png",
+    "251Celebi Dream 3.png",
+    "251Celebi Dream 4.png",
+    "251Celebi Dream 5.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 100,
+      "attack": 100,
+      "defense": 100,
+      "specialAttack": 100,
+      "specialDefense": 100,
+      "speed": 100
+    },
+    "baseStatTotal": 600,
+    "abilityPool": [
+      "自然回复"
+    ],
+    "speciesTags": [
+      "mythical",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "时拉比",
+    "sourceName": "0251-celebi.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

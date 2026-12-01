@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "pansear",
+  "nationalDex": 513,
+  "pageTitle": "爆香猴",
+  "names": {
+    "zh": "爆香猴",
+    "ja": "バオップ",
+    "en": "Pansear"
+  },
+  "category": "高温宝可梦",
+  "types": [
+    "fire"
+  ],
+  "typeNames": [
+    "火"
+  ],
+  "heightM": 0.6,
+  "weightKg": 11,
+  "abilities": [
+    {
+      "name": "贪吃鬼",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "猛火",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 190,
+  "baseExperience": 63,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "红",
+  "summary": "爆香猴的头顶有一团红色的如同火焰燃燒一般柔软的绒毛。爆香猴拥有一双扇形的大耳朵，扁圆扁圆的脸和一双清澈明亮的大眼睛。黄色瘦小的身躯上部长出一双粗长的手臂，末端是一双粗大的双手。爆香猴下半身灵活的小脚于其身躯由一条锯齿状的纹路所分割，而其下半身为艳丽的火红色。在爆香猴的臀部延伸出一条细长的火红色的尾巴，在尾巴的末端是一团叶片亦或是雨滴型的红色绒毛。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 53,
+      "defense": 48,
+      "specialAttack": 53,
+      "specialDefense": 48,
+      "speed": 64
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 316
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "生气时，头上的毛发丛会升温至３００度以上。会用毛发丛烤树果吃。",
+        "zhHant": "發怒時頭上毛髮叢的溫度會上升到３００度以上。會用毛髮叢烤樹果來吃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "生活在火山的洞穴里。头上的那丛毛发熊熊燃烧着，温度高达３００度。",
+        "zhHant": "在火山的洞穴裡生活。頭上的毛髮叢中熊熊燃燒著，溫度高達３００度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "智商很高，有着将树果烤熟后再吃的习性。很喜爱给人类帮忙。",
+        "zhHant": "智商很高，有把樹果烤過再吃的習性。喜歡幫助人類。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "智商很高，有着将树果烤熟后再吃的习性。很喜爱给人类帮忙。",
+        "zhHant": "智商很高，有把樹果烤過再吃的習性。喜歡幫助人類。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "生活在火山的洞穴里。头上的那丛毛发熊熊燃烧着，温度高达３００度。",
+        "zhHant": "在火山的洞穴裡生活。頭上的毛髮叢中熊熊燃燒著，溫度高達３００度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "智商很高，有着将树果烤熟后再吃的习性。很喜爱给人类帮忙。",
+        "zhHant": "智商很高，有把樹果烤過再吃的習性。喜歡幫助人類。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "生活在火山的洞穴里。头上的那丛毛发熊熊燃烧着，温度高达３００度。",
+        "zhHant": "在火山的洞穴裡生活。頭上的毛髮叢中熊熊燃燒著，溫度高達３００度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "智商很高，有着将树果烤熟后再吃的习性。很喜爱给人类帮忙。",
+        "zhHant": "智商很高，有把樹果烤過再吃的習性。喜歡幫助人類。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "爆香猴",
+        "sprite": "513Pansear",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "爆香猿",
+        "sprite": "514Simisear",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "pansear-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "法米通的爆香猴",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "B2W2",
+      "region": "日版",
+      "period": "2012年11月15日~2013年1月10日",
+      "details": "雄性",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "法米通的爆香猴",
+        "10",
+        "主角",
+        "B2W2",
+        "日版",
+        "2012年11月15日~2013年1月10日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "513Pansear Dream.png",
+    "513Pansear Dream 1.png",
+    "513Pansear Dream 2.png",
+    "513Pansear Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 53,
+      "defense": 48,
+      "specialAttack": 53,
+      "specialDefense": 48,
+      "speed": 64
+    },
+    "baseStatTotal": 316,
+    "abilityPool": [
+      "贪吃鬼",
+      "猛火"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "爆香猴",
+    "sourceName": "0513-pansear.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

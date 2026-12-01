@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "annihilape",
+  "nationalDex": 979,
+  "pageTitle": "弃世猴",
+  "names": {
+    "zh": "棄世猴",
+    "ja": "コノヨザル",
+    "en": "Annihilape"
+  },
+  "category": "愤怒猴宝可梦",
+  "types": [
+    "fighting",
+    "ghost"
+  ],
+  "typeNames": [
+    "格斗",
+    "幽灵"
+  ],
+  "heightM": 1.2,
+  "weightKg": 56,
+  "abilities": [
+    {
+      "name": "干劲",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "精神力",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "不服输",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "弃世猴会将隐藏在心里的愤怒之情凝聚在拳头里，其威力能深入对手骨髓，使其粉碎。当它多次使出用力到连头上的血管都快要爆裂的招式，怒气突破临界点时，然后它就获得了能够摆脱肉体束缚的力量，进化成了弃世猴。\n{|class=\"bd-幽靈 bgl-格鬥 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-格鬥 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-格鬥 bw-2\"|64px||class=\"bgwhite roundy bl-格鬥 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 110,
+      "attack": 115,
+      "defense": 80,
+      "specialAttack": 50,
+      "specialDefense": 90,
+      "speed": 90
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 535
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "当怒气突破临界点时，它获得了能够摆脱肉体束缚的力量。",
+        "zhHant": "在怒氣突破臨界點時，獲得了能夠擺脫肉體束縛的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会将隐藏在心里的愤怒之情凝聚在拳头里，其威力能深入对手骨髓，使其粉碎。",
+        "zhHant": "會將隱藏在心中的憤怒之力注入拳頭發動攻擊，其威力會深入骨髓，將對手打個粉碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "多次使出用力到连头上的血管都快要爆裂的招式，然后进化成了弃世猴。",
+        "zhHant": "一而再地使出需用力到頭部血管都會爆裂的招式，最終進化成了棄世猴。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "猴怪",
+        "sprite": "056Mankey",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "火暴猴",
+        "sprite": "057Primeape",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 28,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "弃世猴",
+        "sprite": "979Annihilape",
+        "types": [
+          "fighting",
+          "ghost"
+        ],
+        "typeNames": [
+          "格斗",
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Movetimes",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "annihilape-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的弃世猴",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2026年8月14日～2026年8月21日",
+      "details": "雄性，固执，不服输\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "格斗",
+        "幽灵"
+      ],
+      "fields": [
+        "SV",
+        "最强的弃世猴",
+        "幽灵",
+        "2026年8月14日～2026年8月21日",
+        "雄性，固执，不服输\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "979Annihilape Dream.png",
+    "979Annihilape Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 110,
+      "attack": 115,
+      "defense": 80,
+      "specialAttack": 50,
+      "specialDefense": 90,
+      "speed": 90
+    },
+    "baseStatTotal": 535,
+    "abilityPool": [
+      "干劲",
+      "精神力",
+      "不服输"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "弃世猴",
+    "sourceName": "0979-annihilape.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

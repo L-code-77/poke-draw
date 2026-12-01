@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "iron-crown",
+  "nationalDex": 1023,
+  "pageTitle": "铁头壳",
+  "names": {
+    "zh": "鐵頭殼",
+    "ja": "テツノカシラ",
+    "en": "Iron Crown"
+  },
+  "category": "悖谬宝可梦",
+  "types": [
+    "steel",
+    "psychic"
+  ],
+  "typeNames": [
+    "钢",
+    "超能力"
+  ],
+  "heightM": 1.6,
+  "weightKg": 156,
+  "abilities": [
+    {
+      "name": "夸克充能",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 10,
+  "baseExperience": null,
+  "eggCycles": null,
+  "genderCode": 255,
+  "color": "蓝",
+  "summary": "铁头壳有着发出S形光芒的角，与超自然杂志中介绍的名为勾帕路翁型最新兵器的神秘物体长得很相似。",
+  "baseStats": {
+    "values": {
+      "hp": 90,
+      "attack": 72,
+      "defense": 100,
+      "specialAttack": 122,
+      "specialDefense": 108,
+      "speed": 98
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 590
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "与超自然杂志中介绍的名为勾帕路翁型最新兵器的神秘物体长得很相似。",
+        "zhHant": "與超自然雜誌裡介紹是勾帕路翁型最新兵器的神秘物體長得很相似。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "据说它曾经射出发光的刀刃砍断了周围的一切，但无其他信息，身份不明。",
+        "zhHant": "據說牠曾射出發光的刀刃劈開了周遭的一切，但沒有能得知其真面目的其他資訊。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "铁头壳",
+        "sprite": "1023Iron Crown",
+        "types": [
+          "steel",
+          "psychic"
+        ],
+        "typeNames": [
+          "钢",
+          "超能力"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "1023Iron Crown Dream.png",
+    "1023Iron Crown Dream 1.png",
+    "1023Iron Crown Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 90,
+      "attack": 72,
+      "defense": 100,
+      "specialAttack": 122,
+      "specialDefense": 108,
+      "speed": 98
+    },
+    "baseStatTotal": 590,
+    "abilityPool": [
+      "夸克充能"
+    ],
+    "speciesTags": [
+      "paradox"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "铁头壳",
+    "sourceName": "1023-iron-crown.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,376 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "turtwig",
+  "nationalDex": 387,
+  "pageTitle": "草苗龟",
+  "names": {
+    "zh": "草苗龟",
+    "ja": "ナエトル",
+    "en": "Turtwig"
+  },
+  "category": "嫩叶宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 0.4,
+  "weightKg": 10.2,
+  "abilities": [
+    {
+      "name": "茂盛",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "硬壳盔甲",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "植物"
+  ],
+  "catchRate": 45,
+  "baseExperience": 64,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "绿",
+  "summary": "草苗龜的身体是草綠色的。牠有黃色的眼睛和下頜。綠色的身軀上有殼，頭上的咖啡色斑點上長了一棵幼苗。背上的咖啡色龜殼上面有深褐色的條紋和外框。草苗龜有著黄色的腳和小小的尾巴。",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 68,
+      "defense": 64,
+      "specialAttack": 45,
+      "specialDefense": 55,
+      "speed": 31
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 318
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "背上的甲壳是由泥土形成的，喝水之后会变得更硬。栖息在湖泊边。",
+        "zhHant": "背上的甲殼是由泥土形成的，喝水之後就會變得更硬。平時生活在湖邊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "用全身进行光合作用，制造氧气。如果口渴，头上的叶子就会枯萎。",
+        "zhHant": "用全身進行光合作用，製造氧氣。當口渴的時候，頭上的葉子就會枯萎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "沐浴着阳光，用全身进行光合作用。甲壳是泥土变硬后形成的。",
+        "zhHant": "沐浴著陽光，用全身進行光合作用。甲殼是泥土變硬後形成的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "触摸背上由泥土构成的甲壳时，如果感觉到湿润度适中，就证明那只草苗龟非常健康。",
+        "zhHant": "觸摸牠背上由泥土形成的甲殼，若甲殼濕潤得恰到好處，就代表那隻草苗龜活力十足。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "触摸背上由泥土构成的甲壳时，如果感觉到湿润度适中，就证明那只草苗龟非常健康。",
+        "zhHant": "觸摸牠背上由泥土形成的甲殼，若甲殼濕潤得恰到好處，就代表那隻草苗龜活力十足。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "触摸背上由泥土构成的甲壳时，如果感觉到湿润度适中，就证明那只草苗龟非常健康。",
+        "zhHant": "觸摸牠背上由泥土形成的甲殼，若甲殼濕潤得恰到好處，就代表那隻草苗龜活力十足。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "沐浴着阳光，用全身进行光合作用。甲壳是泥土变硬后形成的。",
+        "zhHant": "沐浴著陽光，用全身進行光合作用。甲殼是泥土變硬後形成的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "用全身进行光合作用，制造氧气。如果口渴，头上的叶子就会枯萎。",
+        "zhHant": "用全身進行光合作用，製造氧氣。當口渴的時候，頭上的葉子就會枯萎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "沐浴着阳光，用全身进行光合作用。甲壳是泥土变硬后形成的。",
+        "zhHant": "沐浴著陽光，用全身進行光合作用。甲殼是泥土變硬後形成的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "用全身进行光合作用，制造氧气。如果口渴，头上的叶子就会枯萎。",
+        "zhHant": "用全身進行光合作用，製造氧氣。當口渴的時候，頭上的葉子就會枯萎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "背上的甲壳是由泥土形成的，喝水之后会变得更硬。栖息在湖泊边。",
+        "zhHant": "背上的甲殼是由泥土形成的，喝水之後就會變得更硬。平時生活在湖邊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "用全身进行光合作用，制造氧气。如果口渴，头上的叶子就会枯萎。",
+        "zhHant": "用全身進行光合作用，製造氧氣。當口渴的時候，頭上的葉子就會枯萎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "阳光越是照耀，活力越是充沛。形似甲壳的部分质地近似泥沙，触感湿润且带有微温。",
+        "zhHant": "陽光越是照耀，活力越是充沛。形似甲殼的部分質地近似泥沙，觸感濕潤且帶有微溫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "触摸背上由泥土构成的甲壳时，如果感觉到湿润度适中，就证明那只草苗龟非常健康。",
+        "zhHant": "觸摸牠背上由泥土形成的甲殼，若甲殼濕潤得恰到好處，就代表那隻草苗龜活力十足。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "沐浴着阳光，用全身进行光合作用。甲壳是泥土变硬后形成的。",
+        "zhHant": "沐浴著陽光，用全身進行光合作用。甲殼是泥土變硬後形成的。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "草苗龟",
+        "sprite": "387Turtwig",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "树林龟",
+        "sprite": "388Grotle",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 18,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "土台龟",
+        "sprite": "389Torterra",
+        "types": [
+          "grass",
+          "ground"
+        ],
+        "typeNames": [
+          "草",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "turtwig-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦Pia的草苗龟",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "日版",
+      "period": "2010年10月29日~2011年11月30日",
+      "details": "雄性，领取后在连入之森捕捉",
+      "contextLabels": [
+        "草"
+      ],
+      "fields": [
+        "宝可梦Pia的草苗龟",
+        "10",
+        "主角",
+        "BW",
+        "日版",
+        "2010年10月29日~2011年11月30日",
+        "雄性，领取后在连入之森捕捉"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "turtwig-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "沃尔玛的草苗龟",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "B2W2",
+      "region": "美版",
+      "period": "2012年12月6日~2013年7月31日",
+      "details": "雄性，领取后在连入之森捕捉",
+      "contextLabels": [
+        "草"
+      ],
+      "fields": [
+        "沃尔玛的草苗龟",
+        "10",
+        "主角",
+        "B2W2",
+        "美版",
+        "2012年12月6日~2013年7月31日",
+        "雄性，领取后在连入之森捕捉"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "turtwig-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "《宝可梦 晶灿钻石／明亮珍珠》关联纪念的草苗龟",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "HOME",
+      "region": "所有版本",
+      "period": "2022年5月18日~至今",
+      "details": "雄性，固执，硬壳盔甲",
+      "contextLabels": [
+        "草"
+      ],
+      "fields": [
+        "《宝可梦 晶灿钻石／明亮珍珠》关联纪念的草苗龟",
+        "5",
+        "主角",
+        "HOME",
+        "所有版本",
+        "2022年5月18日~至今",
+        "雄性，固执，硬壳盔甲"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "387Turtwig Dream.png",
+    "387Turtwig Dream 1.png",
+    "387Turtwig Dream 2.png",
+    "387Turtwig Dream 3.png",
+    "387Turtwig Dream 4.png",
+    "387Turtwig Dream 5.png",
+    "387Turtwig Dream 6.png",
+    "387Turtwig Dream 7.png",
+    "387Turtwig Dream 8.png",
+    "387Turtwig Dream 9.png",
+    "387Turtwig Dream 10.png",
+    "387Turtwig Dream 11.png",
+    "387Turtwig Dream 12.png",
+    "387Turtwig Dream 13.png",
+    "387Turtwig Dream 14.png",
+    "387Turtwig Dream 15.png",
+    "387Turtwig Dream 16.png",
+    "387Turtwig Dream 17.png",
+    "387Turtwig Dream 18.png",
+    "387Turtwig Dream 19.png",
+    "387Turtwig Dream 20.png",
+    "387Turtwig Dream 21.png",
+    "387Turtwig Dream 22.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 68,
+      "defense": 64,
+      "specialAttack": 45,
+      "specialDefense": 55,
+      "speed": 31
+    },
+    "baseStatTotal": 318,
+    "abilityPool": [
+      "茂盛",
+      "硬壳盔甲"
+    ],
+    "speciesTags": [
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "草苗龟",
+    "sourceName": "0387-turtwig.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

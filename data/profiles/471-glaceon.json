@@ -1,0 +1,408 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "glaceon",
+  "nationalDex": 471,
+  "pageTitle": "冰伊布",
+  "names": {
+    "zh": "冰伊布",
+    "ja": "グレイシア",
+    "en": "Glaceon"
+  },
+  "category": "新雪宝可梦",
+  "types": [
+    "ice"
+  ],
+  "typeNames": [
+    "冰"
+  ],
+  "heightM": 0.8,
+  "weightKg": 25.9,
+  "abilities": [
+    {
+      "name": "雪隐",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "冰冻之躯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 196,
+  "eggCycles": 35,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "冰伊布长得有些像狐狸，全身的皮肤是淡蓝色的。牠的皮肤上长满了锋利的毛刺，但很难分辨出来。牠看起来像是戴着一顶双层编结御寒帽。冰伊布的内耳、背上和尾巴上都有一些菱形的深蓝色的斑点，与牠身体的淡蓝色形成鲜明的对比。牠額頭上有藍色的毛，像辮子一樣延伸到前方，末端也有深藍色的菱形斑點。冰伊布的四肢上也有深蓝色的区域，看起来就像是穿着靴子一样。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 60,
+      "defense": 110,
+      "specialAttack": 130,
+      "specialDefense": 95,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 525
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "会把全身的体毛冻得像尖针一样锐利。这是它保护自己的手段。",
+        "zhHant": "會把全身的體毛凍得像針一樣尖銳鋒利。這是牠用來保護自己不被敵人攻擊的手段。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "通过控制体温，让周围的空气冻结，落下冰晶。",
+        "zhHant": "透過控制體溫，使周圍的空氣結凍，降下冰晶。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "通过控制体温，让周围的空气冻结，落下冰晶。",
+        "zhHant": "透過控制體溫，使周圍的空氣結凍，降下冰晶。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "冰伊布能冷却身边的空气从而生成细小的冰结晶。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "通过降低体温让全身的体毛冻得像锐利的尖针一样，然后射出。",
+        "zhHant": "透過使體溫下降，讓全身的體毛結凍，並像尖銳的針一般發射。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "通过控制体温，让周围的空气冻结，落下冰晶。",
+        "zhHant": "透過控制體溫，使周圍的空氣結凍，降下冰晶。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "通过降低体温让全身的体毛冻得像锐利的尖针一样，然后射出。",
+        "zhHant": "透過使體溫下降，讓全身的體毛結凍，並像尖銳的針一般發射。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "通过控制体温，让周围的空气冻结，落下冰晶。",
+        "zhHant": "透過控制體溫，使周圍的空氣結凍，降下冰晶。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "通过降低体温让全身的体毛冻得像锐利的尖针一样，然后射出。",
+        "zhHant": "透過使體溫下降，讓全身的體毛結凍，並像尖銳的針一般發射。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "自由地控制体温，让大气中的水分冻结，卷起冰晶。",
+        "zhHant": "能自由地控制體溫，讓大氣中的水分凍結，捲起冰晶。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "把体毛冻得像锐利的冰柱那样尖之后，朝猎物冲撞过去。",
+        "zhHant": "冰凍體毛，讓其像銳利的冰柱那樣變尖之後，向著獵物衝撞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "把体毛冻住，变成锐利的针来保护身体。体温最低可下降到零下６０度。",
+        "zhHant": "會把體毛凍住，變成銳利的針來保護自己。體溫最低可下降到零下６０度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "能瞬间将周围的水分冻住，做成冰粒，朝着猎物发射出去。",
+        "zhHant": "能夠在一瞬間將周圍的水分凍結起來形成冰粒，然後朝獵物發射出去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "能够降下冰晶。被它的美貌迷住的猎物会在不知不觉间被冻住。",
+        "zhHant": "能夠降下冰晶。被牠的美貌迷住的獵物會在不知不覺間被凍住。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "冰伊布释放出的冷气能制造出粉状的雪。这使它受到各个滑雪场的热烈欢迎。",
+        "zhHant": "冰伊布釋放出的冷氣能製造出粉狀的雪。這使牠受到各個滑雪場的熱烈歡迎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会把全身的体毛冻得像尖针一样锐利。这是它保护自己的手段。",
+        "zhHant": "會把全身的體毛凍得像針一樣尖銳鋒利。這是牠用來保護自己不被敵人攻擊的手段。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "拥有高速降低体温的能力，能冻结大气，引发细碎冰晶如同宝石般闪耀飞舞的现象。",
+        "zhHant": "擁有急速降低體熱的能力。能凍結大氣，引發細碎冰晶如同寶石般閃耀飛舞的現象。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "自由地控制体温，让大气中的水分冻结，卷起冰晶。",
+        "zhHant": "能自由地控制體溫，讓大氣中的水分凍結，捲起冰晶。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "通过降低体温让全身的体毛冻得像锐利的尖针一样，然后射出。",
+        "zhHant": "透過使體溫下降，讓全身的體毛結凍，並像尖銳的針一般發射。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "通过控制体温，让周围的空气冻结，落下冰晶。",
+        "zhHant": "透過控制體溫，使周圍的空氣結凍，降下冰晶。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Twoevotype",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "伊布",
+        "sprite": "133Eevee",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "冰伊布",
+        "sprite": "471Glaceon",
+        "types": [
+          "ice"
+        ],
+        "typeNames": [
+          "冰"
+        ],
+        "evolutionMethod": {
+          "type": "Location",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "glaceon-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "不可思议迷宫的冰伊布",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "日版",
+      "period": "2010年10月20日~2010年1月31日",
+      "details": "雄性，冰冻之躯",
+      "contextLabels": [
+        "冰"
+      ],
+      "fields": [
+        "不可思议迷宫的冰伊布",
+        "10",
+        "主角",
+        "BW",
+        "日版",
+        "2010年10月20日~2010年1月31日",
+        "雄性，冰冻之躯"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "glaceon-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "找伙伴的冰伊布",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "美欧版",
+      "period": "2011年5月19日~2011年7月19日",
+      "details": "雄性，冰冻之躯",
+      "contextLabels": [
+        "冰"
+      ],
+      "fields": [
+        "找伙伴的冰伊布",
+        "10",
+        "主角",
+        "BW",
+        "美欧版",
+        "2011年5月19日~2011年7月19日",
+        "雄性，冰冻之躯"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "glaceon-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ＰＣ生日的冰伊布",
+      "levelText": "10",
+      "originalTrainer": "ポケセン♪",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2013年10月12日~2014年9月30日XY\n2014年10月1日~2015年9月30日XYORAS\n2015年10月1日~2016年9月30日XYORAS\n2016年10月1日~2016年12月31日XYORAS",
+      "details": "雄性，雪隐，庆祝",
+      "contextLabels": [
+        "冰"
+      ],
+      "fields": [
+        "ＰＣ生日的冰伊布",
+        "10",
+        "ポケセン♪",
+        "XYORAS",
+        "日版",
+        "2013年10月12日~2014年9月30日XY\n2014年10月1日~2015年9月30日XYORAS\n2015年10月1日~2016年9月30日XYORAS\n2016年10月1日~2016年12月31日XYORAS",
+        "雄性，雪隐，庆祝"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "glaceon-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ＰＣ的冰伊布",
+      "levelText": "50",
+      "originalTrainer": "ポケセン\n포켓몬스토어",
+      "games": "SM",
+      "region": "日韩版",
+      "period": "2017年5月13日~2017年6月23日\n2017年7月15日~2017年7月23日",
+      "details": "雌性，雪隐",
+      "contextLabels": [
+        "冰"
+      ],
+      "fields": [
+        "ＰＣ的冰伊布",
+        "50",
+        "ポケセン\n포켓몬스토어",
+        "SM",
+        "日韩版",
+        "2017年5月13日~2017年6月23日\n2017年7月15日~2017年7月23日",
+        "雌性，雪隐"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "471Glaceon Dream.png",
+    "471Glaceon Dream 1.png",
+    "471Glaceon Dream 2.png",
+    "471Glaceon Dream 3.png",
+    "471Glaceon Dream 4.png",
+    "471Glaceon Dream 5.png",
+    "471Glaceon Dream 6.png",
+    "471Glaceon Dream 7.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 60,
+      "defense": 110,
+      "specialAttack": 130,
+      "specialDefense": 95,
+      "speed": 65
+    },
+    "baseStatTotal": 525,
+    "abilityPool": [
+      "雪隐",
+      "冰冻之躯"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "冰伊布",
+    "sourceName": "0471-glaceon.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

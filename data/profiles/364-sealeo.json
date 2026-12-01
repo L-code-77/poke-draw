@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "sealeo",
+  "nationalDex": 364,
+  "pageTitle": "海魔狮",
+  "names": {
+    "zh": "海魔狮",
+    "ja": "トドグラー",
+    "en": "Sealeo"
+  },
+  "category": "滚球宝可梦",
+  "types": [
+    "ice",
+    "water"
+  ],
+  "typeNames": [
+    "冰",
+    "水"
+  ],
+  "heightM": 1.1,
+  "weightKg": 87.6,
+  "abilities": [
+    {
+      "name": "厚脂肪",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "冰冻之躯",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "迟钝",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "陆上"
+  ],
+  "catchRate": 120,
+  "baseExperience": 128,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "海魔狮的身体正面是米色，上颚有两个短牙。牠有一对前鳍条和一个短的鳍状尾，两侧有浓密的白色胡须。",
+  "baseStats": {
+    "values": {
+      "hp": 90,
+      "attack": 60,
+      "defense": 70,
+      "specialAttack": 75,
+      "specialDefense": 70,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 410
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "有着遇上第一次看到的物体时，必定会用鼻子顶着转转看的习性。有时候也会转海豹球玩。",
+        "zhHant": "有著碰上第一次看到的物體時，一定會用鼻子頂著轉轉看的習性。有時候也會轉海豹球玩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "总是在用鼻子转着什么。一边转一边确认气味和触感，分辨喜欢的和讨厌的东西。",
+        "zhHant": "總是在用鼻子轉著什麼。一邊轉一邊確定氣味和觸感，分辨喜歡的和討厭的東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "会群聚在流冰上生活。前脚的力量非常大，能把流冰击碎。一天内会有5次潜入海中捕捉猎物。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "用鼻子接触对方来记住触感和味道。会把海豹球顶在鼻子上转来转去地玩耍。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "习惯把什么东西都顶在鼻子上转。一边转一边记住气味和触感。",
+        "zhHant": "有著什麼都想頂在鼻子上轉的習慣。會在轉的同時記住其氣味和觸感。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "鼻子的神经很敏感。对于第一次看到的物体，会用鼻子碰触来记住。",
+        "zhHant": "鼻子的神經很敏感。對於第一次看到的物體，會用鼻子碰觸來記住。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "习惯把什么东西都顶在鼻子上转。一边转一边记住气味和触感。",
+        "zhHant": "有著什麼都想頂在鼻子上轉的習慣。會在轉的同時記住其氣味和觸感。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "只要是圆的，无论是精灵球还是海豹球，都能顶在鼻子上随心所欲地骨碌骨碌转。",
+        "zhHant": "只要是圓形的東西，無論是精靈球還是海豹球，都能頂在鼻子上隨心所欲地轉動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "鼻子的神经很敏感。对于第一次看到的物体，会用鼻子碰触来记住。",
+        "zhHant": "鼻子的神經很敏感。對於第一次看到的物體，會用鼻子碰觸來記住。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "只要是圆的，无论是精灵球还是海豹球，都能顶在鼻子上随心所欲地骨碌骨碌转。",
+        "zhHant": "只要是圓形的東西，無論是精靈球還是海豹球，都能頂在鼻子上隨心所欲地轉動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "有着遇上第一次看到的物体时，必定会用鼻子顶着转转看的习性。有时候也会转海豹球玩。",
+        "zhHant": "有著碰上第一次看到的物體時，一定會用鼻子頂著轉轉看的習性。有時候也會轉海豹球玩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "总是在用鼻子转着什么。一边转一边确认气味和触感，分辨喜欢的和讨厌的东西。",
+        "zhHant": "總是在用鼻子轉著什麼。一邊轉一邊確定氣味和觸感，分辨喜歡的和討厭的東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "在浮冰上生活。能一边游泳一边分辨猎物的味道，找到对方的位置并将其捕获。",
+        "zhHant": "在浮冰上生活。能夠一邊游泳一邊嗅出獵物的氣味，把對方找出來獵捕。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "不管是海豹球还是精灵球，只要是圆的物体都会顶在鼻子上转来转去。",
+        "zhHant": "牠只要看見了圓形的東西，不論那是海豹球或是精靈球，都會把它頂在鼻子上轉轉看。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "习惯把什么东西都顶在鼻子上转。一边转一边记住气味和触感。",
+        "zhHant": "有著什麼都想頂在鼻子上轉的習慣。會在轉的同時記住其氣味和觸感。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "两腮的白胡须有着敏锐的知觉，会将海豹球置于鼻尖，从触感及体味确认其是否健康。",
+        "zhHant": "兩腮的白鬍鬚有著敏銳的知覺，會將海豹球置於鼻尖，從觸感及體味確認其是否健康。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "海豹球",
+        "sprite": "363Spheal",
+        "types": [
+          "ice",
+          "water"
+        ],
+        "typeNames": [
+          "冰",
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "海魔狮",
+        "sprite": "364Sealeo",
+        "types": [
+          "ice",
+          "water"
+        ],
+        "typeNames": [
+          "冰",
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "帝牙海狮",
+        "sprite": "365Walrein",
+        "types": [
+          "ice",
+          "water"
+        ],
+        "typeNames": [
+          "冰",
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 44,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "364Sealeo Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 90,
+      "attack": 60,
+      "defense": 70,
+      "specialAttack": 75,
+      "specialDefense": 70,
+      "speed": 45
+    },
+    "baseStatTotal": 410,
+    "abilityPool": [
+      "厚脂肪",
+      "冰冻之躯",
+      "迟钝"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "海魔狮",
+    "sourceName": "0364-sealeo.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

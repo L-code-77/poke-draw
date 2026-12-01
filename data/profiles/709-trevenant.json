@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "trevenant",
+  "nationalDex": 709,
+  "pageTitle": "朽木妖",
+  "names": {
+    "zh": "朽木妖",
+    "ja": "オーロット",
+    "en": "Trevenant"
+  },
+  "category": "老树宝可梦",
+  "types": [
+    "ghost",
+    "grass"
+  ],
+  "typeNames": [
+    "幽灵",
+    "草"
+  ],
+  "heightM": 1.5,
+  "weightKg": 71,
+  "abilities": [
+    {
+      "name": "自然回复",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "察觉",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "收获",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物",
+    "不定形"
+  ],
+  "catchRate": 60,
+  "baseExperience": 166,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "朽木妖像一棵树，手腕上，头上有一丛草，身体用一节一节的树皮连接，眼睛是红色的。",
+  "baseStats": {
+    "values": {
+      "hp": 85,
+      "attack": 110,
+      "defense": 76,
+      "specialAttack": 65,
+      "specialDefense": 82,
+      "speed": 56
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 474
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "可以自由地操纵其他的树木。会让毁坏森林的人类到死都没法走出森林。",
+        "zhHant": "自在地操縱其他樹木。讓破壞森林的人直到死為止都無法走出森林。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "用根茎代替神经操纵森林里的树木。对住在它身体里的宝可梦很亲切。",
+        "zhHant": "以樹根代替神經，操縱森林裡的樹木。對住在自己身上的寶可夢十分親切。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "可以自由地操纵其他的树木。会让毁坏森林的人类到死都没法走出森林。",
+        "zhHant": "自在地操縱其他樹木。讓破壞森林的人直到死為止都無法走出森林。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "用根茎代替神经操纵森林里的树木。对住在它身体里的宝可梦很亲切。",
+        "zhHant": "以樹根代替神經，操縱森林裡的樹木。對住在自己身上的寶可夢十分親切。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "据说会把毁坏森林者吃掉的宝可梦。对生活在森林中的生物们非常温柔。",
+        "zhHant": "據說會把破壞森林的人吃掉的寶可夢。對生活在森林中的生物們非常溫柔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "通过根茎操纵其他的树木。在朽木妖栖息的森林里砍伐树木的话，会被诅咒杀害。",
+        "zhHant": "透過樹根操縱其他樹木。在朽木妖棲息的森林裡砍伐樹木的話，會因詛咒而死。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "人们惧怕它，认为它是森林的妖怪。樵夫们会带着朽木妖讨厌的火属性宝可梦再进入森林。",
+        "zhHant": "人們認為牠是可怕的森林怪物。樵夫們進入森林時，會帶著朽木妖討厭的火屬性寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "会用从脚尖伸出来的根须操纵附近的树木，袭击破坏森林者。",
+        "zhHant": "這種寶可夢會用腳尖延伸出的根鬚操縱附近的樹木，襲擊破壞森林環境的人或寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "人们惧怕它，因为它据说会吃掉砍倒森林里树木的人。但它对住在森林里的宝可梦很亲切。",
+        "zhHant": "人們懼怕牠，因為牠據說會吃掉砍倒森林裡樹木的人。但牠對住在森林裡的寶可夢很親切。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "脚尖伸出来的根须能连结森林中的树木，并且自由自在地加以操纵。",
+        "zhHant": "腳尖伸出來的根鬚能連結森林中的樹木，並且自由自在地加以操縱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "通过根茎连接树木监视森林的每个角落。会用诅咒击退可疑分子。",
+        "zhHant": "用樹根與樹木連結，監視森林的每個角落。會用詛咒擊退可疑份子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "对住在森林里的宝可梦很亲切，即使头上繁茂的叶子被当成住所也不会在意。",
+        "zhHant": "對住在森林裡的寶可夢非常親切，就算被住進了頭上那叢葉子裡也毫不在意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "用根茎代替神经操纵森林里的树木。对住在它身体里的宝可梦很亲切。",
+        "zhHant": "以樹根代替神經，操縱森林裡的樹木。對住在自己身上的寶可夢十分親切。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小木灵",
+        "sprite": "708Phantump",
+        "types": [
+          "ghost",
+          "grass"
+        ],
+        "typeNames": [
+          "幽灵",
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "朽木妖",
+        "sprite": "709Trevenant",
+        "types": [
+          "ghost",
+          "grass"
+        ],
+        "typeNames": [
+          "幽灵",
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "709Trevenant Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 85,
+      "attack": 110,
+      "defense": 76,
+      "specialAttack": 65,
+      "specialDefense": 82,
+      "speed": 56
+    },
+    "baseStatTotal": 474,
+    "abilityPool": [
+      "自然回复",
+      "察觉",
+      "收获"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "朽木妖",
+    "sourceName": "0709-trevenant.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "mareanie",
+  "nationalDex": 747,
+  "pageTitle": "好坏星",
+  "names": {
+    "zh": "好壞星",
+    "ja": "ヒドイデ",
+    "en": "Mareanie"
+  },
+  "category": "非星宝可梦",
+  "types": [
+    "poison",
+    "water"
+  ],
+  "typeNames": [
+    "毒",
+    "水"
+  ],
+  "heightM": 0.4,
+  "weightKg": 8,
+  "abilities": [
+    {
+      "name": "不仁不义",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "柔软",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "再生力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1"
+  ],
+  "catchRate": 190,
+  "baseExperience": 61,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "好坏星拥有10条触手与毒刺，将自己的本体隐藏在带刺的触腕之中，但由于其中最短的一条触腕无法遮挡其正面，可以看到其柔软的紫色身体，以及它黄色的眼睛和长有三枚獠牙的嘴。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 53,
+      "defense": 62,
+      "specialAttack": 43,
+      "specialDefense": 52,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 305
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "用头上的毒刺扎猎物。在其虚弱的时候，用１０条触手抓住，一击毙命。",
+        "zhHant": "用頭上的毒刺扎進獵物身體。獵物變虛弱後，再用１０根觸手捉住並給予致命的一擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "在海底和海岸爬来爬去。生长在太阳珊瑚头上的珊瑚是它非常喜欢吃的东西。",
+        "zhHant": "牠會在海底和海岸爬來爬去。非常喜歡吃生長在太陽珊瑚頭上的珊瑚。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "因为它会吃太阳珊瑚的枝，所以被收集自然掉落的枝来加工的匠人们所厌恶。",
+        "zhHant": "因為牠會吃太陽珊瑚的枝條，所以專門收集自然掉落的枝條來加工的工匠們很討厭牠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "如果是头部以外的地方，即使切成碎片也能立刻再生。只要睡一晚就能恢复原样。",
+        "zhHant": "如果是頭部以外的部位，就算被切碎也能立刻再生，只要睡一晚就能回復原狀。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "要是被它的毒刺给刺中，首先会发麻，接着会奇痒无比，让人恨不得把皮都给抓烂。",
+        "zhHant": "要是被牠的毒刺給刺中，首先會發麻，接著會奇癢無比，讓人恨不得把皮都給抓爛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "和阿罗拉的好坏星不同，伽勒尔的好坏星还没发现到太阳珊瑚的枝有多好吃。",
+        "zhHant": "和阿羅拉的好壞星不同，伽勒爾的好壞星還沒發現到太陽珊瑚的枝有多好吃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会在海边徘徊觅食。时常会因为要吃啪嚓海胆断掉的刺而被电得发麻。",
+        "zhHant": "會在海邊徘徊覓食。不時都會因為要吃啪嚓海膽斷掉的刺而被電得發麻。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "它的再生能力非常强大。断掉的脚有着强烈的苦味和涩味，不适合用作食材。",
+        "zhHant": "具備著很強的再生能力。斷掉的腳苦味和澀味很強烈，不適合當成食材使用。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "好坏星",
+        "sprite": "747Mareanie",
+        "types": [
+          "poison",
+          "water"
+        ],
+        "typeNames": [
+          "毒",
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "超坏星",
+        "sprite": "748Toxapex",
+        "types": [
+          "poison",
+          "water"
+        ],
+        "typeNames": [
+          "毒",
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 38,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "mareanie-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ＰＣ的好坏星",
+      "levelText": "1",
+      "originalTrainer": "主角",
+      "games": "SM",
+      "region": "日韩版",
+      "period": "2017年3月18日~2017年4月9日\n2017年4月29日~2017年5月7日",
+      "details": "寶可夢的蛋",
+      "contextLabels": [
+        "毒",
+        "水"
+      ],
+      "fields": [
+        "ＰＣ的好坏星",
+        "1",
+        "主角",
+        "SM",
+        "日韩版",
+        "2017年3月18日~2017年4月9日\n2017年4月29日~2017年5月7日",
+        "寶可夢的蛋"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "747Mareanie Dream.png",
+    "747Mareanie Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 53,
+      "defense": 62,
+      "specialAttack": 43,
+      "specialDefense": 52,
+      "speed": 45
+    },
+    "baseStatTotal": 305,
+    "abilityPool": [
+      "不仁不义",
+      "柔软",
+      "再生力"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "好坏星",
+    "sourceName": "0747-mareanie.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,394 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "totodile",
+  "nationalDex": 158,
+  "pageTitle": "小锯鳄",
+  "names": {
+    "zh": "小锯鳄",
+    "ja": "ワニノコ",
+    "en": "Totodile"
+  },
+  "category": "大颚宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 0.6,
+  "weightKg": 9.5,
+  "abilities": [
+    {
+      "name": "激流",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "强行",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "水中1"
+  ],
+  "catchRate": 45,
+  "baseExperience": 66,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "小鋸鱷的身體是藍色的。它擁有發達的下顎，上颌有兩顆尖牙，下颌兩側各有一排三顆尖牙。它的肚子上有著淺黃色的V形條紋，一直延伸到手臂。它的背部有四個紅色的角，手掌長有五爪，腳則有三趾。牠眼瞳為紅色，眼睛周圍有着黑色的花紋。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 65,
+      "defense": 64,
+      "specialAttack": 44,
+      "specialDefense": 48,
+      "speed": 43
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 314
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "因为它发达的颚充满了力量，不管是什么都能咬碎，所以就算是它的训练家也要当心。",
+        "zhHant": "發達的雙顎充滿了力量，不管什麼東西都能咬碎，所以就算是牠的訓練家也要當心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "个子虽小，却是个粗暴的家伙。只要眼前有东西在动，就会上去先咬一口再说。",
+        "zhHant": "個子雖小但是個性粗暴。只要眼前有東西在動，就會先上去咬一口再說。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "性格粗暴，眼前所有会动的东西它都会咬上去。一定不能轻易地背对它。",
+        "zhHant": "脾氣暴躁，只要是自己眼前有東西在動，就會一口咬上去。千萬不可輕易地背對牠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "个子虽小但颚的力量很强。这力量强大到小锯鳄只是想轻轻咬一下，但却会让对方遭受重伤的程度。",
+        "zhHant": "個子雖小但雙顎力量很強。力量強大到小鋸鱷只是想輕輕咬一下，但卻會讓對方受到重傷的程度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "个子虽小，却是个粗暴的家伙。只要眼前有东西在动，就会上去先咬一口再说。",
+        "zhHant": "個子雖小但是個性粗暴。只要眼前有東西在動，就會先上去咬一口再說。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "因为它发达的颚充满了力量，不管是什么都能咬碎，所以就算是它的训练家也要当心。",
+        "zhHant": "發達的雙顎充滿了力量，不管什麼東西都能咬碎，所以就算是牠的訓練家也要當心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "颚部非常发达，有着不管什么都想咬上去的习性，就算是训练家也要当心。",
+        "zhHant": "雙顎發達，有著任何東西都想咬上去的習性。就算是訓練家也要小心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "因为它发达的颚充满了力量，不管是什么都能咬碎，所以就算是它的训练家也要当心。",
+        "zhHant": "發達的雙顎充滿了力量，不管什麼東西都能咬碎，所以就算是牠的訓練家也要當心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "个子虽小，却是个粗暴的家伙。只要眼前有东西在动，就会上去先咬一口再说。",
+        "zhHant": "個子雖小但是個性粗暴。只要眼前有東西在動，就會先上去咬一口再說。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "颚部非常发达，有着不管什么都想咬上去的习性，就算是训练家也要当心。",
+        "zhHant": "雙顎發達，有著任何東西都想咬上去的習性。就算是訓練家也要小心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "颚部非常发达，有着不管什么都想咬上去的习性，就算是训练家也要当心。",
+        "zhHant": "雙顎發達，有著任何東西都想咬上去的習性。就算是訓練家也要小心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "个子虽小，却是个粗暴的家伙。只要眼前有东西在动，就会上去先咬一口再说。",
+        "zhHant": "個子雖小但是個性粗暴。只要眼前有東西在動，就會先上去咬一口再說。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "因为它发达的颚充满了力量，不管是什么都能咬碎，所以就算是它的训练家也要当心。",
+        "zhHant": "發達的雙顎充滿了力量，不管什麼東西都能咬碎，所以就算是牠的訓練家也要當心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "个子虽小但颚的力量很强。这力量强大到小锯鳄只是想轻轻咬一下，但却会让对方遭受重伤的程度。",
+        "zhHant": "個子雖小但雙顎力量很強。力量強大到小鋸鱷只是想輕輕咬一下，但卻會讓對方受到重傷的程度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "颚部非常发达，有着不管什么都想咬上去的习性，就算是训练家也要当心。",
+        "zhHant": "雙顎發達，有著任何東西都想咬上去的習性。就算是訓練家也要小心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "因为它发达的颚充满了力量，不管是什么都能咬碎，所以就算是它的训练家也要当心。",
+        "zhHant": "發達的雙顎充滿了力量，不管什麼東西都能咬碎，因此就算是牠的訓練家也要當心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "性格粗暴，眼前所有会动的东西它都会咬上去。一定不能轻易地背对它。",
+        "zhHant": "脾氣暴躁，只要是自己眼前有東西在動，就會一口咬上去。千萬不可輕易地背對牠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "个子虽小，却是个粗暴的家伙。只要眼前有东西在动，就会上去先咬一口再说。",
+        "zhHant": "個子雖小但是個性粗暴。只要眼前有東西在動，就會先上去咬一口再說。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小锯鳄",
+        "sprite": "158Totodile",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "蓝鳄",
+        "sprite": "159Croconaw",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 18,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "大力鳄",
+        "sprite": "160Feraligatr",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "totodile-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的小锯鳄",
+      "levelText": "10",
+      "originalTrainer": "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2005年12月17日~2005年12月31日",
+      "details": "雄性",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的小锯鳄",
+        "10",
+        "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2005年12月17日~2005年12月31日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "totodile-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦研究所的小锯鳄",
+      "levelText": "5",
+      "originalTrainer": "ポケモンラボ",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2015年12月23日~2016年3月6日",
+      "details": null,
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "宝可梦研究所的小锯鳄",
+        "5",
+        "ポケモンラボ",
+        "XYORAS",
+        "日版",
+        "2015年12月23日~2016年3月6日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "totodile-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "《宝可梦传说 Z-A》关联纪念的小锯鳄",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "HOME",
+      "region": "所有版本",
+      "period": "2026年4月2日至今",
+      "details": "雄性，头目，顽皮，强行",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "《宝可梦传说 Z-A》关联纪念的小锯鳄",
+        "5",
+        "主角",
+        "HOME",
+        "所有版本",
+        "2026年4月2日至今",
+        "雄性，头目，顽皮，强行"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "158Totodile Dream.png",
+    "158Totodile Dream 1.png",
+    "158Totodile Dream 2.png",
+    "158Totodile Dream 3.png",
+    "158Totodile Dream 4.png",
+    "158Totodile Dream 5.png",
+    "158Totodile Dream 6.png",
+    "158Totodile Dream 7.png",
+    "158Totodile Dream 8.png",
+    "158Totodile Dream 9.png",
+    "158Totodile Dream 10.png",
+    "158Totodile Dream 11.png",
+    "158Totodile Dream 12.png",
+    "158Totodile Dream 13.png",
+    "158Totodile Dream 14.png",
+    "158Totodile Dream 15.png",
+    "158Totodile Dream 16.png",
+    "158Totodile Dream 17.png",
+    "158Totodile Dream 18.png",
+    "158Totodile Dream 19.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 65,
+      "defense": 64,
+      "specialAttack": 44,
+      "specialDefense": 48,
+      "speed": 43
+    },
+    "baseStatTotal": 314,
+    "abilityPool": [
+      "激流",
+      "强行"
+    ],
+    "speciesTags": [
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "小锯鳄",
+    "sourceName": "0158-totodile.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "audino",
+  "nationalDex": 531,
+  "pageTitle": "差不多娃娃",
+  "names": {
+    "zh": "差不多娃娃",
+    "ja": "タブンネ",
+    "en": "Audino"
+  },
+  "category": "听力宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 1.1,
+  "weightKg": 31,
+  "abilities": [
+    {
+      "name": "治愈之心",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "再生力",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "笨拙",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "妖精"
+  ],
+  "catchRate": 255,
+  "baseExperience": 390,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "粉红",
+  "summary": "差不多娃娃拥有粉红色与米黄色相间的身躯，粉红色的皮肤分布于头的上半侧和身后的背部、手臂及腰部两侧。差不多娃娃的眼睛呈海蓝色，头部两侧有着波浪弧度的耳朵。耳朵末端有感知力强大的米黄色触角垂落下来。差不多娃娃整體呈直立的人形，拥有三根手指、两只脚趾，身后的尾巴呈白色绒毛状。",
+  "baseStats": {
+    "values": {
+      "hp": 103,
+      "attack": 60,
+      "defense": 86,
+      "specialAttack": 60,
+      "specialDefense": 86,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 445
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "用耳朵上的触角碰到对方的话，就能通过心跳声了解对方的身体状况和情绪。",
+        "zhHant": "用耳朵上的觸角觸碰對方，就可以從心跳聲了解對方的身體狀況和情緒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "听觉能力超乎想象。细微的声响都能像雷达般捕获。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "通过耳朵上的触角，能了解对方的身体状况，甚至连宝可梦何时从蛋里孵出来都能知道。",
+        "zhHant": "透過耳朵上的觸角，不僅是對方的身體狀況，就連寶可夢何時從蛋裡孵出來都能知道。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "通过耳朵上的触角，能了解对方的身体状况，甚至连宝可梦何时从蛋里孵出来都能知道。",
+        "zhHant": "透過耳朵上的觸角，不僅是對方的身體狀況，就連寶可夢何時從蛋裡孵出來都能知道。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "用耳朵上的触角碰到对方的话，就能通过心跳声了解对方的身体状况和情绪。",
+        "zhHant": "用耳朵上的觸角觸碰對方，就可以從心跳聲了解對方的身體狀況和情緒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "通过耳朵上的触角，能了解对方的身体状况，甚至连宝可梦何时从蛋里孵出来都能知道。",
+        "zhHant": "透過耳朵上的觸角，不僅是對方的身體狀況，就連寶可夢何時從蛋裡孵出來都能知道。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "用耳朵上的触角碰到对方的话，就能通过心跳声了解对方的身体状况和情绪。",
+        "zhHant": "用耳朵上的觸角觸碰對方，就可以從心跳聲了解對方的身體狀況和情緒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "拥有敏锐的听觉。连２公里以外小石头滚动的声音都能听到。",
+        "zhHant": "擁有極為敏銳的聽覺。連２公里外有小石子滾動的聲音牠都能聽見。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "心地善良的宝可梦。通过触角接触，就能了解对方的心情和身体状况。",
+        "zhHant": "心地善良的寶可夢。透過用觸角觸碰，就能了解對方的情緒和身體狀況。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "用耳朵上的触角碰到对方的话，就能通过心跳声了解对方的身体状况和情绪。",
+        "zhHant": "用耳朵上的觸角觸碰對方，就可以從心跳聲了解對方的身體狀況和情緒。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": null,
+  "eventDistributions": [
+    {
+      "eventId": "audino-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "生日的差不多娃娃",
+      "levelText": "30",
+      "originalTrainer": "オーサカ\nサッポロ\nトウキョー\nナゴヤ\nフクオカ\nヨコハマ",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2010年11月4日~2011年11月3日BW\n2011年11月4日~2012年12月3日BW\n2012年11月4日~2013年11月3日BWB2W2",
+      "details": "雌性，携带神奇糖果",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "生日的差不多娃娃",
+        "30",
+        "オーサカ\nサッポロ\nトウキョー\nナゴヤ\nフクオカ\nヨコハマ",
+        "BWB2W2",
+        "日版",
+        "2010年11月4日~2011年11月3日BW\n2011年11月4日~2012年12月3日BW\n2012年11月4日~2013年11月3日BWB2W2",
+        "雌性，携带神奇糖果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "audino-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "强★可爱_皮卡丘的超宣传活动的差不多娃娃",
+      "levelText": "100",
+      "originalTrainer": "ポケセン",
+      "games": "ORAS",
+      "region": "日版",
+      "period": "2016年1月1日~2016年1月31日",
+      "details": "悠闲，携带差不多娃娃进化石",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "强★可爱_皮卡丘的超宣传活动的差不多娃娃",
+        "100",
+        "ポケセン",
+        "ORAS",
+        "日版",
+        "2016年1月1日~2016年1月31日",
+        "悠闲，携带差不多娃娃进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "audino-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "生日的宝可梦（第九世代）#生日的差不多娃娃|生日的差不多娃娃",
+      "levelText": "5",
+      "originalTrainer": "ポケセン\nPokéCenter\n-{寶可夢中心}-",
+      "games": "ZA\nHOME*",
+      "region": "日本\n日本、新加坡、泰国、台湾",
+      "period": "2025年11月1日~2026年10月31日\n2026年11月1日~2027年10月31日",
+      "details": null,
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "生日的宝可梦（第九世代）#生日的差不多娃娃|生日的差不多娃娃",
+        "5",
+        "ポケセン\nPokéCenter\n-{寶可夢中心}-",
+        "ZA\nHOME*",
+        "日本\n日本、新加坡、泰国、台湾",
+        "2025年11月1日~2026年10月31日\n2026年11月1日~2027年10月31日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "531Audino.png",
+    "531Audino-Mega.png",
+    "531Audino Dream.png",
+    "531Audino Dream 1.png",
+    "531Audino Dream 2.png",
+    "531Audino Dream 3.png",
+    "531Audino Dream 4.png",
+    "531Audino-Mega Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 103,
+      "attack": 60,
+      "defense": 86,
+      "specialAttack": 60,
+      "specialDefense": 86,
+      "speed": 50
+    },
+    "baseStatTotal": 445,
+    "abilityPool": [
+      "治愈之心",
+      "再生力",
+      "笨拙"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "差不多娃娃",
+    "sourceName": "0531-audino.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

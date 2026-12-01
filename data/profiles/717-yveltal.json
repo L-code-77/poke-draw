@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "yveltal",
+  "nationalDex": 717,
+  "pageTitle": "伊裴尔塔尔",
+  "names": {
+    "zh": "伊裴尔塔尔",
+    "ja": "イベルタル",
+    "en": "Yveltal"
+  },
+  "category": "破坏宝可梦",
+  "types": [
+    "dark",
+    "flying"
+  ],
+  "typeNames": [
+    "惡",
+    "飛行"
+  ],
+  "heightM": 5.8,
+  "weightKg": 203,
+  "abilities": [
+    {
+      "name": "暗黑气场",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 45,
+  "baseExperience": 306,
+  "eggCycles": 121,
+  "genderCode": 255,
+  "color": "红",
+  "summary": "伊裴尔塔尔是一隻和大型鳥類相似的寶可夢。它的翅膀和尾巴與身體的接合處有三點向着邊緣伸展。一對翅膀，和身後的一條尾巴寬大的外緣上都長有五隻爪，其中三隻向內彎曲。伊裴尔塔尔皮膚以紅色為底，黑色的分枝镶嵌在其中。牠的頭部和頸部亦有相似的圖案。伊裴尔塔尔有喙一般尖銳的口鼻。黑色的觡從藍色眼睛上伸出，一部分向前大幅度彎曲，較小的叉朝向後方。灰色的環狀羽毛領包圍牠的頸項並延伸至背面。伊裴尔塔尔有形似鹰爪的有力的爪子。正如底部的其他部分，牠腳的皮膚是有黑色圖案的紅色，而指甲是灰色的。每雙腳都有兩根向前的腳趾和一根向后的腳趾。當伊裴尔塔尔的翅膀和尾巴完全展开時，牠的形狀就像是英文字母Y。伊裴尔塔尔沒有性別。",
+  "baseStats": {
+    "values": {
+      "hp": 126,
+      "attack": 131,
+      "defense": 95,
+      "specialAttack": 131,
+      "specialDefense": 98,
+      "speed": 99
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 680
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "展开翅膀和尾羽，闪着红色光芒时，就会吸取生物的生命，是传说的宝可梦。",
+        "zhHant": "傳說的寶可夢。據說當牠展開的翅膀與尾羽閃耀紅色光芒時，就會吸走生物的生命。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "听说，寿命终结时，会吸光所有生物的生命，返回到茧的样子。",
+        "zhHant": "據說當生命走到盡頭時，會吸光所有生物的生命，回到繭的狀態。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "展开翅膀和尾羽，闪着红色光芒时，就会吸取生物的生命，是传说的宝可梦。",
+        "zhHant": "傳說的寶可夢。據說當牠展開的翅膀與尾羽閃耀紅色光芒時，就會吸走生物的生命。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "听说，寿命终结时，会吸光所有生物的生命，返回到茧的样子。",
+        "zhHant": "據說當生命走到盡頭時，會吸光所有生物的生命，回到繭的狀態。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "听说，寿命终结时，会吸光所有生物的生命，返回到茧的样子。",
+        "zhHant": "據說當生命走到盡頭時，會吸光所有生物的生命，回到繭的狀態。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "伊裴尔塔尔",
+        "sprite": "717Yveltal",
+        "types": [
+          "dark",
+          "flying"
+        ],
+        "typeNames": [
+          "惡",
+          "飛行"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "yveltal-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ＸＹ＆Ｚ的伊裴尔塔尔",
+      "levelText": "100",
+      "originalTrainer": "日韩\n美澳",
+      "games": "XYΩRαS",
+      "region": "日韩美版",
+      "period": "2015年11月5日~2016年1月12日\n2016年3月19日~2016年6月30日\n2016年5月20日~2016年5月26日",
+      "details": "异色",
+      "contextLabels": [
+        "恶",
+        "飞行"
+      ],
+      "fields": [
+        "ＸＹ＆Ｚ的伊裴尔塔尔",
+        "100",
+        "日韩\n美澳",
+        "XYΩRαS",
+        "日韩美版",
+        "2015年11月5日~2016年1月12日\n2016年3月19日~2016年6月30日\n2016年5月20日~2016年5月26日",
+        "异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "yveltal-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "笛卡尔的伊裴尔塔尔",
+      "levelText": "100",
+      "originalTrainer": "Descartes\nCartesio",
+      "games": "XYΩRαS",
+      "region": "欧版",
+      "period": "2016年5月28日~2016年5月29日\n瑞典",
+      "details": "异色",
+      "contextLabels": [
+        "恶",
+        "飞行"
+      ],
+      "fields": [
+        "笛卡尔的伊裴尔塔尔",
+        "100",
+        "Descartes\nCartesio",
+        "XYΩRαS",
+        "欧版",
+        "2016年5月28日~2016年5月29日\n瑞典",
+        "异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "yveltal-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2018年传说的伊裴尔塔尔",
+      "levelText": "60S\n100US",
+      "originalTrainer": "2018 Legends\nLégendes2018\nLegenden2018\nLeggende2018\nLeyendas2018",
+      "games": "SUS",
+      "region": "所有版本",
+      "period": "2018年5月4日~2018年8月28日",
+      "details": "携带金色王冠US",
+      "contextLabels": [
+        "恶",
+        "飞行"
+      ],
+      "fields": [
+        "2018年传说的伊裴尔塔尔",
+        "60S\n100US",
+        "2018 Legends\nLégendes2018\nLegenden2018\nLeggende2018\nLeyendas2018",
+        "SUS",
+        "所有版本",
+        "2018年5月4日~2018年8月28日",
+        "携带金色王冠US"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "yveltal-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "异色的伊裴尔塔尔",
+      "levelText": "100",
+      "originalTrainer": "卡洛斯",
+      "games": "ZA",
+      "region": "所有版本",
+      "period": "2026年12月10日~2027年2月4日",
+      "details": "异色",
+      "contextLabels": [
+        "恶",
+        "飞行"
+      ],
+      "fields": [
+        "异色的伊裴尔塔尔",
+        "100",
+        "卡洛斯",
+        "ZA",
+        "所有版本",
+        "2026年12月10日~2027年2月4日",
+        "异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "717 Cocoon  XY OD.png",
+    "717Yveltal Dream.png",
+    "717Yveltal Dream 1.png",
+    "717Yveltal Dream 2.png",
+    "717Yveltal Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 126,
+      "attack": 131,
+      "defense": 95,
+      "specialAttack": 131,
+      "specialDefense": 98,
+      "speed": 99
+    },
+    "baseStatTotal": 680,
+    "abilityPool": [
+      "暗黑气场"
+    ],
+    "speciesTags": [
+      "legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "伊裴尔塔尔",
+    "sourceName": "0717-yveltal.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "oinkologne",
+  "nationalDex": 916,
+  "pageTitle": "飘香豚",
+  "names": {
+    "zh": "飄香豚",
+    "ja": "パフュートン",
+    "en": "Oinkologne"
+  },
+  "category": "猪宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 1,
+  "weightKg": 120,
+  "abilities": [
+    {
+      "name": "甩不掉的气味",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "贪吃鬼",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "厚脂肪",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 100,
+  "baseExperience": null,
+  "eggCycles": 15,
+  "genderCode": 0,
+  "color": "灰",
+  "summary": "不同性别的飘香豚外观上有明显差异。雄性飘香豚全身的皮肤是黑色的。睫毛和尾尖的毛则是桃红色。它的眼睛下端有黄色的物质。蹄子则是桃红色的。雌性飘香豚的头部则是棕色的，尾尖的毛发分成三节，是粉色的。",
+  "baseStats": {
+    "values": {
+      "hp": 110,
+      "attack": 100,
+      "defense": 75,
+      "specialAttack": 59,
+      "specialDefense": 80,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 489
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "以自己细致透亮的肌肤为傲。会从尾巴的前端释放出凝缩的香气。",
+        "zhHant": "以自己細緻透亮的肌膚為傲。會從尾巴的前端釋放出凝縮的香氣。",
+        "plain": "（雄性的样子）（雌性的样子）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会从全身散发出香甜妖艳的气味，令雌性的宝可梦为它神魂颠倒。",
+        "zhHant": "會從全身散發出香甜妖豔的氣味，令雌性的寶可夢為牠神魂顛倒。",
+        "plain": "（雄性的样子）（雌性的样子）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "爱吃豚",
+        "sprite": "915Lechonk",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "飘香豚",
+        "sprite": "916Oinkologne-Male",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 18,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "916Oinkologne-Male.png",
+    "916Oinkologne-Female.png",
+    "916Oinkologne-Female Dream.png",
+    "916Oinkologne-Female Dream 1.png",
+    "916Oinkologne-Male Dream.png",
+    "916Oinkologne-Male Dream 2.png",
+    "916Oinkologne-Male Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 110,
+      "attack": 100,
+      "defense": 75,
+      "specialAttack": 59,
+      "specialDefense": 80,
+      "speed": 65
+    },
+    "baseStatTotal": 489,
+    "abilityPool": [
+      "甩不掉的气味",
+      "贪吃鬼",
+      "厚脂肪"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "飘香豚",
+    "sourceName": "0916-oinkologne.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

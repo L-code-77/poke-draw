@@ -1,0 +1,292 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "phanpy",
+  "nationalDex": 231,
+  "pageTitle": "小小象",
+  "names": {
+    "zh": "小小象",
+    "ja": "ゴマゾウ",
+    "en": "Phanpy"
+  },
+  "category": "长鼻宝可梦",
+  "types": [
+    "ground"
+  ],
+  "typeNames": [
+    "地面"
+  ],
+  "heightM": 0.5,
+  "weightKg": 33.5,
+  "abilities": [
+    {
+      "name": "捡拾",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "沙隐",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 120,
+  "baseExperience": 124,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "小小象的耳朵非常大，耳朵和嘴巴都有着红色的条纹。",
+  "baseStats": {
+    "values": {
+      "hp": 90,
+      "attack": 60,
+      "defense": 60,
+      "specialAttack": 40,
+      "specialDefense": 40,
+      "speed": 40
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 330
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "为了玩耍而将鼻子四处挥舞，但力道很强，所以十分危险。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "为了表达爱意会用鼻子撞过来，但因为力道太大，一不小心就会被它撞飞。",
+        "zhHant": "為了表達愛意會用鼻子撞過來，但因為力道太大，一不當心就會被牠撞飛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在无人的清晨来到水边，熟练地用长鼻子冲凉。"
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "在河边挖个竖坑生活。会在住处附近做上鼻子标记，以此来告诉伙伴这里是自己的领地哦。",
+        "zhHant": "在河邊挖掘豎坑生活。會在住處附近蓋上鼻子標記，以此來告訴夥伴這裡是自己的地盤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "会用长鼻子冲凉。伙伴们聚集起来后就会互相喷水。会在岸边晒干湿透的身体哦。",
+        "zhHant": "會用長鼻子噴水沖涼。夥伴們聚集起來後就會互相噴水。會在岸邊曬乾濕透的身體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "小小象的巨大耳朵可以代替扇子，天气热的时候会啪嗒啪嗒扇动着前进，即使是幼年时力气也非常大。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "为了表达爱意会用鼻子撞过来，但因为力道太大，一不小心就会被它撞飞。",
+        "zhHant": "為了表達愛意會用鼻子撞過來，但因為力道太大，一不當心就會被牠撞飛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "为了玩耍而将鼻子四处挥舞，但力道很强，所以十分危险。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "身体虽小却充满了力量。能轻轻松松地将成年人驮在背上行走。",
+        "zhHant": "身體雖小卻很有力氣。能輕鬆地讓成年人騎在牠背上移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "为了玩耍而将鼻子四处挥舞，但力道很强，所以十分危险。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "为了表达爱意会用鼻子撞过来，但因为力道太大，一不小心就会被它撞飞。",
+        "zhHant": "為了表達愛意會用鼻子撞過來，但因為力道太大，一不當心就會被牠撞飛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "身体虽小却充满了力量。能轻轻松松地将成年人驮在背上行走。",
+        "zhHant": "身體雖小卻很有力氣。能輕鬆地讓成年人騎在牠背上移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "身体虽小却充满了力量。能轻轻松松地将成年人驮在背上行走。",
+        "zhHant": "身體雖小卻很有力氣。能輕鬆地讓成年人騎在牠背上移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "为了表达爱意会用鼻子撞过来，但因为力道太大，一不小心就会被它撞飞。",
+        "zhHant": "為了表達愛意會用鼻子撞過來，但因為力道太大，一不當心就會被牠撞飛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "身体虽小却充满了力量。能轻轻松松地将成年人驮在背上行走。",
+        "zhHant": "身體雖小卻很有力氣。能輕鬆地讓成年人騎在牠背上移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "在河边挖个竖坑生活。会在住处附近做上鼻子标记，以此来告诉伙伴这里是自己的领地哦。",
+        "zhHant": "在河邊挖掘豎坑生活。會在住處附近蓋上鼻子標記，以此來告訴夥伴這裡是自己的地盤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会用长鼻子冲凉。伙伴们聚集起来后就会互相喷水。会在岸边晒干湿透的身体哦。",
+        "zhHant": "會用長鼻子噴水沖涼。夥伴們聚集起來後就會互相噴水。會在岸邊曬乾濕透的身體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "身体虽小却充满了力量。能轻轻松松地将成年人驮在背上行走。",
+        "zhHant": "身體雖小卻很有力氣。能輕鬆地讓成年人騎在牠背上移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会在河边做出巢穴栖息。玩泥巴之后如果不把身体洗干净，就会感到不自在。",
+        "zhHant": "會在河邊做出巢穴棲息。玩完泥巴後如果不把身體洗乾淨，就會渾身不自在。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "与外表不同，是个大力士。如果被它甩动的鼻子碰到，手臂的骨头就会支离破碎。",
+        "zhHant": "有別於外表的大力士。如果被牠甩動的鼻子揮中，手臂的骨頭就會支離破碎。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小小象",
+        "sprite": "231Phanpy",
+        "types": [
+          "ground"
+        ],
+        "typeNames": [
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "顿甲",
+        "sprite": "232Donphan",
+        "types": [
+          "ground"
+        ],
+        "typeNames": [
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 25,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "231Phanpy Dream.png",
+    "231Phanpy Dream 1.png",
+    "231Phanpy Dream 2.png",
+    "231Phanpy Dream 3.png",
+    "231Phanpy Dream 4.png",
+    "231Phanpy Dream 5.png",
+    "231Phanpy Dream 6.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 90,
+      "attack": 60,
+      "defense": 60,
+      "specialAttack": 40,
+      "specialDefense": 40,
+      "speed": 40
+    },
+    "baseStatTotal": 330,
+    "abilityPool": [
+      "捡拾",
+      "沙隐"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "小小象",
+    "sourceName": "0231-phanpy.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

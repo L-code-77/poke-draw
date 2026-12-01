@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "gossifleur",
+  "nationalDex": 829,
+  "pageTitle": "幼棉棉",
+  "names": {
+    "zh": "幼棉棉",
+    "ja": "ヒメンカ",
+    "en": "Gossifleur"
+  },
+  "category": "花饰宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 0.4,
+  "weightKg": 2.2,
+  "abilities": [
+    {
+      "name": "棉絮",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "再生力",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "孢子",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物"
+  ],
+  "catchRate": 190,
+  "baseExperience": 50,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "幼棉棉的头顶的黄色花朵有着五片花瓣，五片红色的托叶如同头发一般长在身后。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 40,
+      "defense": 60,
+      "specialAttack": 40,
+      "specialDefense": 60,
+      "speed": 10
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 250
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "当它把单脚扎进地面里，并且沐浴充分的阳光，花瓣就会染上鲜艳的颜色。",
+        "zhHant": "當牠把單腳紮進地面裡，並且沐浴充分的陽光，花瓣就會染上鮮豔的顏色。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会随着微风一边转圈圈一边愉快地唱歌。许多人因为喜欢这可爱的模样而培育它。",
+        "zhHant": "會隨著微風一邊轉圈圈一邊愉快地唱歌。許多人因為喜歡這可愛的模樣而培育牠。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "草",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "幼棉棉",
+        "sprite": "829Gossifleur",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "白蓬蓬",
+        "sprite": "830Eldegoss",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "gossifleur-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年9月1日~2020年9月30日",
+      "details": null,
+      "contextLabels": [
+        "草",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年9月1日~2020年9月30日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "829Gossifleur Dream.png",
+    "829Gossifleur Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 40,
+      "defense": 60,
+      "specialAttack": 40,
+      "specialDefense": 60,
+      "speed": 10
+    },
+    "baseStatTotal": 250,
+    "abilityPool": [
+      "棉絮",
+      "再生力",
+      "孢子"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "幼棉棉",
+    "sourceName": "0829-gossifleur.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

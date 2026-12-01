@@ -1,0 +1,453 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "arcanine",
+  "nationalDex": 59,
+  "pageTitle": "风速狗",
+  "names": {
+    "zh": "风速狗",
+    "ja": "ウインディ",
+    "en": "Arcanine"
+  },
+  "category": "传说宝可梦",
+  "types": [
+    "fire"
+  ],
+  "typeNames": [
+    "火"
+  ],
+  "heightM": 1.9,
+  "weightKg": 155,
+  "abilities": [
+    {
+      "name": "威吓",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "引火",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "正义之心",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 75,
+  "baseExperience": 213,
+  "eggCycles": 20,
+  "genderCode": 63,
+  "color": "褐",
+  "summary": "風速狗是外表类似大型犬类的宝可梦。牠有蓬鬆的亚麻色毛髮，覆盖了面部。眼睛变为褐色，身體有像老虎般的黑橙條紋，腳上有毛髮圍繞著，尾部則有長尾，奔跑時身體猶如與風融合，相當有威嚴。洗翠风速狗看起来像一个石狮子。它的毛发为灰黑色，头顶的毛发形成了一个角，脖子周围的一圈毛发宛如花瓣向四周展开，中间带有红色的毛发。它的尾巴向上，脚上也有毛发围绕。",
+  "baseStats": {
+    "values": {
+      "hp": 90,
+      "attack": 110,
+      "defense": 80,
+      "specialAttack": 100,
+      "specialDefense": 80,
+      "speed": 95
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 555
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "中国传说的宝可梦。能以超乎想象的速度奔跑。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "从古时候起就是俘获了众多人心的美丽宝可梦。能像飞一样轻巧地奔跑。",
+        "zhHant": "從古時候起就是擄獲眾多人心的美麗寶可夢。能像飛一樣輕盈地奔跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "中国古老传说中的宝可梦。曾有不计其数的人为它轻巧跑动的身姿而倾倒。",
+        "zhHant": "中國古老傳說中的寶可夢。御風而行般的輕靈姿態吸引了許多人對牠著迷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "华丽的鬃毛令无数人为之着迷，中国传说里的威风凛凛的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "威风凛凛的叫声充满威严，不管是谁听到后，都会不由自主地跪倒下去。",
+        "zhHant": "威風凜凜的叫聲充滿威嚴，不管是誰聽到後，都會不由自主地跪倒下去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "根据过去的画卷记载，它在草原上奔驰的姿态俘虏了众多人心。",
+        "zhHant": "根據過去的畫軸記載，牠在草原上奔馳的姿態擄獲了眾多人心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "据说它是一个昼夜能跑上１００００公里距离的快速宝可梦。体内的熊熊火焰会化为它的力量。",
+        "zhHant": "據說牠是一個晝夜能跑上１００００公里距離的快速寶可夢。體內熊熊燃燒的火焰是牠的力量來源。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "中国传说的宝可梦。能以超乎想象的速度奔跑。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "从古时候起就是俘获了众多人心的美丽宝可梦。能像飞一样轻巧地奔跑。",
+        "zhHant": "從古時候起就是擄獲眾多人心的美麗寶可夢。能像飛一樣輕盈地奔跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "它那威风凛凛的样子从古时候起就俘获了众多人心。",
+        "zhHant": "牠威風凜凜的姿態，從古時候起就擄獲了眾多人心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "华丽的鬃毛令无数人为之着迷，中国传说里的威风凛凛的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "威风凛凛的叫声充满威严，不管是谁听到后，都会不由自主地跪倒下去。",
+        "zhHant": "威風凜凜的叫聲充滿威嚴，不管是誰聽到後，都會不由自主地跪倒下去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "它那威风凛凛的样子从古时候起就俘获了众多人心。",
+        "zhHant": "牠威風凜凜的姿態，從古時候起就擄獲了眾多人心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "只需要一昼夜时间就能跑完１００００公里的身影令许多人为之沉醉。",
+        "zhHant": "只需要一晝夜時間就能跑完１００００公里的身影令許多人為之沉醉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "从古时候起就是俘获了众多人心的美丽宝可梦。能像飞一样轻巧地奔跑。",
+        "zhHant": "從古時候起就是擄獲眾多人心的美麗寶可夢。能像飛一樣輕盈地奔跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "威风凛凛的叫声充满威严，不管是谁听到后，都会不由自主地跪倒下去。",
+        "zhHant": "威風凜凜的叫聲充滿威嚴，不管是誰聽到後，都會不由自主地跪倒下去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "据说它是一个昼夜能跑上１００００公里距离的快速宝可梦。体内的熊熊火焰会化为它的力量。",
+        "zhHant": "據說牠是一個晝夜能跑上１００００公里距離的快速寶可夢。體內熊熊燃燒的火焰是牠的力量來源。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "在东方的古代传说中也会出现。充满威严，强壮而又美丽的宝可梦。",
+        "zhHant": "在東方的古代傳說中也曾出現。充滿威嚴，強壯而又美麗的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "把体内熊熊燃烧的火焰作为能量在大地奔驰。留下了大量的传说。",
+        "zhHant": "把體內熊熊燃燒的火焰作為能量在大地奔馳。留下了大量的傳說。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "流传着这样一个传说。很久以前，它曾经和某位武将一起并肩战斗并治理国家。",
+        "zhHant": "在遠古流傳至今的傳說中，牠曾與某位武將並肩作戰，共同治理國家。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "虽然留有众多传说，被称为传说的宝可梦，但发现它的次数却意外的多。",
+        "zhHant": "雖然留下了許多傳說，被人們稱為傳說的寶可夢，但發現到的數量卻意外地多。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "东方古老传说中的宝可梦。曾有不计其数的人为它轻巧跑动的身姿而倾倒。",
+        "zhHant": "東洋古老傳說中的寶可夢。御風而行般的輕靈姿態吸引了許多人對牠著迷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "只需要一昼夜时间就能跑完１００００公里的身影令许多人为之沉醉。",
+        "zhHant": "只需要一晝夜時間就能跑完１００００公里的身影令許多人為之沉醉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "从古时候起就是俘获了众多人心的美丽宝可梦。能像飞一样轻巧地奔跑。",
+        "zhHant": "從古時候起就是擄獲眾多人心的美麗寶可夢。能像飛一樣輕盈地奔跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "它那威风凛凛的样子从古时候起就俘获了众多人心。",
+        "zhHant": "牠威風凜凜的姿態，從古時候起就擄獲了眾多人心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "将猛烈燃烧的火焰缠绕在牙齿上扑向猎物。虽然体型很大，却能以灵巧的假动作戏弄敌手，那姿态就像是舞蹈一般。",
+        "zhHant": "將猛烈燃燒的火焰纏繞在牙齒上撲向獵物。雖然體型很大，卻能以靈巧的假動作戲弄敵手，那姿態就像是舞蹈一般。",
+        "plain": "（洗翠的样子）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "根据过去的画卷记载，它在草原上奔驰的姿态俘虏了众多人心。",
+        "zhHant": "根據過去的畫軸記載，牠在草原上奔馳的姿態擄獲了眾多人心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "威风凛凛的叫声充满威严，不管是谁听到后，都会不由自主地跪倒下去。",
+        "zhHant": "威風凜凜的叫聲充滿威嚴，不管是誰聽到後，都會不由自主地跪倒下去。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "卡蒂狗",
+        "sprite": "058Growlithe",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "风速狗",
+        "sprite": "059Arcanine",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "arcanine-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "对战系列的风速狗",
+      "levelText": "50",
+      "originalTrainer": "배틀시리즈",
+      "games": "DP",
+      "region": "韩版",
+      "period": "2009年6月6日~2009年6月7日",
+      "details": "携带木炭",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "对战系列的风速狗",
+        "50",
+        "배틀시리즈",
+        "DP",
+        "韩版",
+        "2009年6月6日~2009年6月7日",
+        "携带木炭"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "arcanine-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "国际锦标赛的风速狗",
+      "levelText": "50",
+      "originalTrainer": "NA Champs 17",
+      "games": "SM",
+      "region": "美版",
+      "period": "2017年6月30日~2017年7月2日",
+      "details": "携带吃剩的东西",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "国际锦标赛的风速狗",
+        "50",
+        "NA Champs 17",
+        "SM",
+        "美版",
+        "2017年6月30日~2017年7月2日",
+        "携带吃剩的东西"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "arcanine-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Paul的风速狗",
+      "levelText": "50",
+      "originalTrainer": "Paul",
+      "games": "SV",
+      "region": "所有版本",
+      "period": "2023年6月30日~2023年7月3日",
+      "details": "雌性，异色，携带防尘护目镜",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "Paul的风速狗",
+        "50",
+        "Paul",
+        "SV",
+        "所有版本",
+        "2023年6月30日~2023年7月3日",
+        "雌性，异色，携带防尘护目镜"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "059Arcanine.png",
+    "059Arcanine-Hisui.png",
+    "059Arcanine Dream.png",
+    "059Arcanine Dream 1.png",
+    "059Arcanine Dream 2.png",
+    "059Arcanine Dream 3.png",
+    "059Arcanine Dream 4.png",
+    "059Arcanine Dream 5.png",
+    "059Arcanine-Hisui Dream.png",
+    "059Arcanine-Hisui Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 90,
+      "attack": 110,
+      "defense": 80,
+      "specialAttack": 100,
+      "specialDefense": 80,
+      "speed": 95
+    },
+    "baseStatTotal": 555,
+    "abilityPool": [
+      "威吓",
+      "引火",
+      "正义之心"
+    ],
+    "speciesTags": [
+      "regional-form",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "风速狗",
+    "sourceName": "0059-arcanine.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

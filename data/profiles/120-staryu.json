@@ -1,0 +1,453 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "staryu",
+  "nationalDex": 120,
+  "pageTitle": "海星星",
+  "names": {
+    "zh": "海星星",
+    "ja": "ヒトデマン",
+    "en": "Staryu"
+  },
+  "category": "星形宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 0.8,
+  "weightKg": 34.5,
+  "abilities": [
+    {
+      "name": "发光",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "自然回复",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "分析",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中3"
+  ],
+  "catchRate": 225,
+  "baseExperience": 106,
+  "eggCycles": 20,
+  "genderCode": 255,
+  "color": "褐",
+  "summary": "海星星的身体是金褐色的星星形状。在牠的五个触手之间有一个外露的红色核心。有一个金色的环绕住牠的腿，将其核心固定。",
+  "baseStats": {
+    "values": {
+      "hp": 30,
+      "attack": 45,
+      "defense": 55,
+      "specialAttack": 70,
+      "specialDefense": 55,
+      "speed": 85
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 340
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "大量出现在海边，到了晚上，身体中间的部分就会闪烁着红光。",
+        "zhHant": "大量出現在海邊，每到晚上，身體中央的部分就會開始閃爍紅光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "能够轻易再生失去的肢体的奇异宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "据说只要它身体的中心部分还存活着，即使被切成小块也能再生。",
+        "zhHant": "據說不管被切成多小塊，只要身體的中心部分還留著，就能重新長回來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "到了夜里，身体中心部分就会和人类心跳的节奏一样缓慢地明灭。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "只要身体中间发光的核心部分还在，就算身体被切碎也可以再生。",
+        "zhHant": "只要身體中央發光的核心部分還在，就算身體被切碎也可以再生。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "会在夜空的星星发光的时候从海底浮出，让身体的中心闪烁。"
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "如果在夏天快结束时的晚上前往沙滩，就能看到海星星让身上被称为核心的器官发出红光，变得像天上的星星一样哦。",
+        "zhHant": "如果在夏天快結束時的晚上到沙灘去，就能看見海星星讓身上被稱為核心的器官發出紅光，變得像天上的星星一樣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "它好像会通过让中间的红色核心不断闪烁来和夜空中的星星通信。就算身体被切碎也可以自我再生。",
+        "zhHant": "好像會藉由身體中央紅色核心的閃爍來和夜空中的星星交流。就算身體被切碎也可以重新長回來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "会配合夜空中星星的闪烁，集体闪烁红色的核。即使身体一部分被切断也能再生。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "大量出现在海边，到了晚上，身体中间的部分就会闪烁着红光。",
+        "zhHant": "大量出現在海邊，每到晚上，身體中央的部分就會開始閃爍紅光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "能够轻易再生失去的肢体的奇异宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "只要红色的核心部分还在，就算身体被切碎也会立刻再生。核心部分会在深夜里闪烁。",
+        "zhHant": "只要紅色的核心部分還在，就算身體被切碎也能立刻長回來。核心會在深夜時分閃爍發光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "到了夜里，身体中心部分就会和人类心跳的节奏一样缓慢地明灭。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "只要身体中间发光的核心部分还在，就算身体被切碎也可以再生。",
+        "zhHant": "只要身體中央發光的核心部分還在，就算身體被切碎也可以再生。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "只要红色的核心部分还在，就算身体被切碎也会立刻再生。核心部分会在深夜里闪烁。",
+        "zhHant": "只要紅色的核心部分還在，就算身體被切碎也能立刻長回來。核心會在深夜時分閃爍發光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "只要红色核还在，就算身体被切碎也可以在一瞬间自我再生恢复原样。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "只要身体中间发光的核心部分还在，就算身体被切碎也可以再生。",
+        "zhHant": "只要身體中央發光的核心部分還在，就算身體被切碎也可以再生。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "大量出现在海边，到了晚上，身体中间的部分就会闪烁着红光。",
+        "zhHant": "大量出現在海邊，每到晚上，身體中央的部分就會開始閃爍紅光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "如果在夏天快结束时的晚上前往沙滩，就能看到海星星让身上被称为核心的器官发出红光，变得像天上的星星一样哦。",
+        "zhHant": "如果在夏天快結束時的晚上到沙灘去，就能看見海星星讓身上被稱為核心的器官發出紅光，變得像天上的星星一樣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "它好像会通过让中间的红色核心不断闪烁来和夜空中的星星通信。就算身体被切碎也可以自我再生。",
+        "zhHant": "好像會藉由身體中央紅色核心的閃爍來和夜空中的星星交流。就算身體被切碎也可以重新長回來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "大多在海边栖息。夜幕降临时，身体的正中会闪耀出怪异的红色。",
+        "zhHant": "大多在海邊棲息。夜幕降臨時，身體的正中會閃耀出怪異的紅色光芒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "即使被霓虹鱼等咬到，只要红色内核部分还在就会立刻再生，所以对此并不在意。",
+        "zhHant": "即使被霓虹魚之類的咬到，只要紅色的核心部分還在就會立刻再生，所以一點都不在意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "在各地都流传着星屑掉到海里就会变成海星星这样的民间故事。",
+        "zhHant": "在各地都流傳著星星落到海中之後變成了海星星的民間傳說。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "不管受了多少伤也没问题。再生能力很高，所以半天左右就会复原。",
+        "zhHant": "不管受多少傷都不怕。由於再生能力很強，只要半天左右就會復原。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "据说只要它身体的中心部分还存活着，即使被切成小块也能再生。",
+        "zhHant": "據說不管被切成多小塊，只要身體的中心部分還留著，就能重新長回來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "夏季快结束时去海边，就能看到以有规律的节奏发光的海星星族群。",
+        "zhHant": "在夏天快結束時到海邊，就能看見成群的海星星有規律地一閃一閃發光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "虽然会遭到鱼宝可梦的啄食，但身体即使被咬掉一块也能马上再生，所以完全不在意。",
+        "zhHant": "會被魚寶可夢啄食，但是即使身體被咬斷也能很快就再生，所以一點都不在意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "只要红色的核心部分还在，就算身体被切碎也会立刻再生。核心部分会在深夜里闪烁。",
+        "zhHant": "只要紅色的核心部分還在，就算身體被切碎也能立刻長回來。核心會在深夜時分閃爍發光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "只要身体中间发光的核心部分还在，就算身体被切碎也可以再生。",
+        "zhHant": "只要身體中央發光的核心部分還在，就算身體被切碎也可以再生。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "海星星",
+        "sprite": "120Staryu",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "宝石海星",
+        "sprite": "121Starmie",
+        "types": [
+          "water",
+          "psychic"
+        ],
+        "typeNames": [
+          "水",
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "staryu-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的海星星",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "GSC",
+      "region": "美版",
+      "period": "2002年11月8日~2002年11月14日\n2002年2月27日~2003年1月2日",
+      "details": "蛋，龙卷风",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的海星星",
+        "5",
+        "主角",
+        "GSC",
+        "美版",
+        "2002年11月8日~2002年11月14日\n2002年2月27日~2003年1月2日",
+        "蛋，龙卷风"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "staryu-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "进化之石推广的海星星",
+      "levelText": "50",
+      "originalTrainer": "PCNYb\nPCNYc",
+      "games": "RS",
+      "region": "美版",
+      "period": "2003年8月30日~2003年9月4日",
+      "details": "携带水之石",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "进化之石推广的海星星",
+        "50",
+        "PCNYb\nPCNYc",
+        "RS",
+        "美版",
+        "2003年8月30日~2003年9月4日",
+        "携带水之石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "staryu-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "交换对战日的海星星",
+      "levelText": "18",
+      "originalTrainer": "JEREMY",
+      "games": "FRLG",
+      "region": "美版",
+      "period": "2003年9月25日",
+      "details": "胆小",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "交换对战日的海星星",
+        "18",
+        "JEREMY",
+        "FRLG",
+        "美版",
+        "2003年9月25日",
+        "胆小"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "120Staryu Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 30,
+      "attack": 45,
+      "defense": 55,
+      "specialAttack": 70,
+      "specialDefense": 55,
+      "speed": 85
+    },
+    "baseStatTotal": 340,
+    "abilityPool": [
+      "发光",
+      "自然回复",
+      "分析"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "海星星",
+    "sourceName": "0120-staryu.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

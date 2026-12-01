@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "raboot",
+  "nationalDex": 814,
+  "pageTitle": "腾蹴小将",
+  "names": {
+    "zh": "腾蹴小将",
+    "ja": "ラビフット",
+    "en": "Raboot"
+  },
+  "category": "兔子宝可梦",
+  "types": [
+    "fire"
+  ],
+  "typeNames": [
+    "火"
+  ],
+  "heightM": 0.6,
+  "weightKg": 9,
+  "abilities": [
+    {
+      "name": "猛火",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "自由者",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "人型"
+  ],
+  "catchRate": 45,
+  "baseExperience": 147,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "灰",
+  "summary": "腾蹴小将全身毛色為灰色、紅色、黑色，耳朵下垂，眼睛瞳孔為紅色，眼神冷酷。身體上的紅、黑色毛皮造型類似於帽T，且遮住嘴巴，脚底有一块红色斑点。全身的体毛变得更长，蓬松的体毛不仅帮助它增强了抵御寒冷的能力，还发挥着控制“火之能量”的效果，使它能在更短的时间内达到能量全开的状态，能够使出温度更高的火属性招式。前额和脚底的温度上升得更高，会使出高温的头槌和踢击。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 86,
+      "defense": 60,
+      "specialAttack": 55,
+      "specialDefense": 60,
+      "speed": 94
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 420
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "蓬松的体毛帮助它增强了抵御寒冷的能力，也使它能够使出温度更高的火属性招式。",
+        "zhHant": "蓬鬆的體毛幫助牠增強了抵禦寒冷的能力，也使牠能夠使出溫度更高的火屬性招式。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会用脚把树果从树木上踢落，用来练习颠球，借此锻炼自己的脚法。",
+        "zhHant": "會用腳把樹果從樹木上踢落，用來練習挑球，藉此鍛鍊自己的腳法。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "蓬松的体毛让它更容易提升火之能量的温度，放出更强的火焰。",
+        "zhHant": "蓬鬆的體毛幫助牠更容易提升火之能量的溫度，釋放出更強的火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "擅长丰富多彩的踢技，但利用因火焰而变热的额头使出的头锤也十分强劲。",
+        "zhHant": "以自己多彩多姿的踢技為傲，但利用因火焰而變熱的額頭使出的頭錘也十分強勁。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "炎兔儿",
+        "sprite": "813Scorbunny",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "腾蹴小将",
+        "sprite": "814Raboot",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "闪焰王牌",
+        "sprite": "815Cinderace",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "814Raboot Dream.png",
+    "814Raboot Dream 1.png",
+    "814Raboot Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 86,
+      "defense": 60,
+      "specialAttack": 55,
+      "specialDefense": 60,
+      "speed": 94
+    },
+    "baseStatTotal": 420,
+    "abilityPool": [
+      "猛火",
+      "自由者"
+    ],
+    "speciesTags": [
+      "starter"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "腾蹴小将",
+    "sourceName": "0814-raboot.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

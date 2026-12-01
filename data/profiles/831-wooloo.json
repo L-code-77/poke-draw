@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "wooloo",
+  "nationalDex": 831,
+  "pageTitle": "毛辫羊",
+  "names": {
+    "zh": "毛辫羊",
+    "ja": "ウールー",
+    "en": "Wooloo"
+  },
+  "category": "绵羊宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 0.6,
+  "weightKg": 6,
+  "abilities": [
+    {
+      "name": "毛茸茸",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "逃跑",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "防弹",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 255,
+  "baseExperience": 122,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "毛辮羊身体是黑色，全身都包覆著的白毛，头上有两个较小的角，有两个灰色的辫子。卷卷的体毛弹性十足，就算从悬崖上掉下去，也不会受伤。",
+  "baseStats": {
+    "values": {
+      "hp": 42,
+      "attack": 40,
+      "defense": 55,
+      "specialAttack": 40,
+      "specialDefense": 45,
+      "speed": 48
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 270
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "卷卷的体毛弹性十足。就算从悬崖上掉下去，也不会受伤。",
+        "zhHant": "捲捲的體毛彈性十足。就算從懸崖上掉下去，也不會受傷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "要是身上的毛长得太长就会不能动弹。用毛辫羊的体毛织成的布结实得让人吃惊。",
+        "zhHant": "要是身上的毛長得太長就會不能動彈。用毛辮羊的體毛織成的布結實得讓人吃驚。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "毛辫羊",
+        "sprite": "831Wooloo",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "毛毛角羊",
+        "sprite": "832Dubwool",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 24,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "wooloo-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2022年11月1日至今",
+      "details": null,
+      "contextLabels": [
+        "一般",
+        "一般",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2022年11月1日至今"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "831Wooloo Dream.png",
+    "831Wooloo Dream 1.png",
+    "831Wooloo Dream 2.png",
+    "831Wooloo Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 42,
+      "attack": 40,
+      "defense": 55,
+      "specialAttack": 40,
+      "specialDefense": 45,
+      "speed": 48
+    },
+    "baseStatTotal": 270,
+    "abilityPool": [
+      "毛茸茸",
+      "逃跑",
+      "防弹"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "毛辫羊",
+    "sourceName": "0831-wooloo.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

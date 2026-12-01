@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "tadbulb",
+  "nationalDex": 938,
+  "pageTitle": "光蚪仔",
+  "names": {
+    "zh": "光蚪仔",
+    "ja": "ズピカ",
+    "en": "Tadbulb"
+  },
+  "category": "电蝌蚪宝可梦",
+  "types": [
+    "electric"
+  ],
+  "typeNames": [
+    "电"
+  ],
+  "heightM": 0.3,
+  "weightKg": 0.4,
+  "abilities": [
+    {
+      "name": "我行我素",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "静电",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "湿气",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1"
+  ],
+  "catchRate": 190,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "光蚪仔通过摇晃尾巴来发电，会靠储存在体内的电力来浮在空中。出现雷云时能比平时浮得更高。若感知到有危险，它会闪烁头部来通知伙伴。<!--",
+  "baseStats": {
+    "values": {
+      "hp": 61,
+      "attack": 31,
+      "defense": 41,
+      "specialAttack": 59,
+      "specialDefense": 35,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 272
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "通过摇晃尾巴来发电。若感知到有危险，会闪烁头部来通知伙伴。",
+        "zhHant": "會搖尾巴來發電。感覺到有危險時，會閃爍頭部通知夥伴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会靠储存在体内的电力来浮在空中。出现雷云时能比平时浮得更高。",
+        "zhHant": "會用蓄積在體內的電力浮在空中。出現雷雲時則能浮得比平時還要高。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "光蚪仔",
+        "sprite": "938Tadbulb",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "电肚蛙",
+        "sprite": "939Bellibolt",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Item",
+          "level": null,
+          "item": "雷之石",
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "938Tadbulb Dream.png",
+    "938Tadbulb Dream 1.png",
+    "938Tadbulb Dream 2.png",
+    "938Tadbulb Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 61,
+      "attack": 31,
+      "defense": 41,
+      "specialAttack": 59,
+      "specialDefense": 35,
+      "speed": 45
+    },
+    "baseStatTotal": 272,
+    "abilityPool": [
+      "我行我素",
+      "静电",
+      "湿气"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "光蚪仔",
+    "sourceName": "0938-tadbulb.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

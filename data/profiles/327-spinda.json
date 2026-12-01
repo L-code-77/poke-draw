@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "spinda",
+  "nationalDex": 327,
+  "pageTitle": "晃晃斑",
+  "names": {
+    "zh": "晃晃斑",
+    "ja": "パッチール",
+    "en": "Spinda"
+  },
+  "category": "斑点熊猫宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 1.1,
+  "weightKg": 5,
+  "abilities": [
+    {
+      "name": "我行我素",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "蹒跚",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "唱反调",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "人型"
+  ],
+  "catchRate": 255,
+  "baseExperience": 85,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "晃晃斑晃晃悠悠，步伐不稳健。它摇摆不定的步伐看起来好像在跳舞，但晃晃斑自己是打算要笔直走路的。如果长时间连续行走，就会变得状态很差。它看上去总是昏头昏脑的，但那晃晃悠悠、毫无章法的动作有着迷惑敌人，让敌人不容易瞄准的效果。夜盗火蜥就不擅长对付总是晕乎乎的晃晃斑。\n{|class=\"bd-一般 bgl-一般 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-一般 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-一般 bw-2\"|64px||class=\"bgwhite roundy bl-一般 bw-2\"|64px||class=\"bgwhite roundy bl-一般 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 60,
+      "defense": 60,
+      "specialAttack": 60,
+      "specialDefense": 60,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 360
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "据说世上所有晃晃斑的斑点花纹都长在不一样的地方。摇摆不定的步伐看起来好像在跳舞。",
+        "zhHant": "據說世上所有晃晃斑的斑點都長在不一樣的地方。搖擺不定的步伐看起來好像在跳舞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "据说在不同的晃晃斑身上找不到相同的斑点花纹。它看上去总是昏头昏脑的，但那晃晃悠悠的动作有着迷惑敌人的效果。",
+        "zhHant": "據說沒有任何晃晃斑有著相同的斑點。雖然看起來總是頭昏眼花的樣子，但那搖擺不定的動作有著迷惑敵人的效果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "最大的特征是每一只身上的斑点花纹都不同。摇摇晃晃令人捉摸不定的脚步，具有让敌人不容易瞄准的效果。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "据说身上的花纹绝对不会重复。毫无章法的步伐能够迷惑对手。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "世上没有斑点花纹相同的晃晃斑。会用晃晃悠悠的步伐来避开对手的瞄准。",
+        "zhHant": "沒有任何晃晃斑的斑點是相同的。會用飄搖不定的步伐來避開對手的瞄準。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "斑点花纹相同的晃晃斑碰巧相遇的概率不足４０亿分之１。",
+        "zhHant": "斑點相同的晃晃斑碰巧相遇的概率不到４０億分之１。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "世上没有斑点花纹相同的晃晃斑。会用晃晃悠悠的步伐来避开对手的瞄准。",
+        "zhHant": "沒有任何晃晃斑的斑點是相同的。會用飄搖不定的步伐來避開對手的瞄準。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "世上没有斑点花纹相同的晃晃斑。会用晃晃悠悠的步伐来避开对手的瞄准。",
+        "zhHant": "沒有任何晃晃斑的斑點是相同的。會用飄搖不定的步伐來避開對手的瞄準。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "世上没有斑点花纹相同的晃晃斑。会用晃晃悠悠的步伐来避开对手的瞄准。",
+        "zhHant": "沒有任何晃晃斑的斑點是相同的。會用飄搖不定的步伐來避開對手的瞄準。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "斑点花纹相同的晃晃斑碰巧相遇的概率不足４０亿分之１。",
+        "zhHant": "斑點相同的晃晃斑碰巧相遇的概率不到４０億分之１。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "据说世上所有晃晃斑的斑点花纹都长在不一样的地方。摇摆不定的步伐看起来好像在跳舞。",
+        "zhHant": "據說世上所有晃晃斑的斑點都長在不一樣的地方。搖擺不定的步伐看起來好像在跳舞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "据说在不同的晃晃斑身上找不到相同的斑点花纹。它看上去总是昏头昏脑的，但那晃晃悠悠的动作有着迷惑敌人的效果。",
+        "zhHant": "據說沒有任何晃晃斑有著相同的斑點。雖然看起來總是頭昏眼花的樣子，但那搖擺不定的動作有著迷惑敵人的效果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "晃晃悠悠，步伐不稳健，但晃晃斑自己是打算要笔直走路的哦。",
+        "zhHant": "雖然走路總是搖搖晃晃歪七扭八的，但晃晃斑自己是打算要筆直走路的哦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "每一只身上的斑点花纹都不同。听说也有爱好者以这细微的斑点位置的不同为乐。",
+        "zhHant": "每一隻身上的斑點花紋都不同。聽說也有愛好者以這細微的斑點位置的不同為樂。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "晃晃悠悠，步伐不稳健。如果长时间连续行走，就会变得状态很差。",
+        "zhHant": "總是搖搖晃晃，連走都走不穩。如果連續走了太長的時間，身體就會不舒服。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "每一只身上的斑点花纹都不同。会用晃晃悠悠的动作绝妙地躲避对手的攻击。",
+        "zhHant": "每一隻身上的斑點都不一樣。會用搖搖晃晃的動作巧妙地避開對手的攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "世上没有斑点花纹相同的晃晃斑。会用晃晃悠悠的步伐来避开对手的瞄准。",
+        "zhHant": "沒有任何晃晃斑的斑點是相同的。會用飄搖不定的步伐來避開對手的瞄準。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "晃晃斑",
+        "sprite": "327Spinda",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "spinda-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可公园的晃晃斑",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2005年3月18日~2005年5月8日",
+      "details": "蛋活动赠送，唱歌",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "宝可公园的晃晃斑",
+        "10",
+        "主角",
+        "RSEFRLG",
+        "日版",
+        "2005年3月18日~2005年5月8日",
+        "蛋活动赠送，唱歌"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "327Spinda Dream.png",
+    "327Spinda Dream 1.png",
+    "327Spinda Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 60,
+      "defense": 60,
+      "specialAttack": 60,
+      "specialDefense": 60,
+      "speed": 60
+    },
+    "baseStatTotal": 360,
+    "abilityPool": [
+      "我行我素",
+      "蹒跚",
+      "唱反调"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "晃晃斑",
+    "sourceName": "0327-spinda.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

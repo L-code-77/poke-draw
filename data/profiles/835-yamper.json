@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "yamper",
+  "nationalDex": 835,
+  "pageTitle": "来电汪",
+  "names": {
+    "zh": "来电汪",
+    "ja": "ワンパチ",
+    "en": "Yamper"
+  },
+  "category": "小狗宝可梦",
+  "types": [
+    "electric"
+  ],
+  "typeNames": [
+    "电"
+  ],
+  "heightM": 0.3,
+  "weightKg": 13.5,
+  "abilities": [
+    {
+      "name": "捡球",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "胆怯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 255,
+  "baseExperience": 54,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "来电汪整体为驼色，耳朵、臀部为鹅黄，周围为松花色。有时舌头会伸出来解热，尾巴是一个闪电的样子，眼睛是豆青，瞳孔是白色的，脖子处有一团黄色的毛。身材短小，由四肢站立。体内有着发电器官，能在跑个不停的同时产生电能。",
+  "baseStats": {
+    "values": {
+      "hp": 59,
+      "attack": 45,
+      "defense": 50,
+      "specialAttack": 40,
+      "specialDefense": 50,
+      "speed": 26
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 270
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "奔跑的时候会从尾巴的根部制造出电能。在伽勒尔是很受欢迎的牧羊犬。",
+        "zhHant": "奔跑的時候會從尾巴的根部製造出電能。在伽勒爾是很受歡迎的牧羊犬。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "因为想要得到零食而帮助人类工作的贪吃鬼。总是带着电火花跑来跑去。",
+        "zhHant": "因為想要得到零食而幫助人類工作的貪吃鬼。總是帶著電火花跑來跑去。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "来电汪",
+        "sprite": "835Yamper",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "逐电犬",
+        "sprite": "836Boltund",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 25,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "yamper-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年9月1日~2020年9月30日",
+      "details": null,
+      "contextLabels": [
+        "电",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年9月1日~2020年9月30日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "835Yamper Dream.png",
+    "835Yamper Dream 1.png",
+    "835Yamper Dream 2.png",
+    "835Yamper Dream 3.png",
+    "835Yamper Dream 4.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 59,
+      "attack": 45,
+      "defense": 50,
+      "specialAttack": 40,
+      "specialDefense": 50,
+      "speed": 26
+    },
+    "baseStatTotal": 270,
+    "abilityPool": [
+      "捡球",
+      "胆怯"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "来电汪",
+    "sourceName": "0835-yamper.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

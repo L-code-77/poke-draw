@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "ceruledge",
+  "nationalDex": 937,
+  "pageTitle": "苍炎刃鬼",
+  "names": {
+    "zh": "蒼炎刃鬼",
+    "ja": "ソウブレイズ",
+    "en": "Ceruledge"
+  },
+  "category": "火剑士宝可梦",
+  "types": [
+    "fire",
+    "ghost"
+  ],
+  "typeNames": [
+    "火",
+    "幽灵"
+  ],
+  "heightM": 1.6,
+  "weightKg": 62,
+  "abilities": [
+    {
+      "name": "引火",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "碎裂铠甲",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "人型"
+  ],
+  "catchRate": 25,
+  "baseExperience": null,
+  "eggCycles": 35,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "苍炎刃鬼身披渗进怨念的旧铠甲，带着由火焰和幽灵的能量形成的剑。双臂的火焰之剑是靠着得志前就亡命的剑士的怨念而燃烧，开始战斗后火力便会提升，变为大剑，毫不留情地斩断敌人。一旦被这把大剑劈中，便会受到使生命能量外流的伤。它拥有为了赢下战斗而不惜使用暗算、偷袭等手段的性格。它喜好近战，会利用对方的死角，以敏捷的行动拉近距离，并用大剑劈击。它会对训练家宣誓忠诚，一旦发现谁带有敌意，便会二话不说地劈过去。\n{|class=\"bd-幽靈 bgl-火 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-火 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-火 bw-2\"|64px||class=\"bgwhite roundy bl-火 bw-2\"|64px||class=\"bgwhite roundy bl-火 bw-2\"|64px||class=\"bgwhite roundy bl-火 bw-2\"|64px||class=\"bgwhite roundy bl-火 bw-2\"|64px||class=\"bgwhite roundy bl-火 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 125,
+      "defense": 80,
+      "specialAttack": 60,
+      "specialDefense": 100,
+      "speed": 85
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 525
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "双臂的火焰之剑是靠着得志前就亡命的剑士的怨念而燃烧。",
+        "zhHant": "雙臂的火焰之劍靠著在得志前就亡命的劍士怨念而燃燒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "渗进了怨念的旧盔甲进化而成的样子。会毫不留情地斩断敌人。",
+        "zhHant": "憑藉滲進怨念的舊鎧甲而進化成的樣子。會毫不留情地斬斷敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "它会对训练家宣誓忠诚，一旦发现谁带有敌意，便会二话不说地劈过去。",
+        "zhHant": "對訓練家忠心耿耿，對釋出敵意的對象會不由分說地使出斬擊。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "炭小侍",
+        "sprite": "935Charcadet",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "苍炎刃鬼",
+        "sprite": "937Ceruledge",
+        "types": [
+          "fire",
+          "ghost"
+        ],
+        "typeNames": [
+          "火",
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Item",
+          "level": null,
+          "item": "咒术之铠",
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "ceruledge-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "精选特辑！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "V",
+      "region": null,
+      "period": "2023年2月3日~2023年2月6日",
+      "details": null,
+      "contextLabels": [
+        "火",
+        "幽灵"
+      ],
+      "fields": [
+        "V",
+        "精选特辑！",
+        "随机，火*",
+        "2023年2月3日~2023年2月6日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "ceruledge-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "平时无法见到的宝可梦在活动特设的太晶团体战登场！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年2月16日~2024年2月19日",
+      "details": null,
+      "contextLabels": [
+        "火",
+        "幽灵"
+      ],
+      "fields": [
+        "SV",
+        "平时无法见到的宝可梦在活动特设的太晶团体战登场！",
+        "随机",
+        "2024年2月16日~2024年2月19日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "937Ceruledge Dream.png",
+    "937Ceruledge Dream 1.png",
+    "937Ceruledge Dream 2.png",
+    "937Ceruledge Dream 3.png",
+    "937Ceruledge Dream 4.png",
+    "937Ceruledge Dream 5.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 125,
+      "defense": 80,
+      "specialAttack": 60,
+      "specialDefense": 100,
+      "speed": 85
+    },
+    "baseStatTotal": 525,
+    "abilityPool": [
+      "引火",
+      "碎裂铠甲"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "苍炎刃鬼",
+    "sourceName": "0937-ceruledge.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

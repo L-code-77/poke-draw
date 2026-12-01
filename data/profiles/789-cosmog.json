@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "cosmog",
+  "nationalDex": 789,
+  "pageTitle": "科斯莫古",
+  "names": {
+    "zh": "科斯莫古",
+    "ja": "コスモッグ",
+    "en": "Cosmog"
+  },
+  "category": "星云宝可梦",
+  "types": [
+    "psychic"
+  ],
+  "typeNames": [
+    "超能力"
+  ],
+  "heightM": 0.2,
+  "weightKg": 0.1,
+  "abilities": [
+    {
+      "name": "纯朴",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 3,
+  "baseExperience": 40,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "蓝",
+  "summary": "科斯莫古有着类似于星云的外形。组成它身体的气体颜色从紫色到浅蓝色不等。它有着淡黄色的眼睛、圆形的蓝色脸颊。它的上半身和下半身上都镶嵌着一个金色的半圆弯钩。耳朵的位置上有着不断闪烁星光的云状延展物，也可以作为手臂使用。",
+  "baseStats": {
+    "values": {
+      "hp": 43,
+      "attack": 29,
+      "defense": 31,
+      "specialAttack": 29,
+      "specialDefense": 31,
+      "speed": 37
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 200
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "容易消逝的气体状身体。一边收集大气的尘埃，一边慢慢地成长着。",
+        "zhHant": "容易消逝的氣體狀身體。一邊收集大氣中的塵埃，一邊慢慢地成長著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "在遥远的过去被称呼为星之子。据说是其他世界的宝可梦，但具体情况不详。",
+        "zhHant": "在遙遠的過去被稱為星之子。據說是屬於其他世界的寶可夢，但具體情況不詳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "那不可靠的气体状身体只要稍微有点风就会被吹走，但却总是完全不在意的样子。",
+        "zhHant": "不可靠的氣體狀身體只要稍微有點風就會被吹走，但牠看起來一點都不在意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "是否是这个世界的宝可梦尚且是个谜。在遇到危机的时候会使用空间跳跃，隐身去安全的地方。",
+        "zhHant": "是否是這個世界的寶可夢還是個謎。在遇到危險的時候會使用空間跳躍，躲到安全的地方去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "来自其他的宇宙。气体构成的身体十分轻盈，连微风都能把它吹走。",
+        "zhHant": "來自其他的宇宙。氣體構成的身體十分輕盈，連微風都能把牠吹走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "没有警戒心且好奇心强，所以经常会遇到麻烦。危急时会用瞬间移动来逃跑。",
+        "zhHant": "沒有警戒心且好奇心強，所以經常會遇到麻煩。危急時會用瞬間移動來逃跑。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "科斯莫古",
+        "sprite": "789Cosmog",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "科斯莫姆",
+        "sprite": "790Cosmoem",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 43,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "索爾迦雷歐",
+        "sprite": "791Solgaleo",
+        "types": [
+          "psychic",
+          "steel"
+        ],
+        "typeNames": [
+          "超能力",
+          "鋼"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 53,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "789Cosmog Dream.png",
+    "789Cosmog Dream 1.png",
+    "789Cosmog Dream 2.png",
+    "789Cosmog Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 43,
+      "attack": 29,
+      "defense": 31,
+      "specialAttack": 29,
+      "specialDefense": 31,
+      "speed": 37
+    },
+    "baseStatTotal": 200,
+    "abilityPool": [
+      "纯朴"
+    ],
+    "speciesTags": [
+      "legendary"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "科斯莫古",
+    "sourceName": "0789-cosmog.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

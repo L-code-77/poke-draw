@@ -1,0 +1,297 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "tropius",
+  "nationalDex": 357,
+  "pageTitle": "热带龙",
+  "names": {
+    "zh": "热带龙",
+    "ja": "トロピウス",
+    "en": "Tropius"
+  },
+  "category": "水果宝可梦",
+  "types": [
+    "grass",
+    "flying"
+  ],
+  "typeNames": [
+    "草",
+    "飞行"
+  ],
+  "heightM": 2,
+  "weightKg": 100,
+  "abilities": [
+    {
+      "name": "叶绿素",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "太阳之力",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "收获",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "植物"
+  ],
+  "catchRate": 200,
+  "baseExperience": 169,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "热带龙全身是棕灰色的，脖子很长，四肢粗壮。它的头上有三片绿叶，其中一片大的叶子盖在头上，另两片小叶子分布在两侧，还有三片叶子环绕在脖子上。它的背上有四片巨大的叶子，下颌上挂着一串香蕉一样的黄色果实。",
+  "baseStats": {
+    "values": {
+      "hp": 99,
+      "attack": 68,
+      "defense": 83,
+      "specialAttack": 72,
+      "specialDefense": 87,
+      "speed": 51
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 460
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "脖子上的一串水果甜甜的，很受孩子欢迎。好像因为非常喜欢吃水果，吃个不停，以至于脖子上结出了水果。",
+        "zhHant": "脖子上的香甜水果很受孩子喜愛。好像是因為不斷地吃牠愛吃的水果，以至於自己的脖子上結出了水果來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "南国的孩子们会把热带龙脖子上结出的一串水果当零食吃哦。会挥动背上的叶子在空中飞翔。",
+        "zhHant": "南國的孩子們會把熱帶龍脖子上結出的水果當零食吃哦。會揮動背上的葉子在空中飛翔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "能拍动巨大的叶片在天空飞翔。生长在脖子上的那串水果十分甜美好吃。到了春天时会从脖子散播花粉。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "栖息在热带丛林里。脖子上的果实甘甜可口。每年会结果２次。",
+        "zhHant": "棲息在熱帶叢林裡。脖子上的果實香甜美味。每年會結果２次。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "由于不停地吃最爱吃的水果，使得自己脖子上也结出了水果。",
+        "zhHant": "因為不斷地吃牠愛吃的水果，以至於自己的脖子上結出了水果來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "平时总是吃同样的水果，以至于自己的喉咙上都结出了非常美味的水果。",
+        "zhHant": "因為平時不斷吃著同種水果，以至於自己的喉嚨上結出了極為美味的水果來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "脖子上的水果１年会结果２次。甘甜又美味，是南国孩子的零食。",
+        "zhHant": "脖子上的水果每年會結果２次。果實非常香甜美味，是南國孩子們的零食。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "平时总是吃同样的水果，以至于自己的喉咙上都结出了非常美味的水果。",
+        "zhHant": "因為平時不斷吃著同種水果，以至於自己的喉嚨上結出了極為美味的水果來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "用大大的叶子在天空中飞翔，向孩子们分发脖子里结出来的广受欢迎的甘甜水果。",
+        "zhHant": "用大大的葉子在空中飛翔，到處分發廣受孩子們喜愛的脖子上結出來的香甜果實。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "用大大的叶子在天空中飞翔，向孩子们分发脖子里结出来的广受欢迎的甘甜水果。",
+        "zhHant": "用大大的葉子在空中飛翔，到處分發廣受孩子們喜愛的脖子上結出來的香甜果實。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "脖子上的水果１年会结果２次。甘甜又美味，是南国孩子的零食。",
+        "zhHant": "脖子上的水果每年會結果２次。果實非常香甜美味，是南國孩子們的零食。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "脖子上的一串水果甜甜的，很受孩子欢迎。好像因为非常喜欢吃水果，吃个不停，以至于脖子上结出了水果。",
+        "zhHant": "脖子上的香甜水果很受孩子喜愛。好像是因為不斷地吃牠愛吃的水果，以至於自己的脖子上結出了水果來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "南国的孩子们会把热带龙脖子上结出的一串水果当零食吃哦。会挥动背上的叶子在空中飞翔。",
+        "zhHant": "南國的孩子們會把熱帶龍脖子上結出的水果當零食吃哦。會揮動背上的葉子在空中飛翔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "栖息在阿罗拉的热带龙脖子里结的那串水果比其他地区的甜得多，是最最棒的。",
+        "zhHant": "棲息在阿羅拉的熱帶龍脖子上的果實比其他地區的更甜，簡直美味到了極點。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "脖子上的那串水果很美味，很受欢迎。在温暖的地方，有许多培育热带龙的牧场。",
+        "zhHant": "脖子上的美味水果很受歡迎。在溫暖的地區有很多養殖熱帶龍的牧場。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "由于不停地吃最爱吃的水果，使得自己脖子上也结出了水果。",
+        "zhHant": "因為不斷地吃牠愛吃的水果，以至於自己的脖子上結出了水果來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "栖息在热带丛林里。脖子上的果实甘甜可口。每年会结果２次。",
+        "zhHant": "棲息在熱帶叢林裡。脖子上的果實香甜美味。每年會結果２次。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "平时总是吃同样的水果，以至于自己的喉咙上都结出了非常美味的水果。",
+        "zhHant": "因為平時不斷吃著同種水果，以至於自己的喉嚨上結出了極為美味的水果來。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "热带龙",
+        "sprite": "357Tropius",
+        "types": [
+          "grass",
+          "flying"
+        ],
+        "typeNames": [
+          "草",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "tropius-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦星期天的热带龙",
+      "levelText": "53",
+      "originalTrainer": "しょこたん",
+      "games": "DP",
+      "region": "日版",
+      "period": "2007年2月3日~2007年2月12日",
+      "details": "雌性，叶绿素",
+      "contextLabels": [
+        "草",
+        "飞行"
+      ],
+      "fields": [
+        "宝可梦星期天的热带龙",
+        "53",
+        "しょこたん",
+        "DP",
+        "日版",
+        "2007年2月3日~2007年2月12日",
+        "雌性，叶绿素"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "357Tropius Dream.png",
+    "357Tropius Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 99,
+      "attack": 68,
+      "defense": 83,
+      "specialAttack": 72,
+      "specialDefense": 87,
+      "speed": 51
+    },
+    "baseStatTotal": 460,
+    "abilityPool": [
+      "叶绿素",
+      "太阳之力",
+      "收获"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "热带龙",
+    "sourceName": "0357-tropius.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

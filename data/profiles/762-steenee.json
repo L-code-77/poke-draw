@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "steenee",
+  "nationalDex": 762,
+  "pageTitle": "甜舞妮",
+  "names": {
+    "zh": "甜舞妮",
+    "ja": "アママイコ",
+    "en": "Steenee"
+  },
+  "category": "水果宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 0.7,
+  "weightKg": 8.2,
+  "abilities": [
+    {
+      "name": "叶子防守",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "迟钝",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "甜幕",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物"
+  ],
+  "catchRate": 120,
+  "baseExperience": 102,
+  "eggCycles": 20,
+  "genderCode": 254,
+  "color": "紫",
+  "summary": "甜舞妮的外表看起来就像是一个小女孩，它头顶的两瓣叶子舒展开来，看起来就像是甜舞妮的两条小辫子，它有着两只细长的手臂，也有类似脚部的部位，它类似裙子的地方依然是果实，它的头部有着硕大的眼睛以及嘴巴，整体的身体颜色呈现出果肉的白色。甜舞妮只有雌性，也没有对应的雄性宝可梦与牠配对。",
+  "baseStats": {
+    "values": {
+      "hp": 52,
+      "attack": 40,
+      "defense": 48,
+      "specialAttack": 40,
+      "specialDefense": 48,
+      "speed": 62
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 290
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "为了保护身体，壳盖很发达。因为相当坚硬，即使被鸟宝可梦啄到，也完全安然无恙。",
+        "zhHant": "為了保護身體，殼蓋變得很發達。因為相當堅硬，即使被鳥寶可夢啄到，也能完全安然無恙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "总是精神饱满地跳来跳去。因为有着充满活力的样子和好闻的香味，宝可梦都会聚集到它周围来。",
+        "zhHant": "總是精神飽滿地跳來跳去。因為有著充滿活力的樣子和好聞的香味，寶可夢都會聚集到牠的周圍來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "因为被坚硬的壳盖保护着，所以和鸟宝可梦都能淡定地玩耍。就算反复被啄也不会在意。",
+        "zhHant": "因為被堅硬的果蒂保護著，所以跟鳥寶可夢也能安心玩耍。雖然不停被啄，但牠毫不在意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "蹦蹦跳跳地四处行动，挥舞着头部的壳盖。如果被撞到了会非常疼。",
+        "zhHant": "蹦蹦跳跳地四處活動，同時揮舞頭上的果蒂。如果被打到會很痛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "像跳舞那样转圈，释放出甜甜的香气。闻到那香气便会感到幸福。",
+        "zhHant": "像跳舞那樣轉圈，釋放出甜甜的香氣。聞到那香氣便會感到幸福。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会用头部的壳盖击打飞来啄食自己的蓝鸦，并且对它使出猛烈的踢击。",
+        "zhHant": "會用頭部的果蒂擊打飛來啄食自己的藍鴉，並且對牠使出猛烈的踢擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会散发出能振奋心情的香甜气味。这种香味作为止汗剂非常受欢迎。",
+        "zhHant": "會散發出能振奮心情的香甜氣味。作為止汗劑的香味擁有極高的人氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "在森林里活力四射地蹦跳。磨碎它脱落的皮，就可以用来当作治疗肚子疼的药。",
+        "zhHant": "會活力滿滿地在森林裡蹦蹦跳跳。剝落的皮可經由磨碎變成治療肚子痛的藥。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "甜竹竹",
+        "sprite": "761Bounsweet",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "甜舞妮",
+        "sprite": "762Steenee",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 18,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "甜冷美后",
+        "sprite": "763Tsareena",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Move",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "steenee-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "玛奥的甜舞妮",
+      "levelText": "20",
+      "originalTrainer": "マオ\n마오",
+      "games": "SM",
+      "region": "日韩版",
+      "period": "2017年6月17日~2017年7月4日\n2017年7月22日~2017年8月13日\n2017年9月19日~2017年10月31日",
+      "details": "天真，携带金黄色花蜜",
+      "contextLabels": [
+        "草"
+      ],
+      "fields": [
+        "玛奥的甜舞妮",
+        "20",
+        "マオ\n마오",
+        "SM",
+        "日韩版",
+        "2017年6月17日~2017年7月4日\n2017年7月22日~2017年8月13日\n2017年9月19日~2017年10月31日",
+        "天真，携带金黄色花蜜"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "steenee-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "学会了庆祝的甜舞妮",
+      "levelText": "50",
+      "originalTrainer": "WCS24\nWorlds24",
+      "games": "SV",
+      "region": "所有版本",
+      "period": "2024年8月16日~2024年8月18日",
+      "details": "庆祝，携带防尘护目镜",
+      "contextLabels": [
+        "草"
+      ],
+      "fields": [
+        "学会了庆祝的甜舞妮",
+        "50",
+        "WCS24\nWorlds24",
+        "SV",
+        "所有版本",
+        "2024年8月16日~2024年8月18日",
+        "庆祝，携带防尘护目镜"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "762Steenee Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 52,
+      "attack": 40,
+      "defense": 48,
+      "specialAttack": 40,
+      "specialDefense": 48,
+      "speed": 62
+    },
+    "baseStatTotal": 290,
+    "abilityPool": [
+      "叶子防守",
+      "迟钝",
+      "甜幕"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "甜舞妮",
+    "sourceName": "0762-steenee.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

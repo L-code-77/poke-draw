@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "cyclizar",
+  "nationalDex": 967,
+  "pageTitle": "摩托蜥",
+  "names": {
+    "zh": "摩托蜥",
+    "ja": "モトトカゲ",
+    "en": "Cyclizar"
+  },
+  "category": "坐骑宝可梦",
+  "types": [
+    "dragon",
+    "normal"
+  ],
+  "typeNames": [
+    "龙",
+    "一般"
+  ],
+  "heightM": 1.6,
+  "weightKg": 63,
+  "abilities": [
+    {
+      "name": "蜕皮",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "再生力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 190,
+  "baseExperience": null,
+  "eggCycles": 30,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "摩托蜥的外观与故勒顿和密勒顿相似。但摩托蜥的身体是绿色的。它的耳朵是橙色的，脖子上有着轮胎状的结构。它的尾巴是墨绿色的，尾巴尖端则是白色的。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 95,
+      "defense": 65,
+      "specialAttack": 85,
+      "specialDefense": 65,
+      "speed": 121
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 501
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "似乎自古以来就会让人类坐在背上。１万年前的壁画里描绘着那样的情景。",
+        "zhHant": "似乎自古就會讓人類坐在背上。１萬年前的壁畫上描繪著該模樣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "以时速１２０公里载着人飞驰。它可以借由人类的体温来温暖背部，恢复活力。",
+        "zhHant": "會以時速１２０公里載著人類飛馳，並藉著人類的體溫來溫熱背部，恢復活力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "喉部的褶皱储有能量，因此它能够载着人长距离持续奔跑。",
+        "zhHant": "在喉部的褶皺中蓄有能量，因此可以載著人不停地奔跑很長一段距離。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "摩托蜥",
+        "sprite": "967Cyclizar",
+        "types": [
+          "dragon",
+          "normal"
+        ],
+        "typeNames": [
+          "龙",
+          "一般"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "967Cyclizar Dream.png",
+    "967Cyclizar Dream 1.png",
+    "967Cyclizar Dream 2.png",
+    "967Cyclizar Ride Form Dream.png",
+    "967Cyclizar-Basic Form Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 95,
+      "defense": 65,
+      "specialAttack": 85,
+      "specialDefense": 65,
+      "speed": 121
+    },
+    "baseStatTotal": 501,
+    "abilityPool": [
+      "蜕皮",
+      "再生力"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "摩托蜥",
+    "sourceName": "0967-cyclizar.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "pachirisu",
+  "nationalDex": 417,
+  "pageTitle": "帕奇利兹",
+  "names": {
+    "zh": "帕奇利兹",
+    "ja": "パチリス",
+    "en": "Pachirisu"
+  },
+  "category": "电松鼠宝可梦",
+  "types": [
+    "electric"
+  ],
+  "typeNames": [
+    "电"
+  ],
+  "heightM": 0.4,
+  "weightKg": 3.9,
+  "abilities": [
+    {
+      "name": "逃跑",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "捡拾",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "蓄电",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "妖精"
+  ],
+  "catchRate": 200,
+  "baseExperience": 120,
+  "eggCycles": 10,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "帕奇利兹像一只松鼠，牠的耳朵是蓝色的，下面延伸出了条纹，脸颊两侧有黄色的电气袋，有一道蓝色条纹一直从脑袋顶上经过背部到尾巴，末尾突出了三根尖状物。雌性帕奇利兹頭部的條紋更短。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 45,
+      "defense": 70,
+      "specialAttack": 45,
+      "specialDefense": 90,
+      "speed": 95
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 405
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "把储存了静电帕奇作响的毛球和最喜欢吃的树果一起藏在树干的洞穴里。",
+        "zhHant": "會把儲存了靜電的毛球和最愛吃的樹果一起藏在樹幹上的洞穴裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "脸颊上的电囊生成的电力会通过尾巴放射出去。生活在树木上面。",
+        "zhHant": "會將臉頰裡的電囊製造出的電流從尾巴發射出去。平時生活在樹上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "有时候也会发现为了将储存的电分给同伴而互相摩擦颊囊的帕奇利兹。",
+        "zhHant": "有時候可以見到為了將儲存的電力分給同伴而互相摩擦頰囊的帕奇利茲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "脸颊上拥有电囊的宝可梦的一员。储存的电力会从尾巴释放出去。",
+        "zhHant": "雙頰上有電囊的寶可夢的一員。儲存的電力會從尾巴釋放出去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "有时候也会发现为了将储存的电分给同伴而互相摩擦颊囊的帕奇利兹。",
+        "zhHant": "有時候可以見到為了將儲存的電力分給同伴而互相摩擦頰囊的帕奇利茲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "有时候也会发现为了将储存的电分给同伴而互相摩擦颊囊的帕奇利兹。",
+        "zhHant": "有時候可以見到為了將儲存的電力分給同伴而互相摩擦頰囊的帕奇利茲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "把储存了静电帕奇作响的毛球和最喜欢吃的树果一起藏在树干的洞穴里。",
+        "zhHant": "會把儲存了靜電的毛球和最愛吃的樹果一起藏在樹幹上的洞穴裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "有时候也会发现为了将储存的电分给同伴而互相摩擦颊囊的帕奇利兹。",
+        "zhHant": "有時候可以見到為了將儲存的電力分給同伴而互相摩擦頰囊的帕奇利茲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "把储存了静电帕奇作响的毛球和最喜欢吃的树果一起藏在树干的洞穴里。",
+        "zhHant": "會把儲存了靜電的毛球和最愛吃的樹果一起藏在樹幹上的洞穴裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "有时候也会发现为了将储存的电分给同伴而互相摩擦颊囊的帕奇利兹。",
+        "zhHant": "有時候可以見到為了將儲存的電力分給同伴而互相摩擦頰囊的帕奇利茲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "把储存了静电帕奇作响的毛球和最喜欢吃的树果一起藏在树干的洞穴里。",
+        "zhHant": "會把儲存了靜電的毛球和最愛吃的樹果一起藏在樹幹上的洞穴裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "脸颊上的电囊生成的电力会通过尾巴放射出去。生活在树木上面。",
+        "zhHant": "會將臉頰裡的電囊製造出的電流從尾巴發射出去。平時生活在樹上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "属于与皮卡丘相近的物种。虽性情温和，但接触其带电的尾巴或脸颊仍是件危险的事。",
+        "zhHant": "屬於與皮卡丘相近的物種。雖然性情溫和，然而接觸其帶電的尾巴或臉頰仍是件危險的事。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "脸颊上拥有电囊的宝可梦的一员。储存的电力会从尾巴释放出去。",
+        "zhHant": "雙頰上有電囊的寶可夢的一員。儲存的電力會從尾巴釋放出去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "有时候也会发现为了将储存的电分给同伴而互相摩擦颊囊的帕奇利兹。",
+        "zhHant": "有時候可以見到為了將儲存的電力分給同伴而互相摩擦頰囊的帕奇利茲。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "帕奇利兹",
+        "sprite": "417Pachirisu",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "pachirisu-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "世界冠军的帕奇利兹",
+      "levelText": "50",
+      "originalTrainer": "박세준",
+      "games": "XY",
+      "region": "所有版本",
+      "period": "2014年11月15日~2014年11月16日\n2015年5月16日~2015年5月17日\n2015年5月30日~2015年5月31日\n2015年6月13日~2015年6月14日\n2015年7月3日~2015年7月5日",
+      "details": "雌性，携带文柚果",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "世界冠军的帕奇利兹",
+        "50",
+        "박세준",
+        "XY",
+        "所有版本",
+        "2014年11月15日~2014年11月16日\n2015年5月16日~2015年5月17日\n2015年5月30日~2015年5月31日\n2015年6月13日~2015年6月14日\n2015年7月3日~2015年7月5日",
+        "雌性，携带文柚果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pachirisu-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "韩国赛区冠军的帕奇利兹",
+      "levelText": "50",
+      "originalTrainer": "박세준",
+      "games": "XY",
+      "region": "韩版",
+      "period": "2015年4月4日~2015年4月19日",
+      "details": "雌性，携带文柚果",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "韩国赛区冠军的帕奇利兹",
+        "50",
+        "박세준",
+        "XY",
+        "韩版",
+        "2015年4月4日~2015年4月19日",
+        "雌性，携带文柚果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "417Pachirisu Dream.png",
+    "417Pachirisu Dream 1.png",
+    "417Pachirisu Dream 2.png",
+    "417Pachirisu Dream 3.png",
+    "417Pachirisu Dream 4.png",
+    "417Pachirisu Dream 5.png",
+    "417Pachirisu Dream 6.png",
+    "417Pachirisu Dream 7.png",
+    "417Pachirisu Dream 8.png",
+    "417Pachirisu Dream 9.png",
+    "417Pachirisu Dream 10.png",
+    "417Pachirisu Dream 11.png",
+    "417Pachirisu Dream 12.png",
+    "417Pachirisu Dream 13.png",
+    "417Pachirisu Dream 14.png",
+    "417Pachirisu Dream 15.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 45,
+      "defense": 70,
+      "specialAttack": 45,
+      "specialDefense": 90,
+      "speed": 95
+    },
+    "baseStatTotal": 405,
+    "abilityPool": [
+      "逃跑",
+      "捡拾",
+      "蓄电"
+    ],
+    "speciesTags": [
+      "electric-cheek-pouch",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "帕奇利兹",
+    "sourceName": "0417-pachirisu.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "volbeat",
+  "nationalDex": 313,
+  "pageTitle": "电萤虫",
+  "names": {
+    "zh": "电萤虫",
+    "ja": "バルビート",
+    "en": "Volbeat"
+  },
+  "category": "萤火虫宝可梦",
+  "types": [
+    "bug"
+  ],
+  "typeNames": [
+    "虫"
+  ],
+  "heightM": 0.7,
+  "weightKg": 17.7,
+  "abilities": [
+    {
+      "name": "发光",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "虫之预感",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "恶作剧之心",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫",
+    "人型"
+  ],
+  "catchRate": 150,
+  "baseExperience": 146,
+  "eggCycles": 15,
+  "genderCode": 0,
+  "color": "灰",
+  "summary": "电萤虫看起来非常像萤火虫，牠有着蓝色的头部和红色的头发，触角是卷曲的。它的腹部有两条黄色花纹，四肢与身体交接处被红色环绕一圈。电萤虫只有雄性，与牠对应的雌性宝可梦是甜甜萤。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 73,
+      "defense": 75,
+      "specialAttack": 47,
+      "specialDefense": 85,
+      "speed": 85
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 430
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "太阳下山后就会从尾巴发出光，并通过亮度或闪烁来和伙伴交流。会被甜甜萤的甜甜香气吸引。",
+        "zhHant": "太陽下山後就會讓尾巴發光，透過亮度或閃爍來和夥伴對話。會被甜甜螢的甜甜香氣吸引。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "会利用尾巴的亮光，成群结队地在夜空中描绘几何图形。非常喜欢甜甜萤放出的甜甜香气。",
+        "zhHant": "會利用尾巴的亮光，成群結隊地在夜空中描繪幾何圖形。最喜歡甜甜螢放出的甜甜香氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "会一边点亮尾巴的亮光，同时集体在夜空里画出几何图案般的花纹。当池里的水被污染时会转移栖息地。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "栖息在水质清澈的池塘里。到了晚上臀部就会发光，然后它会通过那闪烁的光芒来和伙伴交流。",
+        "zhHant": "棲息在水質清澈的池塘裡。到了晚上臀部就會發光，透過光芒的閃爍來和夥伴對話。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "到了晚上会亮起臀部与伙伴交流。非常喜欢甜甜萤放出的甜甜香气。",
+        "zhHant": "到了晚上會讓臀部發光來與夥伴交流。最喜歡甜甜螢放出的甜甜香氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "会闪烁臀部的光来和伙伴交流。非常喜欢甜甜萤放出的甜甜香气。",
+        "zhHant": "會閃爍臀部的光芒來與夥伴交流。最喜歡甜甜螢放出的甜甜香氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "到了晚上会亮起臀部与伙伴交流。非常喜欢甜甜萤放出的甜甜香气。",
+        "zhHant": "到了晚上會讓臀部發光來與夥伴交流。最喜歡甜甜螢放出的甜甜香氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "到了晚上会亮起臀部与伙伴交流。非常喜欢甜甜萤放出的甜甜香气。",
+        "zhHant": "到了晚上會讓臀部發光來與夥伴交流。最喜歡甜甜螢放出的甜甜香氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "到了晚上会亮起臀部与伙伴交流。非常喜欢甜甜萤放出的甜甜香气。",
+        "zhHant": "到了晚上會讓臀部發光來與夥伴交流。最喜歡甜甜螢放出的甜甜香氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "栖息在水质清澈的池塘里。到了晚上臀部就会发光，然后它会通过那闪烁的光芒来和伙伴交流。",
+        "zhHant": "棲息在水質清澈的池塘裡。到了晚上臀部就會發光，透過光芒的閃爍來和夥伴對話。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "太阳下山后就会从尾巴发出光，并通过亮度或闪烁来和伙伴交流。会被甜甜萤的甜甜香气吸引。",
+        "zhHant": "太陽下山後就會讓尾巴發光，透過亮度或閃爍來和夥伴對話。會被甜甜螢的甜甜香氣吸引。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会利用尾巴的亮光，成群结队地在夜空中描绘几何图形。非常喜欢甜甜萤放出的甜甜香气。",
+        "zhHant": "會利用尾巴的亮光，成群結隊地在夜空中描繪幾何圖形。最喜歡甜甜螢放出的甜甜香氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "到了晚上会亮起臀部与伙伴交流。非常喜欢甜甜萤放出的甜甜香气。",
+        "zhHant": "到了晚上會讓臀部發光來與夥伴交流。最喜歡甜甜螢放出的甜甜香氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "栖息在水质清澈的池塘里。到了晚上臀部就会发光，然后它会通过那闪烁的光芒来和伙伴交流。",
+        "zhHant": "棲息在水質清澈的池塘裡。到了晚上臀部就會發光，透過光芒的閃爍來和夥伴對話。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会闪烁臀部的光来和伙伴交流。非常喜欢甜甜萤放出的甜甜香气。",
+        "zhHant": "會閃爍臀部的光芒來與夥伴交流。最喜歡甜甜螢放出的甜甜香氣。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "电萤虫",
+        "sprite": "313Volbeat",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "虫"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "313Volbeat Dream.png",
+    "313Volbeat Dream 1.png",
+    "313Volbeat Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 73,
+      "defense": 75,
+      "specialAttack": 47,
+      "specialDefense": 85,
+      "speed": 85
+    },
+    "baseStatTotal": 430,
+    "abilityPool": [
+      "发光",
+      "虫之预感",
+      "恶作剧之心"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "电萤虫",
+    "sourceName": "0313-volbeat.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

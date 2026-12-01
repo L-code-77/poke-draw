@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "liepard",
+  "nationalDex": 510,
+  "pageTitle": "酷豹",
+  "names": {
+    "zh": "酷豹",
+    "ja": "レパルダス",
+    "en": "Liepard"
+  },
+  "category": "冷酷宝可梦",
+  "types": [
+    "dark"
+  ],
+  "typeNames": [
+    "恶"
+  ],
+  "heightM": 1.1,
+  "weightKg": 37.5,
+  "abilities": [
+    {
+      "name": "柔软",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "轻装",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "恶作剧之心",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 90,
+  "baseExperience": 156,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "酷豹全身覆盖着紫色皮毛，背上还带有三角形状空心的黄色斑纹。酷豹有如猫一般的四根分别从嘴部延伸出去的须毛。它有着魅惑人的眼睛、娇媚的身躯、修长的腿以及镰刀似的巨大尾巴。",
+  "baseStats": {
+    "values": {
+      "hp": 64,
+      "attack": 88,
+      "defense": 50,
+      "specialAttack": 88,
+      "specialDefense": 50,
+      "speed": 106
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 446
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "神出鬼没的宝可梦。它美丽的身姿和毛发吸引了许多训练家。",
+        "zhHant": "神出鬼沒的寶可夢。美麗的體態和毛皮令許多訓練家著迷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "隐藏气息悄悄接近。在对手发觉前，从背后偷偷靠近并了结它。",
+        "zhHant": "屏住氣息悄然逼近。在對手發現自己之前從背後偷偷靠近，給予致命一擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "优美的身姿归功于全身发达的肌肉。能悄无声息地在夜间飞奔。",
+        "zhHant": "美麗的體態源自於全身發達的肌肉。能悄然無聲地在夜裡奔跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "优美的身姿归功于全身发达的肌肉。能悄无声息地在夜间飞奔。",
+        "zhHant": "美麗的體態源自於全身發達的肌肉。能悄然無聲地在夜裡奔跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "隐藏气息悄悄接近。在对手发觉前，从背后偷偷靠近并了结它。",
+        "zhHant": "屏住氣息悄然逼近。在對手發現自己之前從背後偷偷靠近，給予致命一擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "优美的身姿归功于全身发达的肌肉。能悄无声息地在夜间飞奔。",
+        "zhHant": "美麗的體態源自於全身發達的肌肉。能悄然無聲地在夜裡奔跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "隐藏气息悄悄接近。在对手发觉前，从背后偷偷靠近并了结它。",
+        "zhHant": "屏住氣息悄然逼近。在對手發現自己之前從背後偷偷靠近，給予致命一擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "虽然人们容易被它美丽的毛发和身姿所迷惑，但它其实是一种善变而凶暴的宝可梦。",
+        "zhHant": "雖然人們容易被牠美麗的毛皮和姿態所迷惑，但牠其實是一種善變而凶暴的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "和猾大狐争抢地盘。能够悄无声息地从背后偷偷靠近猎物。",
+        "zhHant": "和狐大盜爭搶地盤。能夠悄無聲息地從背後偷偷靠近獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "神出鬼没的宝可梦。它美丽的身姿和毛发吸引了许多训练家。",
+        "zhHant": "神出鬼沒的寶可夢。美麗的體態和毛皮令許多訓練家著迷。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "扒手猫",
+        "sprite": "509Purrloin",
+        "types": [
+          "dark"
+        ],
+        "typeNames": [
+          "恶"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "酷豹",
+        "sprite": "510Liepard",
+        "types": [
+          "dark"
+        ],
+        "typeNames": [
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "liepard-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Se Jun的酷豹",
+      "levelText": "20",
+      "originalTrainer": "박세준",
+      "games": "BWB2W2",
+      "region": "韩版",
+      "period": "2013年8月31日~2013年9月1日",
+      "details": "雌性，恶作剧之心，携带恶之宝石",
+      "contextLabels": [
+        "恶"
+      ],
+      "fields": [
+        "Se Jun的酷豹",
+        "20",
+        "박세준",
+        "BWB2W2",
+        "韩版",
+        "2013年8月31日~2013年9月1日",
+        "雌性，恶作剧之心，携带恶之宝石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "510Liepard Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 64,
+      "attack": 88,
+      "defense": 50,
+      "specialAttack": 88,
+      "specialDefense": 50,
+      "speed": 106
+    },
+    "baseStatTotal": 446,
+    "abilityPool": [
+      "柔软",
+      "轻装",
+      "恶作剧之心"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "酷豹",
+    "sourceName": "0510-liepard.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

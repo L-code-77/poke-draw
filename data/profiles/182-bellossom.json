@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "bellossom",
+  "nationalDex": 182,
+  "pageTitle": "美丽花",
+  "names": {
+    "zh": "美丽花",
+    "ja": "キレイハナ",
+    "en": "Bellossom"
+  },
+  "category": "花宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 0.4,
+  "weightKg": 5.8,
+  "abilities": [
+    {
+      "name": "叶绿素",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "治愈之心",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物"
+  ],
+  "catchRate": 45,
+  "baseExperience": 184,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "美丽花的身体是绿色的，有圆形的蓝眼睛，在牠的脸颊上有红色的标记。美丽花的头上有两朵鲜红色的花朵，还有像裙子一样的绿色和黄色的叶子，牠用这像草裙的葉子充当脚的替代物。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 80,
+      "defense": 95,
+      "specialAttack": 90,
+      "specialDefense": 100,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 490
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "有时能看到美丽花聚在一起做着像是跳舞一样的动作。据说这是呼唤太阳的仪式。",
+        "zhHant": "有時美麗花們會聚在一起，做出像是跳舞的動作。據說這是呼喚太陽的儀式。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "在南国大量生活着。跳舞时花瓣会互相碰触，发出悦耳的声音。",
+        "zhHant": "在南國大量生活著。跳舞時花瓣會互相碰觸，發出悅耳的聲音。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "美丽花们跳起舞时，互相碰触彼此的花瓣，唱美丽动听的歌。"
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "在充分沐浴了阳光后，身上的叶子就会一圈圈地旋转起来。美丽花的舞蹈是南国有名的风景线。",
+        "zhHant": "在充分沐浴了陽光後，身上的葉子就會開始旋轉。美麗花的舞蹈是南國的著名特色。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "进化前的臭臭花越臭，就越是能进化为带着美丽花儿的美丽花哦。到了晚上就会合上花瓣睡觉。",
+        "zhHant": "進化前的臭臭花越臭，就越是能進化成長著漂亮花朵的美麗花哦。到了晚上就會合上花瓣睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "只要一照射到太阳花瓣就会更加鲜艳。在乌云压顶的时候，牠所跳的舞蹈被认为是呼唤太阳的仪式。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "有时能看到美丽花聚在一起做着像是跳舞一样的动作。据说这是呼唤太阳的仪式。",
+        "zhHant": "有時美麗花們會聚在一起，做出像是跳舞的動作。據說這是呼喚太陽的儀式。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "在南国大量生活着。跳舞时花瓣会互相碰触，发出悦耳的声音。",
+        "zhHant": "在南國大量生活著。跳舞時花瓣會互相碰觸，發出悅耳的聲音。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "大雨的季节结束后，受到温暖阳光吸引的美丽花就会开始跳舞。",
+        "zhHant": "大雨的季節結束後，受到溫暖陽光吸引的美麗花就會開始跳舞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "有时能看到美丽花聚在一起做着像是跳舞一样的动作。据说这是呼唤太阳的仪式。",
+        "zhHant": "有時美麗花們會聚在一起，做出像是跳舞的動作。據說這是呼喚太陽的儀式。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "在南国大量生活着。跳舞时花瓣会互相碰触，发出悦耳的声音。",
+        "zhHant": "在南國大量生活著。跳舞時花瓣會互相碰觸，發出悅耳的聲音。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "大雨的季节结束后，受到温暖阳光吸引的美丽花就会开始跳舞。",
+        "zhHant": "大雨的季節結束後，受到溫暖陽光吸引的美麗花就會開始跳舞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "大雨的季节结束后，受到温暖阳光吸引的美丽花就会开始跳舞。",
+        "zhHant": "大雨的季節結束後，受到溫暖陽光吸引的美麗花就會開始跳舞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "有时能看到美丽花聚在一起做着像是跳舞一样的动作。据说这是呼唤太阳的仪式。",
+        "zhHant": "有時美麗花們會聚在一起，做出像是跳舞的動作。據說這是呼喚太陽的儀式。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "大雨的季节结束后，受到温暖阳光吸引的美丽花就会开始跳舞。",
+        "zhHant": "大雨的季節結束後，受到溫暖陽光吸引的美麗花就會開始跳舞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "在充分沐浴了阳光后，身上的叶子就会一圈圈地旋转起来。美丽花的舞蹈是南国有名的风景线。",
+        "zhHant": "在充分沐浴了陽光後，身上的葉子就會開始旋轉。美麗花的舞蹈是南國的著名特色。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "进化前的臭臭花越臭，就越是能进化为带着美丽花儿的美丽花哦。到了晚上就会合上花瓣睡觉。",
+        "zhHant": "進化前的臭臭花越臭，就越是能進化成長著漂亮花朵的美麗花哦。到了晚上就會合上花瓣睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "在南国大量生活着。跳舞时花瓣会互相碰触，发出悦耳的声音。",
+        "zhHant": "在南國大量生活著。跳舞時花瓣會互相碰觸，發出悅耳的聲音。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "有时能看到美丽花聚在一起做着像是跳舞一样的动作。据说这是呼唤太阳的仪式。",
+        "zhHant": "有時美麗花們會聚在一起，做出像是跳舞的動作。據說這是呼喚太陽的儀式。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "大雨的季节结束后，受到温暖阳光吸引的美丽花就会开始跳舞。",
+        "zhHant": "大雨的季節結束後，受到溫暖陽光吸引的美麗花就會開始跳舞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "在日之石的影响下变成了昼行性宝可梦。喜欢在太阳底下跳舞。",
+        "zhHant": "在日之石的影響下，變成了會在白天活動。喜歡在暖暖的陽光下跳舞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会离开出生并长大的森林，组成仅有美丽花的群体。当情绪激昂起来就会开始跳舞。",
+        "zhHant": "會離開出生長大的森林，組成只有美麗花的群體。興致高昂時就會跳起舞來。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "走路草",
+        "sprite": "043Oddish",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "臭臭花",
+        "sprite": "044Gloom",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 21,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "美丽花",
+        "sprite": "182Bellossom",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "182Bellossom Dream.png",
+    "182Bellossom Dream 1.png",
+    "182Bellossom Dream 2.png",
+    "182Bellossom Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 80,
+      "defense": 95,
+      "specialAttack": 90,
+      "specialDefense": 100,
+      "speed": 50
+    },
+    "baseStatTotal": 490,
+    "abilityPool": [
+      "叶绿素",
+      "治愈之心"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "美丽花",
+    "sourceName": "0182-bellossom.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

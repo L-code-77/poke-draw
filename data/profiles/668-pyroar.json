@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "pyroar",
+  "nationalDex": 668,
+  "pageTitle": "火炎狮",
+  "names": {
+    "zh": "火炎狮",
+    "ja": "カエンジシ",
+    "en": "Pyroar"
+  },
+  "category": "王者宝可梦",
+  "types": [
+    "fire",
+    "normal"
+  ],
+  "typeNames": [
+    "火",
+    "一般"
+  ],
+  "heightM": 1.5,
+  "weightKg": 81.5,
+  "abilities": [
+    {
+      "name": "鬥爭心",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "緊張感",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "自信过度",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 65,
+  "baseExperience": 177,
+  "eggCycles": 20,
+  "genderCode": 223,
+  "color": "褐",
+  "summary": "火炎狮有着大朵的红色和黄色相间的鬃毛，雌性和雄性的鬃毛形状是不一样的。雄性頭部的鬃毛环绕整个脸部一圈，而雌性的鬃毛则只有头顶有，但比雄性的长得多。雄性的腿比雌性的腿還粗。",
+  "baseStats": {
+    "values": {
+      "hp": 86,
+      "attack": 68,
+      "defense": 72,
+      "specialAttack": 109,
+      "specialDefense": 66,
+      "speed": 106
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 507
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "群体中，拥有最大火焰鬃毛的雄性会作为首领率领着伙伴。",
+        "zhHant": "群體中有著最大火焰鬃毛的雄性，會成為首領統率所有夥伴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "吐出摄氏６０００度的气息猛烈地威吓对手。雌性会保护群体中的孩子。",
+        "zhHant": "吐出攝氏６０００度的氣息，猛烈威嚇對手。雌性會保護群體裡的孩子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "群体中，拥有最大火焰鬃毛的雄性会作为首领率领着伙伴。",
+        "zhHant": "群體中有著最大火焰鬃毛的雄性，會成為首領統率所有夥伴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "吐出摄氏６０００度的气息猛烈地威吓对手。雌性会保护群体中的孩子。",
+        "zhHant": "吐出攝氏６０００度的氣息，猛烈威嚇對手。雌性會保護群體裡的孩子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "雄性平时总是拖拖拉拉的，但如果有强敌来袭，就会不顾自身，保护伙伴。",
+        "zhHant": "雄性平常十分懶散，但當有強敵來襲的時候，會奮不顧身地保護夥伴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "会吐出摄氏６０００度的气息，但不会用于猎物。因为更喜欢吃生的肉。",
+        "zhHant": "能吐出攝氏６０００度的氣息，但不會用在獵物身上，因為牠比較喜歡吃生肉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "雌性的火炎狮会合力捕杀猎物，因此群体中不会有谁挨饿。",
+        "zhHant": "雌性們會合力捕殺獵物，所以群體內不會發生有誰挨餓的狀況。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "在战斗时，雄性的鬃毛会提升到摄氏２０００度。光是靠近都会造成重度灼伤。",
+        "zhHant": "在戰鬥時，雄性的鬃毛會提升到攝氏２０００度。光是靠近都會造成重度灼傷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "群体中，拥有最大火焰鬃毛的雄性会作为首领率领着伙伴。",
+        "zhHant": "群體中有著最大火焰鬃毛的雄性，會成為首領統率所有夥伴。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小狮狮",
+        "sprite": "667Litleo",
+        "types": [
+          "fire",
+          "normal"
+        ],
+        "typeNames": [
+          "火",
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "火炎狮",
+        "sprite": "668Pyroar",
+        "types": [
+          "fire",
+          "normal"
+        ],
+        "typeNames": [
+          "火",
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "pyroar-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "弗拉达利的火炎狮",
+      "levelText": "49",
+      "originalTrainer": "フラダリ",
+      "games": "ORAS",
+      "region": "日版",
+      "period": "2016年10月1日~2016年11月11日",
+      "details": "雄性",
+      "contextLabels": [
+        "火",
+        "一般"
+      ],
+      "fields": [
+        "弗拉达利的火炎狮",
+        "49",
+        "フラダリ",
+        "ORAS",
+        "日版",
+        "2016年10月1日~2016年11月11日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "668Pyroar-Male.png",
+    "668Pyroar-Female.png",
+    "668Pyroar-Mega.png",
+    "668Pyroar Dream.png",
+    "668Pyroar-Mega Dream.png",
+    "668Pyroar-Female Dream.png",
+    "668Pyroar-Male Dream.png",
+    "668Pyroar-Male Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 86,
+      "attack": 68,
+      "defense": 72,
+      "specialAttack": 109,
+      "specialDefense": 66,
+      "speed": 106
+    },
+    "baseStatTotal": 507,
+    "abilityPool": [
+      "鬥爭心",
+      "緊張感",
+      "自信过度"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "火炎狮",
+    "sourceName": "0668-pyroar.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

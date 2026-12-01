@@ -1,0 +1,449 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "golem",
+  "nationalDex": 76,
+  "pageTitle": "隆隆岩",
+  "names": {
+    "zh": "隆隆岩",
+    "ja": "ゴローニャ",
+    "en": "Golem"
+  },
+  "category": "重量级宝可梦",
+  "types": [
+    "rock",
+    "ground"
+  ],
+  "typeNames": [
+    "岩石",
+    "地面"
+  ],
+  "heightM": 1.4,
+  "weightKg": 300,
+  "abilities": [
+    {
+      "name": "坚硬脑袋",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "结实",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "沙隐",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 45,
+  "baseExperience": 177,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "隆隆岩的身體就像一顆被岩石覆蓋的大圓球。隆隆岩的頭從身體的中央凸出，雙手各有三根手指，而雙腳各有五根，其中四根在前、一根在後，皆带有尖利的指甲。跟進化前不一樣的是，隆隆岩有對橙色的眼睛，而且牠的臉不再那麼像岩石了，比較像是烏龜，而且下顎有兩顆牙齒。相比于用脚跑步，隆隆岩在快速移动时通常是将头和四肢缩进身体里，像球一样滚动。阿罗拉隆隆岩前爪很短，而且只有两根指头，同时脚也是两根爪。牠眼睛上的突起部位和上嘴唇都长有黑色的条状石头。胸前有不少黑色的铁砂吸附，看上去如同胡须一般。牠的背部有类似电磁炮弹射器的装置，正中间一块矮的黑色柱状石头，两旁是两块较高大的黑色石头，两块石头朝中间的面上规则地嵌着金色的电气石晶体。",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 120,
+      "defense": 130,
+      "specialAttack": 55,
+      "specialDefense": 65,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 495
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "被如岩盘般坚硬的壳包裹着。１年蜕皮１次来变大。",
+        "zhHant": "身上覆蓋著像岩盤般堅硬的殼。隨著１年１次的蛻皮，身體會變得越來越大。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "身体构成像岩石一样坚硬。即使用炸药炸，也不会受到伤害。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "刚蜕皮时浑身都白白的非常柔软，但是接触到空气之后会迅速变坚硬。",
+        "zhHant": "剛蛻皮的時候身體比較軟而且顏色偏白，但在接觸到空氣後很快就會變硬。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "一年脱一次皮。脱下的壳很快变硬，破碎散落。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "会故意让自己的身体爆炸，再借助爆炸的力量来飞跃于山与山之间。",
+        "zhHant": "會故意讓自己的身體爆炸，然後利用爆炸的衝力讓自己從一座山飛向另一座山。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "像岩石一样坚固的身体，非常强力的黄色炸药也无法伤害牠。"
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "发生大地震的话，有时住在山上的隆隆岩会几只一起轰隆隆地滚到山脚下来哦。",
+        "zhHant": "當發生大地震的時候，住在山上的隆隆岩有時會幾隻一起轟隆隆地滾到山腳下來哦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "山坡上那些挖好的沟槽其实是人们为了不让滚下来的隆隆岩撞到民房而准备好的通道。",
+        "zhHant": "山坡上的溝槽其實是人們為了不讓滾下來的隆隆岩撞到民房而挖出來的通道。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "据说巢穴在山顶的喷火口。一年脱一次皮变大。蜕皮后的壳碎掉回归土地。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "被如岩盘般坚硬的壳包裹着。１年蜕皮１次来变大。",
+        "zhHant": "身上覆蓋著像岩盤般堅硬的殼。隨著１年１次的蛻皮，身體會變得越來越大。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "身体构成像岩石一样坚硬。即使用炸药炸，也不会受到伤害。"
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "１年蜕１次皮。它的身体像岩石一样坚硬，即使是炸药也无法伤其分毫。",
+        "zhHant": "１年會蛻皮１次。身體像岩石一樣堅硬，即使是炸藥也無法傷其分毫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "请注意，从山顶延续到山脚的沟槽是隆隆岩滚下来时的通道。",
+        "zhHant": "請注意，從山頂延續到山腳的溝槽是隆隆岩滾下來時的通道。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "它的身体像岩石一样坚硬，即使是炸药也无法伤其分毫。１年只蜕皮１次。",
+        "zhHant": "身體像岩石一樣堅硬，即使是炸藥也無法傷其分毫。１年會蛻皮１次。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "一年脱一次皮。脱下的壳很快变硬，破碎散落。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "会故意让自己的身体爆炸，再借助爆炸的力量来飞跃于山与山之间。",
+        "zhHant": "會故意讓自己的身體爆炸，然後利用爆炸的衝力讓自己從一座山飛向另一座山。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "它的身体像岩石一样坚硬，即使是炸药也无法伤其分毫。１年只蜕皮１次。",
+        "zhHant": "身體像岩石一樣堅硬，即使是炸藥也無法傷其分毫。１年會蛻皮１次。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "它的身体像岩石一样坚硬，即使是炸药也无法伤其分毫。１年只蜕皮１次。",
+        "zhHant": "身體像岩石一樣堅硬，即使是炸藥也無法傷其分毫。１年會蛻皮１次。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "请注意，从山顶延续到山脚的沟槽是隆隆岩滚下来时的通道。",
+        "zhHant": "請注意，從山頂延續到山腳的溝槽是隆隆岩滾下來時的通道。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "它的身体像岩石一样坚硬，即使是炸药也无法伤其分毫。１年只蜕皮１次。",
+        "zhHant": "身體像岩石一樣堅硬，即使是炸藥也無法傷其分毫。１年會蛻皮１次。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "发生大地震的话，有时住在山上的隆隆岩会几只一起轰隆隆地滚到山脚下来哦。",
+        "zhHant": "當發生大地震的時候，住在山上的隆隆岩有時會幾隻一起轟隆隆地滾到山腳下來哦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "山坡上那些挖好的沟槽其实是人们为了不让滚下来的隆隆岩撞到民房而准备好的通道。",
+        "zhHant": "山坡上的溝槽其實是人們為了不讓滾下來的隆隆岩撞到民房而挖出來的通道。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "即使用炸药爆破身体也毫发无伤，但非常讨厌湿气和雨。",
+        "zhHant": "堅硬的身體就算被炸藥爆破也能毫無損傷，但最討厭濕氣和雨水。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "１年蜕１次皮。蜕下的壳掉到土里会让土壤肥沃，因此农户会收集起来。",
+        "zhHant": "每年脫皮１次。脫下的皮掉到土裡可讓土壤肥沃，因此農戶便會將它收集起來。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "年老后就不会蜕皮了。活过了漫长岁月的隆隆岩身上的外皮会长满苔藓变成绿色。",
+        "zhHant": "年老之後就不會再脫皮。活過了漫長歲月的隆隆岩外皮會長滿苔蘚而變成綠色。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "它会让自己的身体爆炸，然后利用这爆炸的力量，快速登上陡峭的山路。",
+        "zhHant": "會讓自己的身體爆炸，然後利用爆炸的力量快速登上陡峭的山路。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "刚蜕皮时浑身都白白的非常柔软，但是接触到空气之后会迅速变坚硬。",
+        "zhHant": "剛蛻皮的時候身體比較軟而且顏色偏白，但在接觸到空氣後很快就會變硬。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "１年蜕１次皮。它的身体像岩石一样坚硬，即使是炸药也无法伤其分毫。",
+        "zhHant": "１年會蛻皮１次。身體像岩石一樣堅硬，即使是炸藥也無法傷其分毫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "请注意，从山顶延续到山脚的沟槽是隆隆岩滚下来时的通道。",
+        "zhHant": "請注意，從山頂延續到山腳的溝槽是隆隆岩滾下來時的通道。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "岩石般的外壳每年会蜕皮一次。蜕下的石壳将会化作土块，撒进田里可以促进农作物的发育。",
+        "zhHant": "岩石般的外殼每年會蛻皮一次。蛻下的石殼將會化作土塊，撒進田裡可以促進農作物的發育。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "被如岩盘般坚硬的壳包裹着。１年蜕皮１次来变大。",
+        "zhHant": "身上覆蓋著像岩盤般堅硬的殼。隨著１年１次的蛻皮，身體會變得越來越大。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会故意让自己的身体爆炸，再借助爆炸的力量来飞跃于山与山之间。",
+        "zhHant": "會故意讓自己的身體爆炸，然後利用爆炸的衝力讓自己從一座山飛向另一座山。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小拳石",
+        "sprite": "074Geodude",
+        "types": [
+          "rock",
+          "ground"
+        ],
+        "typeNames": [
+          "岩石",
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "隆隆石",
+        "sprite": "075Graveler",
+        "types": [
+          "rock",
+          "ground"
+        ],
+        "typeNames": [
+          "岩石",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 25,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "隆隆岩",
+        "sprite": "076Golem",
+        "types": [
+          "rock",
+          "ground"
+        ],
+        "typeNames": [
+          "岩石",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "golem-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "交换&自然之力周活动#周期活动的隆隆岩|周期活动的隆隆岩",
+      "levelText": "30",
+      "originalTrainer": "PCNYc\nPCNYd",
+      "games": "RS",
+      "region": "美版",
+      "period": "2004年8月21日~2004年8月27日",
+      "details": null,
+      "contextLabels": [
+        "岩石",
+        "地面"
+      ],
+      "fields": [
+        "交换&自然之力周活动#周期活动的隆隆岩|周期活动的隆隆岩",
+        "30",
+        "PCNYc\nPCNYd",
+        "RS",
+        "美版",
+        "2004年8月21日~2004年8月27日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "076Golem.png",
+    "076Golem-Alola.png",
+    "076Golem Dream.png",
+    "076Golem Dream 1.png",
+    "076Golem-Alola Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 120,
+      "defense": 130,
+      "specialAttack": 55,
+      "specialDefense": 65,
+      "speed": 45
+    },
+    "baseStatTotal": 495,
+    "abilityPool": [
+      "坚硬脑袋",
+      "结实",
+      "沙隐"
+    ],
+    "speciesTags": [
+      "regional-form",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "隆隆岩",
+    "sourceName": "0076-golem.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

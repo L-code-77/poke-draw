@@ -1,0 +1,611 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "scizor",
+  "nationalDex": 212,
+  "pageTitle": "巨钳螳螂",
+  "names": {
+    "zh": "巨钳螳螂",
+    "ja": "ハッサム",
+    "en": "Scizor"
+  },
+  "category": "钳子宝可梦",
+  "types": [
+    "bug",
+    "steel"
+  ],
+  "typeNames": [
+    "虫",
+    "钢"
+  ],
+  "heightM": 1.8,
+  "weightKg": 118,
+  "abilities": [
+    {
+      "name": "蟲之預感",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "技术高手",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "轻金属",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 25,
+  "baseExperience": 200,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "巨钳螳螂全身覆盖着赤红色的铠甲，后背有两对半透明的翅，但是却飞不起来。巨钳螳螂钳子上面的花纹如同眼睛。雌性巨钳螳螂的腹部更大。受超级进化的影响，超级巨钳螳螂的钳子变化成了会把夹住的东西都撕成碎片的凶恶形态，巨大的钳子的下方还有三根刺。它的头部与肩部也多了类似护甲的结构。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 130,
+      "defense": 100,
+      "specialAttack": 55,
+      "specialDefense": 80,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 500
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "当它举起带有眼珠花纹的钳子威吓对手时，看起来就像是拥有３颗头一样。",
+        "zhHant": "當牠舉起帶有眼珠花紋的鉗子威嚇對手的時候，會看起來像是有３顆頭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "扇动翅膀也飞不起来，但通过高速振翅能够调节体温。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "不管抓到的东西有多坚硬，都能用含有钢铁成分的钳子将其夹得粉碎。",
+        "zhHant": "不管抓到多麼堅硬的東西，都能用含有鋼鐵成分的鉗子夾得粉碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "有着钢铁一样坚硬的身体，一般般的攻击无法伤其分毫。会扇动翅膀调节体温。",
+        "zhHant": "有著鋼鐵般堅硬的身體，普通的攻擊根本無法傷其分毫。會揮動翅膀調節體溫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "扇动翅膀也飞不起来，但通过高速振翅能够调节体温。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "当它举起带有眼珠花纹的钳子威吓对手时，看起来就像是拥有３颗头一样。",
+        "zhHant": "當牠舉起帶有眼珠花紋的鉗子威嚇對手的時候，會看起來像是有３顆頭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "有着钢铁之躯。会举起带有眼珠花纹的钳子威吓对手。",
+        "zhHant": "擁有鋼鐵般的身軀。會舉起帶有眼珠花紋的鉗子威嚇對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "举起有着眼球状花纹的大钳子不仅可以威吓敌人，只是普通地挥下也很危险。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "当它举起带有眼珠花纹的钳子威吓对手时，看起来就像是拥有３颗头一样。",
+        "zhHant": "當牠舉起帶有眼珠花紋的鉗子威嚇對手的時候，會看起來像是有３顆頭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "扇动翅膀也飞不起来，但通过高速振翅能够调节体温。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "举起有着眼球状花纹的大钳子不仅可以威吓敌人，只是普通地挥下也很危险。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "举起有着眼球状花纹的大钳子不仅可以威吓敌人，只是普通地挥下也很危险。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "不管抓到的东西有多坚硬，都能用含有钢铁成分的钳子将其夹得粉碎。",
+        "zhHant": "不管抓到多麼堅硬的東西，都能用含有鋼鐵成分的鉗子夾得粉碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "有着钢铁之躯。会举起带有眼珠花纹的钳子威吓对手。",
+        "zhHant": "擁有鋼鐵般的身軀。會舉起帶有眼珠花紋的鉗子威嚇對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "有着钢铁一样坚硬的身体，一般般的攻击无法伤其分毫。会扇动翅膀调节体温。",
+        "zhHant": "有著鋼鐵般堅硬的身體，普通的攻擊根本無法傷其分毫。會揮動翅膀調節體溫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "为了防止战斗时变得过热，而令金属的身体熔化，会使用翅膀调节体温。",
+        "zhHant": "為了防止戰鬥時變得過熱，而令金屬的身體熔化，會使用翅膀調節體溫。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "一旦认出敌人，就会用具有钢铁硬度的钳子毫不留情地将对方击溃。",
+        "zhHant": "一旦認定對方是敵人，就會用具有鋼鐵硬度的鉗子毫不留情地將對方擊倒。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "有着钢铁般的身体。比起夹住敌人，它粗重的钳子更适合用来把敌人砸扁。",
+        "zhHant": "有著鋼鐵般的身體，比起用來夾住敵人，牠粗重的鉗子更適合用來把敵人砸扁。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "一旦将对方认定为敌人，就会用钢铁般坚硬的钳子持续殴打对方，直到其粉身碎骨。",
+        "zhHant": "一旦將對方認定為敵人，就會用鋼鐵般堅硬的鉗子不斷毆打，直到將對方粉碎。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "大大的钳子占了身体重量的３分之１。就算是岩石也能一击砸个粉碎。",
+        "zhHant": "巨大的鉗子重達體重的３分之１。鉗子一揮，就連岩石都能一擊粉碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "虽然身体纤细，却有着惊人的攻击力。身体的肌肉也是由金属构成的。",
+        "zhHant": "體型雖然纖細，攻擊力卻非常駭人。連身體的肌肉都是由金屬構成的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "有着钢铁之躯。会举起带有眼珠花纹的钳子威吓对手。",
+        "zhHant": "擁有鋼鐵般的身軀。會舉起帶有眼珠花紋的鉗子威嚇對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "凭借奇异的道具进化而成。包覆全身的甲壳极为坚硬，据纪录其强度甚至更胜百炼精钢。",
+        "zhHant": "憑藉奇異的道具進化而成。包覆全身的甲殼極為堅硬，據紀錄其強度甚至更勝百鍊精鋼。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "不管抓到的东西有多坚硬，都能用含有钢铁成分的钳子将其夹得粉碎。",
+        "zhHant": "不管抓到多麼堅硬的東西，都能用含有鋼鐵成分的鉗子夾得粉碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "当它举起带有眼珠花纹的钳子威吓对手时，看起来就像是拥有３颗头一样。",
+        "zhHant": "當牠舉起帶有眼珠花紋的鉗子威嚇對手的時候，會看起來像是有３顆頭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "有着钢铁之躯。会举起带有眼珠花纹的钳子威吓对手。",
+        "zhHant": "擁有鋼鐵般的身軀。會舉起帶有眼珠花紋的鉗子威嚇對手。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "飞天螳螂",
+        "sprite": "123Scyther",
+        "types": [
+          "bug",
+          "flying"
+        ],
+        "typeNames": [
+          "虫",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "巨钳螳螂",
+        "sprite": "212Scizor",
+        "types": [
+          "bug",
+          "steel"
+        ],
+        "typeNames": [
+          "虫",
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "scizor-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "竞技场的巨钳螳螂",
+      "levelText": "50",
+      "originalTrainer": "主角",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2003年11月25日~至今",
+      "details": "雄性",
+      "contextLabels": [
+        "虫",
+        "钢"
+      ],
+      "fields": [
+        "竞技场的巨钳螳螂",
+        "50",
+        "主角",
+        "RSEFRLG",
+        "日版",
+        "2003年11月25日~至今",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "scizor-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "古恩的巨钳螳螂",
+      "levelText": "50",
+      "originalTrainer": "グーン",
+      "games": "DPPtHGSS",
+      "region": "日版",
+      "period": "2010年6月18日~2010年7月14日",
+      "details": "雄性，携带星桃果",
+      "contextLabels": [
+        "虫",
+        "钢"
+      ],
+      "fields": [
+        "古恩的巨钳螳螂",
+        "50",
+        "グーン",
+        "DPPtHGSS",
+        "日版",
+        "2010年6月18日~2010年7月14日",
+        "雄性，携带星桃果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "scizor-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "最强宝可梦活动单打的巨钳螳螂",
+      "levelText": "100",
+      "originalTrainer": "PC",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2012年9月15日~2012年10月27日",
+      "details": "雄性，携带生命宝珠",
+      "contextLabels": [
+        "虫",
+        "钢"
+      ],
+      "fields": [
+        "最强宝可梦活动单打的巨钳螳螂",
+        "100",
+        "PC",
+        "BWB2W2",
+        "日版",
+        "2012年9月15日~2012年10月27日",
+        "雄性，携带生命宝珠"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "scizor-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦全球连接活动的巨钳螳螂",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "BWB2W2",
+      "region": "欧美版",
+      "period": "2012年12月20日~2013年2月21日",
+      "details": "雄性，连入之森捕捉",
+      "contextLabels": [
+        "虫",
+        "钢"
+      ],
+      "fields": [
+        "宝可梦全球连接活动的巨钳螳螂",
+        "10",
+        "主角",
+        "BWB2W2",
+        "欧美版",
+        "2012年12月20日~2013年2月21日",
+        "雄性，连入之森捕捉"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "scizor-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "沃尔玛的巨钳螳螂",
+      "levelText": "50",
+      "originalTrainer": "WINTER2013",
+      "games": "Y",
+      "region": "美版",
+      "period": "2013年11月27日~2014年6月30日",
+      "details": "携带银粉",
+      "contextLabels": [
+        "虫",
+        "钢"
+      ],
+      "fields": [
+        "沃尔玛的巨钳螳螂",
+        "50",
+        "WINTER2013",
+        "Y",
+        "美版",
+        "2013年11月27日~2014年6月30日",
+        "携带银粉"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "scizor-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦中心的巨钳螳螂",
+      "levelText": "25",
+      "originalTrainer": "クリスマス",
+      "games": "XY",
+      "region": "日版",
+      "period": "2013年12月21日~2013年12月26日",
+      "details": null,
+      "contextLabels": [
+        "虫",
+        "钢"
+      ],
+      "fields": [
+        "宝可梦中心的巨钳螳螂",
+        "25",
+        "クリスマス",
+        "XY",
+        "日版",
+        "2013年12月21日~2013年12月26日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "scizor-gift-007",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "《宝可梦 Ｘ／Ｙ》圣诞交换会和交换节的宝可梦#巨钳螳螂|《宝可梦 Ｘ／Ｙ》圣诞交换会的巨钳螳螂",
+      "levelText": "25",
+      "originalTrainer": "ポケセン",
+      "games": "XY",
+      "region": "日版",
+      "period": "2014年2月1日~2014年2月28日",
+      "details": null,
+      "contextLabels": [
+        "虫",
+        "钢"
+      ],
+      "fields": [
+        "《宝可梦 Ｘ／Ｙ》圣诞交换会和交换节的宝可梦#巨钳螳螂|《宝可梦 Ｘ／Ｙ》圣诞交换会的巨钳螳螂",
+        "25",
+        "ポケセン",
+        "XY",
+        "日版",
+        "2014年2月1日~2014年2月28日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "scizor-gift-008",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "超级进化的宝可梦|超级进化的宝可梦的巨钳螳螂",
+      "levelText": "50",
+      "originalTrainer": "ポケセン",
+      "games": "XY",
+      "region": "日版",
+      "period": "2014年5月19日~2014年5月25日\n2014年6月23日~2014年7月6日",
+      "details": "携带巨钳螳螂进化石",
+      "contextLabels": [
+        "虫",
+        "钢"
+      ],
+      "fields": [
+        "超级进化的宝可梦|超级进化的宝可梦的巨钳螳螂",
+        "50",
+        "ポケセン",
+        "XY",
+        "日版",
+        "2014年5月19日~2014年5月25日\n2014年6月23日~2014年7月6日",
+        "携带巨钳螳螂进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "scizor-event-encounter-009",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "目标是成为攻击手！热身备战最强的超梦！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年8月9日～2023年8月18日\n2023年9月1日～2023年9月18日",
+      "details": null,
+      "contextLabels": [
+        "虫",
+        "钢"
+      ],
+      "fields": [
+        "SV",
+        "目标是成为攻击手！热身备战最强的超梦！",
+        "随机",
+        "2023年8月9日～2023年8月18日\n2023年9月1日～2023年9月18日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "212Scizor.png",
+    "212Scizor-Mega.png",
+    "212Scizor Dream.png",
+    "212Scizor Dream 1.png",
+    "212Scizor Dream 2.png",
+    "212Scizor-Mega Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 130,
+      "defense": 100,
+      "specialAttack": 55,
+      "specialDefense": 80,
+      "speed": 65
+    },
+    "baseStatTotal": 500,
+    "abilityPool": [
+      "蟲之預感",
+      "技术高手",
+      "轻金属"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "巨钳螳螂",
+    "sourceName": "0212-scizor.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

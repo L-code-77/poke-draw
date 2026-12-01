@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "stufful",
+  "nationalDex": 759,
+  "pageTitle": "童偶熊",
+  "names": {
+    "zh": "童偶熊",
+    "ja": "ヌイコグマ",
+    "en": "Stufful"
+  },
+  "category": "抓狂宝可梦",
+  "types": [
+    "normal",
+    "fighting"
+  ],
+  "typeNames": [
+    "一般",
+    "格鬥"
+  ],
+  "heightM": 0.5,
+  "weightKg": 6.8,
+  "abilities": [
+    {
+      "name": "毛茸茸",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "笨拙",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "迷人之躯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 140,
+  "baseExperience": 68,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "粉红",
+  "summary": "童偶熊的外表惹人喜爱，毛茸茸的毛皮摸上去触感超群，但非常讨厌被抱住或是被碰触。如果被亲密的对象和伙伴以外的接触到，就会用可怕的力量发狂，所以很危险。它手脚乱蹬挣扎抵抗的力气会非常大，粗心大意地向它伸出手的人基本上都会遭到它的剧烈反击。如果被它发怒后胡乱挥舞的腿脚碰到，即便是职业摔角手也会被击飞。它以连大树都能折断的力量而自豪，会从臀部的器官发出气味，与伙伴进行交流。\n{|class=\"bd-格鬥 bgl-一般 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-一般 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-一般 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 75,
+      "defense": 50,
+      "specialAttack": 45,
+      "specialDefense": 50,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 340
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "外表惹人喜爱，但如果被发怒后胡乱挥舞的腿脚碰到，即便是职业摔角手也会被击飞。",
+        "zhHant": "外表惹人喜愛，但如果被牠發怒後胡亂揮舞的腿碰到，即使是職業摔角手也會被踢到老遠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "如果被亲密的对象和伙伴以外的接触到，就会用可怕的力量发狂，所以很危险。",
+        "zhHant": "除了親密的對象和夥伴以外，一旦被接觸到，便會用可怕的力量發狂，所以很危險。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "以连大树都能折断的力量而自豪。从臀部的器官发出气味，与伙伴进行交流。",
+        "zhHant": "以連大樹都能折斷的力氣為傲。會從臀部的器官發出氣味，藉此與夥伴進行溝通。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "非常讨厌被抱住或是被碰触。手脚乱蹬挣扎抵抗的力气会非常大。",
+        "zhHant": "非常討厭被抱住或是被觸摸。會手腳亂揮地掙扎，抵抗的力氣非常大。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "毛茸茸的毛皮摸上去触感超群，但粗心大意地向它伸出手的人基本上都会遭到它的剧烈反击。",
+        "zhHant": "毛茸茸的毛皮摸起來觸感超群，但粗心大意地向牠伸出手的人基本上都會遭到牠的劇烈反擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "为了保护自己的身体而胡乱挥舞前脚的样子虽然可爱，威力却大到能将大树折断。",
+        "zhHant": "為了保護自己的身體而胡亂揮舞前腳的樣子雖然可愛，威力卻大到能將大樹折斷。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "童偶熊",
+        "sprite": "759Stufful",
+        "types": [
+          "normal",
+          "fighting"
+        ],
+        "typeNames": [
+          "一般",
+          "格鬥"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "穿着熊",
+        "sprite": "760Bewear",
+        "types": [
+          "normal",
+          "fighting"
+        ],
+        "typeNames": [
+          "一般",
+          "格鬥"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 27,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "759Stufful Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 75,
+      "defense": 50,
+      "specialAttack": 45,
+      "specialDefense": 50,
+      "speed": 50
+    },
+    "baseStatTotal": 340,
+    "abilityPool": [
+      "毛茸茸",
+      "笨拙",
+      "迷人之躯"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "童偶熊",
+    "sourceName": "0759-stufful.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

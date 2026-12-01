@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "heliolisk",
+  "nationalDex": 695,
+  "pageTitle": "光电伞蜥",
+  "names": {
+    "zh": "光电伞蜥",
+    "ja": "エレザード",
+    "en": "Heliolisk"
+  },
+  "category": "发电宝可梦",
+  "types": [
+    "electric",
+    "normal"
+  ],
+  "typeNames": [
+    "电",
+    "一般"
+  ],
+  "heightM": 1,
+  "weightKg": 21,
+  "abilities": [
+    {
+      "name": "干燥皮肤",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "沙隐",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "太阳之力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "龙"
+  ],
+  "catchRate": 75,
+  "baseExperience": 168,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "光电伞蜥脖子上有一圈領巾状颈伞，会张开颈伞发电。光电伞蜥的颈伞张开时的造型类似于太阳。",
+  "baseStats": {
+    "values": {
+      "hp": 62,
+      "attack": 55,
+      "defense": 52,
+      "specialAttack": 109,
+      "specialDefense": 94,
+      "speed": 109
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 481
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会张开颈伞发电。１只光电伞蜥就能制造出一栋高层建筑所必需的电。",
+        "zhHant": "會張開頸傘發電。只要１隻光電傘蜥就可以產生一棟摩天大樓所需的電力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "如果用电刺激肌肉，脚力就会提升至５秒内跑１００米。",
+        "zhHant": "以電流刺激肌肉，便能將腳力提升到５秒內跑１００公尺的程度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会张开颈伞发电。１只光电伞蜥就能制造出一栋高层建筑所必需的电。",
+        "zhHant": "會張開頸傘發電。只要１隻光電傘蜥就可以產生一棟摩天大樓所需的電力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "如果用电刺激肌肉，脚力就会提升至５秒内跑１００米。",
+        "zhHant": "以電流刺激肌肉，便能將腳力提升到５秒內跑１００公尺的程度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "在如今已灭亡的沙漠之国曾经是人们珍视的对象。和财宝一起来到了伽勒尔地区。",
+        "zhHant": "在如今已滅亡的沙漠之國曾經是人們珍視的對象。和財寶一起來到了伽勒爾地區。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "如果展开颈伞沐浴阳光，单凭１只光电伞蜥就能制造出大城市所需的电力。",
+        "zhHant": "如果展開頸傘沐浴陽光，單憑１隻光電傘蜥就能製造出大城市所需的電力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会张开颈伞发电。１只光电伞蜥就能制造出一栋高层建筑所必需的电。",
+        "zhHant": "會張開頸傘發電。只要１隻光電傘蜥就可以產生一棟摩天大樓所需的電力。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "伞电蜥",
+        "sprite": "694Helioptile",
+        "types": [
+          "electric",
+          "normal"
+        ],
+        "typeNames": [
+          "电",
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "光电伞蜥",
+        "sprite": "695Heliolisk",
+        "types": [
+          "electric",
+          "normal"
+        ],
+        "typeNames": [
+          "电",
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "695Heliolisk Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 62,
+      "attack": 55,
+      "defense": 52,
+      "specialAttack": 109,
+      "specialDefense": 94,
+      "speed": 109
+    },
+    "baseStatTotal": 481,
+    "abilityPool": [
+      "干燥皮肤",
+      "沙隐",
+      "太阳之力"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "光电伞蜥",
+    "sourceName": "0695-heliolisk.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

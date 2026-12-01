@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "phantump",
+  "nationalDex": 708,
+  "pageTitle": "小木灵",
+  "names": {
+    "zh": "小木灵",
+    "ja": "ボクレー",
+    "en": "Phantump"
+  },
+  "category": "树桩宝可梦",
+  "types": [
+    "ghost",
+    "grass"
+  ],
+  "typeNames": [
+    "幽灵",
+    "草"
+  ],
+  "heightM": 0.4,
+  "weightKg": 7,
+  "abilities": [
+    {
+      "name": "自然回复",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "察觉",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "收获",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物",
+    "不定形"
+  ],
+  "catchRate": 120,
+  "baseExperience": 62,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "小木靈有著黑色的身軀、木質的大頭和一雙紅色的大眼。木頭旁延伸出兩條長著樹葉的小樹枝。",
+  "baseStats": {
+    "values": {
+      "hp": 43,
+      "attack": 70,
+      "defense": 48,
+      "specialAttack": 50,
+      "specialDefense": 60,
+      "speed": 38
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 309
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "魂魄寄生在腐烂的树桩上，变成了宝可梦。居住在人类不会接近的森林。",
+        "zhHant": "靈魂寄宿在腐爛的樹樁上變成的寶可夢。住在人類不會接近的森林。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "据说，在森林中迷路死去的孩子的魂魄寄生在树桩上，变成了宝可梦。",
+        "zhHant": "據說是在森林中迷路而死的小孩靈魂寄宿在樹樁上所變成的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "魂魄寄生在腐烂的树桩上，变成了宝可梦。居住在人类不会接近的森林。",
+        "zhHant": "靈魂寄宿在腐爛的樹樁上變成的寶可夢。住在人類不會接近的森林。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "据说，在森林中迷路死去的孩子的魂魄寄生在树桩上，变成了宝可梦。",
+        "zhHant": "據說是在森林中迷路而死的小孩靈魂寄宿在樹樁上所變成的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "在森林中死去的孩子的魂魄寄生在树桩上。用悲鸣般的诡异声音鸣叫。",
+        "zhHant": "在森林中死去的孩子的靈魂寄生在樹樁上。用悲鳴般的詭異聲音鳴叫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "传说，摘取绿色的树叶煎煮饮用的话，能治百病。",
+        "zhHant": "傳說摘取綠色的樹葉煎煮飲用的話，能治百病。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "会模拟孩子的声音将人引入森林的深处让其迷失。因为打算让对方做自己的伙伴。",
+        "zhHant": "會模仿孩子的聲音，把人引到森林深處讓人迷路。因為牠想讓對方當自己的夥伴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "不知什么魂魄寄居在树桩上诞生而成。绿色叶子煮出来的汁包治百病。",
+        "zhHant": "某種靈魂附在樹樁上而誕生。綠色的葉子煮出來的湯汁可治百病。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "在森林中迷路死去的孩子的魂魄附在树桩上，转生成了宝可梦。",
+        "zhHant": "在森林中迷路死去的孩子的魂魄附在樹樁上，轉生成了寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "用类似人类小孩的声音鸣叫，把大人引到森林的深处，让他们在其中迷失方向。",
+        "zhHant": "用類似人類小孩的聲音鳴叫，把大人引到森林的深處，讓他們在其中迷失方向。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "传说它绿色的树叶能治百病。可一旦摘下来便会马上枯萎。",
+        "zhHant": "傳說牠的綠色樹葉有治百病的效果，但摘下後會立刻枯萎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "死去的孩子的魂魄附在树桩上，变成了宝可梦。会徘徊在森林中寻找伙伴。",
+        "zhHant": "死去的孩子的靈魂附在樹樁上，變成了寶可夢。會徘徊在森林裡尋找夥伴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "据说，在森林中迷路死去的孩子的魂魄寄生在树桩上，变成了宝可梦。",
+        "zhHant": "據說是在森林中迷路而死的小孩靈魂寄宿在樹樁上所變成的寶可夢。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小木灵",
+        "sprite": "708Phantump",
+        "types": [
+          "ghost",
+          "grass"
+        ],
+        "typeNames": [
+          "幽灵",
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "朽木妖",
+        "sprite": "709Trevenant",
+        "types": [
+          "ghost",
+          "grass"
+        ],
+        "typeNames": [
+          "幽灵",
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "phantump-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "幽灵属性的宝可梦大量出现！来欢度万圣节吧！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年10月27日～2023年11月1日",
+      "details": null,
+      "contextLabels": [
+        "幽灵",
+        "草",
+        "活动地点"
+      ],
+      "fields": [
+        "SV",
+        "幽灵属性的宝可梦大量出现！来欢度万圣节吧！",
+        "帕底亚地区\n北上乡",
+        "2023年10月27日～2023年11月1日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "708Phantump Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 43,
+      "attack": 70,
+      "defense": 48,
+      "specialAttack": 50,
+      "specialDefense": 60,
+      "speed": 38
+    },
+    "baseStatTotal": 309,
+    "abilityPool": [
+      "自然回复",
+      "察觉",
+      "收获"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "小木灵",
+    "sourceName": "0708-phantump.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

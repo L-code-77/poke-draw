@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "fraxure",
+  "nationalDex": 611,
+  "pageTitle": "斧牙龙",
+  "names": {
+    "zh": "斧牙龙",
+    "ja": "オノンド",
+    "en": "Fraxure"
+  },
+  "category": "颚斧宝可梦",
+  "types": [
+    "dragon"
+  ],
+  "typeNames": [
+    "龙"
+  ],
+  "heightM": 1,
+  "weightKg": 36,
+  "abilities": [
+    {
+      "name": "斗争心",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "破格",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "紧张感",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "龙"
+  ],
+  "catchRate": 60,
+  "baseExperience": 144,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "斧牙龙上下身有着很明显的颜色区分，手臂以及尾巴都伸长了不少，其头部看起来就像是戴着一个头盔。它有着尖尖的嘴巴和两个横向生长的门牙，腹部位置有着斑点状的花纹。",
+  "baseStats": {
+    "values": {
+      "hp": 66,
+      "attack": 117,
+      "defense": 70,
+      "specialAttack": 40,
+      "specialDefense": 50,
+      "speed": 67
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 410
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "牙齿一旦折断就不会再次生长。因此战斗结束后就会使用河滩的岩石仔细地磨牙。",
+        "zhHant": "斷掉的牙齒不會再次生長，因此戰鬥結束後會用河灘的岩石仔細打磨牙齒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "拥有能粉碎巨大岩石的牙齿。争夺领地的斧牙龙们会进行非常激烈的争斗。",
+        "zhHant": "有著能擊碎巨大岩石的牙齒。爭奪地盤的斧牙龍之間的戰鬥非常激烈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "牙齿不会再次生长，因此战斗结束后就会使用河滩的岩石仔细地磨牙。",
+        "zhHant": "牙齒不會再次生長，因此戰鬥結束後會用河灘的岩石，仔細地打磨牙齒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "拥有能粉碎巨大岩石的牙齿。争夺领地的斧牙龙们会进行非常激烈的争斗。",
+        "zhHant": "有著能擊碎巨大岩石的牙齒。爭奪地盤的斧牙龍之間的戰鬥非常激烈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "牙齿不会再次生长，因此战斗结束后就会使用河滩的岩石仔细地磨牙。",
+        "zhHant": "牙齒不會再次生長，因此戰鬥結束後會用河灘的岩石，仔細地打磨牙齒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "拥有能粉碎巨大岩石的牙齿。争夺领地的斧牙龙们会进行非常激烈的争斗。",
+        "zhHant": "有著能擊碎巨大岩石的牙齒。爭奪地盤的斧牙龍之間的戰鬥非常激烈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "牙齿不会再次生长，因此战斗结束后就会使用河滩的岩石仔细地磨牙。",
+        "zhHant": "牙齒不會再次生長，因此戰鬥結束後會用河灘的岩石，仔細地打磨牙齒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "牙齿一旦折断就不会再次生长。战斗结束之后会用河滩上的岩石仔细地磨牙。",
+        "zhHant": "牙齒一旦折斷就不會再次生長。戰鬥結束之後會用河灘上的岩石仔細地磨牙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "皮肤像盔甲一样坚硬。非常擅长在撞击的同时用牙齿猛刺的战法。",
+        "zhHant": "皮膚像盔甲一樣堅硬。非常擅長在撞擊的同時用牙齒猛刺的戰法。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "牙齿一旦折断就不会再次生长。因此除了关键时刻之外，它都会避免使用牙齿。",
+        "zhHant": "牙齒一旦折斷就不會再次生長，因此除非是關鍵時刻，牠都會避免使用牙齒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会使用粗壮的牙齿利落地分解猎物，然后把当下要吃的份和存粮的份分开。",
+        "zhHant": "會使用粗壯的牙齒俐落地分解獵物，然後把當下要吃的份與存糧的份分開。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "牙牙",
+        "sprite": "610Axew",
+        "types": [
+          "dragon"
+        ],
+        "typeNames": [
+          "龙"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "斧牙龙",
+        "sprite": "611Fraxure",
+        "types": [
+          "dragon"
+        ],
+        "typeNames": [
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 38,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "双斧战龙",
+        "sprite": "612Haxorus",
+        "types": [
+          "dragon"
+        ],
+        "typeNames": [
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 48,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "611Fraxure Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 66,
+      "attack": 117,
+      "defense": 70,
+      "specialAttack": 40,
+      "specialDefense": 50,
+      "speed": 67
+    },
+    "baseStatTotal": 410,
+    "abilityPool": [
+      "斗争心",
+      "破格",
+      "紧张感"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "斧牙龙",
+    "sourceName": "0611-fraxure.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

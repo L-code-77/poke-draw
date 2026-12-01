@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "palpitoad",
+  "nationalDex": 536,
+  "pageTitle": "蓝蟾蜍",
+  "names": {
+    "zh": "藍蟾蜍",
+    "ja": "ガマガル",
+    "en": "Palpitoad"
+  },
+  "category": "震动宝可梦",
+  "types": [
+    "water",
+    "ground"
+  ],
+  "typeNames": [
+    "水",
+    "地面"
+  ],
+  "heightM": 0.8,
+  "weightKg": 17,
+  "abilities": [
+    {
+      "name": "悠游自如",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "湿润之躯",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "储水",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1"
+  ],
+  "catchRate": 120,
+  "baseExperience": 134,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "蓝蟾蜍拥有粗圓的身體，没有双手，全身整體呈水蓝色。其腹部呈米黄色，与腰、背处的蓝色皮肤间有黑色的条纹间隔；尾巴呈白色。牠的身上有许多被黑色皮肤包裹住的冰蓝色瘤状物，于头部有三颗，其中于正当中的瘤状物最大；于腰、背处则也另有三颗。位于额处的瘤状物正下方的黑色条纹上是黑色的瞳仁。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 65,
+      "defense": 55,
+      "specialAttack": 65,
+      "specialDefense": 55,
+      "speed": 69
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 384
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "如果让头上的瘤振动，不只是水里泛起波浪，连地面也会像地震一样摇晃。",
+        "zhHant": "如果讓頭上的瘤振動，不僅水中會泛起波浪，就連地面也會如地震般搖晃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "生活在水中与陆地上。用又粘又长的舌头缠绕捕获猎物。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "生活在水中和陆地。使用黏糊糊的长舌头封锁对手的行动。",
+        "zhHant": "在水中與陸地生活。會用又長又黏的舌頭封住對手的行動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "如果让头上的瘤振动，不只是水里泛起波浪，连地面也会像地震一样摇晃。",
+        "zhHant": "如果讓頭上的瘤振動，不僅水中會泛起波浪，就連地面也會如地震般搖晃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "生活在水中和陆地。使用黏糊糊的长舌头封锁对手的行动。",
+        "zhHant": "在水中與陸地生活。會用又長又黏的舌頭封住對手的行動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "如果让头上的瘤振动，不只是水里泛起波浪，连地面也会像地震一样摇晃。",
+        "zhHant": "如果讓頭上的瘤振動，不僅水中會泛起波浪，就連地面也會如地震般搖晃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "生活在水中和陆地。使用黏糊糊的长舌头封锁对手的行动。",
+        "zhHant": "在水中與陸地生活。會用又長又黏的舌頭封住對手的行動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "通过发出足以造成头痛的音波来充分削弱猎物之后，用黏糊糊的舌头将其捉住。",
+        "zhHant": "透過發出足以造成頭痛的音波來充分削弱獵物之後，用黏糊糊的舌頭將其捉住。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "有时也会发出悦耳的叫声。身上突起物越大的蓝蟾蜍越能在更广的音域来鸣叫。",
+        "zhHant": "有時也會發出悅耳的叫聲。身上突起物越大的藍蟾蜍越能以更廣的音域來鳴叫。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "圆蝌蚪",
+        "sprite": "535Tympole",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "蓝蟾蜍",
+        "sprite": "536Palpitoad",
+        "types": [
+          "water",
+          "ground"
+        ],
+        "typeNames": [
+          "水",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 25,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "蟾蜍王",
+        "sprite": "537Seismitoad",
+        "types": [
+          "water",
+          "ground"
+        ],
+        "typeNames": [
+          "水",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "536Palpitoad Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 65,
+      "defense": 55,
+      "specialAttack": 65,
+      "specialDefense": 55,
+      "speed": 69
+    },
+    "baseStatTotal": 384,
+    "abilityPool": [
+      "悠游自如",
+      "湿润之躯",
+      "储水"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "蓝蟾蜍",
+    "sourceName": "0536-palpitoad.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

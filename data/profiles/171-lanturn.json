@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "lanturn",
+  "nationalDex": 171,
+  "pageTitle": "电灯怪",
+  "names": {
+    "zh": "电灯怪",
+    "ja": "ランターン",
+    "en": "Lanturn"
+  },
+  "category": "灯宝可梦",
+  "types": [
+    "water",
+    "electric"
+  ],
+  "typeNames": [
+    "水",
+    "电"
+  ],
+  "heightM": 1.2,
+  "weightKg": 22.5,
+  "abilities": [
+    {
+      "name": "蓄电",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "发光",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "储水",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中2"
+  ],
+  "catchRate": 75,
+  "baseExperience": 156,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "电灯怪是一只蓝色的鱼形宝可梦。它有着红色的大眼睛，面部有像面罩一样的黄色花纹，牠的尾巴末端也是黄色的。它的鳍是淡蓝色的，比较小。电灯怪头上的线只有一条，但在线的中间分支出了两个黄色的球状发光器，垂到头前那个比较大，分支出去的相对较小。",
+  "baseStats": {
+    "values": {
+      "hp": 125,
+      "attack": 58,
+      "defense": 58,
+      "specialAttack": 76,
+      "specialDefense": 76,
+      "speed": 67
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 460
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "电灯怪发出的光有着极高的亮度，甚至可以从５０００米深的水底照亮水面。",
+        "zhHant": "電燈怪發出的光有著極高的亮度，甚至可以從５０００公尺深的水底照亮水面。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "会放出刺眼的亮光眩晕对手，然后趁对手无法动弹时将其整个吞下。",
+        "zhHant": "會放出刺眼的亮光讓對手看不見東西。然後趁對手無法動彈時一口吞下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "它身上为了吸引猎物而发出耀眼光芒的部分，是由背鳍的一部分变化而来的。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "会放出刺眼的亮光眩晕对手，然后趁对手无法动弹时将其整个吞下。",
+        "zhHant": "會放出刺眼的亮光讓對手看不見東西。然後趁對手無法動彈時一口吞下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "电灯怪发出的光有着极高的亮度，甚至可以从５０００米深的水底照亮水面。",
+        "zhHant": "電燈怪發出的光有著極高的亮度，甚至可以從５０００公尺深的水底照亮水面。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "是被称为深海之星的宝可梦。会让触手里的细菌和体液发生化学反应来制造亮光。",
+        "zhHant": "被稱為深海之星的寶可夢。會讓觸手裡的細菌和體液起化學反應來製造亮光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "如果深夜里从船上向漆黑的海里望去，在深海游动的电灯怪所发出的亮光有时看起来就像星空里的星星一样哦。",
+        "zhHant": "在夜裡從船上向漆黑的大海裡望去，在深海游動的電燈怪所發出的亮光有時看起來就像星空一樣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "能发出强烈光电的圆形部分，是由背鳍的一部分变化成的。是能照亮深海黑暗的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "在深海游动的电灯怪所发出的亮光能射到水面上。因此人们称它为深海之星。",
+        "zhHant": "在深海游動的電燈怪所發出的亮光能射到水面上。因此人們稱牠為深海之星。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "电灯怪发出的光有着极高的亮度，甚至可以从５０００米深的水底照亮水面。",
+        "zhHant": "電燈怪發出的光有著極高的亮度，甚至可以從５０００公尺深的水底照亮水面。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "会放出刺眼的亮光眩晕对手，然后趁对手无法动弹时将其整个吞下。",
+        "zhHant": "會放出刺眼的亮光讓對手看不見東西。然後趁對手無法動彈時一口吞下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "在深海游动的电灯怪所发出的亮光能射到水面上。因此人们称它为深海之星。",
+        "zhHant": "在深海游動的電燈怪所發出的亮光能射到水面上。因此人們稱牠為深海之星。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "在深海游动的电灯怪所发出的亮光能射到水面上。因此人们称它为深海之星。",
+        "zhHant": "在深海游動的電燈怪所發出的亮光能射到水面上。因此人們稱牠為深海之星。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "在深海游动的电灯怪所发出的亮光能射到水面上。因此人们称它为深海之星。",
+        "zhHant": "在深海游動的電燈怪所發出的亮光能射到水面上。因此人們稱牠為深海之星。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会放出刺眼的亮光眩晕对手，然后趁对手无法动弹时将其整个吞下。",
+        "zhHant": "會放出刺眼的亮光讓對手看不見東西。然後趁對手無法動彈時一口吞下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "是被称为深海之星的宝可梦。会让触手里的细菌和体液发生化学反应来制造亮光。",
+        "zhHant": "被稱為深海之星的寶可夢。會讓觸手裡的細菌和體液起化學反應來製造亮光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "如果深夜里从船上向漆黑的海里望去，在深海游动的电灯怪所发出的亮光有时看起来就像星空里的星星一样哦。",
+        "zhHant": "在夜裡從船上向漆黑的大海裡望去，在深海游動的電燈怪所發出的亮光有時看起來就像星空一樣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "探头望向夜晚的海面，如果看到犹如闪烁的星星一样的光，那是电灯怪哦。",
+        "zhHant": "探頭望向夜晚的海面，如果能看到有如星星閃爍一樣的光，那就是電燈怪哦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "发出强光蒙住猎物的眼睛。抓住那一瞬间的空档，使其遭受电的攻击。",
+        "zhHant": "發出強光讓獵物暫時失明。趁獵物露出破綻時，用電擊招呼對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "栖息在触手里的细菌在吸食电灯怪的体液时，会产生强烈的发光现象。",
+        "zhHant": "當棲息在觸手中的細菌吸食電燈怪的體液時，會產生強烈的發光現象。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "栖息在深邃的海里。会用光眩晕猎物，并趁对方畏缩时将其整个吞下。",
+        "zhHant": "棲息在很深的海底。會用刺眼的光線讓獵物看不見東西，再趁對方畏縮時一口吞下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "电灯怪发出的光有着极高的亮度，甚至可以从５０００米深的水底照亮水面。",
+        "zhHant": "電燈怪發出的光有著極高的亮度，甚至可以從５０００公尺深的水底照亮水面。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "发出强光蒙住猎物的眼睛。抓住那一瞬间的空档，使其遭受电的攻击。",
+        "zhHant": "發出強光讓獵物暫時失明。趁獵物露出破綻時，用電擊招呼對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "在深海游动的电灯怪所发出的亮光能射到水面上。因此人们称它为深海之星。",
+        "zhHant": "在深海游動的電燈怪所發出的亮光能射到水面上。因此人們稱牠為深海之星。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "它身上为了吸引猎物而发出耀眼光芒的部分，是由背鳍的一部分变化而来的。",
+        "zhHant": "為了引誘食物上門而發出耀眼亮光的部分，是由背鰭的一部分變化而成。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会放出刺眼的亮光眩晕对手，然后趁对手无法动弹时将其整个吞下。",
+        "zhHant": "會放出刺眼的亮光讓對手看不見東西。然後趁對手無法動彈時一口吞下。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "灯笼鱼",
+        "sprite": "170Chinchou",
+        "types": [
+          "water",
+          "electric"
+        ],
+        "typeNames": [
+          "水",
+          "电"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "电灯怪",
+        "sprite": "171Lanturn",
+        "types": [
+          "water",
+          "electric"
+        ],
+        "typeNames": [
+          "水",
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 27,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "171Lanturn Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 125,
+      "attack": 58,
+      "defense": 58,
+      "specialAttack": 76,
+      "specialDefense": 76,
+      "speed": 67
+    },
+    "baseStatTotal": 460,
+    "abilityPool": [
+      "蓄电",
+      "发光",
+      "储水"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "电灯怪",
+    "sourceName": "0171-lanturn.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

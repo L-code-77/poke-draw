@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "blacephalon",
+  "nationalDex": 806,
+  "pageTitle": "砰头小丑",
+  "names": {
+    "zh": "砰头小丑",
+    "ja": "ズガドーン",
+    "en": "Blacephalon"
+  },
+  "category": "烟火宝可梦",
+  "types": [
+    "fire",
+    "ghost"
+  ],
+  "typeNames": [
+    "火",
+    "幽灵"
+  ],
+  "heightM": 1.8,
+  "weightKg": 13,
+  "abilities": [
+    {
+      "name": "异兽提升",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 30,
+  "baseExperience": 257,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "白",
+  "summary": "砰头小丑是究极异兽的一种，代号为\"ＵＢ：爆炸\"。它有着与众不同的头部，黄色的眼睛位于头部两端，被两个粉色的和蓝色的六角星花纹包裹，布满头部的粉色和蓝色圆点连线连接着两只眼睛。头部下方是外翻的领子似的白色部位，边缘有皱褶，中央有一个小孔，下面是长长的蓝色黄色粉色条纹的脖颈和身子，脖子上还黏着一个白色小球。领子下还伸出两只分别是品红色和湖蓝色的手臂，末端带着小丑手套一样白色的手，手腕处有外翻花边。臀部后方同样黏着一个白色小球，似乎是牠的尾巴。身体下方代表裤子的部位尖锐的末端连着白色的靴子，脚腕上方分别黏着一个品红色和一个湖蓝色的小球，颜色正好与那边的手臂颜色相反，脚跟处黏着一个白色小球，可以帮助保持平衡。",
+  "baseStats": {
+    "values": {
+      "hp": 53,
+      "attack": 127,
+      "defense": 53,
+      "specialAttack": 151,
+      "specialDefense": 79,
+      "speed": 107
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 570
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "扭啊扭地移动着，靠近人后会突然让头爆炸。好像是究极异兽中的一种。",
+        "zhHant": "會扭動著身體靠近人，然後突然讓頭爆炸。似乎是究極異獸的一種。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "从究极之洞里出现的究极异兽。用爆炸吓唬对手，趁那空当夺走对方的生命气息。",
+        "zhHant": "從究極之洞中出現的究極異獸。會用爆炸嚇唬對手，然後趁機奪取對方的精氣。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "砰头小丑",
+        "sprite": "806Blacephalon",
+        "types": [
+          "fire",
+          "ghost"
+        ],
+        "typeNames": [
+          "火",
+          "幽灵"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "806Blacephalon Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 53,
+      "attack": 127,
+      "defense": 53,
+      "specialAttack": 151,
+      "specialDefense": 79,
+      "speed": 107
+    },
+    "baseStatTotal": 570,
+    "abilityPool": [
+      "异兽提升"
+    ],
+    "speciesTags": [
+      "ultra-beast"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "砰头小丑",
+    "sourceName": "0806-blacephalon.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

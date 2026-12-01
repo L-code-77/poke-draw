@@ -1,0 +1,512 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "espeon",
+  "nationalDex": 196,
+  "pageTitle": "太阳伊布",
+  "names": {
+    "zh": "太阳伊布",
+    "ja": "エーフィ",
+    "en": "Espeon"
+  },
+  "category": "太阳宝可梦",
+  "types": [
+    "psychic"
+  ],
+  "typeNames": [
+    "超能力"
+  ],
+  "heightM": 0.9,
+  "weightKg": 26.5,
+  "abilities": [
+    {
+      "name": "同步",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "魔法镜",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 197,
+  "eggCycles": 35,
+  "genderCode": 31,
+  "color": "紫",
+  "summary": "太阳伊布有着小型猫科动物的特征，体毛和眼睛是紫色的。它的头上有一块红宝石，体毛有着天鹅绒般的光泽和手感。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 65,
+      "defense": 60,
+      "specialAttack": 130,
+      "specialDefense": 95,
+      "speed": 110
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 525
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "会用全身纤细的体毛来感受空气的流动，以此来预测对手的行动。",
+        "zhHant": "會用全身細緻的體毛感受空氣的流動，藉以預測對手的行動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "能通过感受空气的流动，准确地预测出接下来的天气和对手的行动等等。",
+        "zhHant": "能透過感受空氣的流動，準確地預測出接下來的天氣和對手的行動等等。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "预知对手的行动时，分叉的尾巴前端就会微妙地摆动。",
+        "zhHant": "預知對手的行動時，分叉的尾巴前端就會微妙地擺動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "对自己认可的训练家极为忠诚。据说为了保护训练家的安全，预知能力变得非常发达。",
+        "zhHant": "對自己認可的訓練家極為忠誠。據說為了保護訓練家的安全，預知能力變得非常發達。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "能通过感受空气的流动，准确地预测出接下来的天气和对手的行动等等。",
+        "zhHant": "能透過感受空氣的流動，準確地預測出接下來的天氣和對手的行動等等。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "会用全身纤细的体毛来感受空气的流动，以此来预测对手的行动。",
+        "zhHant": "會用全身細緻的體毛感受空氣的流動，藉以預測對手的行動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "体毛有着天鹅绒般的光泽和手感。当它使用精神力量时，额头的珠子会放出光芒。",
+        "zhHant": "牠的體毛有著天鵝絨般的光澤和觸感。使用精神力量時，額頭的珠子會發出光芒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "全身的体毛都很敏感，能够觉察出空气里微小的变化并预知天气。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "会用全身纤细的体毛来感受空气的流动，以此来预测对手的行动。",
+        "zhHant": "會用全身細緻的體毛感受空氣的流動，藉以預測對手的行動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "能通过感受空气的流动，准确地预测出接下来的天气和对手的行动等等。",
+        "zhHant": "能透過感受空氣的流動，準確地預測出接下來的天氣和對手的行動等等。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "全身的体毛都很敏感，能够觉察出空气里微小的变化并预知天气。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会通过全身细细的体毛来感受空气的流动，预测敌人的想法和天气。",
+        "zhHant": "會用全身上下的細毛來感受空氣的流動，預測敵人的想法和天氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "预知对手的行动时，分叉的尾巴前端就会微妙地摆动。",
+        "zhHant": "預知對手的行動時，分叉的尾巴前端就會微妙地擺動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会通过全身细细的体毛来感受空气的流动，预测敌人的想法和天气。",
+        "zhHant": "會用全身上下的細毛來感受空氣的流動，預測敵人的想法和天氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "对自己认可的训练家极为忠诚。据说为了保护训练家的安全，预知能力变得非常发达。",
+        "zhHant": "對自己認可的訓練家極為忠誠。據說為了保護訓練家的安全，預知能力變得非常發達。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "利用又细又短的体毛，从空气的流动中，连对手的行动也能一瞬间就察觉。",
+        "zhHant": "利用又細又短的體毛感受空氣的流動，連對手的行動也能一瞬間洞悉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "从额头的珠子放射出精神力量进行战斗。当力量用尽时，珠子的颜色也会褪去。",
+        "zhHant": "從額頭的珠子放射出精神力量進行戰鬥。當力量用盡時，珠子的顏色也會褪去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "本来没有任何能力，但据说为了保护自己从而觉醒了预知能力。",
+        "zhHant": "據說本來沒有任何能力，是為了要保護自己，預知的能力才因此覺醒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "如果沐浴在阳光下，额头上的珠子就会开始储存精神力量。不擅长夜间战斗。",
+        "zhHant": "只要沐浴在陽光下，額頭上的珠子裡就會開始累積精神力量。不擅長在夜間戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "能通过感受空气的流动，准确地预测出接下来的天气和对手的行动等等。",
+        "zhHant": "能透過感受空氣的流動，準確地預測出接下來的天氣和對手的行動等等。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "从额头的珠子放射出精神力量进行战斗。当力量用尽时，珠子的颜色也会褪去。",
+        "zhHant": "從額頭的珠子放射出精神力量進行戰鬥。當力量用盡時，珠子的顏色也會褪去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "体毛有着天鹅绒般的光泽和手感。当它使用精神力量时，额头的珠子会放出光芒。",
+        "zhHant": "牠的體毛有著天鵝絨般的光澤和觸感。使用精神力量時，額頭的珠子會發出光芒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "能够发挥不可思议的力量，预测天候及人心。当沐浴在日光下时，额上红珠会发亮，令它活力大增。",
+        "zhHant": "能夠發揮不可思議的力量，預測天候及人心。當沐浴在日光下時，額上紅珠會發亮，令牠活力大增。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "预知对手的行动时，分叉的尾巴前端就会微妙地摆动。",
+        "zhHant": "預知對手的行動時，分叉的尾巴前端就會微妙地擺動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会用全身纤细的体毛来感受空气的流动，以此来预测对手的行动。",
+        "zhHant": "會用全身細緻的體毛感受空氣的流動，藉以預測對手的行動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会通过全身细细的体毛来感受空气的流动，预测敌人的想法和天气。",
+        "zhHant": "會用全身上下的細毛來感受空氣的流動，預測敵人的想法和天氣。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "伊布",
+        "sprite": "133Eevee",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "太阳伊布",
+        "sprite": "196Espeon",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "espeon-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "10周年的太阳伊布",
+      "levelText": "70",
+      "originalTrainer": "10 ANIV",
+      "games": "RSEFRLG",
+      "region": "美版",
+      "period": "2006年3月25日~2006年7月23日\n2006年8月8日",
+      "details": null,
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "10周年的太阳伊布",
+        "70",
+        "10 ANIV",
+        "RSEFRLG",
+        "美版",
+        "2006年3月25日~2006年7月23日\n2006年8月8日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "espeon-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦迷宫的太阳伊布",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "日版",
+      "period": "2010年10月20日~2011年1月31日",
+      "details": "雄性，魔法鏡，连入之森捕捉",
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "宝可梦迷宫的太阳伊布",
+        "10",
+        "主角",
+        "BW",
+        "日版",
+        "2010年10月20日~2011年1月31日",
+        "雄性，魔法鏡，连入之森捕捉"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "espeon-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "交朋友活动的太阳伊布",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "欧美版",
+      "period": "2011年5月19日~2011年6月19日",
+      "details": "雄性，魔法鏡，连入之森捕捉",
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "交朋友活动的太阳伊布",
+        "10",
+        "主角",
+        "BW",
+        "欧美版",
+        "2011年5月19日~2011年6月19日",
+        "雄性，魔法鏡，连入之森捕捉"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "espeon-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "生日的太阳伊布",
+      "levelText": "10",
+      "originalTrainer": "ポケセン♪",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2013年10月12日~2014年9月30日XY\n2014年10月1日~2015年9月30日XYORAS\n2015年10月1日~2016年9月30日XYORAS\n2016年10月1日~2016年12月31日XYORAS",
+      "details": "雄性，庆祝",
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "生日的太阳伊布",
+        "10",
+        "ポケセン♪",
+        "XYORAS",
+        "日版",
+        "2013年10月12日~2014年9月30日XY\n2014年10月1日~2015年9月30日XYORAS\n2015年10月1日~2016年9月30日XYORAS\n2016年10月1日~2016年12月31日XYORAS",
+        "雄性，庆祝"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "espeon-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ＰＣ的太阳伊布",
+      "levelText": "50",
+      "originalTrainer": "ポケセン",
+      "games": "SM",
+      "region": "所有版本",
+      "period": "2017年5月13日~2017年6月23日",
+      "details": "魔法镜",
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "ＰＣ的太阳伊布",
+        "50",
+        "ポケセン",
+        "SM",
+        "所有版本",
+        "2017年5月13日~2017年6月23日",
+        "魔法镜"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "espeon-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ＰＣ的太阳伊布|宝可梦商店的太阳伊布",
+      "levelText": "50",
+      "originalTrainer": "포켓몬스토어",
+      "games": "SM",
+      "region": "所有版本",
+      "period": "2017年7月15日~2017年7月23日",
+      "details": "雌性，魔法镜",
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "ＰＣ的太阳伊布|宝可梦商店的太阳伊布",
+        "50",
+        "포켓몬스토어",
+        "SM",
+        "所有版本",
+        "2017年7月15日~2017年7月23日",
+        "雌性，魔法镜"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "196Espeon Dream.png",
+    "196Espeon Dream 1.png",
+    "196Espeon Dream 2.png",
+    "196Espeon Dream 3.png",
+    "196Espeon Dream 4.png",
+    "196Espeon Dream 5.png",
+    "196Espeon Dream 6.png",
+    "196Espeon Dream 7.png",
+    "196Espeon Dream 8.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 65,
+      "defense": 60,
+      "specialAttack": 130,
+      "specialDefense": 95,
+      "speed": 110
+    },
+    "baseStatTotal": 525,
+    "abilityPool": [
+      "同步",
+      "魔法镜"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "太阳伊布",
+    "sourceName": "0196-espeon.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

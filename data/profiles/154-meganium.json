@@ -1,0 +1,358 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "meganium",
+  "nationalDex": 154,
+  "pageTitle": "大竺葵",
+  "names": {
+    "zh": "大竺葵",
+    "ja": "メガニウム",
+    "en": "Meganium"
+  },
+  "category": "芳草宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 1.8,
+  "weightKg": 100.5,
+  "abilities": [
+    {
+      "name": "茂盛",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "叶子防守",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "植物"
+  ],
+  "catchRate": 45,
+  "baseExperience": 208,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "绿",
+  "summary": "大竺葵是外貌類似{{wp|蜥腳下目}}恐龍的寶可夢，身体是绿色的。它的触角像兩根蕊狀突起，每根頂端都有花藥。它的虹膜是黃色的，四隻腳分別有三根腳趾。圍繞脖子开出了一朵粉紅色的大花，中央有黃色的圖案，末梢是白色的。雄性大竺葵的觸角更长。",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 82,
+      "defense": 100,
+      "specialAttack": 83,
+      "specialDefense": 100,
+      "speed": 80
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 525
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "花瓣中散发出的气味里含有能够抚平好斗情绪的成分。",
+        "zhHant": "花瓣散發出的氣味裡含有能夠撫平鬥爭情緒的成分。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "大竺葵呼出的气息中蕴含着能让枯萎的草木复苏的力量。",
+        "zhHant": "大竺葵呼出的氣息中蘊含著能讓枯萎的草木復甦的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "只要待在大竺葵身边，就会像享受了森林浴一样，让心情变得清新舒畅。",
+        "zhHant": "只要待在大竺葵身邊，就會像是做了森林浴，神清氣爽心情好。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "花的香味能够平复情绪。战斗的时候，它会散发出香味来削弱对手的战意。",
+        "zhHant": "花的香味能夠平復情緒。戰鬥的時候，牠會散發出香味來削弱對手的戰意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "大竺葵呼出的气息中蕴含着能让枯萎的草木复苏的力量。",
+        "zhHant": "大竺葵呼出的氣息中蘊含著能讓枯萎的草木復甦的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "花瓣中散发出的气味里含有能够抚平好斗情绪的成分。",
+        "zhHant": "花瓣散發出的氣味裡含有能夠撫平鬥爭情緒的成分。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "大竺葵呼出的气息中蕴含着能让枯萎的花草复苏的神奇力量。",
+        "zhHant": "大竺葵呼出的氣息中蘊含著能讓枯萎的花草復甦的神奇力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "花瓣中散发出的气味里含有能够抚平好斗情绪的成分。",
+        "zhHant": "花瓣散發出的氣味裡含有能夠撫平鬥爭情緒的成分。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "大竺葵呼出的气息中蕴含着能让枯萎的草木复苏的力量。",
+        "zhHant": "大竺葵呼出的氣息中蘊含著能讓枯萎的草木復甦的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "大竺葵呼出的气息中蕴含着能让枯萎的花草复苏的神奇力量。",
+        "zhHant": "大竺葵呼出的氣息中蘊含著能讓枯萎的花草復甦的神奇力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "大竺葵呼出的气息中蕴含着能让枯萎的花草复苏的神奇力量。",
+        "zhHant": "大竺葵呼出的氣息中蘊含著能讓枯萎的花草復甦的神奇力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "花瓣中散发出的气味里含有能够抚平好斗情绪的成分。",
+        "zhHant": "花瓣散發出的氣味裡含有能夠撫平鬥爭情緒的成分。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "大竺葵呼出的气息中蕴含着能让枯萎的草木复苏的力量。",
+        "zhHant": "大竺葵呼出的氣息中蘊含著能讓枯萎的草木復甦的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "花的香味能够平复情绪。战斗的时候，它会散发出香味来削弱对手的战意。",
+        "zhHant": "花的香味能夠平復情緒。戰鬥的時候，牠會散發出香味來削弱對手的戰意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "大竺葵呼出的气息中蕴含着能让枯萎的花草复苏的神奇力量。",
+        "zhHant": "大竺葵呼出的氣息中蘊含著能讓枯萎的花草復甦的神奇力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "只要待在大竺葵身边，就会像享受了森林浴一样，让心情变得清新舒畅。",
+        "zhHant": "只要待在大竺葵身邊，就會像是做了森林浴，神清氣爽心情好。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "大竺葵呼出的气息中蕴含着能让枯萎的草木复苏的力量。",
+        "zhHant": "大竺葵呼出的氣息中蘊含著能讓枯萎的草木復甦的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "花瓣中散发出的气味里含有能够抚平好斗情绪的成分。",
+        "zhHant": "花瓣散發出的氣味裡含有能夠撫平鬥爭情緒的成分。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "菊草叶",
+        "sprite": "152Chikorita",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "月桂叶",
+        "sprite": "153Bayleef",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "大竺葵",
+        "sprite": "154Meganium",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "meganium-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦虚拟银行的大竺葵",
+      "levelText": "50",
+      "originalTrainer": "主角",
+      "games": "XYORAS",
+      "region": "所有版本",
+      "period": "2015年2月27日~2015年11月30日",
+      "details": "叶子防守",
+      "contextLabels": [
+        "草"
+      ],
+      "fields": [
+        "宝可梦虚拟银行的大竺葵",
+        "50",
+        "主角",
+        "XYORAS",
+        "所有版本",
+        "2015年2月27日~2015年11月30日",
+        "叶子防守"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "meganium-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的大竺葵",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年4月5日~2024年4月8日\n2024年4月12日~2024年4月15日\n2026年1月30日～2026年2月6日",
+      "details": "雌性，淘气，叶子防守\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "草",
+        "草"
+      ],
+      "fields": [
+        "SV",
+        "最强的大竺葵",
+        "超能力",
+        "2024年4月5日~2024年4月8日\n2024年4月12日~2024年4月15日\n2026年1月30日～2026年2月6日",
+        "雌性，淘气，叶子防守\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "154Meganium.png",
+    "154Meganium-Mega.png",
+    "154Meganium Dream.png",
+    "154Meganium Dream 1.png",
+    "154Meganium Dream 2.png",
+    "154Meganium Dream 3.png",
+    "154Meganium Dream 4.png",
+    "154Meganium Dream 5.png",
+    "154Meganium-Mega Dream.png",
+    "154Meganium-Mega Dream 1.png",
+    "154Meganium-Mega Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 82,
+      "defense": 100,
+      "specialAttack": 83,
+      "specialDefense": 100,
+      "speed": 80
+    },
+    "baseStatTotal": 525,
+    "abilityPool": [
+      "茂盛",
+      "叶子防守"
+    ],
+    "speciesTags": [
+      "starter",
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "大竺葵",
+    "sourceName": "0154-meganium.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

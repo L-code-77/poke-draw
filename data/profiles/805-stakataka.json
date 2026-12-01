@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "stakataka",
+  "nationalDex": 805,
+  "pageTitle": "垒磊石",
+  "names": {
+    "zh": "垒磊石",
+    "ja": "ツンデツンデ",
+    "en": "Stakataka"
+  },
+  "category": "石墙宝可梦",
+  "types": [
+    "rock",
+    "steel"
+  ],
+  "typeNames": [
+    "岩石",
+    "鋼"
+  ],
+  "heightM": 5.5,
+  "weightKg": 820,
+  "abilities": [
+    {
+      "name": "异兽提升",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 30,
+  "baseExperience": 257,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "灰",
+  "summary": "垒磊石是究极异兽的一种，代号为\"ＵＢ：堆砌\"。垒磊石看起来就像是一座四方体的堡垒，但它的内部是空心的，如同用石头堆积而成的外形，每一块似乎都是独立的生命体。听說牠們堆積起來，合而為一形成一個集合體。它由四只看起来是脚的生命体组合支撑着，石墙会有一两处空缺，从而露出里面的眼睛。西奥尼拉认为每只垒磊石都由150个生命体构成。",
+  "baseStats": {
+    "values": {
+      "hp": 61,
+      "attack": 131,
+      "defense": 211,
+      "specialAttack": 53,
+      "specialDefense": 101,
+      "speed": 13
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 570
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "从究极之洞里出现。好像是复数的生命累积起来，形成了１只。",
+        "zhHant": "從究極之洞中出現。似乎是由多數的生命堆積起來形成的個體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "像是究极异兽的谜一般的生命体。突然动起来并展开袭击的石墙，正身就是这家伙。",
+        "zhHant": "疑似究極異獸的神秘生命體。突然動起來展開襲擊的石牆，它的真面目就是這個傢伙。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "垒磊石",
+        "sprite": "805Stakataka",
+        "types": [
+          "rock",
+          "steel"
+        ],
+        "typeNames": [
+          "岩石",
+          "钢"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "805Stakataka Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 61,
+      "attack": 131,
+      "defense": 211,
+      "specialAttack": 53,
+      "specialDefense": 101,
+      "speed": 13
+    },
+    "baseStatTotal": 570,
+    "abilityPool": [
+      "异兽提升"
+    ],
+    "speciesTags": [
+      "ultra-beast"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "垒磊石",
+    "sourceName": "0805-stakataka.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

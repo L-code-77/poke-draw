@@ -1,0 +1,493 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "electabuzz",
+  "nationalDex": 125,
+  "pageTitle": "电击兽",
+  "names": {
+    "zh": "电击兽",
+    "ja": "エレブー",
+    "en": "Electabuzz"
+  },
+  "category": "电击宝可梦",
+  "types": [
+    "electric"
+  ],
+  "typeNames": [
+    "电"
+  ],
+  "heightM": 1.1,
+  "weightKg": 30,
+  "abilities": [
+    {
+      "name": "静电",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "干劲",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "人型"
+  ],
+  "catchRate": 45,
+  "baseExperience": 156,
+  "eggCycles": 25,
+  "genderCode": 63,
+  "color": "黄",
+  "summary": "电击兽腹部上有个黑色电符号，牠整个身体也有一些黑色的皮肤，就像是老虎一样，头上有两个像是导电体的东西，能帮助牠蓄电。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 83,
+      "defense": 57,
+      "specialAttack": 95,
+      "specialDefense": 85,
+      "speed": 105
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 490
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "非常喜欢强大的电力，所以会经常出现在大型发电厂等地。",
+        "zhHant": "非常喜歡強大的電力，會經常出現在大型發電廠等地。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "一般在發電廠附近出现。有时会因为它迷路乱闯而导致城市陷入一片漆黑。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "要是发生了大片的停电，那一定是电击兽偷偷吃掉了发电站的电能。",
+        "zhHant": "要是發生了大規模停電，那肯定是因為電擊獸吃掉了發電廠的電力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "身体表面有电流流动。如果周围很暗，全身就会发出蓝白色的光。",
+        "zhHant": "身體表面有電流流動。如果周圍很暗，全身就會發出藍白色的光亮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "全身总是在放电，因此接近它的话，头发就会竖起来。",
+        "zhHant": "身體隨時都在放電，所以只要靠近牠，頭髮就會倒豎起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "身体接触时会控制流动的电流传达彼此的心情。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "暴风雨来临时，它们会争先恐后地爬到树上等一些可能会遭雷击的高处。也有些城镇会用它来代替避雷针。",
+        "zhHant": "暴風雨來臨時，牠們會爭先恐後地爬到樹上等容易遭到雷擊的高處。有些城市會用牠來代替避雷針。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "非常喜欢强大的电力，所以会经常出现在大型发电厂等地。",
+        "zhHant": "非常喜歡強大的電力，會經常出現在大型發電廠等地。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "一般在發電廠附近出现。有时会因为它迷路乱闯而导致城市陷入一片漆黑。"
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "停电的原因有一半是因为电击兽出现在发电厂吞食电力而造成的。",
+        "zhHant": "停電的原因有一半是電擊獸出現在發電廠吃掉電力的關係。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "哪怕为了提高一点点能力也会在出拳之前抡胳膊，但会被人趁那个空隙逃走。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "身体表面有电流流动。如果周围很暗，全身就会发出蓝白色的光。",
+        "zhHant": "身體表面有電流流動。如果周圍很暗，全身就會發出藍白色的光亮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "全身总是在放电，因此接近它的话，头发就会竖起来。",
+        "zhHant": "身體隨時都在放電，所以只要靠近牠，頭髮就會倒豎起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "哪怕为了提高一点点能力也会在出拳之前抡胳膊，但会被人趁那个空隙逃走。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "人们正在研究如何把雷电储存到电击兽体内，以便随时使用。",
+        "zhHant": "人們正在研究如何把雷電儲存到電擊獸的體內，以便隨時使用。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "身体表面有电流流动。如果周围很暗，全身就会发出蓝白色的光。",
+        "zhHant": "身體表面有電流流動。如果周圍很暗，全身就會發出藍白色的光亮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "非常喜欢强大的电力，所以会经常出现在大型发电厂等地。",
+        "zhHant": "非常喜歡強大的電力，會經常出現在大型發電廠等地。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "暴风雨来临时，它们会争先恐后地爬到树上等一些可能会遭雷击的高处。也有些城镇会用它来代替避雷针。",
+        "zhHant": "暴風雨來臨時，牠們會爭先恐後地爬到樹上等容易遭到雷擊的高處。有些城市會用牠來代替避雷針。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "突发的停电，有一半是因为电击兽聚集在发电厂胡乱吞食电力造成的。",
+        "zhHant": "突發的停電，有一半是因為電擊獸聚集在發電廠胡亂吞食電力造成的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "比起吃食物获得的电量，从身体泄露的电量要多得多。",
+        "zhHant": "比起透過進食獲得的電量，從身體洩露的電量壓倒性地多。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "全身都带着电。会一圈圈抡动手臂进行充电后再出拳。",
+        "zhHant": "全身帶著電流，會不斷轉動手臂來充電然後使出拳擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "虽然引起停电的原因多被归咎于它们身上，但其实很多是电力公司的过失。",
+        "zhHant": "人們經常把停電的原因歸咎到牠們身上，但其實大多是電力公司的過失。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "要是发生了大片的停电，那一定是电击兽偷偷吃掉了发电站的电能。",
+        "zhHant": "要是發生了大規模停電，那肯定是因為電擊獸吃掉了發電廠的電力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "很多发电站为了防止电击兽来偷电，会放一些地面属性的宝可梦对付它们。",
+        "zhHant": "很多發電廠會用地面屬性的寶可夢當守衛，藉以對抗想伺機偷吃電力的電擊獸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "暴风雨来临时，它们就会集结在高高的大树周围，耐心地等待落雷。",
+        "zhHant": "暴風雨來臨時，牠們會聚集在高大的樹周圍，靜靜地一直等待落雷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "停电的原因有一半是因为电击兽出现在发电厂吞食电力而造成的。",
+        "zhHant": "停電的原因有一半是電擊獸出現在發電廠吃掉電力的關係。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "以电能为食。当午后乌云密布，大雨将临之时，能够看见它登上高树等待落雷的模样。",
+        "zhHant": "以電能為食。當午後烏雲密布，大雨將落之時，能夠看見牠登上高樹等待落雷的模樣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "全身总是在放电，因此接近它的话，头发就会竖起来。",
+        "zhHant": "身體隨時都在放電，所以只要靠近牠，頭髮就會倒豎起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "人们正在研究如何把雷电储存到电击兽体内，以便随时使用。",
+        "zhHant": "人們正在研究如何把雷電儲存到電擊獸的體內，以便隨時使用。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Baby",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "电击怪",
+        "sprite": "239Elekid",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "电击兽",
+        "sprite": "125Electabuzz",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "电击魔兽",
+        "sprite": "466Electivire",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "electabuzz-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的电击兽",
+      "levelText": "10",
+      "originalTrainer": "トウキョー\nオーサカ\nナゴヤ\nフクオカ\nヨコハマ\nサッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年1月14日~2006年1月29日",
+      "details": "雄性",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的电击兽",
+        "10",
+        "トウキョー\nオーサカ\nナゴヤ\nフクオカ\nヨコハマ\nサッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年1月14日~2006年1月29日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "electabuzz-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "对战庆典的电击兽",
+      "levelText": "30",
+      "originalTrainer": "フェスタ",
+      "games": "P",
+      "region": "日版",
+      "period": "2006年11月25日~2006年12月17日",
+      "details": "雄性，顽皮，携带电力增幅器",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "对战庆典的电击兽",
+        "30",
+        "フェスタ",
+        "P",
+        "日版",
+        "2006年11月25日~2006年12月17日",
+        "雄性，顽皮，携带电力增幅器"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "electabuzz-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "学园祭交换进化的电击兽",
+      "levelText": "30",
+      "originalTrainer": "めいじろう\nおおくま\nほうせい\nめいがく\nセントポル\nせいしゃ\nこまざわ\nはくもん\nYNU\nとうかい\nミカエル\nいちだい\nまちかね\nすえかわ\nロンクー\nもみじ",
+      "games": "BW",
+      "region": "日版",
+      "period": "2010年10月10日~2010年11月28日",
+      "details": "携带电力增幅器",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "学园祭交换进化的电击兽",
+        "30",
+        "めいじろう\nおおくま\nほうせい\nめいがく\nセントポル\nせいしゃ\nこまざわ\nはくもん\nYNU\nとうかい\nミカエル\nいちだい\nまちかね\nすえかわ\nロンクー\nもみじ",
+        "BW",
+        "日版",
+        "2010年10月10日~2010年11月28日",
+        "携带电力增幅器"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "electabuzz-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "领取电击兽或鸭嘴火兽！#电击兽|领取电击兽或鸭嘴火兽！的电击兽",
+      "levelText": "30",
+      "originalTrainer": "FRÜHL. 2014\nPRIMAV2014\nPRIMAVERA14\nPRINT. 2014\nSPRING 2014",
+      "games": "Y",
+      "region": "欧澳非版",
+      "period": "2014年4月4日~2014年6月1日\n2014年4月11日~2014年5月11日\n2014年4月25日~2014年9月29日",
+      "details": "雄性，干劲，携带电力增幅器",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "领取电击兽或鸭嘴火兽！#电击兽|领取电击兽或鸭嘴火兽！的电击兽",
+        "30",
+        "FRÜHL. 2014\nPRIMAV2014\nPRIMAVERA14\nPRINT. 2014\nSPRING 2014",
+        "Y",
+        "欧澳非版",
+        "2014年4月4日~2014年6月1日\n2014年4月11日~2014年5月11日\n2014年4月25日~2014年9月29日",
+        "雄性，干劲，携带电力增幅器"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "125Electabuzz Dream.png",
+    "125Electabuzz Dream 1.png",
+    "125Electabuzz Dream 2.png",
+    "125Electabuzz Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 83,
+      "defense": 57,
+      "specialAttack": 95,
+      "specialDefense": 85,
+      "speed": 105
+    },
+    "baseStatTotal": 490,
+    "abilityPool": [
+      "静电",
+      "干劲"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "电击兽",
+    "sourceName": "0125-electabuzz.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

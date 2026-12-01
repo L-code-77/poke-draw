@@ -1,0 +1,499 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "porygon2",
+  "nationalDex": 233,
+  "pageTitle": "多边兽Ⅱ",
+  "names": {
+    "zh": "多边兽Ⅱ",
+    "ja": "ポリゴン２",
+    "en": "Porygon2"
+  },
+  "category": "虚拟宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 0.6,
+  "weightKg": 32.5,
+  "abilities": [
+    {
+      "name": "复制",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "下载",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "分析",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 45,
+  "baseExperience": 180,
+  "eggCycles": 20,
+  "genderCode": 255,
+  "color": "红",
+  "summary": "多边兽Ⅱ的身体是蓝色和红色的，身上处处都是圓弧形的。",
+  "baseStats": {
+    "values": {
+      "hp": 85,
+      "attack": 80,
+      "defense": 90,
+      "specialAttack": 105,
+      "specialDefense": 95,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 515
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "为了能够开发行星而将多边兽升级而成，但连飞上空中都还做不到。",
+        "zhHant": "為了要能開發行星而升級了多邊獸，但根本還不會飛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "随着研究的不断深入，能力得到了提高。有时会展现出程序里没有的行为。",
+        "zhHant": "隨著研究的不斷深入，能力得到了提升。有時會表現出程式裡沒有的行為。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "利用最新科技进化而成的人工宝可梦。有时会作出不存在于程序里的反应。",
+        "zhHant": "利用最新科技進化的人工寶可夢。有時會表現出程式裡沒有的反應。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "由人类使用科学的力量制造而来。因为装有人工智能，所以会独自学习新的行为和情感。",
+        "zhHant": "由人類使用科學的力量所製造。因為裝有人工智能，會靠自己逐漸學會新的行為和情感。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "随着研究的不断深入，能力得到了提高。有时会展现出程序里没有的行为。",
+        "zhHant": "隨著研究的不斷深入，能力得到了提升。有時會表現出程式裡沒有的行為。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "为了能够开发行星而将多边兽升级而成，但连飞上空中都还做不到。",
+        "zhHant": "為了要能開發行星而升級了多邊獸，但根本還不會飛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "安装了用于开发行星的程序。在真空的宇宙中也可以活动。",
+        "zhHant": "安裝了用於開發行星的程式。在真空的宇宙中也能活動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "为了能让牠开发行星而进行了升级，但是似乎还远远无法胜任。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "为了能够开发行星而将多边兽升级而成，但连飞上空中都还做不到。",
+        "zhHant": "為了要能開發行星而升級了多邊獸，但根本還不會飛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "随着研究的不断深入，能力得到了提高。有时会展现出程序里没有的行为。",
+        "zhHant": "隨著研究的不斷深入，能力得到了提升。有時會表現出程式裡沒有的行為。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "为了能让牠开发行星而进行了升级，但是似乎还远远无法胜任。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "为了能让牠开发行星而进行了升级，但是似乎还远远无法胜任。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "随着研究的不断深入，能力得到了提高。有时会展现出程序里没有的行为。",
+        "zhHant": "隨著研究的不斷深入，能力得到了提升。有時會表現出程式裡沒有的行為。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "安装了用于开发行星的程序。在真空的宇宙中也可以活动。",
+        "zhHant": "安裝了用於開發行星的程式。在真空的宇宙中也能活動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "由人类使用科学的力量制造而来。因为装有人工智能，所以会独自学习新的行为和情感。",
+        "zhHant": "由人類使用科學的力量所製造。因為裝有人工智能，會靠自己逐漸學會新的行為和情感。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "将行星的开发纳入视野，以当时的最新技术升级了多边兽。",
+        "zhHant": "將行星的開發納入視野，以當時的最新技術升級了多邊獸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "以行星的开发为目标将多边兽升级而成，但离实现梦想还有很长距离。",
+        "zhHant": "以行星的開發為目標升級了多邊獸，但距離夢想實現還有很長的距離。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "搭载有ＡＩ。会自己学习各种各样的事情，但也会记住一些多余的东西。",
+        "zhHant": "內建ＡＩ。會自己學習各式各樣的事物，但也會記住一些多餘的東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "虽然在宇宙空间里也不会死亡，但在无重力的环境下，它无法顺利地转动身体。",
+        "zhHant": "雖然在宇宙空間裡也不會死亡，但在無重力的環境下，牠根本無法順利活動身體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "通过特别的数据使多边兽得以升级。能自己学会各种各样的事情实现成长。",
+        "zhHant": "利用特別的數據升級了的多邊獸。會自己學習各式各樣的事物來成長。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "在装载了ＡＩ功能后，多边兽２型便开始用只有彼此能懂的神秘语言互相交流了。",
+        "zhHant": "搭載了ＡＩ功能後，開始說起了只有多邊獸Ⅱ彼此之間才能了解的神秘語言。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "安装了用于开发行星的程序。在真空的宇宙中也可以活动。",
+        "zhHant": "安裝了用於開發行星的程式。在真空的宇宙中也能活動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "凭借奇异的道具进化而成。动作种类增多，且表情更加丰富。然而其生态至今仍是未解之谜。",
+        "zhHant": "憑藉奇異的道具進化而成。動作種類增多，且表情更加豐富。然而其生態至今仍是未解之謎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "利用最新科技进化而成的人工宝可梦。有时会作出不存在于程序里的反应。",
+        "zhHant": "利用最新科技進化的人工寶可夢。有時會表現出程式裡沒有的反應。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "为了能够开发行星而将多边兽升级而成，但连飞上空中都还做不到。",
+        "zhHant": "為了要能開發行星而升級了多邊獸，但根本還不會飛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "将行星的开发纳入视野，以当时的最新技术升级了多边兽。",
+        "zhHant": "將行星的開發納入視野，以當時的最新技術升級了多邊獸。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "多边兽",
+        "sprite": "137Porygon",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "多边兽Ⅱ",
+        "sprite": "233Porygon2",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "多边兽Ｚ",
+        "sprite": "474Porygon-Z",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "porygon2-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦玩家杯的多边兽Ⅱ",
+      "levelText": "50",
+      "originalTrainer": "VGC20",
+      "games": "SWSH",
+      "region": "所有版本",
+      "period": "2020年8月22日~2020年8月23日",
+      "details": "自大，携带进化奇石",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "宝可梦玩家杯的多边兽Ⅱ",
+        "50",
+        "VGC20",
+        "SWSH",
+        "所有版本",
+        "2020年8月22日~2020年8月23日",
+        "自大，携带进化奇石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "porygon2-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Nils的多边兽Ⅱ",
+      "levelText": "50",
+      "originalTrainer": "Nils",
+      "games": "SV",
+      "region": "所有版本",
+      "period": "2024年6月7日~2024年6月10日",
+      "details": "冷静，携带进化奇石",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "Nils的多边兽Ⅱ",
+        "50",
+        "Nils",
+        "SV",
+        "所有版本",
+        "2024年6月7日~2024年6月10日",
+        "冷静，携带进化奇石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "porygon2-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "홍주영的多边兽2型",
+      "levelText": "50",
+      "originalTrainer": "홍주영",
+      "games": "SV",
+      "region": "所有版本",
+      "period": "2025年6月7日~2025年6月8日",
+      "details": "冷静，携带进化奇石",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "홍주영的多边兽2型",
+        "50",
+        "홍주영",
+        "SV",
+        "所有版本",
+        "2025年6月7日~2025年6月8日",
+        "冷静，携带进化奇石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "porygon2-event-encounter-004",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的多边兽2型",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2025年6月5日~2025年6月15日",
+      "details": "冷静，分析\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "一般",
+        "一般"
+      ],
+      "fields": [
+        "SV",
+        "最强的多边兽2型",
+        "一般",
+        "2025年6月5日~2025年6月15日",
+        "冷静，分析\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "porygon2-event-encounter-005",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "多边兽2型大量出现中！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2025年6月5日~2025年6月15日",
+      "details": null,
+      "contextLabels": [
+        "一般",
+        "一般",
+        "活动地点"
+      ],
+      "fields": [
+        "SV",
+        "多边兽2型大量出现中！",
+        "帕底亚地区\n北上乡\n蓝莓学园",
+        "2025年6月5日~2025年6月15日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "233Porygon2 Dream.png",
+    "233Porygon2 Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 85,
+      "attack": 80,
+      "defense": 90,
+      "specialAttack": 105,
+      "specialDefense": 95,
+      "speed": 60
+    },
+    "baseStatTotal": 515,
+    "abilityPool": [
+      "复制",
+      "下载",
+      "分析"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "多边兽Ⅱ",
+    "sourceName": "0233-porygon2.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

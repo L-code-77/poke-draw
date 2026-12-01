@@ -1,0 +1,391 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "mareep",
+  "nationalDex": 179,
+  "pageTitle": "咩利羊",
+  "names": {
+    "zh": "咩利羊",
+    "ja": "メリープ",
+    "en": "Mareep"
+  },
+  "category": "绵毛宝可梦",
+  "types": [
+    "electric"
+  ],
+  "typeNames": [
+    "电"
+  ],
+  "heightM": 0.6,
+  "weightKg": 7.8,
+  "abilities": [
+    {
+      "name": "静电",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "正电",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "陆上"
+  ],
+  "catchRate": 235,
+  "baseExperience": 59,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "咩利羊皮肤是深蓝色的，淡黄色的蓬松的毛发包裹住了大部分身体，在牠头上的毛发是卷起来的。牠的耳朵和尾巴都是黄黑相间的，尾巴的末端有一个橙色的灯泡。",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 40,
+      "defense": 40,
+      "specialAttack": 65,
+      "specialDefense": 45,
+      "speed": 35
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 280
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "身体里储存了静电后，体毛就会膨胀到平时的２倍。一旦触摸就会触电。",
+        "zhHant": "身體裡只要儲存了靜電，體毛就會膨脹到平時的２倍左右。一旦觸摸就會被電得麻麻的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "体毛会不断变长。即使到了夏天会全部掉光，也会在１周后恢复原样。",
+        "zhHant": "體毛會不斷地變長。即使每到夏天就會掉光，也能在１週內長回原樣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "蓬松的体毛里含有大量空气，冬暖夏凉是其特征。",
+        "zhHant": "蓬鬆的體毛中含有大量空氣，冬暖夏涼是其特徵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "摩擦体毛就能储存静电。积蓄的电力越多，尾巴前端上的灯泡就会越亮。",
+        "zhHant": "摩擦體毛就能儲存靜電。儲存的電力越多，尾巴前端的燈泡就會越亮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "体毛会不断变长。即使到了夏天会全部掉光，也会在１周后恢复原样。",
+        "zhHant": "體毛會不斷地變長。即使每到夏天就會掉光，也能在１週內長回原樣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "身体里储存了静电后，体毛就会膨胀到平时的２倍。一旦触摸就会触电。",
+        "zhHant": "身體裡只要儲存了靜電，體毛就會膨脹到平時的２倍左右。一旦觸摸就會被電得麻麻的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "储存了静电后，蓬松的体毛就会膨胀到原来的２倍。一旦触摸就会触电。",
+        "zhHant": "蓬鬆的體毛在儲存了靜電後會膨脹到原來的２倍。一旦觸摸就會觸電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "身体里储存了静电后，体毛就会膨胀到平时的２倍。一旦触摸就会触电。",
+        "zhHant": "身體裡只要儲存了靜電，體毛就會膨脹到平時的２倍左右。一旦觸摸就會被電得麻麻的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "体毛会不断变长。即使到了夏天会全部掉光，也会在１周后恢复原样。",
+        "zhHant": "體毛會不斷地變長。即使每到夏天就會掉光，也能在１週內長回原樣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "储存了静电后，蓬松的体毛就会膨胀到原来的２倍。一旦触摸就会触电。",
+        "zhHant": "蓬鬆的體毛在儲存了靜電後會膨脹到原來的２倍。一旦觸摸就會觸電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "寒冷的时候蓄积静电，体毛膨胀到原来的两倍，尾巴的尖端微微泛光。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "储存了静电后，蓬松的体毛就会膨胀到原来的２倍。一旦触摸就会触电。",
+        "zhHant": "蓬鬆的體毛在儲存了靜電後會膨脹到原來的２倍。一旦觸摸就會觸電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "蓬松的体毛里含有大量空气，冬暖夏凉是其特征。",
+        "zhHant": "蓬鬆的體毛中含有大量空氣，冬暖夏涼是其特徵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "摩擦体毛就能储存静电。积蓄的电力越多，尾巴前端上的灯泡就会越亮。",
+        "zhHant": "摩擦體毛就能儲存靜電。儲存的電力越多，尾巴前端的燈泡就會越亮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "用咩利羊的毛制成的衣服容易起静电，所以会做特殊加工。",
+        "zhHant": "用咩利羊的毛製成的衣服很容易起靜電，所以會經過特殊加工。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "绒毛摩擦产生的电力会被储存起来。如果觉得可爱而直接用手碰它的话，就会被啪地一下电得又麻又痛。",
+        "zhHant": "會累積絨毛摩擦時所產生的電力。如果因為牠可愛而直接用手去摸，就會被電得又麻又痛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "储存了静电后，蓬松的体毛就会膨胀到原来的２倍。一旦触摸就会触电。",
+        "zhHant": "蓬鬆的體毛在儲存了靜電後會膨脹到原來的２倍。一旦觸摸就會觸電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "身体里储存了静电后，体毛就会膨胀到平时的２倍。一旦触摸就会触电。",
+        "zhHant": "身體裡只要儲存了靜電，體毛就會膨脹到平時的２倍左右。一旦觸摸就會被電得麻麻的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "体毛会不断变长。即使到了夏天会全部掉光，也会在１周后恢复原样。",
+        "zhHant": "體毛會不斷地變長。即使每到夏天就會掉光，也能在１週內長回原樣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "储存了静电后，蓬松的体毛就会膨胀到原来的２倍。一旦触摸就会触电。",
+        "zhHant": "蓬鬆的體毛在儲存了靜電後會膨脹到原來的２倍。一旦觸摸就會觸電。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "咩利羊",
+        "sprite": "179Mareep",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "茸茸羊",
+        "sprite": "180Flaaffy",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 15,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "电龙",
+        "sprite": "181Ampharos",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "mareep-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "竞技场的咩利羊",
+      "levelText": "37",
+      "originalTrainer": "主角",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2003年12月25日~至今",
+      "details": "雌性",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "竞技场的咩利羊",
+        "37",
+        "主角",
+        "RSEFRLG",
+        "日版",
+        "2003年12月25日~至今",
+        "雌性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "mareep-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Gotta Catch 'Em All第六期的咩利羊",
+      "levelText": "10",
+      "originalTrainer": "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年4月22日~2006年5月7日",
+      "details": "雄性",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "Gotta Catch 'Em All第六期的咩利羊",
+        "10",
+        "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年4月22日~2006年5月7日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "mareep-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "全国图鉴的咩利羊",
+      "levelText": "10",
+      "originalTrainer": "완전전국도감",
+      "games": "ORAS",
+      "region": "韩版",
+      "period": "2015年9月15日~2015年8月31日",
+      "details": "手下留情，携带电龙进化石",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "全国图鉴的咩利羊",
+        "10",
+        "완전전국도감",
+        "ORAS",
+        "韩版",
+        "2015年9月15日~2015年8月31日",
+        "手下留情，携带电龙进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "179Mareep Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 40,
+      "defense": 40,
+      "specialAttack": 65,
+      "specialDefense": 45,
+      "speed": 35
+    },
+    "baseStatTotal": 280,
+    "abilityPool": [
+      "静电",
+      "正电"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "咩利羊",
+    "sourceName": "0179-mareep.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "sigilyph",
+  "nationalDex": 561,
+  "pageTitle": "象征鸟",
+  "names": {
+    "zh": "象徵鳥",
+    "ja": "シンボラー",
+    "en": "Sigilyph"
+  },
+  "category": "似鸟宝可梦",
+  "types": [
+    "psychic",
+    "flying"
+  ],
+  "typeNames": [
+    "超能力",
+    "飞行"
+  ],
+  "heightM": 1.4,
+  "weightKg": 14,
+  "abilities": [
+    {
+      "name": "奇迹皮肤",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "魔法防守",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "有色眼镜",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 45,
+  "baseExperience": 172,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黑",
+  "summary": "象征鸟擁有一只青色的眼睛，身体的两侧还有着三叉戟状类似耳朵的结构。它有一對翅膀和与翅膀相似的尾巴，翅膀和尾巴都有四根羽毛，每條羽毛上都有藍色和紅色條紋。",
+  "baseStats": {
+    "values": {
+      "hp": 72,
+      "attack": 58,
+      "defense": 80,
+      "specialAttack": 103,
+      "specialDefense": 80,
+      "speed": 97
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 490
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "由于残留着曾经守护古代都市的记忆，似乎总会沿着相同的路线飞行。",
+        "zhHant": "因為有著守護過古代都市的記憶，似乎總是飛在相同的路線上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "曾是古代都市的守护神。用精神力量攻击入侵领地的敌人。",
+        "zhHant": "曾是古代都市的守護神。會用精神力量攻擊入侵地盤的敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "古代都市的守护神。过去一直以相同路线巡视，警戒着入侵者。",
+        "zhHant": "古代都市的守護神。總是循著相同的路線巡邏，警戒著入侵者。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "曾是古代都市的守护神。用精神力量攻击入侵领地的敌人。",
+        "zhHant": "曾是古代都市的守護神。會用精神力量攻擊入侵地盤的敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "古代都市的守护神。过去一直以相同路线巡视，警戒着入侵者。",
+        "zhHant": "古代都市的守護神。總是循著相同的路線巡邏，警戒著入侵者。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "曾是古代都市的守护神。用精神力量攻击入侵领地的敌人。",
+        "zhHant": "曾是古代都市的守護神。會用精神力量攻擊入侵地盤的敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "古代都市的守护神。过去一直以相同路线巡视，警戒着入侵者。",
+        "zhHant": "古代都市的守護神。總是循著相同的路線巡邏，警戒著入侵者。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "利用精神力量在空中飞翔，被称为古代都市的守护神。也有人认为它是守护神的使者。",
+        "zhHant": "利用精神力量在空中飛翔，被稱為古代都市的守護神。也有人認為牠是守護神的使者。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "人们在象征鸟飞过的沙漠的地下调查，结果在那里发现了疑似古代都市的遗迹。",
+        "zhHant": "人們在象徵鳥飛過的沙漠地下進行調查，結果在那裡發現了疑似古代都市的遺跡。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "None",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "象征鸟",
+        "sprite": "561Sigilyph",
+        "types": [
+          "psychic",
+          "flying"
+        ],
+        "typeNames": [
+          "超能力",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "561Sigilyph Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 72,
+      "attack": 58,
+      "defense": 80,
+      "specialAttack": 103,
+      "specialDefense": 80,
+      "speed": 97
+    },
+    "baseStatTotal": 490,
+    "abilityPool": [
+      "奇迹皮肤",
+      "魔法防守",
+      "有色眼镜"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "象征鸟",
+    "sourceName": "0561-sigilyph.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

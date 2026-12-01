@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "shuppet",
+  "nationalDex": 353,
+  "pageTitle": "怨影娃娃",
+  "names": {
+    "zh": "怨影娃娃",
+    "ja": "カゲボウズ",
+    "en": "Shuppet"
+  },
+  "category": "人偶宝可梦",
+  "types": [
+    "ghost"
+  ],
+  "typeNames": [
+    "幽灵"
+  ],
+  "heightM": 0.6,
+  "weightKg": 2.3,
+  "abilities": [
+    {
+      "name": "不眠",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "察觉",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "诅咒之躯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "不定形"
+  ],
+  "catchRate": 225,
+  "baseExperience": 97,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "黑",
+  "summary": "怨影娃娃全身是灰黑色的，头上有一个尖角。它的头部有两个大大的眼睛，没有脚。",
+  "baseStats": {
+    "values": {
+      "hp": 44,
+      "attack": 75,
+      "defense": 35,
+      "specialAttack": 63,
+      "specialDefense": 33,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 295
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "会被嫉妒怨恨的感情所吸引。如果有人怨恨心变强，怨影娃娃就会成排地挂在那人的屋檐下。",
+        "zhHant": "會被嫉妒怨恨的感情吸引。如果有人怨恨心變強，怨影娃娃就會成排掛在那人的屋簷下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "吞食人心中的怨恨和嫉妒等感情而成长的宝可梦。为了寻找怨恨之心而在街上游荡。",
+        "zhHant": "吞食人們心中的怨恨和嫉妒等情緒而成長的寶可夢。為了尋找怨恨之心在街上遊蕩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "到了半夜三点时会为了寻求怨念与嫉妒的情绪而游荡的宝可梦。当朝阳升起时就会回到其栖息地。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "最喜欢怨恨和嫉妒之类的感情。竖起的角能够捕捉到人类的心情。",
+        "zhHant": "最愛吃像是怨恨和嫉妒這類的感情。會用豎立的角來察覺人類的心情。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "非常喜欢怨恨的感情。会成排地悬挂在心怀怨恨的人的屋檐下。",
+        "zhHant": "非常喜歡怨恨的情感。會成排地倒吊在心懷怨恨的人住處的屋簷下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "据说会用头部的角吃掉怨恨和嫉妒的感情。在深夜非常活跃。",
+        "zhHant": "據說會用頭上的角吃掉怨恨和嫉妒的感情。在深夜時特別活躍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "非常喜欢怨恨的感情。会成排地悬挂在心怀怨恨的人的屋檐下。",
+        "zhHant": "非常喜歡怨恨的情感。會成排地倒吊在心懷怨恨的人住處的屋簷下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "吸收他人对谁心存怨恨时的阴沉悲伤之情，来让自己一点一点地变强。",
+        "zhHant": "會吸取他人在怨恨著誰時散發出的黯淡悲傷之情，讓自己一點一點地變強。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "据说会用头部的角吃掉怨恨和嫉妒的感情。在深夜非常活跃。",
+        "zhHant": "據說會用頭上的角吃掉怨恨和嫉妒的感情。在深夜時特別活躍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "非常喜欢怨恨的感情。会成排地悬挂在心怀怨恨的人的屋檐下。",
+        "zhHant": "非常喜歡怨恨的情感。會成排地倒吊在心懷怨恨的人住處的屋簷下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会被嫉妒怨恨的感情所吸引。如果有人怨恨心变强，怨影娃娃就会成排地挂在那人的屋檐下。",
+        "zhHant": "會被嫉妒怨恨的感情吸引。如果有人怨恨心變強，怨影娃娃就會成排掛在那人的屋簷下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "吞食人心中的怨恨和嫉妒等感情而成长的宝可梦。为了寻找怨恨之心而在街上游荡。",
+        "zhHant": "吞食人們心中的怨恨和嫉妒等情緒而成長的寶可夢。為了尋找怨恨之心在街上遊蕩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "因为会吞食类似于怨恨、嫉妒之类的感情，所以对于有的人来说是可贵的存在。",
+        "zhHant": "因為會吞食怨恨、嫉妒之類的情感，對某些人來說是很可貴的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "流传着这样的古老俗语，日暮时分，不要去排列着怨影娃娃的房子。",
+        "zhHant": "不要去跟那些在黃昏時有怨影娃娃在排隊的人家來往。這是自古流傳下來的諺語。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "非常喜欢怨恨的感情。会成排地悬挂在心怀怨恨的人的屋檐下。",
+        "zhHant": "非常喜歡怨恨的情感。會成排地倒吊在心懷怨恨的人住處的屋簷下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "最喜欢怨恨和嫉妒之类的感情。竖起的角能够捕捉到人类的心情。",
+        "zhHant": "最愛吃像是怨恨和嫉妒這類的感情。會用豎立的角來察覺人類的心情。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "吸收他人对谁心存怨恨时的阴沉悲伤之情，来让自己一点一点地变强。",
+        "zhHant": "會吸取他人在怨恨著誰時散發出的黯淡悲傷之情，讓自己一點一點地變強。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "据说会用头部的角吃掉怨恨和嫉妒的感情。在深夜非常活跃。",
+        "zhHant": "據說會用頭上的角吃掉怨恨和嫉妒的感情。在深夜時特別活躍。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "怨影娃娃",
+        "sprite": "353Shuppet",
+        "types": [
+          "ghost"
+        ],
+        "typeNames": [
+          "幽灵"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "诅咒娃娃",
+        "sprite": "354Banette",
+        "types": [
+          "ghost"
+        ],
+        "typeNames": [
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 37,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "shuppet-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2003年纽约ＰＣ的怨影娃娃",
+      "levelText": "45",
+      "originalTrainer": "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+      "games": "RS",
+      "region": "美版",
+      "period": "2003年10月18日-2003年10月24日",
+      "details": null,
+      "contextLabels": [
+        "幽灵"
+      ],
+      "fields": [
+        "2003年纽约ＰＣ的怨影娃娃",
+        "45",
+        "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+        "RS",
+        "美版",
+        "2003年10月18日-2003年10月24日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "353Shuppet Dream.png",
+    "353Shuppet Dream 1.png",
+    "353Shuppet Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 44,
+      "attack": 75,
+      "defense": 35,
+      "specialAttack": 63,
+      "specialDefense": 33,
+      "speed": 45
+    },
+    "baseStatTotal": 295,
+    "abilityPool": [
+      "不眠",
+      "察觉",
+      "诅咒之躯"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "怨影娃娃",
+    "sourceName": "0353-shuppet.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

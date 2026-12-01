@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "vanilluxe",
+  "nationalDex": 584,
+  "pageTitle": "双倍多多冰",
+  "names": {
+    "zh": "双倍多多冰",
+    "ja": "バイバニラ",
+    "en": "Vanilluxe"
+  },
+  "category": "暴风雪宝可梦",
+  "types": [
+    "ice"
+  ],
+  "typeNames": [
+    "冰"
+  ],
+  "heightM": 1.3,
+  "weightKg": 57.5,
+  "abilities": [
+    {
+      "name": "冰冻之躯",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "降雪",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "碎裂铠甲",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 45,
+  "baseExperience": 241,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "双倍多多冰的外貌类似冰淇淋。牠身上铺着很多的白雪，脸颊旁都有一些冰块依附在牠的脸部上。牠拥有两个脸，左脸的头上有个喷孔可以喷出寒气。牠的下半身是呈蓝色的，拥有朝下的三个冰柱，但中间的冰柱显得比两旁的冰柱还要更大。",
+  "baseStats": {
+    "values": {
+      "hp": 71,
+      "attack": 95,
+      "defense": 85,
+      "specialAttack": 110,
+      "specialDefense": 95,
+      "speed": 79
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 535
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "通过饮下大量的水来在体内制造雪云。会用猛烈的暴风雪来折磨敌人。",
+        "zhHant": "藉由喝下大量的水，在體內製造雪雲。會用猛烈的暴風雪來折磨敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "如果２个头同时发怒，就会从角上喷出猛烈的暴风雪。会用大雪掩埋四周。",
+        "zhHant": "當２顆頭同時生氣時，就會從角噴出猛烈的暴風雪。讓四周被大雪掩埋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "喝入大量水后，在体内变成雪云。如果生气，就会卷起猛烈的暴风雪。",
+        "zhHant": "喝下大量的水，並在體內將其轉化為雪雲。一生氣就會引發暴風雪。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "如果２个头同时发怒，就会从角上喷出猛烈的暴风雪。会用大雪掩埋四周。",
+        "zhHant": "當２顆頭同時生氣時，就會從角噴出猛烈的暴風雪。讓四周被大雪掩埋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "喝入大量水后，在体内变成雪云。如果生气，就会卷起猛烈的暴风雪。",
+        "zhHant": "喝下大量的水，並在體內將其轉化為雪雲。一生氣就會引發暴風雪。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "如果２个头同时发怒，就会从角上喷出猛烈的暴风雪。会用大雪掩埋四周。",
+        "zhHant": "當２顆頭同時生氣時，就會從角噴出猛烈的暴風雪。讓四周被大雪掩埋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "喝入大量水后，在体内变成雪云。如果生气，就会卷起猛烈的暴风雪。",
+        "zhHant": "喝下大量的水，並在體內將其轉化為雪雲。一生氣就會引發暴風雪。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "２个头拥有各自的大脑，如果两者意见一致，就会喷出猛烈的暴风雪袭击敌人。",
+        "zhHant": "２個頭擁有各自的大腦，如果兩者意見一致，就會噴出猛烈的暴風雪襲擊敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "即使失去了一侧的头也不会有什么问题，能继续活着。在身体的内部制造雪云。",
+        "zhHant": "即使失去其中一邊的頭也可以毫無問題地繼續存活。會在身體的內部製造雪雲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "从２张嘴里喷出暴风雪。无论在哪里都能制作出雪来，所以很受滑雪和滑雪板爱好者欢迎。",
+        "zhHant": "會從２張嘴裡噴出暴風雪。由於不管在哪裡都能造雪，所以很受雪上運動家的歡迎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "因朝阳而开始融化的２只多多冰贴在一起，在寒冷的夜里再次冻结时诞生而成。",
+        "zhHant": "因朝陽而開始融化的２隻多多冰貼在一起，在寒冷的夜裡再次凍結後，成為雙倍多多冰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "当愤怒达到极限时，就会喷出暴风雪，把敌人和伙伴都冻成冰块。",
+        "zhHant": "當憤怒達到極限時，就會噴出暴風雪，把敵人和夥伴都凍成冰塊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "体温在零下６度左右。据说是由２只多多冰贴在一起而诞生的。",
+        "zhHant": "體溫在零下６度左右。據說是由２隻多多冰黏在一起而誕生的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "如果２个头同时发怒，就会从角上喷出猛烈的暴风雪。会用大雪掩埋四周。",
+        "zhHant": "當２顆頭同時生氣時，就會從角噴出猛烈的暴風雪。讓四周被大雪掩埋。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "迷你冰",
+        "sprite": "582Vanillite",
+        "types": [
+          "ice"
+        ],
+        "typeNames": [
+          "冰"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "多多冰",
+        "sprite": "583Vanillish",
+        "types": [
+          "ice"
+        ],
+        "typeNames": [
+          "冰"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "双倍多多冰",
+        "sprite": "584Vanilluxe",
+        "types": [
+          "ice"
+        ],
+        "typeNames": [
+          "冰"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 47,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "584Vanilluxe Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 71,
+      "attack": 95,
+      "defense": 85,
+      "specialAttack": 110,
+      "specialDefense": 95,
+      "speed": 79
+    },
+    "baseStatTotal": 535,
+    "abilityPool": [
+      "冰冻之躯",
+      "降雪",
+      "碎裂铠甲"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "双倍多多冰",
+    "sourceName": "0584-vanilluxe.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "ivysaur",
+  "nationalDex": 2,
+  "pageTitle": "妙蛙草",
+  "names": {
+    "zh": "妙蛙草",
+    "ja": "フシギソウ",
+    "en": "Ivysaur"
+  },
+  "category": "种子宝可梦",
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "typeNames": [
+    "草",
+    "毒"
+  ],
+  "heightM": 1,
+  "weightKg": 13,
+  "abilities": [
+    {
+      "name": "茂盛",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "叶绿素",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "植物"
+  ],
+  "catchRate": 45,
+  "baseExperience": 141,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "绿",
+  "summary": null,
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 62,
+      "defense": 63,
+      "specialAttack": 80,
+      "specialDefense": 80,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 405
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "据说长在背上的花苞在吸收足够的养分后，就会开出大大的花朵。",
+        "zhHant": "據說長在背上的花苞在吸收足夠的養分之後會開出大大的花朵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "当背上的花苞长大之后，它似乎就无法再用两只脚站立起来了。",
+        "zhHant": "當背上的花苞長大之後，牠似乎就無法再用兩隻腳站立起來了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "它的花苞会在吸收养分后长大。当花苞发出香味时，就预示着它快要开花了。",
+        "zhHant": "在吸收了養分後，變大的花苞開始飄出香氣時，就表示快要開花了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "沐浴在阳光下越久，身体内会涌出越多力量，背上的花苞也会渐渐成长。",
+        "zhHant": "沐浴在陽光下越久，身體內會湧出越多力量，背上的花苞也會漸漸成長。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "如果從背上的花蕾開始飄散出甜甜的香味，就表示快要開出巨大的花朵了。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "背上的花苞会在吸收养分后鼓起。快开花时会散发出很香的味道。",
+        "zhHant": "背上的花苞會吸收養分而鼓起。在即將開花時會散發出很美妙的香氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "它的腰腿会为了支撑背上的花苞而变强。如果待在太阳底下一动不动的时间变长了，就表示大花即将盛开。",
+        "zhHant": "下盤為了支撐背上的花苞而變得強韌。當待在太陽底下一動也不動的時間變長，就表示大朵的花即將盛開。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "据说长在背上的花苞在吸收足够的养分后，就会开出大大的花朵。",
+        "zhHant": "據說長在背上的花苞在吸收足夠的養分之後會開出大大的花朵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "当背上的花苞长大之后，它似乎就无法再用两只脚站立起来了。",
+        "zhHant": "當背上的花苞長大之後，牠似乎就無法再用兩隻腳站立起來了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "当它背上的花苞开始鼓起时，就会飘出一股甜美的香气。这是大花即将盛开的前兆。",
+        "zhHant": "當背上的花苞開始鼓起時，會散發出一股甜美的香氣。這是大朵的花即將盛開的前兆。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "沐浴在阳光下越久，身体内会涌出越多力量，背上的花苞也会渐渐成长。",
+        "zhHant": "沐浴在陽光下越久，身體內會湧出越多力量，背上的花苞也會漸漸成長。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "如果從背上的花蕾開始飄散出甜甜的香味，就表示快要開出巨大的花朵了。"
+      }
+    },
+    {
+      "sourceCode": "bwb2w2dex",
+      "text": {
+        "zhHans": "当它背上的花苞开始鼓起时，就会飘出一股甜美的香气。这是大花即将盛开的前兆。",
+        "zhHant": "當背上的花苞開始鼓起時，會散發出一股甜美的香氣。這是大朵的花即將盛開的前兆。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "据说长在背上的花苞在吸收足够的养分后，就会开出大大的花朵。",
+        "zhHant": "據說長在背上的花苞在吸收足夠的養分之後會開出大大的花朵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "当它背上的花苞开始鼓起时，就会飘出一股甜美的香气。这是大花即将盛开的前兆。",
+        "zhHant": "當背上的花苞開始鼓起時，會散發出一股甜美的香氣。這是大朵的花即將盛開的前兆。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "它的腰腿会为了支撑背上的花苞而变强。如果待在太阳底下一动不动的时间变长了，就表示大花即将盛开。",
+        "zhHant": "下盤為了支撐背上的花苞而變得強韌。當待在太陽底下一動也不動的時間變長，就表示大朵的花即將盛開。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "它的花苞会在吸收养分后长大。当花苞发出香味时，就预示着它快要开花了。",
+        "zhHant": "在吸收了養分後，變大的花苞開始飄出香氣時，就表示快要開花了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "当背上的花苞长大之后，它似乎就无法再用两只脚站立起来了。",
+        "zhHant": "當背上的花苞長大之後，牠似乎就無法再用兩隻腳站立起來了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "沐浴在阳光下越久，身体内会涌出越多力量，背上的花苞也会渐渐成长。",
+        "zhHant": "沐浴在陽光下越久，身體內會湧出越多力量，背上的花苞也會漸漸成長。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "当它背上的花苞开始鼓起时，就会飘出一股甜美的香气。这是大花即将盛开的前兆。",
+        "zhHant": "當背上的花苞開始鼓起時，會散發出一股甜美的香氣。這是大朵的花即將盛開的前兆。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "沐浴在阳光下越久，身体内会涌出越多力量，背上的花苞也会渐渐成长。",
+        "zhHant": "沐浴在陽光下越久，身體內會湧出越多力量，背上的花苞也會漸漸成長。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "背上的花苞会在吸收养分后鼓起。快开花时会散发出很香的味道。",
+        "zhHant": "背上的花苞會吸收養分而鼓起。在即將開花時會散發出很美妙的香氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "据说长在背上的花苞在吸收足够的养分后，就会开出大大的花朵。",
+        "zhHant": "據說長在背上的花苞在吸收足夠的養分之後會開出大大的花朵。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "妙蛙种子",
+        "sprite": "001Bulbasaur",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "妙蛙草",
+        "sprite": "002Ivysaur",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "妙蛙花",
+        "sprite": "003Venusaur",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "ivysaur-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年2月27日~2020年3月1日",
+      "details": null,
+      "contextLabels": [
+        "草",
+        "毒",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年2月27日~2020年3月1日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "002Ivysaur Dream.png",
+    "002Ivysaur Dream 1.png",
+    "002Ivysaur Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 62,
+      "defense": 63,
+      "specialAttack": 80,
+      "specialDefense": 80,
+      "speed": 60
+    },
+    "baseStatTotal": 405,
+    "abilityPool": [
+      "茂盛",
+      "叶绿素"
+    ],
+    "speciesTags": [
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "妙蛙草",
+    "sourceName": "0002-ivysaur.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

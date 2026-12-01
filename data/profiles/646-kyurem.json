@@ -1,0 +1,226 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "kyurem",
+  "nationalDex": 646,
+  "pageTitle": "酋雷姆",
+  "names": {
+    "zh": "酋雷姆",
+    "ja": "キュレム",
+    "en": "Kyurem"
+  },
+  "category": "境界宝可梦",
+  "types": [
+    "dragon",
+    "ice"
+  ],
+  "typeNames": [
+    "龙",
+    "冰"
+  ],
+  "heightM": 3,
+  "weightKg": 325,
+  "abilities": [
+    {
+      "name": "压迫感",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": 297,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "灰",
+  "summary": "酋雷姆是一隻雙足站立的灰藍色的寶可夢。它擁有獨一無二的冰藍色棘鼻，發光的眼中看不出有瞳孔，頭上有黃色的冠角。酋雷姆的臉孔和下顎也是冰藍色，類似斷裂的冰錐，向上伸展形成2個冰角。酋雷姆有着長長的灰色脖子和灰色身體，兩隻手臂各有二指，十分細小，連接到两片冰塊翅膀上。它的翅膀末端是平齊的斷面，並各有两隻冰刺。酋雷姆雙足較修長，尾巴的末端沒有任何產生能源的結構，只有三隻冰刺。酋雷姆身體左右不對稱，左冰角、左翼和左下颚都要比右部稍長。",
+  "baseStats": {
+    "values": {
+      "hp": 125,
+      "attack": 130,
+      "defense": 90,
+      "specialAttack": 130,
+      "specialDefense": 90,
+      "speed": 95
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 660
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "在体内制造出强力的冰冻能量，但身体因为泄漏的冷气而冻住了。",
+        "zhHant": "在體內製造出強大的冷凍能量，但漏出的寒氣使身體結凍了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "拥有制造极低温冷气的力量，却将自己冻住了。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "等待着用真实与理想填补自己失去的身体的英雄，是冰之传说的宝可梦。",
+        "zhHant": "等待著以真實及理想填補自己失去的身體的英雄。是冰之傳說寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "等待着用真实与理想填补自己失去的身体的英雄，是冰之传说的宝可梦。",
+        "zhHant": "等待著以真實及理想填補自己失去的身體的英雄。是冰之傳說寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "在体内制造出强力的冰冻能量，但身体因为泄漏的冷气而冻住了。",
+        "zhHant": "在體內製造出強大的冷凍能量，但漏出的寒氣使身體結凍了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "等待着用真实与理想填补自己失去的身体的英雄，是冰之传说的宝可梦。",
+        "zhHant": "等待著以真實及理想填補自己失去的身體的英雄。是冰之傳說寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "在体内制造出强力的冰冻能量，但身体因为泄漏的冷气而冻住了。",
+        "zhHant": "在體內製造出強大的冷凍能量，但漏出的寒氣使身體結凍了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "虽然拥有凌驾于莱希拉姆和捷克罗姆之上的力量，但是那力量已被极低温冷气封印住了。",
+        "zhHant": "雖然擁有凌駕於萊希拉姆和捷克羅姆之上的力量，但是那力量已被極低溫冷氣封住了。",
+        "plain": "（焰白酋雷姆）（暗黑酋雷姆）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "为了稳定细胞组织，它似乎用自己制造出的冷气冰冻着身体。",
+        "zhHant": "為了穩定細胞組織，牠似乎用自己製造出的冷氣冰凍著身體。",
+        "plain": "（焰白酋雷姆）（暗黑酋雷姆）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "酋雷姆",
+        "sprite": "646Kyurem",
+        "types": [
+          "dragon",
+          "ice"
+        ],
+        "typeNames": [
+          "龙",
+          "冰"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "kyurem-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "电影院的酋雷姆",
+      "levelText": "100",
+      "originalTrainer": "デセルシティ\n데세르시티",
+      "games": "XYORAS",
+      "region": "日韩版",
+      "period": "2015年6月20日~2015年8月31日\n2015年11月20日~2015年12月27日",
+      "details": "携带生命宝珠",
+      "contextLabels": [
+        "龙",
+        "冰"
+      ],
+      "fields": [
+        "电影院的酋雷姆",
+        "100",
+        "デセルシティ\n데세르시티",
+        "XYORAS",
+        "日韩版",
+        "2015年6月20日~2015年8月31日\n2015年11月20日~2015年12月27日",
+        "携带生命宝珠"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "646Kyurem.png",
+    "646Kyurem-AltForme2.png",
+    "646Kyurem-AltForme2a.png",
+    "646Kyurem-AltForme1.png",
+    "646Kyurem-AltForme1a.png",
+    "646Kyurem Dream.png",
+    "646Kyurem Dream 1.png",
+    "646Kyurem Dream 2.png",
+    "646Kyurem-White Dream.png",
+    "646Kyurem-White Dream 1.png",
+    "646Kyurem-AltForme1a Dream.png",
+    "646Kyurem-AltForme1a Dream 1.png",
+    "646Kyurem-Black Dream.png",
+    "646Kyurem-Black Dream 1.png",
+    "646Kyurem-AltForme2a Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 125,
+      "attack": 130,
+      "defense": 90,
+      "specialAttack": 130,
+      "specialDefense": 90,
+      "speed": 95
+    },
+    "baseStatTotal": 660,
+    "abilityPool": [
+      "压迫感"
+    ],
+    "speciesTags": [
+      "legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "酋雷姆",
+    "sourceName": "0646-kyurem.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

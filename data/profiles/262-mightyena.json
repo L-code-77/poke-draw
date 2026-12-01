@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "mightyena",
+  "nationalDex": 262,
+  "pageTitle": "大狼犬",
+  "names": {
+    "zh": "大狼犬",
+    "ja": "グラエナ",
+    "en": "Mightyena"
+  },
+  "category": "紧咬宝可梦",
+  "types": [
+    "dark"
+  ],
+  "typeNames": [
+    "恶"
+  ],
+  "heightM": 1,
+  "weightKg": 37,
+  "abilities": [
+    {
+      "name": "威吓",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "飞毛腿",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "自信过度",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 127,
+  "baseExperience": 128,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "大狼犬的身体是灰色的。它的尾部、背部、四肢均有黑色的毛发，其中背部的毛发分为两行且十分浓密。虹膜呈红色，眼白呈黄色。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 90,
+      "defense": 70,
+      "specialAttack": 60,
+      "specialDefense": 60,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 420
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "发出凶猛的吼声并压低身体的时候，就是它准备发动攻击的前兆。会用锋利的尖牙一口咬住对手。",
+        "zhHant": "當牠發出兇猛的吼聲並壓低身體時，就是牠準備發動攻擊的前兆。會用鋒利的尖牙一口咬住對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "体内残留着群体行动的野性血液，只会认优秀的训练家为首领，并听从其命令。",
+        "zhHant": "體內殘留著群體行動時代的野性血脈，只會認同優秀的訓練家當自己的首領，並聽從其命令。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "野生的大狼犬们都是集体行动。绝不违反首领的命令，以有条不紊的团队合作打倒敌人。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "绝对服从优秀训练家的命令。这是因为它还残留有很久以前群体行动的习性。",
+        "zhHant": "絕對服從優秀訓練家的命令。這是因為牠還殘留著很久以前群體活動時的習性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "在追捕猎物时会群体行动。绝对不会违背优秀训练家的命令。",
+        "zhHant": "會以群體追擊獵物。絕對不會違背優秀訓練家的命令。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "会组成一个１０只左右的群体，凭借有条不紊的团队合作追击并解决猎物。",
+        "zhHant": "會組成約１０隻規模的群體，靠著有條不紊的團隊合作追擊並解決獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "在追捕猎物时会群体行动。绝对不会违背优秀训练家的命令。",
+        "zhHant": "會以群體追擊獵物。絕對不會違背優秀訓練家的命令。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "在追捕猎物时会群体行动。绝对不会违背优秀训练家的命令。",
+        "zhHant": "會以群體追擊獵物。絕對不會違背優秀訓練家的命令。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "绝对服从优秀训练家的命令。这是因为它还残留有很久以前群体行动的习性。",
+        "zhHant": "絕對服從優秀訓練家的命令。這是因為牠還殘留著很久以前群體活動時的習性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会组成一个１０只左右的群体，凭借有条不紊的团队合作追击并解决猎物。",
+        "zhHant": "會組成約１０隻規模的群體，靠著有條不紊的團隊合作追擊並解決獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "发出凶猛的吼声并压低身体的时候，就是它准备发动攻击的前兆。会用锋利的尖牙一口咬住对手。",
+        "zhHant": "當牠發出兇猛的吼聲並壓低身體時，就是牠準備發動攻擊的前兆。會用鋒利的尖牙一口咬住對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "体内残留着群体行动的野性血液，只会认优秀的训练家为首领，并听从其命令。",
+        "zhHant": "體內殘留著群體行動時代的野性血脈，只會認同優秀的訓練家當自己的首領，並聽從其命令。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "在追捕猎物时会群体行动。绝对不会违背优秀训练家的命令。",
+        "zhHant": "會以群體追擊獵物。絕對不會違背優秀訓練家的命令。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会忠实听从首领的命令。通过超群的团队合作，绝不会让盯上的猎物逃掉。",
+        "zhHant": "忠實聽從首領的命令。會發揮優秀的團隊默契，絕對不讓盯上的獵物逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "当嗅到远处有猎物的味道时，就会遵从首领的指示，成群结队地一齐出动。",
+        "zhHant": "當嗅到遠處有獵物的氣味，群體就會遵從首領的指示，一起展開行動。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "土狼犬",
+        "sprite": "261Poochyena",
+        "types": [
+          "dark"
+        ],
+        "typeNames": [
+          "恶"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "大狼犬",
+        "sprite": "262Mightyena",
+        "types": [
+          "dark"
+        ],
+        "typeNames": [
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 18,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "mightyena-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "水梧桐的大狼犬#活动赠送宝可梦|水梧桐的大狼犬",
+      "levelText": "64",
+      "originalTrainer": "アオギリ",
+      "games": "USUM",
+      "region": "所有版本",
+      "period": "2018年1月20日~2018年3月11日",
+      "details": "雄性",
+      "contextLabels": [
+        "恶"
+      ],
+      "fields": [
+        "水梧桐的大狼犬#活动赠送宝可梦|水梧桐的大狼犬",
+        "64",
+        "アオギリ",
+        "USUM",
+        "所有版本",
+        "2018年1月20日~2018年3月11日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "262Mightyena Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 90,
+      "defense": 70,
+      "specialAttack": 60,
+      "specialDefense": 60,
+      "speed": 70
+    },
+    "baseStatTotal": 420,
+    "abilityPool": [
+      "威吓",
+      "飞毛腿",
+      "自信过度"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "大狼犬",
+    "sourceName": "0262-mightyena.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

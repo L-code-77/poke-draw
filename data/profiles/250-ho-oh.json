@@ -1,0 +1,472 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "ho-oh",
+  "nationalDex": 250,
+  "pageTitle": "凤王",
+  "names": {
+    "zh": "凤王",
+    "ja": "ホウオウ",
+    "en": "Ho-Oh"
+  },
+  "category": "虹色宝可梦",
+  "types": [
+    "fire",
+    "flying"
+  ],
+  "typeNames": [
+    "火",
+    "飞行"
+  ],
+  "heightM": 3.8,
+  "weightKg": 199,
+  "abilities": [
+    {
+      "name": "压迫感",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "再生力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": 220,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "红",
+  "summary": "凤王的羽毛多数为金色和红色，尾羽为黄色，身体暗面的羽毛为白色，双翼顶端的羽毛呈绿色。凤王的颈部有绿色条纹，牠的喙为黄色，红色眼睛周围有黑色眼眶，头上有黄色羽冠。凤王的腿部为黑色，长足分出四趾爪。",
+  "baseStats": {
+    "values": {
+      "hp": 106,
+      "attack": 130,
+      "defense": 90,
+      "specialAttack": 110,
+      "specialDefense": 154,
+      "speed": 90
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 680
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "会用七彩炫丽翅膀在世界的天空中持续飞行，是神话传说的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "记载于神话中的宝可梦。说其身体闪耀着七彩光芒，飞过的地方会形成彩虹。",
+        "zhHant": "記載於神話中的寶可夢。據說牠的身體閃耀著七彩光芒，飛過的地方會形成彩虹。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "据说会一边闪耀着七彩翅膀，一边出现在正直的训练家面前。",
+        "zhHant": "據說會閃耀著七彩翅膀，出現在正直的訓練家面前。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "据说在不同角度光线的照射下，会闪耀七彩光芒的羽毛能带来幸福。据传它住在彩虹的脚下。",
+        "zhHant": "據說在不同角度的光線照射下，會閃耀七彩光芒的羽毛能帶來幸福。據說牠住在彩虹的腳下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "记载于神话中的宝可梦。说其身体闪耀着七彩光芒，飞过的地方会形成彩虹。",
+        "zhHant": "記載於神話中的寶可夢。據說牠的身體閃耀著七彩光芒，飛過的地方會形成彩虹。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "会用七彩炫丽翅膀在世界的天空中持续飞行，是神话传说的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "其翅膀闪耀着七种色彩。传说见到凤王的人能够拥有永远的幸福。",
+        "zhHant": "擁有七彩翅膀。據說看見鳳王的人，必定能得到永遠的幸福。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "会用七彩炫丽翅膀在世界的天空中持续飞行，是神话传说的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "记载于神话中的宝可梦。说其身体闪耀着七彩光芒，飞过的地方会形成彩虹。",
+        "zhHant": "記載於神話中的寶可夢。據說牠的身體閃耀著七彩光芒，飛過的地方會形成彩虹。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "其翅膀闪耀着七种色彩。传说见到凤王的人能够拥有永远的幸福。",
+        "zhHant": "擁有七彩翅膀。據說看見鳳王的人，必定能得到永遠的幸福。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "其翅膀闪耀着七种色彩。传说见到凤王的人能够拥有永远的幸福。",
+        "zhHant": "擁有七彩翅膀。據說看見鳳王的人，必定能得到永遠的幸福。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "记载于神话中的宝可梦。说其身体闪耀着七彩光芒，飞过的地方会形成彩虹。",
+        "zhHant": "記載於神話中的寶可夢。據說牠的身體閃耀著七彩光芒，飛過的地方會形成彩虹。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "据说会一边闪耀着七彩翅膀，一边出现在正直的训练家面前。",
+        "zhHant": "據說會閃耀著七彩翅膀，出現在正直的訓練家面前。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "据说在不同角度光线的照射下，会闪耀七彩光芒的羽毛能带来幸福。据传它住在彩虹的脚下。",
+        "zhHant": "據說在不同角度的光線照射下，會閃耀七彩光芒的羽毛能帶來幸福。據說牠住在彩虹的腳下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "其翅膀闪耀着七种色彩。传说见到凤王的人能够拥有永远的幸福。",
+        "zhHant": "擁有七彩翅膀。據說看見鳳王的人，必定能得到永遠的幸福。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "凤王",
+        "sprite": "250Ho-Oh",
+        "types": [
+          "fire",
+          "flying"
+        ],
+        "typeNames": [
+          "火",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "ho-oh-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦中心的凤王",
+      "levelText": "70",
+      "originalTrainer": "主角",
+      "games": "RSE",
+      "region": "日版",
+      "period": "2004年7月17日~2004年9月4日",
+      "details": "通过在活动期间获得神秘票来收取",
+      "contextLabels": [
+        "火",
+        "飞行"
+      ],
+      "fields": [
+        "宝可梦中心的凤王",
+        "70",
+        "主角",
+        "RSE",
+        "日版",
+        "2004年7月17日~2004年9月4日",
+        "通过在活动期间获得神秘票来收取"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "ho-oh-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "美国宝可梦摇滚的凤王",
+      "levelText": "70",
+      "originalTrainer": "主角",
+      "games": "RSE",
+      "region": "美版",
+      "period": "2005年9月17日~2005年10月22日",
+      "details": "通过在活动期间获得神秘票来收取",
+      "contextLabels": [
+        "火",
+        "飞行"
+      ],
+      "fields": [
+        "美国宝可梦摇滚的凤王",
+        "70",
+        "主角",
+        "RSE",
+        "美版",
+        "2005年9月17日~2005年10月22日",
+        "通过在活动期间获得神秘票来收取"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "ho-oh-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "10周年的凤王",
+      "levelText": "70",
+      "originalTrainer": "英国，法国，荷兰\n意大利\n西班牙\n德国",
+      "games": "RSEFRLG",
+      "region": "欧版",
+      "period": "2006年6月10日~2006年11月19日",
+      "details": null,
+      "contextLabels": [
+        "火",
+        "飞行"
+      ],
+      "fields": [
+        "10周年的凤王",
+        "70",
+        "英国，法国，荷兰\n意大利\n西班牙\n德国",
+        "RSEFRLG",
+        "欧版",
+        "2006年6月10日~2006年11月19日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "ho-oh-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "京都ＰＣ的凤王",
+      "levelText": "50",
+      "originalTrainer": "ＰＣキョウト",
+      "games": "ORAS",
+      "region": "日版",
+      "period": "2016年3月16日~2016年4月24日",
+      "details": "异色，学会庆祝，携带圣灰",
+      "contextLabels": [
+        "火",
+        "飞行"
+      ],
+      "fields": [
+        "京都ＰＣ的凤王",
+        "50",
+        "ＰＣキョウト",
+        "ORAS",
+        "日版",
+        "2016年3月16日~2016年4月24日",
+        "异色，学会庆祝，携带圣灰"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "ho-oh-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "天青山的凤王",
+      "levelText": "100",
+      "originalTrainer": "テンセイざん",
+      "games": "SM",
+      "region": "日版",
+      "period": "2017年7月15日~2017年9月14日",
+      "details": "携带圣灰",
+      "contextLabels": [
+        "火",
+        "飞行"
+      ],
+      "fields": [
+        "天青山的凤王",
+        "100",
+        "テンセイざん",
+        "SM",
+        "日版",
+        "2017年7月15日~2017年9月14日",
+        "携带圣灰"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "ho-oh-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "天青山的凤王",
+      "levelText": "100",
+      "originalTrainer": "천청산",
+      "games": "USUM",
+      "region": "韓版",
+      "period": "2017年12月21日~2018年1月31日",
+      "details": "携带圣灰",
+      "contextLabels": [
+        "火",
+        "飞行"
+      ],
+      "fields": [
+        "天青山的凤王",
+        "100",
+        "천청산",
+        "USUM",
+        "韓版",
+        "2017年12月21日~2018年1月31日",
+        "携带圣灰"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "ho-oh-gift-007",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2018年传说的凤王",
+      "levelText": "60M\n100UM",
+      "originalTrainer": "2018 Legends\nLégendes2018\nLeyendas2018",
+      "games": "MUM",
+      "region": "美版",
+      "period": "2018年11月2日~2019年2月28日",
+      "details": "携带金色王冠UM",
+      "contextLabels": [
+        "火",
+        "飞行"
+      ],
+      "fields": [
+        "2018年传说的凤王",
+        "60M\n100UM",
+        "2018 Legends\nLégendes2018\nLeyendas2018",
+        "MUM",
+        "美版",
+        "2018年11月2日~2019年2月28日",
+        "携带金色王冠UM"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "ho-oh-gift-008",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2018年传说的凤王",
+      "levelText": "60M\n100UM",
+      "originalTrainer": "2018 Legends\nLégendes2018\nLegenden2018\nLeggende2018\nLeyendas2018",
+      "games": "MUM",
+      "region": "歐澳版",
+      "period": "2018年11月2日~2019年2月28日",
+      "details": "携带金色王冠UM",
+      "contextLabels": [
+        "火",
+        "飞行"
+      ],
+      "fields": [
+        "2018年传说的凤王",
+        "60M\n100UM",
+        "2018 Legends\nLégendes2018\nLegenden2018\nLeggende2018\nLeyendas2018",
+        "MUM",
+        "歐澳版",
+        "2018年11月2日~2019年2月28日",
+        "携带金色王冠UM"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "250Ho-Oh Dream.png",
+    "250Ho-Oh Dream 1.png",
+    "250Ho-Oh Dream 2.png",
+    "250Ho-Oh Dream 3.png",
+    "250Ho-Oh Dream 4.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 106,
+      "attack": 130,
+      "defense": 90,
+      "specialAttack": 110,
+      "specialDefense": 154,
+      "speed": 90
+    },
+    "baseStatTotal": 680,
+    "abilityPool": [
+      "压迫感",
+      "再生力"
+    ],
+    "speciesTags": [
+      "legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "凤王",
+    "sourceName": "0250-ho-oh.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

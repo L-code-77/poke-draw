@@ -1,0 +1,363 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "hoothoot",
+  "nationalDex": 163,
+  "pageTitle": "咕咕",
+  "names": {
+    "zh": "咕咕",
+    "ja": "ホーホー",
+    "en": "Hoothoot"
+  },
+  "category": "猫头鹰宝可梦",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "typeNames": [
+    "一般",
+    "飞行"
+  ],
+  "heightM": 0.7,
+  "weightKg": 21.2,
+  "abilities": [
+    {
+      "name": "不眠",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "锐利目光",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "有色眼镜",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 255,
+  "baseExperience": 58,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "咕咕的身体是褐色的，上腹部是米色的。牠的瞳孔是红色的，眼睛被像眼镜的黑色物体包围。它的头上有一个V形黑色物体，很像钟表的指针。它的身体是球形的，牠有两条巨大并且可以支撑牠全身的腿，腿上有五个脚趾。牠有一双很小的翅膀和喙，喙的颜色与腿一样是浅粉红色。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 30,
+      "defense": 30,
+      "specialAttack": 36,
+      "specialDefense": 56,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 262
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "一直用单脚站立。由于换脚的瞬间过快，基本上无法看清。",
+        "zhHant": "總是用單腳站立。由於換腳的速度太快，很難用肉眼看清換腳的瞬間。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "不管在什么时候，体内的生物钟都准确无比，会用固定的节奏倾斜头部。",
+        "zhHant": "不管什麼時候，體內的生理時鐘都精準無比，會以固定的間隔傾斜頭部。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "总是在固定的时间鸣叫，因此也有训练家拿它来代替钟表带出门。",
+        "zhHant": "總是在固定的時間鳴叫，因此也有訓練家拿牠來代替鐘錶帶出門。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "体内有着可以感知地球自转的器官，所以每天会在同一时间鸣叫。",
+        "zhHant": "體內有著可以感知地球自轉的器官，所以每天都會在同一時間鳴叫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "不管在什么时候，体内的生物钟都准确无比，会用固定的节奏倾斜头部。",
+        "zhHant": "不管什麼時候，體內的生理時鐘都精準無比，會以固定的間隔傾斜頭部。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "一直用单脚站立。由于换脚的瞬间过快，基本上无法看清。",
+        "zhHant": "總是用單腳站立。由於換腳的速度太快，很難用肉眼看清換腳的瞬間。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "一直用单脚站立。即使受到攻击也不会用两只脚来稳住身体。",
+        "zhHant": "總是用單腳站立。即使受到攻擊也不會用兩隻腳來穩住身體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "由于换脚的速度太快了，谁也没有见过那个瞬间。每天会在同一时间鸣叫。",
+        "zhHant": "由於換腳的速度太快，還沒有人看過牠換腳的瞬間。每天都會在同一時間鳴叫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "因为它能够准确报时，所以在某些国家它被当成通晓世界真理的智慧之神。",
+        "zhHant": "由於能準確地報時，因此在某些國家被視為是明白世間一切事理的智慧之神。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "一直用单脚站立。由于换脚的瞬间过快，基本上无法看清。",
+        "zhHant": "總是用單腳站立。由於換腳的速度太快，很難用肉眼看清換腳的瞬間。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "不管在什么时候，体内的生物钟都准确无比，会用固定的节奏倾斜头部。",
+        "zhHant": "不管什麼時候，體內的生理時鐘都精準無比，會以固定的間隔傾斜頭部。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "因为它能够准确报时，所以在某些国家它被当成通晓世界真理的智慧之神。",
+        "zhHant": "由於能準確地報時，因此在某些國家被視為是明白世間一切事理的智慧之神。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "因为它能够准确报时，所以在某些国家它被当成通晓世界真理的智慧之神。",
+        "zhHant": "由於能準確地報時，因此在某些國家被視為是明白世間一切事理的智慧之神。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "不管在什么时候，体内的生物钟都准确无比，会用固定的节奏倾斜头部。",
+        "zhHant": "不管什麼時候，體內的生理時鐘都精準無比，會以固定的間隔傾斜頭部。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "一直用单脚站立。由于换脚的瞬间过快，基本上无法看清。",
+        "zhHant": "總是用單腳站立。由於換腳的速度太快，很難用肉眼看清換腳的瞬間。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "体内有着可以感知地球自转的器官，所以每天会在同一时间鸣叫。",
+        "zhHant": "體內有著可以感知地球自轉的器官，所以每天都會在同一時間鳴叫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "每天必定会按固定的节奏倾斜脖子。过去人们会养它来代替时钟。",
+        "zhHant": "每天必定會按照固定的節奏傾斜脖子，過去人們會養牠來代替時鐘。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "每天都会在固定的时间鸣叫。过去人们非常重视它，把它当做报时的神使。",
+        "zhHant": "每天都會在固定的時間鳴叫。過去的人們非常重視牠，把牠當成報時的神之使者。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "一直用单脚站立。由于换脚的瞬间过快，基本上无法看清。",
+        "zhHant": "總是用單腳站立。由於換腳的速度太快，很難用肉眼看清換腳的瞬間。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "总是在固定的时间鸣叫，因此也有训练家拿它来代替钟表带出门。",
+        "zhHant": "總是在固定的時間鳴叫，因此也有訓練家拿牠來代替鐘錶帶出門。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "一直用单脚站立。即使受到攻击也不会用两只脚来稳住身体。",
+        "zhHant": "總是用單腳站立。即使受到攻擊也不會用兩隻腳來穩住身體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "由于换脚的速度太快了，谁也没有见过那个瞬间。每天会在同一时间鸣叫。",
+        "zhHant": "由於換腳的速度太快，還沒有人看過牠換腳的瞬間。每天都會在同一時間鳴叫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "不管在什么时候，体内的生物钟都准确无比，会用固定的节奏倾斜头部。",
+        "zhHant": "不管什麼時候，體內的生理時鐘都精準無比，會以固定的間隔傾斜頭部。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "因为它能够准确报时，所以在某些国家它被当成通晓世界真理的智慧之神。",
+        "zhHant": "由於能準確地報時，因此在某些國家被視為是明白世間一切事理的智慧之神。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "咕咕",
+        "sprite": "163Hoothoot",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "猫头夜鹰",
+        "sprite": "164Noctowl",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "hoothoot-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Gotta Catch 'Em All第六期的咕咕",
+      "levelText": "10",
+      "originalTrainer": "トウキョー ， オーサカ ， ナゴヤ\nフクオカ ， ヨコハマ ， サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年4月22日~2006年5月7日",
+      "details": "雄性",
+      "contextLabels": [
+        "一般",
+        "飞行"
+      ],
+      "fields": [
+        "Gotta Catch 'Em All第六期的咕咕",
+        "10",
+        "トウキョー ， オーサカ ， ナゴヤ\nフクオカ ， ヨコハマ ， サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年4月22日~2006年5月7日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "163Hoothoot Dream.png",
+    "163Hoothoot Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 30,
+      "defense": 30,
+      "specialAttack": 36,
+      "specialDefense": 56,
+      "speed": 50
+    },
+    "baseStatTotal": 262,
+    "abilityPool": [
+      "不眠",
+      "锐利目光",
+      "有色眼镜"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "咕咕",
+    "sourceName": "0163-hoothoot.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

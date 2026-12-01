@@ -1,0 +1,532 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "chansey",
+  "nationalDex": 113,
+  "pageTitle": "吉利蛋",
+  "names": {
+    "zh": "吉利蛋",
+    "ja": "ラッキー",
+    "en": "Chansey"
+  },
+  "category": "蛋宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 1.1,
+  "weightKg": 34.6,
+  "abilities": [
+    {
+      "name": "自然回复",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "天恩",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "治愈之心",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "妖精"
+  ],
+  "catchRate": 30,
+  "baseExperience": 255,
+  "eggCycles": 40,
+  "genderCode": 254,
+  "color": "粉红",
+  "summary": "吉利蛋有粉色的蛋形身体。它在头的两侧有头发状的伸出物。吉利蛋还有短手和短尾巴。吉利蛋身体的下部比较胖，牠的腹部有一个口袋，口袋中还有一颗蛋。吉利蛋只有雌性，没有与牠对应的雄性宝可梦。",
+  "baseStats": {
+    "values": {
+      "hp": 250,
+      "attack": 5,
+      "defense": 5,
+      "specialAttack": 35,
+      "specialDefense": 105,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 450
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "１天能生好几个蛋。这些蛋不但营养丰富，而且好像非常好吃。",
+        "zhHant": "１天能生好幾顆蛋。這些蛋不但營養豐富，而且似乎非常美味。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "稀少而怕生的宝可梦，据说会为能够捉到它的人带来幸运。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "性格温柔的宝可梦，当它看到受伤的宝可梦时，会把营养丰富的蛋分给对方。",
+        "zhHant": "性情溫和善良的寶可夢。只要看到有誰受傷了，就會把營養豐富的蛋分給對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "不想让自己带着的蛋被打破，走起路来小心谨慎。然而逃跑时却是极为快速。",
+        "zhHant": "為了避免蛋被打破，走起路來小心謹慎。然而逃跑速度卻是快之無比。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "由于数量减少变得难以捕捉，据说会给收服牠的训练家带来幸福。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "为了得到营养丰富的蛋而想要抓牠的人很多，但几乎见不到牠的身影。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "每天都会生出富含营养的蛋。十分可口，就连没有食欲的人都会一口吃掉。",
+        "zhHant": "每天都會生下營養豐富的蛋。牠的蛋十分可口，就連沒有食慾的人都會忍不住一口吃掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "１天能生好几个蛋。这些蛋不但营养丰富，而且好像非常好吃。",
+        "zhHant": "１天能生好幾顆蛋。這些蛋不但營養豐富，而且似乎非常美味。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "稀少而怕生的宝可梦，据说会为能够捉到它的人带来幸运。"
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "据说能够带来幸福。性格温柔的宝可梦，会把蛋分给受伤的人。",
+        "zhHant": "據說能夠帶來幸福，個性溫柔的寶可夢。會把蛋分給受傷的人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "１天能生好几颗蛋。不会把蛋分给内心邪恶的坏蛋。",
+        "zhHant": "１天能生好幾顆蛋。絕對不會把蛋分給存心不良的壞蛋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "性格温柔的宝可梦，会生出营养丰富的蛋分给受伤的宝可梦和人类。",
+        "zhHant": "心地很善良的寶可夢，會生出營養滿分的蛋分給受傷的寶可夢和人類。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "不想让自己带着的蛋被打破，走起路来小心谨慎。然而逃跑时却是极为快速。",
+        "zhHant": "為了避免蛋被打破，走起路來小心謹慎。然而逃跑速度卻是快之無比。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "由于数量减少变得难以捕捉，据说会给收服牠的训练家带来幸福。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "性格温柔的宝可梦，会生出营养丰富的蛋分给受伤的宝可梦和人类。",
+        "zhHant": "心地很善良的寶可夢，會生出營養滿分的蛋分給受傷的寶可夢和人類。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "性格温柔的宝可梦，会生出营养丰富的蛋分给受伤的宝可梦和人类。",
+        "zhHant": "心地很善良的寶可夢，會生出營養滿分的蛋分給受傷的寶可夢和人類。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "据说能够带来幸福。性格温柔的宝可梦，会把蛋分给受伤的人。",
+        "zhHant": "據說能夠帶來幸福，個性溫柔的寶可夢。會把蛋分給受傷的人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "１天能生好几个蛋。这些蛋不但营养丰富，而且好像非常好吃。",
+        "zhHant": "１天能生好幾顆蛋。這些蛋不但營養豐富，而且似乎非常美味。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "每天都会生出富含营养的蛋。十分可口，就连没有食欲的人都会一口吃掉。",
+        "zhHant": "每天都會生下營養豐富的蛋。牠的蛋十分可口，就連沒有食慾的人都會忍不住一口吃掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "吉利蛋生下的蛋饱含丰富的营养。是许多宝可梦非常爱吃的东西。",
+        "zhHant": "吉利蛋生下的蛋飽含豐富的營養。是許多寶可夢非常愛吃的東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "因为是数量稀少而且逃跑很快的宝可梦，所以能找到它的人运气相当不错。",
+        "zhHant": "因為是數量稀少而且逃跑很快的寶可夢，所以能找到牠的人運氣相當不錯。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "其他宝可梦盯上了它那既美味又营养的蛋，在这追逐的过程中，它逃跑的速度好像变快了。",
+        "zhHant": "因為其他寶可夢盯上了牠營養又美味的蛋，牠的腳程似乎在逃跑的過程中變快了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "经历了一段以夺取它腹部的蛋为目标的滥捕历史后，它的数量已经变得非常稀少。",
+        "zhHant": "由於曾有過以奪取牠腹部的蛋為目的而加以濫捕的歷史，所以牠的數量非常稀少。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "性格温柔的宝可梦，当它看到受伤的宝可梦时，会把营养丰富的蛋分给对方。",
+        "zhHant": "性情溫和善良的寶可夢。只要看到有誰受傷了，就會把營養豐富的蛋分給對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "蛋不仅营养满分，还十分美味。被当做高级食材使用。",
+        "zhHant": "牠的蛋不僅營養豐富，而且非常美味。因此被視為是高級的食材。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "原本动作迟缓。为了保护蛋不被抢走，逃跑的速度才变快了。",
+        "zhHant": "原本動作遲緩。但為了從盯上蛋的傢伙們手裡保護蛋，逃跑的速度就變快了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "据说能够带来幸福。性格温柔的宝可梦，会把蛋分给受伤的人。",
+        "zhHant": "據說能夠帶來幸福，個性溫柔的寶可夢。會把蛋分給受傷的人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "１天能生好几颗蛋。不会把蛋分给内心邪恶的坏蛋。",
+        "zhHant": "１天能生好幾顆蛋。絕對不會把蛋分給存心不良的壞蛋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "天性善良，会将蛋分给伤者。此蛋营养丰富且滋味鲜美，有着“不求医”的别称。",
+        "zhHant": "心性善良，會將蛋分給傷者。此蛋營養豐富且滋味鮮美，有著不求醫的別名。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "性格温柔的宝可梦，会生出营养丰富的蛋分给受伤的宝可梦和人类。",
+        "zhHant": "心地很善良的寶可夢，會生出營養滿分的蛋分給受傷的寶可夢和人類。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "不想让自己带着的蛋被打破，走起路来小心谨慎。然而逃跑时却是极为快速。",
+        "zhHant": "為了避免蛋被打破，走起路來小心謹慎。然而逃跑速度卻是快之無比。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Incense",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小福蛋",
+        "sprite": "440Happiny",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "吉利蛋",
+        "sprite": "113Chansey",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Held",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "幸福蛋",
+        "sprite": "242Blissey",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "chansey-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的吉利蛋",
+      "levelText": "5",
+      "originalTrainer": "主角\nトウキョー\nオーサカ\nナゴヤ\nフクオカ\nヨコハマ\nサッポロ",
+      "games": "GSC\nRSEFRLG",
+      "region": "美日版",
+      "period": "2002年8月9日~2002年8月29日sup/2\n2006年1月14日~2006年1月29日sup/3",
+      "details": "蛋，甜甜香气sup/2",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的吉利蛋",
+        "5",
+        "主角\nトウキョー\nオーサカ\nナゴヤ\nフクオカ\nヨコハマ\nサッポロ",
+        "GSC\nRSEFRLG",
+        "美日版",
+        "2002年8月9日~2002年8月29日sup/2\n2006年1月14日~2006年1月29日sup/3",
+        "蛋，甜甜香气sup/2"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "chansey-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "祈愿蛋活动|周期活动的吉利蛋",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "FRLG",
+      "region": "美版",
+      "period": "2004年12月16日~2005年1月2日",
+      "details": "蛋，哈欠、祈愿",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "祈愿蛋活动|周期活动的吉利蛋",
+        "5",
+        "主角",
+        "FRLG",
+        "美版",
+        "2004年12月16日~2005年1月2日",
+        "蛋，哈欠、祈愿"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "chansey-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "生日的吉利蛋",
+      "levelText": "1",
+      "originalTrainer": "ポケセン",
+      "games": "LPLE",
+      "region": "日版",
+      "period": "2018年11月16日~2019年11月14日",
+      "details": "慢吞吞，庆祝",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "生日的吉利蛋",
+        "1",
+        "ポケセン",
+        "LPLE",
+        "日版",
+        "2018年11月16日~2019年11月14日",
+        "慢吞吞，庆祝"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "chansey-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "美仕唐纳滋的吉利蛋",
+      "levelText": "7",
+      "originalTrainer": "ミスド",
+      "games": "SWSH",
+      "region": "日版",
+      "period": "2020年12月4日~2021年2月5日",
+      "details": "携带幸运蛋",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "美仕唐纳滋的吉利蛋",
+        "7",
+        "ミスド",
+        "SWSH",
+        "日版",
+        "2020年12月4日~2021年2月5日",
+        "携带幸运蛋"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "113Chansey Dream.png",
+    "113Chansey Dream 1.png",
+    "113Chansey Dream 2.png",
+    "113Chansey Dream 3.png",
+    "113Chansey Dream 4.png",
+    "113Chansey Dream 5.png",
+    "113Chansey Dream 6.png",
+    "113Chansey Dream 7.png",
+    "113Chansey Dream 8.png",
+    "113Chansey Dream 9.png",
+    "113Chansey Dream 10.png",
+    "113Chansey Dream 11.png",
+    "113Chansey Dream 12.png",
+    "113Chansey Dream 13.png",
+    "113Chansey Dream 14.png",
+    "113Chansey Dream 15.png",
+    "113Chansey Dream 16.png",
+    "113Chansey Dream 17.png",
+    "113Chansey Dream 18.png",
+    "113Chansey Dream 19.png",
+    "113Chansey Dream 20.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 250,
+      "attack": 5,
+      "defense": 5,
+      "specialAttack": 35,
+      "specialDefense": 105,
+      "speed": 50
+    },
+    "baseStatTotal": 450,
+    "abilityPool": [
+      "自然回复",
+      "天恩",
+      "治愈之心"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "吉利蛋",
+    "sourceName": "0113-chansey.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "kecleon",
+  "nationalDex": 352,
+  "pageTitle": "变隐龙",
+  "names": {
+    "zh": "变隐龙",
+    "ja": "カクレオン",
+    "en": "Kecleon"
+  },
+  "category": "变色宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 1,
+  "weightKg": 22,
+  "abilities": [
+    {
+      "name": "变色",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "變幻自如",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 200,
+  "baseExperience": 132,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "变隐龙就像变色龙，牠全身都是绿色，腹部有红色的斑纹，有一条卷卷的尾巴。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 90,
+      "defense": 70,
+      "specialAttack": 60,
+      "specialDefense": 120,
+      "speed": 40
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 440
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "能够通过自由地改变身体颜色，和周围的景色融为一体。只有腹部的锯齿状花纹不会改变。",
+        "zhHant": "能夠自由地改變身體顏色，藉此和周圍的景色融為一體。只有腹部的鋸齒狀花紋無法改變。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "将身体的颜色变得和周围景色相同，神不知鬼不觉地靠近猎物。能把舌头伸得长长的，飞快地捕捉猎物。",
+        "zhHant": "將身體的顏色變得和周圍景色相同，神不知鬼不覺地靠近獵物。能用伸得長長的舌頭飛快地捕捉獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "具有能让身体颜色配合周围景色变化之能力的宝可梦。只要受惊就会回到原来的颜色。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "能够改变身体的颜色，同周围的景色融为一体。开心或悲伤的时候也会改变颜色。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "拥有能自由改变身体颜色的能力。只有位于腹部的锯齿状花纹不会发生改变。",
+        "zhHant": "擁有自由改變體色的能力。只有肚子上的鋸齒狀花紋不會發生變化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "改变身体颜色，融入景色中，悄悄地靠近猎物。但腹部的花纹是不会消失的。",
+        "zhHant": "能夠改變體色，融入景色中，悄悄地靠近獵物。但腹部的花紋是不會消失的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "拥有能自由改变身体颜色的能力。只有位于腹部的锯齿状花纹不会发生改变。",
+        "zhHant": "擁有自由改變體色的能力。只有肚子上的鋸齒狀花紋不會發生變化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "拥有能自由改变身体颜色的能力。只有位于腹部的锯齿状花纹不会发生改变。",
+        "zhHant": "擁有自由改變體色的能力。只有肚子上的鋸齒狀花紋不會發生變化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "拥有能自由改变身体颜色的能力。只有位于腹部的锯齿状花纹不会发生改变。",
+        "zhHant": "擁有自由改變體色的能力。只有肚子上的鋸齒狀花紋不會發生變化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "改变身体颜色，融入景色中，悄悄地靠近猎物。但腹部的花纹是不会消失的。",
+        "zhHant": "能夠改變體色，融入景色中，悄悄地靠近獵物。但腹部的花紋是不會消失的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "能够通过自由地改变身体颜色，和周围的景色融为一体。只有腹部的锯齿状花纹不会改变。",
+        "zhHant": "能夠自由地改變身體顏色，藉此和周圍的景色融為一體。只有腹部的鋸齒狀花紋無法改變。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "将身体的颜色变得和周围景色相同，神不知鬼不觉地靠近猎物。能把舌头伸得长长的，飞快地捕捉猎物。",
+        "zhHant": "將身體的顏色變得和周圍景色相同，神不知鬼不覺地靠近獵物。能用伸得長長的舌頭飛快地捕捉獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "能改变身体的颜色，融入周围景色中。如果长时间不管它，就会闹别扭不现身。",
+        "zhHant": "能改變體色，融入周圍的景色中。如果長時間不去理會牠，牠就會鬧彆扭而不肯現身。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "在不隐身的时候，身体的颜色也会随着心情和状态改变。颜色越浓的时候越有精神。",
+        "zhHant": "就算是在不需要隱身的時候，體色也會隨心情和身體狀態而改變。顏色越濃代表牠越有活力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "拥有能自由改变身体颜色的能力。只有位于腹部的锯齿状花纹不会发生改变。",
+        "zhHant": "擁有自由改變體色的能力。只有肚子上的鋸齒狀花紋不會發生變化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "改变身体颜色，融入景色中，悄悄地靠近猎物。但腹部的花纹是不会消失的。",
+        "zhHant": "能夠改變體色，融入景色中，悄悄地靠近獵物。但腹部的花紋是不會消失的。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "变隐龙",
+        "sprite": "352Kecleon",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "352Kecleon Dream.png",
+    "352Kecleon Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 90,
+      "defense": 70,
+      "specialAttack": 60,
+      "specialDefense": 120,
+      "speed": 40
+    },
+    "baseStatTotal": 440,
+    "abilityPool": [
+      "变色",
+      "變幻自如"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "变隐龙",
+    "sourceName": "0352-kecleon.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

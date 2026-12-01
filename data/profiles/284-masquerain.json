@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "masquerain",
+  "nationalDex": 284,
+  "pageTitle": "雨翅蛾",
+  "names": {
+    "zh": "雨翅蛾",
+    "ja": "アメモース",
+    "en": "Masquerain"
+  },
+  "category": "眼珠宝可梦",
+  "types": [
+    "bug",
+    "flying"
+  ],
+  "typeNames": [
+    "虫",
+    "飞行"
+  ],
+  "heightM": 0.8,
+  "weightKg": 3.6,
+  "abilities": [
+    {
+      "name": "威吓",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "紧张感",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "虫"
+  ],
+  "catchRate": 75,
+  "baseExperience": 128,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "雨翅蛾有明亮的蓝色身体，四只菱形的翅膀。雨翅蛾头部的形状类似于拉长的水滴，牠有粉色的脸、圆圆的黑眼睛和白色的瞳孔。牠有着长有眼珠花纹的粉色触角。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 60,
+      "defense": 62,
+      "specialAttack": 100,
+      "specialDefense": 82,
+      "speed": 80
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 454
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "会用触角上的眼珠花纹威吓敌人。能用４根翅膀像直升机一样在空中前后左右自由移动。",
+        "zhHant": "會用觸角上的眼珠花紋威嚇敵人。能用４片翅膀像直升機一樣在空中前後左右自由移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "据说怒目而视般的眼珠花纹看起来悲伤且下垂的时候，就是傍晚要下雨的前兆。",
+        "zhHant": "據說像是發怒表情的眼珠花紋看起來很悲傷地垂下來時，就是午後會下雷陣雨的前兆。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "会用巨大的眼球花纹来威吓敌人。由于一旦被雨淋湿的话会无法飞行，因此会到大树或屋檐下躲雨。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "如果淋到雨，独特的眼珠花纹触角就会变重，使它连飞都飞不起来。",
+        "zhHant": "一旦被雨淋濕，獨特的眼珠花紋觸角就會變重，使牠連飛都飛不起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "有着长有眼珠花纹的触角。能用４根翅膀浮在空中，并向前后左右移动。",
+        "zhHant": "有著長有眼珠花紋的觸角。能用４片翅膀浮在空中，向前後左右移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "能用４根翅膀浮在空中，并前后左右自由地飞来飞去。",
+        "zhHant": "能用４片翅膀浮在空中，並前後左右自在地飛來飛去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "有着长有眼珠花纹的触角。能用４根翅膀浮在空中，并向前后左右移动。",
+        "zhHant": "有著長有眼珠花紋的觸角。能用４片翅膀浮在空中，向前後左右移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "有着长有眼珠花纹的触角。能用４根翅膀浮在空中，并向前后左右移动。",
+        "zhHant": "有著長有眼珠花紋的觸角。能用４片翅膀浮在空中，向前後左右移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "有着长有眼珠花纹的触角。能用４根翅膀浮在空中，并向前后左右移动。",
+        "zhHant": "有著長有眼珠花紋的觸角。能用４片翅膀浮在空中，向前後左右移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "能用４根翅膀浮在空中，并前后左右自由地飞来飞去。",
+        "zhHant": "能用４片翅膀浮在空中，並前後左右自在地飛來飛去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会用触角上的眼珠花纹威吓敌人。能用４根翅膀像直升机一样在空中前后左右自由移动。",
+        "zhHant": "會用觸角上的眼珠花紋威嚇敵人。能用４片翅膀像直升機一樣在空中前後左右自由移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "据说怒目而视般的眼珠花纹看起来悲伤且下垂的时候，就是傍晚要下雨的前兆。",
+        "zhHant": "據說像是發怒表情的眼珠花紋看起來很悲傷地垂下來時，就是午後會下雷陣雨的前兆。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "用触角上的眼珠花纹威吓敌人。用４根翅膀前后左右灵活飞行。",
+        "zhHant": "用觸角上的眼珠花紋威嚇敵人。用４根翅膀前後左右靈活飛行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "翅膀和触角很怕湿气。雨后会朝着太阳的方向晒干身体。",
+        "zhHant": "翅膀和觸角很怕濕氣。雨後會朝著太陽的方向曬乾身體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "会用眼珠花纹威吓敌人。如果这样不起作用，就会挥动４根翅膀，灵活地四处逃窜。",
+        "zhHant": "會用眼珠花紋威嚇敵人。如果威嚇起不了作用，就會用４片翅膀靈活地四處竄逃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "像薄薄的翅膀一样的触角很容易吸收湿气。雨天会静静地待在树洞等地方度过。",
+        "zhHant": "薄薄翅膀般的觸角很容易吸收濕氣。下雨天會靜靜待在樹洞之類的地方度過。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "有着长有眼珠花纹的触角。能用４根翅膀浮在空中，并向前后左右移动。",
+        "zhHant": "有著長有眼珠花紋的觸角。能用４片翅膀浮在空中，向前後左右移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "能用４根翅膀浮在空中，并前后左右自由地飞来飞去。",
+        "zhHant": "能用４片翅膀浮在空中，並前後左右自在地飛來飛去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "如果淋到雨，独特的眼珠花纹触角就会变重，使它连飞都飞不起来。",
+        "zhHant": "一旦被雨淋濕，獨特的眼珠花紋觸角就會變重，使牠連飛都飛不起來。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "溜溜糖球",
+        "sprite": "283Surskit",
+        "types": [
+          "bug",
+          "water"
+        ],
+        "typeNames": [
+          "虫",
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "雨翅蛾",
+        "sprite": "284Masquerain",
+        "types": [
+          "bug",
+          "flying"
+        ],
+        "typeNames": [
+          "虫",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 22,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "284Masquerain Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 60,
+      "defense": 62,
+      "specialAttack": 100,
+      "specialDefense": 82,
+      "speed": 80
+    },
+    "baseStatTotal": 454,
+    "abilityPool": [
+      "威吓",
+      "紧张感"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "雨翅蛾",
+    "sourceName": "0284-masquerain.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

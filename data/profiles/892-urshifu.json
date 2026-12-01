@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "urshifu",
+  "nationalDex": 892,
+  "pageTitle": "武道熊师",
+  "names": {
+    "zh": "武道熊師",
+    "ja": "ウーラオス",
+    "en": "Urshifu"
+  },
+  "category": "拳法宝可梦",
+  "types": [
+    "fighting",
+    "dark"
+  ],
+  "typeNames": [
+    "格斗",
+    "恶"
+  ],
+  "heightM": 1.9,
+  "weightKg": 105,
+  "abilities": [
+    {
+      "name": "无形拳",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": 275,
+  "eggCycles": 120,
+  "genderCode": 31,
+  "color": "灰",
+  "summary": "武道熊师的一击流和连击流两种形态在体型上没有很大区别，都有比较魁梧的身躯以及整体的颜色花纹。二者最直接的差异在于头部的毛发分布以及颜色，一击流的武道熊师毛发是翘起来的。一击流头上的体毛上扬，动作强硬，连击流头上的头带似的体毛则是往前向下垂的，而且头部周边的花纹是白色的，它经常做出的动作就是一脚翘起的准备攻击动作，动作相对较为轻柔。",
+  "baseStats": {
+    "values": {
+      "hp": 100,
+      "attack": 130,
+      "defense": 100,
+      "specialAttack": 63,
+      "specialDefense": 60,
+      "speed": 97
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 550
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "一击必杀是它的信条。飞冲到对方的怀中，用自己经过千锤百炼的拳头一拳击入。",
+        "zhHant": "一擊必殺是牠的信念。會衝進對手的懷裡，不留情地用千錘百煉的拳頭給予一擊。",
+        "plain": "（一击流）（连击流）（一击流超极巨化）（连击流超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "生活在遥远地区的山岳地带。通过在断崖绝壁上奔跑来锻炼腰腿，磨炼招式。",
+        "zhHant": "棲息在遙遠地區的山岳地帶。會在斷崖絕壁上來回奔跑鍛鍊下盤，磨練招式。",
+        "plain": "（一击流）（连击流）（一击流超极巨化）（连击流超极巨化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "熊徒弟",
+        "sprite": "891Kubfu",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格鬥"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "武道熊師",
+        "sprite": "892Urshifu-Single Strike",
+        "types": [
+          "fighting",
+          "dark"
+        ],
+        "typeNames": [
+          "格鬥",
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Other",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "892Urshifu-Single Strike.png",
+    "892Urshifu-Rapid Strike.png",
+    "892Urshifu-Single StrikeGigantamax.png",
+    "892Urshifu-Rapid StrikeGigantamax.png",
+    "892Urshifu-Rapid Strike Dream.png",
+    "892Urshifu-Rapid Strike Dream 1.png",
+    "892Urshifu-Rapid StrikeGigantamax Dream.png",
+    "892Urshifu-Single Strike Dream.png",
+    "892Urshifu-Single Strike Dream 1.png",
+    "892Urshifu-Single StrikeGigantamax Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 100,
+      "attack": 130,
+      "defense": 100,
+      "specialAttack": 63,
+      "specialDefense": 60,
+      "speed": 97
+    },
+    "baseStatTotal": 550,
+    "abilityPool": [
+      "无形拳"
+    ],
+    "speciesTags": [
+      "legendary",
+      "gigantamax"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "武道熊师",
+    "sourceName": "0892-urshifu.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

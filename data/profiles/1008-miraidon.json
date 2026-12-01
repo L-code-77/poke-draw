@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "miraidon",
+  "nationalDex": 1008,
+  "pageTitle": "密勒顿",
+  "names": {
+    "zh": "密勒頓",
+    "ja": "ミライドン",
+    "en": "Miraidon"
+  },
+  "category": "悖谬宝可梦",
+  "types": [
+    "electric",
+    "dragon"
+  ],
+  "typeNames": [
+    "电",
+    "龙"
+  ],
+  "heightM": 3.5,
+  "weightKg": 240,
+  "abilities": [
+    {
+      "name": "强子引擎",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 3,
+  "baseExperience": null,
+  "eggCycles": 50,
+  "genderCode": 255,
+  "color": "紫",
+  "summary": "密勒顿似乎就是古老的书籍中提及的铁大蛇，传说它曾用雷电将大地变为灰烬。它与摩托蜥有着相似的印象，但强大与冷酷的程度远超摩托蜥。关于它的详情尚且不明，密勒顿这个名字是由发现它的博士命名而来。它拥有连人格都能看穿的观察力和洞察力，虽然似乎已经适应了人类，但还是会严格地挑选对手。它拥有沉着冷静的特质，在战斗中会预测对手的行动，攻击对手的弱点。它的表情很少发生变化，只能看到眼球的颜色和瞳孔的变化。但这些变化也没有生机，应该很难解读它感情的细微表现。当它处于完整模式时，面对地上的敌人总是会浮在有利的位置来进行牵制。它用爪子和牙齿发出的攻击会带电，而且不管对手的身体有多结实，都能利用摔尾巴时由内部器官产生的能量将对手一击至晕。\n{|class=\"bd-龍 bgl-電 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-電 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-電 bw-2\"|64px||class=\"bgwhite roundy bl-電 bw-2\"|64px||class=\"bgwhite roundy bl-電 bw-2\"|64px||class=\"bgwhite roundy bl-電 bw-2\"|64px||class=\"bgwhite roundy bl-電 bw-2\"|64px\n|-\n|colspan=10|\n|-\n|class=\"bgwhite roundy bl-電 bw-2\"|64px\n|-\n|colspan=10|\n|-\n|class=\"bgwhite roundy bl-電 bw-2\"|64px\n|-\n|colspan=10|\n|-\n|class=\"bgwhite roundy bl-電 bw-2\"|64px\n|-\n|colspan=10|\n|-\n|class=\"bgwhite roundy bl-電 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 100,
+      "attack": 85,
+      "defense": 100,
+      "specialAttack": 135,
+      "specialDefense": 115,
+      "speed": 135
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 670
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "关于它的详情尚且不明。与摩托蜥有着相似的印象，但强大与冷酷的程度远超摩托蜥。",
+        "zhHant": "詳情目前仍然不明。雖然給人貌似摩托蜥的印象，但力量和冷酷的程度可說是天壤之別。",
+        "plain": "（完整模式）（受限模式）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "它似乎就是古老的书籍中提及的铁大蛇。传说它曾用雷电将大地变为灰烬。",
+        "zhHant": "牠似乎就是古書裡所提及的鐵大蛇。傳說牠曾用雷電將大地化成了一片灰。",
+        "plain": "（完整模式）（受限模式）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "密勒顿",
+        "sprite": "1008Miraidon",
+        "types": [
+          "electric",
+          "dragon"
+        ],
+        "typeNames": [
+          "电",
+          "龙"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "miraidon-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "异色的乐园守护龙活动#异色的密勒顿|异色的密勒顿",
+      "levelText": "100",
+      "originalTrainer": "帕底亚",
+      "games": "Sc",
+      "region": "所有版本",
+      "period": "2025年9月26日~2025年10月23日",
+      "details": "异色，完整模式",
+      "contextLabels": [
+        "电",
+        "龙"
+      ],
+      "fields": [
+        "异色的乐园守护龙活动#异色的密勒顿|异色的密勒顿",
+        "100",
+        "帕底亚",
+        "Sc",
+        "所有版本",
+        "2025年9月26日~2025年10月23日",
+        "异色，完整模式"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "1008L cry.opus",
+    "1008Miraidon Dream.png",
+    "1008Miraidon Dream 1.png",
+    "1008Miraidon Dream 2.png",
+    "1008Miraidon Dream 4.png",
+    "1008Miraidon Dream 5.png",
+    "1008Miraidon-Glide Mode Dream.png",
+    "1008Miraidon-Low-Power Mode Dream.png",
+    "1008Miraidon-Drive Mode Dream.png",
+    "1008Miraidon-Aquatic Mode.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 100,
+      "attack": 85,
+      "defense": 100,
+      "specialAttack": 135,
+      "specialDefense": 115,
+      "speed": 135
+    },
+    "baseStatTotal": 670,
+    "abilityPool": [
+      "强子引擎"
+    ],
+    "speciesTags": [
+      "legendary",
+      "paradox",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "密勒顿",
+    "sourceName": "1008-miraidon.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

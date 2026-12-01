@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "wailord",
+  "nationalDex": 321,
+  "pageTitle": "吼鲸王",
+  "names": {
+    "zh": "吼鲸王",
+    "ja": "ホエルオー",
+    "en": "Wailord"
+  },
+  "category": "浮鲸宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 14.5,
+  "weightKg": 398,
+  "abilities": [
+    {
+      "name": "水幕",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "迟钝",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "压迫感",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "水中2"
+  ],
+  "catchRate": 60,
+  "baseExperience": 206,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "吼鯨王的背部以藍色為主，肚子和牙齒是白色，背上有四個白色的斑點，原型為藍鯨。它会以突出在海面的鼻孔来呼吸，只要一口气将空气吸进去的话，可以潜到3000米的深海里。",
+  "baseStats": {
+    "values": {
+      "hp": 170,
+      "attack": 90,
+      "defense": 45,
+      "specialAttack": 90,
+      "specialDefense": 45,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 500
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "已发现的最大的宝可梦。会悠然地在汪洋大海中游动，并用大嘴一口气吃掉大量的食物。",
+        "zhHant": "目前已知最大的寶可夢。會悠然地在汪洋大海中游動，並用大嘴一口氣吃掉大量的食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "为了追赶猎物会从水里跳起，并扬起大大的水花。成群结队起跳的样子十分震感。",
+        "zhHant": "會為了追趕獵物從水中跳起，並濺起大大的水花。成群結隊起跳的樣子充滿震撼力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "会以突出在海面的鼻孔来呼吸。只要一口气将空气吸进去的话，可以潜到3000米的深海里。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "最大的宝可梦。喜欢追赶成群的猎物，然后一口气吸进巨大的嘴巴吃掉。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "最大的宝可梦。不换气就可以下潜到３０００米的深度。",
+        "zhHant": "最大的寶可夢。不必換氣就能下潛到３０００公尺的深度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "体型最大的宝可梦，经常一大群一齐跳跃着追逐捕获猎物。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "最大的宝可梦。不换气就可以下潜到３０００米的深度。",
+        "zhHant": "最大的寶可夢。不必換氣就能下潛到３０００公尺的深度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "有时会让大大的身体在波浪上跳跃，并以此来产生冲击让对手昏迷。",
+        "zhHant": "有時會讓大大的身體在波浪上跳躍，藉此製造出衝擊讓對手昏迷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "有时会让大大的身体在波浪上跳跃，并以此来产生冲击让对手昏迷。",
+        "zhHant": "有時會讓大大的身體在波浪上跳躍，藉此製造出衝擊讓對手昏迷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "最大的宝可梦。不换气就可以下潜到３０００米的深度。",
+        "zhHant": "最大的寶可夢。不必換氣就能下潛到３０００公尺的深度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "已发现的最大的宝可梦。会悠然地在汪洋大海中游动，并用大嘴一口气吃掉大量的食物。",
+        "zhHant": "目前已知最大的寶可夢。會悠然地在汪洋大海中游動，並用大嘴一口氣吃掉大量的食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "为了追赶猎物会从水里跳起，并扬起大大的水花。成群结队起跳的样子十分震撼。",
+        "zhHant": "會為了追趕獵物從水中跳起，並濺起大大的水花。成群結隊起跳的樣子充滿震撼力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "有成群结队追逐猎物的习性。用大大的嘴巴将弱丁鱼群一口气尽数吞下。",
+        "zhHant": "有成群結隊追逐獵物的習性。會用大大的嘴巴將整群的弱丁魚一口氣吞下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "总之，因为超级巨大而受欢迎。观看吼鲸王在各地都是非常受欢迎的游览项目。",
+        "zhHant": "因為無比巨大而受歡迎。觀看吼鯨王的生態在各地都是非常受歡迎的遊覽項目。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "因为会吃太多的鱼宝可梦，所以数量增加过多的话，会被渔夫们驱赶。",
+        "zhHant": "因為會吃掉太多的魚寶可夢，一旦牠們的數量增加得太多，就會遭到漁夫們的驅趕。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "小小的吼吼鲸如果被巨牙鲨和破破舵轮袭击的话，群体伙伴就会团结一致来守护。",
+        "zhHant": "當體型小的吼吼鯨被巨牙鯊或破破舵輪襲擊時，群體的夥伴就會團結起來一起守護。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "有时会让大大的身体在波浪上跳跃，并以此来产生冲击让对手昏迷。",
+        "zhHant": "有時會讓大大的身體在波浪上跳躍，藉此製造出衝擊讓對手昏迷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "总之，因为超级巨大而受欢迎。观看吼鲸王在各地都是非常受欢迎的游览项目。",
+        "zhHant": "因為無比巨大而受歡迎。觀看吼鯨王的生態在各地都是非常受歡迎的遊覽項目。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "最大的宝可梦。不换气就可以下潜到３０００米的深度。",
+        "zhHant": "最大的寶可夢。不必換氣就能下潛到３０００公尺的深度。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "吼吼鲸",
+        "sprite": "320Wailmer",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "吼鲸王",
+        "sprite": "321Wailord",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 40,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "wailord-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2003年纽约ＰＣ的吼鲸王",
+      "levelText": "100",
+      "originalTrainer": "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+      "games": "RS",
+      "region": "美版",
+      "period": "2003年10月25日-2003年10月31日",
+      "details": null,
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "2003年纽约ＰＣ的吼鲸王",
+        "100",
+        "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+        "RS",
+        "美版",
+        "2003年10月25日-2003年10月31日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "wailord-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2003年纽约ＰＣ的吼鲸王",
+      "levelText": "50",
+      "originalTrainer": "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+      "games": "RS",
+      "region": "美版",
+      "period": "2003年10月25日-2003年10月31日",
+      "details": null,
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "2003年纽约ＰＣ的吼鲸王",
+        "50",
+        "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+        "RS",
+        "美版",
+        "2003年10月25日-2003年10月31日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "321Wailord Dream.png",
+    "321Wailord Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 170,
+      "attack": 90,
+      "defense": 45,
+      "specialAttack": 90,
+      "specialDefense": 45,
+      "speed": 60
+    },
+    "baseStatTotal": 500,
+    "abilityPool": [
+      "水幕",
+      "迟钝",
+      "压迫感"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "吼鲸王",
+    "sourceName": "0321-wailord.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

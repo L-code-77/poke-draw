@@ -1,0 +1,355 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "magmortar",
+  "nationalDex": 467,
+  "pageTitle": "鸭嘴炎兽",
+  "names": {
+    "zh": "鸭嘴炎兽",
+    "ja": "ブーバーン",
+    "en": "Magmortar"
+  },
+  "category": "爆炎宝可梦",
+  "types": [
+    "fire"
+  ],
+  "typeNames": [
+    "火"
+  ],
+  "heightM": 1.6,
+  "weightKg": 68,
+  "abilities": [
+    {
+      "name": "火焰之躯",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "干劲",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "人型"
+  ],
+  "catchRate": 30,
+  "baseExperience": 199,
+  "eggCycles": 25,
+  "genderCode": 63,
+  "color": "红",
+  "summary": "鸭嘴炎兽的体型更加肥硕，全身的毛发看起来就像是在燃烧一样，就连嘴里吐出的气息都在燃烧。它手臂的两端看起来就像是一个巨大的炮筒，其身上有着火焰缭绕一般的花纹。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 95,
+      "defense": 67,
+      "specialAttack": 125,
+      "specialDefense": 95,
+      "speed": 83
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 540
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "从手臂前端发射出摄氏２０００度的火球。以火山口作为自己的住所。",
+        "zhHant": "能從手腕前端射出攝氏２０００度的火球。以火山口作為自己的居所。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "喷射出高达2000摄氏度的火球时，身体会因为高温而稍稍变白。"
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "将摄氏２０００度的火球从手臂前端射出。就连嘴里吐出的气息都在燃烧。",
+        "zhHant": "從手腕前端射出攝氏２０００度的火球。就連口中吐出的氣息也燃燒著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "喷射出高达２０００摄氏度的火球时，身体会因为高温而稍稍变白。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "从手臂前端发射出摄氏２０００度的火球时，身体会因为高温而稍稍变白。",
+        "zhHant": "從手腕前端射出攝氏２０００度的火球時，身體會因高溫而微微泛白。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "从手臂前端发射出摄氏２０００度的火球。以火山口作为自己的住所。",
+        "zhHant": "能從手腕前端射出攝氏２０００度的火球。以火山口作為自己的居所。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "将摄氏２０００度的火球从手臂前端射出。就连嘴里吐出的气息都在燃烧。",
+        "zhHant": "從手腕前端射出攝氏２０００度的火球。就連口中吐出的氣息也燃燒著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "从手臂前端发射出摄氏２０００度的火球。以火山口作为自己的住所。",
+        "zhHant": "能從手腕前端射出攝氏２０００度的火球。以火山口作為自己的居所。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "将摄氏２０００度的火球从手臂前端射出。就连嘴里吐出的气息都在燃烧。",
+        "zhHant": "從手腕前端射出攝氏２０００度的火球。就連口中吐出的氣息也燃燒著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "栖息在火山口。据说一座火山只有一对鸭嘴炎兽。",
+        "zhHant": "棲息在火山口。據說１座火山只有一對鴨嘴炎獸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "从手腕处发射出摄氏２０００度的火球。连射时手腕会稍稍熔化。",
+        "zhHant": "從手部前端發射出攝氏２０００度的火球。連發時手會稍稍熔化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "至今仍依靠鸭嘴炎兽的火焰来加工金属的工厂也不少。",
+        "zhHant": "至今仍有不少的工廠是依靠鴨嘴炎獸的火焰來對金屬進行加工。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "发射出火球，一招制敌。因为会把对方弄得焦黑，所以在捕捉猎物时不会使用。",
+        "zhHant": "會發射火球解決敵人。因為火球會把對手燒成焦炭，所以在捕捉獵物時不會使用。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "大口吸气之后腹中的火焰就会烧得更旺，达到摄氏２０００度。",
+        "zhHant": "大口吸氣時，肚子裡的火焰就會燃燒得更旺盛，達到攝氏２０００度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "由于栖息在火山口，因此身体逐渐变得像火山一样，还长着类似岩浆库的器官。",
+        "zhHant": "長久棲息在火山口，使得牠的身體變得像是一座火山，甚至擁有類似岩漿庫的器官。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "从手臂前端发射出摄氏２０００度的火球。以火山口作为自己的住所。",
+        "zhHant": "能從手腕前端射出攝氏２０００度的火球。以火山口作為自己的居所。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "凭借奇异的道具进化而成。从筒状的手臂发射出的火球有着可在瞬间融化铁锅的高温。",
+        "zhHant": "憑藉奇異的道具進化而成。從筒狀的手臂發射出的火球有著可在瞬間熔化鐵鍋的高溫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "从手臂前端发射出摄氏２０００度的火球时，身体会因为高温而稍稍变白。",
+        "zhHant": "從手腕前端射出攝氏２０００度的火球時，身體會因高溫而微微泛白。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "栖息在火山口。据说一座火山只有一对鸭嘴炎兽。",
+        "zhHant": "棲息在火山口。據說１座火山只有一對鴨嘴炎獸。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Baby",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "鸭嘴宝宝",
+        "sprite": "240Magby",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "鸭嘴火兽",
+        "sprite": "126Magmar",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "鸭嘴炎兽",
+        "sprite": "467Magmortar",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "magmortar-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "对战革命的鴨嘴炎獸",
+      "levelText": "50",
+      "originalTrainer": "PKTOPIA",
+      "games": "DPPtHGSS",
+      "region": "美欧版",
+      "period": "2007年6月25日~至今\n2007年12月7日~至今",
+      "details": "雌性，携带木炭",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "对战革命的鴨嘴炎獸",
+        "50",
+        "PKTOPIA",
+        "DPPtHGSS",
+        "美欧版",
+        "2007年6月25日~至今\n2007年12月7日~至今",
+        "雌性，携带木炭"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "magmortar-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "最强宝可梦第二名的鴨嘴炎獸",
+      "levelText": "50",
+      "originalTrainer": "さいきょう",
+      "games": "DP",
+      "region": "日版",
+      "period": "2007年12月1日~2007年12月14日",
+      "details": "雄性，携带木炭",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "最强宝可梦第二名的鴨嘴炎獸",
+        "50",
+        "さいきょう",
+        "DP",
+        "日版",
+        "2007年12月1日~2007年12月14日",
+        "雄性，携带木炭"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "467Magmortar Dream.png",
+    "467Magmortar Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 95,
+      "defense": 67,
+      "specialAttack": 125,
+      "specialDefense": 95,
+      "speed": 83
+    },
+    "baseStatTotal": 540,
+    "abilityPool": [
+      "火焰之躯",
+      "干劲"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "鸭嘴炎兽",
+    "sourceName": "0467-magmortar.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

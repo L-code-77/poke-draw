@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "stonjourner",
+  "nationalDex": 874,
+  "pageTitle": "巨石丁",
+  "names": {
+    "zh": "巨石丁",
+    "ja": "イシヘンジン",
+    "en": "Stonjourner"
+  },
+  "category": "巨石宝可梦",
+  "types": [
+    "rock"
+  ],
+  "typeNames": [
+    "岩石"
+  ],
+  "heightM": 2.5,
+  "weightKg": 520,
+  "abilities": [
+    {
+      "name": "能量点",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 60,
+  "baseExperience": 165,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "巨石丁身体由大大小小各种各样的岩石构成，能像活动手脚那样活动各块岩石来行动。石头上有深色的斑块。它的腿部比较粗壮庞大，擅长强而有力的踢技。腿的底部是棕色的，并且有灰色的符号状突起。",
+  "baseStats": {
+    "values": {
+      "hp": 100,
+      "attack": 125,
+      "defense": 135,
+      "specialAttack": 20,
+      "specialDefense": 20,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 470
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "伫立在大草原里，每天眺望着日升日落。擅长强而有力的踢技。",
+        "zhHant": "佇立在大草原上，每天眺望著日升日落。擅長強而有力的踢技。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "每年会有一天，它们会在特定的时间突然出现，聚集在一起排成一个圈。",
+        "zhHant": "每年會有一天，牠們會在特定的時間突然出現，聚集在一起排成一個圈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "在距离它生息地很远的地方，有岩盘和它身体的岩石成分是一致的。",
+        "zhHant": "在距離牠棲息地很遠的地方，有岩盤和牠身體的岩石成分一致。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "每天眺望着日升日落。会用超过２００公斤的双脚悠然自得地在草原上阔步。",
+        "zhHant": "每天眺望著日升日落。會用超過２００公斤的雙腳悠然自得地闊步在草原上。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "巨石丁",
+        "sprite": "874Stonjourner",
+        "types": [
+          "rock"
+        ],
+        "typeNames": [
+          "岩石"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "stonjourner-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "平时无法见到的宝可梦在活动特设的太晶团体战登场！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年2月16日~2024年2月19日",
+      "details": null,
+      "contextLabels": [
+        "岩石",
+        "岩石"
+      ],
+      "fields": [
+        "SV",
+        "平时无法见到的宝可梦在活动特设的太晶团体战登场！",
+        "随机",
+        "2024年2月16日~2024年2月19日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "874Stonjourner Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 100,
+      "attack": 125,
+      "defense": 135,
+      "specialAttack": 20,
+      "specialDefense": 20,
+      "speed": 70
+    },
+    "baseStatTotal": 470,
+    "abilityPool": [
+      "能量点"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "巨石丁",
+    "sourceName": "0874-stonjourner.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "lampent",
+  "nationalDex": 608,
+  "pageTitle": "灯火幽灵",
+  "names": {
+    "zh": "燈火幽靈",
+    "ja": "ランプラー",
+    "en": "Lampent"
+  },
+  "category": "油灯宝可梦",
+  "types": [
+    "ghost",
+    "fire"
+  ],
+  "typeNames": [
+    "幽灵",
+    "火"
+  ],
+  "heightM": 0.6,
+  "weightKg": 13,
+  "abilities": [
+    {
+      "name": "引火",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "火焰之躯",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "<!--踩影-->穿透",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "不定形"
+  ],
+  "catchRate": 90,
+  "baseExperience": 130,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黑",
+  "summary": "灯火幽灵有黑色帽子状的头部，顶部有一个尖端，样子像灯罩。牠仅有的面部特征是两个明亮的黄色眼睛。牠的玻璃头部里面有蓝色的火焰。牠有两只长长的摆动着的手臂，没有手指。牠的身体很小，在底部有一个较小的灯托。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 40,
+      "defense": 60,
+      "specialAttack": 95,
+      "specialDefense": 60,
+      "speed": 55
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 370
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "被视为不吉的宝可梦而受到畏惧。会为了寻求死者的灵魂而在街上徘徊。",
+        "zhHant": "被視為不吉利的寶可夢讓人害怕。會在街上徘徊遊蕩，尋求死者的靈魂。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "在人类的临终时刻出现。当人的魂魄离开肉体的瞬间，它就会立即吸取。",
+        "zhHant": "在人臨死之際現身，當靈魂離開肉體的瞬間，就會立刻吸取。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "吸取灵魂来点亮灯火。为了等待人类死去，而在医院里彷徨游荡。",
+        "zhHant": "吸取靈魂來點亮燈火。為了等待人類死去，而在醫院裡徘徊遊蕩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "吸取灵魂来点亮灯火。为了等待人类死去，而在医院里彷徨游荡。",
+        "zhHant": "吸取靈魂來點亮燈火。為了等待人類死去，而在醫院裡徘徊遊蕩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "在人类的临终时刻出现。当人的魂魄离开肉体的瞬间，它就会立即吸取。",
+        "zhHant": "在人臨死之際現身，當靈魂離開肉體的瞬間，就會立刻吸取。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "吸取灵魂来点亮灯火。为了等待人类死去，而在医院里彷徨游荡。",
+        "zhHant": "吸取靈魂來點亮燈火。為了等待人類死去，而在醫院裡徘徊遊蕩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "在人类的临终时刻出现。当人的魂魄离开肉体的瞬间，它就会立即吸取。",
+        "zhHant": "在人臨死之際現身，當靈魂離開肉體的瞬間，就會立刻吸取。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "由于它会在人类临终时出现，人们认为它是死神的使者，对它畏惧不已。",
+        "zhHant": "由於牠會在人類臨終時出現，人們因此認為牠是死神的使者，對牠畏懼不已。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "伪装成灯的样子藏身在城镇里。一旦发现了临近死期的人，便会悄悄地跟在后面。",
+        "zhHant": "偽裝成燈的樣子藏身在城鎮裡。一旦發現了臨近死期的人，便會悄悄地跟在後面。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "在人类的临终时刻出现。当人的魂魄离开肉体的瞬间，它就会立即吸取。",
+        "zhHant": "在人臨死之際現身，當靈魂離開肉體的瞬間，就會立刻吸取。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "吸取灵魂来点亮灯火。为了等待人类死去，而在医院里彷徨游荡。",
+        "zhHant": "吸取靈魂來點亮燈火。為了等待人類死去，而在醫院裡徘徊遊蕩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "在人类的临终时刻出现。当人的魂魄离开肉体的瞬间，它就会立即吸取。",
+        "zhHant": "在人臨死之際現身，當靈魂離開肉體的瞬間，就會立刻吸取。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "烛光灵",
+        "sprite": "607Litwick",
+        "types": [
+          "ghost",
+          "fire"
+        ],
+        "typeNames": [
+          "幽灵",
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "灯火幽灵",
+        "sprite": "608Lampent",
+        "types": [
+          "ghost",
+          "fire"
+        ],
+        "typeNames": [
+          "幽灵",
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 41,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "水晶灯火灵",
+        "sprite": "609Chandelure",
+        "types": [
+          "ghost",
+          "fire"
+        ],
+        "typeNames": [
+          "幽灵",
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "608Lampent Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 40,
+      "defense": 60,
+      "specialAttack": 95,
+      "specialDefense": 60,
+      "speed": 55
+    },
+    "baseStatTotal": 370,
+    "abilityPool": [
+      "引火",
+      "火焰之躯",
+      "<!--踩影-->穿透"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "灯火幽灵",
+    "sourceName": "0608-lampent.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

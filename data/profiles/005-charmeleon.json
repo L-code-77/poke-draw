@@ -1,0 +1,365 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "charmeleon",
+  "nationalDex": 5,
+  "pageTitle": "火恐龙",
+  "names": {
+    "zh": "火恐龙",
+    "ja": "リザード",
+    "en": "Charmeleon"
+  },
+  "category": "火焰宝可梦",
+  "types": [
+    "fire"
+  ],
+  "typeNames": [
+    "火"
+  ],
+  "heightM": 1.1,
+  "weightKg": 19,
+  "abilities": [
+    {
+      "name": "猛火",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "太阳之力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "龙"
+  ],
+  "catchRate": 45,
+  "baseExperience": 142,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "红",
+  "summary": "火恐龙的头顶长出了一个角状凸起，嘴巴变尖，有点类似鸟喙。牠的四肢和尾巴较长，尾巴末端依然燃烧着火焰。",
+  "baseStats": {
+    "values": {
+      "hp": 58,
+      "attack": 64,
+      "defense": 58,
+      "specialAttack": 80,
+      "specialDefense": 65,
+      "speed": 80
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 405
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "会先挥舞尾巴扫倒对手，然后再用利爪将其撕成碎片。",
+        "zhHant": "會揮動尾巴掃倒對手，再用銳利的爪子把對手撕成碎塊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "如果挥舞燃烧着的尾巴，就能令周围温度不断上升，从而让对手陷入痛苦。",
+        "zhHant": "當揮動燃燒著的尾巴時，周圍的溫度會不斷上升，讓對手陷入痛苦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "在与强敌战斗的过程中，如果情绪变得兴奋起来，有时会喷出青白色的烈火。",
+        "zhHant": "在與強敵戰鬥的過程中，如果情緒變得興奮起來，有時會噴出藍白色的火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "如烈火般的性格让它一直寻找对战的对手。在打赢之前沸腾的热血都不会平息。",
+        "zhHant": "性情如烈火，無時無刻都在尋找對戰的對手。得要打贏才會冷靜下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "挥动燃烧着火焰的尾巴，用锋利的爪子撕裂对手。性格十分粗暴。",
+        "zhHant": "揮動燃燒著火焰的尾巴，用鋒利的爪子撕裂對手。性情十分粗暴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "如果它在战斗中亢奋起来，就会喷出灼热的火焰，把周围的东西烧得一干二净。",
+        "zhHant": "如果牠在對戰中亢奮起來，就會噴出灼熱的火焰，把牠周圍的東西都燒乾淨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "它会用锋利的爪子无情地打倒对手。如果遇到强敌，它就会兴奋不已，尾巴上会燃起蓝白色的火焰。",
+        "zhHant": "會用銳利的爪子無情地打倒對手。遇到強敵時會興奮起來，尾巴上會燃起藍白色的火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "会先挥舞尾巴扫倒对手，然后再用利爪将其撕成碎片。",
+        "zhHant": "會揮動尾巴掃倒對手，再用銳利的爪子把對手撕成碎塊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "如果挥舞燃烧着的尾巴，就能令周围温度不断上升，从而让对手陷入痛苦。",
+        "zhHant": "當揮動燃燒著的尾巴時，周圍的溫度會不斷上升，讓對手陷入痛苦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "如果在夜晚抬头仰望栖息着火恐龙的岩山，尾巴上的火焰看起来就像夜空的星星。",
+        "zhHant": "如果在夜裡抬頭仰望棲息著火恐龍的岩山，尾巴上的火焰看起來就像是天上的星星。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "如烈火般的性格让它一直寻找对战的对手。在打赢之前沸腾的热血都不会平息。",
+        "zhHant": "性情如烈火，無時無刻都在尋找對戰的對手。得要打贏才會冷靜下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "挥动燃烧着火焰的尾巴，用锋利的爪子撕裂对手。性格十分粗暴。",
+        "zhHant": "揮動燃燒著火焰的尾巴，用鋒利的爪子撕裂對手。性情十分粗暴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwb2w2dex",
+      "text": {
+        "zhHans": "如果在夜晚抬头仰望栖息着火恐龙的岩山，尾巴上的火焰看起来就像夜空的星星。",
+        "zhHant": "如果在夜裡抬頭仰望棲息著火恐龍的岩山，尾巴上的火焰看起來就像是天上的星星。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会先挥舞尾巴扫倒对手，然后再用利爪将其撕成碎片。",
+        "zhHant": "會揮動尾巴掃倒對手，再用銳利的爪子把對手撕成碎塊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "如果挥舞燃烧着的尾巴，就能令周围温度不断上升，从而让对手陷入痛苦。",
+        "zhHant": "當揮動燃燒著的尾巴時，周圍的溫度會不斷上升，讓對手陷入痛苦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "它会用锋利的爪子无情地打倒对手。如果遇到强敌，它就会兴奋不已，尾巴上会燃起蓝白色的火焰。",
+        "zhHant": "會用銳利的爪子無情地打倒對手。遇到強敵時會興奮起來，尾巴上會燃起藍白色的火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "在与强敌战斗的过程中，如果情绪变得兴奋起来，有时会喷出青白色的烈火。",
+        "zhHant": "在與強敵戰鬥的過程中，如果情緒變得興奮起來，有時會噴出藍白色的火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "挥动燃烧着火焰的尾巴，用锋利的爪子撕裂对手。性格十分粗暴。",
+        "zhHant": "揮動燃燒著火焰的尾巴，用鋒利的爪子撕裂對手。性情十分粗暴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "如果它在战斗中亢奋起来，就会喷出灼热的火焰，把周围的东西烧得一干二净。",
+        "zhHant": "如果牠在戰鬥中亢奮起來，就會噴出灼熱的火焰，把周圍的東西燒得一乾二淨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "如果在夜晚抬头仰望栖息着火恐龙的岩山，尾巴上的火焰看起来就像夜空的星星。",
+        "zhHant": "如果在夜裡抬頭仰望棲息著火恐龍的岩山，尾巴上的火焰看起來就像是天上的星星。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "如果挥舞燃烧着的尾巴，就能令周围温度不断上升，从而让对手陷入痛苦。",
+        "zhHant": "當揮動燃燒著的尾巴時，周圍的溫度會不斷上升，讓對手陷入痛苦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "如烈火般的性格让它一直寻找对战的对手。在打赢之前沸腾的热血都不会平息。",
+        "zhHant": "性情如烈火，無時無刻都在尋找對戰的對手。得要打贏才會冷靜下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会先挥舞尾巴扫倒对手，然后再用利爪将其撕成碎片。",
+        "zhHant": "會揮動尾巴掃倒對手，再用銳利的爪子把對手撕成碎塊。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小火龙",
+        "sprite": "004Charmander",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "火恐龙",
+        "sprite": "005Charmeleon",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "喷火龙",
+        "sprite": "006Charizard",
+        "types": [
+          "fire",
+          "flying"
+        ],
+        "typeNames": [
+          "火",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "charmeleon-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年2月27日~2020年3月1日\n2020年3月26日~2020年4月28日",
+      "details": null,
+      "contextLabels": [
+        "火",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年2月27日~2020年3月1日\n2020年3月26日~2020年4月28日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "005Charmeleon Dream.png",
+    "005Charmeleon Dream 1.png",
+    "005Charmeleon Dream 2.png",
+    "005Charmeleon Dream 3.png",
+    "005Charmeleon Dream 4.png",
+    "005Charmeleon Dream 5.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 58,
+      "attack": 64,
+      "defense": 58,
+      "specialAttack": 80,
+      "specialDefense": 65,
+      "speed": 80
+    },
+    "baseStatTotal": 405,
+    "abilityPool": [
+      "猛火",
+      "太阳之力"
+    ],
+    "speciesTags": [
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "火恐龙",
+    "sourceName": "0005-charmeleon.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

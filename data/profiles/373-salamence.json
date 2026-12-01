@@ -1,0 +1,474 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "salamence",
+  "nationalDex": 373,
+  "pageTitle": "暴飞龙",
+  "names": {
+    "zh": "暴飞龙",
+    "ja": "ボーマンダ",
+    "en": "Salamence"
+  },
+  "category": "龙宝可梦",
+  "types": [
+    "dragon",
+    "flying"
+  ],
+  "typeNames": [
+    "龙",
+    "飞行"
+  ],
+  "heightM": 1.5,
+  "weightKg": 102.6,
+  "abilities": [
+    {
+      "name": "威吓",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "自信过度",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "龙"
+  ],
+  "catchRate": 45,
+  "baseExperience": 218,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "暴飞龙是一种四足行走的龙宝可梦，拥有两根华丽的血红色翅膀，长着一根长长的尾巴。牠全身底色深蓝，头颈、四肢和尾巴的内侧均为血红色，下颚和腹部被三片外壳所覆盖。牠的双眼上方有两道血红色凸起，头部两侧各有三片小型三角翼。超级暴飞龙的两根翅膀因强大的能量而扭曲着粘在一起，形成一张巨大的新月形翅膀。牠的头、颈、躯干都变得纤细，四肢变短，尾巴也变得细长。牠头部两侧最上面的一对三角翼大幅增长，中间一对向前延伸至鼻翼，最下面一对无变化。牠下颚的灰色外壳脱落，露出了光滑的红色皮肤，后腿根部有着红色半环。牠的前肢收在月牙形羽翼下的两个“带子”里。",
+  "baseStats": {
+    "values": {
+      "hp": 95,
+      "attack": 135,
+      "defense": 80,
+      "specialAttack": 110,
+      "specialDefense": 80,
+      "speed": 100
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 600
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "听说因为一直都强烈渴望着拥有翅膀，结果导致体内的细胞发生了突变，长出了华丽的翅膀。",
+        "zhHant": "聽說一直強烈渴望著擁有翅膀，結果導致體內的細胞發生突變，長出了美麗的翅膀。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "终于长出了梦寐以求的翅膀。为了表达喜悦的心情在天空飞来飞去，喷着火焰，开心不已。",
+        "zhHant": "終於長出了夢寐以求的翅膀。為了表達喜悅的心情在天空飛來飛去，開心地噴著火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "经过长久的岁月，身体的细胞发生突变，而长出了翅膀来。一旦发怒就会忘我地发狂。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "一旦惹怒了它，就会一发不可收拾。用爪子将所有东西都撕裂，用火燃烧，大肆破坏。",
+        "zhHant": "一旦被激怒就會一發不可收拾。會用爪子撕裂一切，再用烈火將所有東西徹底焚燬。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "因为不断祈求能够飞上天空，结果导致体内的细胞发生了变化，从而长出了翅膀。",
+        "zhHant": "由於不斷祈求能夠飛上天空，結果終於讓牠身體的細胞發生變化，從而長出了翅膀。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "一旦生气就会大闹。一边在空中飞行，一边用火把地面上的山野燃烧殆尽。",
+        "zhHant": "一旦生氣就會大鬧。會飛上天空，用烈火把地面上的山野燃燒殆盡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "因为不断祈求能够飞上天空，结果导致体内的细胞发生了变化，从而长出了翅膀。",
+        "zhHant": "由於不斷祈求能夠飛上天空，結果終於讓牠身體的細胞發生變化，從而長出了翅膀。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "因为不断祈求能够飞上天空，结果导致体内的细胞发生了变化，从而长出了翅膀。",
+        "zhHant": "由於不斷祈求能夠飛上天空，結果終於讓牠身體的細胞發生變化，從而長出了翅膀。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "一旦惹怒了它，就会一发不可收拾。用爪子将所有东西都撕裂，用火燃烧，大肆破坏。",
+        "zhHant": "一旦被激怒就會一發不可收拾。會用爪子撕裂一切，再用烈火將所有東西徹底焚燬。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "一旦生气就会大闹。一边在空中飞行，一边用火把地面上的山野燃烧殆尽。",
+        "zhHant": "一旦生氣就會大鬧。會飛上天空，用烈火把地面上的山野燃燒殆盡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "听说因为一直都强烈渴望着拥有翅膀，结果导致体内的细胞发生了突变，长出了华丽的翅膀。",
+        "zhHant": "聽說一直強烈渴望著擁有翅膀，結果導致體內的細胞發生突變，長出了美麗的翅膀。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "终于长出了梦寐以求的翅膀。为了表达喜悦的心情在天空飞来飞去，喷着火焰，开心不已。",
+        "zhHant": "終於長出了夢寐以求的翅膀。為了表達喜悅的心情在天空飛來飛去，開心地噴著火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "一生气就会忘记自我，把周围都破坏掉。破坏会持续不断，直到暴飞龙精疲力尽。",
+        "zhHant": "一生氣就會忘記自我，把周圍都破壞掉。破壞會持續不斷，直到暴飛龍精疲力盡。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "用最后终于长出来的翅膀在浩瀚的天空翱翔。兴奋地喷出火焰，将大地变成一片燃烧的原野。",
+        "zhHant": "用終於長出來的翅膀在浩瀚的天空翱翔。高興地噴出火焰，將大地變成一片火海。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "因为终于能飞的喜悦，而在天空四处疾飞。不到精疲力竭要睡觉就几乎不落地。",
+        "zhHant": "因為終於能飛的喜悅而不斷在天空四處翱翔。在耗盡體力而入睡之前，幾乎不會降落。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "因为不断强烈地祈求着，结果身体的细胞发生了突然变异。终于得到了心心念念的翅膀。",
+        "zhHant": "在不斷地強烈祈求之下，身體的細胞發生了突變，讓牠得到了夢寐以求的翅膀。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "一直渴望能飞上天空，进化后身体上终于长出了翅膀的珍奇宝可梦。",
+        "zhHant": "長久夢想著要飛上天，進化後身上終於長出了翅膀的稀奇寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "虽然在空中翱翔能够让它乐在其中，但是一旦被惹怒，就会大闹一番，不可收拾。",
+        "zhHant": "沉浸在翱翔天空的喜悅時，心情會非常好。但性情粗暴，一旦被激怒就會一發不可收拾。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "因为不断祈求能够飞上天空，结果导致体内的细胞发生了变化，从而长出了翅膀。",
+        "zhHant": "由於不斷祈求能夠飛上天空，結果終於讓牠身體的細胞發生變化，從而長出了翅膀。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "用最后终于长出来的翅膀在浩瀚的天空翱翔。兴奋地喷出火焰，将大地变成一片燃烧的原野。",
+        "zhHant": "用終於長出來的翅膀在浩瀚的天空翱翔。高興地噴出火焰，將大地變成一片火海。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "一旦惹怒了它，就会一发不可收拾。用爪子将所有东西都撕裂，用火燃烧，大肆破坏。",
+        "zhHant": "一旦被激怒就會一發不可收拾。會用爪子撕裂一切，再用烈火將所有東西徹底焚燬。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "一旦生气就会大闹。一边在空中飞行，一边用火把地面上的山野燃烧殆尽。",
+        "zhHant": "一旦生氣就會大鬧。會飛上天空，用烈火把地面上的山野燃燒殆盡。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "宝贝龙",
+        "sprite": "371Bagon",
+        "types": [
+          "dragon"
+        ],
+        "typeNames": [
+          "龙"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "甲壳龙",
+        "sprite": "372Shelgon",
+        "types": [
+          "dragon"
+        ],
+        "typeNames": [
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "暴飞龙",
+        "sprite": "373Salamence",
+        "types": [
+          "dragon",
+          "flying"
+        ],
+        "typeNames": [
+          "龙",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 50,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "salamence-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2003年纽约ＰＣ的暴飞龙",
+      "levelText": "50",
+      "originalTrainer": "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+      "games": "RS",
+      "region": "美版",
+      "period": "2003年9月29日~2003年10月3日",
+      "details": "共2只：分别携带龙之牙和龙之鳞片",
+      "contextLabels": [
+        "龙",
+        "飞行"
+      ],
+      "fields": [
+        "2003年纽约ＰＣ的暴飞龙",
+        "50",
+        "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+        "RS",
+        "美版",
+        "2003年9月29日~2003年10月3日",
+        "共2只：分别携带龙之牙和龙之鳞片"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "salamence-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "最强宝可梦第五期的暴飞龙",
+      "levelText": "50",
+      "originalTrainer": "さいきょう",
+      "games": "DP",
+      "region": "日版",
+      "period": "2008年2月15日~2008年3月14日",
+      "details": "雄性，携带龙之牙",
+      "contextLabels": [
+        "龙",
+        "飞行"
+      ],
+      "fields": [
+        "最强宝可梦第五期的暴飞龙",
+        "50",
+        "さいきょう",
+        "DP",
+        "日版",
+        "2008年2月15日~2008年3月14日",
+        "雄性，携带龙之牙"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "salamence-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "九州列车活动的暴飞龙",
+      "levelText": "50",
+      "originalTrainer": "さが，こくら，ながさき\nくまもと，させぼ，べっぷ\nみやざき，かごしま",
+      "games": "BW",
+      "region": "日版",
+      "period": "2012年4月23日~2012年5月6日",
+      "details": "有可能异色",
+      "contextLabels": [
+        "龙",
+        "飞行"
+      ],
+      "fields": [
+        "九州列车活动的暴飞龙",
+        "50",
+        "さが，こくら，ながさき\nくまもと，させぼ，べっぷ\nみやざき，かごしま",
+        "BW",
+        "日版",
+        "2012年4月23日~2012年5月6日",
+        "有可能异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "salamence-event-encounter-004",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "精选特辑！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "V",
+      "region": null,
+      "period": "2022年12月9日~2022年12月12日",
+      "details": null,
+      "contextLabels": [
+        "龙",
+        "飞行"
+      ],
+      "fields": [
+        "V",
+        "精选特辑！",
+        "随机，钢*",
+        "2022年12月9日~2022年12月12日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "salamence-event-encounter-005",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的暴飞龙",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2025年4月18日~2025年4月20日\n2025年4月25日~2025年4月27日\n2026年10月9日～2026年10月16日",
+      "details": "雄性，冷静，自信过度\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "龙",
+        "飞行"
+      ],
+      "fields": [
+        "SV",
+        "最强的暴飞龙",
+        "飞行",
+        "2025年4月18日~2025年4月20日\n2025年4月25日~2025年4月27日\n2026年10月9日～2026年10月16日",
+        "雄性，冷静，自信过度\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "373Salamence.png",
+    "373Salamence-Mega.png",
+    "373Salamence Dream.png",
+    "373Salamence Dream 1.png",
+    "373Salamence Dream 2.png",
+    "373Salamence-Mega Dream.png",
+    "373Salamence-Mega Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 95,
+      "attack": 135,
+      "defense": 80,
+      "specialAttack": 110,
+      "specialDefense": 80,
+      "speed": 100
+    },
+    "baseStatTotal": 600,
+    "abilityPool": [
+      "威吓",
+      "自信过度"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "pseudo-legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "暴飞龙",
+    "sourceName": "0373-salamence.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,395 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "voltorb",
+  "nationalDex": 100,
+  "pageTitle": "霹雳电球",
+  "names": {
+    "zh": "霹靂電球",
+    "ja": "ビリリダマ",
+    "en": "Voltorb"
+  },
+  "category": "球宝可梦",
+  "types": [
+    "electric"
+  ],
+  "typeNames": [
+    "电"
+  ],
+  "heightM": 0.5,
+  "weightKg": 10.4,
+  "abilities": [
+    {
+      "name": "隔音",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "静电",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "引爆",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 190,
+  "baseExperience": 103,
+  "eggCycles": 20,
+  "genderCode": 255,
+  "color": "红",
+  "summary": "霹靂電球是沒手也沒腳的球形寶可夢。牠們看起來像一個減去按鍵卻有臉的{{i|精靈球}}，上半部是紅色的，下半部則是白色的。洗翠霹雳电球则是身形滚圆且充满光泽的奇异宝可梦。看似木纹的体表组织，以及头顶有孔等外形特征，都酷似洗翠地区的精灵球。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 30,
+      "defense": 50,
+      "specialAttack": 55,
+      "specialDefense": 55,
+      "speed": 100
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 330
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "正体不明的生物，据说发生过发出刺耳声后突然自爆的事件。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "会出现在发电厂等地方。很多人都会把它错当成精灵球去触碰而被电麻。",
+        "zhHant": "會出現在發電廠等地方。很多人會把牠錯當成精靈球去觸碰而被電麻。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "据说它与精灵球相似的外形其实是它的保护色，但它很容易自爆这一点也出人意料。",
+        "zhHant": "據說和精靈球相似的外型是牠的保護色，但令人意外地牠其實很容易就會自爆。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "靠翻滚身体来移动，如果地面凹凸不平，就会受到冲击而爆炸。",
+        "zhHant": "靠著翻滾身體來移動，如果地面凹凸不平，就會受到衝擊而爆炸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "在精灵球发售的同一时期被发现。据说两者之间有着某种联系。",
+        "zhHant": "在精靈球發售的同一時期被發現。據說兩者之間有著某種關連。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "调查过身体的成分之后发现是由不存在在自然里的物质组成的。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "正体不明的生物，据说发生过发出刺耳声后突然自爆的事件。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "会出现在发电厂等地方。很多人都会把它错当成精灵球去触碰而被电麻。",
+        "zhHant": "會出現在發電廠等地方。很多人會把牠錯當成精靈球去觸碰而被電麻。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "最早在制造精灵球的公司被发现，以及它的外观十分酷似精灵球，这两点之间的联系至今还是个谜。",
+        "zhHant": "最早在製造精靈球的公司被發現，而且牠的外型酷似精靈球，這兩點之間的關連至今還是個謎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "稍微受点冲击就会立刻爆炸。有传闻说它是在用强力脉冲照射精灵球时诞生的。",
+        "zhHant": "稍微受點衝擊就會立刻爆炸。有傳聞說牠是在用強力脈衝照射精靈球時誕生的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "不知为何外形与精灵球相似。由于只要遇到一点刺激就会发生大爆炸，因此即使是有经验的训练家使用时也十分慎重。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "外观酷似精灵球。如果误触了就会被电麻，有时甚至还会爆炸，十分危险。",
+        "zhHant": "外型酷似精靈球。不小心碰到的話不僅會觸電，有時甚至還會爆炸，十分危險。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "靠翻滚身体来移动，如果地面凹凸不平，就会受到冲击而爆炸。",
+        "zhHant": "靠著翻滾身體來移動，如果地面凹凸不平，就會受到衝擊而爆炸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "在精灵球发售的同一时期被发现。据说两者之间有着某种联系。",
+        "zhHant": "在精靈球發售的同一時期被發現。據說兩者之間有著某種關連。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "外观酷似精灵球。如果误触了就会被电麻，有时甚至还会爆炸，十分危险。",
+        "zhHant": "外型酷似精靈球。不小心碰到的話不僅會觸電，有時甚至還會爆炸，十分危險。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "外观酷似精灵球。如果误触了就会被电麻，有时甚至还会爆炸，十分危险。",
+        "zhHant": "外型酷似精靈球。不小心碰到的話不僅會觸電，有時甚至還會爆炸，十分危險。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "在精灵球发售的同一时期被发现。据说两者之间有着某种联系。",
+        "zhHant": "在精靈球發售的同一時期被發現。據說兩者之間有著某種關連。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会出现在发电厂等地方。很多人都会把它错当成精灵球去触碰而被电麻。",
+        "zhHant": "會出現在發電廠等地方。很多人會把牠錯當成精靈球去觸碰而被電麻。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "最早在制造精灵球的公司被发现，以及它的外观十分酷似精灵球，这两点之间的联系至今还是个谜。",
+        "zhHant": "最早在製造精靈球的公司被發現，而且牠的外型酷似精靈球，這兩點之間的關連至今還是個謎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "稍微受点冲击就会立刻爆炸。有传闻说它是在用强力脉冲照射精灵球时诞生的。",
+        "zhHant": "稍微受點衝擊就會立刻爆炸。有傳聞說牠是在用強力脈衝照射精靈球時誕生的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "据说它与精灵球相似的外形其实是它的保护色，但它很容易自爆这一点也出人意料。",
+        "zhHant": "據說和精靈球相似的外型是牠的保護色，但令人意外地牠其實很容易就會自爆。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "外观酷似精灵球。如果误触了就会被电麻，有时甚至还会爆炸，十分危险。",
+        "zhHant": "外型酷似精靈球。不小心碰到的話不僅會觸電，有時甚至還會爆炸，十分危險。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "形状颇似精灵球的奇异宝可梦。当情绪高涨时，积蓄在腹部的电流就会放出，同时发出大笑。",
+        "zhHant": "形狀頗似精靈球的奇異寶可夢。當情緒高漲時，積蓄在腹部的電流就會放出，同時發出大笑。",
+        "plain": "（洗翠的样子）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "靠翻滚身体来移动，如果地面凹凸不平，就会受到冲击而爆炸。",
+        "zhHant": "靠著翻滾身體來移動，如果地面凹凸不平，就會受到衝擊而爆炸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会出现在发电厂等地方。很多人都会把它错当成精灵球去触碰而被电麻。",
+        "zhHant": "會出現在發電廠等地方。很多人會把牠錯當成精靈球去觸碰而被電麻。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "霹雳电球",
+        "sprite": "100Voltorb",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "顽皮雷弹",
+        "sprite": "101Electrode",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "voltorb-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的霹雳电球",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "GSC",
+      "region": "美版",
+      "period": "2002年10月4日~2002年10月10日",
+      "details": "蛋，高速移动",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的霹雳电球",
+        "5",
+        "主角",
+        "GSC",
+        "美版",
+        "2002年10月4日~2002年10月10日",
+        "蛋，高速移动"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "voltorb-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "圆圆的宝可梦大量出现！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年2月23日~2024年2月28日",
+      "details": "至今为止发现的样子，洗翠的样子",
+      "contextLabels": [
+        "电",
+        "电",
+        "活动地点"
+      ],
+      "fields": [
+        "SV",
+        "圆圆的宝可梦大量出现！",
+        "帕底亚地区",
+        "2024年2月23日~2024年2月28日",
+        "至今为止发现的样子，洗翠的样子"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "100Voltorb.png",
+    "100Voltorb-Hisui.png",
+    "100Voltorb Dream.png",
+    "100Voltorb-Hisui Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 30,
+      "defense": 50,
+      "specialAttack": 55,
+      "specialDefense": 55,
+      "speed": 100
+    },
+    "baseStatTotal": 330,
+    "abilityPool": [
+      "隔音",
+      "静电",
+      "引爆"
+    ],
+    "speciesTags": [
+      "regional-form",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "霹雳电球",
+    "sourceName": "0100-voltorb.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

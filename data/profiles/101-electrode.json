@@ -1,0 +1,340 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "electrode",
+  "nationalDex": 101,
+  "pageTitle": "顽皮雷弹",
+  "names": {
+    "zh": "頑皮雷彈",
+    "ja": "マルマイン",
+    "en": "Electrode"
+  },
+  "category": "球宝可梦",
+  "types": [
+    "electric"
+  ],
+  "typeNames": [
+    "电"
+  ],
+  "heightM": 1.2,
+  "weightKg": 66.6,
+  "abilities": [
+    {
+      "name": "隔音",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "静电",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "引爆",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 60,
+  "baseExperience": 150,
+  "eggCycles": 20,
+  "genderCode": 255,
+  "color": "红",
+  "summary": "顽皮雷弹的外形像一个倒着的{{i|精灵球}}，红色在下白色在上，一张嘴时常现出顽皮的笑容。洗翠顽皮雷弹则显现出木纹般的体表组织，眼窝部分更深，整体看像是雕琢而成的木球；表情也变成些许愁容。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 50,
+      "defense": 70,
+      "specialAttack": 80,
+      "specialDefense": 80,
+      "speed": 150
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 490
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "稍微受点刺激就会爆炸。有着炸弹球的外号而令人恐惧。",
+        "zhHant": "稍微受點刺激就會爆炸，因此得到了炸彈球的外號，被人們深深恐懼。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "体内储存着極高压的电能。时常只受了一点轻微刺激就爆炸。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "只要受到一点撞击，就会由于体内的电能溢出导致爆炸。",
+        "zhHant": "只要受到任何一點衝擊，體內的電能就會迅速膨脹然後爆炸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "无法处理大量的电能储备，无聊时会以爆炸取乐，十分危险。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "因为体内储存着多到快要溢出的电能，所以稍微受点刺激便会爆炸。",
+        "zhHant": "因為體內儲存著多到快要滿出來的電能，所以稍微受點刺激就會爆炸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "虽然存储的电能越多就越是能够高速移动，但同时也会更容易爆炸。",
+        "zhHant": "雖然儲存的電能越多，移動的速度也會變得越快，但同時也會變得更容易爆炸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "会吃空气中的电能。在有雷落下的日子里，吃下过多电力的顽皮雷弹会在各处大爆炸。",
+        "zhHant": "會吃空氣中的電能。在打雷的日子，吃下過多電力的頑皮雷彈會在各處發生大爆炸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "拥有被电力吸引的特质。是一群令人头疼的家伙，主要聚集在发电厂吃刚产出的电力。",
+        "zhHant": "擁有被電力吸引的特質。主要聚集在發電廠吃剛產出的電力，是一群令人頭疼的傢伙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "会在发电厂大量出现。因为会吃电力，因此附近的城镇会引发大停电变成大骚乱。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "稍微受点刺激就会爆炸。有着炸弹球的外号而令人恐惧。",
+        "zhHant": "稍微受點刺激就會爆炸，因此得到了炸彈球的外號，被人們深深恐懼。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "体内储存着極高压的电能。时常只受了一点轻微刺激就爆炸。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "由于储存了过多电能而变得胀鼓鼓的顽皮雷弹有时会随风飘来。",
+        "zhHant": "由於儲存過多電能而脹得鼓鼓的頑皮雷彈，有時會隨風飄來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "无法处理大量的电能储备，无聊时会以爆炸取乐，十分危险。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "因为体内储存着多到快要溢出的电能，所以稍微受点刺激便会爆炸。",
+        "zhHant": "因為體內儲存著多到快要滿出來的電能，所以稍微受點刺激就會爆炸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "由于储存了过多电能而变得胀鼓鼓的顽皮雷弹有时会随风飘来。",
+        "zhHant": "由於儲存過多電能而脹得鼓鼓的頑皮雷彈，有時會隨風飄來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "由于储存了过多电能而变得胀鼓鼓的顽皮雷弹有时会随风飘来。",
+        "zhHant": "由於儲存過多電能而脹得鼓鼓的頑皮雷彈，有時會隨風飄來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "稍微受点刺激就会爆炸。有着炸弹球的外号而令人恐惧。",
+        "zhHant": "稍微受點刺激就會爆炸，因此得到了炸彈球的外號，被人們深深恐懼。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "因为体内储存着多到快要溢出的电能，所以稍微受点刺激便会爆炸。",
+        "zhHant": "因為體內儲存著多到快要滿出來的電能，所以稍微受點刺激就會爆炸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会吃空气中的电能。在有雷落下的日子里，吃下过多电力的顽皮雷弹会在各处大爆炸。",
+        "zhHant": "會吃空氣中的電能。在打雷的日子，吃下過多電力的頑皮雷彈會在各處發生大爆炸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "拥有被电力吸引的特质。是一群令人头疼的家伙，主要聚集在发电厂吃刚产出的电力。",
+        "zhHant": "擁有被電力吸引的特質。主要聚集在發電廠吃剛產出的電力，是一群令人頭疼的傢伙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "只要受到一点撞击，就会由于体内的电能溢出导致爆炸。",
+        "zhHant": "只要受到任何一點衝擊，體內的電能就會迅速膨脹然後爆炸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "由于储存了过多电能而变得胀鼓鼓的顽皮雷弹有时会随风飘来。",
+        "zhHant": "由於儲存過多電能而脹得鼓鼓的頑皮雷彈，有時會隨風飄來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "体表的组织与球果的成分极为接近，不可思议。当它情绪焦躁时所放出的电流，能量足以匹敌２０次的落雷。",
+        "zhHant": "體表的組織與球果的成分極為接近，實在不可思議。當牠情緒焦躁時所放出的電流，能量足以匹敵２０次的落雷。",
+        "plain": "（洗翠的样子）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "虽然存储的电能越多就越是能够高速移动，但同时也会更容易爆炸。",
+        "zhHant": "雖然儲存的電能越多，移動的速度也會變得越快，但同時也會變得更容易爆炸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "稍微受点刺激就会爆炸。有着炸弹球的外号而令人恐惧。",
+        "zhHant": "稍微受點刺激就會爆炸，因此得到了炸彈球的外號，被人們深深恐懼。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "霹雳电球",
+        "sprite": "100Voltorb",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "顽皮雷弹",
+        "sprite": "101Electrode",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "101Electrode.png",
+    "101Electrode-Hisui.png",
+    "101Electrode Dream.png",
+    "101Electrode Dream 2.png",
+    "101Electrode Dream 3.png",
+    "101Electrode-Hisui Dream.png",
+    "101Electrode-Hisui Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 50,
+      "defense": 70,
+      "specialAttack": 80,
+      "specialDefense": 80,
+      "speed": 150
+    },
+    "baseStatTotal": 490,
+    "abilityPool": [
+      "隔音",
+      "静电",
+      "引爆"
+    ],
+    "speciesTags": [
+      "regional-form"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "顽皮雷弹",
+    "sourceName": "0101-electrode.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "whirlipede",
+  "nationalDex": 544,
+  "pageTitle": "车轮球",
+  "names": {
+    "zh": "車輪毬",
+    "ja": "ホイーガ",
+    "en": "Whirlipede"
+  },
+  "category": "茧蜈蚣宝可梦",
+  "types": [
+    "bug",
+    "poison"
+  ],
+  "typeNames": [
+    "虫",
+    "毒"
+  ],
+  "heightM": 1.2,
+  "weightKg": 58.5,
+  "abilities": [
+    {
+      "name": "毒刺",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "蟲之預感",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "加速",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 120,
+  "baseExperience": 126,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "车轮球是一種像轮胎的宝可梦。它的身体大部分呈淡紫色，并有少数黑色。整個身体可分为六段，每一段的中心都有红圈的图案，而其中四段都有一对刺，其中两段没有刺，但有触角。如車輪般踡曲的身體中心是牠的眼睛，瞳仁呈黄色。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 55,
+      "defense": 99,
+      "specialAttack": 40,
+      "specialDefense": 79,
+      "speed": 47
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 360
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "被坚硬的壳保护着。像轮胎那样地旋转，猛烈地撞击敌人。",
+        "zhHant": "被堅硬的殼保護著。會像輪胎般旋轉，並用身體猛烈撞擊敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "平时一动不动，可一旦受袭就会高速旋转奔跑，并用撞击来反击。",
+        "zhHant": "平時雖然一動也不動。但遇襲時就會高速旋轉四處奔馳，並以身體撞擊來反擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "虽说是一动不动地为进化蓄积能量，但当敌人靠近的时候会动起来用毒击戳向敌人。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "被坚硬的壳保护着。像轮胎那样地旋转，猛烈地撞击敌人。",
+        "zhHant": "被堅硬的殼保護著。會像輪胎般旋轉，並用身體猛烈撞擊敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "平时一动不动，可一旦受袭就会高速旋转奔跑，并用撞击来反击。",
+        "zhHant": "平時雖然一動也不動。但遇襲時就會高速旋轉四處奔馳，並以身體撞擊來反擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "被坚硬的壳保护着。像轮胎那样地旋转，猛烈地撞击敌人。",
+        "zhHant": "被堅硬的殼保護著。會像輪胎般旋轉，並用身體猛烈撞擊敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "平时一动不动，可一旦受袭就会高速旋转奔跑，并用撞击来反击。",
+        "zhHant": "平時雖然一動也不動。但遇襲時就會高速旋轉四處奔馳，並以身體撞擊來反擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "高速旋转突击对方。最高时速可以达到１００公里左右。",
+        "zhHant": "會高速旋轉去突擊對手。牠的最高時速可以達到大約１００公里。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "用坚硬的壳和带毒的刺保护自己的身体，积蓄进化所需的能量。",
+        "zhHant": "用堅硬的殼和有毒的刺保護自己，同時累積進化所需的能量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "被坚硬的壳保护着。像轮胎那样地旋转，猛烈地撞击敌人。",
+        "zhHant": "被堅硬的殼保護著。會像輪胎般旋轉，並用身體猛烈撞擊敵人。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "百足蜈蚣",
+        "sprite": "543Venipede",
+        "types": [
+          "bug",
+          "poison"
+        ],
+        "typeNames": [
+          "虫",
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "车轮球",
+        "sprite": "544Whirlipede",
+        "types": [
+          "bug",
+          "poison"
+        ],
+        "typeNames": [
+          "虫",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 22,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "蜈蚣王",
+        "sprite": "545Scolipede",
+        "types": [
+          "bug",
+          "poison"
+        ],
+        "typeNames": [
+          "虫",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "544Whirlipede Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 55,
+      "defense": 99,
+      "specialAttack": 40,
+      "specialDefense": 79,
+      "speed": 47
+    },
+    "baseStatTotal": 360,
+    "abilityPool": [
+      "毒刺",
+      "蟲之預感",
+      "加速"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "车轮球",
+    "sourceName": "0544-whirlipede.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

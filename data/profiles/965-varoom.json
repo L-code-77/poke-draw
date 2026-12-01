@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "varoom",
+  "nationalDex": 965,
+  "pageTitle": "噗隆隆",
+  "names": {
+    "zh": "噗隆隆",
+    "ja": "ブロロン",
+    "en": "Varoom"
+  },
+  "category": "单汽缸宝可梦",
+  "types": [
+    "steel",
+    "poison"
+  ],
+  "typeNames": [
+    "钢",
+    "毒"
+  ],
+  "heightM": 1,
+  "weightKg": 35,
+  "abilities": [
+    {
+      "name": "防尘",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "慢启动",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 190,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "据说噗隆隆是神秘的毒宝可梦钻进了放置于废弃工厂的引擎里，从而诞生了的宝可梦。钢铁的身躯才是它的本体，会贴在岩石上将其成分转换为活动所需的能量。\n{|class=\"bd-毒 bgl-鋼 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-鋼 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-鋼 bw-2\"|64px||class=\"bgwhite roundy bl-鋼 bw-2\"|64px||class=\"bgwhite roundy bl-鋼 bw-2\"|64px||class=\"bgwhite roundy bl-鋼 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 70,
+      "defense": 63,
+      "specialAttack": 30,
+      "specialDefense": 45,
+      "speed": 47
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 300
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "据说是神秘的毒宝可梦钻进了放置于废弃工厂的引擎里，从而诞生了它。",
+        "zhHant": "據說牠是神秘的毒寶可夢鑽進了被放置在廢鐵工廠的引擎裡而誕生的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "钢铁的身躯才是本体。会贴在岩石上将其成分转换为活动所需的能量。",
+        "zhHant": "鋼鐵身軀才是本體。會貼在岩石上將其成分轉換成活動用的能量。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "噗隆隆",
+        "sprite": "965Varoom",
+        "types": [
+          "steel",
+          "poison"
+        ],
+        "typeNames": [
+          "钢",
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "普隆隆姆",
+        "sprite": "966Revavroom",
+        "types": [
+          "steel",
+          "poison"
+        ],
+        "typeNames": [
+          "钢",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 40,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "965Varoom Dream.png",
+    "965Varoom Dream 1.png",
+    "965Varoom Dream 2.png",
+    "965Varoom Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 70,
+      "defense": 63,
+      "specialAttack": 30,
+      "specialDefense": 45,
+      "speed": 47
+    },
+    "baseStatTotal": 300,
+    "abilityPool": [
+      "防尘",
+      "慢启动"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "噗隆隆",
+    "sourceName": "0965-varoom.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

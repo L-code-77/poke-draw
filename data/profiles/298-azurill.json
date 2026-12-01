@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "azurill",
+  "nationalDex": 298,
+  "pageTitle": "露力丽",
+  "names": {
+    "zh": "露力丽",
+    "ja": "ルリリ",
+    "en": "Azurill"
+  },
+  "category": "水珠宝可梦",
+  "types": [
+    "normal",
+    "fairy"
+  ],
+  "typeNames": [
+    "一般",
+    "妖精"
+  ],
+  "heightM": 0.2,
+  "weightKg": 2,
+  "abilities": [
+    {
+      "name": "厚脂肪",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "大力士",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "食草",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 150,
+  "baseExperience": 33,
+  "eggCycles": 10,
+  "genderCode": 191,
+  "color": "蓝",
+  "summary": "露力丽像一只蓝色的水鼠，牠的两颊各有一个白色的圆形斑点，脚很小，没有手臂，尾巴末端的圆形物体很大。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 20,
+      "defense": 40,
+      "specialAttack": 20,
+      "specialDefense": 40,
+      "speed": 20
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 190
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "会运用套索的要领挥舞尾巴，利用投出去的力量把自己带飞出去。有着飞出１０米的最远纪录。",
+        "zhHant": "會運用套索的要領揮動尾巴，利用投出去的力量把自己帶飛出去。最高紀錄曾經飛出了１０公尺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "尾巴里贮满了成长时所需的营养。会坐在充满弹性的尾巴上玩耍。",
+        "zhHant": "尾巴裡儲滿了成長時所需的營養。會坐在充滿彈性的尾巴上玩耍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "由充沛的营养所累积的尾巴，像橡皮球一样会反弹。在晴天的时候会聚集在水边玩水。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "挥动比自己身体还大的尾巴进行战斗。飘浮在水里的时候尾巴可以当做救生圈使用。"
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "坐在大尾巴上跳动的话，就可以在地上快速移动。是生活在水边的宝可梦。",
+        "zhHant": "坐在大大的尾巴上跳動，就能在地面上快速移動。是生活在水邊的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "尾巴里贮满了成长所需的各种营养。会坐在尾巴上玩耍。",
+        "zhHant": "尾巴裡滿滿都是牠在成長時所需的營養。會坐在尾巴上玩耍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "像皮球一般弹性十足。会挥舞尾巴来对抗体形比自己还大的对手。",
+        "zhHant": "身體就像皮球般彈性十足。會揮甩尾巴來對抗體型比自己還大的對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "又圆又大的尾巴里贮满了它在成长时所需要的营养。",
+        "zhHant": "圓圓大大的尾巴裡充滿了牠在成長時所需要的營養。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "像皮球一般弹性十足。会挥舞尾巴来对抗体形比自己还大的对手。",
+        "zhHant": "身體就像皮球般彈性十足。會揮甩尾巴來對抗體型比自己還大的對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "即使是比自己厉害的对手，它也会挥舞着贮满营养的大尾巴前去对抗。",
+        "zhHant": "即使面對比自己厲害的對手，牠也會揮舞著儲滿營養的大尾巴去對抗。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "坐在大尾巴上跳动的话，就可以在地上快速移动。是生活在水边的宝可梦。",
+        "zhHant": "坐在大大的尾巴上跳動，就能在地面上快速移動。是生活在水邊的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "即使是比自己厉害的对手，它也会挥舞着贮满营养的大尾巴前去对抗。",
+        "zhHant": "即使面對比自己厲害的對手，牠也會揮舞著儲滿營養的大尾巴去對抗。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会运用套索的要领挥舞尾巴，利用投出去的力量把自己带飞出去。有着飞出１０米的最远纪录。",
+        "zhHant": "會運用套索的要領揮動尾巴，利用投出去的力量把自己帶飛出去。最高紀錄曾經飛出了１０公尺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "尾巴里贮满了成长时所需的营养。会坐在充满弹性的尾巴上玩耍。",
+        "zhHant": "尾巴裡儲滿了成長時所需的營養。會坐在充滿彈性的尾巴上玩耍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "球形的尾巴拥有如同橡胶球一般的弹性，里面贮满了它成长所需的营养。",
+        "zhHant": "尾巴的球狀部分能像皮球那樣彈跳，裡面滿滿都是牠在成長時所需的營養。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "虽然是种性情温顺的宝可梦，但生起气来，便会嗖嗖地挥舞起尾巴上的大球来猛烈击打对手。",
+        "zhHant": "雖然是個性溫順的寶可夢，但生氣時就會大力揮甩尾巴上的大球來擊打對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "坐在大尾巴上跳动的话，就可以在地上快速移动。是生活在水边的宝可梦。",
+        "zhHant": "坐在大大的尾巴上跳動，就能在地面上快速移動。是生活在水邊的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "尾巴里贮满了成长所需的各种营养。会坐在尾巴上玩耍。",
+        "zhHant": "尾巴裡滿滿都是牠在成長時所需的營養。會坐在尾巴上玩耍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "像皮球一般弹性十足。会挥舞尾巴来对抗体形比自己还大的对手。",
+        "zhHant": "身體就像皮球般彈性十足。會揮甩尾巴來對抗體型比自己還大的對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "又圆又大的尾巴里贮满了它在成长时所需要的营养。",
+        "zhHant": "圓圓大大的尾巴裡充滿了牠在成長時所需要的營養。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Incense",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "露力丽",
+        "sprite": "298Azurill",
+        "types": [
+          "normal",
+          "fairy"
+        ],
+        "typeNames": [
+          "一般",
+          "妖精"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "玛力露",
+        "sprite": "183Marill",
+        "types": [
+          "water",
+          "fairy"
+        ],
+        "typeNames": [
+          "水",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "玛力露丽",
+        "sprite": "184Azumarill",
+        "types": [
+          "water",
+          "fairy"
+        ],
+        "typeNames": [
+          "水",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 18,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "298Azurill Dream.png",
+    "298Azurill Dream 1.png",
+    "298Azurill Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 20,
+      "defense": 40,
+      "specialAttack": 20,
+      "specialDefense": 40,
+      "speed": 20
+    },
+    "baseStatTotal": 190,
+    "abilityPool": [
+      "厚脂肪",
+      "大力士",
+      "食草"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "露力丽",
+    "sourceName": "0298-azurill.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

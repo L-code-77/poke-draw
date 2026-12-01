@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "shellos",
+  "nationalDex": 422,
+  "pageTitle": "无壳海兔",
+  "names": {
+    "zh": "无壳海兔",
+    "ja": "カラナクシ",
+    "en": "Shellos"
+  },
+  "category": "海兔宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 0.3,
+  "weightKg": 6.3,
+  "abilities": [
+    {
+      "name": "黏着",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "引水",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "沙之力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "不定形"
+  ],
+  "catchRate": 190,
+  "baseExperience": 73,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "无壳海兔有西海和东海两种不同的形态。西海头和躯干为粉色，东海头和躯干为天蓝色。另外由于形态的不同，牠头上的冠状物和背上的针状物也有所不同，腹部的颜色也有所差异。",
+  "baseStats": {
+    "values": {
+      "hp": 76,
+      "attack": 48,
+      "defense": 48,
+      "specialAttack": 57,
+      "specialDefense": 62,
+      "speed": 34
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 325
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "颜色和样子会因栖息地不同而有所不同。在神奥地区确认到有２种不同的样子。",
+        "zhHant": "會根據棲息地而有不同的樣子和顏色。神奧地區目前確認到了２種。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "栖息在水边。身体形状会随着栖息地的环境不同而发生变化。",
+        "zhHant": "平時棲息在水邊。為了適應棲息地的環境，身體的形狀發生了變化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "如果用力按住柔软的身体，就会有神秘的紫色液体渗出，因此请注意。",
+        "zhHant": "如果用力按住柔軟的身體，就會有神秘的紫色液體滲出，要多加小心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "根据栖息地的环境不同，身体的形状和颜色都很容易发生变化的宝可梦。",
+        "zhHant": "根據棲息地的環境不同，身體的形狀和顏色很容易發生變化的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "如果用力按住柔软的身体，就会有神秘的紫色液体渗出，因此请注意。",
+        "zhHant": "如果用力按住柔軟的身體，就會有神秘的紫色液體滲出，要多加小心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "如果用力按住柔软的身体，就会有神秘的紫色液体渗出，因此请注意。",
+        "zhHant": "如果用力按住柔軟的身體，就會有神秘的紫色液體滲出，要多加小心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "如果用力按住柔软的身体，就会有神秘的紫色液体渗出，因此请注意。",
+        "zhHant": "如果用力按住柔軟的身體，就會有神秘的紫色液體滲出，要多加小心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "根据栖息地的环境不同，身体的形状和颜色都很容易发生变化的宝可梦。",
+        "zhHant": "根據棲息地的環境不同，身體的形狀和顏色很容易發生變化的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "如果用力按住柔软的身体，就会有神秘的紫色液体渗出，因此请注意。",
+        "zhHant": "如果用力按住柔軟的身體，就會有神秘的紫色液體滲出，要多加小心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "根据栖息地的环境不同，身体的形状和颜色都很容易发生变化的宝可梦。",
+        "zhHant": "根據棲息地的環境不同，身體的形狀和顏色很容易發生變化的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "岩岸是它主要的居所。根据栖息地的环境和食物的质地，颜色和样子会有所不同。",
+        "zhHant": "岩岸是牠主要的居所。根據棲息地的環境和所吃食物的質地，顏色和樣子會有所不同。",
+        "plain": "（西海）（東海）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "一旦接触，紫色的粘液就会粘到手上。即使反复洗也不怎么能洗掉，所以要注意。",
+        "zhHant": "如果用手摸牠，紫色的黏液就會沾到手上。不管怎麼洗都很難洗掉，所以要注意。",
+        "plain": "（西海）（東海）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "平常在海里生活，但只要皮肤没有干燥，也可以在陆地活动。",
+        "zhHant": "平常生活在海裡，但只要皮膚沒有乾燥，也可以在陸地上活動。",
+        "plain": "（西海）（東海）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "如果感到危险，就会分泌出紫色的汁。人们认为这是类似于虚汗的东西。",
+        "zhHant": "感受到危險時會分泌紫色的汁液。人們認為這是類似冷汗的東西。",
+        "plain": "（西海）（東海）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "样子会因环境不同而改变。也有人说它到了温暖的海里就会变成这个样子。",
+        "zhHant": "樣子會因環境不同而改變。也有人說牠到了溫暖的海裡就會變成這個樣子。",
+        "plain": "（西海）（东海）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "如果用力按住它，它就会分泌出神秘的紫色液体。虽然液体无害，不过黏糊糊的。",
+        "zhHant": "如果用力按住牠，牠就會分泌出神秘的紫色液體。雖然液體無害，不過黏糊糊的。",
+        "plain": "（西海）（东海）"
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "颜色和样子会因栖息地不同而有所不同。在神奥地区确认到有２种不同的样子。",
+        "zhHant": "會根據棲息地而有不同的樣子和顏色。神奧地區目前確認到了２種。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "栖息在水边。身体形状会随着栖息地的环境不同而发生变化。",
+        "zhHant": "平時棲息在水邊。為了適應棲息地的環境，身體的形狀發生了變化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "多数生息在水温较暖的岩岸。性情意外地亲人，会主动靠近过来，但要小心被它的黏液沾满全身。",
+        "zhHant": "多數生息在水溫較暖的岩岸。性情意外地親人，會主動靠近過來，但要小心被牠的黏液沾滿全身。",
+        "plain": "（西海）（东海）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "以前它的背上曾有贝壳。与大舌贝等宝可梦属于相近的物种。",
+        "zhHant": "過去背上曾經有貝殼。與大舌貝等寶可夢是相近的物種。",
+        "plain": "（西海）（东海）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会渗透出紫色的汁液来威吓敌人。跟过去相比，这个样子的群体似乎更多了。",
+        "zhHant": "會滲透出紫色的汁液來威嚇外敵。跟過去相比，這個樣子的數量似乎增加了。",
+        "plain": "（西海）（东海）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "无壳海兔",
+        "sprite": "422Shellos west",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "海兔兽",
+        "sprite": "423Gastrodon west",
+        "types": [
+          "water",
+          "ground"
+        ],
+        "typeNames": [
+          "水",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "422Shellos-West.png",
+    "422Shellos-East.png",
+    "422Shellos Dream.png",
+    "422Shellos east Dream.png",
+    "422Shellos west Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 76,
+      "attack": 48,
+      "defense": 48,
+      "specialAttack": 57,
+      "specialDefense": 62,
+      "speed": 34
+    },
+    "baseStatTotal": 325,
+    "abilityPool": [
+      "黏着",
+      "引水",
+      "沙之力"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "无壳海兔",
+    "sourceName": "0422-shellos.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

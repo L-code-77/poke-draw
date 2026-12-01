@@ -1,0 +1,297 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "goodra",
+  "nationalDex": 706,
+  "pageTitle": "黏美龙",
+  "names": {
+    "zh": "黏美龙",
+    "ja": "ヌメルゴン",
+    "en": "Goodra"
+  },
+  "category": "龙宝可梦",
+  "types": [
+    "dragon"
+  ],
+  "typeNames": [
+    "龙"
+  ],
+  "heightM": 2,
+  "weightKg": 150.5,
+  "abilities": [
+    {
+      "name": "食草",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "湿润之躯",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "黏滑",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "龙"
+  ],
+  "catchRate": 45,
+  "baseExperience": 270,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "身材高壯的黏美龍，其實個性非常溫馴。身體大部分為紫色調，十分光滑。有條巨大的尾巴，而在尾巴和脖子上有綠色斑圈。兩條觸角強而有力，可以攻擊或抓住敵人扔出去。全身都有黏液，手和下巴的黏液最集中、明顯。洗翠黏美龙背上有一个巨大的壳，使它看上去像蜗牛。",
+  "baseStats": {
+    "values": {
+      "hp": 90,
+      "attack": 100,
+      "defense": 70,
+      "specialAttack": 110,
+      "specialDefense": 150,
+      "speed": 80
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 600
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "和人很亲近的龙属性宝可梦。抱着非常喜爱的训练家，用粘液把对方弄得黏糊糊的。",
+        "zhHant": "親近人類的龍屬性寶可夢。抱著最喜歡的訓練家，用黏液把他弄得黏呼呼的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "用伸缩的角进行攻击。威力相当于１００名职业拳击手出拳的力量。",
+        "zhHant": "用伸縮的角進行攻擊。威力相當於１００個職業拳擊手的出拳力道。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "和人很亲近的龙属性宝可梦。抱着非常喜爱的训练家，用粘液把对方弄得黏糊糊的。",
+        "zhHant": "親近人類的龍屬性寶可夢。抱著最喜歡的訓練家，用黏液把他弄得黏呼呼的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "用伸缩的角进行攻击。威力相当于１００名职业拳击手出拳的力量。",
+        "zhHant": "用伸縮的角進行攻擊。威力相當於１００個職業拳擊手的出拳力道。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "和人非常亲近的宝可梦。不管它的话，就会很寂寞，流着黏糊糊的眼泪鸣叫。",
+        "zhHant": "和人非常親近的寶可夢。沒人理睬的話就會很寂寞，流著黏糊糊的眼淚鳴叫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "如果因为它性情温顺就去戏弄它，就会被它用角狠戳，再用粗粗的尾巴横扫。",
+        "zhHant": "如果因為牠性情溫順就去戲弄牠，會被牠用角狠戳，再用粗粗的尾巴掃倒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "和人非常亲近。变得亲密后，会用被黏糊糊的黏液包裹着的身体抱住人的身体，要忍耐哦。",
+        "zhHant": "和人非常親近。變得親密後，會用沾滿黏糊糊黏液的身體抱上來，這時就只能忍耐了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "黏糊糊的皮肤下面有很厚的脂肪层，可以卸掉敌人的攻击。",
+        "zhHant": "黏糊糊的皮膚下面有很厚的脂肪層，讓敵人的攻擊起不了作用。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "有时会因为无法理解训练家的指令而目瞪口呆。那可爱的举止让它深受欢迎。",
+        "zhHant": "有時會因為無法理解訓練家的指令而目瞪口呆。那可愛的舉止讓牠深受歡迎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "用伸长角产生的力道来攻击对手，产生的威力比重量级拳击手的拳击还强１００倍。",
+        "zhHant": "用伸長角產生的力道來攻擊對手，產生的威力比重量級拳擊手的拳擊還強１００倍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "能自在操纵可刚可柔的金属外壳。性情执着且厌恶孤独，一旦喜爱的对象离开自己便会怒不可遏。",
+        "zhHant": "能自在操縱可剛可柔的金屬外殼。性情執著且厭惡孤獨，一旦喜愛的對象離開自己便會怒不可遏。",
+        "plain": "（洗翠的样子）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "热爱雨水。下雨时能看见它漫步在山野间的身姿，是性格温和的宝可梦。",
+        "zhHant": "熱愛雨水。下雨天時能看見牠漫步在山野間，是性格很溫和的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "一旦生气便会令人束手无措。它会用强到可以撞飞翻斗车的尾巴攻击来大闹特闹。",
+        "zhHant": "一旦動怒就會一發不可收拾。牠會以威力足以撞飛砂石車的尾巴攻擊來大鬧特鬧。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "和人很亲近的龙属性宝可梦。抱着非常喜爱的训练家，用粘液把对方弄得黏糊糊的。",
+        "zhHant": "親近人類的龍屬性寶可夢。抱著最喜歡的訓練家，用黏液把他弄得黏呼呼的。",
+        "plain": "（洗翠的样子）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "黏黏宝",
+        "sprite": "704Goomy",
+        "types": [
+          "dragon"
+        ],
+        "typeNames": [
+          "龙"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "黏美儿",
+        "sprite": "705Sliggoo",
+        "types": [
+          "dragon"
+        ],
+        "typeNames": [
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 40,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "黏美龙",
+        "sprite": "706Goodra",
+        "types": [
+          "dragon"
+        ],
+        "typeNames": [
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 50,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "goodra-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的黏美龙",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2025年11月21日~2025年11月24日\n2025年11月28日~2025年12月1日\n2026年11月6日~2026年11月13日",
+      "details": "雌性，内敛，食草\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "龙",
+        "龙"
+      ],
+      "fields": [
+        "SV",
+        "最强的黏美龙",
+        "水",
+        "2025年11月21日~2025年11月24日\n2025年11月28日~2025年12月1日\n2026年11月6日~2026年11月13日",
+        "雌性，内敛，食草\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "706Goodra.png",
+    "706Goodra-Hisui.png",
+    "706Goodra Dream.png",
+    "706Goodra-Hisui Dream.png",
+    "706Goodra-Hisui Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 90,
+      "attack": 100,
+      "defense": 70,
+      "specialAttack": 110,
+      "specialDefense": 150,
+      "speed": 80
+    },
+    "baseStatTotal": 600,
+    "abilityPool": [
+      "食草",
+      "湿润之躯",
+      "黏滑"
+    ],
+    "speciesTags": [
+      "regional-form",
+      "pseudo-legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "黏美龙",
+    "sourceName": "0706-goodra.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

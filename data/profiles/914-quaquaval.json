@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "quaquaval",
+  "nationalDex": 914,
+  "pageTitle": "狂欢浪舞鸭",
+  "names": {
+    "zh": "狂歡浪舞鴨",
+    "ja": "ウェーニバル",
+    "en": "Quaquaval"
+  },
+  "category": "舞者宝可梦",
+  "types": [
+    "water",
+    "fighting"
+  ],
+  "typeNames": [
+    "水",
+    "格斗"
+  ],
+  "heightM": 1.8,
+  "weightKg": 61.9,
+  "abilities": [
+    {
+      "name": "激流",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "自信过度",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行",
+    "水中1"
+  ],
+  "catchRate": 45,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "狂欢浪舞鸭身体纤细高大，全身深蓝色。它头上的深蓝色毛发更加飘逸，并且有一部分变成青色，头冠一样的羽毛则变成了红色。它的腰部和脚踝上方有淡蓝色的波浪形花纹，肩膀上和手腕上的羽毛也是淡蓝色。它的尾巴以一根圆形羽毛和三根水滴型的，三层颜色的羽毛组成，战斗时，它的尾部会展开以水构成的蓝色羽饰。它的蹼则是橙色与红色相间的。",
+  "baseStats": {
+    "values": {
+      "hp": 85,
+      "attack": 120,
+      "defense": 80,
+      "specialAttack": 85,
+      "specialDefense": 75,
+      "speed": 85
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 530
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "活用只要一脚就能踢翻卡车的强韧脚力，展现充满异国风情的舞蹈。",
+        "zhHant": "會善用只要一踢就能踢翻卡車的強韌腳力，展現充滿異國風情的舞蹈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会用充满异国风情的舞蹈来迷倒看者，然后挥舞以水构成的羽饰将其劈裂。",
+        "zhHant": "會用充滿異國情調的舞蹈迷倒看到的對手，然後揮舞以水構成的羽飾將其劈裂。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "润水鸭",
+        "sprite": "912Quaxly",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "涌跃鸭",
+        "sprite": "913Quaxwell",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "狂欢浪舞鸭",
+        "sprite": "914Quaquaval",
+        "types": [
+          "water",
+          "fighting"
+        ],
+        "typeNames": [
+          "水",
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "quaquaval-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最強的狂欢浪舞鸭",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2025年3月14日～2025年3月20日\n2026年9月18日～2026年9月25日",
+      "details": "雄性，固执，自信过度\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "水",
+        "格斗"
+      ],
+      "fields": [
+        "SV",
+        "最強的狂欢浪舞鸭",
+        "水",
+        "2025年3月14日～2025年3月20日\n2026年9月18日～2026年9月25日",
+        "雄性，固执，自信过度\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "914Quaquaval Dream.png",
+    "914Quaquaval Dream 1.png",
+    "914Quaquaval Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 85,
+      "attack": 120,
+      "defense": 80,
+      "specialAttack": 85,
+      "specialDefense": 75,
+      "speed": 85
+    },
+    "baseStatTotal": 530,
+    "abilityPool": [
+      "激流",
+      "自信过度"
+    ],
+    "speciesTags": [
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "狂欢浪舞鸭",
+    "sourceName": "0914-quaquaval.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

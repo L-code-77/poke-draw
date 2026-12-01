@@ -1,0 +1,333 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "victreebel",
+  "nationalDex": 71,
+  "pageTitle": "大食花",
+  "names": {
+    "zh": "大食花",
+    "ja": "ウツボット",
+    "en": "Victreebel"
+  },
+  "category": "捕蝇宝可梦",
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "typeNames": [
+    "草",
+    "毒"
+  ],
+  "heightM": 1.7,
+  "weightKg": 15.5,
+  "abilities": [
+    {
+      "name": "叶绿素",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "贪吃鬼",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物"
+  ],
+  "catchRate": 45,
+  "baseExperience": 191,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "大食花的外表是黄色的带有深黄斑点的花。它的头部长出了一片叶子以遮住牠朝天的巨口，叶子末端是带有黄色小叶片的褐色长藤鞭。它的口部长出了尖利的牙齿，嘴巴下方有一双很小的眼睛。它的双手是身体两侧的叶子。",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 105,
+      "defense": 65,
+      "specialAttack": 100,
+      "specialDefense": 70,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 490
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "一旦被像蜜一样的香味吸引到它的口中就会无法得救。只会被它的溶解液溶化掉。",
+        "zhHant": "一旦被如花蜜般的香氣吸引到牠的口中，便是死路一條。下場是被溶解液溶化掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "在丛林深处有一处遍地都是大食花的地带，进去后就再也出不来了。",
+        "zhHant": "在叢林深處有一塊遍地都是大食花的地帶，進去後就再也出不來了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "用花蜜的香味引诱猎物。据说被它吞入嘴里的东西，只要1天就会溶解到连骨头都不剩。",
+        "zhHant": "會用花蜜的香氣引誘獵物。據說被牠吞進了嘴裡的東西只要１天就會溶解到連骨頭都不剩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "溶掉了大量食物的溶解液会更加甜美，从而变得更容易吸引猎物上门。",
+        "zhHant": "溶化了大量獵物的溶解液甜味會更上一層樓，變得更容易捕獲獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "把因花蜜的香味聚集而来的猎物全部溶解，是凶暴的植物宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "被它吞进体内的东西不管有多硬，都会被溶解液不留痕迹地溶化掉。",
+        "zhHant": "被牠吞進體內的東西不管有多硬，都會被溶解液不留痕跡地融化掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "会让长在脑袋上的藤蔓像小生物一样动来动去引诱猎物。等猎物接近时就会张开大嘴一口吞掉。",
+        "zhHant": "會讓長在頭上的藤蔓像小生物一樣動來動去引誘獵物。等獵物靠近時就會張開大嘴一口吞掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "一旦被像蜜一样的香味吸引到它的口中就会无法得救。只会被它的溶解液溶化掉。",
+        "zhHant": "一旦被如花蜜般的香氣吸引到牠的口中，便是死路一條。下場是被溶解液溶化掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "在丛林深处有一处遍地都是大食花的地带，进去后就再也出不来了。",
+        "zhHant": "在叢林深處有一塊遍地都是大食花的地帶，進去後就再也出不來了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "嘴里积蓄的液体虽然散发着蜜一般的香气，却是可溶化一切的溶解液。",
+        "zhHant": "嘴裡儲存的液體雖然散發著有如花蜜般的香氣，但那其實是能溶化任何物體的溶解液。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "溶掉了大量食物的溶解液会更加甜美，从而变得更容易吸引猎物上门。",
+        "zhHant": "溶化了大量獵物的溶解液甜味會更上一層樓，變得更容易捕獲獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "把因花蜜的香味聚集而来的猎物全部溶解，是凶暴的植物宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "嘴里积蓄的液体虽然散发着蜜一般的香气，却是可溶化一切的溶解液。",
+        "zhHant": "嘴裡儲存的液體雖然散發著有如花蜜般的香氣，但那其實是能溶化任何物體的溶解液。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "嘴里积蓄的液体虽然散发着蜜一般的香气，却是可溶化一切的溶解液。",
+        "zhHant": "嘴裡儲存的液體雖然散發著有如花蜜般的香氣，但那其實是能溶化任何物體的溶解液。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "在丛林深处有一处遍地都是大食花的地带，进去后就再也出不来了。",
+        "zhHant": "在叢林深處有一塊遍地都是大食花的地帶，進去後就再也出不來了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "被它吞进体内的东西不管有多硬，都会被溶解液不留痕迹地溶化掉。",
+        "zhHant": "被牠吞進體內的東西不管有多硬，都會被溶解液不留痕跡地融化掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "会让长在脑袋上的藤蔓像小生物一样动来动去引诱猎物。等猎物接近时就会张开大嘴一口吞掉。",
+        "zhHant": "會讓長在頭上的藤蔓像小生物一樣動來動去引誘獵物。等獵物靠近時就會張開大嘴一口吞掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "用花蜜的香味引诱猎物。据说被它吞入嘴里的东西，只要１天就会溶解到连骨头都不剩。",
+        "zhHant": "會用花蜜的香氣引誘獵物。據說被牠吞進了嘴裡的東西只要１天就會溶解到連骨頭都不剩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "嘴里积蓄的液体虽然散发着蜜一般的香气，却是可溶化一切的溶解液。",
+        "zhHant": "嘴裡儲存的液體雖然散發著有如花蜜般的香氣，但那其實是能溶化任何物體的溶解液。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "一旦被像蜜一样的香味吸引到它的口中就会无法得救。只会被它的溶解液溶化掉。",
+        "zhHant": "一旦被如花蜜般的香氣吸引到牠的口中，便是死路一條。下場是被溶解液溶化掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "溶掉了大量食物的溶解液会更加甜美，从而变得更容易吸引猎物上门。",
+        "zhHant": "溶化了大量獵物的溶解液甜味會更上一層樓，變得更容易捕獲獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "被它吞进体内的东西不管有多硬，都会被溶解液不留痕迹地溶化掉。",
+        "zhHant": "被牠吞進體內的東西不管有多硬，都會被溶解液不留痕跡地融化掉。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "喇叭芽",
+        "sprite": "069Bellsprout",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "口呆花",
+        "sprite": "070Weepinbell",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 21,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "大食花",
+        "sprite": "071Victreebel",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "071Victreebel.png",
+    "071Victreebel-Mega.png",
+    "071Victreebel Dream.png",
+    "071Victreebel-Mega Dream.png",
+    "071Victreebel-Mega Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 105,
+      "defense": 65,
+      "specialAttack": 100,
+      "specialDefense": 70,
+      "speed": 70
+    },
+    "baseStatTotal": 490,
+    "abilityPool": [
+      "叶绿素",
+      "贪吃鬼"
+    ],
+    "speciesTags": [
+      "mega-evolution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "大食花",
+    "sourceName": "0071-victreebel.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

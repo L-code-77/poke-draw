@@ -1,0 +1,492 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "magmar",
+  "nationalDex": 126,
+  "pageTitle": "鸭嘴火兽",
+  "names": {
+    "zh": "鴨嘴火獸",
+    "ja": "ブーバー",
+    "en": "Magmar"
+  },
+  "category": "吐火宝可梦",
+  "types": [
+    "fire"
+  ],
+  "typeNames": [
+    "火"
+  ],
+  "heightM": 1.3,
+  "weightKg": 44.5,
+  "abilities": [
+    {
+      "name": "火焰之躯",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "干劲",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "人型"
+  ],
+  "catchRate": 45,
+  "baseExperience": 167,
+  "eggCycles": 25,
+  "genderCode": 63,
+  "color": "红",
+  "summary": "鴨嘴火獸头上的两个瘤状物有向上的火焰，腹部上有形似火的花纹。它的手上有突起的红色物体，脖子和脚脖子上有类似于钢铁的物体。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 95,
+      "defense": 57,
+      "specialAttack": 100,
+      "specialDefense": 85,
+      "speed": 93
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 495
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "它是在火山口附近被发现的。会从嘴里吐出火焰。体温高达１２００度。",
+        "zhHant": "在火山口附近被發現。會從口中吐出火焰。體溫高達１２００度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "它的身体燃放着橙红色的光辉，可以完美地隐身在火焰之中。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "出生在火山口。因为它的全身都在燃烧，所以人们难以分辨它和火球的区别。",
+        "zhHant": "從火山口之中誕生。由於全身都在燃燒，看起來和火球沒有兩樣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "很怕寒冷的地方，为把周围变得适于居住而喷出炽热的火焰。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "身体的表面产生着像太阳一样的火焰热浪。",
+        "zhHant": "身體表面會產生像太陽一樣的火焰熱浪。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在越热的地方越活动自如。会通过熔岩来治疗对战中受伤的身体。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "它是在火山口附近被发现的。会从嘴里吐出火焰。体温高达１２００度。",
+        "zhHant": "在火山口附近被發現。會從口中吐出火焰。體溫高達１２００度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "它的身体燃放着橙红色的光辉，可以完美地隐身在火焰之中。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "进入战斗后，会从体内向上喷出灼热的火焰威吓对手。产生的热风甚至能点燃周围的草木。",
+        "zhHant": "進入戰鬥時，會從體內噴出灼熱的火焰威嚇對手。產生的熱風甚至能點燃周圍的草木。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "在火山口出生并在那里长大。和太阳一样，全身笼罩着火焰热浪。",
+        "zhHant": "在火山口出生並在那裡長大。全身籠罩著像太陽一樣的火焰熱浪。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "鸭嘴火兽深呼吸时，身体周围会产生热浪，使身影变得模糊难以看清。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "很怕寒冷的地方，为把周围变得适于居住而喷出炽热的火焰。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "身体的表面产生着像太阳一样的火焰热浪。",
+        "zhHant": "身體表面會產生像太陽一樣的火焰熱浪。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "鸭嘴火兽深呼吸时，身体周围会产生热浪，使身影变得模糊难以看清。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "喷出灼热的火焰时身体周围会产生热浪，使牠的身影模糊不清。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "它是在火山口附近被发现的。会从嘴里吐出火焰。体温高达１２００度。",
+        "zhHant": "在火山口附近被發現。會從口中吐出火焰。體溫高達１２００度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "在火山口出生并在那里长大。和太阳一样，全身笼罩着火焰热浪。",
+        "zhHant": "在火山口出生並在那裡長大。全身籠罩著像太陽一樣的火焰熱浪。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "进入战斗后，会从体内向上喷出灼热的火焰威吓对手。产生的热风甚至能点燃周围的草木。",
+        "zhHant": "進入戰鬥時，會從體內噴出灼熱的火焰威嚇對手。產生的熱風甚至能點燃周圍的草木。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "感到疲劳时就跳入火山口，浸泡在熔岩中让身体解乏。全身以１２００度燃烧着。",
+        "zhHant": "感到疲勞時會跳入火山口，浸泡在熔岩中讓身體舒緩疲勞。全身以１２００度燃燒著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "生气的时候会从全身喷出灼热的火焰，不把对手烧成灰烬就无法平息怒火。",
+        "zhHant": "生氣的時候會從全身噴出灼熱的火焰，不把對手燒成灰燼就無法平息怒火。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "全身都在燃烧，光是呼出的气息就带着高温，打喷嚏时会同时喷出火焰。",
+        "zhHant": "全身都在燃燒，光是呼出的氣息就帶著高溫，打噴嚏時會同時噴出火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "越热的地方，它的身体就会越好。据说比起其他地方来，阿罗拉的鸭嘴火兽长得更壮实。",
+        "zhHant": "待的地方越熱，身體狀況就越好。據說和其他地方比起來，阿羅拉的鴨嘴火獸更加強壯。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "出生在火山口。因为它的全身都在燃烧，所以人们难以分辨它和火球的区别。",
+        "zhHant": "從火山口之中誕生。由於全身都在燃燒，看起來和火球沒有兩樣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会用火焰终结猎物的性命。不过经常掌握不好火候，一不小心就把猎物烧得焦黑，让自己后悔莫及。",
+        "zhHant": "會用火焰解決獵物。但是一不留神就會把獵物燒得太焦，然後才後悔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "全身时刻都在燃烧。大家认为它是引发火灾的原因之一，非常惧怕它。",
+        "zhHant": "全身時時刻刻都在燃燒。人們認為牠是引起火災的原因之一，非常畏懼牠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "在火山口出生并在那里长大。和太阳一样，全身笼罩着火焰热浪。",
+        "zhHant": "在火山口出生並在那裡長大。全身籠罩著像太陽一樣的火焰熱浪。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "传说此宝可梦诞生自火山口。当它负伤之时，会像泡温泉般浸于熔岩之中，借此治愈伤势。",
+        "zhHant": "傳說此寶可夢誕生自火山口。當牠負傷之時，會像泡溫泉般浸於熔岩之中，藉此治癒傷勢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "它是在火山口附近被发现的。会从嘴里吐出火焰。体温高达１２００度。",
+        "zhHant": "在火山口附近被發現。會從口中吐出火焰。體溫高達１２００度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "身体的表面产生着像太阳一样的火焰热浪。",
+        "zhHant": "身體表面會產生像太陽一樣的火焰熱浪。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Baby",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "鸭嘴宝宝",
+        "sprite": "240Magby",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "鸭嘴火兽",
+        "sprite": "126Magmar",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "鸭嘴炎兽",
+        "sprite": "467Magmortar",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "magmar-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的鸭嘴火兽",
+      "levelText": "10",
+      "originalTrainer": "トウキョー\nオーサカ\nナゴヤ\nフクオカ\nヨコハマ\nサッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年1月14日~2006年1月29日",
+      "details": "雄性",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的鸭嘴火兽",
+        "10",
+        "トウキョー\nオーサカ\nナゴヤ\nフクオカ\nヨコハマ\nサッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年1月14日~2006年1月29日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "magmar-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "对战庆典的鸭嘴火兽",
+      "levelText": "30",
+      "originalTrainer": "フェスタ",
+      "games": "D",
+      "region": "日版",
+      "period": "2006年11月25日~2006年12月17日",
+      "details": "雄性，冷静，携带熔岩增幅器",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "对战庆典的鸭嘴火兽",
+        "30",
+        "フェスタ",
+        "D",
+        "日版",
+        "2006年11月25日~2006年12月17日",
+        "雄性，冷静，携带熔岩增幅器"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "magmar-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "学园祭交换进化的鸭嘴火兽",
+      "levelText": "30",
+      "originalTrainer": "めいじろう\nおおくま\nほうせい\nめいがく\nセントポル\nせいしゃ\nこまざわ\nはくもん\nYNU\nとうかい\nミカエル\nいちだい\nまちかね\nすえかわ\nロンクー\nもみじ",
+      "games": "BW",
+      "region": "日版",
+      "period": "2010年10月10日~2010年11月28日",
+      "details": "携带熔岩增幅器",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "学园祭交换进化的鸭嘴火兽",
+        "30",
+        "めいじろう\nおおくま\nほうせい\nめいがく\nセントポル\nせいしゃ\nこまざわ\nはくもん\nYNU\nとうかい\nミカエル\nいちだい\nまちかね\nすえかわ\nロンクー\nもみじ",
+        "BW",
+        "日版",
+        "2010年10月10日~2010年11月28日",
+        "携带熔岩增幅器"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "magmar-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "领取电击兽或鸭嘴火兽！#鸭嘴火兽|领取电击兽或鸭嘴火兽！的鸭嘴火兽",
+      "levelText": "30",
+      "originalTrainer": "SPRING 2014\nPRINT. 2014\nFRÜHL. 2014\nPRIMAVERA14\nPRIMAV2014",
+      "games": "X",
+      "region": "欧澳非版",
+      "period": "2014年4月4日~2014年6月1日\n2014年4月11日~2014年5月11日\n2014年4月25日~2014年9月29日",
+      "details": "雄性，干劲，携带熔岩增幅器",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "领取电击兽或鸭嘴火兽！#鸭嘴火兽|领取电击兽或鸭嘴火兽！的鸭嘴火兽",
+        "30",
+        "SPRING 2014\nPRINT. 2014\nFRÜHL. 2014\nPRIMAVERA14\nPRIMAV2014",
+        "X",
+        "欧澳非版",
+        "2014年4月4日~2014年6月1日\n2014年4月11日~2014年5月11日\n2014年4月25日~2014年9月29日",
+        "雄性，干劲，携带熔岩增幅器"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "126Magmar Dream.png",
+    "126Magmar Dream 1.png",
+    "126Magmar Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 95,
+      "defense": 57,
+      "specialAttack": 100,
+      "specialDefense": 85,
+      "speed": 93
+    },
+    "baseStatTotal": 495,
+    "abilityPool": [
+      "火焰之躯",
+      "干劲"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "鸭嘴火兽",
+    "sourceName": "0126-magmar.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

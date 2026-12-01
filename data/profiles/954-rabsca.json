@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "rabsca",
+  "nationalDex": 954,
+  "pageTitle": "虫甲圣",
+  "names": {
+    "zh": "蟲甲聖",
+    "ja": "ベラカス",
+    "en": "Rabsca"
+  },
+  "category": "滚动宝可梦",
+  "types": [
+    "bug",
+    "psychic"
+  ],
+  "typeNames": [
+    "虫",
+    "超能力"
+  ],
+  "heightM": 0.3,
+  "weightKg": 3.5,
+  "abilities": [
+    {
+      "name": "同步",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "心灵感应",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 45,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "虫甲圣支撑着球的身体几乎不动，因此人们认为它的本体其实是在球里面。它为了能让睡在球里面的宝宝睡得更香甜，会用脚转动球，让宝宝感到安心。<!--",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 50,
+      "defense": 85,
+      "specialAttack": 115,
+      "specialDefense": 100,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 470
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "支撑着球的身体几乎不动，因此人们认为它的本体其实是在球里面。",
+        "zhHant": "支撐球的身體幾乎不動，因此人們認為牠的本體其實是在球裡面。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "为了能让睡在球里面的宝宝睡得更香甜，会用脚转动球，让宝宝感到安心。",
+        "zhHant": "為了讓在球裡睡覺的寶寶可以睡得更加香甜，會用腳轉著球，讓寶寶感到安穩。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "虫滚泥",
+        "sprite": "953Rellor",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "虫"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "虫甲圣",
+        "sprite": "954Rabsca",
+        "types": [
+          "bug",
+          "psychic"
+        ],
+        "typeNames": [
+          "虫",
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Letsgo",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "954Rabsca Dream.png",
+    "954Rabsca Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 50,
+      "defense": 85,
+      "specialAttack": 115,
+      "specialDefense": 100,
+      "speed": 45
+    },
+    "baseStatTotal": 470,
+    "abilityPool": [
+      "同步",
+      "心灵感应"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "虫甲圣",
+    "sourceName": "0954-rabsca.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

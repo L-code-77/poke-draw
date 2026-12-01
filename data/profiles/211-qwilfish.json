@@ -1,0 +1,306 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "qwilfish",
+  "nationalDex": 211,
+  "pageTitle": "千针鱼",
+  "names": {
+    "zh": "千针鱼",
+    "ja": "ハリーセン",
+    "en": "Qwilfish"
+  },
+  "category": "气球宝可梦",
+  "types": [
+    "water",
+    "poison"
+  ],
+  "typeNames": [
+    "水",
+    "毒"
+  ],
+  "heightM": 0.5,
+  "weightKg": 3.9,
+  "abilities": [
+    {
+      "name": "毒刺",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "悠游自如",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "威吓",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中2"
+  ],
+  "catchRate": 45,
+  "baseExperience": 100,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "千针鱼如同一条圆鼓鼓的刺鲀，双目眼角上扬，嘴为粉红色，背部为墨绿色，腹部为浅黄色，腹背颜色分明。它身上长着很多坚硬的刺，除了尾鳍之外没有别的鱼鳍，尾部的花纹形似一个幽灵。它全身上下的小针都是由鳞片变化而来的。洗翠千针鱼的背部为黑色，小针尖端与嘴均为紫色，尾鳍上的花纹形似一个字母“ｑ”。比起其他地区的千针鱼，它的毒针更粗更短。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 95,
+      "defense": 85,
+      "specialAttack": 55,
+      "specialDefense": 55,
+      "speed": 85
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 440
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "为了发射全身的毒针，会一口气吞下１０升水来让身体膨胀起来。",
+        "zhHant": "為了發射全身的毒針，會一口氣吞下１０公升的水來讓身體膨脹。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "全身上下的小针都是由鳞片变化而来的。如果被刺中的话，就会因中毒而昏迷。",
+        "zhHant": "全身上下的小針是由鱗片變化而來的。如果被刺中的話，就會中毒並陷入昏迷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "对手的体型越是巨大，它就会喝下越多的水使身体膨胀，仿佛马上就要破裂一般。",
+        "zhHant": "對手的體型越是巨大，牠就會喝下越多的水使身體膨脹，彷彿馬上就要破裂一般。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "吞下水后，会利用水的力量将全身的毒针一起发射出去。是不太擅长游动的宝可梦。",
+        "zhHant": "會利用吞進體內的水的力量將全身的毒針一起發射出去。是不太擅長游泳的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "全身上下的小针都是由鳞片变化而来的。如果被刺中的话，就会因中毒而昏迷。",
+        "zhHant": "全身上下的小針是由鱗片變化而來的。如果被刺中的話，就會中毒並陷入昏迷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "为了发射全身的毒针，会一口气吞下１０升水来让身体膨胀起来。",
+        "zhHant": "為了發射全身的毒針，會一口氣吞下１０公升的水來讓身體膨脹。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "会向四面八方发射全身的毒针。圆圆的身体不太擅长游泳。",
+        "zhHant": "會將全身上下的毒針朝四面八方發射出去。圓圓的身體不太擅長游泳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "为了发射全身的毒针，会一口气吞下１０升水来让身体膨胀起来。",
+        "zhHant": "為了發射全身的毒針，會一口氣吞下１０公升的水來讓身體膨脹。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "全身上下的小针都是由鳞片变化而来的。如果被刺中的话，就会因中毒而昏迷。",
+        "zhHant": "全身上下的小針是由鱗片變化而來的。如果被刺中的話，就會中毒並陷入昏迷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会向四面八方发射全身的毒针。圆圆的身体不太擅长游泳。",
+        "zhHant": "會將全身上下的毒針朝四面八方發射出去。圓圓的身體不太擅長游泳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会向四面八方发射全身的毒针。圆圆的身体不太擅长游泳。",
+        "zhHant": "會將全身上下的毒針朝四面八方發射出去。圓圓的身體不太擅長游泳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "为了发射全身的毒针，会一口气吞下１０升水来让身体膨胀起来。",
+        "zhHant": "為了發射全身的毒針，會一口氣吞下１０公升的水來讓身體膨脹。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "全身上下的小针都是由鳞片变化而来的。如果被刺中的话，就会因中毒而昏迷。",
+        "zhHant": "全身上下的小針是由鱗片變化而來的。如果被刺中的話，就會中毒並陷入昏迷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "吞下水后，会利用水的力量将全身的毒针一起发射出去。是不太擅长游动的宝可梦。",
+        "zhHant": "會利用吞進體內的水的力量將全身的毒針一起發射出去。是不太擅長游泳的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "对手的体型越是巨大，它就会喝下越多的水使身体膨胀，仿佛马上就要破裂一般。",
+        "zhHant": "對手的體型越是巨大，牠就會喝下越多的水使身體膨脹，彷彿馬上就要破裂一般。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "全身上下的小针都是由鳞片变化而来的。如果被刺中的话，就会因中毒而昏迷。",
+        "zhHant": "全身上下的小針是由鱗片變化而來的。如果被刺中的話，就會中毒並陷入昏迷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会向四面八方发射全身的毒针。圆圆的身体不太擅长游泳。",
+        "zhHant": "會將全身上下的毒針朝四面八方發射出去。圓圓的身體不太擅長游泳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "会用针散布毒素的棘手家伙，因而受到渔民们的厌恶。栖息在其他地区的千针鱼则是呈现着不同的姿态。",
+        "zhHant": "會用針散布毒素的棘手傢伙，因而受到漁民們的厭惡。棲息在其他地區的千針魚則是呈現著不同的姿態。",
+        "plain": "（洗翠的样子）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "当它开始喝水就代表危险了。它会挥洒长满全身的毒针，然后朝对手发动袭击。",
+        "zhHant": "如果牠開始喝水那就危險了。牠會灑出長滿全身的毒針，然後朝著你襲擊過來。",
+        "plain": "（洗翠的样子）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "资深的渔夫说道，在它刚刚射出毒针后的毫无防备的状态时，就是捕捉它的大好机会。",
+        "zhHant": "資深的漁夫說道，在牠剛射出毒針而呈現毫無防備的狀態時，就是捕捉牠的大好機會。",
+        "plain": "（洗翠的样子）"
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "为了发射全身的毒针，会一口气吞下１０升水来让身体膨胀起来。",
+        "zhHant": "為了發射全身的毒針，會一口氣吞下１０公升的水來讓身體膨脹。",
+        "plain": "（洗翠的样子）"
+      }
+    }
+  ],
+  "evolution": null,
+  "eventDistributions": [
+    {
+      "eventId": "qwilfish-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Gotta Catch 'Em All第三期的千针鱼",
+      "levelText": "10",
+      "originalTrainer": "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年1月14日~2006年1月29日",
+      "details": "雄性",
+      "contextLabels": [
+        "水",
+        "毒"
+      ],
+      "fields": [
+        "Gotta Catch 'Em All第三期的千针鱼",
+        "10",
+        "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年1月14日~2006年1月29日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "211Qwilfish.png",
+    "211Qwilfish-Hisui.png",
+    "211Qwilfish Dream.png",
+    "211Qwilfish-Hisui Dream.png",
+    "211Qwilfish-Hisui Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 95,
+      "defense": 85,
+      "specialAttack": 55,
+      "specialDefense": 55,
+      "speed": 85
+    },
+    "baseStatTotal": 440,
+    "abilityPool": [
+      "毒刺",
+      "悠游自如",
+      "威吓"
+    ],
+    "speciesTags": [
+      "regional-form",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "千针鱼",
+    "sourceName": "0211-qwilfish.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

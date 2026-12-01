@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "revavroom",
+  "nationalDex": 966,
+  "pageTitle": "普隆隆姆",
+  "names": {
+    "zh": "普隆隆姆",
+    "ja": "ブロロローム",
+    "en": "Revavroom"
+  },
+  "category": "多汽缸宝可梦",
+  "types": [
+    "steel",
+    "poison"
+  ],
+  "typeNames": [
+    "钢",
+    "毒"
+  ],
+  "heightM": 1.8,
+  "weightKg": 120,
+  "abilities": [
+    {
+      "name": "防尘",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "过滤",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 75,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "普隆隆姆通过增加到8个之多的汽缸里引爆混有毒素和岩石成分的气体来制造能量。它会用排气的声音猛烈地威吓对手，会从圆筒形的嘴巴吐出舌头并喷洒毒液。",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 119,
+      "defense": 90,
+      "specialAttack": 54,
+      "specialDefense": 67,
+      "speed": 90
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 500
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "在增加到８个之多的汽缸里引爆混有毒素和岩石成分的气体来制造能量。",
+        "zhHant": "在增加到了８個的汽缸裡引爆混有毒素和岩石成分的氣體來製造能量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "用排气的声音猛烈地威吓对手。会从圆筒形的嘴巴吐出舌头并喷洒毒液。",
+        "zhHant": "用排氣聲猛烈威嚇對手。會從圓筒形的嘴巴吐出舌頭並噴灑毒液。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "噗隆隆",
+        "sprite": "965Varoom",
+        "types": [
+          "steel",
+          "poison"
+        ],
+        "typeNames": [
+          "钢",
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "普隆隆姆",
+        "sprite": "966Revavroom",
+        "types": [
+          "steel",
+          "poison"
+        ],
+        "typeNames": [
+          "钢",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 40,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "revavroom-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "礼物的普隆隆姆",
+      "levelText": "50",
+      "originalTrainer": "Team Star\nスターだん\n스타단\n天星队的\n天星隊的",
+      "games": "SV",
+      "region": "所有版本",
+      "period": "2023年11月22日~2024年10月31日",
+      "details": "顽皮",
+      "contextLabels": [
+        "钢"
+      ],
+      "fields": [
+        "礼物的普隆隆姆",
+        "50",
+        "Team Star\nスターだん\n스타단\n天星队的\n天星隊的",
+        "SV",
+        "所有版本",
+        "2023年11月22日~2024年10月31日",
+        "顽皮"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "966Revavroom Dream.png",
+    "966Revavroom Dream 1.png",
+    "966Revavroom Dream 2.png",
+    "966Revavroom Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 119,
+      "defense": 90,
+      "specialAttack": 54,
+      "specialDefense": 67,
+      "speed": 90
+    },
+    "baseStatTotal": 500,
+    "abilityPool": [
+      "防尘",
+      "过滤"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "普隆隆姆",
+    "sourceName": "0966-revavroom.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

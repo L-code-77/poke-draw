@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "roggenrola",
+  "nationalDex": 524,
+  "pageTitle": "石丸子",
+  "names": {
+    "zh": "石丸子",
+    "ja": "ダンゴロ",
+    "en": "Roggenrola"
+  },
+  "category": "地幔宝可梦",
+  "types": [
+    "rock"
+  ],
+  "typeNames": [
+    "岩石"
+  ],
+  "heightM": 0.4,
+  "weightKg": 18,
+  "abilities": [
+    {
+      "name": "结实",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "碎裂铠甲",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "沙之力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 255,
+  "baseExperience": 56,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "石丸子有著石头般的身体。其头部有一块锥形竖立起来的褐色石块，似乎是他的角。圓滾的身體下方，两只多棱型的石块作为脚。呈藏青色的身体正中心有着淡黄色的六角形的洞，這洞实际上就是他的耳朵。耳朵里面有能量核心，所以如果把手伸进去就会发怒。",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 75,
+      "defense": 85,
+      "specialAttack": 25,
+      "specialDefense": 25,
+      "speed": 15
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 280
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "有着六角形的耳朵。身体在地底被压缩过，硬度不输钢铁。",
+        "zhHant": "有著六角形的耳朵。在地底下被壓縮的身體，硬度不下於鋼鐵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "１００年前的大地震时，从地裂中被发现。体内拥有能量核心。",
+        "zhHant": "１００年前大地震的時候，從地層裂縫中被發現。體內有著能量核心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "六角形的洞是牠的耳朵。有朝着发出声响的地方移动的习性。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "有着六角形的耳朵。身体在地底被压缩过，硬度不输钢铁。",
+        "zhHant": "有著六角形的耳朵。在地底下被壓縮的身體，硬度不下於鋼鐵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "１００年前的大地震时，从地裂中被发现。体内拥有能量核心。",
+        "zhHant": "１００年前大地震的時候，從地層裂縫中被發現。體內有著能量核心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "有着六角形的耳朵。身体在地底被压缩过，硬度不输钢铁。",
+        "zhHant": "有著六角形的耳朵。在地底下被壓縮的身體，硬度不下於鋼鐵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "１００年前的大地震时，从地裂中被发现。体内拥有能量核心。",
+        "zhHant": "１００年前大地震的時候，從地層裂縫中被發現。體內有著能量核心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "在地下的最深处诞生。会与亲缘相近的小拳石和小碎钻较量硬度。",
+        "zhHant": "在地下的最深處誕生。會和血緣相近的小拳石還有小碎鑽互相較量硬度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "六角形的空洞是耳朵。会朝着声音响起的方向走过去，但声音一旦停止就迷惘地跌倒。",
+        "zhHant": "六角形的空洞是耳朵。會朝著聲音響起的方向走過去，但聲音一旦停止便會迷惘地跌倒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "六角形的洞是它的耳朵。耳朵里面有能量核心，所以如果把手伸进去就会发怒。",
+        "zhHant": "六角形的洞是耳朵。耳朵裡面有能量核心，如果把手伸進去就會惹牠生氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "是从地裂的断层中被发现的。构成身体的成分是好几百年前的土。",
+        "zhHant": "在地裂的斷層中被發現。構成身體的成分是好幾百年前的泥土。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "几乎和铁一样硬，但要是长时间浸在水里，似乎就会稍微变软一些。",
+        "zhHant": "幾乎和鐵一樣堅硬，但要是長時間浸在水裡，似乎就會稍微變軟一些。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会对声音产生反应而动起来。在能量核心的影响下，它摸起来暖暖的。",
+        "zhHant": "會對聲音產生反應而動起來。在能量核心的影響下，牠摸起來暖暖的。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "石丸子",
+        "sprite": "524Roggenrola",
+        "types": [
+          "rock"
+        ],
+        "typeNames": [
+          "岩石"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "地幔岩",
+        "sprite": "525Boldore",
+        "types": [
+          "rock"
+        ],
+        "typeNames": [
+          "岩石"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 25,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "庞岩怪",
+        "sprite": "526Gigalith",
+        "types": [
+          "rock"
+        ],
+        "typeNames": [
+          "岩石"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "524Roggenrola Dream.png",
+    "524Roggenrola Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 75,
+      "defense": 85,
+      "specialAttack": 25,
+      "specialDefense": 25,
+      "speed": 15
+    },
+    "baseStatTotal": 280,
+    "abilityPool": [
+      "结实",
+      "碎裂铠甲",
+      "沙之力"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "石丸子",
+    "sourceName": "0524-roggenrola.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

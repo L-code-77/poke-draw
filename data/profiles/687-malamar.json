@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "malamar",
+  "nationalDex": 687,
+  "pageTitle": "乌贼王",
+  "names": {
+    "zh": "乌贼王",
+    "ja": "カラマネロ",
+    "en": "Malamar"
+  },
+  "category": "倒转宝可梦",
+  "types": [
+    "dark",
+    "psychic"
+  ],
+  "typeNames": [
+    "惡",
+    "超能力"
+  ],
+  "heightM": 1.5,
+  "weightKg": 47,
+  "abilities": [
+    {
+      "name": "唱反调",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "吸盘",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "穿透",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "水中2"
+  ],
+  "catchRate": 80,
+  "baseExperience": 169,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "乌贼王的外形就像是乌贼一样，但却拥有双腿，可以直立行走，头部的八根触手如同头发一样，而左右两侧则是有着如同双手般的鳍，在这对鳍的末端还有着锋利无比、如同利刃一般的结构存在，足以轻易撕裂猎物。",
+  "baseStats": {
+    "values": {
+      "hp": 86,
+      "attack": 92,
+      "defense": 88,
+      "specialAttack": 68,
+      "specialDefense": 75,
+      "speed": 73
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 482
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会使用宝可梦中最强的催眠术。按自己的意愿操纵对手。",
+        "zhHant": "會使用寶可夢中最強大的催眠術。能隨心所欲地操縱對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "用催眠术引诱对手靠近，再用头部的触手缠住它，然后泼洒消化液将其了结。",
+        "zhHant": "先以催眠術誘使對手靠近，再以頭部的觸手纏住對方，並潑灑消化液把對手解決掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会使用宝可梦中最强的催眠术。按自己的意愿操纵对手。",
+        "zhHant": "會使用寶可夢中最強大的催眠術。能隨心所欲地操縱對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "用催眠术引诱对手靠近，再用头部的触手缠住它，然后泼洒消化液将其了结。",
+        "zhHant": "先以催眠術誘使對手靠近，再以頭部的觸手纏住對方，並潑灑消化液把對手解決掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "会使用强力的催眠术。用此来做坏事者源源不断。",
+        "zhHant": "會使用強力的催眠術。利用這點來做壞事的人從來就沒有少過。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "让身体上的花纹发光，操纵猎物，引诱其靠近。鳍的前端非常锋利。",
+        "zhHant": "會讓身體上的花紋發光，操縱獵物靠近自己。鰭的前端非常鋒利。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "要是盯着乌贼王的发光体看，就会马上陷入催眠状态，并且受到它的控制。",
+        "zhHant": "要是盯著牠的發光體看，就會馬上陷入催眠狀態，並且受到牠的控制。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "据说那些能够改变历史的重大事件其实都和乌贼王的催眠能力有关。",
+        "zhHant": "據說那些能夠改變歷史的重大事件其實都和烏賊王的催眠能力有關。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "由于它的催眠术过于强大，所以对手会失去被控制前后那段时间的记忆。",
+        "zhHant": "由於牠的催眠術過於強大，導致被操控的對手會失去在那前後的記憶。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "通过闪烁发光体来让对手陷入催眠状态，并自由自在地控制对手。",
+        "zhHant": "會閃爍發光體讓對手陷入催眠狀態，並自由自在地操控對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会使用宝可梦中最强的催眠术。按自己的意愿操纵对手。",
+        "zhHant": "會使用寶可夢中最強大的催眠術。能隨心所欲地操縱對手。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "好啦鱿",
+        "sprite": "686Inkay",
+        "types": [
+          "dark",
+          "psychic"
+        ],
+        "typeNames": [
+          "惡",
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "乌贼王",
+        "sprite": "687Malamar",
+        "types": [
+          "dark",
+          "psychic"
+        ],
+        "typeNames": [
+          "惡",
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "malamar-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "森本茂树的乌贼王",
+      "levelText": "50",
+      "originalTrainer": "Shigeshige",
+      "games": "OR",
+      "region": "欧版",
+      "period": "2015年8月5日~2015年8月日\n2015年10月23日~2015年10月25日",
+      "details": "固执，携带突击背心",
+      "contextLabels": [
+        "恶",
+        "超能力"
+      ],
+      "fields": [
+        "森本茂树的乌贼王",
+        "50",
+        "Shigeshige",
+        "OR",
+        "欧版",
+        "2015年8月5日~2015年8月日\n2015年10月23日~2015年10月25日",
+        "固执，携带突击背心"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "687Malamar.png",
+    "687Malamar-Mega.png",
+    "687Malamar Dream.png",
+    "687Malamar-Mega Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 86,
+      "attack": 92,
+      "defense": 88,
+      "specialAttack": 68,
+      "specialDefense": 75,
+      "speed": 73
+    },
+    "baseStatTotal": 482,
+    "abilityPool": [
+      "唱反调",
+      "吸盘",
+      "穿透"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "乌贼王",
+    "sourceName": "0687-malamar.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

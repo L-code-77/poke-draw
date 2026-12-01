@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "counts": {
+    "speciesRecords": 1178,
+    "baseSpecies": 1025,
+    "forms": 153,
+    "profiles": 1025,
+    "flavorTexts": 13760,
+    "events": 1416,
+    "eventSpecies": 513,
+    "giftEvents": 1112,
+    "eventEncounters": 304,
+    "cardPoolCards": 2650,
+    "dynamicCardEntries": 1373,
+    "fixedEventCards": 1112,
+    "fixedLegendaryCards": 81,
+    "fixedMythicalCards": 84,
+    "levelConstrainedDynamicCards": 752,
+    "mythicalSpeciesWithVariants": 28
+  },
+  "baseStatCoverage": {
+    "withSixStats": 1025,
+    "withoutStats": 0
+  },
+  "contentCoverage": {
+    "withFlavorText": 1025,
+    "withAbilities": 1025,
+    "withSummary": 1023
+  },
+  "samples": {
+    "withoutStats": [],
+    "withoutFlavor": [],
+    "withoutAbilities": [],
+    "withoutSummary": [
+      "ivysaur",
+      "vivillon"
+    ],
+    "profileWarnings": {}
+  },
+  "errors": [],
+  "warnings": [
+    "2 profiles have no summary"
+  ],
+  "valid": true
+}

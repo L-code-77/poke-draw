@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "tandemaus",
+  "nationalDex": 924,
+  "pageTitle": "一对鼠",
+  "names": {
+    "zh": "一對鼠",
+    "ja": "ワッカネズミ",
+    "en": "Tandemaus"
+  },
+  "category": "成对宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 0.3,
+  "weightKg": 1.8,
+  "abilities": [
+    {
+      "name": "逃跑",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "捡拾",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "我行我素",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "妖精"
+  ],
+  "catchRate": 150,
+  "baseExperience": null,
+  "eggCycles": 10,
+  "genderCode": 255,
+  "color": "白",
+  "summary": "一对鼠由独立的两只共同协作生活的鼠组成，就像蛋蛋和列阵兵一样。它们双足直立行走，小小的体型，通体白色，有着圆圆的脑袋和两只大大的耳朵，短粗的四肢和大大的爪子。它们脸部有着黑色的豆豆眼和小鼻子，有短短的胡须，尾巴又长又卷，尾巴末端膨大呈球形。其中一只个体的上半身毛发是浅灰色的，就好像是它的上衣；另一只个体的腿部毛发是浅灰色的，就像是他的裤子。当一对鼠张大嘴巴时，可以发现它们的嘴巴占据了一大半的脑袋，能看到嘴里的上门牙。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 50,
+      "defense": 45,
+      "specialAttack": 40,
+      "specialDefense": 45,
+      "speed": 75
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 305
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "凭借默契十足的团队合作，用门牙切断能当作巢穴的材料的东西，并将其搬走。",
+        "zhHant": "會以絕佳的團隊合作，把能當成巢穴建材的東西用門牙切斷後搬走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "无论何时２只都待在一起。会把寻获的食物均分成两半，亲密无间地一起进食。",
+        "zhHant": "無論何時２隻都待在一起。會把尋獲的食物均分成兩半，親密無間地一同進食。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "一对鼠",
+        "sprite": "924Tandemaus",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "一家鼠",
+        "sprite": "925Maushold-Four",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 25,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "tandemaus-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "生日的宝可梦（第九世代）#生日的一对鼠|生日的一对鼠",
+      "levelText": "5",
+      "originalTrainer": "ポケセン\nPokéCenter\n寶可夢中心",
+      "games": "SVHOME",
+      "region": "日版",
+      "period": "2024年11月1日~2025年10月31日",
+      "details": "庆祝",
+      "contextLabels": [
+        "一般",
+        "一般"
+      ],
+      "fields": [
+        "生日的宝可梦（第九世代）#生日的一对鼠|生日的一对鼠",
+        "5",
+        "ポケセン\nPokéCenter\n寶可夢中心",
+        "SVHOME",
+        "日版",
+        "2024年11月1日~2025年10月31日",
+        "庆祝"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "tandemaus-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "情人节快乐！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年2月13日~2023年2月15日",
+      "details": null,
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "SV",
+        "情人节快乐！",
+        "随机",
+        "2023年2月13日~2023年2月15日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "924Tandemaus Dream.png",
+    "924Tandemaus Dream 1.png",
+    "924Tandemaus Dream 2.png",
+    "924Tandemaus Dream 3.png",
+    "924Tandemaus Dream 4.png",
+    "924Tandemaus Dream 5.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 50,
+      "defense": 45,
+      "specialAttack": 40,
+      "specialDefense": 45,
+      "speed": 75
+    },
+    "baseStatTotal": 305,
+    "abilityPool": [
+      "逃跑",
+      "捡拾",
+      "我行我素"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "一对鼠",
+    "sourceName": "0924-tandemaus.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

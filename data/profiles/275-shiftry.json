@@ -1,0 +1,323 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "shiftry",
+  "nationalDex": 275,
+  "pageTitle": "狡猾天狗",
+  "names": {
+    "zh": "狡猾天狗",
+    "ja": "ダーテング",
+    "en": "Shiftry"
+  },
+  "category": "邪恶宝可梦",
+  "types": [
+    "grass",
+    "dark"
+  ],
+  "typeNames": [
+    "草",
+    "恶"
+  ],
+  "heightM": 1.3,
+  "weightKg": 59.6,
+  "abilities": [
+    {
+      "name": "叶绿素",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "乘风",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "顺手牵羊",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "植物"
+  ],
+  "catchRate": 45,
+  "baseExperience": 181,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "狡猾天狗的身体是褐色的，牠长而毛茸茸的白色鬃毛覆盖了牠脸的大部分。牠有长长的耳朵、很长且尖的鼻子，和一张大嘴，里面有着总在咬紧的牙齿。牠的眼睛是浑浊的黄色，有黑色的巩膜和瞳仁。牠的手是三片宽大的叶子，并且上面还有褐色的辐条。牠的脚样子很特别，外观上类似日本的高脚{{wp|下驮|木屐}}。雌性狡猾天狗的手葉更小。",
+  "baseStats": {
+    "values": {
+      "hp": 90,
+      "attack": 100,
+      "defense": 60,
+      "specialAttack": 90,
+      "specialDefense": 60,
+      "speed": 80
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 480
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "据说是在树龄超过１０００年的大树顶上居住的谜之宝可梦。会用叶子团扇掀起强风。",
+        "zhHant": "據說居住在樹齡超過１０００年的大樹頂上的謎之寶可夢。會用葉片團扇掀起強風。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "大大的团扇可以掀起风速３０米的强风吹跑一切。它是隐居在森林深处的宝可梦。",
+        "zhHant": "大大的團扇可以掀起風速３０公尺的強風吹跑一切。是悄悄生活在森林深處的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "据说会乘着寒风现身，从很久以前就被视为森林之神而被敬畏着，居住在不被外界干扰的密林里。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "过去被敬畏为森林之神的宝可梦。有着读取对手想法并抢先一步行动的能力。",
+        "zhHant": "過去被視為森林之神而受到畏懼的寶可夢。有著讀取對手想法並搶先一步行動的能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "如果扇起叶子团扇，就会掀起风速３０米的瞬时强风，吹跑民房。",
+        "zhHant": "如果扇起葉片團扇，就會掀起風速３０公尺的陣風吹倒房屋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "在森林深处静静地生活。据说当它扇动大大的团扇，就会刮起冬日寒风。",
+        "zhHant": "在森林深處靜靜地生活。據說當牠搧動大大的團扇，就會刮起冬日寒風。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "如果扇起叶子团扇，就会掀起风速３０米的瞬时强风，吹跑民房。",
+        "zhHant": "如果扇起葉片團扇，就會掀起風速３０公尺的陣風吹倒房屋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "如果扇起叶子团扇，就会掀起风速３０米的瞬时强风，吹跑民房。",
+        "zhHant": "如果扇起葉片團扇，就會掀起風速３０公尺的陣風吹倒房屋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "过去被敬畏为森林之神的宝可梦。有着读取对手想法并抢先一步行动的能力。",
+        "zhHant": "過去被視為森林之神而受到畏懼的寶可夢。有著讀取對手想法並搶先一步行動的能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "如果扇起叶子团扇，就会掀起风速３０米的瞬时强风，吹跑民房。",
+        "zhHant": "如果扇起葉片團扇，就會掀起風速３０公尺的陣風吹倒房屋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "据说是在树龄超过１０００年的大树顶上居住的谜之宝可梦。会用叶子团扇掀起强风。",
+        "zhHant": "據說居住在樹齡超過１０００年的大樹頂上的謎之寶可夢。會用葉片團扇掀起強風。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "大大的团扇可以掀起风速３０米的强风吹跑一切。它是隐居在森林深处的宝可梦。",
+        "zhHant": "大大的團扇可以掀起風速３０公尺的強風吹跑一切。是悄悄生活在森林深處的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "过去被敬畏为森林之神的宝可梦。有着读取对手想法并抢先一步行动的能力。",
+        "zhHant": "過去被視為森林之神而受到畏懼的寶可夢。有著讀取對手想法並搶先一步行動的能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "在森林深处静静地生活。据说当它扇动大大的团扇，就会刮起冬日寒风。",
+        "zhHant": "在森林深處靜靜地生活。據說當牠搧動大大的團扇，就會刮起冬日寒風。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "如果扇起叶子团扇，就会掀起风速３０米的瞬时强风，吹跑民房。",
+        "zhHant": "如果扇起葉片團扇，就會掀起風速３０公尺的陣風吹倒房屋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "据说当它在老树的树顶扇动叶子团扇，就会刮起寒风，迎来冬季。",
+        "zhHant": "據說當牠在老樹的頂上搧動葉片團扇，就會刮起寒風，迎來冬季。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "流传着做了坏事的鸟宝可梦受到了神明的惩罚，鸟嘴和翅膀被换掉了的传说。",
+        "zhHant": "自古流傳著若鳥寶可夢做了壞事，就會被神明換走鳥嘴和翅膀當作懲罰。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "橡实果",
+        "sprite": "273Seedot",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "长鼻叶",
+        "sprite": "274Nuzleaf",
+        "types": [
+          "grass",
+          "dark"
+        ],
+        "typeNames": [
+          "草",
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 14,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "狡猾天狗",
+        "sprite": "275Shiftry",
+        "types": [
+          "grass",
+          "dark"
+        ],
+        "typeNames": [
+          "草",
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "shiftry-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "交换&自然之力周活动#周期活动的狡猾天狗|周期活动的狡猾天狗",
+      "levelText": "20",
+      "originalTrainer": "PCNYc\nPCNYd",
+      "games": "RS",
+      "region": "美版",
+      "period": "2004年8月21日~2004年8月27日",
+      "details": null,
+      "contextLabels": [
+        "草",
+        "恶"
+      ],
+      "fields": [
+        "交换&自然之力周活动#周期活动的狡猾天狗|周期活动的狡猾天狗",
+        "20",
+        "PCNYc\nPCNYd",
+        "RS",
+        "美版",
+        "2004年8月21日~2004年8月27日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "275Shiftry Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 90,
+      "attack": 100,
+      "defense": 60,
+      "specialAttack": 90,
+      "specialDefense": 60,
+      "speed": 80
+    },
+    "baseStatTotal": 480,
+    "abilityPool": [
+      "叶绿素",
+      "乘风",
+      "顺手牵羊"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "狡猾天狗",
+    "sourceName": "0275-shiftry.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

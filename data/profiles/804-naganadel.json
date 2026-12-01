@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "naganadel",
+  "nationalDex": 804,
+  "pageTitle": "四颚针龙",
+  "names": {
+    "zh": "四颚针龙",
+    "ja": "アーゴヨン",
+    "en": "Naganadel"
+  },
+  "category": "毒针宝可梦",
+  "types": [
+    "poison",
+    "dragon"
+  ],
+  "typeNames": [
+    "毒",
+    "龙"
+  ],
+  "heightM": 3.6,
+  "weightKg": 150,
+  "abilities": [
+    {
+      "name": "异兽提升",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 45,
+  "baseExperience": 243,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "紫",
+  "summary": "四颚针龙由究极异兽「ＵＢ：沾黏」毒贝比进化而成，代号为「ＵＢ：刺针」。四颚针龙的下半身和肩膀都长有针，长在它腹部的针直接与大脑相连。它其外形看起来有点类似于现实的蜂类，其长有翅膀，有着巨大的腹部。",
+  "baseStats": {
+    "values": {
+      "hp": 73,
+      "attack": 73,
+      "defense": 73,
+      "specialAttack": 127,
+      "specialDefense": 73,
+      "speed": 121
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 540
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "体内储存着几百升的毒液。是被称为究极异兽的生物中的一种。",
+        "zhHant": "體內儲存著數百公升的毒液，是被稱為究極異獸的生物中的一種。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "究极异兽中的一种。会从毒针发射出黏性很大又发光的毒液。",
+        "zhHant": "究極異獸的一種。會從毒針發射出黏度很高的發光毒液。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "毒贝比",
+        "sprite": "803Poipole",
+        "types": [
+          "poison"
+        ],
+        "typeNames": [
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "四颚针龙",
+        "sprite": "804Naganadel",
+        "types": [
+          "poison",
+          "dragon"
+        ],
+        "typeNames": [
+          "毒",
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Move",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "804Naganadel Dream.png",
+    "804Naganadel Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 73,
+      "attack": 73,
+      "defense": 73,
+      "specialAttack": 127,
+      "specialDefense": 73,
+      "speed": 121
+    },
+    "baseStatTotal": 540,
+    "abilityPool": [
+      "异兽提升"
+    ],
+    "speciesTags": [
+      "ultra-beast"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "四颚针龙",
+    "sourceName": "0804-naganadel.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

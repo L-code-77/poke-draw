@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "fezandipiti",
+  "nationalDex": 1016,
+  "pageTitle": "吉雉鸡",
+  "names": {
+    "zh": "吉雉雞",
+    "ja": "キチキギス",
+    "en": "Fezandipiti"
+  },
+  "category": "随从宝可梦",
+  "types": [
+    "poison",
+    "fairy"
+  ],
+  "typeNames": [
+    "毒",
+    "妖精"
+  ],
+  "heightM": 1.4,
+  "weightKg": 30.1,
+  "abilities": [
+    {
+      "name": "毒锁链",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "技术高手",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 3,
+  "baseExperience": 278,
+  "eggCycles": 120,
+  "genderCode": 0,
+  "color": "黑",
+  "summary": "够赞狗、愿增猿和吉雉鸡被当做曾经守护过北上乡的英雄而备受村民喜爱，村民为表感谢之情还为它们建了石像。",
+  "baseStats": {
+    "values": {
+      "hp": 88,
+      "attack": 91,
+      "defense": 82,
+      "specialAttack": 70,
+      "specialDefense": 125,
+      "speed": 99
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 555
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "受到卷在身上的锁链所释放的毒素刺激，获得了美妙的身姿和声音。",
+        "zhHant": "受到纏繞在身上的鎖鏈所釋放的毒素刺激，使牠得到了美妙的身姿和聲音。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "扇动艳丽的翅膀抛撒费洛蒙让人和宝可梦为其神魂颠倒。",
+        "zhHant": "會拍動豔麗的翅膀散佈費洛蒙，使人類和寶可夢神魂顛倒，為牠著迷。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "None",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "吉雉鸡",
+        "sprite": "1016Fezandipiti",
+        "types": [
+          "poison",
+          "fairy"
+        ],
+        "typeNames": [
+          "毒",
+          "妖精"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "1016Fezandipiti Dream.png",
+    "1016Fezandipiti Dream 1.png",
+    "1016Fezandipiti Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 88,
+      "attack": 91,
+      "defense": 82,
+      "specialAttack": 70,
+      "specialDefense": 125,
+      "speed": 99
+    },
+    "baseStatTotal": 555,
+    "abilityPool": [
+      "毒锁链",
+      "技术高手"
+    ],
+    "speciesTags": [
+      "legendary"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "吉雉鸡",
+    "sourceName": "1016-fezandipiti.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

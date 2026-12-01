@@ -1,0 +1,472 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "sandshrew",
+  "nationalDex": 27,
+  "pageTitle": "穿山鼠",
+  "names": {
+    "zh": "穿山鼠",
+    "ja": "サンド",
+    "en": "Sandshrew"
+  },
+  "category": "鼠宝可梦",
+  "types": [
+    "ground"
+  ],
+  "typeNames": [
+    "地面"
+  ],
+  "heightM": 0.6,
+  "weightKg": 12,
+  "abilities": [
+    {
+      "name": "沙隐",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "拨沙",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 255,
+  "baseExperience": 93,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "穿山鼠是双足站立，外形类似老鼠的宝可梦，它在奔跑时也会使用四足行走。它的皮肤呈土黄色，坚硬干燥，并且拥有砖型的纹路，使其皮肤看上去很像砖墙。下颔至腹部为奶油色，后面有一根锥形的粗尾巴。前肢上有三个小而尖的爪子，后肢是二趾。耳朵很小，是三角形的。眼睛是蓝黑色的。阿罗拉穿山鼠身体因适应了雪山上严酷的环境而产生了变化，在它有如钢铁般坚硬的皮肤上覆盖着冰外壳。虽然防御力优秀但欠缺柔软性，无法像一般的穿山鼠般将身体蜷缩成球状。除了嘴巴周围和腹部以外通体淡蓝色，身上有砖型的纹路。头部形成了类似冰屋一样的护甲，包裹这牠的脑袋，耳朵的形状则类似冰屋入口。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 75,
+      "defense": 85,
+      "specialAttack": 20,
+      "specialDefense": 30,
+      "speed": 40
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 300
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "会在地上挖洞居住。如果危险临近，就会蜷成一团来保护自己。",
+        "zhHant": "會在地上挖洞居住。當危機來臨的時候，會蜷成一團來保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在干燥远离水之处挖洞深入地底下，只有在觅食时才会现身。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "身体很干燥。但据说在夜里降温时，它的表皮上会有露水凝结。",
+        "zhHant": "牠的身體十分乾燥，但當夜裡溫度降低時，表皮上會有露水凝結。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "无论从多高的地方掉下来，只要将身体蜷成一团便能反弹起来得救。",
+        "zhHant": "不管從多高的地方掉下，只要把身體蜷成一團就可以藉著反彈而得救。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "讨厌水，会在干燥的地方挖掘一个深洞生活。能瞬间将身体蜷成一团。",
+        "zhHant": "討厭水分，會在乾燥的地方挖掘深洞在裡頭生活。能瞬間將身體蜷成一團。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "喜欢干燥的沙地，遇到危险时用沙子保护自己。"
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "它的身体结构能不浪费地充分吸收水分，所以在干燥的沙地上生活也没问题。会将身体蜷成一团来防御敌人的攻击。",
+        "zhHant": "因為有著能夠充分吸收水分的身體構造，所以在乾燥的沙地上生活也沒問題。會將身體蜷成一團來防禦敵人的攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "干巴巴的皮肤非常坚硬，蜷成一团后可以反弹任何攻击。深夜会钻入沙漠的沙子里睡觉。",
+        "zhHant": "乾巴巴的皮膚非常堅硬，蜷成一團後可以反彈任何攻擊。夜裡會鑽進沙漠的沙子裡睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "卷成球形无论怎样的攻击都可以反弹回去。在沙漠中生活，所以身体表面变得干燥而又坚硬。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "会在地上挖洞居住。如果危险临近，就会蜷成一团来保护自己。",
+        "zhHant": "會在地上挖洞居住。當危機來臨的時候，會蜷成一團來保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在干燥远离水之处挖洞深入地底下，只有在觅食时才会现身。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "栖息在雨量稀少的干燥土地上。会将身体蜷成一团以保护自己。",
+        "zhHant": "棲息在幾乎不下雨的乾燥地帶。會將身體蜷成一團來保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "无论从多高的地方掉下来，只要将身体蜷成一团便能反弹起来得救。",
+        "zhHant": "不管從多高的地方掉下，只要把身體蜷成一團就可以藉著反彈而得救。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "讨厌水，会在干燥的地方挖掘一个深洞生活。能瞬间将身体蜷成一团。",
+        "zhHant": "討厭水分，會在乾燥的地方挖掘深洞在裡頭生活。能瞬間將身體蜷成一團。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "栖息在雨量稀少的干燥土地上。会将身体蜷成一团以保护自己。",
+        "zhHant": "棲息在幾乎不下雨的乾燥地帶。會將身體蜷成一團來保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会挖出深深的洞穴用来生活。当危险逼近时，会蜷起身体一动不动地忍受敌人的攻击。",
+        "zhHant": "會挖掘深洞在裡頭生活。危險逼近時，會將身體蜷成一團一動也不動地忍受敵手的攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会在地上挖洞居住。如果危险临近，就会蜷成一团来保护自己。",
+        "zhHant": "會在地上挖洞居住。當危機來臨的時候，會蜷成一團來保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "讨厌水，会在干燥的地方挖掘一个深洞生活。能瞬间将身体蜷成一团。",
+        "zhHant": "討厭水分，會在乾燥的地方挖掘深洞在裡頭生活。能瞬間將身體蜷成一團。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "它的身体结构能不浪费地充分吸收水分，所以在干燥的沙地上生活也没问题。会将身体蜷成一团来防御敌人的攻击。",
+        "zhHant": "因為有著能夠充分吸收水分的身體構造，所以在乾燥的沙地上生活也沒問題。會將身體蜷成一團來防禦敵人的攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "干巴巴的皮肤非常坚硬，蜷成一团后可以反弹任何攻击。深夜会钻入沙漠的沙子里睡觉。",
+        "zhHant": "乾巴巴的皮膚非常堅硬，蜷成一團後可以反彈任何攻擊。夜裡會鑽進沙漠的沙子裡睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "可以蜷缩身体变成球的样子。骨碌碌滚动着在沙漠里高速移动。",
+        "zhHant": "可以蜷縮身體變成球的樣子。骨碌碌滾動著，在沙漠裡高速移動。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "不下雨的干燥地区和沙漠是它的主要栖息地。会挖洞捕捉虫宝可梦。",
+        "zhHant": "不下雨的乾燥地區和沙漠是牠的主要棲息地。會挖洞捕捉蟲寶可夢。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "栖息在雨量稀少的土地上。遇到危险就会蜷缩起身体，并以此来保护自己柔弱的腹部。",
+        "zhHant": "棲息在雨量稀少的地區。遇到危險時會蜷縮起身體，藉此保護自己柔軟的腹部。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "如果皮肤因湿气而发胀，它就会前往火山。会趴在地热温度很高的地面上烘干皮肤。",
+        "zhHant": "當皮膚因為濕氣而發脹變軟時，會前往火山地區，趴在因地熱而帶著高溫的地面上烘乾。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "身体很干燥。但据说在夜里降温时，它的表皮上会有露水凝结。",
+        "zhHant": "牠的身體十分乾燥，但當夜裡溫度降低時，表皮上會有露水凝結。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "喜欢在干燥的沙地上滚来滚去，借此去掉身上的脏东西和水分。",
+        "zhHant": "喜歡在乾燥的沙地上滾來滾去，藉此去掉身體上的髒污和水分。",
+        "plain": "（阿罗拉的样子）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会在地上挖洞建造巢穴。挖洞时，即便遇到地里的坚硬岩石，也能用尖锐的爪子弄碎后继续挖进。",
+        "zhHant": "會在地面挖洞築巢。即使遇到地下堅硬的岩石，也會用銳利的爪子擊碎並向前挖進。",
+        "plain": "（阿罗拉的样子）"
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "栖息在雨量稀少的干燥土地上。会将身体蜷成一团以保护自己。",
+        "zhHant": "棲息在幾乎不下雨的乾燥地帶。會將身體蜷成一團來保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会挖出深深的洞穴用来生活。当危险逼近时，会蜷起身体一动不动地忍受敌人的攻击。",
+        "zhHant": "會挖掘深洞在裡頭生活。危險逼近時，會將身體蜷成一團一動也不動地忍受敵手的攻擊。",
+        "plain": "（阿罗拉的样子）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "无论从多高的地方掉下来，只要将身体蜷成一团便能反弹起来得救。",
+        "zhHant": "不管從多高的地方掉下，只要把身體蜷成一團就可以藉著反彈而得救。",
+        "plain": "（阿罗拉的样子）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "穿山鼠",
+        "sprite": "027Sandshrew",
+        "types": [
+          "ground"
+        ],
+        "typeNames": [
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "穿山王",
+        "sprite": "028Sandslash",
+        "types": [
+          "ground"
+        ],
+        "typeNames": [
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 22,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "sandshrew-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "交换对战日的穿山鼠",
+      "levelText": "12",
+      "originalTrainer": "JEREMY",
+      "games": "FRLG",
+      "region": "美版",
+      "period": "2004年9月25日",
+      "details": null,
+      "contextLabels": [
+        "地面",
+        "地面"
+      ],
+      "fields": [
+        "交换对战日的穿山鼠",
+        "12",
+        "JEREMY",
+        "FRLG",
+        "美版",
+        "2004年9月25日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "sandshrew-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "电视台的穿山鼠",
+      "levelText": "10",
+      "originalTrainer": "썬문",
+      "games": "SM",
+      "region": "韓版",
+      "period": "2017年5月9日~2017年6月30日",
+      "details": "阿罗拉的样子",
+      "contextLabels": [
+        "地面",
+        "地面"
+      ],
+      "fields": [
+        "电视台的穿山鼠",
+        "10",
+        "썬문",
+        "SM",
+        "韓版",
+        "2017年5月9日~2017年6月30日",
+        "阿罗拉的样子"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "sandshrew-event-encounter-003",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "平时无法见到的宝可梦大量出现！（第2弹）",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年10月18日~2024年10月21日",
+      "details": "阿罗拉的样子",
+      "contextLabels": [
+        "地面",
+        "地面",
+        "活动地点"
+      ],
+      "fields": [
+        "SV",
+        "平时无法见到的宝可梦大量出现！（第2弹）",
+        "蓝莓学园",
+        "2024年10月18日~2024年10月21日",
+        "阿罗拉的样子"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "027Sandshrew.png",
+    "027Sandshrew-Alola.png",
+    "027Sandshrew Dream.png",
+    "027Sandshrew Dream 1.png",
+    "027Sandshrew Dream 2.png",
+    "027Sandshrew Dream 3.png",
+    "027Sandshrew Dream 4.png",
+    "027Sandshrew Dream 5.png",
+    "027Sandshrew Dream 6.png",
+    "027Sandshrew Dream 7.png",
+    "027Sandshrew Dream 8.png",
+    "027Sandshrew-Alola Dream.png",
+    "027Sandshrew-Alola Dream 1.png",
+    "027Sandshrew-Alola Dream 2.png",
+    "027Sandshrew-Alola Dream 3.png",
+    "027Sandshrew-Alola Dream 4.png",
+    "027Sandshrew-Alola Dream 5.png",
+    "027Sandshrew-Alola Dream 6.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 75,
+      "defense": 85,
+      "specialAttack": 20,
+      "specialDefense": 30,
+      "speed": 40
+    },
+    "baseStatTotal": 300,
+    "abilityPool": [
+      "沙隐",
+      "拨沙"
+    ],
+    "speciesTags": [
+      "regional-form",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "穿山鼠",
+    "sourceName": "0027-sandshrew.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

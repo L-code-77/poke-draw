@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "tapu-lele",
+  "nationalDex": 786,
+  "pageTitle": "卡璞・蝶蝶",
+  "names": {
+    "zh": "卡璞・蝶蝶",
+    "ja": "カプ・テテフ",
+    "en": "Tapu Lele"
+  },
+  "category": "土地神宝可梦",
+  "types": [
+    "psychic",
+    "fairy"
+  ],
+  "typeNames": [
+    "超能力",
+    "妖精"
+  ],
+  "heightM": 1.2,
+  "weightKg": 18.6,
+  "abilities": [
+    {
+      "name": "精神制造者",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "心灵感应",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 3,
+  "baseExperience": 114,
+  "eggCycles": 15,
+  "genderCode": 255,
+  "color": "粉红",
+  "summary": "卡璞・蝶蝶有着黑色的上半身与深粉色的触须状头发。它的蓝色眼珠上都有粉红色的线穿过虹膜，每只眼睛下方是一条弯曲的白线，而上方则是一条弯曲且分成三段的粉红色的线。它的上半身有着另一条较粗的弯曲白线。它的两条纤细的手臂上没有手指，每个手腕上佩戴着蓬松的粉色手镯。它深粉色的下半身和头顶上各有半个外壳，当外壳合起来时形似昆虫的茧。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 85,
+      "defense": 75,
+      "specialAttack": 130,
+      "specialDefense": 115,
+      "speed": 95
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 570
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "天真无邪，残酷的阿卡拉的守护神。鲜花的芳香气息是它能量的来源。",
+        "zhHant": "天真無邪但殘酷的阿卡拉守護神。鮮花的芳香氣息是牠的能量來源。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "四处翩翩飞舞，撒下闪着不可思议光芒的鳞粉。据说碰到的人眨眼间就会恢复活力。",
+        "zhHant": "四處翩翩飛舞，撒下閃著不可思議光芒的鱗粉。據說碰到的人眨眼間就會恢復活力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "会到处撒着闪闪发光的鳞粉，治愈人类和宝可梦的伤。是阿卡拉所供奉的守护神。",
+        "zhHant": "會四處散佈閃閃發亮的鱗粉，治癒人和寶可夢的傷。是阿羅拉的人們信奉的守護神。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "被称为守护神，却兼有天真无邪与残酷的性格，被誉为自然的化身。",
+        "zhHant": "被稱為守護神，卻同時有著天真無邪與殘酷的性格，可說是大自然的化身。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "卡璞・蝶蝶",
+        "sprite": "786Tapu Lele",
+        "types": [
+          "psychic",
+          "fairy"
+        ],
+        "typeNames": [
+          "超能力",
+          "妖精"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "tapu-lele-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "异色的卡璞・蝶蝶",
+      "levelText": "60",
+      "originalTrainer": "アーカラ\n아칼라\nAkala",
+      "games": "USUM",
+      "region": "所有版本",
+      "period": "2018年12月18日~2019年1月31日",
+      "details": "异色，携带精神种子",
+      "contextLabels": [
+        "超能力",
+        "妖精"
+      ],
+      "fields": [
+        "异色的卡璞・蝶蝶",
+        "60",
+        "アーカラ\n아칼라\nAkala",
+        "USUM",
+        "所有版本",
+        "2018年12月18日~2019年1月31日",
+        "异色，携带精神种子"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "786Tapu Lele Dream.png",
+    "786Tapu Lele Dream 1.png",
+    "786Tapu Lele Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 85,
+      "defense": 75,
+      "specialAttack": 130,
+      "specialDefense": 115,
+      "speed": 95
+    },
+    "baseStatTotal": 570,
+    "abilityPool": [
+      "精神制造者",
+      "心灵感应"
+    ],
+    "speciesTags": [
+      "exclusive-z-move",
+      "legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "卡璞・蝶蝶",
+    "sourceName": "0786-tapu-lele.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

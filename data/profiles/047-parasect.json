@@ -1,0 +1,355 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "parasect",
+  "nationalDex": 47,
+  "pageTitle": "派拉斯特",
+  "names": {
+    "zh": "派拉斯特",
+    "ja": "パラセクト",
+    "en": "Parasect"
+  },
+  "category": "蘑菇宝可梦",
+  "types": [
+    "bug",
+    "grass"
+  ],
+  "typeNames": [
+    "虫",
+    "草"
+  ],
+  "heightM": 1,
+  "weightKg": 29.5,
+  "abilities": [
+    {
+      "name": "孢子",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "干燥皮肤",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "湿气",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫",
+    "植物"
+  ],
+  "catchRate": 75,
+  "baseExperience": 128,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "派拉斯特作为虫子的下半部分全身为橙色，双眼是白色的，有三对足，最前的一对足變成了大鉗子。背上的黄斑红蘑菇成長得比本體還大。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 95,
+      "defense": 80,
+      "specialAttack": 60,
+      "specialDefense": 80,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 405
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "从菇伞散播毒孢子。但是在中国，会把这种毒孢子入药。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "以长得比虫子身体还大的蘑菇的意志来行动。喜欢潮湿的地方。",
+        "zhHant": "以長得比蟲子體型還大的蘑菇所發出的意志來行動。喜歡潮濕的地方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "由于虫子的精华不断被吸走，在思考的似乎已经不是虫子，而是背上的蘑菇了。",
+        "zhHant": "由於蟲子的精華不斷被吸走，在思考的似乎已經不是蟲子，而是背上的蘑菇了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "喜欢黑暗潮湿的地方。这不是虫，而是牠背上巨大的蘑菇的喜好。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "背上的蘑菇长得越大，播撒出来的蘑菇孢子的效果就越强。",
+        "zhHant": "背上的蘑菇長得越大，散播出來的蘑菇孢子效果就越強。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "从虫身上榨干营养之后，背上的蘑菇会把孢子种在虫的卵上。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "派拉斯特会成群地贴在大树的根上吸取养分。树枯萎后会一起转移到其他的树那里。",
+        "zhHant": "派拉斯特會成群貼在大樹的根部吸取養分。樹枯萎後會一起轉移到其他的樹上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "以长得比虫子身体还大的蘑菇的意志来行动。喜欢潮湿的地方。",
+        "zhHant": "以長得比蟲子體型還大的蘑菇所發出的意志來行動。喜歡潮濕的地方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "从菇伞散播毒孢子。但是在中国，会把这种毒孢子入药。"
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "操纵派拉斯特的是比身体还大的蘑菇。会播撒有毒的孢子。",
+        "zhHant": "操縱派拉斯特的是比牠體型還大的蘑菇。會散播有毒的孢子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "以长得比虫子身体还大的蘑菇的意志来行动。喜欢潮湿的地方。",
+        "zhHant": "以長得比蟲子體型還大的蘑菇所發出的意志來行動。喜歡潮濕的地方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "操纵派拉斯特的是比身体还大的蘑菇。会播撒有毒的孢子。",
+        "zhHant": "操縱派拉斯特的是比牠體型還大的蘑菇。會散播有毒的孢子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "喜欢黑暗潮湿的地方。这不是虫，而是牠背上巨大的蘑菇的喜好。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "背上的蘑菇长得越大，播撒出来的蘑菇孢子的效果就越强。",
+        "zhHant": "背上的蘑菇長得越大，散播出來的蘑菇孢子效果就越強。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "操纵派拉斯特的是比身体还大的蘑菇。会播撒有毒的孢子。",
+        "zhHant": "操縱派拉斯特的是比牠體型還大的蘑菇。會散播有毒的孢子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "操纵派拉斯特的是比身体还大的蘑菇。会播撒有毒的孢子。",
+        "zhHant": "操縱派拉斯特的是比牠體型還大的蘑菇。會散播有毒的孢子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "操纵派拉斯特的是比身体还大的蘑菇。会播撒有毒的孢子。",
+        "zhHant": "操縱派拉斯特的是比牠體型還大的蘑菇。會散播有毒的孢子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "背上的蘑菇长得越大，播撒出来的蘑菇孢子的效果就越强。",
+        "zhHant": "背上的蘑菇長得越大，散播出來的蘑菇孢子效果就越強。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "派拉斯特会成群地贴在大树的根上吸取养分。树枯萎后会一起转移到其他的树那里。",
+        "zhHant": "派拉斯特會成群貼在大樹的根部吸取養分。樹枯萎後會一起轉移到其他的樹上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "大大的蘑菇操纵着派拉斯特。经常和灯罩夜菇争夺领地。",
+        "zhHant": "大大的蘑菇操縱著派拉斯特。經常和燈罩夜菇爭奪地盤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "从蘑菇的菌伞处撒出有毒的孢子。收集孢子用水煎就能成为中药。",
+        "zhHant": "從蘑菇的菌傘處撒出有毒的孢子。收集孢子用水煎就能成為中藥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "底下的虫子基本上死了，真正的本体是背上的蘑菇。如果蘑菇掉下来，它就不会动了。",
+        "zhHant": "本體是背上的蘑菇，底下的蟲子幾乎已經死亡。一旦蘑菇脫落，牠就再也不會動了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "有毒的孢子也能用于中药。阿罗拉产的好像品质不怎么样。",
+        "zhHant": "有毒的孢子也能用於中藥。但阿羅拉地區生產出來的品質似乎不怎麼樣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "由于虫子的精华不断被吸走，在思考的似乎已经不是虫子，而是背上的蘑菇了。",
+        "zhHant": "由於蟲子的精華不斷被吸走，在思考的似乎已經不是蟲子，而是背上的蘑菇了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "操纵派拉斯特的是比身体还大的蘑菇。会播撒有毒的孢子。",
+        "zhHant": "操縱派拉斯特的是比牠體型還大的蘑菇。會散播有毒的孢子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "以长得比虫子身体还大的蘑菇的意志来行动。喜欢潮湿的地方。",
+        "zhHant": "以長得比蟲子體型還大的蘑菇所發出的意志來行動。喜歡潮濕的地方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "森林中存在着背上蘑菇脱落后丝毫不动的个体，此样本足可用以证明大大的蘑菇才是真身的学说。",
+        "zhHant": "森林中存在著背上蘑菇脫落後絲毫不動的個體，此樣本足可用以證明大大的蘑菇才是本體的學說。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "派拉斯",
+        "sprite": "046Paras",
+        "types": [
+          "bug",
+          "grass"
+        ],
+        "typeNames": [
+          "虫",
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "派拉斯特",
+        "sprite": "047Parasect",
+        "types": [
+          "bug",
+          "grass"
+        ],
+        "typeNames": [
+          "虫",
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 24,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "047Parasect Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 95,
+      "defense": 80,
+      "specialAttack": 60,
+      "specialDefense": 80,
+      "speed": 30
+    },
+    "baseStatTotal": 405,
+    "abilityPool": [
+      "孢子",
+      "干燥皮肤",
+      "湿气"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "派拉斯特",
+    "sourceName": "0047-parasect.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

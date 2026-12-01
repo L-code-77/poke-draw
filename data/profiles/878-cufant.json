@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "cufant",
+  "nationalDex": 878,
+  "pageTitle": "铜象",
+  "names": {
+    "zh": "銅象",
+    "ja": "ゾウドウ",
+    "en": "Cufant"
+  },
+  "category": "像铜宝可梦",
+  "types": [
+    "steel"
+  ],
+  "typeNames": [
+    "钢"
+  ],
+  "heightM": 1.2,
+  "weightKg": 100,
+  "abilities": [
+    {
+      "name": "强行",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "重金属",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "矿物"
+  ],
+  "catchRate": 190,
+  "baseExperience": 66,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "铜象的外形是一只带绿色花纹的古铜色幼象。它的身躯是橙色的，尾部和头部有深绿色的花纹。鼻头的形状如同铲子，上面还点缀有白色的水滴状花纹。比起小小象这样的宝可梦，铜象的身体相较比较圆润，它的头上有着类似盖子一样的凸起，身上也呈现出很多花瓣状的花纹，四条腿比较短。",
+  "baseStats": {
+    "values": {
+      "hp": 72,
+      "attack": 80,
+      "defense": 49,
+      "specialAttack": 40,
+      "specialDefense": 49,
+      "speed": 40
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 330
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "能轻松举起重达５吨的货物的大力士宝可梦。会用鼻子挖地。",
+        "zhHant": "能輕鬆舉起重達５噸的貨物的大力士寶可夢。會用鼻子挖地。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "擅长需要力气的工作。铜质的身体会因雨水而生锈，转变成鲜艳的绿色。",
+        "zhHant": "擅長需要力氣的工作。銅質的身體會因雨水而生鏽，轉變成鮮豔的綠色。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "尖尖的鼻尖能削断坚硬的岩石来当做粮食。性格温厚，会帮助人们做力气活。",
+        "zhHant": "尖尖的鼻尖能削斷堅硬的岩石來作為糧食。性情溫馴，會幫助人類做粗重的工作。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "能够举起５吨的货物。天一亮就会成群结队地去洞窟找矿石来吃。",
+        "zhHant": "能夠舉起重達５噸的貨物。天一亮就會成群結隊前往洞窟找礦石來吃。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "铜象",
+        "sprite": "878Cufant",
+        "types": [
+          "steel"
+        ],
+        "typeNames": [
+          "钢"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "大王铜象",
+        "sprite": "879Copperajah",
+        "types": [
+          "steel"
+        ],
+        "typeNames": [
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 34,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "cufant-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年3月26日~2020年4月28日\n2020年6月30日~2020年7月16日\n2020年7月20日~2020年7月31日",
+      "details": null,
+      "contextLabels": [
+        "钢",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "是",
+        "2020年3月26日~2020年4月28日\n2020年6月30日~2020年7月16日\n2020年7月20日~2020年7月31日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "878Cufant Dream.png",
+    "878Cufant Dream 1.png",
+    "878Cufant Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 72,
+      "attack": 80,
+      "defense": 49,
+      "specialAttack": 40,
+      "specialDefense": 49,
+      "speed": 40
+    },
+    "baseStatTotal": 330,
+    "abilityPool": [
+      "强行",
+      "重金属"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "铜象",
+    "sourceName": "0878-cufant.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

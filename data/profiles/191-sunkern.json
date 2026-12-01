@@ -1,0 +1,299 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "sunkern",
+  "nationalDex": 191,
+  "pageTitle": "向日种子",
+  "names": {
+    "zh": "向日种子",
+    "ja": "ヒマナッツ",
+    "en": "Sunkern"
+  },
+  "category": "种子宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 0.3,
+  "weightKg": 1.8,
+  "abilities": [
+    {
+      "name": "叶绿素",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "太阳之力",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "早起",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物"
+  ],
+  "catchRate": 235,
+  "baseExperience": 52,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "向日种子有着一對大眼睛，全身為黃色並帶有三条褐色纹路。",
+  "baseStats": {
+    "values": {
+      "hp": 30,
+      "attack": 30,
+      "defense": 30,
+      "specialAttack": 30,
+      "specialDefense": 30,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 180
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "会在某日清晨突然从天上掉下来。被烈雀袭击时，会猛烈地挥动叶子赶走对方。",
+        "zhHant": "會在某個早晨突然掉下來。被烈雀襲擊時，會猛烈地揮動葉子趕走對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "仅靠饮用叶子背面储存的朝露生活。据说除此之外什么都不吃。",
+        "zhHant": "只飲用積在葉子背面的朝露來過活。據說除此之外什麼都不吃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "非常弱小。即使受到攻击，也只能拼命挥动着叶子来勉强赶走敌人。",
+        "zhHant": "十分弱小。即使遭到攻擊，也只能勉勉強強地靠著拼命揮舞葉子來趕走敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "为了将体内储存的营养一直保留到进化那一刻，它几乎不会动一下。平时它什么都不吃只饮朝露。",
+        "zhHant": "為了將體內儲存的營養保留到進化那一刻，牠幾乎動也不動。平時什麼都不吃，就只會喝朝露。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "会在某日清晨突然从天上掉下来。被烈雀袭击时，会猛烈地挥动叶子赶走对方。",
+        "zhHant": "會在某個早晨突然掉下來。被烈雀襲擊時，會猛烈地揮動葉子趕走對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "仅靠饮用叶子背面储存的朝露生活。据说除此之外什么都不吃。",
+        "zhHant": "只飲用積在葉子背面的朝露來過活。據說除此之外什麼都不吃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "会在某日清晨突然掉下来。如果某年夏天的温度很低，那第二年它们的数量就会暴增。",
+        "zhHant": "會在某個早晨突然掉下來。如果夏天的氣溫偏低，隔年數量就會暴增。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "会在某日清晨突然从天上掉下来。被烈雀袭击时，会猛烈地挥动叶子赶走对方。",
+        "zhHant": "會在某個早晨突然掉下來。被烈雀襲擊時，會猛烈地揮動葉子趕走對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "仅靠饮用叶子背面储存的朝露生活。据说除此之外什么都不吃。",
+        "zhHant": "只飲用積在葉子背面的朝露來過活。據說除此之外什麼都不吃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会在某日清晨突然掉下来。如果某年夏天的温度很低，那第二年它们的数量就会暴增。",
+        "zhHant": "會在某個早晨突然掉下來。如果夏天的氣溫偏低，隔年數量就會暴增。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会在某日清晨突然掉下来。对自己的弱小心知肚明，所以直到进化为止会不断积存养分。",
+        "zhHant": "會在某個早晨突然掉下來。對自己的弱小心知肚明，所以會不停儲存養分直到進化為止。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会在某日清晨突然从天上掉下来。被烈雀袭击时，会猛烈地挥动叶子赶走对方。",
+        "zhHant": "會在某個早晨突然掉下來。被烈雀襲擊時，會猛烈地揮動葉子趕走對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "仅靠饮用叶子背面储存的朝露生活。据说除此之外什么都不吃。",
+        "zhHant": "只飲用積在葉子背面的朝露來過活。據說除此之外什麼都不吃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "为了将体内储存的营养一直保留到进化那一刻，它几乎不会动一下。平时它什么都不吃只饮朝露。",
+        "zhHant": "為了將體內儲存的營養保留到進化那一刻，牠幾乎動也不動。平時什麼都不吃，就只會喝朝露。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会在某日清晨突然掉下来。如果某年夏天的温度很低，那第二年它们的数量就会暴增。",
+        "zhHant": "會在某個早晨突然掉下來。如果夏天的氣溫偏低，隔年數量就會暴增。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会在某日清晨突然掉下来。对自己的弱小心知肚明，所以直到进化为止会不断积存养分。",
+        "zhHant": "會在某個早晨突然掉下來。對自己的弱小心知肚明，所以會不停儲存養分直到進化為止。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "非常弱小。即使受到攻击，也只能拼命挥动着叶子来勉强赶走敌人。",
+        "zhHant": "十分弱小。即使遭到攻擊，也只能勉勉強強地靠著拼命揮舞葉子來趕走敵人。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "向日种子",
+        "sprite": "191Sunkern",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "向日花怪",
+        "sprite": "192Sunflora",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "sunkern-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的向日种子",
+      "levelText": "10",
+      "originalTrainer": "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年4月22日~2006年5月7日",
+      "details": "雄性",
+      "contextLabels": [
+        "草"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的向日种子",
+        "10",
+        "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年4月22日~2006年5月7日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "191Sunkern Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 30,
+      "attack": 30,
+      "defense": 30,
+      "specialAttack": 30,
+      "specialDefense": 30,
+      "speed": 30
+    },
+    "baseStatTotal": 180,
+    "abilityPool": [
+      "叶绿素",
+      "太阳之力",
+      "早起"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "向日种子",
+    "sourceName": "0191-sunkern.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

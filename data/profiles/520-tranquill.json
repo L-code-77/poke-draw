@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "tranquill",
+  "nationalDex": 520,
+  "pageTitle": "咕咕鸽",
+  "names": {
+    "zh": "咕咕鴿",
+    "ja": "ハトーボー",
+    "en": "Tranquill"
+  },
+  "category": "野鸽宝可梦",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "typeNames": [
+    "一般",
+    "飞行"
+  ],
+  "heightM": 0.6,
+  "weightKg": 15,
+  "abilities": [
+    {
+      "name": "健壮胸肌",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "超幸运",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "斗争心",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 120,
+  "baseExperience": 125,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "咕咕鴿雙眼上方的額頭直到後腦皆為黑色的羽毛覆蓋，後頸處是雲朵般的黑色絨毛。咕咕鴿有着一雙金黃色的眼睛和淡灰色的眼瞼，眼睛上方有一塊紅色的皮膚，呈半圓環形，眼睛下方是黃色的喙。咕咕鴿下半身的羽毛較深，呈灰褐色。它身體兩側的翅膀外側有着波浪狀和條紋狀的花紋，黑白相間的羽毛展露在其翅膀外羽上，內側的羽毛較輕柔呈淡灰色，有着梭形的尾羽。相比豆豆鴿，咕咕鴿的前趾多了一根指頭。四根指頭的末端都有着黑色的指甲。",
+  "baseStats": {
+    "values": {
+      "hp": 62,
+      "attack": 77,
+      "defense": 62,
+      "specialAttack": 50,
+      "specialDefense": 42,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 358
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "不管去到多远的地方，都一定能够返回训练家的身边。",
+        "zhHant": "無論飛到多遠的地方，都一定能回到訓練家的身邊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "人们相信，咕咕鸽所居住的森林深处有着没有战争的和平国度。",
+        "zhHant": "人們相信在咕咕鴿所居住的森林深處，有著沒有爭戰的和平國度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "无论身在世界的哪个角落，都会知道自己的巢在哪里，所以也不会和训练家走散。",
+        "zhHant": "不論處於世界的何處，都能記得自己巢穴的位置，因此不會與訓練家走散。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "人们相信，咕咕鸽所居住的森林深处有着没有战争的和平国度。",
+        "zhHant": "人們相信在咕咕鴿所居住的森林深處，有著沒有爭戰的和平國度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "无论身在世界的哪个角落，都会知道自己的巢在哪里，所以也不会和训练家走散。",
+        "zhHant": "不論處於世界的何處，都能記得自己巢穴的位置，因此不會與訓練家走散。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "人们相信，咕咕鸽所居住的森林深处有着没有战争的和平国度。",
+        "zhHant": "人們相信在咕咕鴿所居住的森林深處，有著沒有爭戰的和平國度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "无论身在世界的哪个角落，都会知道自己的巢在哪里，所以也不会和训练家走散。",
+        "zhHant": "不論處於世界的何處，都能記得自己巢穴的位置，因此不會與訓練家走散。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "飞行速度不可小觑。无论飞到多远的地方，都会记得自己的主人和巢。",
+        "zhHant": "飛行速度不可小覷。無論飛到多遠的地方，都會記得自己的主人和巢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "头脑聪明而且记性很好。似乎有许多快递员将它选为自己的搭档。",
+        "zhHant": "頭腦聰明且記性很好。似乎有許多快遞員將牠選為自己的搭檔。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "豆豆鸽",
+        "sprite": "519Pidove",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "咕咕鸽",
+        "sprite": "520Tranquill",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 21,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "高傲雉鸡",
+        "sprite": "521Unfezant",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "520Tranquill Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 62,
+      "attack": 77,
+      "defense": 62,
+      "specialAttack": 50,
+      "specialDefense": 42,
+      "speed": 65
+    },
+    "baseStatTotal": 358,
+    "abilityPool": [
+      "健壮胸肌",
+      "超幸运",
+      "斗争心"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "咕咕鸽",
+    "sourceName": "0520-tranquill.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

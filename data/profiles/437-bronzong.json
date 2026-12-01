@@ -1,0 +1,361 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "bronzong",
+  "nationalDex": 437,
+  "pageTitle": "青铜钟",
+  "names": {
+    "zh": "青铜钟",
+    "ja": "ドータクン",
+    "en": "Bronzong"
+  },
+  "category": "铜钟宝可梦",
+  "types": [
+    "steel",
+    "psychic"
+  ],
+  "typeNames": [
+    "钢",
+    "超能力"
+  ],
+  "heightM": 1.3,
+  "weightKg": 187,
+  "abilities": [
+    {
+      "name": "飘浮",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "耐热",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "重金属",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 90,
+  "baseExperience": 188,
+  "eggCycles": 20,
+  "genderCode": 255,
+  "color": "绿",
+  "summary": "青铜钟的外形像一口钟，呈青铜色。钟上面有一条横梁，梁下有一孔，梁从两侧垂下来。钟口朝下，周身雕刻着花纹。有着红色环状眼睛，嘴在双眼中央。它的背部有一个树状图案。",
+  "baseStats": {
+    "values": {
+      "hp": 67,
+      "attack": 89,
+      "defense": 116,
+      "specialAttack": 79,
+      "specialDefense": 116,
+      "speed": 33
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 500
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "沉睡了２０００多年的青铜钟在工地被挖掘出来，成为了一件大新闻。",
+        "zhHant": "沉睡了２０００年以上的青銅鐘在工地被挖出，成了一件大新聞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "能够召唤雨云，降下大雨。从前人们把它当作丰收之神供奉着。",
+        "zhHant": "擁有能召喚雨雲來降下雨水的招式。過去被人們當成豐收之神來供奉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "打开通往其他世界的洞，然后就会从那里降下雨来。因此被叫做丰收之神。",
+        "zhHant": "打開通往其他世界的洞，從那裡降下雨來。因此被叫做豐收之神。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "古代的人们相信，如果向青铜钟祈祷，就会下雨，令作物生长。",
+        "zhHant": "古代的人們相信，如果向青銅鐘祈禱就會下雨，讓作物得以生長。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "打开通往其他世界的洞，然后就会从那里降下雨来。因此被叫做丰收之神。",
+        "zhHant": "打開通往其他世界的洞，從那裡降下雨來。因此被叫做豐收之神。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "从遥远的过去开始就作为能召唤雨云的宝可梦被供奉着。时不时会被埋入地下。",
+        "zhHant": "從遙遠的過去開始就被人當成能召喚雨雲的寶可夢而供奉著。有時候會被埋進地下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "从遥远的过去开始就作为能召唤雨云的宝可梦被供奉着。时不时会被埋入地下。",
+        "zhHant": "從遙遠的過去開始就被人當成能召喚雨雲的寶可夢而供奉著。有時候會被埋進地下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "古代的人们相信，如果向青铜钟祈祷，就会下雨，令作物生长。",
+        "zhHant": "古代的人們相信，如果向青銅鐘祈禱就會下雨，讓作物得以生長。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "从遥远的过去开始就作为能召唤雨云的宝可梦被供奉着。时不时会被埋入地下。",
+        "zhHant": "從遙遠的過去開始就被人當成能召喚雨雲的寶可夢而供奉著。有時候會被埋進地下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "古代的人们相信，如果向青铜钟祈祷，就会下雨，令作物生长。",
+        "zhHant": "古代的人們相信，如果向青銅鐘祈禱就會下雨，讓作物得以生長。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "被称为能召唤雨云的神明。生气时会用像钟声一般令人毛骨悚然的声音来威吓对手。",
+        "zhHant": "被稱為能召喚雨雲的神明。生氣時會用像鐘聲一般令人毛骨悚然的聲音來威嚇對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "它身上的纹路让许多学者都认为它原本并不存在于伽勒尔。",
+        "zhHant": "牠身上的紋路讓許多學者認為牠原本並不存在於伽勒爾。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "沉睡了２０００多年的青铜钟在工地被挖掘出来，成为了一件大新闻。",
+        "zhHant": "沉睡了２０００年以上的青銅鐘在工地被挖出，成了一件大新聞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "能够召唤雨云，降下大雨。从前人们把它当作丰收之神供奉着。",
+        "zhHant": "擁有能召喚雨雲來降下雨水的招式。過去被人們當成豐收之神來供奉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "据说当它发出钟声般的音色时，通往异界的洞穴便会开启。自古被视为神而受到供奉。",
+        "zhHant": "據說當牠發出鐘聲般的音色時，通往異界的洞穴便會開啟。自古就被視為神而受到供奉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "从遥远的过去开始就作为能召唤雨云的宝可梦被供奉着。时不时会被埋入地下。",
+        "zhHant": "從遙遠的過去開始就被人當成能召喚雨雲的寶可夢而供奉著。有時候會被埋進地下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "打开通往其他世界的洞，然后就会从那里降下雨来。因此被叫做丰收之神。",
+        "zhHant": "打開通往其他世界的洞，從那裡降下雨來。因此被叫做豐收之神。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "铜镜怪",
+        "sprite": "436Bronzor",
+        "types": [
+          "steel",
+          "psychic"
+        ],
+        "typeNames": [
+          "钢",
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "青铜钟",
+        "sprite": "437Bronzong",
+        "types": [
+          "steel",
+          "psychic"
+        ],
+        "typeNames": [
+          "钢",
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 33,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "bronzong-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "奇辛的青铜钟|기신的青铜钟",
+      "levelText": "50",
+      "originalTrainer": "기신",
+      "games": "SV",
+      "region": "韩版",
+      "period": "2023年5月31日～2023年7月31日",
+      "details": "内敛",
+      "contextLabels": [
+        "钢",
+        "超能力"
+      ],
+      "fields": [
+        "奇辛的青铜钟|기신的青铜钟",
+        "50",
+        "기신",
+        "SV",
+        "韩版",
+        "2023年5月31日～2023年7月31日",
+        "内敛"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "bronzong-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "そらみつ的青铜钟",
+      "levelText": "50",
+      "originalTrainer": "そらみつ",
+      "games": "SV",
+      "region": "所有版本",
+      "period": "2023年6月10日～2023年6月13日",
+      "details": "雌性，携带吃剩的东西",
+      "contextLabels": [
+        "钢",
+        "超能力"
+      ],
+      "fields": [
+        "そらみつ的青铜钟",
+        "50",
+        "そらみつ",
+        "SV",
+        "所有版本",
+        "2023年6月10日～2023年6月13日",
+        "雌性，携带吃剩的东西"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "bronzong-event-encounter-003",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的甲贺忍蛙",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年1月27日~2023年1月29日\n2023年2月10日~2023年2月12日",
+      "details": null,
+      "contextLabels": [
+        "钢",
+        "超能力"
+      ],
+      "fields": [
+        "SV",
+        "最强的甲贺忍蛙",
+        "随机，超能力*",
+        "2023年1月27日~2023年1月29日\n2023年2月10日~2023年2月12日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "437Bronzong Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 67,
+      "attack": 89,
+      "defense": 116,
+      "specialAttack": 79,
+      "specialDefense": 116,
+      "speed": 33
+    },
+    "baseStatTotal": 500,
+    "abilityPool": [
+      "飘浮",
+      "耐热",
+      "重金属"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "青铜钟",
+    "sourceName": "0437-bronzong.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

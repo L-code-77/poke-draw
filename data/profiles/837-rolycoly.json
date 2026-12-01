@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "rolycoly",
+  "nationalDex": 837,
+  "pageTitle": "小炭仔",
+  "names": {
+    "zh": "小炭仔",
+    "ja": "タンドン",
+    "en": "Rolycoly"
+  },
+  "category": "煤炭宝可梦",
+  "types": [
+    "rock"
+  ],
+  "typeNames": [
+    "岩石"
+  ],
+  "heightM": 0.3,
+  "weightKg": 12,
+  "abilities": [
+    {
+      "name": "蒸汽机",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "耐热",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "引火",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 255,
+  "baseExperience": 48,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "黑",
+  "summary": "从外表来看的话，小炭仔看起来就像是一团聚合起来的煤炭，不过实际上小炭仔和普通的煤炭有着很大的区别，它的身体前面有一个很大的眼睛，它的眼睛一面比较大，一面则比较小，看起来就像是斜着的眼神一般。它的身体也有凸出来的岩石。",
+  "baseStats": {
+    "values": {
+      "hp": 30,
+      "attack": 40,
+      "defense": 50,
+      "specialAttack": 40,
+      "specialDefense": 50,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 240
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "大约４００年前在煤矿坑中被人们发现。身体绝大部分的成分都和煤炭相同。",
+        "zhHant": "大約４００年前在煤礦坑中被人們發現。身體絕大部分的成分都和煤炭相同。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "在满是岩石的崎岖之路上也能像独轮车那样自在移动。靠燃烧煤炭维持生命。",
+        "zhHant": "在滿是岩石的崎嶇路面上也能像獨輪車那樣自在移動。靠燃燒煤炭維持生命。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "晴天时会在草原东奔西跑，然后吃掉被卷进它那仿佛是车轮的脚里的草。",
+        "zhHant": "晴天時會到草原東奔西跑，然後吃掉被牠那長得像是車輪的腳捲進去的草。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "脱落的老旧体表一直以来都被当成燃料来代替煤炭使用。",
+        "zhHant": "脫落的老舊體表一直以來都當成燃料來代替煤炭使用。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小炭仔",
+        "sprite": "837Rolycoly",
+        "types": [
+          "rock"
+        ],
+        "typeNames": [
+          "岩石"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "大炭车",
+        "sprite": "838Carkol",
+        "types": [
+          "rock",
+          "fire"
+        ],
+        "typeNames": [
+          "岩石",
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 18,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "巨炭山",
+        "sprite": "839Coalossal",
+        "types": [
+          "rock",
+          "fire"
+        ],
+        "typeNames": [
+          "岩石",
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 34,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "rolycoly-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年6月30日~2020年7月16日\n2020年7月20日~2020年7月31日",
+      "details": null,
+      "contextLabels": [
+        "岩石",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年6月30日~2020年7月16日\n2020年7月20日~2020年7月31日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "rolycoly-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SW",
+      "region": null,
+      "period": "2020年1月9日~2020年1月31日",
+      "details": null,
+      "contextLabels": [
+        "岩石",
+        "超极巨化"
+      ],
+      "fields": [
+        "SW",
+        "旷野地带新闻",
+        "否",
+        "2020年1月9日~2020年1月31日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "837Rolycoly Dream.png",
+    "837Rolycoly Dream 1.png",
+    "837Rolycoly Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 30,
+      "attack": 40,
+      "defense": 50,
+      "specialAttack": 40,
+      "specialDefense": 50,
+      "speed": 30
+    },
+    "baseStatTotal": 240,
+    "abilityPool": [
+      "蒸汽机",
+      "耐热",
+      "引火"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "小炭仔",
+    "sourceName": "0837-rolycoly.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

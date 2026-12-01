@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "doublade",
+  "nationalDex": 680,
+  "pageTitle": "双剑鞘",
+  "names": {
+    "zh": "双剑鞘",
+    "ja": "ニダンギル",
+    "en": "Doublade"
+  },
+  "category": "刀剑宝可梦",
+  "types": [
+    "steel",
+    "ghost"
+  ],
+  "typeNames": [
+    "钢",
+    "幽灵"
+  ],
+  "heightM": 0.8,
+  "weightKg": 4.5,
+  "abilities": [
+    {
+      "name": "无防守",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 90,
+  "baseExperience": 157,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "独剑鞘进化之后变成了双胞胎，分裂为两把呈X型交叉状的剑。眼睛和缎带的颜色变为了品红色。背后有一个盾牌，两只剑鞘和盾牌似乎是固定在一起的。战斗时两把剑会飞出来，一只手保护着后面的盾牌，直到下次进化后盾牌变得完整，才可以用盾牌承受攻击。",
+  "baseStats": {
+    "values": {
+      "hp": 59,
+      "attack": 110,
+      "defense": 150,
+      "specialAttack": 45,
+      "specialDefense": 49,
+      "speed": 35
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 448
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "进化后分裂为２把。通过心灵感应对话，用配合攻击砍碎敌人。",
+        "zhHant": "進化後分裂為２把。會透過心靈感應來交談，並以合作攻擊砍碎敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "要抵挡住２把剑发出的复杂的连续攻击，即便是用剑高手也不可能。",
+        "zhHant": "２把劍使出的複雜連續攻擊，即使是用劍高手也無法抵擋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "进化后分裂为２把。通过心灵感应对话，用配合攻击砍碎敌人。",
+        "zhHant": "進化後分裂為２把。會透過心靈感應來交談，並以合作攻擊砍碎敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "要抵挡住２把剑发出的复杂的连续攻击，即便是用剑高手也不可能。",
+        "zhHant": "２把劍使出的複雜連續攻擊，即使是用劍高手也無法抵擋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "进化之后变成了双胞胎。用互相摩擦剑刃发出的金属音来威吓对手。",
+        "zhHant": "進化之後變成了雙胞胎。用互相摩擦劍刃發出的聲音來威嚇對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "２把剑会用令人眼花缭乱的速度不断交替攻击和防御，借以制服猎物。",
+        "zhHant": "２把劍會用令人眼花繚亂的速度不斷交替攻擊和防禦，藉以制服獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "进化后分裂为２把。通过心灵感应对话，用配合攻击砍碎敌人。",
+        "zhHant": "進化後分裂為２把。會透過心靈感應來交談，並以合作攻擊砍碎敵人。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "独剑鞘",
+        "sprite": "679Honedge",
+        "types": [
+          "steel",
+          "ghost"
+        ],
+        "typeNames": [
+          "鋼",
+          "幽靈"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "双剑鞘",
+        "sprite": "680Doublade",
+        "types": [
+          "steel",
+          "ghost"
+        ],
+        "typeNames": [
+          "钢",
+          "幽靈"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "坚盾剑怪",
+        "sprite": "681Aegislash",
+        "types": [
+          "steel",
+          "ghost"
+        ],
+        "typeNames": [
+          "钢",
+          "幽靈"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "680Doublade Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 59,
+      "attack": 110,
+      "defense": 150,
+      "specialAttack": 45,
+      "specialDefense": 49,
+      "speed": 35
+    },
+    "baseStatTotal": 448,
+    "abilityPool": [
+      "无防守"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "双剑鞘",
+    "sourceName": "0680-doublade.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

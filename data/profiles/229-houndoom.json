@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "houndoom",
+  "nationalDex": 229,
+  "pageTitle": "黑鲁加",
+  "names": {
+    "zh": "黑鲁加",
+    "ja": "ヘルガー",
+    "en": "Houndoom"
+  },
+  "category": "阴暗宝可梦",
+  "types": [
+    "dark",
+    "fire"
+  ],
+  "typeNames": [
+    "恶",
+    "火"
+  ],
+  "heightM": 1.4,
+  "weightKg": 35,
+  "abilities": [
+    {
+      "name": "早起",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "引火",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "紧张感",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 204,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黑",
+  "summary": "黑鲁加头上的角又大又弯，橙色的吻突出，尖端是黑色的鼻子与两颗并不明显的外牙。它的脖颈与背上都有浅灰色的骨状物体环绕，其中背上有三条。脖子中央有一块灰白的圆形突出。黑鲁加的腹部毛色与嘴吻相同，下肢有三只脚趾，伸出尖锐的爪子。脚腕上带着两块骨状物，还有一条长着类似倒三角形的长尾巴。除了嘴吻与腹部外，黑鲁加浑身都是灰黑色。雌性黑鲁加的角更短。超级黑鲁加的双角由弯曲变得向上曲折延伸，脖子上像是挂着带有两对突起，而且末端有三根尖齿状物体的骨状物，背上的一条骨状物体向前延伸成尖角状。前肢的环形骨状物分开，后肢的骨状物则消失，爪子变得更加尖利且颜色变成血红色。尾巴首端环绕着三节带有尖刺的骨状物，尾巴末端的三角形中间分开，变成叉状。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 90,
+      "defense": 50,
+      "specialAttack": 110,
+      "specialDefense": 80,
+      "speed": 95
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 500
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "如果被它口中喷出的火焰所灼伤，那伤口无论过多久都会疼痛。",
+        "zhHant": "要是被牠口中噴出的火焰灼傷，傷口的部分不管過了多久都依舊會感到疼痛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "听到它恐怖的长嚎后，宝可梦会浑身发抖，一溜烟地回到自己的巢里。",
+        "zhHant": "聽見牠恐怖長嚎的寶可夢會渾身發抖，一溜煙地回到自己的巢裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "口中喷出的火焰中带着体内的毒素。有刺鼻的味道。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "头上的角又大又向后弯的黑鲁加就是群体中的首领。会通过伙伴间的相互争斗决出首领。",
+        "zhHant": "頭上的角又大又向後彎的黑魯加就是群體中的老大。誰當老大是透過夥伴間的相互爭鬥來決定。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "听到它恐怖的长嚎后，宝可梦会浑身发抖，一溜烟地回到自己的巢里。",
+        "zhHant": "聽見牠恐怖長嚎的寶可夢會渾身發抖，一溜煙地回到自己的巢裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "如果被它口中喷出的火焰所灼伤，那伤口无论过多久都会疼痛。",
+        "zhHant": "要是被牠口中噴出的火焰灼傷，傷口的部分不管過了多久都依舊會感到疼痛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "过去人们把黑鲁加恐怖的长嚎想象成是从地狱传来的死神呼唤。",
+        "zhHant": "過去人們把黑魯加恐怖的長嚎想像成是從地獄傳來的死神呼喚。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "愤怒时从嘴里喷出的火焰中还混合着毒素，被灼伤的话，就会疼痛不止。",
+        "zhHant": "憤怒時從嘴裡噴出的火焰中還混合著毒素，被灼傷就會永遠疼痛不止。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "如果被它口中喷出的火焰所灼伤，那伤口无论过多久都会疼痛。",
+        "zhHant": "要是被牠口中噴出的火焰灼傷，傷口的部分不管過了多久都依舊會感到疼痛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "听到它恐怖的长嚎后，宝可梦会浑身发抖，一溜烟地回到自己的巢里。",
+        "zhHant": "聽見牠恐怖長嚎的寶可夢會渾身發抖，一溜煙地回到自己的巢裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "愤怒时从嘴里喷出的火焰中还混合着毒素，被灼伤的话，就会疼痛不止。",
+        "zhHant": "憤怒時從嘴裡噴出的火焰中還混合著毒素，被灼傷就會永遠疼痛不止。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "愤怒时从嘴里喷出的火焰中还混合着毒素，被灼伤的话，就会疼痛不止。",
+        "zhHant": "憤怒時從嘴裡噴出的火焰中還混合著毒素，被灼傷就會永遠疼痛不止。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "过去人们把黑鲁加恐怖的长嚎想象成是从地狱传来的死神呼唤。",
+        "zhHant": "過去人們把黑魯加恐怖的長嚎想像成是從地獄傳來的死神呼喚。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "愤怒时从嘴里喷出的火焰中还混合着毒素，被灼伤的话，就会疼痛不止。",
+        "zhHant": "憤怒時從嘴裡噴出的火焰中還混合著毒素，被灼傷就會永遠疼痛不止。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "头上的角又大又向后弯的黑鲁加就是群体中的首领。会通过伙伴间的相互争斗决出首领。",
+        "zhHant": "頭上的角又大又向後彎的黑魯加就是群體中的首領。誰當首領是透過夥伴間的相互爭鬥來決定。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "能喷出混有毒素的火焰结果对手。会和群体中的成员平分猎物。",
+        "zhHant": "會噴出帶有毒素的火焰給予對手致命的一擊。會與群體的成員平分獵物。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "恐怖的长嚎是其特征。过去人们曾认为它是来自地狱的使者而对其心存畏惧。",
+        "zhHant": "特徵是令人不寒而慄的長嚎。過去人們認為牠是來自地獄的使者，對牠十分畏懼。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "过去人们把黑鲁加恐怖的长嚎想象成是从地狱传来的死神呼唤。",
+        "zhHant": "過去人們把黑魯加恐怖的長嚎想像成是從地獄傳來的死神呼喚。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "如果被它口中喷出的火焰所灼伤，那伤口无论过多久都会疼痛。",
+        "zhHant": "要是被牠口中噴出的火焰灼傷，傷口的部分不管過了多久都依舊會感到疼痛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "听到它恐怖的长嚎后，宝可梦会浑身发抖，一溜烟地回到自己的巢里。",
+        "zhHant": "聽見牠恐怖長嚎的寶可夢會渾身發抖，一溜煙地回到自己的巢裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "愤怒时从嘴里喷出的火焰中还混合着毒素，被灼伤的话，就会疼痛不止。",
+        "zhHant": "憤怒時從嘴裡噴出的火焰中還混合著毒素，被灼傷就會永遠疼痛不止。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "戴鲁比",
+        "sprite": "228Houndour",
+        "types": [
+          "dark",
+          "fire"
+        ],
+        "typeNames": [
+          "恶",
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "黑鲁加",
+        "sprite": "229Houndoom",
+        "types": [
+          "dark",
+          "fire"
+        ],
+        "typeNames": [
+          "恶",
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 24,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "houndoom-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "世锦赛选拔赛的黑鲁加",
+      "levelText": "50",
+      "originalTrainer": "WCSK14",
+      "games": "X",
+      "region": "韩版",
+      "period": "2014年7月6日",
+      "details": "携带黑鲁加进化石",
+      "contextLabels": [
+        "恶",
+        "火"
+      ],
+      "fields": [
+        "世锦赛选拔赛的黑鲁加",
+        "50",
+        "WCSK14",
+        "X",
+        "韩版",
+        "2014年7月6日",
+        "携带黑鲁加进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "229Houndoom.png",
+    "229Houndoom-Mega.png",
+    "229Houndoom Dream.png",
+    "229Houndoom Dream 1.png",
+    "229Houndoom-Mega Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 90,
+      "defense": 50,
+      "specialAttack": 110,
+      "specialDefense": 80,
+      "speed": 95
+    },
+    "baseStatTotal": 500,
+    "abilityPool": [
+      "早起",
+      "引火",
+      "紧张感"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "黑鲁加",
+    "sourceName": "0229-houndoom.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

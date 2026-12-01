@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "conkeldurr",
+  "nationalDex": 534,
+  "pageTitle": "修建老匠",
+  "names": {
+    "zh": "修建老匠",
+    "ja": "ローブシン",
+    "en": "Conkeldurr"
+  },
+  "category": "筋骨宝可梦",
+  "types": [
+    "fighting"
+  ],
+  "typeNames": [
+    "格斗"
+  ],
+  "heightM": 1.4,
+  "weightKg": 87,
+  "abilities": [
+    {
+      "name": "毅力",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "强行",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "铁拳",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "人型"
+  ],
+  "catchRate": 45,
+  "baseExperience": 227,
+  "eggCycles": 20,
+  "genderCode": 63,
+  "color": "褐",
+  "summary": "修建老匠拥有被环环粉红色的筋肉包围着的灰褐色身躯。黑白相间的眼眸上方有一条眉皱纹、雙眼之間是一颗圆形的红色鼻子，下巴有一撮灰色的胡须。修建老匠手持两条混凝土柱并将它們支撑在地上。",
+  "baseStats": {
+    "values": {
+      "hp": 105,
+      "attack": 140,
+      "defense": 95,
+      "specialAttack": 55,
+      "specialDefense": 65,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 505
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "制作混凝土的技术，被认为是２０００年前从修建老匠那儿学来的。",
+        "zhHant": "製作水泥的技術，被認為是２０００年前從修建老匠那裡學來的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "用来当拐杖的混凝土柱可以不依靠蛮力自由自在地挥舞。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "熟练学会了不依赖力量，灵活运用离心力挥舞混凝土的招式。",
+        "zhHant": "能夠不憑蠻力，而是巧妙利用離心力來揮舞水泥柱使出招式。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "制作混凝土的技术，被认为是２０００年前从修建老匠那儿学来的。",
+        "zhHant": "製作水泥的技術被認為是２０００年前從修建老匠那裡學來的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "熟练学会了不依赖力量，灵活运用离心力挥舞混凝土的招式。",
+        "zhHant": "能夠不憑蠻力，而是巧妙利用離心力來揮舞水泥柱使出招式。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "制作混凝土的技术，被认为是２０００年前从修建老匠那儿学来的。",
+        "zhHant": "製作水泥的技術被認為是２０００年前從修建老匠那裡學來的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "熟练学会了不依赖力量，灵活运用离心力挥舞混凝土的招式。",
+        "zhHant": "能夠不憑蠻力，而是巧妙利用離心力來揮舞水泥柱使出招式。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "即使成分相同，修建老匠搅拌的混凝土格外地坚硬结实。",
+        "zhHant": "即使成分相同，修建老匠攪拌的混凝土格外地堅硬結實。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "要是认真起来就会扔掉手中的混凝土柱，赤手空拳地扑向敌人。",
+        "zhHant": "要是認真起來就會扔掉手中的混凝土柱，赤手空拳地撲向敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "制作混凝土的技术，被认为是２０００年前从修建老匠那儿学来的。",
+        "zhHant": "製作水泥的技術被認為是２０００年前從修建老匠那裡學來的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "熟练学会了不依赖力量，灵活运用离心力挥舞混凝土的招式。",
+        "zhHant": "能夠不憑蠻力，而是巧妙利用離心力來揮舞水泥柱使出招式。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "搬运小匠",
+        "sprite": "532Timburr",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "铁骨土人",
+        "sprite": "533Gurdurr",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 25,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "修建老匠",
+        "sprite": "534Conkeldurr",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "534Conkeldurr Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 105,
+      "attack": 140,
+      "defense": 95,
+      "specialAttack": 55,
+      "specialDefense": 65,
+      "speed": 45
+    },
+    "baseStatTotal": 505,
+    "abilityPool": [
+      "毅力",
+      "强行",
+      "铁拳"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "修建老匠",
+    "sourceName": "0534-conkeldurr.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

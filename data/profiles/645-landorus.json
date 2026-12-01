@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "landorus",
+  "nationalDex": 645,
+  "pageTitle": "土地云",
+  "names": {
+    "zh": "土地云",
+    "ja": "ランドロス",
+    "en": "Landorus"
+  },
+  "category": "丰饶宝可梦",
+  "types": [
+    "ground",
+    "flying"
+  ],
+  "typeNames": [
+    "地面",
+    "飞行"
+  ],
+  "heightM": 1.5,
+  "weightKg": 68,
+  "abilities": [
+    {
+      "name": "沙之力",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "强行",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": 270,
+  "eggCycles": 120,
+  "genderCode": 0,
+  "color": "褐",
+  "summary": "化身形态的土地云是一种通体橘色，肌肉发达的宝可梦。在其额头有三个尖锐的粉色角呈弓形分布。土地云在脑后长有白色的、形状与原木相似的突出结构。其有锯齿状的白色胡须，头部两侧有两只尖尖的橙色耳朵。土地云的眼睛为黄色，白色的瞳孔小而圆，牠的右眼比左眼小一些。以橙黄色为底色的上半身随机分布着大小不一的，形似钻石、卵石和雨滴的深粉色斑点。土地云胸部呈粉色，它的肩部、肘部和肚脐均有雨滴状的图案装饰。土地云的双臂肌肉发达，长有五指的手。牠的整个下半身由洁白的云完全包裹，粗而卷曲的棕色树枝状尾巴从中伸出。土地云的尾巴上有许多前段平整的凸起，每个凸起的末端均为深粉色。灵兽形态的土地云变得像一只老虎，牠的头部变化不大，但眼睛的大小变得比之前更加明显。原本下半身的云转移到了四足上，胡子略有变化并将嘴盖住，头上的尖刺的形状也变得更长，肚脐处粉色图案处有一颗米色宝石。土地云只有雄性，它對應的雌性寶可夢是眷戀雲。",
+  "baseStats": {
+    "values": {
+      "hp": 89,
+      "attack": 125,
+      "defense": 90,
+      "specialAttack": 115,
+      "specialDefense": 80,
+      "speed": 101
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 600
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "土地云造访的土地，作物收成必定大好，因此被称为农田之神。",
+        "zhHant": "土地雲造訪的土地上，作物會結實纍纍，因此被稱為農田之神。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "尾部流出的能量补充了土壤的养分令农作物茁壮成长。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "吸收风和雷后变成能量，会给予土壤营养，令大地丰饶。",
+        "zhHant": "吸收風與雷後轉化成的能量能夠給予土壤營養，讓大地變得豐饒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "土地云造访的土地，作物收成必定大好，因此被称为农田之神。",
+        "zhHant": "土地雲造訪的土地上，作物會結實纍纍，因此被稱為農田之神。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "吸收风和雷后变成能量，会给予土壤营养，令大地丰饶。",
+        "zhHant": "吸收風與雷後轉化成的能量能夠給予土壤營養，讓大地變得豐饒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "土地云造访的土地，作物收成必定大好，因此被称为农田之神。",
+        "zhHant": "土地雲造訪的土地上，作物會結實纍纍，因此被稱為農田之神。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "吸收风和雷后变成能量，会给予土壤营养，令大地丰饶。",
+        "zhHant": "吸收風與雷後轉化成的能量能夠給予土壤營養，讓大地變得豐饒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "会在旋风与电击的化身互相斗争之时现身并加以平息。在风暴与雷电过后，大地必将迎来丰收。",
+        "zhHant": "會在旋風與電擊的化身互相鬥爭之時現身並加以平息。在風暴與雷電過後，大地必將迎來豐收。",
+        "plain": "（化身形态）（灵兽形态）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "土地云",
+        "sprite": "645Landorus",
+        "types": [
+          "ground",
+          "flying"
+        ],
+        "typeNames": [
+          "地面",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "landorus-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2016年日本锦标赛的土地云",
+      "levelText": "50",
+      "originalTrainer": "ヒャダイン",
+      "games": "ORAS",
+      "region": "日版",
+      "period": "2016年5月24日~2016年6月30日",
+      "details": "携带突击背心",
+      "contextLabels": [
+        "地面",
+        "飞行"
+      ],
+      "fields": [
+        "2016年日本锦标赛的土地云",
+        "50",
+        "ヒャダイン",
+        "ORAS",
+        "日版",
+        "2016年5月24日~2016年6月30日",
+        "携带突击背心"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "645Landorus.png",
+    "645Landorus-Therian.png",
+    "645Landorus Dream.png",
+    "645Landorus Dream 1.png",
+    "645Landorus-Therian Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 89,
+      "attack": 125,
+      "defense": 90,
+      "specialAttack": 115,
+      "specialDefense": 80,
+      "speed": 101
+    },
+    "baseStatTotal": 600,
+    "abilityPool": [
+      "沙之力",
+      "强行"
+    ],
+    "speciesTags": [
+      "legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "土地云",
+    "sourceName": "0645-landorus.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

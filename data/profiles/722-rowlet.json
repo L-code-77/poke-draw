@@ -1,0 +1,298 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "rowlet",
+  "nationalDex": 722,
+  "pageTitle": "木木枭",
+  "names": {
+    "zh": "木木梟",
+    "ja": "モクロー",
+    "en": "Rowlet"
+  },
+  "category": "草羽宝可梦",
+  "types": [
+    "grass",
+    "flying"
+  ],
+  "typeNames": [
+    "草",
+    "飞行"
+  ],
+  "heightM": 0.3,
+  "weightKg": 1.5,
+  "abilities": [
+    {
+      "name": "茂盛",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "远隔",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 45,
+  "baseExperience": 64,
+  "eggCycles": 15,
+  "genderCode": 31,
+  "color": "褐",
+  "summary": "木木枭是椭圓形的鳥寶可夢，面部呈白色，形狀類似于一个∞。除了尾部羽毛為綠色，木木梟全身披著褐色的羽毛。牠的喙為半白半橙色，胸口有兩片綠葉呈領結狀，還有一對短短的橙色鳥爪。",
+  "baseStats": {
+    "values": {
+      "hp": 68,
+      "attack": 55,
+      "defense": 55,
+      "specialAttack": 50,
+      "specialDefense": 50,
+      "speed": 42
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 320
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "戒备心很强。白天利用光合作用积蓄力量，到了晚上就开始活动。",
+        "zhHant": "警戒心很強。白天利用光合作用積蓄力量，到了夜晚才開始活動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "不发出一丝声响地滑翔，急速接近敌人。在对方还未发觉时，就使出猛烈的脚踢。",
+        "zhHant": "能不發出一絲聲響地滑翔，急速接近敵人。在對方還未發覺時，使出猛烈的腳踢來攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "射出像刀刃般锐利的羽毛进行攻击。脚上的力量也很强，脚踢也不可小觑。",
+        "zhHant": "能射出刀刃般鋒利的羽毛進行攻擊。雙腳的力量也很強，腳踢的威力同樣不能小看。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "在狭窄黑暗的地方会很平静。有时候也会用训练家的怀抱或包包代替巢穴。",
+        "zhHant": "在狹窄陰暗的地方才會感到安穩。有時也會用訓練家的懷抱或是包包代替巢穴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "一边飞行一边射出刀刃般锐利的羽毛，距离近时会使出猛烈的踢击。",
+        "zhHant": "一邊飛行一邊射出刀刃般銳利的羽毛，距離近時會使出猛烈的踢擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "白天利用光合作用积蓄力量，到了晚上则会悄无声息地在空中飞翔，寻找猎物。",
+        "zhHant": "白天利用光合作用積蓄力量，到了晚上則會悄無聲息地在空中飛翔，尋找獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "靠一对柔韧的翅膀悄然无声地飞行。有着用翅膀将锋利程度不逊于小刀的羽毛巧妙地发射出去的本领。",
+        "zhHant": "靠一對柔韌的翅膀悄然無聲地飛行。有著用翅膀將鋒利程度不遜於小刀的羽毛巧妙地發射出去的本領。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "不发出一丝声响地滑翔，急速接近敌人。在对方还未发觉时，就使出猛烈的脚踢。",
+        "zhHant": "能不發出一絲聲響地滑翔，急速接近敵人。在對方還未發覺時，使出猛烈的腳踢來攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "在狭窄黑暗的地方会很平静。有时候也会用训练家的怀抱或包包代替巢穴。",
+        "zhHant": "在狹窄陰暗的地方才會感到安穩。有時也會用訓練家的懷抱或是包包代替巢穴。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "木木枭",
+        "sprite": "722Rowlet",
+        "types": [
+          "grass",
+          "flying"
+        ],
+        "typeNames": [
+          "草",
+          "飛行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "投羽枭",
+        "sprite": "723Dartrix",
+        "types": [
+          "grass",
+          "flying"
+        ],
+        "typeNames": [
+          "草",
+          "飛行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 17,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "狙射树枭",
+        "sprite": "724Decidueye",
+        "types": [
+          "grass",
+          "ghost"
+        ],
+        "typeNames": [
+          "草",
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 34,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "rowlet-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "《宝可梦传说 阿尔宙斯》关联纪念的木木枭",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "HOME",
+      "region": "所有版本",
+      "period": "2022年5月18日~至今",
+      "details": "雄性，爽朗，远隔",
+      "contextLabels": [
+        "草",
+        "飞行"
+      ],
+      "fields": [
+        "《宝可梦传说 阿尔宙斯》关联纪念的木木枭",
+        "5",
+        "主角",
+        "HOME",
+        "所有版本",
+        "2022年5月18日~至今",
+        "雄性，爽朗，远隔"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "rowlet-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2021年10月1日~2021年10月3日",
+      "details": null,
+      "contextLabels": [
+        "草",
+        "飞行",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2021年10月1日~2021年10月3日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "722Rowlet Dream.png",
+    "722Rowlet Dream 15.png",
+    "722Rowlet Dream 1.png",
+    "722Rowlet Dream 2.png",
+    "722Rowlet Dream 3.png",
+    "722Rowlet Dream 4.png",
+    "722Rowlet Dream 5.png",
+    "722Rowlet Dream 6.png",
+    "722Rowlet Dream 7.png",
+    "722Rowlet Dream 8.png",
+    "722Rowlet Dream 9.png",
+    "722Rowlet Dream 10.png",
+    "722Rowlet Dream 11.png",
+    "722Rowlet Dream 12.png",
+    "722Rowlet Dream 13.png",
+    "722Rowlet Dream 14.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 68,
+      "attack": 55,
+      "defense": 55,
+      "specialAttack": 50,
+      "specialDefense": 50,
+      "speed": 42
+    },
+    "baseStatTotal": 320,
+    "abilityPool": [
+      "茂盛",
+      "远隔"
+    ],
+    "speciesTags": [
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "木木枭",
+    "sourceName": "0722-rowlet.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

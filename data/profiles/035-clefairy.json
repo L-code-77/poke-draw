@@ -1,0 +1,504 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "clefairy",
+  "nationalDex": 35,
+  "pageTitle": "皮皮",
+  "names": {
+    "zh": "皮皮",
+    "ja": "ピッピ",
+    "en": "Clefairy"
+  },
+  "category": "妖精宝可梦",
+  "types": [
+    "fairy"
+  ],
+  "typeNames": [
+    "妖精"
+  ],
+  "heightM": 0.6,
+  "weightKg": 7.5,
+  "abilities": [
+    {
+      "name": "迷人之躯",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "魔法防守",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "友情防守",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "妖精"
+  ],
+  "catchRate": 150,
+  "baseExperience": 68,
+  "eggCycles": 10,
+  "genderCode": 191,
+  "color": "粉红",
+  "summary": "皮皮身体的皮毛是粉色的，身体呈星状的，背后有小翅膀。它的手上有三趾，脚只有一个趾。牠的嘴里有一个小齿，眼睛边上有皱纹。牠的耳朵是粉色的，尖端是褐色的。它两耳间的头顶有带卷的一簇毛发，尾巴也是带卷的。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 45,
+      "defense": 48,
+      "specialAttack": 60,
+      "specialDefense": 65,
+      "speed": 35
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 323
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "因為牠的造型非常的令人喜愛，因此在當寵物方面很受人歡迎，不過並不容易找到就是了。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "它那奇妙而可爱的外表吸引了许多爱好者。只在少数特定区域能发现它的踪迹。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "因外形和动作可爱而深受大家的喜爱。但或许是由于数量稀少，它们很难被发现。",
+        "zhHant": "可愛的外型和動作使牠深受歡迎。但可能因為數量稀少的緣故，人們很難發現牠的蹤跡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "它好像能通过将月光聚集在后背的翅膀上来浮在空中。",
+        "zhHant": "似乎能夠將月光聚集在背後的翅膀上，藉此讓自己浮在空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "因可爱的举止和叫声而广受欢迎的宝可梦。不过很少被人发现。",
+        "zhHant": "因可愛的舉止和叫聲而廣受歡迎的寶可夢。不過很少被人發現。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "几乎见不到的宝可梦。不可思议地在满月之夜见到的很多。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "在满月的夜晚会精力十足地玩耍。破晓时分，玩累了的皮皮们就会返回安静的深山里和伙伴们依偎在一起睡觉。",
+        "zhHant": "在滿月的夜晚會精力十足地玩耍。破曉時玩累了的皮皮們就會回到安靜的深山裡和夥伴們依偎在一起睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "因為牠的造型非常的令人喜愛，因此在當寵物方面很受人歡迎，不過並不容易找到就是了。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "它那奇妙而可爱的外表吸引了许多爱好者。只在少数特定区域能发现它的踪迹。"
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "因可爱的举止而深受欢迎。被认为和伙伴们一起生活在安静的深山里。",
+        "zhHant": "因可愛的舉止而廣受歡迎。人們認為牠和夥伴們一起生活在安靜的深山裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "将月光聚集在背后的翅膀上后能够浮在空中。是种很难找到的宝可梦。",
+        "zhHant": "能夠將月光聚集在背後的翅膀上，讓自己浮在空中。是種很難找到的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "据说在满月的夜晚，如果能看到皮皮们聚在一起跳舞，就能得到幸福。",
+        "zhHant": "據說如果在滿月的夜晚看見皮皮們聚在一起跳舞，就能得到幸福。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "它好像能通过将月光聚集在后背的翅膀上来浮在空中。",
+        "zhHant": "似乎能夠將月光聚集在背後的翅膀上，藉此讓自己浮在空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "因可爱的举止和叫声而广受欢迎的宝可梦。不过很少被人发现。",
+        "zhHant": "因可愛的舉止和叫聲而廣受歡迎的寶可夢。不過很少被人發現。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "据说在满月的夜晚，如果能看到皮皮们聚在一起跳舞，就能得到幸福。",
+        "zhHant": "據說如果在滿月的夜晚看見皮皮們聚在一起跳舞，就能得到幸福。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "在满月的夜晚，不知从何处而来的皮皮们会聚集起来跳舞。沐浴到月光后会浮在空中。",
+        "zhHant": "在滿月的夜晚，不知從何處出現的皮皮們會聚起來跳舞。沐浴到月光就會浮在空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "据说在满月的夜晚，如果能看到皮皮们聚在一起跳舞，就能得到幸福。",
+        "zhHant": "據說如果在滿月的夜晚看見皮皮們聚在一起跳舞，就能得到幸福。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "它好像能通过将月光聚集在后背的翅膀上来浮在空中。",
+        "zhHant": "似乎能夠將月光聚集在背後的翅膀上，藉此讓自己浮在空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "在满月的夜晚会精力十足地玩耍。破晓时分，玩累了的皮皮们就会返回安静的深山里和伙伴们依偎在一起睡觉。",
+        "zhHant": "在滿月的夜晚會精力十足地玩耍。破曉時玩累了的皮皮們就會回到安靜的深山裡和夥伴們依偎在一起睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "因为可爱的举止和样子，不论男女老幼都很喜欢它。但数量稀少。",
+        "zhHant": "因為可愛的舉止和模樣，不論男女老幼都很喜歡牠。但數量很稀少。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "在月圆之夜聚集，和伙伴一起跳舞。那周围也会被异常的磁场包围。",
+        "zhHant": "在月圓之夜聚集，和夥伴一起跳舞。周圍被異常的磁場包圍著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "虽然深受人们的喜爱，但由于数量稀少故而十分珍贵。如果随便把它带出来炫耀，就会被小偷盯上哦。",
+        "zhHant": "深受人們喜愛，但因為數量稀少所以十分珍貴。如果隨便把牠帶出來炫耀，就會被小偷盯上哦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "沐浴着月光的翅膀会发出淡淡的光辉。即便不挥动翅膀，它也能浮在空中翩翩起舞。",
+        "zhHant": "沐浴著月光的翅膀會發出淡淡的光輝，不需要振翅就能浮在空中翩翩起舞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "因外形和动作可爱而深受大家的喜爱。但或许是由于数量稀少，它们很难被发现。",
+        "zhHant": "可愛的外型和動作使牠深受歡迎。但可能因為數量稀少的緣故，人們很難發現牠的蹤跡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "据说在满月的夜晚，如果能看到皮皮们聚在一起跳舞，就能得到幸福。",
+        "zhHant": "據說如果在滿月的夜晚看見皮皮們聚在一起跳舞，就能得到幸福。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "因可爱的举止和叫声而广受欢迎的宝可梦。不过很少被人发现。",
+        "zhHant": "因可愛的舉止和叫聲而廣受歡迎的寶可夢。不過很少被人發現。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "因可爱的举止而深受欢迎。被认为和伙伴们一起生活在安静的深山里。",
+        "zhHant": "因可愛的舉止而廣受歡迎。人們認為牠和夥伴們一起生活在安靜的深山裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "将月光聚集在背后的翅膀上后能够浮在空中。是种很难找到的宝可梦。",
+        "zhHant": "能夠將月光聚集在背後的翅膀上，讓自己浮在空中。是種很難找到的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "能够在满月夜里的静谧山间遇见它。小小翅膀绽放着微光，那舞动的身姿如同妖精般惹人怜爱。",
+        "zhHant": "能夠在滿月夜裡的靜謐山間遇見牠。小小翅膀綻放著微光，那舞動的身姿如同妖精般惹人憐愛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "在满月的夜晚，不知从何处而来的皮皮们会聚集起来跳舞。沐浴到月光后会浮在空中。",
+        "zhHant": "在滿月的夜晚，不知從何處出現的皮皮們會聚起來跳舞。沐浴到月光就會浮在空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "在月圆之夜聚集，和伙伴一起跳舞。那周围也会被异常的磁场包围。",
+        "zhHant": "在月圓之夜聚集，和夥伴一起跳舞。周圍被異常的磁場包圍著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "它好像能通过将月光聚集在后背的翅膀上来浮在空中。",
+        "zhHant": "似乎能夠將月光聚集在背後的翅膀上，藉此讓自己浮在空中。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Baby",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "皮宝宝",
+        "sprite": "173Cleffa",
+        "types": [
+          "fairy"
+        ],
+        "typeNames": [
+          "妖精"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "皮皮",
+        "sprite": "035Clefairy",
+        "types": [
+          "fairy"
+        ],
+        "typeNames": [
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "皮可西",
+        "sprite": "036Clefable",
+        "types": [
+          "fairy"
+        ],
+        "typeNames": [
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "clefairy-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦亚洲玩家杯的皮皮",
+      "levelText": "50",
+      "originalTrainer": "Jirawiwat",
+      "games": "SWSH",
+      "region": "所有版本",
+      "period": "2022年6月18日~2022年6月19日",
+      "details": "雌性，异色，大胆，携带进化奇石",
+      "contextLabels": [
+        "妖精"
+      ],
+      "fields": [
+        "宝可梦亚洲玩家杯的皮皮",
+        "50",
+        "Jirawiwat",
+        "SWSH",
+        "所有版本",
+        "2022年6月18日~2022年6月19日",
+        "雌性，异色，大胆，携带进化奇石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "clefairy-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "中秋赏月的皮皮",
+      "levelText": "15",
+      "originalTrainer": "おつきみ２２",
+      "games": "SWSHBDSPLA",
+      "region": "所有版本",
+      "period": "2022年9月3日~2022年9月10日",
+      "details": "雌性，携带月之石",
+      "contextLabels": [
+        "妖精"
+      ],
+      "fields": [
+        "中秋赏月的皮皮",
+        "15",
+        "おつきみ２２",
+        "SWSHBDSPLA",
+        "所有版本",
+        "2022年9月3日~2022年9月10日",
+        "雌性，携带月之石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "clefairy-event-encounter-003",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "皮皮大量出现！来享受赏月派对吧！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023/9/29~2023/10/2",
+      "details": null,
+      "contextLabels": [
+        "妖精",
+        "妖精",
+        "活动地点"
+      ],
+      "fields": [
+        "SV",
+        "皮皮大量出现！来享受赏月派对吧！",
+        "帕底亚地区\n北上乡",
+        "2023/9/29~2023/10/2"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "035Clefairy Dream.png",
+    "035Clefairy Dream 1.png",
+    "035Clefairy Dream 2.png",
+    "035Clefairy Dream 3.png",
+    "035Clefairy Dream 4.png",
+    "035Clefairy Dream 5.png",
+    "035Clefairy Dream 6.png",
+    "035Clefairy Dream 7.png",
+    "035Clefairy Dream 8.png",
+    "035Clefairy Dream 9.png",
+    "035Clefairy Dream 10.png",
+    "035Clefairy Dream 11.png",
+    "035Clefairy Dream 12.png",
+    "035Clefairy Dream 13.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 45,
+      "defense": 48,
+      "specialAttack": 60,
+      "specialDefense": 65,
+      "speed": 35
+    },
+    "baseStatTotal": 323,
+    "abilityPool": [
+      "迷人之躯",
+      "魔法防守",
+      "友情防守"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "皮皮",
+    "sourceName": "0035-clefairy.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "spewpa",
+  "nationalDex": 665,
+  "pageTitle": "粉蝶蛹",
+  "names": {
+    "zh": "粉红蝶蛹",
+    "ja": "コフーライ",
+    "en": "Spewpa"
+  },
+  "category": "喷粉宝可梦",
+  "types": [
+    "bug"
+  ],
+  "typeNames": [
+    "蟲"
+  ],
+  "heightM": 0.3,
+  "weightKg": 8.4,
+  "abilities": [
+    {
+      "name": "蜕皮",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "友情防守",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 120,
+  "baseExperience": 75,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "黑",
+  "summary": "粉蝶蛹的外表看起来就像是一只包裹着绒毛的虫子，它的头很圆，由灰色和褐色组成，白色的身体上有红色，黄色，灰色的粉末，虽然看起来不像是蛹，但粉蝶蛹依然属于蛹类的一种，它的头部很像是粉蝶虫时期的头部，身上的花纹依然是方块状的。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 22,
+      "defense": 60,
+      "specialAttack": 27,
+      "specialDefense": 30,
+      "speed": 29
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 213
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "隐藏在繁茂的树荫中生活。一旦被敌人袭击，就会尖尖地竖起体毛威吓对方。",
+        "zhHant": "躲在繁茂草木的陰影下生活。受到襲擊時，就會將體毛尖尖豎起威嚇敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "身体很坚硬，即便是鸟宝可梦的鸟嘴也伤不了它分毫。挥撒粉末进行防守。",
+        "zhHant": "堅硬的身體即使是鳥寶可夢的鳥嘴也無法傷之分毫。四處撒粉進行防守。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "隐藏在繁茂的树荫中生活。一旦被敌人袭击，就会尖尖地竖起体毛威吓对方。",
+        "zhHant": "躲在繁茂草木的陰影下生活。受到襲擊時，就會將體毛尖尖豎起威嚇敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "身体很坚硬，即便是鸟宝可梦的鸟嘴也伤不了它分毫。挥撒粉末进行防守。",
+        "zhHant": "堅硬的身體即使是鳥寶可夢的鳥嘴也無法傷之分毫。四處撒粉進行防守。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "被毛头小鹰的鸟嘴袭击时，就会靠尖锐的体毛和带毒的黑色粉末来迎战。",
+        "zhHant": "遭毛頭小鷹用鳥嘴襲擊時，就會以尖銳的體毛和帶毒的黑色粉末迎戰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "没有固定的住处。会随心所欲地在山野漫步，储存进化时所需的能量。",
+        "zhHant": "沒有固定的住處。會隨心所欲地在山野走來走去，蓄積進化時所需的能量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "隐藏在繁茂的树荫中生活。一旦被敌人袭击，就会尖尖地竖起体毛威吓对方。",
+        "zhHant": "躲在繁茂草木的陰影下生活。受到襲擊時，就會將體毛尖尖豎起威嚇敵人。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "粉蝶虫",
+        "sprite": "664Scatterbug",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "虫"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "粉蝶蛹",
+        "sprite": "665Spewpa",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "虫"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 9,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "彩粉蝶",
+        "sprite": "666Vivillon",
+        "types": [
+          "bug",
+          "flying"
+        ],
+        "typeNames": [
+          "虫",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 12,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "spewpa-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "彩粉蝶挑战活动#多种花纹的粉蝶蛹|多种花纹的粉蝶蛹",
+      "levelText": "11",
+      "originalTrainer": "主角",
+      "games": "ZA",
+      "region": "所有版本",
+      "period": "2026年10月29日~2026年11月19日",
+      "details": "随机花纹",
+      "contextLabels": [
+        "虫",
+        "虫"
+      ],
+      "fields": [
+        "彩粉蝶挑战活动#多种花纹的粉蝶蛹|多种花纹的粉蝶蛹",
+        "11",
+        "主角",
+        "ZA",
+        "所有版本",
+        "2026年10月29日~2026年11月19日",
+        "随机花纹"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "665Spewpa Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 22,
+      "defense": 60,
+      "specialAttack": 27,
+      "specialDefense": 30,
+      "speed": 29
+    },
+    "baseStatTotal": 213,
+    "abilityPool": [
+      "蜕皮",
+      "友情防守"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "粉蝶蛹",
+    "sourceName": "0665-spewpa.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

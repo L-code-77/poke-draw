@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "mismagius",
+  "nationalDex": 429,
+  "pageTitle": "梦妖魔",
+  "names": {
+    "zh": "梦妖魔",
+    "ja": "ムウマージ",
+    "en": "Mismagius"
+  },
+  "category": "魔法宝可梦",
+  "types": [
+    "ghost"
+  ],
+  "typeNames": [
+    "幽灵"
+  ],
+  "heightM": 0.9,
+  "weightKg": 4.4,
+  "abilities": [
+    {
+      "name": "飘浮",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "不定形"
+  ],
+  "catchRate": 45,
+  "baseExperience": 187,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "梦妖魔是一只紫色的宝可梦，头的形状类似一个魔法师的帽子，后面有四个突起。它的身上镶嵌了三枚红色宝石。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 60,
+      "defense": 60,
+      "specialAttack": 105,
+      "specialDefense": 105,
+      "speed": 105
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 495
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "发出咒语般的叫声，用头痛和幻觉折磨听到叫声的对象。",
+        "zhHant": "發出咒語般的叫聲，用頭痛及幻覺折磨聽見叫聲的對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "吟唱咒语的宝可梦。不是只会折磨对手，也有会带来幸福的咒语。",
+        "zhHant": "吟唱咒語的寶可夢。不是只會用咒語折磨對手，也有能帶來幸福的咒語。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "叫声如同咒语一般，但据说也蕴藏着偶尔会让对手变得幸福的效果。",
+        "zhHant": "如同咒語般的叫聲據說也蘊藏著偶而會讓對手變得幸福的效果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "用咒语般的怪异叫声折磨对手。是神出鬼没的宝可梦。",
+        "zhHant": "用咒語般的怪異叫聲折磨對手。是神出鬼沒的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "叫声如同咒语一般，但据说也蕴藏着偶尔会让对手变得幸福的效果。",
+        "zhHant": "如同咒語般的叫聲據說也蘊藏著偶而會讓對手變得幸福的效果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "叫声如同咒语一般，但据说也蕴藏着偶尔会让对手变得幸福的效果。",
+        "zhHant": "如同咒語般的叫聲據說也蘊藏著偶而會讓對手變得幸福的效果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "吟唱咒语的宝可梦。不是只会折磨对手，也有会带来幸福的咒语。",
+        "zhHant": "吟唱咒語的寶可夢。不是只會用咒語折磨對手，也有能帶來幸福的咒語。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "用咒语般的怪异叫声折磨对手。是神出鬼没的宝可梦。",
+        "zhHant": "用咒語般的怪異叫聲折磨對手。是神出鬼沒的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "吟唱咒语的宝可梦。不是只会折磨对手，也有会带来幸福的咒语。",
+        "zhHant": "吟唱咒語的寶可夢。不是只會用咒語折磨對手，也有能帶來幸福的咒語。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "用咒语般的怪异叫声折磨对手。是神出鬼没的宝可梦。",
+        "zhHant": "用咒語般的怪異叫聲折磨對手。是神出鬼沒的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "不知从何处出现，碎碎念着咒文，施加诅咒，制造恐怖的幻象。",
+        "zhHant": "不知從何處出現，碎碎念著咒文，施加詛咒，製造恐怖的幻象。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "因为也会施加实现恋爱愿望的咒语，所以也有拼命寻找梦妖魔的人。",
+        "zhHant": "因為也會施加實現戀愛願望的咒語，所以也有不惜性命尋找夢妖魔的人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "因为四处作祟，播撒诅咒而被人们所恐惧。也会随性地使用帮助人类的咒文。",
+        "zhHant": "因為會四處作祟並散播詛咒而被人們畏懼。有時也會隨性地使用幫助人的咒語。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "会吟诵诅咒的语言，让对方极度头疼，或是看到恐怖的幻觉，深受折磨。",
+        "zhHant": "會喃喃唸誦詛咒的話語，使對手激烈頭痛，或是看見恐怖的幻覺，藉此折磨對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "发出咒语般的叫声，用头痛和幻觉折磨听到叫声的对象。",
+        "zhHant": "發出咒語般的叫聲，用頭痛及幻覺折磨聽見叫聲的對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "吟唱咒语的宝可梦。不是只会折磨对手，也有会带来幸福的咒语。",
+        "zhHant": "吟唱咒語的寶可夢。不是只會用咒語折磨對手，也有能帶來幸福的咒語。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "由于会咏唱辟邪的咒语，因此人们有着将其找来家中的习俗。然而一旦惹其不悦，便会反招灾祸。",
+        "zhHant": "由於會詠唱驅除凶邪的咒語，因此人們有著將其招來家中的習俗。然而一旦惹其不悅，便會反招災禍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "叫声如同咒语一般，但据说也蕴藏着偶尔会让对手变得幸福的效果。",
+        "zhHant": "如同咒語般的叫聲據說也蘊藏著偶而會讓對手變得幸福的效果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "用咒语般的怪异叫声折磨对手。是神出鬼没的宝可梦。",
+        "zhHant": "用咒語般的怪異叫聲折磨對手。是神出鬼沒的寶可夢。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "梦妖",
+        "sprite": "200Misdreavus",
+        "types": [
+          "ghost"
+        ],
+        "typeNames": [
+          "幽灵"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "梦妖魔",
+        "sprite": "429Mismagius",
+        "types": [
+          "ghost"
+        ],
+        "typeNames": [
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "mismagius-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "精选特辑！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "V",
+      "region": null,
+      "period": "2023年1月20日～2023年1月23日",
+      "details": null,
+      "contextLabels": [
+        "幽灵"
+      ],
+      "fields": [
+        "V",
+        "精选特辑！",
+        "随机，幽灵*",
+        "2023年1月20日～2023年1月23日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "mismagius-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "万圣节快乐！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年10月27日～2023年11月1日",
+      "details": null,
+      "contextLabels": [
+        "幽灵"
+      ],
+      "fields": [
+        "SV",
+        "万圣节快乐！",
+        "幽灵",
+        "2023年10月27日～2023年11月1日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "429Mismagius Dream.png",
+    "429Mismagius Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 60,
+      "defense": 60,
+      "specialAttack": 105,
+      "specialDefense": 105,
+      "speed": 105
+    },
+    "baseStatTotal": 495,
+    "abilityPool": [
+      "飘浮"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "梦妖魔",
+    "sourceName": "0429-mismagius.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

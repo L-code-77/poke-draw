@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "floragato",
+  "nationalDex": 907,
+  "pageTitle": "蒂蕾喵",
+  "names": {
+    "zh": "蒂蕾喵",
+    "ja": "ニャローテ",
+    "en": "Floragato"
+  },
+  "category": "草猫宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 0.9,
+  "weightKg": 12.2,
+  "abilities": [
+    {
+      "name": "茂盛",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "变幻自如",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "植物"
+  ],
+  "catchRate": 45,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "绿",
+  "summary": "蒂蕾喵的外形是一只双足站立的浅绿色小猫，它身体的大部分被浅绿色的毛发覆盖着，有绿色的耳尖和一条短而蓬松的尾巴，脸部的深绿色花纹颜色变得更深。它脖子上有着绿色的毛发从胸前一直向下延伸。",
+  "baseStats": {
+    "values": {
+      "hp": 61,
+      "attack": 80,
+      "defense": 63,
+      "specialAttack": 60,
+      "specialDefense": 63,
+      "speed": 83
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 410
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "灵巧地操控长长的体毛下隐藏着的藤蔓，接着把坚硬的花苞甩向敌人。",
+        "zhHant": "會靈巧操控長長的體毛下隱藏的藤蔓，將堅硬的花苞甩向敵人猛打。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "体毛的硬度随心情而变。进入迎战状态时，体毛会变得如针一般尖锐。",
+        "zhHant": "體毛的硬度會隨心情而變。進入迎戰狀態時，體毛會變得如針般尖銳。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "新叶喵",
+        "sprite": "906Sprigatito",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "蒂蕾喵",
+        "sprite": "907Floragato",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "魔幻假面喵",
+        "sprite": "908Meowscarada",
+        "types": [
+          "grass",
+          "dark"
+        ],
+        "typeNames": [
+          "草",
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "907Floragato Dream.png",
+    "907Floragato Dream 1.png",
+    "907Floragato Dream 2.png",
+    "907Floragato Dream 3.png",
+    "907Floragato Dream 4.png",
+    "907Floragato Dream 5.png",
+    "907Floragato Dream 6.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 61,
+      "attack": 80,
+      "defense": 63,
+      "specialAttack": 60,
+      "specialDefense": 63,
+      "speed": 83
+    },
+    "baseStatTotal": 410,
+    "abilityPool": [
+      "茂盛",
+      "变幻自如"
+    ],
+    "speciesTags": [
+      "starter"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "蒂蕾喵",
+    "sourceName": "0907-floragato.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "fletchling",
+  "nationalDex": 661,
+  "pageTitle": "小箭雀",
+  "names": {
+    "zh": "小箭雀",
+    "ja": "ヤヤコマ",
+    "en": "Fletchling"
+  },
+  "category": "知更鸟宝可梦",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "typeNames": [
+    "一般",
+    "飛行"
+  ],
+  "heightM": 0.3,
+  "weightKg": 1.7,
+  "abilities": [
+    {
+      "name": "健壮胸肌",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "疾风之翼",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 255,
+  "baseExperience": 56,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "小箭雀是一种小型的鸟类宝可梦。牠有着橘红色的头部，每只眼睛后有着三角形的黄色标记。牠的躯干和双翼是灰色的，翅膀末端是白色的。小箭雀有很长的黑色尾巴，末端带有白色的V形花纹。牠的尾巴在末端分叉，与身体相连的部分有两根羽毛突出，给人以箭羽的感觉。牠的爪是黑色的，又细又长，两趾朝前，一趾朝后。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 50,
+      "defense": 43,
+      "specialAttack": 40,
+      "specialDefense": 38,
+      "speed": 62
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 278
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "非常容易和人亲近的性格。通过美妙婉转的叫声以及挥动尾羽的动作向伙伴传递信号。",
+        "zhHant": "性格很容易和人類親近。用婉轉美麗的叫聲和揮動尾羽的動作向夥伴發送信號。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "婉转的叫声很美，但对于进入领地的对手毫不留情，非常粗暴。",
+        "zhHant": "婉轉的叫聲雖然美麗，但對於入侵領地的對手會毫不留情地粗暴對待。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "非常容易和人亲近的性格。通过美妙婉转的叫声以及挥动尾羽的动作向伙伴传递信号。",
+        "zhHant": "性格很容易和人類親近。用婉轉美麗的叫聲和揮動尾羽的動作向夥伴發送信號。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "婉转的叫声很美，但对于进入领地的对手毫不留情，非常粗暴。",
+        "zhHant": "婉轉的叫聲雖然美麗，但對於入侵領地的對手會毫不留情地粗暴對待。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "和人很亲近，所以是易于训练的宝可梦，但一旦进入战斗，就会变得非常凶猛。",
+        "zhHant": "和人很親近，所以是易於訓練的寶可夢，但一旦進入戰鬥，就會變得非常兇猛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "一兴奋，体温就会上升２倍，体内的荷尔蒙就会变得活跃。",
+        "zhHant": "一感到興奮，體溫會上升到２倍，同時體內的荷爾蒙會變得活躍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "是和人很亲近的宝可梦，但如果强行触碰，它就会让身体一下子发热，从而造成灼伤。",
+        "zhHant": "雖然是種容易與人親近的寶可夢，但如果強行去摸牠，牠的身體會一口氣發熱而讓人灼傷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "身体一直都很温暖。听说寒冷地区的训练家会和它一起睡在床上。",
+        "zhHant": "身體總是很溫暖。寒冷地區的訓練家似乎會和牠一起睡在床上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "它优美的鸣叫其实是威吓。对于进入自己领地的家伙，会毫不留情地啄个不停。",
+        "zhHant": "婉轉的叫聲是在威嚇對方。對於闖入自己地盤的傢伙會毫不留情地啄個不停。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "一旦兴奋体温就会急剧上升。赤手去摸甚至有可能会被灼伤。",
+        "zhHant": "一旦興奮體溫就會急速上升。赤手去摸牠有時甚至會被灼傷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "平时性情温和，但在进入战斗后，荷尔蒙的平衡会发生变化，从而让它变得具有攻击性。",
+        "zhHant": "平時性情溫和，但在戰鬥開始後，荷爾蒙的平衡會發生變化而變得具有攻擊性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "在山野间和街上生活。因为与怒鹦哥争地盘，而在街上展开大混战。",
+        "zhHant": "在山野中和街上生活。曾為了與怒鸚哥爭地盤，而在街上展開了大混戰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "婉转的叫声很美，但对于进入领地的对手毫不留情，非常粗暴。",
+        "zhHant": "婉轉的叫聲雖然美麗，但對於入侵領地的對手會毫不留情地粗暴對待。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小箭雀",
+        "sprite": "661Fletchling",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "火箭雀",
+        "sprite": "662Fletchinder",
+        "types": [
+          "fire",
+          "flying"
+        ],
+        "typeNames": [
+          "火",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 17,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "烈箭鹰",
+        "sprite": "663Talonflame",
+        "types": [
+          "fire",
+          "flying"
+        ],
+        "typeNames": [
+          "火",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "661Fletchling Dream.png",
+    "661Fletchling Dream 1.png",
+    "661Fletchling Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 50,
+      "defense": 43,
+      "specialAttack": 40,
+      "specialDefense": 38,
+      "speed": 62
+    },
+    "baseStatTotal": 278,
+    "abilityPool": [
+      "健壮胸肌",
+      "疾风之翼"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "小箭雀",
+    "sourceName": "0661-fletchling.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

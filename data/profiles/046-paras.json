@@ -1,0 +1,363 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "paras",
+  "nationalDex": 46,
+  "pageTitle": "派拉斯",
+  "names": {
+    "zh": "派拉斯",
+    "ja": "パラス",
+    "en": "Paras"
+  },
+  "category": "蘑菇宝可梦",
+  "types": [
+    "bug",
+    "grass"
+  ],
+  "typeNames": [
+    "虫",
+    "草"
+  ],
+  "heightM": 0.3,
+  "weightKg": 5.4,
+  "abilities": [
+    {
+      "name": "孢子",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "干燥皮肤",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "湿气",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫",
+    "植物"
+  ],
+  "catchRate": 190,
+  "baseExperience": 70,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "派拉斯类似蝉的幼虫。牠整體多為橙色，有三对足，第一对较大且足尖锋利。它的额头上有五个颗粒状凸起，口器有六枚齿分立左右。派拉斯的眼睛和黑色的眼珠都非常大。其背上被寄生了兩只淡黄斑点的红色蘑菇。",
+  "baseStats": {
+    "values": {
+      "hp": 35,
+      "attack": 70,
+      "defense": 55,
+      "specialAttack": 45,
+      "specialDefense": 55,
+      "speed": 25
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 285
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "虫背上长着名为冬虫夏草的蘑菇。长大后蘑菇也会变大。",
+        "zhHant": "蟲的背上長著一種叫做冬蟲夏草的蘑菇。長大後蘑菇也會變大。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "挖洞吸食树根。背上的蘑菇从身体中吸取养分生长。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "它会通过挖洞来从树根里吸取营养，但大部分营养都会被背上的蘑菇抢走。",
+        "zhHant": "會挖掘洞穴，從樹木的根部獲取營養，但幾乎所有的營養都會被背上的蘑菇奪走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "全身覆盖着蘑菇的孢子出生。身体成长的同时背上的蘑菇也长出来了。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "身体长大的同时，背上名为冬虫夏草的蘑菇也会长出来。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "被背上长着的名为冬虫夏草的蘑菇命令而从树的根部吸取精华。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "从派拉斯身上吸取养分而长大的蘑菇被称为冬虫夏草。是能作为长寿之药的贵重蘑菇。",
+        "zhHant": "從派拉斯身上吸取養分而長大的蘑菇被稱為冬蟲夏草。是被當成長壽之藥的貴重蘑菇。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "背上长着一种名为冬虫夏草的蘑菇。蘑菇会和派拉斯一起长大。",
+        "zhHant": "背上長著一種叫做冬蟲夏草的蘑菇，會和派拉斯一起長大。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "虫背上长着名为冬虫夏草的蘑菇。长大后蘑菇也会变大。",
+        "zhHant": "蟲的背上長著一種叫做冬蟲夏草的蘑菇。長大後蘑菇也會變大。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "挖洞吸食树根。背上的蘑菇从身体中吸取养分生长。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "全身覆盖着蘑菇的孢子出生。身体成长的同时背上的蘑菇也长出来了。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "身体长大的同时，背上名为冬虫夏草的蘑菇也会长出来。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "背上长着一种名为冬虫夏草的蘑菇。蘑菇会和派拉斯一起长大。",
+        "zhHant": "背上長著一種叫做冬蟲夏草的蘑菇，會和派拉斯一起長大。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "背上长着一种名为冬虫夏草的蘑菇。蘑菇会和派拉斯一起长大。",
+        "zhHant": "背上長著一種叫做冬蟲夏草的蘑菇，會和派拉斯一起長大。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "虫背上长着名为冬虫夏草的蘑菇。长大后蘑菇也会变大。",
+        "zhHant": "蟲的背上長著一種叫做冬蟲夏草的蘑菇。長大後蘑菇也會變大。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "它会通过挖洞来从树根里吸取营养，但大部分营养都会被背上的蘑菇抢走。",
+        "zhHant": "會挖掘洞穴，從樹木的根部獲取營養，但幾乎所有的營養都會被背上的蘑菇奪走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "从派拉斯身上吸取养分而长大的蘑菇被称为冬虫夏草。是能作为长寿之药的贵重蘑菇。",
+        "zhHant": "從派拉斯身上吸取養分而長大的蘑菇被稱為冬蟲夏草。是被當成長壽之藥的貴重蘑菇。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "即使不停地吃，获取的营养也几乎都会被背上生长的蘑菇夺走。",
+        "zhHant": "即使不停地吃，不停地吃，大部分攝取的營養都會被生長在背上的蘑菇奪走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "背上生长的被称为冬虫夏草的蘑菇是长寿之药。干燥后磨成粉末使用。",
+        "zhHant": "背上生長蘑菇被稱為冬蟲夏草，是一種能延年益壽的藥。乾燥後磨成粉末使用。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "可能是湿气不够，也可能是营养不足，反正阿罗拉的派拉斯背上的蘑菇都长得不怎么样。",
+        "zhHant": "不知是因為濕氣不夠還是營養不足，阿羅拉的派拉斯背上的蘑菇長得都不怎麼樣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "是一种叫做冬虫夏草的蘑菇在控制着虫子。虫子的意志会被它忽视。",
+        "zhHant": "控制蟲子的是一種叫做冬蟲夏草的蕈類。蟲子的意志會被忽視。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "它会通过挖洞来从树根里吸取营养，但大部分营养都会被背上的蘑菇抢走。",
+        "zhHant": "會挖掘洞穴，從樹木的根部獲取營養，但幾乎所有的營養都會被背上的蘑菇奪走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "背上长着一种名为冬虫夏草的蘑菇。蘑菇会和派拉斯一起长大。",
+        "zhHant": "背上長著一種叫做冬蟲夏草的蘑菇，會和派拉斯一起長大。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "散见于潮湿森林里的树木根部。背上名为冬虫夏草的蘑菇并非与生俱来，而是随着幼体发育而长出。",
+        "zhHant": "散見於潮濕森林裡的樹木根部。背上名為冬蟲夏草的蘑菇並非與生俱來，而是隨著幼體發育而長出。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "派拉斯",
+        "sprite": "046Paras",
+        "types": [
+          "bug",
+          "grass"
+        ],
+        "typeNames": [
+          "虫",
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "派拉斯特",
+        "sprite": "047Parasect",
+        "types": [
+          "bug",
+          "grass"
+        ],
+        "typeNames": [
+          "虫",
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 24,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "paras-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的派拉斯",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "GSC",
+      "region": "美版",
+      "period": "2003年1月3日~2003年1月9日",
+      "details": "光合作用",
+      "contextLabels": [
+        "虫",
+        "草"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的派拉斯",
+        "5",
+        "主角",
+        "GSC",
+        "美版",
+        "2003年1月3日~2003年1月9日",
+        "光合作用"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "046Paras Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 35,
+      "attack": 70,
+      "defense": 55,
+      "specialAttack": 45,
+      "specialDefense": 55,
+      "speed": 25
+    },
+    "baseStatTotal": 285,
+    "abilityPool": [
+      "孢子",
+      "干燥皮肤",
+      "湿气"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "派拉斯",
+    "sourceName": "0046-paras.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

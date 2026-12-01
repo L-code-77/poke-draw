@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "espathra",
+  "nationalDex": 956,
+  "pageTitle": "超能艳鸵",
+  "names": {
+    "zh": "超能豔鴕",
+    "ja": "クエスパトラ",
+    "en": "Espathra"
+  },
+  "category": "鸵鸟宝可梦",
+  "types": [
+    "psychic"
+  ],
+  "typeNames": [
+    "超能力"
+  ],
+  "heightM": 1.9,
+  "weightKg": 90,
+  "abilities": [
+    {
+      "name": "跟风",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "察觉",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "加速",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 60,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "超能艳鸵与外表不同，性格很凶暴。它大大的眼睛会放出精神力量使对手无法动弹。它还会从彩色的褶边的缝隙间释放出精神力量，借此以时速200公里的速度狂奔。\n{|class=\"bd-超能力 bgl-超能力 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-超能力 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-超能力 bw-2\"|64px||class=\"bgwhite roundy bl-超能力 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 95,
+      "attack": 60,
+      "defense": 60,
+      "specialAttack": 101,
+      "specialDefense": 60,
+      "speed": 105
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 481
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "大大的眼睛会放出精神力量使对手无法动弹。与外表不同，性格很凶暴。",
+        "zhHant": "會從大大的眼睛放出精神力量讓對手無法動彈。有別外表，性格非常粗暴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会从彩色的褶边的缝隙间释放出精神力量，借此以时速２００公里的速度狂奔。",
+        "zhHant": "會從鮮豔褶邊的縫隙間釋放出精神力量，藉此以時速２００公里的速度狂奔。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "飘飘雏",
+        "sprite": "955Flittle",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "超能艳鸵",
+        "sprite": "956Espathra",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "956Espathra Dream.png",
+    "956Espathra Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 95,
+      "attack": 60,
+      "defense": 60,
+      "specialAttack": 101,
+      "specialDefense": 60,
+      "speed": 105
+    },
+    "baseStatTotal": 481,
+    "abilityPool": [
+      "跟风",
+      "察觉",
+      "加速"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "超能艳鸵",
+    "sourceName": "0956-espathra.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

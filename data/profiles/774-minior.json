@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "minior",
+  "nationalDex": 774,
+  "pageTitle": "小陨星",
+  "names": {
+    "zh": "小隕星",
+    "ja": "メテノ",
+    "en": "Minior"
+  },
+  "category": "流星宝可梦",
+  "types": [
+    "rock",
+    "flying"
+  ],
+  "typeNames": [
+    "岩石",
+    "飛行"
+  ],
+  "heightM": 0.3,
+  "weightKg": 40,
+  "abilities": [
+    {
+      "name": "界限盾壳",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 30,
+  "baseExperience": 154,
+  "eggCycles": 25,
+  "genderCode": 255,
+  "color": "褐",
+  "summary": "小陨星在平流层出生，栖息在臭氧层，是纳米粒子突变诞生而成的宝可梦。它靠吸收在周围的尘粒生活着，是更强大的宝可梦的食物，会在逃跑的过程中掉落到地上。据说当身体吸收了很多尘粒而变重后，也会降落到地面。它的外壳非常坚固，但落到地上的强烈的冲击会让它碎成细屑。当它的壳坏掉后身体会变轻，从而能够发动迅速的攻击。小陨星会根据吃下的大气中的尘埃的成分来决定内核的色调。能遇到从夜空掉落的小陨星的地点是有限的，阿罗拉正是这宝贵的地方之一。小陨星的内核如果一直暴露着，就会很快消散。听说如果赶紧放入精灵球，就能活下来。由于淡淡的颜色看上去很可爱，所以是经常被当成衣服和首饰图案的宝可梦。\n{|class=\"bd-飛行 bgl-岩石 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-岩石 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-岩石 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 60,
+      "defense": 100,
+      "specialAttack": 60,
+      "specialDefense": 100,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 440
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "原本栖息在臭氧层，身体的外壳变重后，就会向着地面落下。",
+        "zhHant": "原本棲息在臭氧層，身體的外殼變重後，就會向著地面落下。",
+        "plain": "（流星的样子）（核心）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "如果受到强烈的冲击，外壳就会剥落。纳米粒子突变诞生而成的宝可梦。",
+        "zhHant": "若受到強烈的衝擊，外殼就會剝落。是奈米粒子突變而誕生的寶可夢。",
+        "plain": "（流星的样子）（核心）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "栖息在臭氧层，成为了更强大的宝可梦的食物。会在逃跑的过程中掉落到地上。",
+        "zhHant": "棲息在臭氧層，被更強大的寶可夢當成了食物。在逃跑的過程中落到了地上。",
+        "plain": "（流星的样子）（核心）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "外壳非常坚固，但落到地上的冲击会让它碎成细屑。",
+        "zhHant": "外殼非常堅固，但墜落到地上時的衝擊會讓牠碎成細屑。",
+        "plain": "（流星的样子）（核心）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "诞生于臭氧层的宝可梦。当包裹核心的外壳变重了，就会掉落到地面上。",
+        "zhHant": "誕生於臭氧層的寶可夢。包著核心的外殼變重後，就會掉落到地上。",
+        "plain": "（流星的样子）（核心）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "摸它叫它，它都会作出些什么反应，但并不清楚这些反应是否出自它自身的意志。",
+        "zhHant": "不論是被觸摸或呼喚，牠都會有些反應，但不知道牠是否有意識。",
+        "plain": "（流星的样子）（核心）"
+      }
+    }
+  ],
+  "evolution": null,
+  "eventDistributions": [],
+  "artworks": [
+    "774Minior.png",
+    "774Minior-Core.png",
+    "774Minior Dream.png",
+    "774Minior-Core Dream Red.png",
+    "774Minior-Core Dream Orange.png",
+    "774Minior-Core Dream Yellow.png",
+    "774Minior-Core Dream Green.png",
+    "774Minior-Core Dream Blue.png",
+    "774Minior-Core Dream Indigo.png",
+    "774Minior-Core Dream Violet.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 60,
+      "defense": 100,
+      "specialAttack": 60,
+      "specialDefense": 100,
+      "speed": 60
+    },
+    "baseStatTotal": 440,
+    "abilityPool": [
+      "界限盾壳"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "小陨星",
+    "sourceName": "0774-minior.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

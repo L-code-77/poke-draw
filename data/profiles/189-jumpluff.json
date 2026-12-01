@@ -1,0 +1,355 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "jumpluff",
+  "nationalDex": 189,
+  "pageTitle": "毽子棉",
+  "names": {
+    "zh": "毽子棉",
+    "ja": "ワタッコ",
+    "en": "Jumpluff"
+  },
+  "category": "棉草宝可梦",
+  "types": [
+    "grass",
+    "flying"
+  ],
+  "typeNames": [
+    "草",
+    "飞行"
+  ],
+  "heightM": 0.8,
+  "weightKg": 3,
+  "abilities": [
+    {
+      "name": "叶绿素",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "叶子防守",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "穿透",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "妖精",
+    "植物"
+  ],
+  "catchRate": 45,
+  "baseExperience": 176,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "毽子棉的身体呈蓝色，整个身体是一个圆球，有三个几乎和身体一样大的棉团从身上伸展出来。三个棉团在两只手臂上各一个，还有一个较大的在牠的头顶，头顶的棉团下长着叶子。毽子棉有椭圆形的脚和小小的尾巴，眼睛是红色的。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 55,
+      "defense": 70,
+      "specialAttack": 55,
+      "specialDefense": 95,
+      "speed": 110
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 460
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "只要乘上风就能非常巧妙地操纵棉花孢子去散播到整个世界。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "一边乘着季风一边为了增加子孙后代而将孢子散布到世界各地。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "不管被什么风吹拂，都能随心所欲操纵绒毛，前往世界上自己喜欢的地方。",
+        "zhHant": "不管迎上什麼樣的風，都能隨心所欲地操縱絨毛，前往世界上自己喜歡的地方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "会乘着温暖的南风飞越大海，一直飞到外国的宝可梦。遇到冷空气就会降落到地面上。",
+        "zhHant": "會乘著溫暖的南風飛越大海，一直飛到外國的寶可夢。遇到冷空氣就會降落到地面上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "一边乘着季风一边为了增加子孙后代而将孢子散布到世界各地。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "只要乘上风就能非常巧妙地操纵棉花孢子去散播到整个世界。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "会随季风整整环绕世界１周。途中会播撒棉孢子。",
+        "zhHant": "會隨季風環繞世界１週。途中會散播棉花孢子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "只要乘上风就能非常巧妙地操纵棉花孢子去散播到整个世界。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "一边乘着季风一边为了增加子孙后代而将孢子散布到世界各地。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会随季风环绕世界１周。途中会播撒棉孢子。",
+        "zhHant": "會隨季風環繞世界１週。途中會散播棉花孢子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会随季风环绕世界１周。途中会播撒棉孢子。",
+        "zhHant": "會隨季風環繞世界１週。途中會散播棉花孢子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会随季风环绕世界１周。途中会播撒棉孢子。",
+        "zhHant": "會隨季風環繞世界１週。途中會散播棉花孢子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "不管被什么风吹拂，都能随心所欲操纵绒毛，前往世界上自己喜欢的地方。",
+        "zhHant": "不管迎上什麼樣的風，都能隨心所欲地操縱絨毛，前往世界上自己喜歡的地方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "会乘着温暖的南风飞越大海，一直飞到外国的宝可梦。遇到冷空气就会降落到地面上。",
+        "zhHant": "會乘著溫暖的南風飛越大海，一直飛到外國的寶可夢。遇到冷空氣就會降落到地面上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会随季风整整环绕世界１周。途中会播撒棉孢子。",
+        "zhHant": "會隨季風環繞世界１週。途中會散播棉花孢子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会随季风到处旅行。当毽子棉的棉孢子掉光的时候，就是它的旅行和生命终结之时。",
+        "zhHant": "會乘著季風到處旅行。當毽子棉的棉花孢子掉光時，牠的旅行和生命也會隨之結束。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "要当心它的棉孢子。如果不小心吸进去了，就会深受发痒及咳嗽之苦。",
+        "zhHant": "要注意牠的棉花孢子。如果不小心吸了進去，就會全身發癢，還會咳個半死。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "毽子草",
+        "sprite": "187Hoppip",
+        "types": [
+          "grass",
+          "flying"
+        ],
+        "typeNames": [
+          "草",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "毽子花",
+        "sprite": "188Skiploom",
+        "types": [
+          "grass",
+          "flying"
+        ],
+        "typeNames": [
+          "草",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 18,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "毽子棉",
+        "sprite": "189Jumpluff",
+        "types": [
+          "grass",
+          "flying"
+        ],
+        "typeNames": [
+          "草",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 27,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "jumpluff-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "PGL的毽子棉",
+      "levelText": "27",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "韩版",
+      "period": "2012年10月11日~2013年9月3日",
+      "details": "连入之森捕捉，雄性，穿透，点到为止",
+      "contextLabels": [
+        "草",
+        "飞行"
+      ],
+      "fields": [
+        "PGL的毽子棉",
+        "27",
+        "主角",
+        "BW",
+        "韩版",
+        "2012年10月11日~2013年9月3日",
+        "连入之森捕捉，雄性，穿透，点到为止"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "jumpluff-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Marco的毽子棉",
+      "levelText": "50",
+      "originalTrainer": "Marco",
+      "games": "SV",
+      "region": "所有版本",
+      "period": "2025年2月21日~2025年3月1日",
+      "details": "雄性，叶绿素，携带密探斗篷",
+      "contextLabels": [
+        "草",
+        "飞行"
+      ],
+      "fields": [
+        "Marco的毽子棉",
+        "50",
+        "Marco",
+        "SV",
+        "所有版本",
+        "2025年2月21日~2025年3月1日",
+        "雄性，叶绿素，携带密探斗篷"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "189Jumpluff Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 55,
+      "defense": 70,
+      "specialAttack": 55,
+      "specialDefense": 95,
+      "speed": 110
+    },
+    "baseStatTotal": 460,
+    "abilityPool": [
+      "叶绿素",
+      "叶子防守",
+      "穿透"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "毽子棉",
+    "sourceName": "0189-jumpluff.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,619 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "tyranitar",
+  "nationalDex": 248,
+  "pageTitle": "班基拉斯",
+  "names": {
+    "zh": "班基拉斯",
+    "ja": "バンギラス",
+    "en": "Tyranitar"
+  },
+  "category": "铠甲宝可梦",
+  "types": [
+    "rock",
+    "dark"
+  ],
+  "typeNames": [
+    "岩石",
+    "恶"
+  ],
+  "heightM": 2,
+  "weightKg": 202,
+  "abilities": [
+    {
+      "name": "扬沙",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "紧张感",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽"
+  ],
+  "catchRate": 45,
+  "baseExperience": 218,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "班基拉斯浑身覆盖着铠甲般的绿色外壳，几根不同大小的尖刺分别从头、颈和肩的后部伸出，尾部末端也有一圈较小的尖刺。牠的上下颌各有一对尖齿，手脚均为三爪。班基拉斯的外壳在胸部两侧、背部中央和双腿膝盖处各有两个三角形孔洞，洞内呈黑色，腹部和背部靠下则分别有一块菱形的缺口，露出了与沙基拉斯外壳颜色相同的甲壳。",
+  "baseStats": {
+    "values": {
+      "hp": 100,
+      "attack": 134,
+      "defense": 110,
+      "specialAttack": 95,
+      "specialDefense": 100,
+      "speed": 61
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 600
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "拥有无论遭到任何攻击都能毫发无伤的身体，因此会不断向对手挑战。",
+        "zhHant": "擁有無論遭到任何攻擊都能毫髮無傷的身體，因此會不斷向對手挑戰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "力气之大，就连改变自己周围的地形也是小菜一碟。个性狂妄，不顾周遭的感受。",
+        "zhHant": "即便是改變周圍的地形也是小事一樁的大力士。個性狂妄，不顧周遭的感受。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "体内蕴含着只需要动一只手就能让大山崩塌，并引起地震的绝世力量。",
+        "zhHant": "體內蘊含著只要揮動一隻手就能讓大山崩塌，並引起地震的絕大力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "有着为建造自己的住所而让一座大山崩塌的强大力量。会为了寻找战斗对手而在山间游荡。",
+        "zhHant": "有著為建造自己的住所而讓一座大山崩塌的強大力量。會為了尋找戰鬥對手而在山間徘徊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "拥有无论遭到任何攻击都能毫发无伤的身体，因此会不断向对手挑战。",
+        "zhHant": "擁有無論遭到任何攻擊都能毫髮無傷的身體，因此會不斷向對手挑戰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "力气之大，就连改变自己周围的地形也是小菜一碟。个性狂妄，不顾周遭的感受。",
+        "zhHant": "即便是改變周圍的地形也是小事一樁的大力士。個性狂妄，不顧周遭的感受。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "由于班基拉斯发狂会导致山崩地裂，河流填平，所以到时需要重新绘制地图。",
+        "zhHant": "如果班基拉斯發狂，就會導致山崩地裂，河流填平，連地圖都必須重新繪製。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "拥有无论遭到任何攻击都能毫发无伤的身体，因此会不断向对手挑战。",
+        "zhHant": "擁有無論遭到任何攻擊都能毫髮無傷的身體，因此會不斷向對手挑戰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "力气之大，就连改变自己周围的地形也是小菜一碟。个性狂妄，不顾周遭的感受。",
+        "zhHant": "即便是改變周圍的地形也是小事一樁的大力士。個性狂妄，不顧周遭的感受。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "由于班基拉斯发狂会导致山崩地裂，河流填平，所以到时需要重新绘制地图。",
+        "zhHant": "如果班基拉斯發狂，就會導致山崩地裂，河流填平，連地圖都必須重新繪製。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "当它带着巨大轰鸣声迈开脚步，就连大山都会为之崩裂，周围的地形也会因此改变。",
+        "zhHant": "當牠帶著巨大轟鳴聲邁開腳步，就連大山都會為之崩裂，周圍的地形也會因此改變。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "体内蕴含着只需要动一只手就能让大山崩塌，并引起地震的绝世力量。",
+        "zhHant": "體內蘊含著只要揮動一隻手就能讓大山崩塌，並引起地震的絕大力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "由于班基拉斯发狂会导致山崩地裂，河流填平，所以到时需要重新绘制地图。",
+        "zhHant": "如果班基拉斯發狂，就會導致山崩地裂，河流填平，連地圖都必須重新繪製。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "有着为建造自己的住所而让一座大山崩塌的强大力量。会为了寻找战斗对手而在山间游荡。",
+        "zhHant": "有著為建造自己的住所而讓一座大山崩塌的強大力量。會為了尋找戰鬥對手而在山間徘徊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "会在山中徘徊以寻求战斗对手。但如果遇到的是比自己弱小的对手，它就会视若无睹地离开。",
+        "zhHant": "會在山中徘徊尋找對手來戰鬥，但如果遇到的是比自己弱小的對手，牠就會視若無睹地離開。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "在前进的道路上，它会遇山毁山，遇楼拆楼，是一种会移动的灾害型宝可梦。",
+        "zhHant": "這種寶可夢是會移動的災害。在牠前進的道路上，不管是山還是房屋都會被破壞殆盡。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "拥有无论遭到任何攻击都能毫发无伤的身体，因此会不断向对手挑战。",
+        "zhHant": "擁有無論遭受任何攻擊都能毫髮無傷的身體，因此會不斷向對手挑戰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "当它带着巨大轰鸣声迈开脚步，就连大山都会为之崩裂，周围的地形也会因此改变。",
+        "zhHant": "當牠帶著巨大轟鳴聲邁開腳步，就連大山都會為之崩裂，周遭的地形也會因而改變。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "由于班基拉斯发狂会导致山崩地裂，河流填平，所以到时需要重新绘制地图。",
+        "zhHant": "如果班基拉斯發狂，就會導致山崩地裂，河流填平，連地圖都必須重新繪製。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "力气之大，就连改变自己周围的地形也是小菜一碟。个性狂妄，不顾周遭的感受。",
+        "zhHant": "即便是改變周圍的地形也是小事一樁的大力士。個性狂妄，不顧周遭的感受。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "体内蕴含着只需要动一只手就能让大山崩塌，并引起地震的绝世力量。",
+        "zhHant": "體內蘊含著只要揮動一隻手就能讓大山崩塌，並引起地震的絕大力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "由于班基拉斯发狂会导致山崩地裂，河流填平，所以到时需要重新绘制地图。",
+        "zhHant": "如果班基拉斯發狂，就會導致山崩地裂，河流填平，連地圖都必須重新繪製。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "幼基拉斯",
+        "sprite": "246Larvitar",
+        "types": [
+          "rock",
+          "ground"
+        ],
+        "typeNames": [
+          "岩石",
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "沙基拉斯",
+        "sprite": "247Pupitar",
+        "types": [
+          "rock",
+          "ground"
+        ],
+        "typeNames": [
+          "岩石",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "班基拉斯",
+        "sprite": "248Tyranitar",
+        "types": [
+          "rock",
+          "dark"
+        ],
+        "typeNames": [
+          "岩石",
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 55,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "tyranitar-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "10周年的班基拉斯",
+      "levelText": "70",
+      "originalTrainer": "10 ANIV",
+      "games": "RSEFRLG",
+      "region": "美版",
+      "period": "2006年2月25日~2006年7月23日\n2006年8月8日",
+      "details": null,
+      "contextLabels": [
+        "岩石",
+        "恶"
+      ],
+      "fields": [
+        "10周年的班基拉斯",
+        "70",
+        "10 ANIV",
+        "RSEFRLG",
+        "美版",
+        "2006年2月25日~2006年7月23日\n2006年8月8日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "tyranitar-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "最强宝可梦单打的班基拉斯",
+      "levelText": "100",
+      "originalTrainer": "PC\nSETEC\nBEXCO\naT센터",
+      "games": "B2W2",
+      "region": "日韩版",
+      "period": "2012年9月15日~2012年12月7日\n2013年2月24日~2013年5月5日",
+      "details": "雄性，携带气势披带",
+      "contextLabels": [
+        "岩石",
+        "恶"
+      ],
+      "fields": [
+        "最强宝可梦单打的班基拉斯",
+        "100",
+        "PC\nSETEC\nBEXCO\naT센터",
+        "B2W2",
+        "日韩版",
+        "2012年9月15日~2012年12月7日\n2013年2月24日~2013年5月5日",
+        "雄性，携带气势披带"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "tyranitar-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "飞云道馆的班基拉斯",
+      "levelText": "55",
+      "originalTrainer": "主角",
+      "games": "BWB2W2",
+      "region": "美欧版",
+      "period": "2013年3月14日~2013年3月23日",
+      "details": "雄性，连入之森捕捉，紧张感，地球上投",
+      "contextLabels": [
+        "岩石",
+        "恶"
+      ],
+      "fields": [
+        "飞云道馆的班基拉斯",
+        "55",
+        "主角",
+        "BWB2W2",
+        "美欧版",
+        "2013年3月14日~2013年3月23日",
+        "雄性，连入之森捕捉，紧张感，地球上投"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "tyranitar-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "超级进化的宝可梦|超级进化的宝可梦的班基拉斯",
+      "levelText": "50",
+      "originalTrainer": "ポケセン",
+      "games": "XY",
+      "region": "日版",
+      "period": "2014年6月9日~2014年6月15日\n2014年7月7日~2014年7月21日",
+      "details": "携带班基拉斯进化石",
+      "contextLabels": [
+        "岩石",
+        "恶"
+      ],
+      "fields": [
+        "超级进化的宝可梦|超级进化的宝可梦的班基拉斯",
+        "50",
+        "ポケセン",
+        "XY",
+        "日版",
+        "2014年6月9日~2014年6月15日\n2014年7月7日~2014年7月21日",
+        "携带班基拉斯进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "tyranitar-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "世锦赛选拔赛的班基拉斯",
+      "levelText": "50",
+      "originalTrainer": "WCS14K",
+      "games": "X",
+      "region": "所有版本",
+      "period": "2014年7月5日",
+      "details": "携带班基拉斯进化石",
+      "contextLabels": [
+        "岩石",
+        "恶"
+      ],
+      "fields": [
+        "世锦赛选拔赛的班基拉斯",
+        "50",
+        "WCS14K",
+        "X",
+        "所有版本",
+        "2014年7月5日",
+        "携带班基拉斯进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "tyranitar-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2015年世锦赛的班基拉斯",
+      "levelText": "55",
+      "originalTrainer": "ヤミらみこ",
+      "games": "ORAS",
+      "region": "日版",
+      "period": "2015年11月7日~2015年12月6日",
+      "details": "雄性，异色，携带生命宝珠",
+      "contextLabels": [
+        "岩石",
+        "恶"
+      ],
+      "fields": [
+        "2015年世锦赛的班基拉斯",
+        "55",
+        "ヤミらみこ",
+        "ORAS",
+        "日版",
+        "2015年11月7日~2015年12月6日",
+        "雄性，异色，携带生命宝珠"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "tyranitar-gift-007",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ＸＹ＆Ｚ的班基拉斯",
+      "levelText": "100",
+      "originalTrainer": "XY&Z",
+      "games": "XYORAS",
+      "region": "韓版",
+      "period": "2016年10月19日~2016年11月15日",
+      "details": "密语MEGAPOKEMON，携带班基拉斯进化石",
+      "contextLabels": [
+        "岩石",
+        "恶"
+      ],
+      "fields": [
+        "ＸＹ＆Ｚ的班基拉斯",
+        "100",
+        "XY&Z",
+        "XYORAS",
+        "韓版",
+        "2016年10月19日~2016年11月15日",
+        "密语MEGAPOKEMON，携带班基拉斯进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "tyranitar-event-encounter-008",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年4月28日~2020年5月11日",
+      "details": null,
+      "contextLabels": [
+        "岩石",
+        "恶",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年4月28日~2020年5月11日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "tyranitar-event-encounter-009",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "精选特辑！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "S",
+      "region": null,
+      "period": "2022年12月9日~2022年12月12日",
+      "details": null,
+      "contextLabels": [
+        "岩石",
+        "恶"
+      ],
+      "fields": [
+        "S",
+        "精选特辑！",
+        "随机，幽灵*",
+        "2022年12月9日~2022年12月12日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "tyranitar-event-encounter-010",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的班基拉斯",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2025年3月28日~2025年3月30日\n2025年4月4日~2025年4月6日\n2026年10月2日～2026年10月9日",
+      "details": "雄性，固执，扬沙\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "岩石",
+        "恶"
+      ],
+      "fields": [
+        "SV",
+        "最强的班基拉斯",
+        "幽灵",
+        "2025年3月28日~2025年3月30日\n2025年4月4日~2025年4月6日\n2026年10月2日～2026年10月9日",
+        "雄性，固执，扬沙\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "248Tyranitar.png",
+    "248Tyranitar-Mega.png",
+    "248Tyranitar Dream.png",
+    "248Tyranitar Dream 1.png",
+    "248Tyranitar Dream 2.png",
+    "248Tyranitar-Mega Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 100,
+      "attack": 134,
+      "defense": 110,
+      "specialAttack": 95,
+      "specialDefense": 100,
+      "speed": 61
+    },
+    "baseStatTotal": 600,
+    "abilityPool": [
+      "扬沙",
+      "紧张感"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "pseudo-legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "班基拉斯",
+    "sourceName": "0248-tyranitar.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "relicanth",
+  "nationalDex": 369,
+  "pageTitle": "古空棘鱼",
+  "names": {
+    "zh": "古空棘鱼",
+    "ja": "ジーランス",
+    "en": "Relicanth"
+  },
+  "category": "长寿宝可梦",
+  "types": [
+    "water",
+    "rock"
+  ],
+  "typeNames": [
+    "水",
+    "岩石"
+  ],
+  "heightM": 1,
+  "weightKg": 23.4,
+  "abilities": [
+    {
+      "name": "悠游自如",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "坚硬脑袋",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "结实",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "水中2"
+  ],
+  "catchRate": 25,
+  "baseExperience": 198,
+  "eggCycles": 40,
+  "genderCode": 31,
+  "color": "灰",
+  "summary": "古空棘鱼是一条身上有著地圖般斑紋的大鱼，头部是浅棕色的。它深棕色的身体上有分布浅棕色的花纹以及一個大紅點。雌性古空棘鱼的鳃盖更短。",
+  "baseStats": {
+    "values": {
+      "hp": 100,
+      "attack": 90,
+      "defense": 130,
+      "specialAttack": 45,
+      "specialDefense": 65,
+      "speed": 55
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 485
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "在漫长的１亿年间，样子完全没变，一直生活在深海的宝可梦。用没有牙齿的嘴只吃微生物。",
+        "zhHant": "在漫長的１億年間，樣子完全沒變，一直生活在深海的寶可夢。沒有牙齒的嘴就只會吃微生物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "在深海调查中被发现的珍奇品种。身体表面覆盖着如岩石般凹凸不平的鳞片，能忍耐海底的水压。",
+        "zhHant": "在深海調查中被發現的珍奇品種。身體被像岩石般凹凸不平的鱗片覆蓋著，能忍受海底的水壓。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "原本被认为是已经绝种的宝可梦。这一亿年间外表完全没有改变。能利用胸鳍在海底里行走。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "在深海调查中被发现的珍奇宝可梦。１亿年间样子都没变化过。",
+        "zhHant": "在深海調查中被發現的珍奇寶可夢。１億年來樣子都沒變化過。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在对深海的调查中偶然被发现，一亿年里体形并没有发生变化。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "在深海调查中被发现的珍奇宝可梦。１亿年间样子都没变化过。",
+        "zhHant": "在深海調查中被發現的珍奇寶可夢。１億年來樣子都沒變化過。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "样子从１亿年前开始就没有变化的宝可梦。在调查深海时被发现。",
+        "zhHant": "外觀從１億年前開始就沒有變化的寶可夢。在調查深海時被人們發現。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "在深海调查中被发现的珍奇宝可梦。１亿年间样子都没变化过。",
+        "zhHant": "在深海調查中被發現的珍奇寶可夢。１億年來樣子都沒變化過。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "样子从１亿年前开始就没有变化的宝可梦。在调查深海时被发现。",
+        "zhHant": "外觀從１億年前開始就沒有變化的寶可夢。在調查深海時被人們發現。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "在深海调查中被发现的珍奇宝可梦。１亿年间样子都没变化过。",
+        "zhHant": "在深海調查中被發現的珍奇寶可夢。１億年來樣子都沒變化過。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "在漫长的１亿年间，样子完全没变，一直生活在深海的宝可梦。用没有牙齿的嘴只吃微生物。",
+        "zhHant": "在漫長的１億年間，樣子完全沒變，一直生活在深海的寶可夢。沒有牙齒的嘴就只會吃微生物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "在深海调查中被发现的珍奇品种。身体表面覆盖着如岩石般凹凸不平的鳞片，能忍耐海底的水压。",
+        "zhHant": "在深海調查中被發現的珍奇品種。身體被像岩石般凹凸不平的鱗片覆蓋著，能忍受海底的水壓。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "从１亿年前起就是相同的样子。因为体内富含脂肪，所以可以承受深海的水压。",
+        "zhHant": "從１億年前就長這個樣子。因為體內積存著厚厚的脂肪，所以能承受深海的水壓。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "在深海调查中被偶然发现。牙齿退化，靠吸食来摄取微生物。",
+        "zhHant": "在深海調查中偶然被發現。牙齒退化，只能用吸食的方式攝取微生物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "曾被认为已经灭绝。古空棘鱼的名字是模仿发现者的名字而起的。",
+        "zhHant": "曾被認為已經絕種。古空棘魚名字的由來是取自發現者的名字。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "好像作为生命已是完成状态，所以在１亿年间，样子完全没有变化。",
+        "zhHant": "之所以在１億年之間完全沒有外觀上的變化，似乎是因為牠的生命形式已經達到了完美境界。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "如岩石般坚硬的鳞片和富含脂肪的浮囊使它能够耐得住深海的水压。",
+        "zhHant": "如岩石般堅硬的鱗片以及裝滿了油脂的鰾囊，讓牠能承受深海的水壓。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "在深海调查中被发现的宝可梦。样子在１亿年间都没有任何变化，被人们称为活化石。",
+        "zhHant": "在深海調查中被發現的寶可夢。樣子在１億年之間都沒有變化，被人們稱為活化石。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "在深海调查中被发现的珍奇宝可梦。１亿年间样子都没变化过。",
+        "zhHant": "在深海調查中被發現的珍奇寶可夢。１億年來樣子都沒變化過。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "古空棘鱼",
+        "sprite": "369Relicanth",
+        "types": [
+          "water",
+          "rock"
+        ],
+        "typeNames": [
+          "水",
+          "岩石"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "369Relicanth Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 100,
+      "attack": 90,
+      "defense": 130,
+      "specialAttack": 45,
+      "specialDefense": 65,
+      "speed": 55
+    },
+    "baseStatTotal": 485,
+    "abilityPool": [
+      "悠游自如",
+      "坚硬脑袋",
+      "结实"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "古空棘鱼",
+    "sourceName": "0369-relicanth.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

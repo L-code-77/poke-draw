@@ -1,0 +1,332 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "hypno",
+  "nationalDex": 97,
+  "pageTitle": "引梦貘人",
+  "names": {
+    "zh": "引夢貘人",
+    "ja": "スリーパー",
+    "en": "Hypno"
+  },
+  "category": "催眠宝可梦",
+  "types": [
+    "psychic"
+  ],
+  "typeNames": [
+    "超能力"
+  ],
+  "heightM": 1.6,
+  "weightKg": 75.6,
+  "abilities": [
+    {
+      "name": "不眠",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "预知梦",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "精神力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "人型"
+  ],
+  "catchRate": 75,
+  "baseExperience": 165,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "引夢貘人全身都是黄色的，颈部中有一些白色的毛发。雌性引夢貘人的领子部位的白毛更长。它的头上有尖尖的耳朵，手里拿着一根线，线的另一端绑着一个可用于催眠的圆环。",
+  "baseStats": {
+    "values": {
+      "hp": 85,
+      "attack": 73,
+      "defense": 70,
+      "specialAttack": 73,
+      "specialDefense": 115,
+      "speed": 67
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 483
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "会拿着像钟摆一样的东西走动。曾经发生过它使用催眠术把孩子带走的事件。",
+        "zhHant": "會拿著像鐘擺一樣的東西走動。曾經發生過牠使用催眠術把孩子帶走的事件。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "据说对手与它视线相对时，它就会使出催眠术等多种多样的超能力。",
+        "zhHant": "據說牠和對手對到眼時，就會使出催眠術等各式各樣的超能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "无意中遇到它的时候，如果不小心和它对上视线会很危险。它手里拿着的钟摆会让人睡着。",
+        "zhHant": "要是不小心遇上牠，要趕緊從牠身上移開視線，否則會有被牠手上擺錘催眠的危險。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "肚子很饿的时候，会把见到的人强行催眠吃掉他们的梦。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "它会用固定的节奏摆动那形影不离的钟摆。一旦靠近就不由自主地昏昏欲睡。",
+        "zhHant": "會以固定的節奏擺動著形影不離的鐘擺。一靠近牠就會不由自主地昏昏欲睡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "手里拿着的摆摆动越大，催眠术的效力就会越持久。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "它手上拿着的钟摆的摆动和光芒会让对手陷入深深的催眠状态。在寻找猎物的同时会磨擦钟摆。",
+        "zhHant": "牠手上拿著的鐘擺的擺動和光芒會讓對手陷入深深的催眠狀態。會在尋找獵物的同時磨亮鐘擺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "会拿着像钟摆一样的东西走动。曾经发生过它使用催眠术把孩子带走的事件。",
+        "zhHant": "會拿著像鐘擺一樣的東西走動。曾經發生過牠使用催眠術把孩子帶走的事件。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "据说对手与它视线相对时，它就会使出催眠术等多种多样的超能力。",
+        "zhHant": "據說牠和對手對到眼時，就會使出催眠術等各式各樣的超能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "如果被它拿着钟摆在眼前晃悠，就算是刚睡醒的人，也会在３秒后睡着。",
+        "zhHant": "如果被牠拿著鐘擺在眼前擺動，就算是剛睡醒的人，也會在３秒後睡著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "肚子很饿的时候，会把见到的人强行催眠吃掉他们的梦。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "它会用固定的节奏摆动那形影不离的钟摆。一旦靠近就不由自主地昏昏欲睡。",
+        "zhHant": "會以固定的節奏擺動著形影不離的鐘擺。一靠近牠就會不由自主地昏昏欲睡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "如果被它拿着钟摆在眼前晃悠，就算是刚睡醒的人，也会在３秒后睡着。",
+        "zhHant": "如果被牠拿著鐘擺在眼前擺動，就算是剛睡醒的人，也會在３秒後睡著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "如果被它拿着钟摆在眼前晃悠，就算是刚睡醒的人，也会在３秒后睡着。",
+        "zhHant": "如果被牠拿著鐘擺在眼前擺動，就算是剛睡醒的人，也會在３秒後睡著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会拿着像钟摆一样的东西走动。曾经发生过它使用催眠术把孩子带走的事件。",
+        "zhHant": "會拿著像鐘擺一樣的東西走動。曾經發生過牠使用催眠術把孩子帶走的事件。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "如果被它拿着钟摆在眼前晃悠，就算是刚睡醒的人，也会在３秒后睡着。",
+        "zhHant": "如果被牠拿著鐘擺在眼前擺動，就算是剛睡醒的人，也會在３秒後睡著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "它手上拿着的钟摆的摆动和光芒会让对手陷入深深的催眠状态。在寻找猎物的同时会磨擦钟摆。",
+        "zhHant": "牠手上拿著的鐘擺的擺動和光芒會讓對手陷入深深的催眠狀態。會在尋找獵物的同時磨亮鐘擺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "是非常危险的宝可梦，但祈求良好睡眠的人们称其为救世主。",
+        "zhHant": "非常危險的寶可夢，卻被祈求一夜好眠的人們稱為救世主。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "不管不顾地让遇到的都睡着，品尝对方的梦。如果遇到了好梦，就会这么强行带走。",
+        "zhHant": "不論遇到誰都先讓對方睡著，品嘗對方的夢。如果遇到了好夢，就會強行帶走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "生活在阿罗拉的引梦貘人的目标主要是树枕尾熊。人倒不怎么会成为受害者。",
+        "zhHant": "居住在阿羅拉的引夢貘人主要的目標是樹枕尾熊，人們倒是不太會成為被害者。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "为了帮助那些在晚上无法入睡的人们，也有些引梦貘人会去医院协助医生。",
+        "zhHant": "為了幫助那些晚上失眠的人，也有些引夢貘人會到醫院去協助醫生。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "无意中遇到它的时候，如果不小心和它对上视线会很危险。它手里拿着的钟摆会让人睡着。",
+        "zhHant": "要是不小心遇上牠，要趕緊從牠身上移開視線，否則會有被牠手上擺錘催眠的危險。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "如果被它拿着钟摆在眼前晃悠，就算是刚睡醒的人，也会在３秒后睡着。",
+        "zhHant": "如果被牠拿著鐘擺在眼前擺動，就算是剛睡醒的人，也會在３秒後睡著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "据说对手与它视线相对时，它就会使出催眠术等多种多样的超能力。",
+        "zhHant": "據說牠和對手對到眼時，就會使出催眠術等各式各樣的超能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "它会用固定的节奏摆动那形影不离的钟摆。一旦靠近就不由自主地昏昏欲睡。",
+        "zhHant": "會以固定的節奏擺動著形影不離的鐘擺。一靠近牠就會不由自主地昏昏欲睡。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Psychic",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "催眠貘",
+        "sprite": "096Drowzee",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "引梦貘人",
+        "sprite": "097Hypno",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 26,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "097Hypno Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 85,
+      "attack": 73,
+      "defense": 70,
+      "specialAttack": 73,
+      "specialDefense": 115,
+      "speed": 67
+    },
+    "baseStatTotal": 483,
+    "abilityPool": [
+      "不眠",
+      "预知梦",
+      "精神力"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "引梦貘人",
+    "sourceName": "0097-hypno.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

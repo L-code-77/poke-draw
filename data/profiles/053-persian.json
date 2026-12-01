@@ -1,0 +1,362 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "persian",
+  "nationalDex": 53,
+  "pageTitle": "猫老大",
+  "names": {
+    "zh": "猫老大",
+    "ja": "ペルシアン",
+    "en": "Persian"
+  },
+  "category": "暹罗猫宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 1,
+  "weightKg": 32,
+  "abilities": [
+    {
+      "name": "柔软",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "技术高手",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "紧张感",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 90,
+  "baseExperience": 148,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "猫老大是外形像貓的四足寶可夢。进化后头顶上有一颗红色宝石，虽然额头上的宝石颜色和阿罗拉猫老大的不一样，但成分却没什么两样。它的体毛没有了任何褐色，变成了全乳白色。耳朵也变圆了，瞳孔为红色，脸上左右各三条猫须。猫老大在进化后变得更像狮子了。阿羅拉貓老大全身是淺灰色的皮毛，有着圆圆的脸孔和比最高级的天鹅绒还光滑的毛发。它頭頂的珠子成了藍色，鬍子略微彎曲，眼睛半睜半閉，瞳孔很細小，兩顆牙齒外露。体型丰满，大盘脸的猫老大会被认为是美丽的。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 70,
+      "defense": 60,
+      "specialAttack": 65,
+      "specialDefense": 65,
+      "speed": 115
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 440
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "性情凶暴，当它竖起尾巴时要多加小心。那是它要飞扑过来咬你的前兆。",
+        "zhHant": "性情凶暴，豎起尾巴時要多加小心。那是牠將飛撲過來咬你的前兆。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "有着漂亮的毛色，很多人想把它当宠物养，但它很爱乱抓，所以很难养熟。",
+        "zhHant": "有著漂亮的毛色，很多人想養牠當寵物，但牠很愛亂抓，所以並不好養。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "额头上的宝石闪闪发亮！走路的姿态也十分优美，就像女王一样华丽高贵。",
+        "zhHant": "額頭上有顆閃亮亮的寶石！行走的姿勢也十分優雅，看起來就像女王般雍容華貴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "很多人都着迷于它浑身散发的高贵气质，但它动不动就会乱抓。",
+        "zhHant": "雖然很多人憧憬牠渾身散發的高雅氣質，但一有什麼事牠就會立刻抓上來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "凭借着柔软的肌肉，它能悄无声息地行走。瞬间就能捕杀猎物。",
+        "zhHant": "依靠柔軟的肌肉，能夠無聲無息地行走。瞬間就能捕殺獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "柔和身体的里面隐藏着突然把猎物撕碎玩耍的残暴。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "６根粗硬胡须的作用是通过感知空气流动来判断周围的情况。胡须被抓住后就会变得温顺起来。",
+        "zhHant": "６根粗硬鬍鬚的功用是感知空氣的流動來判斷周圍的狀況。鬍鬚被抓住後就會變得溫順起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "性情凶暴，当它竖起尾巴时要多加小心。那是它要飞扑过来咬你的前兆。",
+        "zhHant": "性情凶暴，豎起尾巴時要多加小心。那是牠將飛撲過來咬你的前兆。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "有着漂亮的毛色，很多人想把它当宠物养，但它很爱乱抓，所以很难养熟。",
+        "zhHant": "有著漂亮的毛色，很多人想養牠當寵物，但牠很愛亂抓，所以並不好養。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "性情高傲的宝可梦。额头上宝石的大小常常成为爱好者间的话题。",
+        "zhHant": "性情高傲的寶可夢。額頭上的寶石大小常常成為愛好者間的話題。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "很多人都着迷于它浑身散发的高贵气质，但它动不动就会乱抓。",
+        "zhHant": "雖然很多人憧憬牠渾身散發的高雅氣質，但一有什麼事牠就會立刻抓上來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "凭借着柔软的肌肉，它能悄无声息地行走。瞬间就能捕杀猎物。",
+        "zhHant": "依靠柔軟的肌肉，能夠無聲無息地行走。瞬間就能捕殺獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "性情高傲的宝可梦。额头上宝石的大小常常成为爱好者间的话题。",
+        "zhHant": "性情高傲的寶可夢。額頭上的寶石大小常常成為愛好者間的話題。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "性情高傲的宝可梦。额头上宝石的大小常常成为爱好者间的话题。",
+        "zhHant": "性情高傲的寶可夢。額頭上的寶石大小常常成為愛好者間的話題。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "有着漂亮的毛色，很多人想把它当宠物养，但它很爱乱抓，所以很难养熟。",
+        "zhHant": "有著漂亮的毛色，很多人想養牠當寵物，但牠很愛亂抓，所以並不好養。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "凭借着柔软的肌肉，它能悄无声息地行走。瞬间就能捕杀猎物。",
+        "zhHant": "依靠柔軟的肌肉，能夠無聲無息地行走。瞬間就能捕殺獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "６根粗硬胡须的作用是通过感知空气流动来判断周围的情况。胡须被抓住后就会变得温顺起来。",
+        "zhHant": "６根粗硬鬍鬚的功用是感知空氣的流動來判斷周圍的狀況。鬍鬚被抓住後就會變得溫順起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "性情粗暴，只要视线对上就会猛扑过来。被锐利的爪子抓到的话，就会留下很深的伤口。",
+        "zhHant": "性情粗暴，單單是視線對上就會猛撲過來。被銳利的爪子抓到的話，就會留下很深的傷口。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "还没有达到阿罗拉的猫老大的地位，但是性情傲慢自大。要和它变得亲密相当困难。",
+        "zhHant": "還沒有達到阿羅拉的貓老大的程度，但是性情傲慢自大。要和牠變得親密相當困難。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "虽然额头上的宝石颜色和阿罗拉猫老大的不一样，但成分却没什么两样。",
+        "zhHant": "額頭上的寶石顏色看起來和阿羅拉的貓老大不一樣，但其實成分沒有什麼不同。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "很受有钱人喜爱的宝可梦。有时会遭到那些打它额头宝石主意的猎人们袭击。",
+        "zhHant": "很受有錢人喜愛的寶可夢。有些獵人會為了額頭上的寶石而獵捕牠。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "额头上的宝石闪闪发亮！走路的姿态也十分优美，就像女王一样华丽高贵。",
+        "zhHant": "額頭上有顆閃亮亮的寶石！行走的姿勢也十分優雅，看起來就像女王般雍容華貴。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "性情高傲，很难让它听话。只要遇到看不顺眼的事，就会马上竖起自己的爪子。",
+        "zhHant": "性情高傲，很難讓牠聽話。只要遇到看不順眼的事，就會馬上豎起自己的爪子。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "拥有优雅高贵的身姿。与野蛮的喵头目性格不合，互相看不起对方。",
+        "zhHant": "擁有優雅高貴的身姿。與野蠻的喵頭目個性不合，互相看不起對方。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "性情高傲的宝可梦。额头上宝石的大小常常成为爱好者间的话题。",
+        "zhHant": "性情高傲的寶可夢。額頭上的寶石大小常常成為愛好者間的話題。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "有着漂亮的毛色，很多人想把它当宠物养，但它很爱乱抓，所以很难养熟。",
+        "zhHant": "有著漂亮的毛色，很多人想養牠當寵物，但牠很愛亂抓，所以並不好養。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "性情凶暴，当它竖起尾巴时要多加小心。那是它要飞扑过来咬你的前兆。",
+        "zhHant": "性情凶暴，豎起尾巴時要多加小心。那是牠將飛撲過來咬你的前兆。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "很多人都着迷于它浑身散发的高贵气质，但它动不动就会乱抓。",
+        "zhHant": "雖然很多人憧憬牠渾身散發的高雅氣質，但一有什麼事牠就會立刻抓上來。",
+        "plain": "（阿罗拉的样子）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "喵喵",
+        "sprite": "052Meowth",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "猫老大",
+        "sprite": "053Persian",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 28,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "053Persian.png",
+    "053Persian-Alola.png",
+    "053Persian Dream.png",
+    "053Persian Dream 1.png",
+    "053Persian-Alola Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 70,
+      "defense": 60,
+      "specialAttack": 65,
+      "specialDefense": 65,
+      "speed": 115
+    },
+    "baseStatTotal": 440,
+    "abilityPool": [
+      "柔软",
+      "技术高手",
+      "紧张感"
+    ],
+    "speciesTags": [
+      "regional-form"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "猫老大",
+    "sourceName": "0053-persian.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

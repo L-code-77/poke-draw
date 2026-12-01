@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "dragalge",
+  "nationalDex": 691,
+  "pageTitle": "毒藻龙",
+  "names": {
+    "zh": "毒藻龙",
+    "ja": "ドラミドロ",
+    "en": "Dragalge"
+  },
+  "category": "似草宝可梦",
+  "types": [
+    "poison",
+    "dragon"
+  ],
+  "typeNames": [
+    "毒",
+    "龍"
+  ],
+  "heightM": 1.8,
+  "weightKg": 81.5,
+  "abilities": [
+    {
+      "name": "毒刺",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "毒手",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "适应力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "龙"
+  ],
+  "catchRate": 55,
+  "baseExperience": 173,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "毒藻龙有着紫色的皮肤，周身是一圈干枯的海草，有着像是海马一般的外形。它头部上方是一片红色的十字构造叶子，其中延伸出两根如同角一般的干枯海草。脑后长有两根如同触须一般的海草，而身体的左右两边分别延伸出一条叶瓣状附肢。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 75,
+      "defense": 90,
+      "specialAttack": 97,
+      "specialDefense": 123,
+      "speed": 44
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 494
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会不顾一切地向入侵领地者吐出能够腐蚀油轮船体的剧毒。",
+        "zhHant": "會不分青紅皂白地對闖入自己地盤者吐出能腐蝕油輪船體的劇毒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "据说，误入毒藻龙居住海域的船是无法平安回来的。",
+        "zhHant": "據說船一旦誤闖毒藻龍居住的海域，就再也無法平安歸來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会不顾一切地向入侵领地者吐出能够腐蚀油轮船体的剧毒。",
+        "zhHant": "會不分青紅皂白地對闖入自己地盤者吐出能腐蝕油輪船體的劇毒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "据说，误入毒藻龙居住海域的船是无法平安回来的。",
+        "zhHant": "據說船一旦誤闖毒藻龍居住的海域，就再也無法平安歸來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "性格粗暴，会朝靠近的对手喷出毒液。不知为何，只和破破舵轮关系非常好。",
+        "zhHant": "性情兇暴，會對靠近自己的對手噴出毒液。不知為何就只跟破破舵輪關係非常親密。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "混在海藻里，等待着猎物，会喷出连金属都能溶解的毒液，给猎物致命一击。",
+        "zhHant": "混在海藻裡等待獵物上門。會噴出連金屬都能溶解的毒液，給獵物致命一擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "将能够腐蚀金属的毒液喷向进入自己领地的油轮，使其化为碎屑，葬身海底。",
+        "zhHant": "會用能夠腐蝕金屬的毒液將闖入自己地盤的油輪化為碎屑，沉入大海。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会通过将头上的伞状部分伸出海面吸收阳光的方式，在体内制造龙之能量。",
+        "zhHant": "透過讓頭頂類似帽子的部分浮出海面吸收陽光，就能夠製造龍之能量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会不由分说地用毒液攻击闯入自己地盘的对手。这种剧毒可以腐蚀船底。",
+        "zhHant": "會不分青紅皂白地用毒液攻擊闖入自己地盤的對手。毒液所含的劇毒能夠腐蝕船底。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "由于游泳游不赢波普海豚，因此会混在碎藻里来靠近它，然后使出带毒的攻击让它动弹不得。",
+        "zhHant": "由於游泳游不贏波普海豚，因此會混在海藻屑裡接近後，以帶毒的攻擊使其動彈不得。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会不顾一切地向入侵领地者吐出能够腐蚀油轮船体的剧毒。",
+        "zhHant": "會不分青紅皂白地對闖入自己地盤者吐出能腐蝕油輪船體的劇毒。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "垃垃藻",
+        "sprite": "690Skrelp",
+        "types": [
+          "poison",
+          "water"
+        ],
+        "typeNames": [
+          "毒",
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "毒藻龙",
+        "sprite": "691Dragalge",
+        "types": [
+          "poison",
+          "dragon"
+        ],
+        "typeNames": [
+          "毒",
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 48,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "691Dragalge.png",
+    "691Dragalge-Mega.png",
+    "691Dragalge Dream.png",
+    "691Dragalge-Mega Dream.png",
+    "691Dragalge-Mega Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 75,
+      "defense": 90,
+      "specialAttack": 97,
+      "specialDefense": 123,
+      "speed": 44
+    },
+    "baseStatTotal": 494,
+    "abilityPool": [
+      "毒刺",
+      "毒手",
+      "适应力"
+    ],
+    "speciesTags": [
+      "mega-evolution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "毒藻龙",
+    "sourceName": "0691-dragalge.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "zeraora",
+  "nationalDex": 807,
+  "pageTitle": "捷拉奥拉",
+  "names": {
+    "zh": "捷拉奧拉",
+    "ja": "ゼラオラ",
+    "en": "Zeraora"
+  },
+  "category": "奔雷宝可梦",
+  "types": [
+    "electric"
+  ],
+  "typeNames": [
+    "电"
+  ],
+  "heightM": 1.5,
+  "weightKg": 44.5,
+  "abilities": [
+    {
+      "name": "蓄電",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 3,
+  "baseExperience": 270,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "黄",
+  "summary": "捷拉奥拉的外形像一只直立行走的猫。他的手上有蓝色的肉垫，身上到处都有一些类似闪电的蓝色或黑色的花纹。蓝色主要在上半身。它的皮毛主要为黄色和黑色。它的小腿、下半身、上臂和脸上的毛更薄、更黑，其他地方的毛更厚、更黄。大腿上还有一条曲折的黑色条纹，前臂上还有两条。胸前有一小簇浅蓝色的毛，前额有一长簇。它的每一个脸颊上都有一个闪电状的蓝色胡须。一束长长的马尾状的毛皮从它的肩膀之间延伸出来，毛束末端形似闪电。捷拉奥拉有一对大耳朵，里面是黑色的，眼睛是蓝色的。它的前爪有四个有爪的手指和浅蓝色的脚垫，而它的后爪只有三个有爪的脚趾。",
+  "baseStats": {
+    "values": {
+      "hp": 88,
+      "attack": 112,
+      "defense": 75,
+      "specialAttack": 102,
+      "specialDefense": 80,
+      "speed": 143
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 600
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "让双手双脚的爪子带电，将对手撕得稀碎。即使被躲开，也会用飞散的电击让其触电。",
+        "zhHant": "會讓雙手雙腳的爪子帶電，然後將對手撕裂。就算被躲開，也會用飛散的電擊讓對手觸電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "用与雷落下相同的速度急速接近敌人。会用锐利的爪子将对方撕得粉碎。",
+        "zhHant": "會用與落雷相同的速度急速接近敵人，然後用銳利的爪子把對手撕碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "以媲美闪电的速度奔跑，用能释放高压电的爪子将敌人撕得粉碎。",
+        "zhHant": "以媲美閃電的速度奔跑，用能釋放高壓電的爪子將敵人撕得粉碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "从手脚的肉球放电。当捷拉奥拉奔驰而过时，周围将充斥着电闪雷鸣。",
+        "zhHant": "從手腳的肉球放電。當捷拉奧拉奔馳而過時，周圍將充斥著電閃雷鳴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "从手脚的肉球放电。当捷拉奥拉奔驰而过时，周围将充斥着电闪雷鸣。",
+        "zhHant": "從手腳的肉球放電。當捷拉奧拉奔馳而過時，周圍將充斥著電閃雷鳴。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "捷拉奥拉",
+        "sprite": "807Zeraora",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "電"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "zeraora-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "风来城的捷拉奥拉",
+      "levelText": "50",
+      "originalTrainer": "フウラシティ\nFula City\nFula\nMistral\nEolipoli\n후우라시티",
+      "games": "USUM",
+      "region": "所有版本",
+      "period": "2018年7月1日\n2018年7月13日~2018年9月30日\n2018年10月1日~2019年1月24日\n2018年10月19日~2019年1月24日\n2018年12月1日~2019年3月31日\n2018年12月19日~2019年2月28日",
+      "details": "携带气球",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "风来城的捷拉奥拉",
+        "50",
+        "フウラシティ\nFula City\nFula\nMistral\nEolipoli\n후우라시티",
+        "USUM",
+        "所有版本",
+        "2018年7月1日\n2018年7月13日~2018年9月30日\n2018年10月1日~2019年1月24日\n2018年10月19日~2019年1月24日\n2018年12月1日~2019年3月31日\n2018年12月19日~2019年2月28日",
+        "携带气球"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "zeraora-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "捷拉奥拉胜利纪念的捷拉奥拉",
+      "levelText": "100",
+      "originalTrainer": "HOME",
+      "games": "HOME",
+      "region": "所有版本",
+      "period": "2020年6月30日~2020年7月7日",
+      "details": "异色，急躁",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "捷拉奥拉胜利纪念的捷拉奥拉",
+        "100",
+        "HOME",
+        "HOME",
+        "所有版本",
+        "2020年6月30日~2020年7月7日",
+        "异色，急躁"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "807Zeraora.png",
+    "807Zeraora-Mega.png",
+    "807Zeraora Dream.png",
+    "807Zeraora Dream 1.png",
+    "807Zeraora Dream 2.png",
+    "807Zeraora Dream 3.png",
+    "807Zeraora Dream 4.png",
+    "807Zeraora Dream 5.png",
+    "807Zeraora Dream 6.png",
+    "807Zeraora Dream 7.png",
+    "807Zeraora-Mega Dream.png",
+    "807Zeraora-Mega Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 88,
+      "attack": 112,
+      "defense": 75,
+      "specialAttack": 102,
+      "specialDefense": 80,
+      "speed": 143
+    },
+    "baseStatTotal": 600,
+    "abilityPool": [
+      "蓄電"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "mythical",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "捷拉奥拉",
+    "sourceName": "0807-zeraora.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

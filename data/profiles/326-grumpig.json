@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "grumpig",
+  "nationalDex": 326,
+  "pageTitle": "噗噗猪",
+  "names": {
+    "zh": "噗噗猪",
+    "ja": "ブーピッグ",
+    "en": "Grumpig"
+  },
+  "category": "操纵宝可梦",
+  "types": [
+    "psychic"
+  ],
+  "typeNames": [
+    "超能力"
+  ],
+  "heightM": 0.9,
+  "weightKg": 71.5,
+  "abilities": [
+    {
+      "name": "厚脂肪",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "我行我素",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "贪吃鬼",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 60,
+  "baseExperience": 164,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "噗噗猪是一头双足行走的猪，头上有两颗黑色的小珍珠。它的耳朵、胳膊、腿和肚子和臀部是黑色的，耳朵内部、鼻子和长长的尾巴是粉红色的，其余都是紫色。它的身体中央也出现了一颗黑色的珍珠，比头上的略扁。",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 45,
+      "defense": 65,
+      "specialAttack": 90,
+      "specialDefense": 110,
+      "speed": 80
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 470
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "会用黑珍珠增强精神力量的波动，并能随意操纵对手的宝可梦。使出力量的时候鼻息会变得粗重。",
+        "zhHant": "會用黑珍珠增強精神力量的波動，藉此自在操縱對手的寶可夢。使用力量時鼻息會變得急促。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "利用黑珍珠使出神奇力量的时候，会跳起奇妙的舞步。黑珍珠拥有艺术品的价值。",
+        "zhHant": "利用黑珍珠使出奇異力量的時候，會跳起奇妙的舞步。黑珍珠有著藝術品的價值。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "牠会将力量累积在额头上的黑珍珠里。使用超能力时所跳的舞步，很久以前在国外十分流行。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "拥有用不可思议的舞步操控对手的能力。额头上的黑珍珠是珍贵的宝石。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "能用黑珍珠增强自己的精神力量。会用神奇的舞步操纵对手的心。",
+        "zhHant": "能用黑珍珠增強自己的精神力量。會用奇異的舞步操縱對手的心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "它在操纵对手时所跳的奇异舞步，过去曾在外国掀起一阵风潮。",
+        "zhHant": "操縱對手時跳的奇異舞步，過去曾在外國掀起過一陣風潮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "能用黑珍珠增强自己的精神力量。会用神奇的舞步操纵对手的心。",
+        "zhHant": "能用黑珍珠增強自己的精神力量。會用奇異的舞步操縱對手的心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会用黑珍珠增强自己的精神力量，并用奇妙的舞步操纵对手的心。",
+        "zhHant": "會用黑珍珠增強自己的精神力量，並用奇妙的舞步操縱對手的心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会用黑珍珠增强自己的精神力量，并用奇妙的舞步操纵对手的心。",
+        "zhHant": "會用黑珍珠增強自己的精神力量，並用奇妙的舞步操縱對手的心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "能用黑珍珠增强自己的精神力量。会用神奇的舞步操纵对手的心。",
+        "zhHant": "能用黑珍珠增強自己的精神力量。會用奇異的舞步操縱對手的心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会用黑珍珠增强精神力量的波动，并能随意操纵对手的宝可梦。使出力量的时候鼻息会变得粗重。",
+        "zhHant": "會用黑珍珠增強精神力量的波動，藉此自在操縱對手的寶可夢。使用力量時鼻息會變得急促。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "利用黑珍珠使出神奇力量的时候，会跳起奇妙的舞步。黑珍珠拥有艺术品的价值。",
+        "zhHant": "利用黑珍珠使出奇異力量的時候，會跳起奇妙的舞步。黑珍珠有著藝術品的價值。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "能用黑珍珠增强自己的精神力量。会用神奇的舞步操纵对手的心。",
+        "zhHant": "能用黑珍珠增強自己的精神力量。會用奇異的舞步操縱對手的心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "它在操纵对手时所跳的奇异舞步，过去曾在外国掀起一阵风潮。",
+        "zhHant": "操縱對手時跳的奇異舞步，過去曾在外國掀起過一陣風潮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会用黑珍珠增强自己的精神力量，并用奇妙的舞步操纵对手的心。",
+        "zhHant": "會用黑珍珠增強自己的精神力量，並用奇妙的舞步操縱對手的心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "能用黑珍珠增强自己的精神力量。会用神奇的舞步操纵对手的心。",
+        "zhHant": "能用黑珍珠增強自己的精神力量。會用奇異的舞步操縱對手的心。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "跳跳猪",
+        "sprite": "325Spoink",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "噗噗猪",
+        "sprite": "326Grumpig",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "326Grumpig Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 45,
+      "defense": 65,
+      "specialAttack": 90,
+      "specialDefense": 110,
+      "speed": 80
+    },
+    "baseStatTotal": 470,
+    "abilityPool": [
+      "厚脂肪",
+      "我行我素",
+      "贪吃鬼"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "噗噗猪",
+    "sourceName": "0326-grumpig.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

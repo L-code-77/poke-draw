@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "togetic",
+  "nationalDex": 176,
+  "pageTitle": "波克基古",
+  "names": {
+    "zh": "波克基古",
+    "ja": "トゲチック",
+    "en": "Togetic"
+  },
+  "category": "幸福宝可梦",
+  "types": [
+    "fairy",
+    "flying"
+  ],
+  "typeNames": [
+    "妖精",
+    "飞行"
+  ],
+  "heightM": 0.6,
+  "weightKg": 3.2,
+  "abilities": [
+    {
+      "name": "活力",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "天恩",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "超幸运",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行",
+    "妖精"
+  ],
+  "catchRate": 75,
+  "baseExperience": 114,
+  "eggCycles": 10,
+  "genderCode": 31,
+  "color": "白",
+  "summary": "波克基古的身体是白色的，身上有着红色和蓝色的三角形式样的环。它有较长的脖子和腿，背上长着一对翅膀。",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 40,
+      "defense": 85,
+      "specialAttack": 80,
+      "specialDefense": 105,
+      "speed": 40
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 405
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "据说它是为了将幸福带给性格温柔的人而现身的。",
+        "zhHant": "據說牠會為了將幸福帶給心地善良的人而現身。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "不待在温柔的人身边就会变得没有精神。不挥动翅膀也能浮在空中。",
+        "zhHant": "不待在溫柔的人身邊就會變得沒有精神。不揮動翅膀也能浮在空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "几乎不扇动翅膀，平稳地浮在空中，跟在训练家身后。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "据说是会带来幸运的宝可梦。如果发现心灵纯洁的人或宝可梦，就会现身并将幸福分给他们。",
+        "zhHant": "據說會帶來幸運的寶可夢。如果發現心靈純潔的人，就會現身並將幸福分給他。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "据说它是为了将幸福带给性格温柔的人而现身的。",
+        "zhHant": "據說牠會為了將幸福帶給心地善良的人而現身。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "不待在温柔的人身边就会变得没有精神。不挥动翅膀也能浮在空中。",
+        "zhHant": "不待在溫柔的人身邊就會變得沒有精神。不揮動翅膀也能浮在空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "据说它会现身于温柔的人身边，撒下被称为幸福之粉的闪亮羽毛。",
+        "zhHant": "據說牠會現身在心地善良的人面前，灑下被稱為「幸福之粉」的閃耀羽毛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "为了分发幸福，在全世界飞来飞去寻觅心地善良的人。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "据说它是为了将幸福带给性格温柔的人而现身的。",
+        "zhHant": "據說牠會為了將幸福帶給心地善良的人而現身。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "不待在温柔的人身边就会变得没有精神。不挥动翅膀也能浮在空中。",
+        "zhHant": "不待在溫柔的人身邊就會變得沒有精神。不揮動翅膀也能浮在空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "为了分发幸福，在全世界飞来飞去寻觅心地善良的人。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "为了分发幸福，在全世界飞来飞去寻觅心地善良的人。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "不待在温柔的人身边就会变得没有精神。不挥动翅膀也能浮在空中。",
+        "zhHant": "不待在溫柔的人身邊就會變得沒有精神。不揮動翅膀也能浮在空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "据说它是为了将幸福带给性格温柔的人而现身的。",
+        "zhHant": "據說牠會為了將幸福帶給心地善良的人而現身。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "据说是会带来幸运的宝可梦。如果发现心灵纯洁的人或宝可梦，就会现身并将幸福分给他们。",
+        "zhHant": "據說會帶來幸運的寶可夢。如果發現心靈純潔的人，就會現身並將幸福分給他。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "据说它是为了将幸福带给性格温柔的人而现身的。",
+        "zhHant": "據說牠會為了將幸福帶給心地善良的人而現身。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "不待在温柔的人身边就会变得没有精神。不挥动翅膀也能浮在空中。",
+        "zhHant": "不待在溫柔的人身邊就會變得沒有精神。不揮動翅膀也能浮在空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "据说它会现身于温柔的人身边，撒下被称为幸福之粉的闪亮羽毛。",
+        "zhHant": "據說牠會現身在心地善良的人面前，灑下被稱為「幸福之粉」的閃耀羽毛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "至今尚无在野外遇见它的纪录。据说若有人能知其心意并加以庇护，它便会改变形貌并为此人带来福报。",
+        "zhHant": "至今尚無在野外遇見牠的紀錄。據說若有人能知其心意並加以庇護，牠便會改變形貌並為此人帶來福報。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Baby",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "波克比",
+        "sprite": "175Togepi",
+        "types": [
+          "fairy"
+        ],
+        "typeNames": [
+          "妖精"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "波克基古",
+        "sprite": "176Togetic",
+        "types": [
+          "fairy",
+          "flying"
+        ],
+        "typeNames": [
+          "妖精",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "波克基斯",
+        "sprite": "468Togekiss",
+        "types": [
+          "fairy",
+          "flying"
+        ],
+        "typeNames": [
+          "妖精",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "176Togetic Dream.png",
+    "176Togetic Dream 1.png",
+    "176Togetic Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 40,
+      "defense": 85,
+      "specialAttack": 80,
+      "specialDefense": 105,
+      "speed": 40
+    },
+    "baseStatTotal": 405,
+    "abilityPool": [
+      "活力",
+      "天恩",
+      "超幸运"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "波克基古",
+    "sourceName": "0176-togetic.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,653 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "garchomp",
+  "nationalDex": 445,
+  "pageTitle": "烈咬陆鲨",
+  "names": {
+    "zh": "烈咬陆鲨",
+    "ja": "ガブリアス",
+    "en": "Garchomp"
+  },
+  "category": "音速宝可梦",
+  "types": [
+    "dragon",
+    "ground"
+  ],
+  "typeNames": [
+    "龙",
+    "地面"
+  ],
+  "heightM": 1.9,
+  "weightKg": 95,
+  "abilities": [
+    {
+      "name": "沙隐",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "粗糙皮肤",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "龙"
+  ],
+  "catchRate": 45,
+  "baseExperience": 218,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "藍",
+  "summary": "烈咬陆鲨外形酷似双髻鲨，全身底色深蓝，从下颌到腹部上半部分为红色，腹部下半部分为黄色。牠头上长着两个突起物，鼻尖有一块倒五角星形的黄斑，嘴中长有锋利的牙齿，颈部两侧有3个鳃裂。牠的双爪为白色单趾，双脚为三趾，上臂和大腿各有两根白色骨刺。烈咬陆鲨的翅膀长在前臂上，类似鲨鱼的胸鳍。如果它收拢身体，伸展翅膀，简直就是一架喷气式飞机。雄性烈咬陆鲨的背鳍有缺口。超级烈咬陆鲨的体型更高大，头部和肩部则变得瘦削。牠腹部下半部分的黄色皮肤则向上延伸，形成一个近似倒三角形的突起。它的腹部两侧还长出了五对白色骨刺，膝盖上也长出了一对红色尖刺。因为过剩的能量，超级烈咬陆鲨的双手和翅膀熔化，变成了巨大的镰刀状。",
+  "baseStats": {
+    "values": {
+      "hp": 108,
+      "attack": 130,
+      "defense": 95,
+      "specialAttack": 80,
+      "specialDefense": 85,
+      "speed": 102
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 600
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "如果收拢身体，伸展翅膀，简直就是一架喷气式飞机。能以音速飞行。",
+        "zhHant": "當折疊起身體並伸展翅膀時，看起來簡直就是一架噴射機。能夠以音速飛行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "以不逊色于喷气式战斗机的速度在天空中飞行。被盯上的猎物根本无处可逃。",
+        "zhHant": "以不遜於噴射戰鬥機的速度在天空中飛行。被盯上的獵物根本無處可逃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "在高速穿梭时，翅膀会生成空气之刃，使周围的树木都被切断。",
+        "zhHant": "當牠以高速奔馳時，翅膀會生成空氣之刃，使周遭的樹木都被切斷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "身体表面覆盖着非常细的鳞片以减小空气阻力，速度很快都能飞起来。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "在高速穿梭时，翅膀会生成空气之刃，使周围的树木都被切断。",
+        "zhHant": "當牠以高速奔馳時，翅膀會生成空氣之刃，使周遭的樹木都被切斷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "在高速穿梭时，翅膀会生成空气之刃，使周围的树木都被切断。",
+        "zhHant": "當牠以高速奔馳時，翅膀會生成空氣之刃，使周遭的樹木都被切斷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "如果收拢身体，伸展翅膀，简直就是一架喷气式飞机。能以音速飞行。",
+        "zhHant": "當折疊起身體並伸展翅膀時，看起來簡直就是一架噴射機。能夠以音速飛行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "以不逊色于喷气式战斗机的速度在天空中飞行。被盯上的猎物根本无处可逃。",
+        "zhHant": "以不遜於噴射戰鬥機的速度在天空中飛行。被盯上的獵物根本無處可逃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "如果收拢身体，伸展翅膀，简直就是一架喷气式飞机。能以音速飞行。",
+        "zhHant": "當折疊起身體並伸展翅膀時，看起來簡直就是一架噴射機。能夠以音速飛行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "以不逊色于喷气式战斗机的速度在天空中飞行。被盯上的猎物根本无处可逃。",
+        "zhHant": "以不遜於噴射戰鬥機的速度在天空中飛行。被盯上的獵物根本無處可逃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "以媲美喷气式飞机的高速来飞行。如果冲入鸟宝可梦的群体中，会就这么把整个群体都吞掉。",
+        "zhHant": "以媲美噴射機的速度高速飛行。如果衝入鳥寶可夢的群體中，會就直接把整個群體都吞掉。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "头上长着的２个突起物是起感应器作用的。前方很远处猎物的样子也能知道。",
+        "zhHant": "頭上長著的２個突起物是作為感應器的用途。就連遠處獵物的狀況也能察覺。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "以音速飞行，寻找猎物。围绕着食物的问题，和暴飞龙展开空中战。",
+        "zhHant": "以音速飛行來尋找獵物。會為了爭奪食物而與暴飛龍展開空中戰鬥。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "细小又尖锐的鳞片，不但可以减少空气的阻力，还能使来袭击的对手受伤。",
+        "zhHant": "細小而尖銳的鱗片不僅能夠減少空氣阻力，還能令來襲的敵人受傷。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "在火山区的山上栖息。会以不输给喷气式飞机的速度飞到天空中寻找猎物。",
+        "zhHant": "棲息在火山區的山中。會以不遜於噴射戰鬥機的速度在天空飛行，盡情地獵取獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "身手在陆地上也很矫捷，在雪山上会赶在身体冻僵前干掉猎物并返回住处。",
+        "zhHant": "在陸地上也能迅速行動。會在身體被寒冷的雪山凍僵之前了結獵物並返回住處。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "如果收拢身体，伸展翅膀，简直就是一架喷气式飞机。能以音速飞行。",
+        "zhHant": "當折疊起身體並伸展翅膀時，看起來簡直就是一架噴射機。能夠以音速飛行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "以不逊色于喷气式战斗机的速度在天空中飞行。被盯上的猎物根本无处可逃。",
+        "zhHant": "以不遜於噴射戰鬥機的速度在天空中飛行。被盯上的獵物根本無處可逃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "以肉眼无法追上的迅疾速度翱翔天际的模样令人叹为观止。性情粗野，面对它时须保持戒备。",
+        "zhHant": "以肉眼無法追上的迅疾速度翱翔天際的模樣令人嘆為觀止。性情粗野，面對牠時須保持戒備。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "在高速穿梭时，翅膀会生成空气之刃，使周围的树木都被切断。",
+        "zhHant": "當牠以高速奔馳時，翅膀會生成空氣之刃，使周遭的樹木都被切斷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "头上长着的２个突起物是起感应器作用的。前方很远处猎物的样子也能知道。",
+        "zhHant": "頭上長著的２個突起物是作為感應器的用途。就連遠處獵物的狀況也能察覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "以不逊色于喷气式战斗机的速度在天空中飞行。被盯上的猎物根本无处可逃。",
+        "zhHant": "以不遜於噴射戰鬥機的速度在天空中飛行。被盯上的獵物根本無處可逃。",
+        "plain": "（超级烈咬陆鲨）（超级烈咬陆鲨Ｚ）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "圆陆鲨",
+        "sprite": "443Gible",
+        "types": [
+          "dragon",
+          "ground"
+        ],
+        "typeNames": [
+          "龙",
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "尖牙陆鲨",
+        "sprite": "444Gabite",
+        "types": [
+          "dragon",
+          "ground"
+        ],
+        "typeNames": [
+          "龙",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 24,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "烈咬陆鲨",
+        "sprite": "445Garchomp",
+        "types": [
+          "dragon",
+          "ground"
+        ],
+        "typeNames": [
+          "龙",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 48,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "garchomp-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "最强宝可梦的烈咬陆鲨",
+      "levelText": "100",
+      "originalTrainer": "SETEC\nBEXCO\naT센터}",
+      "games": "B2W2",
+      "region": "韩版",
+      "period": "2012年2月24日～2012年5月5日",
+      "details": "雄性，携带光粉",
+      "contextLabels": [
+        "龙",
+        "地面"
+      ],
+      "fields": [
+        "最强宝可梦的烈咬陆鲨",
+        "100",
+        "SETEC\nBEXCO\naT센터}",
+        "B2W2",
+        "韩版",
+        "2012年2月24日～2012年5月5日",
+        "雄性，携带光粉"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "garchomp-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "最强宝可梦单打的烈咬陆鲨",
+      "levelText": "100",
+      "originalTrainer": "ＰＣ",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2012年9月15日～2012年10月28日",
+      "details": "雄性，携带光粉",
+      "contextLabels": [
+        "龙",
+        "地面"
+      ],
+      "fields": [
+        "最强宝可梦单打的烈咬陆鲨",
+        "100",
+        "ＰＣ",
+        "BWB2W2",
+        "日版",
+        "2012年9月15日～2012年10月28日",
+        "雄性，携带光粉"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "garchomp-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "立涌市道馆季的烈咬陆鲨",
+      "levelText": "48",
+      "originalTrainer": "主角",
+      "games": "BWB2W2",
+      "region": "所有版本",
+      "period": "2013年1月31日~2013年2月28日",
+      "details": "雄性",
+      "contextLabels": [
+        "龙",
+        "地面"
+      ],
+      "fields": [
+        "立涌市道馆季的烈咬陆鲨",
+        "48",
+        "主角",
+        "BWB2W2",
+        "所有版本",
+        "2013年1月31日~2013年2月28日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "garchomp-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "COROCORO的烈咬陆鲨",
+      "levelText": "48",
+      "originalTrainer": "コロコロ\nXY",
+      "games": "XY",
+      "region": "日版",
+      "period": "2013年11月15日~2014年8月29日\n2014年1月24日~2014年3月31日",
+      "details": "雄性，携带龙之牙",
+      "contextLabels": [
+        "龙",
+        "地面"
+      ],
+      "fields": [
+        "COROCORO的烈咬陆鲨",
+        "48",
+        "コロコロ\nXY",
+        "XY",
+        "日版",
+        "2013年11月15日~2014年8月29日\n2014年1月24日~2014年3月31日",
+        "雄性，携带龙之牙"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "garchomp-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "沃尔玛的烈咬陆鲨",
+      "levelText": "48",
+      "originalTrainer": "WINTER2013",
+      "games": "X",
+      "region": "美版",
+      "period": "2013年11月27日~2014年6月30日",
+      "details": "雄性，携带龙之牙",
+      "contextLabels": [
+        "龙",
+        "地面"
+      ],
+      "fields": [
+        "沃尔玛的烈咬陆鲨",
+        "48",
+        "WINTER2013",
+        "X",
+        "美版",
+        "2013年11月27日~2014年6月30日",
+        "雄性，携带龙之牙"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "garchomp-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "XY的烈咬陆鲨",
+      "levelText": "48",
+      "originalTrainer": "XY",
+      "games": "XY",
+      "region": "台美版",
+      "period": "2014年1月15日~2014年3月31日\n2014年1月24日~2014年3月31日",
+      "details": "雄性，携带龙之牙",
+      "contextLabels": [
+        "龙",
+        "地面"
+      ],
+      "fields": [
+        "XY的烈咬陆鲨",
+        "48",
+        "XY",
+        "XY",
+        "台美版",
+        "2014年1月15日~2014年3月31日\n2014年1月24日~2014年3月31日",
+        "雄性，携带龙之牙"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "garchomp-gift-007",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "春季狂欢的烈咬陆鲨",
+      "levelText": "48",
+      "originalTrainer": "스프링카니발",
+      "games": "XY",
+      "region": "所有版本",
+      "period": "2014年4月12日~2014年4月19日",
+      "details": "雄性，携带烈咬陆鲨进化石",
+      "contextLabels": [
+        "龙",
+        "地面"
+      ],
+      "fields": [
+        "春季狂欢的烈咬陆鲨",
+        "48",
+        "스프링카니발",
+        "XY",
+        "所有版本",
+        "2014年4月12日~2014年4月19日",
+        "雄性，携带烈咬陆鲨进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "garchomp-gift-008",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "竹兰的烈咬陆鲨",
+      "levelText": "66",
+      "originalTrainer": "シロナ\nCynthia\nCintia\nCamilla\n난천",
+      "games": "ORAS",
+      "region": "所有版本",
+      "period": "2016年8月2日~2016年9月30日",
+      "details": "雌性，携带文柚果",
+      "contextLabels": [
+        "龙",
+        "地面"
+      ],
+      "fields": [
+        "竹兰的烈咬陆鲨",
+        "66",
+        "シロナ\nCynthia\nCintia\nCamilla\n난천",
+        "ORAS",
+        "所有版本",
+        "2016年8月2日~2016年9月30日",
+        "雌性，携带文柚果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "garchomp-gift-009",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "日本锦标赛2026的烈咬陆鲨",
+      "levelText": "50",
+      "originalTrainer": "PJCS26",
+      "games": "HOME",
+      "region": "日本",
+      "period": "2026年6月6日~2026年6月7日",
+      "details": "雌性，现场读取NFC标签",
+      "contextLabels": [
+        "龙",
+        "地面"
+      ],
+      "fields": [
+        "日本锦标赛2026的烈咬陆鲨",
+        "50",
+        "PJCS26",
+        "HOME",
+        "日本",
+        "2026年6月6日~2026年6月7日",
+        "雌性，现场读取NFC标签"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "garchomp-event-encounter-010",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "精选特辑！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年2月17日~2023年2月20日",
+      "details": null,
+      "contextLabels": [
+        "龙",
+        "地面"
+      ],
+      "fields": [
+        "SV",
+        "精选特辑！",
+        "随机，地面*",
+        "2023年2月17日~2023年2月20日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "garchomp-event-encounter-011",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的烈咬陆鲨",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2025年5月23日~2025年5月25日\n2025年5月30日~2025年6月1日\n2026年10月23日～2026年10月30日",
+      "details": "雄性，爽朗，粗糙皮肤\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "龙",
+        "地面"
+      ],
+      "fields": [
+        "SV",
+        "最强的烈咬陆鲨",
+        "地面",
+        "2025年5月23日~2025年5月25日\n2025年5月30日~2025年6月1日\n2026年10月23日～2026年10月30日",
+        "雄性，爽朗，粗糙皮肤\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "445Garchomp.png",
+    "445Garchomp-Mega.png",
+    "445Garchomp-Mega_Z.png",
+    "445Garchomp Dream.png",
+    "445Garchomp Dream 1.png",
+    "445Garchomp-Mega Dream.png",
+    "445Garchomp-Mega Z Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 108,
+      "attack": 130,
+      "defense": 95,
+      "specialAttack": 80,
+      "specialDefense": 85,
+      "speed": 102
+    },
+    "baseStatTotal": 600,
+    "abilityPool": [
+      "沙隐",
+      "粗糙皮肤"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "pseudo-legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "烈咬陆鲨",
+    "sourceName": "0445-garchomp.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

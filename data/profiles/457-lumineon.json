@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "lumineon",
+  "nationalDex": 457,
+  "pageTitle": "霓虹鱼",
+  "names": {
+    "zh": "霓虹鱼",
+    "ja": "ネオラント",
+    "en": "Lumineon"
+  },
+  "category": "霓虹宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 1.2,
+  "weightKg": 24,
+  "abilities": [
+    {
+      "name": "悠游自如",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "引水",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "水幕",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中2"
+  ],
+  "catchRate": 75,
+  "baseExperience": 156,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "霓虹鱼的主体是藏青色的，嘴部、眼睑、身上的一圈环、腹鳍的全部两对大鱼鳍的边缘是浅蓝色的，它有一条黑色的尾巴，尾巴上有玫红色的圆点。它的眼睛是玫红色的。雌性霓虹鱼翅膀形的鰭下部更長。",
+  "baseStats": {
+    "values": {
+      "hp": 69,
+      "attack": 69,
+      "defense": 76,
+      "specialAttack": 69,
+      "specialDefense": 86,
+      "speed": 91
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 460
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "生活在深深的海底。让４片鳍的花纹发光，以此引诱猎物。",
+        "zhHant": "在深海海底生活。讓４片鰭上的花紋發光，吸引獵物上門。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "为了不被天敌发现，会用胸部的２片鳍在海底爬行。",
+        "zhHant": "為了不被天敵發現，會使用２片胸鰭在海底匍匐前進。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "用长长的鳍当作脚贴着海底爬行。和电灯怪争抢食物。"
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "在深海海底发光的霓虹鱼看起来就像是夜空中闪闪发光的星星。",
+        "zhHant": "在深海的海底發光的霓虹魚看起來就像是夜空中閃閃發亮的星星。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "用长长的鳍当作脚贴着海底爬行。和电灯怪争抢食物。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "用长长的鳍当作脚贴着海底爬行。和电灯怪争抢食物。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "生活在深深的海底。让４片鳍的花纹发光，以此引诱猎物。",
+        "zhHant": "在深海海底生活。讓４片鰭上的花紋發光，吸引獵物上門。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "为了不被天敌发现，会用胸部的２片鳍在海底爬行。",
+        "zhHant": "為了不被天敵發現，會使用２片胸鰭在海底匍匐前進。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "生活在深深的海底。让４片鳍的花纹发光，以此引诱猎物。",
+        "zhHant": "在深海海底生活。讓４片鰭上的花紋發光，吸引獵物上門。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "为了不被天敌发现，会用胸部的２片鳍在海底爬行。",
+        "zhHant": "為了不被天敵發現，會使用２片胸鰭在海底匍匐前進。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "利用光来诱惑猎物靠近，但是作为天敌的凶猛鱼宝可梦也靠了过来。",
+        "zhHant": "利用光來引誘獵物靠近，但往往連天敵的兇猛魚寶可夢也引了過來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "栖息在海底的深海宝可梦。使用鳍在海底爬行，寻找爱吃的宝石海星。",
+        "zhHant": "棲息在海底的深海寶可夢。使用鰭在海底爬行，尋找愛吃的寶石海星。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "深海的海底猎物很少。四处寻找宝贵的食物，和电灯怪展开激烈争夺。",
+        "zhHant": "深海的海底獵物很少，為了爭奪寶貴的食物，會和電燈怪展開激烈的鬥爭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "像是爬行一样在深海的海底游泳。鳍上发出的充满幻想的光就像是夜空的星星。",
+        "zhHant": "像爬行般地在海底游動。鰭發出的光充滿奇幻氣氛，就像夜空中的星星一樣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "生活在深深的海底。让４片鳍的花纹发光，以此引诱猎物。",
+        "zhHant": "在深海海底生活。讓４片鰭上的花紋發光，吸引獵物上門。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "为了不被天敌发现，会用胸部的２片鳍在海底爬行。",
+        "zhHant": "為了不被天敵發現，會使用２片胸鰭在海底匍匐前進。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "会用发亮的鳍诱捕猎物。在霓虹鱼成群出没的夜半时分，可以欣赏到水面如星空般闪耀的美景。",
+        "zhHant": "會用發亮的鰭誘捕獵物。在霓虹魚成群出沒的夜半時分，可以欣賞到水面如星空般閃耀的美景。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "利用光来诱惑猎物靠近，但是作为天敌的凶猛鱼宝可梦也靠了过来。",
+        "zhHant": "利用光來引誘獵物靠近，但往往連天敵的兇猛魚寶可夢也引了過來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "在深海海底发光的霓虹鱼看起来就像是夜空中闪闪发光的星星。",
+        "zhHant": "在深海的海底發光的霓虹魚看起來就像是夜空中閃閃發亮的星星。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "荧光鱼",
+        "sprite": "456Finneon",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "霓虹鱼",
+        "sprite": "457Lumineon",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 31,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "457Lumineon Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 69,
+      "attack": 69,
+      "defense": 76,
+      "specialAttack": 69,
+      "specialDefense": 86,
+      "speed": 91
+    },
+    "baseStatTotal": 460,
+    "abilityPool": [
+      "悠游自如",
+      "引水",
+      "水幕"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "霓虹鱼",
+    "sourceName": "0457-lumineon.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

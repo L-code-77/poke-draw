@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "swirlix",
+  "nationalDex": 684,
+  "pageTitle": "绵绵泡芙",
+  "names": {
+    "zh": "绵绵泡芙",
+    "ja": "ペロッパフ",
+    "en": "Swirlix"
+  },
+  "category": "棉花糖宝可梦",
+  "types": [
+    "fairy"
+  ],
+  "typeNames": [
+    "妖精"
+  ],
+  "heightM": 0.4,
+  "weightKg": 3.5,
+  "abilities": [
+    {
+      "name": "甜幕",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "轻装",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "妖精"
+  ],
+  "catchRate": 200,
+  "baseExperience": 68,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "绵绵泡芙净吃些甜甜的东西，体毛也变得像棉花糖一样又甜又黏糊糊的了，蓬松的体毛闻起来就像棉花糖一样甜甜的。它拥有一条的尾巴。",
+  "baseStats": {
+    "values": {
+      "hp": 62,
+      "attack": 48,
+      "defense": 66,
+      "specialAttack": 59,
+      "specialDefense": 57,
+      "speed": 49
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 341
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "放出像棉花糖那样又甜又黏的白丝缠住对手，封住其行动。",
+        "zhHant": "放出棉花糖般又甜又黏的白絲纏繞對手，藉此封住對手的行動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "因为净吃些甜甜的东西，体毛也变得像棉花糖一样又甜又黏糊糊的了。",
+        "zhHant": "老是吃甜的東西，就連體毛也變得像棉花糖般又甜又黏。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "放出像棉花糖那样又甜又黏的白丝缠住对手，封住其行动。",
+        "zhHant": "放出棉花糖般又甜又黏的白絲纏繞對手，藉此封住對手的行動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "因为净吃些甜甜的东西，体毛也变得像棉花糖一样又甜又黏糊糊的了。",
+        "zhHant": "老是吃甜的東西，就連體毛也變得像棉花糖般又甜又黏。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "每天要吃掉与自己体重相同重量的砂糖，糖分不够就会闹脾气。",
+        "zhHant": "每天要吃掉與自己體重相同重量的砂糖，糖分不夠就會鬧脾氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "蓬松的体毛闻起来就像棉花糖一样甜甜的。会放出黏糊糊的丝缠住敌人。",
+        "zhHant": "蓬鬆的體毛聞起來就像棉花糖一樣甜甜的。會放出黏答答的絲纏住敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "放出像棉花糖那样又甜又黏的白丝缠住对手，封住其行动。",
+        "zhHant": "放出棉花糖般又甜又黏的白絲纏繞對手，藉此封住對手的行動。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "绵绵泡芙",
+        "sprite": "684Swirlix",
+        "types": [
+          "fairy"
+        ],
+        "typeNames": [
+          "妖精"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "胖甜妮",
+        "sprite": "685Slurpuff",
+        "types": [
+          "fairy"
+        ],
+        "typeNames": [
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "684Swirlix Dream.png",
+    "684Swirlix Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 62,
+      "attack": 48,
+      "defense": 66,
+      "specialAttack": 59,
+      "specialDefense": 57,
+      "speed": 49
+    },
+    "baseStatTotal": 341,
+    "abilityPool": [
+      "甜幕",
+      "轻装"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "绵绵泡芙",
+    "sourceName": "0684-swirlix.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

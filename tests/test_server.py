@@ -1,0 +1,602 @@
+from __future__ import annotations
+
+import json
+import random
+import tempfile
+import unittest
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from unittest.mock import patch
+
+from server import (
+    RARE_LEVEL_REWARD_CYCLE,
+    SHOP_PERIOD_SECONDS,
+    XP_GAIN_BY_RARITY,
+    create_app,
+    shop_period,
+)
+
+
+class ServerApiTests(unittest.TestCase):
+    def setUp(self) -> None:
+        self.temp_dir = tempfile.TemporaryDirectory()
+        self.app = create_app(
+            db_path=Path(self.temp_dir.name) / "test.sqlite3",
+            secret_key="test-secret-key",
+        )
+        self.client = self.app.test_client()
+
+    def tearDown(self) -> None:
+        self.temp_dir.cleanup()
+
+    def player_id(self, client=None) -> str:
+        client = client or self.client
+        with client.session_transaction() as player_session:
+            return player_session["player_id"]
+
+    def test_bootstrap_pack_catalog_and_data_counts(self) -> None:
+        response = self.client.get("/api/bootstrap")
+        self.assertEqual(response.status_code, 200)
+        payload = response.get_json()
+        self.assertGreaterEqual(len(payload["packs"]), 30)
+        self.assertEqual(payload["user"]["level"], 1)
+        self.assertEqual(payload["user"]["xp"], 0)
+        self.assertEqual(payload["user"]["xpNeeded"], 10)
+        self.assertNotIn("coins", payload["user"])
+        self.assertEqual(payload["source"]["site"], "52poke")
+        self.assertGreaterEqual(payload["source"]["speciesRecords"], 1178)
+        cover_image = payload["packs"][0]["cover"]["image"]
+        self.assertTrue(
+            cover_image["thumbUrl"].startswith("/api/pokemon-images/")
+        )
+        self.assertTrue(
+            cover_image["sourceThumbUrl"].startswith(
+                "https://media.52poke.com/"
+            )
+        )
+        base_pack = next(pack for pack in payload["packs"] if pack["id"] == "archive-starlight")
+        self.assertEqual(base_pack["packTier"], "poke")
+        self.assertTrue(base_pack["unlimited"])
+        self.assertEqual(
+            [
+                pack["id"]
+                for pack in payload["packs"]
+                if pack["unlimited"] or pack["inventory"] > 0
+            ],
+            ["archive-starlight"],
+        )
+        self.assertNotIn("price", base_pack)
+        self.assertEqual(len(payload["shop"]["offers"]), 4)
+        self.assertEqual(
+            len({offer["packId"] for offer in payload["shop"]["offers"]}),
+            4,
+        )
+        self.assertEqual(
+            [offer["slot"] for offer in payload["shop"]["offers"]],
+            [1, 2, 3, 4],
+        )
+        self.assertLessEqual(payload["shop"]["secondsUntilReset"], 600)
+        self.assertEqual(payload["progression"]["xpPerLevel"], 10)
+        self.assertEqual(payload["progression"]["xpByRarity"], XP_GAIN_BY_RARITY)
+        self.assertEqual(payload["regionNames"]["kanto"], "关都")
+        kanto_pack = next(pack for pack in payload["packs"] if pack["id"] == "region-kanto")
+        self.assertEqual(kanto_pack["filters"]["regions"], ["kanto"])
+        expected_region_pools = {
+            "kanto": 601,
+            "johto": 300,
+            "hoenn": 386,
+            "sinnoh": 295,
+            "unova": 309,
+            "kalos": 168,
+            "alola": 170,
+            "galar": 217,
+            "paldea": 204,
+        }
+        for region_id, expected_size in expected_region_pools.items():
+            pack = next(
+                item
+                for item in payload["packs"]
+                if item["id"] == f"region-{region_id}"
+            )
+            self.assertEqual(pack["poolSize"], expected_size)
+
+    def test_mega_form_uses_its_own_scraped_profile(self) -> None:
+        app_data = self.app.extensions["app_data"]
+        detail = app_data.species_detail("charizard-mega-x")
+        self.assertEqual(detail["form"], "超级喷火龙Ｘ")
+        self.assertTrue(detail["isMegaEvolution"])
+        self.assertEqual(detail["types"], ["fire", "dragon"])
+        self.assertEqual(
+            detail["baseStats"]["values"],
+            {
+                "hp": 78,
+                "attack": 130,
+                "defense": 111,
+                "specialAttack": 130,
+                "specialDefense": 85,
+                "speed": 100,
+            },
+        )
+        self.assertEqual(detail["abilities"][0]["name"], "硬爪")
+        self.assertEqual(detail["heightM"], 1.7)
+        self.assertEqual(detail["weightKg"], 110.5)
+        self.assertIsNotNone(detail["image"])
+        self.assertIsNotNone(detail["shinyImage"])
+        endpoint = self.client.get("/api/species/charizard-mega-x")
+        self.assertEqual(endpoint.status_code, 200)
+        self.assertEqual(endpoint.get_json()["formCode"], "mega-x")
+
+    def test_mega_form_without_source_shiny_file_stays_standard(self) -> None:
+        app_data = self.app.extensions["app_data"]
+        species = app_data.species_for("floette-mega")
+        public = app_data.species_public(species)
+        self.assertIsNotNone(public["image"])
+        self.assertIsNone(public["shinyImage"])
+
+    def test_shiny_artwork_uses_52poke_variant_proxy(self) -> None:
+        app_data = self.app.extensions["app_data"]
+        species = next(
+            record
+            for record in app_data.species.values()
+            if record["speciesId"] == "pikachu"
+        )
+        public = app_data.species_public(species)
+        self.assertIsNotNone(public["shinyImage"])
+        self.assertEqual(
+            public["shinyImage"]["url"],
+            "/api/pokemon-images/pikachu?variant=shiny",
+        )
+        self.assertTrue(
+            public["shinyImage"]["sourceUrl"].startswith(
+                "https://media.52poke.com/"
+            )
+        )
+        self.assertTrue(public["shinyImage"]["sourceUrl"].endswith("_s.png"))
+
+    def test_shiny_image_endpoint_uses_independent_variant(self) -> None:
+        image_proxy = self.app.extensions["image_proxy"]
+        with patch.object(
+            image_proxy,
+            "read",
+            return_value=(b"png", "image/png"),
+        ) as read:
+            response = self.client.get(
+                "/api/pokemon-images/pikachu?variant=shiny"
+            )
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.content_type, "image/png")
+        read.assert_called_once_with("pikachu", True)
+
+    def test_rarity_reconciliation_updates_collection_and_draw_record(self) -> None:
+        self.client.get("/api/bootstrap")
+        player_id = self.player_id()
+        database = self.app.extensions["database"]
+        selected = next(
+            card
+            for card in self.app.extensions["app_data"].cards.values()
+            if card["generationPolicy"] == "random-species"
+        )
+        final_stats = {
+            "hp": 400,
+            "attack": 350,
+            "defense": 300,
+            "specialAttack": 300,
+            "specialDefense": 300,
+            "speed": 350,
+        }
+        old_specimen = {
+            "level": 100,
+            "ivs": {
+                "hp": 30,
+                "attack": 30,
+                "defense": 30,
+                "specialAttack": 30,
+                "specialDefense": 30,
+                "speed": 30,
+            },
+            "evs": {
+                "hp": 84,
+                "attack": 84,
+                "defense": 84,
+                "specialAttack": 84,
+                "specialDefense": 84,
+                "speed": 84,
+            },
+            "finalStats": final_stats,
+            "perfectIVCount": 0,
+            "ivTotal": 180,
+            "evTotal": 504,
+            "finalStatTotal": sum(final_stats.values()),
+            "potentialScore": 90,
+            "rarity": "XR",
+            "nature": {"name": "认真", "increased": None, "decreased": None},
+        }
+        snapshot = database.card_snapshot(
+            selected,
+            specimen=old_specimen,
+            pack_id="archive-starlight",
+            serial_no="000001",
+        )
+        snapshot.update(
+            {
+                "rarity": "XR",
+                "rarityName": "极稀有",
+                "rarityRank": 5,
+                "rarityPolicyVersion": "potential-v1",
+            }
+        )
+        instance_id = "legacy-rarity-instance"
+        with database.session() as connection:
+            database.ensure_user(connection, player_id)
+            connection.execute(
+                """
+                INSERT INTO collection(
+                    instance_id, user_id, card_id, species_id, rarity, favorite,
+                    pack_id, serial_no, card_json, obtained_at
+                ) VALUES (?, ?, ?, ?, ?, 0, ?, ?, ?, ?)
+                """,
+                (
+                    instance_id,
+                    player_id,
+                    selected["cardId"],
+                    selected["speciesId"],
+                    "XR",
+                    "archive-starlight",
+                    "000001",
+                    json.dumps(snapshot, ensure_ascii=False),
+                    "2026-12-01T00:00:00+00:00",
+                ),
+            )
+            connection.execute(
+                """
+                INSERT INTO draw_records(
+                    draw_id, request_id, user_id, pack_id, card_id, instance_id,
+                    rarity, seed_hash, pity_before, pity_after, created_at
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                """,
+                (
+                    "legacy-rarity-draw",
+                    f"{player_id}:legacy-rarity",
+                    player_id,
+                    "archive-starlight",
+                    selected["cardId"],
+                    instance_id,
+                    "XR",
+                    "0" * 64,
+                    0,
+                    0,
+                    "2026-12-01T00:00:00+00:00",
+                ),
+            )
+            migrated = database.reconcile_rarity_policy(connection)
+            collection_row = connection.execute(
+                "SELECT rarity, card_json FROM collection WHERE instance_id = ?",
+                (instance_id,),
+            ).fetchone()
+            draw_row = connection.execute(
+                "SELECT rarity FROM draw_records WHERE instance_id = ?",
+                (instance_id,),
+            ).fetchone()
+        self.assertEqual(migrated, 1)
+        self.assertEqual(collection_row["rarity"], "C")
+        self.assertEqual(json.loads(collection_row["card_json"])["rarity"], "C")
+        self.assertEqual(draw_row["rarity"], "C")
+
+    def test_random_draw_contains_complete_specimen(self) -> None:
+        response = self.client.post(
+            "/api/packs/archive-starlight/draw",
+            json={"requestId": "random-specimen-test"},
+        )
+        self.assertEqual(response.status_code, 200)
+        payload = response.get_json()
+        card = payload["card"]
+        progression = payload["progression"]
+        self.assertEqual(
+            progression["xpGain"],
+            XP_GAIN_BY_RARITY[card["rarity"]],
+        )
+        self.assertEqual(progression["xpBefore"], 0)
+        self.assertEqual(progression["xpAfter"], progression["xpGain"])
+        self.assertEqual(payload["user"]["xp"], progression["xpAfter"])
+        if card["generationPolicy"] == "fixed-event-gift":
+            self.assertEqual(card["rarity"], "EVENT")
+            self.assertIn("fixedStats", card)
+        elif card["generationPolicy"] in {
+            "random-species",
+            "random-event-encounter",
+        }:
+            self.assertGreaterEqual(card["level"], card["levelMin"])
+            self.assertLessEqual(card["level"], card["levelMax"])
+            self.assertEqual(len(card["ivs"]), 6)
+            self.assertEqual(len(card["evs"]), 6)
+            self.assertEqual(len(card["finalStats"]), 6)
+            self.assertIn(
+                card["rarity"],
+                {"C", "R", "SR", "SSR", "UR", "XR", "PR"},
+            )
+        else:
+            self.assertGreaterEqual(card["perfectIVCount"], 0)
+            self.assertIn("finalStats", card)
+        duplicate = self.client.post(
+            "/api/packs/archive-starlight/draw",
+            json={"requestId": "random-specimen-test"},
+        )
+        self.assertEqual(duplicate.status_code, 200)
+        self.assertTrue(duplicate.get_json()["duplicate"])
+        self.assertIsNone(duplicate.get_json()["progression"])
+        self.assertEqual(
+            duplicate.get_json()["card"]["instanceId"],
+            card["instanceId"],
+        )
+        repeated = self.client.post(
+            "/api/packs/archive-starlight/draw",
+            json={"requestId": "random-specimen-test-2"},
+        )
+        self.assertEqual(repeated.status_code, 200)
+        base_pack = next(
+            pack
+            for pack in self.client.get("/api/bootstrap").get_json()["packs"]
+            if pack["id"] == "archive-starlight"
+        )
+        self.assertEqual(base_pack["inventory"], 0)
+        self.assertTrue(base_pack["unlimited"])
+
+    def test_server_enforces_evolution_level_floor(self) -> None:
+        app_data = self.app.extensions["app_data"]
+        database = self.app.extensions["database"]
+        card = app_data.cards["species-random-0009-blastoise"]
+        rng = random.Random(2026)
+        specimen = None
+        for _ in range(80):
+            specimen, selected = database._resolve_candidate(card, rng)
+            self.assertEqual(selected["cardId"], card["cardId"])
+            self.assertIsNotNone(specimen)
+            self.assertGreaterEqual(specimen["level"], 36)
+            self.assertLessEqual(specimen["level"], 100)
+        snapshot = database.card_snapshot(
+            card,
+            specimen=specimen,
+            pack_id="archive-starlight",
+            serial_no="000036",
+        )
+        self.assertEqual(snapshot["levelMin"], 36)
+        self.assertEqual(snapshot["evolutionStage"], 3)
+        self.assertEqual(snapshot["evolutionStageCount"], 3)
+
+    def test_favorite_and_collection_round_trip(self) -> None:
+        draw = self.client.post(
+            "/api/packs/archive-starlight/draw",
+            json={"requestId": "favorite-test"},
+        ).get_json()
+        instance_id = draw["card"]["instanceId"]
+        favorite = self.client.patch(
+            f"/api/collection/{instance_id}/favorite",
+            json={"favorite": True},
+        )
+        self.assertEqual(favorite.status_code, 200)
+        collection = self.client.get("/api/collection").get_json()
+        target = next(
+            card
+            for card in collection["cards"]
+            if card["instanceId"] == instance_id
+        )
+        self.assertTrue(target["favorite"])
+        detail = self.client.get(f"/api/cards/{instance_id}")
+        self.assertEqual(detail.status_code, 200)
+        self.assertIn("profile", detail.get_json())
+
+    def test_unowned_pack_is_rejected_and_shop_claim_is_once(self) -> None:
+        denied = self.client.post(
+            "/api/packs/region-kanto/draw",
+            json={"requestId": "unowned-pack-test"},
+        )
+        self.assertEqual(denied.status_code, 409)
+
+        bootstrap = self.client.get("/api/bootstrap").get_json()
+        offer = bootstrap["shop"]["offers"][0]
+        pack_id = offer["packId"]
+        first = self.client.post(
+            f"/api/shop/offers/{pack_id}/claim",
+            json={},
+        )
+        self.assertEqual(first.status_code, 200)
+        self.assertEqual(first.get_json()["pack"]["inventory"], 1)
+        self.assertTrue(
+            next(
+                item
+                for item in first.get_json()["shop"]["offers"]
+                if item["packId"] == pack_id
+            )["claimed"]
+        )
+
+        second = self.client.post(
+            f"/api/shop/offers/{pack_id}/claim",
+            json={},
+        )
+        self.assertEqual(second.status_code, 409)
+        draw = self.client.post(
+            f"/api/packs/{pack_id}/draw",
+            json={"requestId": "shop-pack-draw-test"},
+        )
+        self.assertEqual(draw.status_code, 200)
+
+    def test_level_up_awards_fixed_milestone_pack_and_preserves_xp_overflow(self) -> None:
+        self.client.get("/api/bootstrap")
+        player_id = self.player_id()
+        database = self.app.extensions["database"]
+        with database.session() as connection:
+            database.ensure_user(connection, player_id)
+            connection.execute(
+                "UPDATE users SET xp = 9, level = 4 WHERE id = ?",
+                (player_id,),
+            )
+
+        response = self.client.post(
+            "/api/packs/archive-starlight/draw",
+            json={"requestId": "level-up-test"},
+        )
+        self.assertEqual(response.status_code, 200)
+        payload = response.get_json()
+        progression = payload["progression"]
+        self.assertEqual(progression["levelBefore"], 4)
+        self.assertEqual(progression["levelAfter"], 5)
+        self.assertEqual(progression["levelsGained"], 1)
+        self.assertEqual(progression["xpAfter"], progression["xpGain"] - 1)
+        self.assertEqual(len(progression["rewards"]), 1)
+        reward = progression["rewards"][0]
+        self.assertEqual(reward["level"], 5)
+        self.assertEqual(reward["packId"], "theme-legendary")
+        self.assertTrue(reward["guaranteed"])
+        self.assertGreaterEqual(reward["inventory"], 1)
+
+        with database.session() as connection:
+            stored = connection.execute(
+                """
+                SELECT * FROM level_rewards
+                WHERE user_id = ? AND level = 5
+                """,
+                (player_id,),
+            ).fetchone()
+        self.assertIsNotNone(stored)
+        self.assertEqual(stored["pack_id"], "theme-legendary")
+
+    def test_multi_card_pack_uses_one_inventory_and_returns_same_cards_idempotently(self) -> None:
+        self.client.get("/api/bootstrap")
+        player_id = self.player_id()
+        database = self.app.extensions["database"]
+        with database.session() as connection:
+            database.ensure_user(connection, player_id)
+            connection.execute(
+                """
+                INSERT INTO inventory(user_id, pack_id, quantity)
+                VALUES (?, ?, 1)
+                ON CONFLICT(user_id, pack_id)
+                DO UPDATE SET quantity = 1
+                """,
+                (player_id, "region-kanto"),
+            )
+
+        request_payload = {"requestId": "multi-card-region-test"}
+        first = self.client.post(
+            "/api/packs/region-kanto/draw",
+            json=request_payload,
+        )
+        self.assertEqual(first.status_code, 200)
+        payload = first.get_json()
+        self.assertEqual(payload["cardCount"], 3)
+        self.assertEqual(len(payload["cards"]), 3)
+        self.assertEqual(len({card["instanceId"] for card in payload["cards"]}), 3)
+        self.assertEqual(
+            payload["progression"]["xpGain"],
+            sum(XP_GAIN_BY_RARITY[card["rarity"]] for card in payload["cards"]),
+        )
+
+        bootstrap = self.client.get("/api/bootstrap").get_json()
+        kanto_pack = next(
+            pack for pack in bootstrap["packs"] if pack["id"] == "region-kanto"
+        )
+        self.assertEqual(kanto_pack["inventory"], 0)
+        self.assertEqual(kanto_pack["cardCount"], 3)
+
+        duplicate = self.client.post(
+            "/api/packs/region-kanto/draw",
+            json=request_payload,
+        )
+        self.assertEqual(duplicate.status_code, 200)
+        duplicate_payload = duplicate.get_json()
+        self.assertTrue(duplicate_payload["duplicate"])
+        self.assertEqual(
+            [card["instanceId"] for card in duplicate_payload["cards"]],
+            [card["instanceId"] for card in payload["cards"]],
+        )
+        with database.session() as connection:
+            draw_count = connection.execute(
+                "SELECT COUNT(*) AS total FROM draw_records WHERE user_id = ?",
+                (player_id,),
+            ).fetchone()["total"]
+        self.assertEqual(draw_count, 3)
+
+    def test_browser_sessions_have_isolated_player_state(self) -> None:
+        first = self.app.test_client()
+        second = self.app.test_client()
+
+        first_bootstrap = first.get("/api/bootstrap").get_json()
+        second_bootstrap = second.get("/api/bootstrap").get_json()
+        first_id = self.player_id(first)
+        second_id = self.player_id(second)
+
+        self.assertNotEqual(first_id, second_id)
+        self.assertEqual(first_bootstrap["stats"]["totalPulls"], 0)
+        self.assertEqual(second_bootstrap["stats"]["totalPulls"], 0)
+
+        draw = first.post(
+            "/api/packs/archive-starlight/draw",
+            json={"requestId": "shared-looking-request-id"},
+        )
+        self.assertEqual(draw.status_code, 200)
+        first_after = first.get("/api/bootstrap").get_json()
+        second_after = second.get("/api/bootstrap").get_json()
+        self.assertEqual(first_after["stats"]["totalPulls"], 1)
+        self.assertEqual(second_after["stats"]["totalPulls"], 0)
+        self.assertNotIn(
+            draw.get_json()["card"]["instanceId"],
+            {
+                card["instanceId"]
+                for card in second.get("/api/collection").get_json()["cards"]
+            },
+        )
+
+    def test_rare_level_reward_cycle_is_fixed(self) -> None:
+        database = self.app.extensions["database"]
+        rng = random.Random(0)
+        for index, level in enumerate(range(5, 30, 5)):
+            pack_id, guaranteed = database._level_reward_pack(level, rng)
+            self.assertTrue(guaranteed)
+            self.assertEqual(
+                pack_id,
+                RARE_LEVEL_REWARD_CYCLE[index % len(RARE_LEVEL_REWARD_CYCLE)],
+            )
+
+    def test_shop_period_refreshes_every_ten_minutes(self) -> None:
+        moment = datetime(2026, 12, 1, 0, 3, tzinfo=timezone.utc)
+        first = shop_period(moment)
+        second = shop_period(moment + timedelta(minutes=10))
+        self.assertEqual(SHOP_PERIOD_SECONDS, 600)
+        self.assertLessEqual(first["secondsUntilReset"], 600)
+        self.assertNotEqual(first["periodKey"], second["periodKey"])
+
+    def test_champions_event_fixed_stats_are_preserved(self) -> None:
+        app_data = self.app.extensions["app_data"]
+        database = self.app.extensions["database"]
+        card = app_data.cards["event-gyarados-gift-006-fixed"]
+        snapshot = database.card_snapshot(
+            card,
+            specimen=None,
+            pack_id="theme-event",
+            serial_no="000001",
+        )
+        self.assertEqual(snapshot["rarity"], "EVENT")
+        self.assertIsNone(snapshot["fixedIVs"])
+        self.assertIsNone(snapshot["fixedEVs"])
+        self.assertEqual(
+            snapshot["fixedStats"]["system"],
+            "champions-training-points",
+        )
+        self.assertEqual(
+            snapshot["fixedStats"]["values"],
+            {
+                "hp": 2,
+                "attack": 32,
+                "defense": 0,
+                "spAttack": 0,
+                "spDefense": 0,
+                "speed": 32,
+            },
+        )
+        self.assertEqual(snapshot["nature"], "爽朗")
+        self.assertEqual(snapshot["ability"], "威吓")
+        self.assertEqual(len(snapshot["moves"]), 4)
+
+
+if __name__ == "__main__":
+    unittest.main()

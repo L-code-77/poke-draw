@@ -1,0 +1,413 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "kadabra",
+  "nationalDex": 64,
+  "pageTitle": "勇基拉",
+  "names": {
+    "zh": "勇基拉",
+    "ja": "ユンゲラー",
+    "en": "Kadabra"
+  },
+  "category": "念力宝可梦",
+  "types": [
+    "psychic"
+  ],
+  "typeNames": [
+    "超能力"
+  ],
+  "heightM": 1.3,
+  "weightKg": 56.5,
+  "abilities": [
+    {
+      "name": "同步",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "精神力",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "魔法防守",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "人型"
+  ],
+  "catchRate": 100,
+  "baseExperience": 145,
+  "eggCycles": 20,
+  "genderCode": 63,
+  "color": "褐",
+  "summary": "勇基拉的身体是黄色的，耳朵尖而长，额头上长着一个红色的五角星图案，脸型类似狐狸，口鼻部较窄，并且长出了类似胡子一样的两簇毛。雌性的胡子较短。牠的眼窝深、眼眶窄。牠的躯干分成了类似护肩一样的褐色肩膀，褐色的如同革甲一样的胸部和三角形并带有三道红色印记的腹部。在腹部后面有一条粗大且长的尾巴，上面有一道褐色环形斑。勇基拉的四肢也在关节处分节，手脚都有三根带指甲的指头，右手上握着的一把银色勺子。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 35,
+      "defense": 30,
+      "specialAttack": 120,
+      "specialDefense": 70,
+      "speed": 105
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 400
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "某个早上。超能力少年在床上醒来，变身成了勇基拉。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "它的身体会放射出一种特殊的阿尔法波，会令靠近的人感到头疼。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "当勇基拉在附近时，似乎会发生像是时钟倒转这样的怪事。",
+        "zhHant": "當勇基拉來到附近時，似乎會發生時鐘倒著轉之類的奇怪現象。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "持有强大的精神力。遇到越大的危机，能力就越强。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "每次使用能力时，从体内发出的特殊阿尔法波会让机械失灵。",
+        "zhHant": "每次使用能力時從體內發出的特殊阿爾法波會讓機器失靈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "闭上眼睛的时候，从身体里发出的特殊的阿尔法波是平时的2倍。"
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "会发出能引起头痛的特殊阿尔法波。如果没有强大的精神力，是无法成为勇基拉的训练家的。",
+        "zhHant": "會發出能引起頭痛的特殊阿爾法波。如果沒有強大的精神力，是無法成為勇基拉的訓練家的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "银汤匙可以增强阿尔法波。据说如果没有汤匙的话，就只能使出平时一半的超能力。",
+        "zhHant": "銀湯匙可以增強阿爾法波。據說如果沒有湯匙的話，就只能使出平時一半的超能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "有传闻说帮忙进行超能力研究的特异少年，有时会突然变身成为勇基拉。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "某个早上。超能力少年在床上醒来，变身成了勇基拉。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "它的身体会放射出一种特殊的阿尔法波，会令靠近的人感到头疼。"
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "勇基拉在身边时，电视上会映出不可思议的影子。据说看到这影子的人会变得不幸。",
+        "zhHant": "只要勇基拉在旁邊，電視上就會出現奇異的影子。據說看了將會變得不幸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "发挥超能力时发出的强烈阿尔法波会损坏精密器械。",
+        "zhHant": "發揮超能力時釋放出的強烈阿爾法波會把精密機器破壞掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "凝视着银色汤匙来集中注意力，发出的阿尔法波会增强。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "持有强大的精神力。遇到越大的危机，能力就越强。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "每次使用能力时，从体内发出的特殊阿尔法波会让机械失灵。",
+        "zhHant": "每次使用能力時從體內發出的特殊阿爾法波會讓機器失靈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "凝视着银色汤匙来集中注意力，发出的阿尔法波会增强。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "凝视着银色汤匙来集中注意力，发出的阿尔法波会增强。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "发挥超能力时发出的强烈阿尔法波会损坏精密器械。",
+        "zhHant": "發揮超能力時釋放出的強烈阿爾法波會把精密機器破壞掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "每次使用能力时，从体内发出的特殊阿尔法波会让机械失灵。",
+        "zhHant": "每次使用能力時從體內發出的特殊阿爾法波會讓機器失靈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会发出能引起头痛的特殊阿尔法波。如果没有强大的精神力，是无法成为勇基拉的训练家的。",
+        "zhHant": "會發出能引起頭痛的特殊阿爾法波。如果沒有強大的精神力，是無法成為勇基拉的訓練家的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "银汤匙可以增强阿尔法波。据说如果没有汤匙的话，就只能使出平时一半的超能力。",
+        "zhHant": "銀湯匙可以增強阿爾法波。據說如果沒有湯匙的話，就只能使出平時一半的超能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "也有说是超能力少年无法抑制自己体内的精神力量，变身而成。",
+        "zhHant": "也有說法是說，牠是超能力少年因無法抑制自己體內的精神力量而變身成的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "勇基拉在的时候，电视机等机械的显示器中会有召唤不幸的可怕影像闪现。",
+        "zhHant": "勇基拉在的時候，電視機等機械的螢幕中會有喚來不幸的可怕影像閃現。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "会盯着银汤匙来增强并放出精神力量。用金汤匙好像就不行。",
+        "zhHant": "會盯著銀湯匙瞧，來增強並釋放精神力量。換成金湯匙似乎就沒用了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "虽然有着强大的精神力，但如果没有拿着银汤匙，精神力量就会减半。",
+        "zhHant": "擁有強大的精神力。但如果沒有拿著銀湯匙，精神力量就會減半。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "当勇基拉在附近时，似乎会发生像是时钟倒转这样的怪事。",
+        "zhHant": "當勇基拉來到附近時，似乎會發生時鐘倒著轉之類的奇怪現象。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "用精神力量浮在空中睡觉。会把弹力十足的尾巴当成枕头来用。",
+        "zhHant": "會用精神力量浮在空中睡覺。牠還會把彈力十足的尾巴當成枕頭用喔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "念力的威力大得惊人。会把精神力量储存在额头的星星里，以备进化之需。",
+        "zhHant": "念力的威力大得驚人。會把精神力量儲存在額頭的星星裡，以備進化所需。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "勇基拉在身边时，电视上会映出不可思议的影子。据说看到这影子的人会变得不幸。",
+        "zhHant": "只要勇基拉在旁邊，電視上就會出現奇異的影子。據說看了將會變得不幸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "发挥超能力时发出的强烈阿尔法波会损坏精密器械。",
+        "zhHant": "發揮超能力時釋放出的強烈阿爾法波會把精密機器破壞掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "有传闻说此宝可梦乃是拥有神通之力的小童变化而成，其真伪尚无法证实。手中汤匙据推测有增强脑波的性能。",
+        "zhHant": "有傳聞說此寶可夢乃是擁有神通之力的小童變化而成，其真偽尚無法證實。手中湯匙據推測有增強腦波的效能。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "每次使用能力时，从体内发出的特殊阿尔法波会让机械失灵。",
+        "zhHant": "每次使用能力時從體內發出的特殊阿爾法波會讓機器失靈。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "凯西",
+        "sprite": "063Abra",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "勇基拉",
+        "sprite": "064Kadabra",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "胡地",
+        "sprite": "065Alakazam",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "064Kadabra Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 35,
+      "defense": 30,
+      "specialAttack": 120,
+      "specialDefense": 70,
+      "speed": 105
+    },
+    "baseStatTotal": 400,
+    "abilityPool": [
+      "同步",
+      "精神力",
+      "魔法防守"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "勇基拉",
+    "sourceName": "0064-kadabra.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

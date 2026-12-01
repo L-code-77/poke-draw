@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "shelmet",
+  "nationalDex": 616,
+  "pageTitle": "小嘴蜗",
+  "names": {
+    "zh": "小嘴蝸",
+    "ja": "チョボマキ",
+    "en": "Shelmet"
+  },
+  "category": "蜗牛宝可梦",
+  "types": [
+    "bug"
+  ],
+  "typeNames": [
+    "虫"
+  ],
+  "heightM": 0.4,
+  "weightKg": 7.7,
+  "abilities": [
+    {
+      "name": "湿润之躯",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "硬壳盔甲",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "防尘",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 200,
+  "baseExperience": 61,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "小嘴蜗外壳的螺旋方向呈逆时针往上。它的内部很柔软，外表看起来就像是穿着一个盔甲。它有一个凸起的嘴部，和两个很短的小腿。它的头部位置外壳像是人类的头盔。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 40,
+      "defense": 85,
+      "specialAttack": 40,
+      "specialDefense": 65,
+      "speed": 25
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 305
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "一旦被敌人袭击就会闭上壳盖进行防御。会从壳盖的缝隙中喷出黏糊糊的毒液。",
+        "zhHant": "一旦被敵人襲擊，便會關上殼蓋防禦。會從殼蓋隙縫噴出黏黏的毒液。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "如果与盖盖虫一起沐浴在电能下，就会进化。其原因尚且不明。",
+        "zhHant": "與蓋蓋蟲一起接收到電能時就會進化。原因目前尚未明瞭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "与盖盖虫在一起时，如果受到电的刺激，双方的身体就会进化。",
+        "zhHant": "和蓋蓋蟲在一起時，如果受到電流刺激，雙方的身體就會進化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "与盖盖虫在一起时，如果受到电的刺激，双方的身体就会进化。",
+        "zhHant": "和蓋蓋蟲在一起時，如果受到電流刺激，雙方的身體就會進化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "如果与盖盖虫一起沐浴在电能下，就会进化。其原因尚且不明。",
+        "zhHant": "與蓋蓋蟲一起接收到電能時就會進化。原因目前尚未明瞭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "与盖盖虫在一起时，如果受到电的刺激，双方的身体就会进化。",
+        "zhHant": "和蓋蓋蟲在一起時，如果受到電流刺激，雙方的身體就會進化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "如果与盖盖虫一起沐浴在电能下，就会进化。其原因尚且不明。",
+        "zhHant": "與蓋蓋蟲一起接收到電能時就會進化。原因目前尚未明瞭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "一旦被敌人袭击，便会关上壳盖保护自己。不过盖盖虫能打得开。",
+        "zhHant": "一旦被敵人襲擊，便會關上殼蓋保護自己。不過蓋蓋蟲能打得開。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "有着会对电能产生反应的奇异体质。不知为何，和盖盖虫待在一起就会进化。",
+        "zhHant": "有著會對電能產生反應的奇異體質。不知為何，和蓋蓋蟲待在一起就會進化。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小嘴蜗",
+        "sprite": "616Shelmet",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "虫"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "敏捷虫",
+        "sprite": "617Accelgor",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "虫"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "shelmet-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "学园祭交换进化的小嘴蜗",
+      "levelText": "30",
+      "originalTrainer": "めいじろう，おおくま，ほうせい，めいがく\nセントポル，せいしゃ，こまざわ，はくもん\nYNU，とうかい，ミカエル，いちだい\nまちかね，すえかわ，ロンクー，もみじ",
+      "games": "BW",
+      "region": "日版",
+      "period": "2010年10月10日~2010年11月28日",
+      "details": "携带虫之宝石",
+      "contextLabels": [
+        "虫"
+      ],
+      "fields": [
+        "学园祭交换进化的小嘴蜗",
+        "30",
+        "めいじろう，おおくま，ほうせい，めいがく\nセントポル，せいしゃ，こまざわ，はくもん\nYNU，とうかい，ミカエル，いちだい\nまちかね，すえかわ，ロンクー，もみじ",
+        "BW",
+        "日版",
+        "2010年10月10日~2010年11月28日",
+        "携带虫之宝石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "shelmet-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦日的小嘴蜗",
+      "levelText": "50",
+      "originalTrainer": "SMR2011",
+      "games": "BW",
+      "region": "欧版",
+      "period": "2011年6月11日~2011年6月19日\n2011年6月18日~2011年6月19日\n2011年8月27日~2011年8月28日",
+      "details": "携带虫之宝石",
+      "contextLabels": [
+        "虫"
+      ],
+      "fields": [
+        "宝可梦日的小嘴蜗",
+        "50",
+        "SMR2011",
+        "BW",
+        "欧版",
+        "2011年6月11日~2011年6月19日\n2011年6月18日~2011年6月19日\n2011年8月27日~2011年8月28日",
+        "携带虫之宝石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "shelmet-event-encounter-003",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年3月19日~2020年3月25日",
+      "details": null,
+      "contextLabels": [
+        "虫",
+        "虫",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年3月19日~2020年3月25日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "616Shelmet Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 40,
+      "defense": 85,
+      "specialAttack": 40,
+      "specialDefense": 65,
+      "speed": 25
+    },
+    "baseStatTotal": 305,
+    "abilityPool": [
+      "湿润之躯",
+      "硬壳盔甲",
+      "防尘"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "小嘴蜗",
+    "sourceName": "0616-shelmet.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

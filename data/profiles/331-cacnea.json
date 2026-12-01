@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "cacnea",
+  "nationalDex": 331,
+  "pageTitle": "刺球仙人掌",
+  "names": {
+    "zh": "刺球仙人掌",
+    "ja": "サボネア",
+    "en": "Cacnea"
+  },
+  "category": "仙人掌宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 0.4,
+  "weightKg": 51.3,
+  "abilities": [
+    {
+      "name": "沙隐",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "储水",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物",
+    "人型"
+  ],
+  "catchRate": 190,
+  "baseExperience": 97,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "刺球仙人掌身体呈圆形，手臂十分健壮。它的胸前有三个深绿色的菱形花纹，头顶有一个黄色的花。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 85,
+      "defense": 40,
+      "specialAttack": 85,
+      "specialDefense": 40,
+      "speed": 35
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 335
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "栖息在沙漠之类的干燥地方。会用浓郁的花香引诱猎物，再射出身上的尖刺解决猎物。",
+        "zhHant": "棲息在沙漠等乾燥地帶。用濃郁的花香引誘獵物，再射出身上尖銳的刺給予致命一擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "越是在少雨严酷的环境中，就越是会绽放出美丽且香味浓郁的花朵。会挥舞带刺的手臂战斗。",
+        "zhHant": "越是在少雨的嚴酷環境中，就越會綻放美麗且香味濃郁的花朵。會揮舞帶刺的手臂戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "牠栖息在几乎不会下雨的沙漠里面。会挥动长有粗壮刺针的手臂来战斗。每一年会有一次开出黄色的花朵。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "喜欢沙漠之类的严酷环境。靠体内储存的水分可以生存３０天。",
+        "zhHant": "喜歡沙漠等嚴酷環境。能靠體內儲存的水分存活３０天。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "栖息在沙漠之中。将水分储存在体内，即使滴水不喝也可以生存３０天。",
+        "zhHant": "棲息在沙漠地帶。透過儲存水分在體內，就能滴水不喝存活３０天。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "栖息在少雨的干燥地方。黄色的花朵１年绽放１次。",
+        "zhHant": "棲息在乾燥少雨的地方。黃色的花朵每年綻放１次。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "栖息在沙漠之中。将水分储存在体内，即使滴水不喝也可以生存３０天。",
+        "zhHant": "棲息在沙漠地帶。透過儲存水分在體內，就能滴水不喝存活３０天。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "栖息在沙漠之中。将水分储存在体内，即使滴水不喝也可以生存３０天。",
+        "zhHant": "棲息在沙漠地帶。透過儲存水分在體內，就能滴水不喝存活３０天。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "栖息在少雨的干燥地方。黄色的花朵１年绽放１次。",
+        "zhHant": "棲息在乾燥少雨的地方。黃色的花朵每年綻放１次。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "喜欢沙漠之类的严酷环境。靠体内储存的水分可以生存３０天。",
+        "zhHant": "喜歡沙漠等嚴酷環境。能靠體內儲存的水分存活３０天。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "栖息在沙漠之类的干燥地方。会用浓郁的花香引诱猎物，再射出身上的尖刺解决猎物。",
+        "zhHant": "棲息在沙漠等乾燥地帶。用濃郁的花香引誘獵物，再射出身上尖銳的刺給予致命一擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "越是在少雨严酷的环境中，就越是会绽放出美丽且香味浓郁的花朵。会挥舞带刺的手臂战斗。",
+        "zhHant": "越是在少雨的嚴酷環境中，就越會綻放美麗且香味濃郁的花朵。會揮舞帶刺的手臂戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "栖息在沙漠之中。将水分储存在体内，即使滴水不喝也可以生存３０天。",
+        "zhHant": "棲息在沙漠地帶。透過儲存水分在體內，就能滴水不喝存活３０天。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "喜欢沙漠之类的严酷环境。靠体内储存的水分可以生存３０天。",
+        "zhHant": "喜歡沙漠等嚴酷環境。能靠體內儲存的水分存活３０天。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "栖息在少雨的干燥地方。黄色的花朵１年绽放１次。",
+        "zhHant": "棲息在乾燥少雨的地方。黃色的花朵每年綻放１次。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "刺球仙人掌",
+        "sprite": "331Cacnea",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "梦歌仙人掌",
+        "sprite": "332Cacturne",
+        "types": [
+          "grass",
+          "dark"
+        ],
+        "typeNames": [
+          "草",
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "cacnea-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可公园的刺球仙人掌",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2005年3月12日~2005年5月8日",
+      "details": "蛋活动赠送，再来一次",
+      "contextLabels": [
+        "草"
+      ],
+      "fields": [
+        "宝可公园的刺球仙人掌",
+        "5",
+        "主角",
+        "RSEFRLG",
+        "日版",
+        "2005年3月12日~2005年5月8日",
+        "蛋活动赠送，再来一次"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "331Cacnea Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 85,
+      "defense": 40,
+      "specialAttack": 85,
+      "specialDefense": 40,
+      "speed": 35
+    },
+    "baseStatTotal": 335,
+    "abilityPool": [
+      "沙隐",
+      "储水"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "刺球仙人掌",
+    "sourceName": "0331-cacnea.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "beldum",
+  "nationalDex": 374,
+  "pageTitle": "铁哑铃",
+  "names": {
+    "zh": "铁哑铃",
+    "ja": "ダンバル",
+    "en": "Beldum"
+  },
+  "category": "铁球宝可梦",
+  "types": [
+    "steel",
+    "psychic"
+  ],
+  "typeNames": [
+    "钢",
+    "超能力"
+  ],
+  "heightM": 0.6,
+  "weightKg": 95.2,
+  "abilities": [
+    {
+      "name": "恒净之躯",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "轻金属",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 3,
+  "baseExperience": 103,
+  "eggCycles": 40,
+  "genderCode": 255,
+  "color": "蓝",
+  "summary": "铁哑铃头部上方有一个冠状物，它还有一副长长的躯干，臀部有一只巨大的爪子。牠的头几近圆形，嵌置在牠躯干前端的球窝关节处，其正中是一个巨大的红色眼睛。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 55,
+      "defense": 80,
+      "specialAttack": 35,
+      "specialDefense": 60,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 300
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "在身体内，强力的磁力代替血液不断循环着。通过磁力的波动和伙伴对话。",
+        "zhHant": "強大的磁力在體內代替血液不斷循環。會透過磁力的波動和夥伴對話。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "让身上放出的磁力和地球的磁力相互排斥，从而浮在空中。睡觉时会用尾部的爪子勾住悬崖。",
+        "zhHant": "讓身上放出的磁力和地球的磁力相互排斥，藉此浮在空中。會用尾部的爪子勾住懸崖睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "群聚在一起的铁哑铃们会宛如一只宝可梦般有条不紊地移动。利用脑电波彼此互通感情。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "通过磁力波和伙伴进行交流。身体的细胞全部都变成了磁石。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "通过磁力的波动和伙伴对话。成群的铁哑铃会有条不紊地进行行动。",
+        "zhHant": "透過磁力的波長和夥伴對話。成群的鐵啞鈴會有條不紊地行動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "让身上放出的磁力和地上的磁力相互排斥，从而飘浮在空中。",
+        "zhHant": "會讓身上發出的磁力和地上的磁力相互排斥，藉此飄浮在空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "通过磁力的波动和伙伴对话。成群的铁哑铃会有条不紊地进行行动。",
+        "zhHant": "透過磁力的波長和夥伴對話。成群的鐵啞鈴會有條不紊地行動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "所有的细胞都由磁铁构成。会从身体发出磁力与伙伴交流。",
+        "zhHant": "全身細胞都由磁鐵構成。會從身體放出磁力藉此和夥伴對話。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "让身上放出的磁力和地上的磁力相互排斥，从而飘浮在空中。",
+        "zhHant": "會讓身上發出的磁力和地上的磁力相互排斥，藉此飄浮在空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "通过磁力的波动和伙伴对话。成群的铁哑铃会有条不紊地进行行动。",
+        "zhHant": "透過磁力的波長和夥伴對話。成群的鐵啞鈴會有條不紊地行動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "在身体内，强力的磁力代替血液不断循环着。通过磁力的波动和伙伴对话。",
+        "zhHant": "強大的磁力在體內代替血液不斷循環。會透過磁力的波動和夥伴對話。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "让身上放出的磁力和地球的磁力相互排斥，从而浮在空中。睡觉时会用尾部的爪子勾住悬崖。",
+        "zhHant": "讓身上放出的磁力和地球的磁力相互排斥，藉此浮在空中。會用尾部的爪子勾住懸崖睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "细胞全部是磁铁。使用磁力和伙伴之间进行交流。",
+        "zhHant": "細胞全部是磁鐵。會使用磁力和夥伴之間進行交流。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "放出磁力将对手吸到身边的时候，用臀部的爪子将对方劈开。",
+        "zhHant": "放出磁力將對手吸到身邊，然後用臀部的爪子將對方割開。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "体内循环着的不是血液而是磁力。身体状况不好时，就给它磁铁吧。",
+        "zhHant": "在體內循環的不是血液而是磁力。當牠身體狀況不好的時候就拿磁鐵給牠吧。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "如果把它惹恼，不仅会大闹一番，还会放出强大的磁力，所以会把机械类的东西都破坏掉。",
+        "zhHant": "如果惹牠生氣，牠不但會大鬧，還會放出強大的磁力，讓機械類的東西壞掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "从臀部发出磁力，猛地将敌人吸过来，然后用锐利的爪子把对方刺穿。",
+        "zhHant": "會從臀部放出磁力將敵人迅猛地吸到身邊，再以銳利的爪子刺穿對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "身体的细胞由磁铁构成。循环于全身的不是血液，而是磁力。",
+        "zhHant": "身體的細胞都由磁鐵構成。在全身循環的不是血液，而是磁力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "通过磁力的波动和伙伴对话。成群的铁哑铃会有条不紊地进行行动。",
+        "zhHant": "透過磁力的波長和夥伴對話。成群的鐵啞鈴會有條不紊地行動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "让身上放出的磁力和地上的磁力相互排斥，从而飘浮在空中。",
+        "zhHant": "會讓身上發出的磁力和地上的磁力相互排斥，藉此飄浮在空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "所有的细胞都由磁铁构成。会从身体发出磁力与伙伴交流。",
+        "zhHant": "全身細胞都由磁鐵構成。會從身體放出磁力藉此和夥伴對話。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "通过磁力的波动和伙伴交流。成群的铁哑铃会有条不紊地进行行动。",
+        "zhHant": "透過磁力的波長和夥伴交流。成群的鐵啞鈴會有條不紊地行動。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "铁哑铃",
+        "sprite": "374Beldum",
+        "types": [
+          "steel",
+          "psychic"
+        ],
+        "typeNames": [
+          "钢",
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "金属怪",
+        "sprite": "375Metang",
+        "types": [
+          "steel",
+          "psychic"
+        ],
+        "typeNames": [
+          "钢",
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "巨金怪",
+        "sprite": "376Metagross",
+        "types": [
+          "steel",
+          "psychic"
+        ],
+        "typeNames": [
+          "钢",
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 45,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "beldum-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "異色的铁哑铃",
+      "levelText": "5",
+      "originalTrainer": "ダイゴ\nSteven\nTroy\nMáximo\nPierre\nRocco\n성호",
+      "games": "ORAS",
+      "region": "所有版本",
+      "period": "2014年11月21日~2015年1月14日",
+      "details": "异色，手下留情，携带巨金怪进化石",
+      "contextLabels": [
+        "钢",
+        "超能力"
+      ],
+      "fields": [
+        "異色的铁哑铃",
+        "5",
+        "ダイゴ\nSteven\nTroy\nMáximo\nPierre\nRocco\n성호",
+        "ORAS",
+        "所有版本",
+        "2014年11月21日~2015年1月14日",
+        "异色，手下留情，携带巨金怪进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "374Beldum Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 55,
+      "defense": 80,
+      "specialAttack": 35,
+      "specialDefense": 60,
+      "speed": 30
+    },
+    "baseStatTotal": 300,
+    "abilityPool": [
+      "恒净之躯",
+      "轻金属"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "铁哑铃",
+    "sourceName": "0374-beldum.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

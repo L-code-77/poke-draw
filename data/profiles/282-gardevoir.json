@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "gardevoir",
+  "nationalDex": 282,
+  "pageTitle": "沙奈朵",
+  "names": {
+    "zh": "沙奈朵",
+    "ja": "サーナイト",
+    "en": "Gardevoir"
+  },
+  "category": "包容宝可梦",
+  "types": [
+    "psychic",
+    "fairy"
+  ],
+  "typeNames": [
+    "超能力",
+    "妖精"
+  ],
+  "heightM": 1.6,
+  "weightKg": 48.4,
+  "abilities": [
+    {
+      "name": "同步",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "复制",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "心灵感应",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "人型",
+    "不定形"
+  ],
+  "catchRate": 45,
+  "baseExperience": 208,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "沙奈朵的身体是白色的，下方裙摆的内侧是绿色的。牠的发型变成了卷曲的形状，一直延伸到头的下方，红色的结构移到了胸前和后背。牠的手臂是绿色的，手臂与手之间没有明显的界限。超级沙奈朵胸前的红色结构有两个，据说是它实体化的心。它耳边的毛发变得更长了，手臂也变成了白色，下方的裙摆也变得更加蓬松。",
+  "baseStats": {
+    "values": {
+      "hp": 68,
+      "attack": 65,
+      "defense": 65,
+      "specialAttack": 125,
+      "specialDefense": 115,
+      "speed": 80
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 518
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "据说在使用预知未来的能力察觉到训练家有危险时，就会使出最强的精神能量。",
+        "zhHant": "據說在使用預知未來的能力察覺到訓練家有危險時，就會使出最強的精神能量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "有着用精神力量扭曲空间，制造出小型黑洞的力量。是会拼命保护训练家的宝可梦。",
+        "zhHant": "有著用精神力量扭曲空間，製造出小型黑洞的力量。是會拼命保護訓練家的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "由于是用超能力来支撑着身体，因此似乎感受不到重力，为了保护训练家可以赌上自己的生命。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "有着预知未来的能力。在保护训练家的时候，会发挥出最强的力量。",
+        "zhHant": "有著預知未來的能力。在保護訓練家的時候，會發揮出最強的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "它会拼命保护自己所信任的训练家。有着预知未来的能力。",
+        "zhHant": "會拼上性命去保護自己所信任的訓練家。擁有預知未來的能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "如果是为了保护训练家，它就会用尽自己的精神力量制造出小型黑洞。",
+        "zhHant": "如果是為了保護訓練家，牠會不惜用盡自己的精神力量製造出小型黑洞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "在保护心意相通的训练家时，会发挥出自身最强的精神能量。",
+        "zhHant": "在保護心靈相通的訓練家時，會發揮出自身最強的精神能量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "如果是为了保护训练家，它就会用尽自己的精神力量制造出小型黑洞。",
+        "zhHant": "如果是為了保護訓練家，牠會不惜用盡自己的精神力量製造出小型黑洞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "如果是为了保护训练家，它就会用尽自己的精神力量制造出小型黑洞。",
+        "zhHant": "如果是為了保護訓練家，牠會不惜用盡自己的精神力量製造出小型黑洞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "如果是为了保护训练家，它就会用尽自己的精神力量制造出小型黑洞。",
+        "zhHant": "如果是為了保護訓練家，牠會不惜用盡自己的精神力量製造出小型黑洞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "有着预知未来的能力。在保护训练家的时候，会发挥出最强的力量。",
+        "zhHant": "有著預知未來的能力。在保護訓練家的時候，會發揮出最強的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "据说在使用预知未来的能力察觉到训练家有危险时，就会使出最强的精神能量。",
+        "zhHant": "據說在使用預知未來的能力察覺到訓練家有危險時，就會使出最強的精神能量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "有着用精神力量扭曲空间，制造出小型黑洞的力量。是会拼命保护训练家的宝可梦。",
+        "zhHant": "有著用精神力量扭曲空間，製造出小型黑洞的力量。是會拼命保護訓練家的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "有着预知未来的能力。在保护训练家的时候，会发挥出最强的力量。",
+        "zhHant": "有著預知未來的能力。在保護訓練家的時候，會發揮出最強的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "如果是为了保护训练家，它就会用尽自己的精神力量制造出小型黑洞。",
+        "zhHant": "如果是為了保護訓練家，牠會不惜用盡自己的精神力量製造出小型黑洞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "它会拼命保护自己所信任的训练家。有着预知未来的能力。",
+        "zhHant": "會拼上性命去保護自己所信任的訓練家。擁有預知未來的能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "沙奈朵那一身令人联想起窈窕淑女的纯白装束，可说是反映了为守护敬爱主人而不惜赌上性命的决心。",
+        "zhHant": "沙奈朵那一身令人聯想起窈窕淑女的純白裝束，可說是反映了為守護敬愛主人而不惜賭上性命的決心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "如果是为了保护训练家，它就会用尽自己的精神力量制造出小型黑洞。",
+        "zhHant": "如果是為了保護訓練家，牠會不惜用盡自己的精神力量製造出小型黑洞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "在保护心意相通的训练家时，会发挥出自身最强的精神能量。",
+        "zhHant": "在保護心靈相通的訓練家時，會發揮出自身最強的精神能量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "有着预知未来的能力。在保护训练家的时候，会发挥出最强的力量。",
+        "zhHant": "有著預知未來的能力。在保護訓練家的時候，會發揮出最強的力量。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "拉鲁拉丝",
+        "sprite": "280Ralts",
+        "types": [
+          "psychic",
+          "fairy"
+        ],
+        "typeNames": [
+          "超能力",
+          "妖精"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "奇鲁莉安",
+        "sprite": "281Kirlia",
+        "types": [
+          "psychic",
+          "fairy"
+        ],
+        "typeNames": [
+          "超能力",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "沙奈朵",
+        "sprite": "282Gardevoir",
+        "types": [
+          "psychic",
+          "fairy"
+        ],
+        "typeNames": [
+          "超能力",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "gardevoir-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "九州列车活动的沙奈朵",
+      "levelText": "50",
+      "originalTrainer": "さが，こくら，ながさき\nくまもと，させぼ，べっぷ\nみやざき，かごしま",
+      "games": "BW",
+      "region": "日版",
+      "period": "2012年4月23日~2012年5月6日",
+      "details": "有可能异色",
+      "contextLabels": [
+        "超能力",
+        "妖精"
+      ],
+      "fields": [
+        "九州列车活动的沙奈朵",
+        "50",
+        "さが，こくら，ながさき\nくまもと，させぼ，べっぷ\nみやざき，かごしま",
+        "BW",
+        "日版",
+        "2012年4月23日~2012年5月6日",
+        "有可能异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "gardevoir-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "姬美雅的异色的沙奈朵",
+      "levelText": "50",
+      "originalTrainer": "キミア",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2016年6月17日~2016年8月31日",
+      "details": "雌性，异色，携带沙奈朵进化石",
+      "contextLabels": [
+        "超能力",
+        "妖精"
+      ],
+      "fields": [
+        "姬美雅的异色的沙奈朵",
+        "50",
+        "キミア",
+        "XYORAS",
+        "日版",
+        "2016年6月17日~2016年8月31日",
+        "雌性，异色，携带沙奈朵进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "gardevoir-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "XY&Z动画联动的沙奈朵",
+      "levelText": "100",
+      "originalTrainer": "XY&Z",
+      "games": "XYORAS",
+      "region": "韩版",
+      "period": "2016年9月20日~2016年11月15日",
+      "details": "携带沙奈朵进化石\n密语：NEWEPISODE",
+      "contextLabels": [
+        "超能力",
+        "妖精"
+      ],
+      "fields": [
+        "XY&Z动画联动的沙奈朵",
+        "100",
+        "XY&Z",
+        "XYORAS",
+        "韩版",
+        "2016年9月20日~2016年11月15日",
+        "携带沙奈朵进化石\n密语：NEWEPISODE"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "282Gardevoir.png",
+    "282Gardevoir-Mega.png",
+    "282Gardevoir Dream.png",
+    "282Gardevoir Dream 1.png",
+    "282Gardevoir Dream 2.png",
+    "282Gardevoir Dream 3.png",
+    "282Gardevoir-Mega Dream.png",
+    "282Gardevoir-Mega Dream 1.png",
+    "282Gardevoir-Mega Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 68,
+      "attack": 65,
+      "defense": 65,
+      "specialAttack": 125,
+      "specialDefense": 115,
+      "speed": 80
+    },
+    "baseStatTotal": 518,
+    "abilityPool": [
+      "同步",
+      "复制",
+      "心灵感应"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "沙奈朵",
+    "sourceName": "0282-gardevoir.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

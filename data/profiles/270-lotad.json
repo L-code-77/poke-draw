@@ -1,0 +1,327 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "lotad",
+  "nationalDex": 270,
+  "pageTitle": "莲叶童子",
+  "names": {
+    "zh": "莲叶童子",
+    "ja": "ハスボー",
+    "en": "Lotad"
+  },
+  "category": "浮萍宝可梦",
+  "types": [
+    "water",
+    "grass"
+  ],
+  "typeNames": [
+    "水",
+    "草"
+  ],
+  "heightM": 0.5,
+  "weightKg": 2.6,
+  "abilities": [
+    {
+      "name": "悠游自如",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "雨盘",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "我行我素",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "植物"
+  ],
+  "catchRate": 255,
+  "baseExperience": 74,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "莲叶童子的身子是蓝色的，有着像喙的黄色嘴巴和六个蓝色小脚，背上顶着一片莲叶。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 30,
+      "defense": 30,
+      "specialAttack": 40,
+      "specialDefense": 50,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 220
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "浮在池塘或湖泊的水面上生活。虽然叶子枯萎了就会变弱，但为了寻找清水，偶尔也会在陆地上移动。",
+        "zhHant": "浮在池塘或湖泊的水面上生活。雖然葉子枯萎了就會變弱，但偶爾會為了尋找清水而在陸地上移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "据说原本是生活在陆地上的，但因为头上的叶子变重了，所以变成了浮在水面上生活。",
+        "zhHant": "據說原本生活在陸地上，但因為頭上的葉子變重了，所以變成了浮在水面上生活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "居住在水面清澈的池塘里的宝可梦。会把坐在头上叶片上的小型宝可梦帮忙运送到对岸去哦。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "会走来走去寻找清水。如果长时间不饮水的话，头上的叶子就会枯萎。",
+        "zhHant": "會為了尋找清水而走動。如果長時間不喝水的話，頭上的葉子就會枯萎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "酷似水草的宝可梦。会把不会游泳的宝可梦放在叶子上送至对岸。",
+        "zhHant": "酷似水草的寶可夢。會把不會游泳的寶可夢放在葉子上送到對岸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "因为叶子长得太大太重，所以才会改变习性，漂浮在水面上生活。",
+        "zhHant": "因為葉子長得太大太重，所以才會改變習性，漂浮在水面上生活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "酷似水草的宝可梦。会把不会游泳的宝可梦放在叶子上送至对岸。",
+        "zhHant": "酷似水草的寶可夢。會把不會游泳的寶可夢放在葉子上送到對岸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "酷似水草的宝可梦。会把不会游泳的宝可梦放在叶子上送至对岸。",
+        "zhHant": "酷似水草的寶可夢。會把不會游泳的寶可夢放在葉子上送到對岸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "酷似水草的宝可梦。会把不会游泳的宝可梦放在叶子上送至对岸。",
+        "zhHant": "酷似水草的寶可夢。會把不會游泳的寶可夢放在葉子上送到對岸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会走来走去寻找清水。如果长时间不饮水的话，头上的叶子就会枯萎。",
+        "zhHant": "會為了尋找清水而走動。如果長時間不喝水的話，頭上的葉子就會枯萎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "浮在池塘或湖泊的水面上生活。虽然叶子枯萎了就会变弱，但为了寻找清水，偶尔也会在陆地上移动。",
+        "zhHant": "浮在池塘或湖泊的水面上生活。雖然葉子枯萎了就會變弱，但偶爾會為了尋找清水而在陸地上移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "据说原本是生活在陆地上的，但因为头上的叶子变重了，所以变成了浮在水面上生活。",
+        "zhHant": "據說原本生活在陸地上，但因為頭上的葉子變重了，所以變成了浮在水面上生活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会走来走去寻找清水。如果长时间不饮水的话，头上的叶子就会枯萎。",
+        "zhHant": "會為了尋找清水而走動。如果長時間不喝水的話，頭上的葉子就會枯萎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "因为叶子长得太大太重，所以才会改变习性，漂浮在水面上生活。",
+        "zhHant": "因為葉子長得太大太重，所以才會改變習性，漂浮在水面上生活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "酷似水草的宝可梦。会把不会游泳的宝可梦放在叶子上送至对岸。",
+        "zhHant": "酷似水草的寶可夢。會把不會游泳的寶可夢放在葉子上送到對岸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "头上的叶子拥有防污的特性。即使承载满身泥巴的宝可梦，也能保持叶子洁净。",
+        "zhHant": "頭上的葉子具有防污的性質。即使載了滿身是泥的寶可夢，葉子也能常保乾淨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "在水质好的池塘会有大量莲叶童子聚集，因此有时水面会被叶子覆盖。",
+        "zhHant": "水質良好的池塘會有許多蓮葉童子聚集，因此水面有時會被葉子給覆蓋住。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "莲叶童子",
+        "sprite": "270Lotad",
+        "types": [
+          "water",
+          "grass"
+        ],
+        "typeNames": [
+          "水",
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "莲帽小童",
+        "sprite": "271Lombre",
+        "types": [
+          "water",
+          "grass"
+        ],
+        "typeNames": [
+          "水",
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 14,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "乐天河童",
+        "sprite": "272Ludicolo",
+        "types": [
+          "water",
+          "grass"
+        ],
+        "typeNames": [
+          "水",
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "lotad-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Gotta Catch 'Em All第五期的莲叶童子",
+      "levelText": "10",
+      "originalTrainer": "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年3月21日~2006年4月9日",
+      "details": "雄性",
+      "contextLabels": [
+        "水",
+        "草"
+      ],
+      "fields": [
+        "Gotta Catch 'Em All第五期的莲叶童子",
+        "10",
+        "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年3月21日~2006年4月9日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "270Lotad Dream.png",
+    "270Lotad Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 30,
+      "defense": 30,
+      "specialAttack": 40,
+      "specialDefense": 50,
+      "speed": 30
+    },
+    "baseStatTotal": 220,
+    "abilityPool": [
+      "悠游自如",
+      "雨盘",
+      "我行我素"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "莲叶童子",
+    "sourceName": "0270-lotad.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

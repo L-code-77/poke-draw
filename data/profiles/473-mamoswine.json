@@ -1,0 +1,347 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "mamoswine",
+  "nationalDex": 473,
+  "pageTitle": "象牙猪",
+  "names": {
+    "zh": "象牙猪",
+    "ja": "マンムー",
+    "en": "Mamoswine"
+  },
+  "category": "双牙宝可梦",
+  "types": [
+    "ice",
+    "ground"
+  ],
+  "typeNames": [
+    "冰",
+    "地面"
+  ],
+  "heightM": 2.5,
+  "weightKg": 291,
+  "abilities": [
+    {
+      "name": "迟钝",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "雪隐",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "厚脂肪",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 50,
+  "baseExperience": 207,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "象牙猪的身躯十分高大，浑身覆盖着咖啡色的皮毛，蹄爪是白色的。它有着粉色的，像猪一样的鼻子，鼻子外覆盖有浅棕色的皮毛。象牙猪的眼睛露了出来，在它眼睛外面有着蓝白相间的鞍状花纹。它有着用冰制成的又白又长的弯曲獠牙。雌性象牙猪的象牙更小。",
+  "baseStats": {
+    "values": {
+      "hp": 110,
+      "attack": 130,
+      "defense": 80,
+      "specialAttack": 70,
+      "specialDefense": 60,
+      "speed": 80
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 530
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "有着用冰制成的强大牙齿。冰河时期结束后，由于气候回暖，导致数量减少。",
+        "zhHant": "有著冰製的巨大獠牙。冰河期結束後由於氣溫上升，導致牠的數量減少。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "在１万年前的地层发现了被冰封的象牙猪，而且还因苏醒过来而引发了骚动。",
+        "zhHant": "曾在１萬年前的地層裡發現過冰封狀態的象牙豬，而且還因牠甦醒過來而引起了一陣騷動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "从遥远的过去就存在的宝可梦，甚至在１万年前的冰层中也发现过它。",
+        "zhHant": "很久以前就存在的寶可夢。甚至連１萬年前的冰層裡都能發現牠的存在。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "冰河时期在世界各地栖息，但冰河时期结束后数量就减少了。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "在１万年前的地层发现了被冰封的象牙猪，而且还因苏醒过来而引发了骚动。",
+        "zhHant": "曾在１萬年前的地層裡發現過冰封狀態的象牙豬，而且還因牠甦醒過來而引起了一陣騷動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "据说在冰河时期结束时，由于气候变暖，大多数象牙猪都灭绝了。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "从遥远的过去就存在的宝可梦，甚至在１万年前的冰层中也发现过它。",
+        "zhHant": "很久以前就存在的寶可夢。甚至連１萬年前的冰層裡都能發現牠的存在。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "有着用冰制成的强大牙齿。冰河时期结束后，由于气候回暖，导致数量减少。",
+        "zhHant": "有著冰製的巨大獠牙。冰河期結束後由於氣溫上升，導致牠的數量減少。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "从遥远的过去就存在的宝可梦，甚至在１万年前的冰层中也发现过它。",
+        "zhHant": "很久以前就存在的寶可夢。甚至連１萬年前的冰層裡都能發現牠的存在。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "有着用冰制成的强大牙齿。冰河时期结束后，由于气候回暖，导致数量减少。",
+        "zhHant": "有著冰製的巨大獠牙。冰河期結束後由於氣溫上升，導致牠的數量減少。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "在1万年前的壁画上也能见到它的身影。曾有一段时期，人们认为它已经灭绝了。",
+        "zhHant": "在１萬年前的壁畫上也能見到牠的身影。曾有一段時期，人們認為牠已經滅絕了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "它的力量就如外表那样强大。天气越是寒冷，它的冰牙就会长得越粗、越长、越结实。",
+        "zhHant": "牠的力量就如外表那樣強大。天氣越是寒冷，牠的冰牙就會長得越粗、越長、越結實。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "有着用冰制成的强大牙齿。冰河时期结束后，由于气候回暖，导致数量减少。",
+        "zhHant": "有著冰製的巨大獠牙。冰河期結束後由於氣溫上升，導致牠的數量減少。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "在名为冰河期的时代盛极一时。本人认为严寒的洗翠地区正适合其体质，因而使得它沉睡体内的力量得到觉醒。",
+        "zhHant": "在名為冰河期的時代盛極一時。吾人認為嚴寒的洗翠地區正適合其體質，因而使得牠沉眠體內的力量得到覺醒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "从遥远的过去就存在的宝可梦，甚至在１万年前的冰层中也发现过它。",
+        "zhHant": "很久以前就存在的寶可夢。甚至連１萬年前的冰層裡都能發現牠的存在。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "在１万年前的地层发现了被冰封的象牙猪，而且还因苏醒过来而引发了骚动。",
+        "zhHant": "曾在１萬年前的地層裡發現過冰封狀態的象牙豬，而且還因牠甦醒過來而引起了一陣騷動。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小山猪",
+        "sprite": "220Swinub",
+        "types": [
+          "ice",
+          "ground"
+        ],
+        "typeNames": [
+          "冰",
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "长毛猪",
+        "sprite": "221Piloswine",
+        "types": [
+          "ice",
+          "ground"
+        ],
+        "typeNames": [
+          "冰",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 33,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "象牙猪",
+        "sprite": "473Mamoswine",
+        "types": [
+          "ice",
+          "ground"
+        ],
+        "typeNames": [
+          "冰",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Move",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "mamoswine-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "全球连接的象牙猪",
+      "levelText": "34",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "所有版本",
+      "period": "2010年12月20日~2011年5月31日\n2011年7月1日~2011年8月24日\n2011年10月13日~2012年1月19日\n2011年12月15日~2012年2月26日",
+      "details": "雄性，厚脂肪，连入之森捕捉",
+      "contextLabels": [
+        "冰",
+        "地面"
+      ],
+      "fields": [
+        "全球连接的象牙猪",
+        "34",
+        "主角",
+        "BW",
+        "所有版本",
+        "2010年12月20日~2011年5月31日\n2011年7月1日~2011年8月24日\n2011年10月13日~2012年1月19日\n2011年12月15日~2012年2月26日",
+        "雄性，厚脂肪，连入之森捕捉"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "mamoswine-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "VGC冠军的象牙猪",
+      "levelText": "50",
+      "originalTrainer": "Arash",
+      "games": "XY",
+      "region": "美欧版",
+      "period": "2014年5月3日~2014年6月1日\n2014年7月5日~2014年7月6日",
+      "details": "雄性，异色，厚脂肪，携带讲究围巾",
+      "contextLabels": [
+        "冰",
+        "地面"
+      ],
+      "fields": [
+        "VGC冠军的象牙猪",
+        "50",
+        "Arash",
+        "XY",
+        "美欧版",
+        "2014年5月3日~2014年6月1日\n2014年7月5日~2014年7月6日",
+        "雄性，异色，厚脂肪，携带讲究围巾"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "473Mamoswine Dream.png",
+    "473Mamoswine Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 110,
+      "attack": 130,
+      "defense": 80,
+      "specialAttack": 70,
+      "specialDefense": 60,
+      "speed": 80
+    },
+    "baseStatTotal": 530,
+    "abilityPool": [
+      "迟钝",
+      "雪隐",
+      "厚脂肪"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "象牙猪",
+    "sourceName": "0473-mamoswine.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

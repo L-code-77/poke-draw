@@ -1,0 +1,300 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "hatterene",
+  "nationalDex": 858,
+  "pageTitle": "布莉姆温",
+  "names": {
+    "zh": "布莉姆溫",
+    "ja": "ブリムオン",
+    "en": "Hatterene"
+  },
+  "category": "寂静宝可梦",
+  "types": [
+    "psychic",
+    "fairy"
+  ],
+  "typeNames": [
+    "超能力",
+    "妖精"
+  ],
+  "heightM": 2.1,
+  "weightKg": 5.1,
+  "abilities": [
+    {
+      "name": "治愈之心",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "危险预知",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "魔法镜",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "妖精"
+  ],
+  "catchRate": 45,
+  "baseExperience": 255,
+  "eggCycles": 20,
+  "genderCode": 254,
+  "color": "粉红",
+  "summary": "进化之后的布莉姆温从外观上来看彻底成为了人形的宝可梦，它全身呈现粉红以及白色，外观上看起来就像是戴着帽子、穿着裙子的贵妇，帽子部位延伸出来类似爪子的形状。其实外形大部分是头发聚集成的形状，真正的身体很小。布莉姆温只有雌性，对应的雄性宝可梦为长毛巨魔。超极巨化之后的布莉姆温外表看起来依然是头戴着帽子的人形宝可梦，但是它帽子延伸出来的形状发生了改变，成为了几条触手，脸部的形状以及花纹也发生了一定的变化。",
+  "baseStats": {
+    "values": {
+      "hp": 57,
+      "attack": 90,
+      "defense": 95,
+      "specialAttack": 136,
+      "specialDefense": 103,
+      "speed": 29
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 510
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "由于会朝四周释放足以引起头痛的精神力量，其他生物都躲得远远的。",
+        "zhHant": "由於會朝四周釋放足以引起頭痛的精神力量，其他生物都躲得遠遠的。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "又被称为森林魔女。如果有人大吵大闹，可能会被它用触手上的爪子撕碎。",
+        "zhHant": "又被稱為森林魔女。如果有人大吵大鬧，可能會被牠用觸手上的爪子撕碎。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "若有谁踏进它所栖息的森林，它就会放出光束让对方晕厥，再用以精神力量强化后的爪子将其撕碎。",
+        "zhHant": "只要有誰踏進自己棲息的森林裡，牠就會釋放光束讓對方昏厥，再以精神力量強化爪子後將其撕碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "要小心没有任何生物气息的森林，因为那代表你可能进入了布莉姆温的地盘。",
+        "zhHant": "要小心沒有任何生物氣息的森林，因為那代表你可能進入了布莉姆溫的地盤。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "迷布莉姆",
+        "sprite": "856Hatenna",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "提布莉姆",
+        "sprite": "857Hattrem",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "布莉姆温",
+        "sprite": "858Hatterene",
+        "types": [
+          "psychic",
+          "fairy"
+        ],
+        "typeNames": [
+          "超能力",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 42,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "hatterene-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2022年11月1日至今",
+      "details": null,
+      "contextLabels": [
+        "超能力",
+        "妖精",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "是",
+        "2022年11月1日至今"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "hatterene-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SH",
+      "region": null,
+      "period": "2020年2月7日~2020年2月16日\n2020年2月16日~2020年3月8日\n2020年2月27日~2020年3月1日\n2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日",
+      "details": null,
+      "contextLabels": [
+        "超能力",
+        "妖精",
+        "超极巨化"
+      ],
+      "fields": [
+        "SH",
+        "旷野地带新闻",
+        "是",
+        "2020年2月7日~2020年2月16日\n2020年2月16日~2020年3月8日\n2020年2月27日~2020年3月1日\n2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "hatterene-event-encounter-003",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SH",
+      "region": null,
+      "period": "2020年2月16日~2020年3月8日",
+      "details": null,
+      "contextLabels": [
+        "超能力",
+        "妖精",
+        "超极巨化"
+      ],
+      "fields": [
+        "SH",
+        "旷野地带新闻",
+        "否",
+        "2020年2月16日~2020年3月8日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "hatterene-event-encounter-004",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "闪耀吧，支援手！热身备战最强的超梦！！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年8月18日~2023年9月1日\n2023年9月1日~2023年9月18日",
+      "details": null,
+      "contextLabels": [
+        "超能力",
+        "妖精"
+      ],
+      "fields": [
+        "SV",
+        "闪耀吧，支援手！热身备战最强的超梦！！",
+        "随机",
+        "2023年8月18日~2023年9月1日\n2023年9月1日~2023年9月18日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "858Hatterene.png",
+    "858Hatterene-Gigantamax.png",
+    "858Hatterene Dream.png",
+    "858Hatterene Dream 1.png",
+    "858Hatterene-Gigantamax Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 57,
+      "attack": 90,
+      "defense": 95,
+      "specialAttack": 136,
+      "specialDefense": 103,
+      "speed": 29
+    },
+    "baseStatTotal": 510,
+    "abilityPool": [
+      "治愈之心",
+      "危险预知",
+      "魔法镜"
+    ],
+    "speciesTags": [
+      "gigantamax",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "布莉姆温",
+    "sourceName": "0858-hatterene.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

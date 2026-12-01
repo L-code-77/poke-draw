@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "jellicent",
+  "nationalDex": 593,
+  "pageTitle": "胖嘟嘟",
+  "names": {
+    "zh": "胖嘟嘟",
+    "ja": "ブルンゲル",
+    "en": "Jellicent"
+  },
+  "category": "漂浮宝可梦",
+  "types": [
+    "water",
+    "ghost"
+  ],
+  "typeNames": [
+    "水",
+    "幽灵"
+  ],
+  "heightM": 2.2,
+  "weightKg": 135,
+  "abilities": [
+    {
+      "name": "储水",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "诅咒之躯",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "湿气",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "不定形"
+  ],
+  "catchRate": 60,
+  "baseExperience": 168,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "胖嘟嘟是拥有性别差异的宝可梦。雄性胖嘟嘟的身體是藍色，面有鬍子。雄性有小睫毛和小眼睛，沒有嘴唇。雄性的內觸鬚有菱形，外觸鬚的飾毛更多。雌性的身体是粉色，面有蓬鬆的領。雌性的內觸鬚有條紋。雌性有兩個睫毛和更大的眼睛，嘴唇是心形。",
+  "baseStats": {
+    "values": {
+      "hp": 100,
+      "attack": 60,
+      "defense": 70,
+      "specialAttack": 85,
+      "specialDefense": 105,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 480
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "误入胖嘟嘟住所的船会沉没，船员们的生命也会被吸走。",
+        "zhHant": "誤闖胖嘟嘟居處的船會被弄沉，船員們的生命也會被吸走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "通过吸入体内的海水并用力喷出来前行。非常喜欢生命能量。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "身体几乎都是海水。据说，海底有胖嘟嘟弄沉的船做成的城堡。",
+        "zhHant": "身體的絕大部分都是海水。據說在海底有著胖嘟嘟弄沉的船堆成的城堡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "身体几乎都是海水。据说，海底有胖嘟嘟弄沉的船做成的城堡。",
+        "zhHant": "身體的絕大部分都是海水。據說在海底有著胖嘟嘟弄沉的船堆成的城堡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "误入胖嘟嘟住所的船会沉没，船员们的生命也会被吸走。",
+        "zhHant": "誤闖胖嘟嘟居處的船會被弄沉，船員們的生命也會被吸走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "身体几乎都是海水。据说，海底有胖嘟嘟弄沉的船做成的城堡。",
+        "zhHant": "身體的絕大部分都是海水。據說在海底有著胖嘟嘟弄沉的船堆成的城堡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "误入胖嘟嘟住所的船会沉没，船员们的生命也会被吸走。",
+        "zhHant": "誤闖胖嘟嘟居處的船會被弄沉，船員們的生命也會被吸走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "会缠着豪华客轮或是油轮周围，目的是将猎物拖进海里。",
+        "zhHant": "經常纏著豪華客輪或是油輪不放，目的是把獵物拖進海裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "它是令渔夫恐惧的存在。传说，它会将渔夫拖入海中，夺走对方的性命。",
+        "zhHant": "漁夫們對牠十分恐懼。傳說中牠會把漁夫拖進海裡，奪走他們的性命。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "身体的绝大部分都由与海水相同的成分组成。会把沉船当成自己的城堡。",
+        "zhHant": "身體的絕大部分都由與海水相同的成分組成。會把沉船當成自己的城堡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "每到满月时，胖嘟嘟会成群结队地来到海面上。这么做是为了等待猎物上门。",
+        "zhHant": "每到滿月時，胖嘟嘟會成群結隊地來到海面上。這麼做是為了等待獵物上門。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "轻飘飘",
+        "sprite": "592Frillish",
+        "types": [
+          "water",
+          "ghost"
+        ],
+        "typeNames": [
+          "水",
+          "幽灵"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "胖嘟嘟",
+        "sprite": "593Jellicent",
+        "types": [
+          "water",
+          "ghost"
+        ],
+        "typeNames": [
+          "水",
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 40,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "593Jellicent-Male.png",
+    "593Jellicent-Famale.png",
+    "593Jellicent Dream.png",
+    "593Jellicent-Female Dream.png",
+    "593Jellicent-Male Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 100,
+      "attack": 60,
+      "defense": 70,
+      "specialAttack": 85,
+      "specialDefense": 105,
+      "speed": 60
+    },
+    "baseStatTotal": 480,
+    "abilityPool": [
+      "储水",
+      "诅咒之躯",
+      "湿气"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "胖嘟嘟",
+    "sourceName": "0593-jellicent.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

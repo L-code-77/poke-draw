@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "absol",
+  "nationalDex": 359,
+  "pageTitle": "阿勃梭鲁",
+  "names": {
+    "zh": "阿勃梭鲁",
+    "ja": "アブソル",
+    "en": "Absol"
+  },
+  "category": "灾祸宝可梦",
+  "types": [
+    "dark"
+  ],
+  "typeNames": [
+    "恶"
+  ],
+  "heightM": 1.2,
+  "weightKg": 47,
+  "abilities": [
+    {
+      "name": "压迫感",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "超幸运",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "正义之心",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 30,
+  "baseExperience": 174,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "阿勃梭鲁拥有白色的毛发，没有毛发的部分是灰蓝色的。它有着红色的眼睛，头的右边是一个类似弓的角。超级阿勃梭鲁更加强壮，体内充盈着超级进化的能量，因此全身的体毛都竖了起来。但这并非是翅膀，所以无法飞行。头上的毛遮住了它的左眼。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 130,
+      "defense": 60,
+      "specialAttack": 75,
+      "specialDefense": 60,
+      "speed": 75
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 465
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "因为阿勃梭鲁出现在人们面前的话，就一定会发生地震或海啸等灾害，所以也有灾祸宝可梦的别称。",
+        "zhHant": "每當阿勃梭魯出現在人們面前，就一定會發生地震或海嘯等災害，所以牠也有災禍寶可夢的別稱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "拥有感知自然灾害的力量。栖息在险峻的山岳地带，很少会到山脚下来。",
+        "zhHant": "擁有感知自然災害的力量。棲息在險峻的山岳地帶，很少會到山腳下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "对天空与大地的变化能敏感地察觉，拥有能预知灾害的能力。是能活上100年的长寿宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "如果感觉到灾害的预兆，就会现身，因此被误解为会招来灾祸的宝可梦。",
+        "zhHant": "如果感應到災害的預兆就會現身，因此被誤解為會招來災禍的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "能够预知灾害的到来。据说只有在通知危险的时候才会出现在人们面前。",
+        "zhHant": "能夠預知災害。據說只有在通知危險的時候才會出現在人們面前。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "传说会用角感受到灾难的发生，并逃至深山中。"
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "拥有感知自然灾害的征兆的能力，寿命超过100年。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "传说会用角感受到灾难的发生，并逃至深山中。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "想要将其用角察觉到的灾难向人类通报时，会从深山之中现形。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "能预感到灾害。据说只有在通知危险的时候才会出现在人们面前。",
+        "zhHant": "能夠預知災害。據說只有在通知危險的時候才會出現在人們面前。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "如果感觉到灾害的预兆，就会现身，因此被误解为会招来灾祸的宝可梦。",
+        "zhHant": "如果感應到災害的預兆就會現身，因此被誤解為會招來災禍的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "因为阿勃梭鲁出现在人们面前的话，就一定会发生地震或海啸等灾害，所以也有灾祸宝可梦的别称。",
+        "zhHant": "每當阿勃梭魯出現在人們面前，就一定會發生地震或海嘯等災害，所以牠也有災禍寶可夢的別稱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "拥有感知自然灾害的力量。栖息在险峻的山岳地带，很少会到山脚下来。",
+        "zhHant": "擁有感知自然災害的力量。棲息在險峻的山岳地帶，很少會到山腳下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "在迷信盛行的过去，因被认为会招来灾祸而遭到厌恶，并被赶到深山中去。",
+        "zhHant": "在迷信橫行的過去，因被認為會招來災禍而遭到厭惡，並被趕到了深山中去。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "被认为会带来灾祸，而实际上性格很温和。会向人传递灾害危机的信息。",
+        "zhHant": "被認為會帶來災禍，但實際上性格很溫和。會將災害危機的警訊傳達給人們。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "不祥的只是它的外表。实际上它是会帮忙守护田地，或是告知人们异变的难能可贵的存在。",
+        "zhHant": "牠只有外表看起來不吉祥。其實牠會幫忙守護田地，還會在災害發生時發出警告，是種對人們很有助益的寶可夢。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "老人们称之为灾祸宝可梦，对它很忌惮。但人们对它预知灾害的能力非常感兴趣。",
+        "zhHant": "老人們稱呼牠為災禍寶可夢，對牠十分忌諱。但目前牠預知災害的能力正越來越受到重視。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "如风一般在山野中奔跑。能用它像弓一样的角来感知自然灾害的预兆。",
+        "zhHant": "如風般地奔馳在山野中。形狀如弓的角能夠敏銳感應到自然災害的預兆。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "由于拥有感知危险的能力，因此它被人们误解为是会招来灾祸的宝可梦。",
+        "zhHant": "由於擁有察覺危險的能力，因此牠被人們誤解是會招來災禍的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "能够预知灾害的到来。据说只有在通知危险的时候才会出现在人们面前。",
+        "zhHant": "能夠預知災害。據說只有在通知危險的時候才會出現在人們面前。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "能预感到灾害。据说只有在通知危险的时候才会出现在人们面前。",
+        "zhHant": "能夠預知災害。據說只有在通知危險的時候才會出現在人們面前。",
+        "plain": "（超级阿勃梭鲁）（超级阿勃梭鲁Ｚ）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "阿勃梭鲁",
+        "sprite": "359Absol",
+        "types": [
+          "dark"
+        ],
+        "typeNames": [
+          "恶"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "absol-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ＰＣ5周年的阿勃梭鲁",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "RS",
+      "region": "日版",
+      "period": "2003年4月25日~2003年5月18日",
+      "details": "蛋活动赠送\n该活动共赠送2只：分别学会怨恨和祈愿",
+      "contextLabels": [
+        "恶"
+      ],
+      "fields": [
+        "ＰＣ5周年的阿勃梭鲁",
+        "5",
+        "主角",
+        "RS",
+        "日版",
+        "2003年4月25日~2003年5月18日",
+        "蛋活动赠送\n该活动共赠送2只：分别学会怨恨和祈愿"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "absol-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2004年纽约ＰＣ的阿勃梭鲁",
+      "levelText": "35",
+      "originalTrainer": "PCNYc\nPCNYd",
+      "games": "RS",
+      "region": "美版",
+      "period": "2004年10月10日",
+      "details": null,
+      "contextLabels": [
+        "恶"
+      ],
+      "fields": [
+        "2004年纽约ＰＣ的阿勃梭鲁",
+        "35",
+        "PCNYc\nPCNYd",
+        "RS",
+        "美版",
+        "2004年10月10日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "absol-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "10周年的阿勃梭鲁",
+      "levelText": "70",
+      "originalTrainer": "10 ANIV",
+      "games": "RSEFRLG",
+      "region": "美版",
+      "period": "2006年2月25日~2006年7月23日\n2006年8月8日",
+      "details": null,
+      "contextLabels": [
+        "恶"
+      ],
+      "fields": [
+        "10周年的阿勃梭鲁",
+        "70",
+        "10 ANIV",
+        "RSEFRLG",
+        "美版",
+        "2006年2月25日~2006年7月23日\n2006年8月8日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "359Absol.png",
+    "359Absol-Mega.png",
+    "359Absol-Mega_Z.png",
+    "359Absol Dream.png",
+    "359Absol Dream 1.png",
+    "359Absol Dream 2.png",
+    "359Absol-Mega Dream.png",
+    "359Absol-Mega Dream 1.png",
+    "359Absol-Mega Dream 2.png",
+    "359Absol-Mega Z Dream.png",
+    "359Absol-Mega Z Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 130,
+      "defense": 60,
+      "specialAttack": 75,
+      "specialDefense": 60,
+      "speed": 75
+    },
+    "baseStatTotal": 465,
+    "abilityPool": [
+      "压迫感",
+      "超幸运",
+      "正义之心"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "阿勃梭鲁",
+    "sourceName": "0359-absol.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

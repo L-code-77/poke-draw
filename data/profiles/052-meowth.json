@@ -1,0 +1,660 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "meowth",
+  "nationalDex": 52,
+  "pageTitle": "喵喵",
+  "names": {
+    "zh": "喵喵",
+    "ja": "ニャース",
+    "en": "Meowth"
+  },
+  "category": "妖怪猫宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 0.4,
+  "weightKg": 4.2,
+  "abilities": [
+    {
+      "name": "捡拾",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "技术高手",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "紧张感",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 255,
+  "baseExperience": 69,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "喵喵有着类似猫科动物的外观，与体型小的家猫有着相似的特征。大多数的喵喵都是靠四足行走，然而一些却会凭两只脚的力量行走。牠有着浅黄的毛发，而在尾巴尾端和后爪开始变成褐色。牠那椭圆形的脸蛋与四个突出的猫须连接一起，无鼻孔，有黑与褐的一双耳朵，一个闪闪发亮的椭圆金币贴在额头上。阿罗拉喵喵全身都是灰色，除了耳朵、脚的前半部分和尾巴的一部分是白色的，眼睛也变为半睁，脸上的胡子也变得有些弯曲。伽勒尔喵喵则体毛茂盛，通体为深褐色，眼睛为黄色，瞳孔为白色，后爪、耳朵、头上的金币和尾巴均为黑色，表面看像是咧嘴露出尖牙的样子。它的下巴非常大，甚至直接盖住自己的胸部，而下巴也长满了密密麻麻的毛发。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 35,
+      "specialAttack": 40,
+      "specialDefense": 40,
+      "speed": 90
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 290
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "白天一直在睡觉。一到夜晚眼睛就会放光，在自己的地盘徘徊。",
+        "zhHant": "白天一直都在睡覺。到了晚上眼睛就會發光，在自己的地盤徘徊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "非常喜欢圆圆的东西。每天晚上都会出门去捡掉在地上的硬币并把它们收集起来带回去。",
+        "zhHant": "非常喜歡圓圓的東西。每天晚上都會出門去撿掉在地上的硬幣並把它們收集起來帶回去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "貌似一到晚上就精力充沛。喜欢又圆又亮的东西，发现了就一定要捡走。",
+        "zhHant": "夜裡比白天更有活力。喜歡圓滾滾又會發亮的東西，一看到就會忍不住去撿起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "找到了圆形的东西便会玩得忘了时间，然后会累得睡着。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "很喜欢闪闪发亮的东西。尤其喜欢硬币，总是会捡起后将其藏在某个地方。",
+        "zhHant": "非常喜歡閃閃發亮的東西。尤其是對硬幣情有獨鍾，只要一撿到就會藏在某處。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "最喜欢耀眼发光的物品。当它找到发光物时，不知为何额头上的金币也会跟着发光。",
+        "zhHant": "非常喜歡耀眼的發光物。找到發光物時，不知為何額頭的金幣也會跟著發光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "可以收起尖锐的爪子，蹑手蹑脚悄无声息地行走。不知为何非常喜欢闪闪发亮的硬币。",
+        "zhHant": "可以收起尖銳的爪子，躡手躡腳無聲無息地行走。不知為何非常喜歡閃閃發亮的硬幣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "白天一直在睡觉。一到夜晚眼睛就会放光，在自己的地盘徘徊。",
+        "zhHant": "白天一直都在睡覺。到了晚上眼睛就會發光，在自己的地盤徘徊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "非常喜欢圆圆的东西。每天晚上都会出门去捡掉在地上的硬币并把它们收集起来带回去。",
+        "zhHant": "非常喜歡圓圓的東西。每天晚上都會出門去撿掉在地上的硬幣並把它們收集起來帶回去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "有着半夜活动的习性。找到闪闪发亮的东西时，眼睛也会毫不逊色地闪闪发光。",
+        "zhHant": "有著在夜間活動的習性。找到閃閃發亮的東西時，眼睛會毫不遜色地閃閃發光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "有着半夜活动的习性。找到闪闪发亮的东西时，眼睛也会毫不逊色地闪闪发光。",
+        "zhHant": "有著在夜間活動的習性。找到閃閃發亮的東西時，眼睛會毫不遜色地閃閃發光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "找到了圆形的东西便会玩得忘了时间，然后会累得睡着。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "很喜欢闪闪发亮的东西。尤其喜欢硬币，总是会捡起后将其藏在某个地方。",
+        "zhHant": "非常喜歡閃閃發亮的東西。尤其是對硬幣情有獨鍾，只要一撿到就會藏在某處。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "有着半夜活动的习性。找到闪闪发亮的东西时，眼睛也会毫不逊色地闪闪发光。",
+        "zhHant": "有著在夜間活動的習性。找到閃閃發亮的東西時，眼睛會毫不遜色地閃閃發光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "有着半夜活动的习性。找到闪闪发亮的东西时，眼睛也会毫不逊色地闪闪发光。",
+        "zhHant": "有著在夜間活動的習性。找到閃閃發亮的東西時，眼睛會毫不遜色地閃閃發光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "非常喜欢圆圆的东西。每天晚上都会出门去捡掉在地上的硬币并把它们收集起来带回去。",
+        "zhHant": "非常喜歡圓圓的東西。每天晚上都會出門去撿掉在地上的硬幣並把它們收集起來帶回去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "可以收起尖锐的爪子，蹑手蹑脚悄无声息地行走。不知为何非常喜欢闪闪发亮的硬币。",
+        "zhHant": "可以收起尖銳的爪子，躡手躡腳無聲無息地行走。不知為何非常喜歡閃閃發亮的硬幣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "白天就一直睡啊睡地度过，太阳落山时才开始活动。在夜晚的街道上搜寻硬币。",
+        "zhHant": "總是懶懶地睡著度過白天，太陽下山時才開始活動。會在夜晚的街道上搜尋硬幣。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "非常喜欢闪闪亮亮的东西。经常和黑暗鸦为了争夺猎物而打架。",
+        "zhHant": "非常喜歡亮晶晶的東西。經常和黑暗鴉為了爭奪獵物而打架。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "如果去垃圾场的话，就能看到它和黑暗鸦为争夺发光的东西而激烈打斗的景象。",
+        "zhHant": "只要去垃圾場就能看見牠和黑暗鴉為了爭奪發亮的東西而激烈互鬥的景象。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "非常喜欢硬币。只要给它硬币就能轻易和它亲近，但因为它性情多变，所以不怎么靠得住哦。",
+        "zhHant": "非常喜歡硬幣，只要給牠硬幣就能輕易和牠親近。但因為牠性情善變，所以這招也不是一定有效。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "貌似一到晚上就精力充沛。喜欢又圆又亮的东西，发现了就一定要捡走。",
+        "zhHant": "夜裡比白天更有活力。喜歡圓滾滾又會發亮的東西，一看到就會忍不住去撿起來。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "喜欢收集亮晶晶的东西。当它心情好的时候，会让训练家一起欣赏自己的收藏。",
+        "zhHant": "喜歡收集亮晶晶的東西。當牠心情好的時候，會讓訓練家一起欣賞自己的收藏。",
+        "plain": "（阿羅拉的樣子）（伽勒尔的样子）（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "为了不弄脏额头上的金币，会常常洗脸。和伽勒尔的喵喵关系不好。",
+        "zhHant": "為了不弄髒額頭上的金幣，會常常洗臉。和伽勒爾的喵喵關係不好。",
+        "plain": "（阿羅拉的樣子）（伽勒尔的样子）（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "有着半夜活动的习性。找到闪闪发亮的东西时，眼睛也会毫不逊色地闪闪发光。",
+        "zhHant": "有著在夜間活動的習性。找到閃閃發亮的東西時，眼睛會毫不遜色地閃閃發光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "白天一直在睡觉。一到夜晚眼睛就会放光，在自己的地盘徘徊。",
+        "zhHant": "白天一直都在睡覺。到了晚上眼睛就會發光，在自己的地盤徘徊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "最喜欢耀眼发光的物品。当它找到发光物时，不知为何额头上的金币也会跟着发光。",
+        "zhHant": "非常喜歡耀眼的發光物。找到發光物時，不知為何額頭的金幣也會跟著發光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "很喜欢闪闪发亮的东西。尤其喜欢硬币，总是会捡起后将其藏在某个地方。",
+        "zhHant": "非常喜歡閃閃發亮的東西。尤其是對硬幣情有獨鍾，只要一撿到就會藏在某處。",
+        "plain": "（阿罗拉的样子）（伽勒尔的样子）"
+      }
+    }
+  ],
+  "evolution": null,
+  "eventDistributions": [
+    {
+      "eventId": "meowth-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年5月26日~2020年6月1日",
+      "details": null,
+      "contextLabels": [
+        "一般",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "是",
+        "2020年5月26日~2020年6月1日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "meowth-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2022年1月1日~2022年1月9日",
+      "details": null,
+      "contextLabels": [
+        "一般",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2022年1月1日~2022年1月9日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "meowth-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "对战之旅的喵喵",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "FRLG",
+      "region": "日版",
+      "period": "2004年3月21日~2004年4月4日",
+      "details": "蛋，花瓣舞",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "对战之旅的喵喵",
+        "5",
+        "主角",
+        "FRLG",
+        "日版",
+        "2004年3月21日~2004年4月4日",
+        "蛋，花瓣舞"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "meowth-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可公园的喵喵",
+      "levelText": "5",
+      "originalTrainer": "ポケパーク",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2005年3月18日~2005年5月8日",
+      "details": "携带闪亮邮件",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "宝可公园的喵喵",
+        "5",
+        "ポケパーク",
+        "RSEFRLG",
+        "日版",
+        "2005年3月18日~2005年5月8日",
+        "携带闪亮邮件"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "meowth-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的喵喵",
+      "levelText": "10",
+      "originalTrainer": "トウキョー\nオーサカ\nナゴヤ\nフクオカ\nヨコハマ\nサッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年1月14日~2006年1月29日",
+      "details": null,
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的喵喵",
+        "10",
+        "トウキョー\nオーサカ\nナゴヤ\nフクオカ\nヨコハマ\nサッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年1月14日~2006年1月29日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "meowth-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦牧场的喵喵",
+      "levelText": "21",
+      "originalTrainer": "ゆっきーな",
+      "games": "DPPt",
+      "region": "日版",
+      "period": "2008年12月9日~2008年12月22日",
+      "details": "雌性，开朗，携带粉红头巾",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "宝可梦牧场的喵喵",
+        "21",
+        "ゆっきーな",
+        "DPPt",
+        "日版",
+        "2008年12月9日~2008年12月22日",
+        "雌性，开朗，携带粉红头巾"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "meowth-gift-007",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "喵喵节的喵喵",
+      "levelText": "10",
+      "originalTrainer": "オーサカ",
+      "games": "DPPt",
+      "region": "日版",
+      "period": "2009年3月20日~2009年4月12日",
+      "details": "雄性，开朗，携带护符金币",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "喵喵节的喵喵",
+        "10",
+        "オーサカ",
+        "DPPt",
+        "日版",
+        "2009年3月20日~2009年4月12日",
+        "雄性，开朗，携带护符金币"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "meowth-gift-008",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "火箭队的喵喵",
+      "levelText": "15",
+      "originalTrainer": "Rだん\n로켓단\nROCKET",
+      "games": "BWB2W2",
+      "region": "日韩欧版",
+      "period": "2012年12月7日~2013年1月10日B2W2\n2013年5月10日~2013年6月9日B2W2\n2013年7月13日~2013年7月14日BWB2W2",
+      "details": "雄性，唱歌，携带烟雾球",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "火箭队的喵喵",
+        "15",
+        "Rだん\n로켓단\nROCKET",
+        "BWB2W2",
+        "日韩欧版",
+        "2012年12月7日~2013年1月10日B2W2\n2013年5月10日~2013年6月9日B2W2\n2013年7月13日~2013年7月14日BWB2W2",
+        "雄性，唱歌，携带烟雾球"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "meowth-gift-009",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "麦当劳的喵喵",
+      "levelText": "20",
+      "originalTrainer": "HAPPY",
+      "games": "XYORAS",
+      "region": "欧版",
+      "period": "2016年8月19日~2017年2月28日",
+      "details": "欢乐时光",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "麦当劳的喵喵",
+        "20",
+        "HAPPY",
+        "XYORAS",
+        "欧版",
+        "2016年8月19日~2017年2月28日",
+        "欢乐时光"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "meowth-gift-010",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "超极巨化的喵喵",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "SWSH",
+      "region": "所有版本",
+      "period": "2019年11月15日~2020年1月15日",
+      "details": "超极巨化，不可进化",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "超极巨化的喵喵",
+        "5",
+        "主角",
+        "SWSH",
+        "所有版本",
+        "2019年11月15日~2020年1月15日",
+        "超极巨化，不可进化"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "meowth-gift-011",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "隐藏特性的伽勒尔喵喵",
+      "levelText": "15",
+      "originalTrainer": "主角",
+      "games": "SWSH",
+      "region": "所有版本",
+      "period": "2020年6月12日~2020年6月16日",
+      "details": "伽勒尔的样子，紧张感",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "隐藏特性的伽勒尔喵喵",
+        "15",
+        "主角",
+        "SWSH",
+        "所有版本",
+        "2020年6月12日~2020年6月16日",
+        "伽勒尔的样子，紧张感"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "052Meowth.png",
+    "052Meowth-Alola.png",
+    "052Meowth-Galar.png",
+    "052Meowth-Gigantamax.png",
+    "052Meowth Dream.png",
+    "052Meowth Dream 1.png",
+    "052Meowth Dream 2.png",
+    "052Meowth Dream 3.png",
+    "052Meowth Dream 4.png",
+    "052Meowth Dream 5.png",
+    "052Meowth Dream 6.png",
+    "052Meowth Dream 7.png",
+    "052Meowth Dream 8.png",
+    "052Meowth Dream 9.png",
+    "052Meowth Dream 10.png",
+    "052Meowth Dream 11.png",
+    "052Meowth Dream 12.png",
+    "052Meowth Dream 13.png",
+    "052Meowth Dream 14.png",
+    "052Meowth Dream 15.png",
+    "052Meowth-Gigantamax Dream.png",
+    "052Meowth-Alola Dream.png",
+    "052Meowth-Alola Dream 1.png",
+    "052Meowth-Galar Dream.png",
+    "052Meowth-Galar Dream 1.png",
+    "052Meowth-Galar Dream 2.png",
+    "052Meowth-Galar Dream 3.png",
+    "052Meowth-Galar Dream 4.png",
+    "052Meowth-Galar Dream 5.png",
+    "052Meowth-Galar Dream 6.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 35,
+      "specialAttack": 40,
+      "specialDefense": 40,
+      "speed": 90
+    },
+    "baseStatTotal": 290,
+    "abilityPool": [
+      "捡拾",
+      "技术高手",
+      "紧张感"
+    ],
+    "speciesTags": [
+      "gigantamax",
+      "regional-form",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "喵喵",
+    "sourceName": "0052-meowth.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

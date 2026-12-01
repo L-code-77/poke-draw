@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "swellow",
+  "nationalDex": 277,
+  "pageTitle": "大王燕",
+  "names": {
+    "zh": "大王燕",
+    "ja": "オオスバメ",
+    "en": "Swellow"
+  },
+  "category": "燕子宝可梦",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "typeNames": [
+    "一般",
+    "飞行"
+  ],
+  "heightM": 0.7,
+  "weightKg": 19.8,
+  "abilities": [
+    {
+      "name": "毅力",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "胆量",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 45,
+  "baseExperience": 162,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "大王燕是一种类似家燕的宝可梦，羽毛颜色主要为墨蓝色，颈、尾尖和额头上有朱红色的纹路，而肚子则为白色。2根尾羽笔直地竖起就是健康的证明。它的爪子是红色的，而喙是黄色。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 85,
+      "defense": 60,
+      "specialAttack": 75,
+      "specialDefense": 50,
+      "speed": 125
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 455
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "会盘旋在遥远的高空，发现猎物后就会俯冲而下，用脚爪紧紧抓住猎物令其无法逃脱。",
+        "zhHant": "會盤旋在遙遠的高空，發現獵物後就會俯衝而下，用腳爪緊緊抓住獵物令其無法逃脫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "不会疏于修整自己那光鲜的羽毛。２只大王燕聚集在一起后，一定会把对方的羽毛修整得更漂亮。",
+        "zhHant": "從不會疏於修整自己光鮮的羽毛。２隻大王燕聚集在一起時，一定會互相把對方的羽毛修整得更漂亮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "从遥远的高空俯冲而下，被盯上的猎物绝对无法逃脱。为了寻找温暖的土地而不断移动。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "２根尾羽笔直地竖起就是健康的证明。会在空中优雅地飞来飞去。",
+        "zhHant": "２根尾羽筆直豎起就是健康的證明。會在空中優雅地飛來飛去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "边在高空盘旋边搜寻猎物，发现猎物后会头朝下急速俯冲将其捕获。",
+        "zhHant": "會盤旋於高空尋找獵物，發現目標後會倒轉身體俯衝而下將其捕獲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "发现居住在森林里的猎物后，就会从高空俯冲而下。会用锋利的爪子捕捉猎物。",
+        "zhHant": "發現居住在森林裡的獵物時，會從高空俯衝而下。用鋒利的爪子捕捉獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "边在高空盘旋边搜寻猎物，发现猎物后会头朝下急速俯冲将其捕获。",
+        "zhHant": "會盤旋於高空尋找獵物，發現目標後會倒轉身體俯衝而下將其捕獲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "边在高空盘旋边搜寻猎物，发现猎物后会头朝下急速俯冲将其捕获。",
+        "zhHant": "會盤旋於高空尋找獵物，發現目標後會倒轉身體俯衝而下將其捕獲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "２根尾羽笔直地竖起就是健康的证明。会在空中优雅地飞来飞去。",
+        "zhHant": "２根尾羽筆直豎起就是健康的證明。會在空中優雅地飛來飛去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "发现居住在森林里的猎物后，就会从高空俯冲而下。会用锋利的爪子捕捉猎物。",
+        "zhHant": "發現居住在森林裡的獵物時，會從高空俯衝而下。用鋒利的爪子捕捉獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会盘旋在遥远的高空，发现猎物后就会俯冲而下，用脚爪紧紧抓住猎物令其无法逃脱。",
+        "zhHant": "會盤旋在遙遠的高空，發現獵物後就會俯衝而下，用腳爪緊緊抓住獵物令其無法逃脫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "不会疏于修整自己那光鲜的羽毛。２只大王燕聚集在一起后，一定会把对方的羽毛修整得更漂亮。",
+        "zhHant": "從不會疏於修整自己光鮮的羽毛。２隻大王燕聚集在一起時，一定會互相把對方的羽毛修整得更漂亮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "边在高空盘旋边搜寻猎物，发现猎物后会头朝下急速俯冲将其捕获。",
+        "zhHant": "會盤旋於高空尋找獵物，發現目標後會倒轉身體俯衝而下將其捕獲。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "傲骨燕",
+        "sprite": "276Taillow",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "大王燕",
+        "sprite": "277Swellow",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 22,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "277Swellow Dream.png",
+    "277Swellow Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 85,
+      "defense": 60,
+      "specialAttack": 75,
+      "specialDefense": 50,
+      "speed": 125
+    },
+    "baseStatTotal": 455,
+    "abilityPool": [
+      "毅力",
+      "胆量"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "大王燕",
+    "sourceName": "0277-swellow.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

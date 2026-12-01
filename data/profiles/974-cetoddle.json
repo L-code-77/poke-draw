@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "cetoddle",
+  "nationalDex": 974,
+  "pageTitle": "走鲸",
+  "names": {
+    "zh": "走鯨",
+    "ja": "アルクジラ",
+    "en": "Cetoddle"
+  },
+  "category": "陆鲸宝可梦",
+  "types": [
+    "ice"
+  ],
+  "typeNames": [
+    "冰"
+  ],
+  "heightM": 1.2,
+  "weightKg": 45,
+  "abilities": [
+    {
+      "name": "厚脂肪",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "雪隐",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "强行",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 150,
+  "baseExperience": null,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "走鲸在寒冷地带会组成约五只的群体来生活。自远古时代由大海上岸后，它就开始在陆地上生活，似乎与吼吼鲸是相近的物种。它喜欢雪或冰所包含的矿物质。\n{|class=\"bd-冰 bgl-冰 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-冰 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-冰 bw-2\"|64px||class=\"bgwhite roundy bl-冰 bw-2\"|64px||class=\"bgwhite roundy bl-冰 bw-2\"|64px||class=\"bgwhite roundy bl-冰 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 108,
+      "attack": 68,
+      "defense": 45,
+      "specialAttack": 30,
+      "specialDefense": 40,
+      "speed": 43
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 334
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "自远古时代由大海上岸后，就开始在陆地上生活。似乎与吼吼鲸是相近的物种。",
+        "zhHant": "遠古時代自大海上岸後，就開始在陸地上生活。似乎與吼吼鯨是相近的物種。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "在寒冷地带会组成约５只的群体来生活。喜欢雪或冰所包含的矿物质。",
+        "zhHant": "在寒冷地帶會組成約５隻規模的群體來生活。喜歡雪或冰所含的礦物質。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "走鲸",
+        "sprite": "974Cetoddle",
+        "types": [
+          "ice"
+        ],
+        "typeNames": [
+          "冰"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "浩大鲸",
+        "sprite": "975Cetitan",
+        "types": [
+          "ice"
+        ],
+        "typeNames": [
+          "冰"
+        ],
+        "evolutionMethod": {
+          "type": "Item",
+          "level": null,
+          "item": "冰之石",
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "974Cetoddle Dream.png",
+    "974Cetoddle Dream 1.png",
+    "974Cetoddle Dream 2.png",
+    "974Cetoddle Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 108,
+      "attack": 68,
+      "defense": 45,
+      "specialAttack": 30,
+      "specialDefense": 40,
+      "speed": 43
+    },
+    "baseStatTotal": 334,
+    "abilityPool": [
+      "厚脂肪",
+      "雪隐",
+      "强行"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "走鲸",
+    "sourceName": "0974-cetoddle.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

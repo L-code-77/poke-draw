@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "hariyama",
+  "nationalDex": 297,
+  "pageTitle": "铁掌力士",
+  "names": {
+    "zh": "铁掌力士",
+    "ja": "ハリテヤマ",
+    "en": "Hariyama"
+  },
+  "category": "猛推宝可梦",
+  "types": [
+    "fighting"
+  ],
+  "typeNames": [
+    "格斗"
+  ],
+  "heightM": 2.3,
+  "weightKg": 253.8,
+  "abilities": [
+    {
+      "name": "厚脂肪",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "毅力",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "强行",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "人型"
+  ],
+  "catchRate": 200,
+  "baseExperience": 184,
+  "eggCycles": 20,
+  "genderCode": 63,
+  "color": "褐",
+  "summary": "铁掌力士的身体比较胖，肥大的身体里面全是肌肉块，如果使劲将力量聚集到全身的话，肌肉就会变得和岩石一样坚硬。它的腿变成了深蓝色，腰部有花瓣状结构。手是褐色的。",
+  "baseStats": {
+    "values": {
+      "hp": 144,
+      "attack": 120,
+      "defense": 60,
+      "specialAttack": 40,
+      "specialDefense": 60,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 474
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "会在各种地方刻苦练习巴掌招式。如果受到它强烈的巴掌攻击，就算是电线杆也会被一掌劈成两段。",
+        "zhHant": "會在各種地方刻苦練習推掌招式。如果受到牠強烈的推掌攻擊，就算是電線桿也會被一掌劈成兩段。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "肥大的身体里面全是肌肉块。如果使劲将力量聚集到全身的话，肌肉就会变得和岩石一样坚硬。",
+        "zhHant": "肥大的身體裡面全是肌肉。如果使勁將力量灌注到全身，肌肉就會變得和岩石一樣堅硬。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "具有马上就想跟人较量力气的习性。它曾经站在铁道上，将奔驰而来的列车用猛推挡了下来。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "会用双脚跺地积蓄力量。一巴掌就能打飞１０吨重的卡车。",
+        "zhHant": "會用雙腳跺地積蓄力量。一掌就能打飛１０噸重的卡車。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "非常喜欢和体型很大的宝可梦们比试力气。一巴掌就能打飞卡车。",
+        "zhHant": "非常喜歡和體型大的寶可夢們比力氣。一掌就能打飛卡車。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "喜欢和对手比试力气，它拥有的力量足以一掌挡下迎面驶来的列车。",
+        "zhHant": "最喜歡和對手比力氣。擁有的力量足以一掌擋下迎面馳來的列車。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "非常喜欢和体型很大的宝可梦们比试力气。一巴掌就能打飞卡车。",
+        "zhHant": "非常喜歡和體型大的寶可夢們比力氣。一掌就能打飛卡車。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "非常喜欢和体型很大的宝可梦们比试力气。一巴掌就能打飞卡车。",
+        "zhHant": "非常喜歡和體型大的寶可夢們比力氣。一掌就能打飛卡車。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会用双脚跺地积蓄力量。一巴掌就能打飞１０吨重的卡车。",
+        "zhHant": "會用雙腳跺地積蓄力量。一掌就能打飛１０噸重的卡車。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "非常喜欢和体型很大的宝可梦们比试力气。一巴掌就能打飞卡车。",
+        "zhHant": "非常喜歡和體型大的寶可夢們比力氣。一掌就能打飛卡車。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会在各种地方刻苦练习巴掌招式。如果受到它强烈的巴掌攻击，就算是电线杆也会被一掌劈成两段。",
+        "zhHant": "會在各種地方刻苦練習推掌招式。如果受到牠強烈的推掌攻擊，就算是電線桿也會被一掌劈成兩段。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "肥大的身体里面全是肌肉块。如果使劲将力量聚集到全身的话，肌肉就会变得和岩石一样坚硬。",
+        "zhHant": "肥大的身體裡面全是肌肉。如果使勁將力量灌注到全身，肌肉就會變得和岩石一樣堅硬。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "因怪力而为人所知，但上了年纪后就会停止战斗，转而负责训练幕下力士。",
+        "zhHant": "因怪力而為人所知，但上了年紀後就會放棄戰鬥，轉而負責訓練幕下力士。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "有着一巴掌能把卡车打飞那种程度的怪力，非常喜欢比力气。",
+        "zhHant": "擁有一巴掌就能把貨車打飛的怪力，最喜歡和對手比力氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "虽然喜欢比试力气，但心地和善且注重礼仪，会慰劳自己的对战对手。",
+        "zhHant": "雖然喜歡和對手比力氣，但心地善良且注重禮儀，會慰勞與自己對戰的對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "体型粗壮的铁掌力士未必强大。即便身型矮小，也有身轻如燕，擅长巧力的铁掌力士。",
+        "zhHant": "體型壯碩的鐵掌力士未必就很強。也有體型雖小，但身輕如燕且技巧高超的鐵掌力士存在。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "非常喜欢和体型很大的宝可梦们比试力气。一巴掌就能打飞卡车。",
+        "zhHant": "非常喜歡和體型大的寶可夢們比力氣。一掌就能打飛卡車。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "喜欢和对手比试力气，它拥有的力量足以一掌挡下迎面驶来的列车。",
+        "zhHant": "最喜歡和對手比力氣。擁有的力量足以一掌擋下迎面馳來的列車。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会用双脚跺地积蓄力量。一巴掌就能打飞１０吨重的卡车。",
+        "zhHant": "會用雙腳跺地積蓄力量。一掌就能打飛１０噸重的卡車。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "幕下力士",
+        "sprite": "296Makuhita",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "铁掌力士",
+        "sprite": "297Hariyama",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 24,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "297Hariyama Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 144,
+      "attack": 120,
+      "defense": 60,
+      "specialAttack": 40,
+      "specialDefense": 60,
+      "speed": 50
+    },
+    "baseStatTotal": 474,
+    "abilityPool": [
+      "厚脂肪",
+      "毅力",
+      "强行"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "铁掌力士",
+    "sourceName": "0297-hariyama.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

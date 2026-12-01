@@ -1,0 +1,362 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "weavile",
+  "nationalDex": 461,
+  "pageTitle": "玛狃拉",
+  "names": {
+    "zh": "玛狃拉",
+    "ja": "マニューラ",
+    "en": "Weavile"
+  },
+  "category": "钩爪宝可梦",
+  "types": [
+    "dark",
+    "ice"
+  ],
+  "typeNames": [
+    "恶",
+    "冰"
+  ],
+  "heightM": 1.1,
+  "weightKg": 34,
+  "abilities": [
+    {
+      "name": "压迫感",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "顺手牵羊",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 199,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黑",
+  "summary": "玛狃拉总是一副凶神惡煞的樣子，額頭上镶嵌着椭圆形的金黄色玉石。它有着鲜红色宽羽毛组成的头冠、脖领和尾巴，每只耳朵上也有一根单薄的羽毛。身體主要是深灰色，眼珠呈紅色，嘴邊露出一些尖牙，手掌和腳趾頭是白色的，它也擁有尖銳的爪子。雌性玛狃拉的耳毛更小。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 120,
+      "defense": 65,
+      "specialAttack": 45,
+      "specialDefense": 85,
+      "speed": 125
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 510
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "生活在寒冷地方的宝可梦。４到５只组成一个团队，以出色的合作来追捕猎物。",
+        "zhHant": "在寒冷地帶生活的寶可夢。會由４、５隻組成團隊，合作無間地追捕獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "会用锐利的爪子在树木和冰块表面刻下不可思议的图形，以此向伙伴传递暗号。",
+        "zhHant": "會用爪子在樹或冰的表面留下奇妙的記號，藉此向夥伴傳遞暗號。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "进化后变得更加狡猾，会通过用爪子在石头上留下记号来与伙伴交流。",
+        "zhHant": "進化後變得更加狡詐，會用爪子在石頭上留下記號和夥伴交流。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "进化后变得更加狡猾，会通过用爪子在石头上留下记号来与伙伴交流。",
+        "zhHant": "進化後變得更加狡詐，會用爪子在石頭上留下記號和夥伴交流。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "栖息在经常下雪的地方。用爪子在树木上画记号，向伙伴传递暗号。",
+        "zhHant": "棲息在常下雪的地方。會用爪子在樹上做記號，向夥伴傳遞暗號。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "用爪子在石头上留下标记与同伴交流，通过联合行动追剿猎物。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "栖息在经常下雪的地方。用爪子在树木上画记号，向伙伴传递暗号。",
+        "zhHant": "棲息在常下雪的地方。會用爪子在樹上做記號，向夥伴傳遞暗號。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "生活在寒冷地方的宝可梦。４到５只组成一个团队，以出色的合作来追捕猎物。",
+        "zhHant": "在寒冷地帶生活的寶可夢。會由４、５隻組成團隊，合作無間地追捕獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "栖息在经常下雪的地方。用爪子在树木上画记号，向伙伴传递暗号。",
+        "zhHant": "棲息在常下雪的地方。會用爪子在樹上做記號，向夥伴傳遞暗號。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "生活在寒冷地方的宝可梦。４到５只组成一个团队，以出色的合作来追捕猎物。",
+        "zhHant": "在寒冷地帶生活的寶可夢。會由４、５隻組成團隊，合作無間地追捕獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "４～５只一组进行行动。在岩石和树木上留下记号，以团队合作捕杀猎物。",
+        "zhHant": "４～５隻一組行動。在岩石和樹木上留下記號，以團隊合作捕殺獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "生活在寒冷的地方，在阿罗拉以六尾和穿山鼠为主要食物。伙伴之间会认真地分配猎物。",
+        "zhHant": "生活在寒冷的地方，在阿羅拉以六尾和穿山鼠為主食。捕獲的獵物會和同伴們公平地分享。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "１只负责绊住穿山鼠的脚，将其翻过来后，另１只用锐利的爪子给予致命一击。",
+        "zhHant": "一隻負責絆住穿山鼠的腳，讓牠翻過來。另一隻則用銳利的爪子給予致命一擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "变聪明了，不会因为食物的分配而打架。如果被它的爪子勾到就会冻伤。",
+        "zhHant": "變得比較聰明，不再為了爭奪食物而打架。要是被牠的爪子抓到就會凍傷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "成群结队袭击猎物。通过团队合作，连象牙猪那样强大的对手也能轻松解决。",
+        "zhHant": "成群結隊襲擊獵物。透過團隊合作，連象牙豬那樣強大的對手也能輕鬆解決。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "通过用爪子留下记号来与伙伴联络。据说记号的种类有５００种以上。",
+        "zhHant": "透過用爪子留下記號來與夥伴聯絡。據說記號的種類有５００種以上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "生活在寒冷地方的宝可梦。４到５只组成一个团队，以出色的合作来追捕猎物。",
+        "zhHant": "在寒冷地帶生活的寶可夢。會由４、５隻組成團隊，合作無間地追捕獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "会用锐利的爪子在树木和冰块表面刻下不可思议的图形，以此向伙伴传递暗号。",
+        "zhHant": "會用爪子在樹或冰的表面留下奇妙的記號，藉此向夥伴傳遞暗號。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "会在首领的统率下集结成群追捕猎物。狡猾程度更甚进化之前，本人认为此进化亦使大脑更为发达。",
+        "zhHant": "會在首領的統率下集結成群追捕獵物。比狃拉更加狡猾，吾人認為此乃因其進化促進了大腦的發達。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "进化后变得更加狡猾，会通过用爪子在石头上留下记号来与伙伴交流。",
+        "zhHant": "進化後變得更加狡詐，會用爪子在石頭上留下記號和夥伴交流。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "４～５只一组进行行动。在岩石和树木上留下记号，以团队合作捕杀猎物。",
+        "zhHant": "４～５隻一組行動。在岩石和樹木上留下記號，以團隊合作捕殺獵物。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "狃拉",
+        "sprite": "215Sneasel",
+        "types": [
+          "dark",
+          "ice"
+        ],
+        "typeNames": [
+          "恶",
+          "冰"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "玛狃拉",
+        "sprite": "461Weavile",
+        "types": [
+          "dark",
+          "ice"
+        ],
+        "typeNames": [
+          "恶",
+          "冰"
+        ],
+        "evolutionMethod": {
+          "type": "Held",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "weavile-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "世锦赛的玛狃拉",
+      "levelText": "30",
+      "originalTrainer": "WORLD09",
+      "games": "DPPt",
+      "region": "所有版本",
+      "period": "2009年8月15日",
+      "details": "雄性，携带气势披带",
+      "contextLabels": [
+        "恶",
+        "冰"
+      ],
+      "fields": [
+        "世锦赛的玛狃拉",
+        "30",
+        "WORLD09",
+        "DPPt",
+        "所有版本",
+        "2009年8月15日",
+        "雄性，携带气势披带"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "weavile-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "赤日的玛狃拉",
+      "levelText": "48",
+      "originalTrainer": "アカギ",
+      "games": "ORAS",
+      "region": "所有版本",
+      "period": "2016年10月1日~2016年11月11日",
+      "details": "雄性，携带文柚果",
+      "contextLabels": [
+        "恶",
+        "冰"
+      ],
+      "fields": [
+        "赤日的玛狃拉",
+        "48",
+        "アカギ",
+        "ORAS",
+        "所有版本",
+        "2016年10月1日~2016年11月11日",
+        "雄性，携带文柚果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "461Weavile Dream.png",
+    "461Weavile Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 120,
+      "defense": 65,
+      "specialAttack": 45,
+      "specialDefense": 85,
+      "speed": 125
+    },
+    "baseStatTotal": 510,
+    "abilityPool": [
+      "压迫感",
+      "顺手牵羊"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "玛狃拉",
+    "sourceName": "0461-weavile.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

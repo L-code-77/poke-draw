@@ -1,0 +1,338 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "barboach",
+  "nationalDex": 339,
+  "pageTitle": "泥泥鳅",
+  "names": {
+    "zh": "泥泥鳅",
+    "ja": "ドジョッチ",
+    "en": "Barboach"
+  },
+  "category": "须鱼宝可梦",
+  "types": [
+    "water",
+    "ground"
+  ],
+  "typeNames": [
+    "水",
+    "地面"
+  ],
+  "heightM": 0.4,
+  "weightKg": 1.9,
+  "abilities": [
+    {
+      "name": "迟钝",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "危险预知",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "湿润之躯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中2"
+  ],
+  "catchRate": 190,
+  "baseExperience": 92,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "泥泥鳅的身体呈浅灰色，两侧有锯齿状的黑色花纹。牠的眼睛很小，嘴巴为浅蓝色，上面长着两根细长的胡子。牠的鱼鳍均为圆形，呈浅蓝色，胸鳍和背鳍上有黑点，尾鳍则没有。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 48,
+      "defense": 43,
+      "specialAttack": 46,
+      "specialDefense": 41,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 288
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "敏感的胡子是灵敏的雷达。会从泥巴里只伸出２根胡子，等着猎物靠近自己。",
+        "zhHant": "靈敏的鬍鬚是優秀的雷達。會從泥巴裡只伸出２根鬍鬚，等待獵物靠近。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "身上覆盖着黏糊糊的膜，所以就算被敌人捉住也可以哧溜一下挣脱出来。粘液干掉后身体就会变弱。",
+        "zhHant": "身體覆蓋著黏黏的膜，即使被敵人抓住也能滑溜溜地掙脫出來。一旦黏液乾掉，身體就會衰弱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "包住全身的黏滑粘膜，具有能阻绝泥水里的微生物进入体内的作用。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "会用２根长长的胡须探索浑浊的河底。用湿滑的粘膜保护着身体。",
+        "zhHant": "會用２根長長的鬍鬚探索渾濁的河底。用濕滑的黏膜保護著身體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "全身覆盖着黏糊糊的体液，所以就算被捉住也可以哧溜一下挣脱出来。",
+        "zhHant": "全身覆蓋著黏黏的體液，即使被抓住也能滑溜溜地掙脫出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "胡子是灵敏的雷达。即使是在浑水中也能靠胡子来找出食物。",
+        "zhHant": "鬍鬚是優秀的雷達。即使是在混濁的水裡，也能靠鬍鬚來找出食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "身体滑溜溜的很难抓住。某个地区流传着泥泥鳅是由泥土凝结而成的说法。",
+        "zhHant": "身體滑溜溜的很難抓住。某個地區流傳著泥泥鰍是由泥土凝結而成的說法。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "泥泥鳅的两根胡子就像人类的舌头一样，能感知食物的味道。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "身体滑溜溜的很难抓住。某个地区流传着泥泥鳅是由泥土凝结而成的说法。",
+        "zhHant": "身體滑溜溜的很難抓住。某個地區流傳著泥泥鰍是由泥土凝結而成的說法。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "身体滑溜溜的很难抓住。某个地区流传着泥泥鳅是由泥土凝结而成的说法。",
+        "zhHant": "身體滑溜溜的很難抓住。某個地區流傳著泥泥鰍是由泥土凝結而成的說法。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "全身覆盖着黏糊糊的体液，所以就算被捉住也可以哧溜一下挣脱出来。",
+        "zhHant": "全身覆蓋著黏黏的體液，即使被抓住也能滑溜溜地掙脫出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "胡子是灵敏的雷达。即使是在浑水中也能靠胡子来找出食物。",
+        "zhHant": "鬍鬚是優秀的雷達。即使是在混濁的水裡，也能靠鬍鬚來找出食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "敏感的胡子是灵敏的雷达。会从泥巴里只伸出２根胡子，等着猎物靠近自己。",
+        "zhHant": "靈敏的鬍鬚是優秀的雷達。會從泥巴裡只伸出２根鬍鬚，等待獵物靠近。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "身上覆盖着黏糊糊的膜，所以就算被敌人捉住也可以哧溜一下挣脱出来。粘液干掉后身体就会变弱。",
+        "zhHant": "身體覆蓋著黏黏的膜，即使被敵人抓住也能滑溜溜地掙脫出來。一旦黏液乾掉，身體就會衰弱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "２根胡子是灵敏的雷达。即使在泥泞浑浊的水中，也能侦查到猎物的位置。",
+        "zhHant": "２根鬍子是靈敏的雷達。即使在因為泥濘而渾濁的水中，也能偵查到獵物的位置。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "滑溜溜的身体很难抓牢。甚至因此诞生了比试徒手捕捉量的节日。",
+        "zhHant": "滑溜溜的身體很難抓住。有的祭典甚至會舉辦看能徒手捉住多少隻的比賽。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "全身滑腻腻的。即使被鸟宝可梦啄到，也能哧溜一下滑着逃走。",
+        "zhHant": "全身黏黏滑滑的，就算被鳥寶可夢啄到，也可以馬上滑開溜走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "胡子上布满神经。能像人类的鼻子和舌头那样感知气味和味道。",
+        "zhHant": "鬍鬚上滿是神經，能像人類的鼻子和舌頭那樣感知氣味和味道。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "身体滑溜溜的很难抓住。某个地区流传着泥泥鳅是由泥土凝结而成的说法。",
+        "zhHant": "身體滑溜溜的很難抓住。某個地區流傳著泥泥鰍是由泥土凝結而成的說法。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会用２根长长的胡须探索浑浊的河底。用湿滑的粘膜保护着身体。",
+        "zhHant": "會用２根長長的鬍鬚探索渾濁的河底。用濕滑的黏膜保護著身體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "全身覆盖着黏糊糊的体液，所以就算被捉住也可以哧溜一下挣脱出来。",
+        "zhHant": "全身覆蓋著黏黏的體液，即使被抓住也能滑溜溜地掙脫出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "胡子是灵敏的雷达。即使是在浑水中也能靠胡子来找出食物。",
+        "zhHant": "鬍鬚是優秀的雷達。即使是在混濁的水裡，也能靠鬍鬚來找出食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "以水质混浊的沼泽为居所，藏身于浊水之中躲避天敌的视线。体表的黏液使得它很难用手抓住。",
+        "zhHant": "以水質混濁的沼澤為居所，藏身於濁水之中躲避天敵的視線。體表的黏液使得牠很難用手抓住。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "２根胡子是灵敏的雷达。即使在泥泞浑浊的水中，也能侦查到猎物的位置。",
+        "zhHant": "２根鬍子是靈敏的雷達。即使在因為泥濘而渾濁的水中，也能偵查到獵物的位置。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会用２根长长的胡须探索浑浊的河底。用湿滑的粘膜保护着身体。",
+        "zhHant": "會用２根長長的鬍鬚探索渾濁的河底。用濕滑的黏膜保護著身體。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "泥泥鳅",
+        "sprite": "339Barboach",
+        "types": [
+          "water",
+          "ground"
+        ],
+        "typeNames": [
+          "水",
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "鲶鱼王",
+        "sprite": "340Whiscash",
+        "types": [
+          "water",
+          "ground"
+        ],
+        "typeNames": [
+          "水",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "339Barboach Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 48,
+      "defense": 43,
+      "specialAttack": 46,
+      "specialDefense": 41,
+      "speed": 60
+    },
+    "baseStatTotal": 288,
+    "abilityPool": [
+      "迟钝",
+      "危险预知",
+      "湿润之躯"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "泥泥鳅",
+    "sourceName": "0339-barboach.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

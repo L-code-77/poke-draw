@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "brambleghast",
+  "nationalDex": 947,
+  "pageTitle": "怖纳噬草",
+  "names": {
+    "zh": "怖納噬草",
+    "ja": "アノホラグサ",
+    "en": "Brambleghast"
+  },
+  "category": "滚草宝可梦",
+  "types": [
+    "grass",
+    "ghost"
+  ],
+  "typeNames": [
+    "草",
+    "幽灵"
+  ],
+  "heightM": 1.2,
+  "weightKg": 6,
+  "abilities": [
+    {
+      "name": "乘风",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "穿透",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物"
+  ],
+  "catchRate": 45,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "怖纳噬草会在干燥地带流浪，有极低的概率会大量出现，把一座城镇塞得满满当当。它能张开头部的枝条来吞食猎物，在尽情吸食精气之后，就会把猎物吐出来扔掉。\n{|class=\"bd-幽靈 bgl-草 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-草 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-草 bw-2\"|64px||class=\"bgwhite roundy bl-草 bw-2\"|64px||class=\"bgwhite roundy bl-草 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 115,
+      "defense": 70,
+      "specialAttack": 80,
+      "specialDefense": 70,
+      "speed": 90
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 480
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "张开头部的枝条来吞食猎物。在尽情吸食精气之后，就会把猎物吐出来扔掉。",
+        "zhHant": "會張開頭的樹枝吞沒獵物。把精氣吸得淋漓盡致後，就會吐出來丟掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会在干燥地带流浪。有极低的概率会大量出现，把一座城镇塞得满满当当。",
+        "zhHant": "會在乾燥地帶流浪。有極低的機率會大量出現，把一整座城鎮塞得滿滿滿。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "纳噬草",
+        "sprite": "946Bramblin",
+        "types": [
+          "grass",
+          "ghost"
+        ],
+        "typeNames": [
+          "草",
+          "幽灵"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "怖纳噬草",
+        "sprite": "947Brambleghast",
+        "types": [
+          "grass",
+          "ghost"
+        ],
+        "typeNames": [
+          "草",
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Letsgo",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "947Brambleghast Dream.png",
+    "947Brambleghast Dream 1.png",
+    "947Brambleghast Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 115,
+      "defense": 70,
+      "specialAttack": 80,
+      "specialDefense": 70,
+      "speed": 90
+    },
+    "baseStatTotal": 480,
+    "abilityPool": [
+      "乘风",
+      "穿透"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "怖纳噬草",
+    "sourceName": "0947-brambleghast.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

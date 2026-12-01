@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "lairon",
+  "nationalDex": 305,
+  "pageTitle": "可多拉",
+  "names": {
+    "zh": "可多拉",
+    "ja": "コドラ",
+    "en": "Lairon"
+  },
+  "category": "铁铠宝可梦",
+  "types": [
+    "steel",
+    "rock"
+  ],
+  "typeNames": [
+    "钢",
+    "岩石"
+  ],
+  "heightM": 0.9,
+  "weightKg": 120,
+  "abilities": [
+    {
+      "name": "结实",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "坚硬脑袋",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "重金属",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽"
+  ],
+  "catchRate": 90,
+  "baseExperience": 152,
+  "eggCycles": 35,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "可多拉體型低矮，有著深灰色的皮膚、天空藍色的雙眼。它的背上覆盖著幾段片狀的鋼甲，每片中央都有突出的脊，兩旁有圓形的洞。下顎有幾個扁平的突起，嘴裡只有兩顆尖牙。每支腳上都有一對有角的帶子，上面的是深灰色，下面的是銀色。牠用四足行走，牙齿极为尖利。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 90,
+      "defense": 140,
+      "specialAttack": 50,
+      "specialDefense": 50,
+      "speed": 40
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 430
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "会通过喝上满满一肚子充满营养的泉水来锻炼自己的钢铁之躯。会在美味的泉水附近筑巢。",
+        "zhHant": "會喝下滿滿一肚子充滿營養的泉水來鍛鍊自己的鋼鐵身體。會在美味的泉水附近築巢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "会吃石头或水中含有的铁质。在埋藏有铁矿石的山上筑巢，会和那些前来挖铁矿的人争斗。",
+        "zhHant": "會吃石頭或水中含有的鐵質。在埋藏著鐵礦石的山上築巢，會和那些前來挖鐵礦的人爭鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "当两只可多拉相遇时会彼此碰撞钢铁的身体来争夺地盘。互相碰撞时的声音可传到几公里远。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "有着用钢甲撞击岩石时产生的火花大小来显示自己强大的习性。",
+        "zhHant": "有著用鋼甲撞擊岩石時產生的火花大小來顯示自己有多強大的習性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "挖掘铁矿石作为食物。有着用钢铁之躯互相撞击以争夺领地的习性。",
+        "zhHant": "會挖出鐵礦石作為糧食。有著用鋼鐵身體互相撞擊以爭奪地盤的習性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "非常喜欢吃铁矿石。会用钢铁之躯互相撞击来争夺领地。",
+        "zhHant": "最愛吃鐵礦石。會用鋼鐵的身體互相碰撞來爭奪地盤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "挖掘铁矿石作为食物。有着用钢铁之躯互相撞击以争夺领地的习性。",
+        "zhHant": "會挖出鐵礦石作為糧食。有著用鋼鐵身體互相撞擊以爭奪地盤的習性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "牠们为了争夺领地而互相撞击钢铁身躯的时候，火花四处飞溅。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "非常喜欢吃铁矿石。会用钢铁之躯互相撞击来争夺领地。",
+        "zhHant": "最愛吃鐵礦石。會用鋼鐵的身體互相碰撞來爭奪地盤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "有着用钢甲撞击岩石时产生的火花大小来显示自己强大的习性。",
+        "zhHant": "有著用鋼甲撞擊岩石時產生的火花大小來顯示自己有多強大的習性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会通过喝上满满一肚子充满营养的泉水来锻炼自己的钢铁之躯。会在美味的泉水附近筑巢。",
+        "zhHant": "會喝下滿滿一肚子充滿營養的泉水來鍛鍊自己的鋼鐵身體。會在美味的泉水附近築巢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会吃石头或水中含有的铁质。在埋藏有铁矿石的山上筑巢，会和那些前来挖铁矿的人争斗。",
+        "zhHant": "會吃石頭或水中含有的鐵質。在埋藏著鐵礦石的山上築巢，會和那些前來挖鐵礦的人爭鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "由于可多拉所栖息的山上有着丰富的泉水和铁矿石，因此经常会与人类发生争端。",
+        "zhHant": "可多拉棲息的山區有豐富的泉水和鐵礦石，因此常會與人類起紛爭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会用钢铁之躯互相撞击来争夺地盘。仔细看会发现钢铁盔甲上有伤痕和凹陷。",
+        "zhHant": "會互相碰撞身體來爭奪地盤。仔細看牠的鋼鐵盔甲，就會發現有傷痕及凹痕。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "挖掘铁矿石作为食物。有着用钢铁之躯互相撞击以争夺领地的习性。",
+        "zhHant": "會挖出鐵礦石作為糧食。有著用鋼鐵身體互相撞擊以爭奪地盤的習性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "非常喜欢吃铁矿石。会用钢铁之躯互相撞击来争夺领地。",
+        "zhHant": "最愛吃鐵礦石。會用鋼鐵的身體互相碰撞來爭奪地盤。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "可可多拉",
+        "sprite": "304Aron",
+        "types": [
+          "steel",
+          "rock"
+        ],
+        "typeNames": [
+          "钢",
+          "岩石"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "可多拉",
+        "sprite": "305Lairon",
+        "types": [
+          "steel",
+          "rock"
+        ],
+        "typeNames": [
+          "钢",
+          "岩石"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "波士可多拉",
+        "sprite": "306Aggron",
+        "types": [
+          "steel",
+          "rock"
+        ],
+        "typeNames": [
+          "钢",
+          "岩石"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 42,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "305Lairon Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 90,
+      "defense": 140,
+      "specialAttack": 50,
+      "specialDefense": 50,
+      "speed": 40
+    },
+    "baseStatTotal": 430,
+    "abilityPool": [
+      "结实",
+      "坚硬脑袋",
+      "重金属"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "可多拉",
+    "sourceName": "0305-lairon.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

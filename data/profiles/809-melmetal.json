@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "melmetal",
+  "nationalDex": 809,
+  "pageTitle": "美录梅塔",
+  "names": {
+    "zh": "美錄梅塔",
+    "ja": "メルメタル",
+    "en": "Melmetal"
+  },
+  "category": "螺帽宝可梦",
+  "types": [
+    "steel"
+  ],
+  "typeNames": [
+    "鋼"
+  ],
+  "heightM": 2.5,
+  "weightKg": 800,
+  "abilities": [
+    {
+      "name": "铁拳",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": 270,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "灰",
+  "summary": "美录梅塔是一个巨大的银色宝可梦，是一个主要由液态金属组成的人形宝可梦。它身体上可以活动的部位由液状金属构成。它的手臂更能大幅度地弯曲，从而挥出破坏力超强的拳击。九个深灰色的六角螺母嵌入或附着在它的身体上：每个肩膀一个，每个手臂中心一个，每只手一个，每只脚一个，躯干中心一个。一个大的，金黄色的六角螺母环绕着它的脖子，一个小的螺母做为它的头。在它的头上漂浮着一个小的深灰色球体。它有一个像电线的红色小尾巴。从美录坦进化后进一步的硬化使它获得了非常坚固的身体。",
+  "baseStats": {
+    "values": {
+      "hp": 135,
+      "attack": 143,
+      "defense": 143,
+      "specialAttack": 80,
+      "specialDefense": 65,
+      "speed": 34
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 600
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "因为拥有产出铁的力量而受到崇拜。不知为何，经过３０００年后突然苏醒了过来。",
+        "zhHant": "擁有產出鐵的力量，因而受到人們的崇拜。不知為何，在經過3000年的時間後甦醒過來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "寿命快到尽头的时候，身体就会生锈解体。到最后细小的碎片会复活为美录坦。",
+        "zhHant": "壽命快到盡頭的時候，身體就會生鏽解體。到最後細小的碎片會復活為美錄坦。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "美录梅塔利用离心力带动沉重的螺帽挥出的拳击被认为是宝可梦界之最。",
+        "zhHant": "美錄梅塔利用離心力帶動沉重的螺帽揮出的拳擊被認為是寶可夢界之最。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "因为拥有产出铁的力量而受到崇拜。不知为何，经过３０００年后突然苏醒了过来。",
+        "zhHant": "擁有產出鐵的力量，因而受到人們的崇拜。不知為何，在經過３０００年的時間後甦醒過來。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "美录坦",
+        "sprite": "808Meltan",
+        "types": [
+          "steel"
+        ],
+        "typeNames": [
+          "鋼"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "美录梅塔",
+        "sprite": "809Melmetal",
+        "types": [
+          "steel"
+        ],
+        "typeNames": [
+          "鋼"
+        ],
+        "evolutionMethod": {
+          "type": "Other",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "melmetal-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "《Pokémon GO》连动纪念的美录梅塔",
+      "levelText": "100",
+      "originalTrainer": "HOME",
+      "games": "HOME",
+      "region": "所有版本",
+      "period": "2020年11月11日~至今",
+      "details": "勇敢，可超极巨化",
+      "contextLabels": [
+        "钢"
+      ],
+      "fields": [
+        "《Pokémon GO》连动纪念的美录梅塔",
+        "100",
+        "HOME",
+        "HOME",
+        "所有版本",
+        "2020年11月11日~至今",
+        "勇敢，可超极巨化"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "melmetal-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "幻之宝可梦美录梅塔",
+      "levelText": "50",
+      "originalTrainer": "主角",
+      "games": "LPLEtn",
+      "region": "中国大陆",
+      "period": "2025年2月27日~2025年4月30日",
+      "details": null,
+      "contextLabels": [
+        "钢"
+      ],
+      "fields": [
+        "幻之宝可梦美录梅塔",
+        "50",
+        "主角",
+        "LPLEtn",
+        "中国大陆",
+        "2025年2月27日~2025年4月30日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "809Melmetal.png",
+    "809Melmetal-Gigantamax.png",
+    "809Melmetal Dream.png",
+    "809Melmetal Dream 1.png",
+    "809Melmetal Dream 2.png",
+    "809Melmetal Dream 3.png",
+    "809Melmetal Dream 4.png",
+    "809Melmetal Dream 5.png",
+    "809Melmetal Dream 6.png",
+    "809Melmetal Dream 7.png",
+    "809Melmetal-Gigantamax Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 135,
+      "attack": 143,
+      "defense": 143,
+      "specialAttack": 80,
+      "specialDefense": 65,
+      "speed": 34
+    },
+    "baseStatTotal": 600,
+    "abilityPool": [
+      "铁拳"
+    ],
+    "speciesTags": [
+      "mythical",
+      "gigantamax",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "美录梅塔",
+    "sourceName": "0809-melmetal.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

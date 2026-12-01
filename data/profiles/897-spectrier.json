@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "spectrier",
+  "nationalDex": 897,
+  "pageTitle": "灵幽马",
+  "names": {
+    "zh": "靈幽馬",
+    "ja": "レイスポス",
+    "en": "Spectrier"
+  },
+  "category": "骏马宝可梦",
+  "types": [
+    "ghost"
+  ],
+  "typeNames": [
+    "幽靈"
+  ],
+  "heightM": 2,
+  "weightKg": 44.5,
+  "abilities": [
+    {
+      "name": "漆黑嘶鸣",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": 290,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "黑",
+  "summary": "灵幽马是通体漆黑的马类宝可梦。它有着深紫色的鬃毛和浅紫色的尾巴。后肢附有如灵魂般的飘雾。",
+  "baseStats": {
+    "values": {
+      "hp": 100,
+      "attack": 65,
+      "defense": 60,
+      "specialAttack": 145,
+      "specialDefense": 80,
+      "speed": 130
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 580
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "使用视觉以外的五感探索周围的情况。据说如果被它踢到，就会灵魂出窍。",
+        "zhHant": "會利用視覺之外的感官去探測周圍的狀況。據說被牠踢到時靈魂就會出竅。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "在黑暗的夜晚中奔跑，吸取正在睡觉的生物的生命能量。喜欢孤独和静寂。",
+        "zhHant": "在漆黑的夜裡奔馳，吸取正在睡覺的生物的生命能量。喜愛孤獨與寂靜。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "灵幽马",
+        "sprite": "897Spectrier",
+        "types": [
+          "ghost"
+        ],
+        "typeNames": [
+          "幽灵"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "897Spectrier Dream.png",
+    "897Spectrier Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 100,
+      "attack": 65,
+      "defense": 60,
+      "specialAttack": 145,
+      "specialDefense": 80,
+      "speed": 130
+    },
+    "baseStatTotal": 580,
+    "abilityPool": [
+      "漆黑嘶鸣"
+    ],
+    "speciesTags": [
+      "legendary"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "灵幽马",
+    "sourceName": "0897-spectrier.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "kilowattrel",
+  "nationalDex": 941,
+  "pageTitle": "大电海燕",
+  "names": {
+    "zh": "大電海燕",
+    "ja": "タイカイデン",
+    "en": "Kilowattrel"
+  },
+  "category": "军舰鸟宝可梦",
+  "types": [
+    "electric",
+    "flying"
+  ],
+  "typeNames": [
+    "电",
+    "飞行"
+  ],
+  "heightM": 1.4,
+  "weightKg": 38.6,
+  "abilities": [
+    {
+      "name": "风力发电",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "蓄电",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "好胜",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "飞行"
+  ],
+  "catchRate": 90,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "大电海燕会把翅膀制造的电储存到喉囊里，通过膨胀喉囊来增强电力。它乘着风可以在一天内就飞上700公里。但由于羽毛所含的油脂非常少，因此它不是很擅长游泳。\n{|class=\"bd-飛行 bgl-電 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-電 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-電 bw-2\"|64px||class=\"bgwhite roundy bl-電 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 70,
+      "defense": 60,
+      "specialAttack": 105,
+      "specialDefense": 60,
+      "speed": 125
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 490
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "通过膨胀喉囊来增强电力。乘着风可以在１天内就飞上７００公里。",
+        "zhHant": "會膨脹喉囊來增強電力。可以乘著風在１天內就飛上７００公里。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会把翅膀制造的电储存到喉囊里。由于羽毛所含的油脂非常少，因此它不是很擅长游泳。",
+        "zhHant": "會把翅膀製造的電儲存到喉囊裡。由於羽毛含的油脂少之又少，導致牠不是很擅長游泳。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "电海燕",
+        "sprite": "940Wattrel",
+        "types": [
+          "electric",
+          "flying"
+        ],
+        "typeNames": [
+          "电",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "大电海燕",
+        "sprite": "941Kilowattrel",
+        "types": [
+          "electric",
+          "flying"
+        ],
+        "typeNames": [
+          "电",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 25,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "941Kilowattrel Dream.png",
+    "941Kilowattrel Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 70,
+      "defense": 60,
+      "specialAttack": 105,
+      "specialDefense": 60,
+      "speed": 125
+    },
+    "baseStatTotal": 490,
+    "abilityPool": [
+      "风力发电",
+      "蓄电",
+      "好胜"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "大电海燕",
+    "sourceName": "0941-kilowattrel.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

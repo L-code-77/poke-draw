@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "quilladin",
+  "nationalDex": 651,
+  "pageTitle": "胖胖哈力",
+  "names": {
+    "zh": "胖胖哈力",
+    "ja": "ハリボーグ",
+    "en": "Quilladin"
+  },
+  "category": "刺铠宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 0.7,
+  "weightKg": 29,
+  "abilities": [
+    {
+      "name": "茂盛",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "防弹",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 142,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "綠",
+  "summary": "胖胖哈力类似于有甲目动物，牠的全身呈球形。背上长着坚硬无比的甲壳，在遇到危险的时候可以用这个来保护自己。",
+  "baseStats": {
+    "values": {
+      "hp": 61,
+      "attack": 78,
+      "defense": 95,
+      "specialAttack": 56,
+      "specialDefense": 58,
+      "speed": 57
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 405
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "覆盖着身体的结实外壳能反弹敌人的攻击，会用锐利的刺反击。",
+        "zhHant": "覆蓋身體的結實外殼不僅能反彈敵人的攻擊，還能以尖銳的刺展開反擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "伙伴之间互相碰撞身体，锻炼腰腿。自己本身是不好斗的温柔性格。",
+        "zhHant": "夥伴間互相碰撞身體來鍛鍊下盤。個性溫和，不會自己挑起戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "覆盖着身体的结实外壳能反弹敌人的攻击，会用锐利的刺反击。",
+        "zhHant": "覆蓋身體的結實外殼不僅能反彈敵人的攻擊，還能以尖銳的刺展開反擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "伙伴之间互相碰撞身体，锻炼腰腿。自己本身是不好斗的温柔性格。",
+        "zhHant": "夥伴間互相碰撞身體來鍛鍊下盤。個性溫和，不會自己挑起戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "被坚固的外壳所保护着，但因为外壳十分沉重，所以腰腿自然而然地受到了锻炼。",
+        "zhHant": "受到了結實外殼的保護，但因為外殼極為沉重，自然而然也鍛鍊了下盤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "一记撞击就能撞飞拖车。由于它的痛觉很迟钝，因此撞得很猛也没问题。",
+        "zhHant": "一記撞擊就能撞飛拖車。對痛覺很遲鈍，因此就算撞得再猛也能若無其事。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "伙伴之间互相碰撞身体，锻炼腰腿。自己本身是不好斗的温柔性格。",
+        "zhHant": "夥伴間互相碰撞身體來鍛鍊下盤。個性溫和，不會自己挑起戰鬥。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "哈力栗",
+        "sprite": "650Chespin",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "胖胖哈力",
+        "sprite": "651Quilladin",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "布里卡隆",
+        "sprite": "652Chesnaught",
+        "types": [
+          "grass",
+          "fighting"
+        ],
+        "typeNames": [
+          "草",
+          "格鬥"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "651Quilladin Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 61,
+      "attack": 78,
+      "defense": 95,
+      "specialAttack": 56,
+      "specialDefense": 58,
+      "speed": 57
+    },
+    "baseStatTotal": 405,
+    "abilityPool": [
+      "茂盛",
+      "防弹"
+    ],
+    "speciesTags": [
+      "starter"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "胖胖哈力",
+    "sourceName": "0651-quilladin.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

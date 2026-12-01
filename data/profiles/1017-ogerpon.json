@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "ogerpon",
+  "nationalDex": 1017,
+  "pageTitle": "厄诡椪",
+  "names": {
+    "zh": "厄鬼椪",
+    "ja": "オーガポン",
+    "en": "Ogerpon"
+  },
+  "category": "面具宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 1.2,
+  "weightKg": 39.8,
+  "abilities": [
+    {
+      "name": "不服輸",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 5,
+  "baseExperience": 275,
+  "eggCycles": 10,
+  "genderCode": 254,
+  "color": "绿",
+  "summary": "厄鬼椪只有雌性，没有对应的雄性宝可梦。",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 120,
+      "defense": 84,
+      "specialAttack": 60,
+      "specialDefense": 96,
+      "speed": 110
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 550
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "属性根据身着的面具而改变。会以敏捷的身手和踢技将敌人玩弄于股掌之中。",
+        "zhHant": "屬性會根據戴上的面具而改變。會用矯捷的身手和踢技將敵人玩弄於股掌之上。",
+        "plain": "（碧草面具）（水井面具）（火灶面具）（础石面具）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "喜欢恶作剧，好奇心旺盛。会释出蕴藏在面具内的属性的能量战斗。",
+        "zhHant": "喜歡惡作劇，好奇心旺盛。能激發出面具蘊藏的屬性的能量來戰鬥。",
+        "plain": "（碧草面具）（水井面具）（火灶面具）（础石面具）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "None",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "厄鬼椪",
+        "sprite": "1017Ogerpon",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "1017Ogerpon.png",
+    "1017Ogerpon-Wellspring Mask.png",
+    "1017Ogerpon-Hearthflame Mask.png",
+    "1017Ogerpon-Cornerstone Mask.png",
+    "1017Ogerpon Dream.png",
+    "1017Ogerpon Dream 1.png",
+    "1017Ogerpon Dream 2.png",
+    "1017Ogerpon Dream 3.png",
+    "1017Ogerpon Dream 4.png",
+    "1017Ogerpon Dream 5.png",
+    "1017Ogerpon-Teal Mask Dream.png",
+    "1017Ogerpon-Teal Mask Dream 1.png",
+    "1017Ogerpon-Teal Mask Dream 2.png",
+    "1017Ogerpon-Teal Mask Dream 3.png",
+    "1017Ogerpon-Teal Mask Dream 4.png",
+    "1017Ogerpon-Teal Mask Terastal Dream.png",
+    "1017Ogerpon-Wellspring Mask Dream.png",
+    "1017Ogerpon-Wellspring Mask Dream 1.png",
+    "1017Ogerpon-Wellspring Mask Dream 2.png",
+    "1017Ogerpon-Wellspring Mask Dream 3.png",
+    "1017Ogerpon-Wellspring Mask Terastal Dream.png",
+    "1017Ogerpon-Cornerstone Mask Dream.png",
+    "1017Ogerpon-Cornerstone Mask Dream 1.png",
+    "1017Ogerpon-Cornerstone Mask Dream 2.png",
+    "1017Ogerpon-Cornerstone Mask Terastal Dream.png",
+    "1017Ogerpon-Hearthflame Mask Dream.png",
+    "1017Ogerpon-Hearthflame Mask Dream 1.png",
+    "1017Ogerpon-Hearthflame Mask Dream 2.png",
+    "1017Ogerpon-Hearthflame Mask Dream 3.png",
+    "1017Ogerpon-Hearthflame Mask Terastal Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 120,
+      "defense": 84,
+      "specialAttack": 60,
+      "specialDefense": 96,
+      "speed": 110
+    },
+    "baseStatTotal": 550,
+    "abilityPool": [
+      "不服輸"
+    ],
+    "speciesTags": [
+      "legendary"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "厄诡椪",
+    "sourceName": "1017-ogerpon.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

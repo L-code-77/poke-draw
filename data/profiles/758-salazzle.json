@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "salazzle",
+  "nationalDex": 758,
+  "pageTitle": "焰后蜥",
+  "names": {
+    "zh": "焰后蜥",
+    "ja": "エンニュート",
+    "en": "Salazzle"
+  },
+  "category": "毒蜥宝可梦",
+  "types": [
+    "poison",
+    "fire"
+  ],
+  "typeNames": [
+    "毒",
+    "火"
+  ],
+  "heightM": 1.2,
+  "weightKg": 22.2,
+  "abilities": [
+    {
+      "name": "腐蚀",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "迟钝",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "龙"
+  ],
+  "catchRate": 45,
+  "baseExperience": 168,
+  "eggCycles": 20,
+  "genderCode": 254,
+  "color": "黑",
+  "summary": "比起进化前的夜盗火蜥，焰后蜥更加高挑纤细，同时也变得适应于双足站立。腹部有紫红色的花边纹理，腰部还有一对柔软飘逸的绫状物。焰后蜥只有雌性，也没有对应的雄性宝可梦与牠配对。雄性夜盗火蜥基本对雌性唯命是从，获得的食物也基本都会上缴，所以因营养不足而无法进化。",
+  "baseStats": {
+    "values": {
+      "hp": 68,
+      "attack": 64,
+      "defense": 60,
+      "specialAttack": 111,
+      "specialDefense": 60,
+      "speed": 117
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 480
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "不知为何只发现♀。率领夜盗火蜥的♂，组成逆后宫一起生活。",
+        "zhHant": "不知為何只發現♀。率領夜盜火蜥的♂，組成逆後宮一起生活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "毒瓦斯中含有很多的费洛蒙。稀释以后可以制作成性感的香水。",
+        "zhHant": "毒瓦斯裡含有很多的費洛蒙。稀釋後可用來製作性感的香水。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "居住在洞窟的深处，让那些因费洛蒙而着迷的夜盗火蜥侍奉自己。",
+        "zhHant": "棲息在洞窟的深處，讓那些被自己的費洛蒙迷住的夜盜火蜥們侍奉自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "对于没有猎获食物的夜盗火蜥，焰后蜥会用喷火的手掌猛烈地打它们的耳光，以作惩罚。",
+        "zhHant": "對於那些沒捕到獵物的夜盜火蜥，焰后蜥會用噴火的手掌猛打牠們耳光作為懲罰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "焰后蜥只有雌性。会释放出费洛蒙气体，让雄性的夜盗火蜥为之着迷。",
+        "zhHant": "焰后蜥只有雌性。會釋放出費洛蒙氣體，讓雄性的夜盜火蜥為之著迷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "据说焰后蜥之间在争斗时，是通过比拼谁带着更多只雄性夜盗火蜥来定胜负的。",
+        "zhHant": "據說焰后蜥之間在爭鬥時，是透過比拼誰帶著更多隻雄性夜盜火蜥來定勝負的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会以妖艳的身姿诱惑被它的毒瓦斯弄得头昏眼花的对手，使其成为自己忠实的仆人。",
+        "zhHant": "會用妖豔的身姿誘惑被牠的毒瓦斯弄得頭昏眼花的對手，使其變成自己忠實的僕人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "焰后蜥的群体之间一旦碰上彼此，就会利用费洛蒙气体来展开雄性争夺战。",
+        "zhHant": "焰后蜥的群體之間一旦碰上彼此，就會使用費洛蒙氣體展開雄性爭奪戰。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "夜盜火蜥",
+        "sprite": "757Salandit",
+        "types": [
+          "poison",
+          "fire"
+        ],
+        "typeNames": [
+          "毒",
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "焰后蜥",
+        "sprite": "758Salazzle",
+        "types": [
+          "poison",
+          "fire"
+        ],
+        "typeNames": [
+          "毒",
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 33,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "salazzle-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "熾烈暗影的焰后蜥",
+      "levelText": "50",
+      "originalTrainer": "Clovis",
+      "games": "SM",
+      "region": "北欧澳版",
+      "period": "2017年8月14日~2017年9月4日\n2017年8月18日~2017年9月18日",
+      "details": "携带氣勢披帶",
+      "contextLabels": [
+        "毒",
+        "火"
+      ],
+      "fields": [
+        "熾烈暗影的焰后蜥",
+        "50",
+        "Clovis",
+        "SM",
+        "北欧澳版",
+        "2017年8月14日~2017年9月4日\n2017年8月18日~2017年9月18日",
+        "携带氣勢披帶"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "758Salazzle Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 68,
+      "attack": 64,
+      "defense": 60,
+      "specialAttack": 111,
+      "specialDefense": 60,
+      "speed": 117
+    },
+    "baseStatTotal": 480,
+    "abilityPool": [
+      "腐蚀",
+      "迟钝"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "焰后蜥",
+    "sourceName": "0758-salazzle.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

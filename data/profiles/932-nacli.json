@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "nacli",
+  "nationalDex": 932,
+  "pageTitle": "盐石宝",
+  "names": {
+    "zh": "鹽石寶",
+    "ja": "コジオ",
+    "en": "Nacli"
+  },
+  "category": "岩盐宝可梦",
+  "types": [
+    "rock"
+  ],
+  "typeNames": [
+    "岩石"
+  ],
+  "heightM": 0.4,
+  "weightKg": 16,
+  "abilities": [
+    {
+      "name": "洁净之盐",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "结实",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "恒净之躯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 255,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "盐石宝出生在地底的岩盐层，体内会随时制造出盐来补充。它愿意分享贵重的盐巴，因此在过去非常受到重视。它的身体会受到地面磨损，因此只要走过就会留下岩盐的颗粒，因此从前就被称为盐路。<!--",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 55,
+      "defense": 75,
+      "specialAttack": 35,
+      "specialDefense": 35,
+      "speed": 25
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 280
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "出生在地底的岩盐层。愿意分享贵重的盐巴，因此在过去非常受到重视。",
+        "zhHant": "出生在地底的岩鹽層。會願意分享貴重的鹽巴，因此在過去更是受到重視。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "身体会受到地面磨损，因此只要走过就会留下盐迹。体内会随时制造出盐来补充。",
+        "zhHant": "身體會受到地面磨損，因此凡走過必留下鹽跡。鹽隨時都會在體內被製造出來補充。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "由于盐石宝会在走过的地面留下岩盐的颗粒，因此从前就被称为盐路。",
+        "zhHant": "鹽石寶走過後地面上會留下岩鹽的顆粒，那痕跡自古被稱為鹽路。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "盐石宝",
+        "sprite": "932Nacli",
+        "types": [
+          "rock"
+        ],
+        "typeNames": [
+          "岩石"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "盐石垒",
+        "sprite": "933Naclstack",
+        "types": [
+          "rock"
+        ],
+        "typeNames": [
+          "岩石"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 24,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "盐石巨灵",
+        "sprite": "934Garganacl",
+        "types": [
+          "rock"
+        ],
+        "typeNames": [
+          "岩石"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 38,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "932Nacli Dream.png",
+    "932Nacli Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 55,
+      "defense": 75,
+      "specialAttack": 35,
+      "specialDefense": 35,
+      "speed": 25
+    },
+    "baseStatTotal": 280,
+    "abilityPool": [
+      "洁净之盐",
+      "结实",
+      "恒净之躯"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "盐石宝",
+    "sourceName": "0932-nacli.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

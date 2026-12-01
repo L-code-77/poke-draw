@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "hattrem",
+  "nationalDex": 857,
+  "pageTitle": "提布莉姆",
+  "names": {
+    "zh": "提布莉姆",
+    "ja": "テブリム",
+    "en": "Hattrem"
+  },
+  "category": "肃静宝可梦",
+  "types": [
+    "psychic"
+  ],
+  "typeNames": [
+    "超能力"
+  ],
+  "heightM": 0.6,
+  "weightKg": 4.8,
+  "abilities": [
+    {
+      "name": "治愈之心",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "危险预知",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "魔法镜",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "妖精"
+  ],
+  "catchRate": 120,
+  "baseExperience": 130,
+  "eggCycles": 20,
+  "genderCode": 254,
+  "color": "粉红",
+  "summary": "提布莉姆与迷布莉姆相比长出了小巧的四肢和身体，更像是小女巫，并且头发变得更厚更多，几乎成为了它们身体的主要部分，在其上拥有白色的斑点，并且刘海变短、卷成一个卷，露出它们黑色的有着白粉色瞳孔的双眼，从身后延伸的两条厚厚的辫子是它们走路和攻击的重要的身体部分。提布莉姆头顶的帽子尖端延伸出白色的曲折部分，更像巫师帽。提布莉姆的上半身是白色，拥有两条细长的手臂；下半身有两圈蓬蓬裙似的凸起，在其下是短小的天蓝色的腿部。提布莉姆只有雌性，对应的雄性宝可梦为诈唬魔。",
+  "baseStats": {
+    "values": {
+      "hp": 57,
+      "attack": 40,
+      "defense": 65,
+      "specialAttack": 86,
+      "specialDefense": 73,
+      "speed": 49
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 370
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "遇到情绪激昂的对手时，无论对方是谁，都会用粗暴的方式使其沉默。",
+        "zhHant": "遇到情緒激昂的對手時，無論對方是誰，都會用粗暴的方式使其沉默。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会用头上的辫子攻击对手，让对方安静下来。破坏力强到能一击ＫＯ职业拳击手。",
+        "zhHant": "會用頭上的辮子攻擊對手，讓對方安靜下來。破壞力強到能一擊ＫＯ職業拳擊手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "高昂的情绪在它看来似乎都是强烈的噪音，即使是幸福的情绪也不例外。",
+        "zhHant": "高亢的情緒在牠看來似乎都是強烈的噪音，即使是幸福的心情也不例外。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "一旦发现了情绪激昂的对象，就会用辫子毒打，直到对方失去意识而沉默下来为止。",
+        "zhHant": "只要一發現情緒激昂的傢伙，就會用辮子毒打，直到對方失去意識而沉默下來為止。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "迷布莉姆",
+        "sprite": "856Hatenna",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "提布莉姆",
+        "sprite": "857Hattrem",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "布莉姆温",
+        "sprite": "858Hatterene",
+        "types": [
+          "psychic",
+          "fairy"
+        ],
+        "typeNames": [
+          "超能力",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 42,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "hattrem-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SH",
+      "region": null,
+      "period": "2020年2月7日~2020年3月8日",
+      "details": null,
+      "contextLabels": [
+        "超能力",
+        "超极巨化"
+      ],
+      "fields": [
+        "SH",
+        "旷野地带新闻",
+        "否",
+        "2020年2月7日~2020年3月8日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "857Hattrem Dream.png",
+    "857Hattrem Dream 1.png",
+    "857Hattrem Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 57,
+      "attack": 40,
+      "defense": 65,
+      "specialAttack": 86,
+      "specialDefense": 73,
+      "speed": 49
+    },
+    "baseStatTotal": 370,
+    "abilityPool": [
+      "治愈之心",
+      "危险预知",
+      "魔法镜"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "提布莉姆",
+    "sourceName": "0857-hattrem.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

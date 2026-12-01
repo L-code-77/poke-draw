@@ -1,0 +1,320 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "zygarde",
+  "nationalDex": 718,
+  "pageTitle": "基格尔德",
+  "names": {
+    "zh": "基格尔德",
+    "ja": "ジガルデ",
+    "en": "Zygarde"
+  },
+  "category": "秩序宝可梦",
+  "types": [
+    "dragon",
+    "ground"
+  ],
+  "typeNames": [
+    "龍",
+    "地面"
+  ],
+  "heightM": 5,
+  "weightKg": 305,
+  "abilities": [
+    {
+      "name": "氣場破壞",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "群聚变形",
+      "slot": "second",
+      "slotName": "第二特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 3,
+  "baseExperience": 270,
+  "eggCycles": 121,
+  "genderCode": 255,
+  "color": "绿",
+  "summary": "基格尔德的各种形态，是由称为“核心”和“细胞”这2种有如细胞般的东西聚集后而变成的。它會因細胞合成的完整度，而具有不同的形態。基格尔德细胞像是一條绿色的渦蟲。10％形態的基格尔德形如一条杜宾犬，眼睛变为泛着白光的六边形。身上的纹路为绿色的六边形。脖子上绿色的“条状物体”像一个镶着宝石的项圈圍巾。前左爪拥有一半绿色的纹理。50％形態的基格尔德样子像一条眼镜蛇，牠的眼睛由4个绿色六边形组成，像昆虫的复眼。头后有褶伞蜥似的黑色装饰，上面有绿色的六边形。牠的尾巴有5个分叉。完全體形態的基格尔德则像是北欧神话中的巨人，长出的双翼上各有着红色和蓝色的六边形纹路。",
+  "baseStats": {
+    "values": {
+      "hp": 108,
+      "attack": 100,
+      "defense": 121,
+      "specialAttack": 81,
+      "specialDefense": 95,
+      "speed": 95
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 600
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "如果卡洛斯地区的生态系统崩溃，它好像就会现身，发挥蕴藏的力量。",
+        "zhHant": "據說會在卡洛斯的生態系統陷入崩潰時現身，並發揮潛藏的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "据说，生活在洞窟的深处，一直在监视着破坏生态系统者的一举一动。",
+        "zhHant": "據說生活在洞窟的深處，監視著破壞生態系統者的一舉一動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "如果卡洛斯地区的生态系统崩溃，它好像就会现身，发挥蕴藏的力量。",
+        "zhHant": "據說會在卡洛斯的生態系統陷入崩潰時現身，並發揮潛藏的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "据说，生活在洞窟的深处，一直在监视着破坏生态系统者的一举一动。",
+        "zhHant": "據說生活在洞窟的深處，監視著破壞生態系統者的一舉一動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "细胞聚集了５０％的样子。会毫不留情地把敌对者全部消灭。",
+        "zhHant": "細胞聚集了５０％的樣子。會毫不留情地把敵對者全部消滅。",
+        "plain": "（５０％形態）（１０％形態）（完全體形態）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "被认为监视着生态系统。有传言，它蕴藏着更为强大的力量。",
+        "zhHant": "被認為監視著生態系統。有傳言說牠蘊藏著更為強大的力量。",
+        "plain": "（５０％形態）（１０％形態）（完全體形態）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "基格尔德的一部分大约聚集了一半的样子。有着监视生态系统的职责。",
+        "zhHant": "構成基格爾德的單位聚集了大約一半時的樣子。有著監視生態系統的責任。",
+        "plain": "（５０％形態）（１０％形態）（完全體形態）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "据说，在与威胁到生态系统者战斗时，它会变化为更强大的样子。",
+        "zhHant": "據說當牠與威脅到生態系統的對手戰鬥時，會變化成更強大的樣子。",
+        "plain": "（５０％形態）（１０％形態）（完全體形態）"
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "据说，生活在洞窟的深处，一直在监视着破坏生态系统者的一举一动。",
+        "zhHant": "據說生活在洞窟的深處，監視著破壞生態系統者的一舉一動。",
+        "plain": "（５０％形态）（１０％形态）（完全体形态）（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "基格尔德",
+        "sprite": "718Zygarde",
+        "types": [
+          "dragon",
+          "ground"
+        ],
+        "typeNames": [
+          "龙",
+          "地面"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "zygarde-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ＸＹ＆Ｚ的基格尔德",
+      "levelText": "100",
+      "originalTrainer": "ＸＹ＆Ｚ",
+      "games": "XYORAS",
+      "region": "日韩美版",
+      "period": "2015年11月12日~2016年1月12日\n2016年3月19日~2016年6月30日\n2016年4月29日~2016年6月26日",
+      "details": null,
+      "contextLabels": [
+        "龍",
+        "地面"
+      ],
+      "fields": [
+        "ＸＹ＆Ｚ的基格尔德",
+        "100",
+        "ＸＹ＆Ｚ",
+        "XYORAS",
+        "日韩美版",
+        "2015年11月12日~2016年1月12日\n2016年3月19日~2016年6月30日\n2016年4月29日~2016年6月26日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "zygarde-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "笛卡儿的基格尔德",
+      "levelText": "100",
+      "originalTrainer": "Descartes\nCartesio",
+      "games": "XYORAS",
+      "region": "欧澳版",
+      "period": "2016年4月29日~2016年5月26日",
+      "details": null,
+      "contextLabels": [
+        "龍",
+        "地面"
+      ],
+      "fields": [
+        "笛卡儿的基格尔德",
+        "100",
+        "Descartes\nCartesio",
+        "XYORAS",
+        "欧澳版",
+        "2016年4月29日~2016年5月26日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "zygarde-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2018年传说的异色的基格尔德",
+      "levelText": "60SM\n100USUM",
+      "originalTrainer": "2018 Legends\nLégendes2018\nLegenden2018\nLeggende2018\nLeyendas2018",
+      "games": "SMUSUM",
+      "region": "所有版本",
+      "period": "2018年6月1日~2018年6月22日\n2018年6月1日~2018年6月24日",
+      "details": "異色，携带金色王冠USUM",
+      "contextLabels": [
+        "龍",
+        "地面"
+      ],
+      "fields": [
+        "2018年传说的异色的基格尔德",
+        "60SM\n100USUM",
+        "2018 Legends\nLégendes2018\nLegenden2018\nLeggende2018\nLeyendas2018",
+        "SMUSUM",
+        "所有版本",
+        "2018年6月1日~2018年6月22日\n2018年6月1日~2018年6月24日",
+        "異色，携带金色王冠USUM"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "zygarde-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦世代的基格尔德",
+      "levelText": "70",
+      "originalTrainer": "제너레이션즈",
+      "games": "USUM",
+      "region": "韓國版",
+      "period": "2018年6月20日~2018年8月31日",
+      "details": null,
+      "contextLabels": [
+        "龍",
+        "地面"
+      ],
+      "fields": [
+        "宝可梦世代的基格尔德",
+        "70",
+        "제너레이션즈",
+        "USUM",
+        "韓國版",
+        "2018年6月20日~2018年8月31日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "718Zygarde.png",
+    "718Zygarde-10％.png",
+    "718Zygarde-Complete.png",
+    "718Zygarde-Mega.png",
+    "718Zygarde-Cell.png",
+    "718Zygarde-Core.png",
+    "718Zygarde Cell Dream.png",
+    "718Zygarde Core Dream.png",
+    "718Zygarde Core Dream 1.png",
+    "718Zygarde Core Dream 2.png",
+    "718Zygarde Core Dream 3.png",
+    "718Zygarde-10 ％ Power Construct Dream.png",
+    "718Zygarde-10 ％ Dream 1.png",
+    "718Zygarde-10 ％ Dream 2.png",
+    "718Zygarde Dream.png",
+    "718Zygarde Dream 1.png",
+    "718Zygarde-Complete Dream.png",
+    "718Zygarde-Complete Dream 1.png",
+    "718Zygarde-Mega Dream.png",
+    "718Zygarde-Mega Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 108,
+      "attack": 100,
+      "defense": 121,
+      "specialAttack": 81,
+      "specialDefense": 95,
+      "speed": 95
+    },
+    "baseStatTotal": 600,
+    "abilityPool": [
+      "氣場破壞",
+      "群聚变形"
+    ],
+    "speciesTags": [
+      "legendary",
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "基格尔德",
+    "sourceName": "0718-zygarde.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

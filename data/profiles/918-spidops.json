@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "spidops",
+  "nationalDex": 918,
+  "pageTitle": "操陷蛛",
+  "names": {
+    "zh": "操陷蛛",
+    "ja": "ワナイダー",
+    "en": "Spidops"
+  },
+  "category": "陷阱宝可梦",
+  "types": [
+    "bug"
+  ],
+  "typeNames": [
+    "虫"
+  ],
+  "heightM": 1,
+  "weightKg": 16.5,
+  "abilities": [
+    {
+      "name": "不眠",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "蹲守",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 120,
+  "baseExperience": null,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "操陷蛛的身体由黄色和绿色组成。它的身体兩側長著八條肢體，前面兩對合併成「雙手」、後面兩對則合併成「雙腳」，前肢的尖端可以产生丝线，當製作陷阱等需要精密操作丝线的時候會將合併的肢體分開，用更多隻手來控制丝线。它可以用合併成雙腳的兩對後肢直立。它的身体后端被丝线包裹，末端有一个喇叭型的黄色尾巴。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 79,
+      "defense": 92,
+      "specialAttack": 52,
+      "specialDefense": 86,
+      "speed": 35
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 404
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "用丝线吸附在树枝或天花板上无声无息地行动。会在自己被发现之前将猎物打倒。",
+        "zhHant": "用絲線吸附在樹枝或天花板上無聲無息地移動。會在自己被察覺到之前將獵物打倒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会在自己的地盘里布下坚固又黏糊糊的丝线，来当做捕捉入侵者的陷阱。",
+        "zhHant": "會在自己的地盤裡布下既堅固又黏答答的絲線，作為捕捉入侵者的陷阱。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "团珠蛛",
+        "sprite": "917Tarountula",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "虫"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "操陷蛛",
+        "sprite": "918Spidops",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "虫"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 15,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "918Spidops Dream.png",
+    "918Spidops Dream 1.png",
+    "918Spidops Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 79,
+      "defense": 92,
+      "specialAttack": 52,
+      "specialDefense": 86,
+      "speed": 35
+    },
+    "baseStatTotal": 404,
+    "abilityPool": [
+      "不眠",
+      "蹲守"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "操陷蛛",
+    "sourceName": "0918-spidops.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

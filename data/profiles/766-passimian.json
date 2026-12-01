@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "passimian",
+  "nationalDex": 766,
+  "pageTitle": "投掷猴",
+  "names": {
+    "zh": "投擲猴",
+    "ja": "ナゲツケサル",
+    "en": "Passimian"
+  },
+  "category": "配合宝可梦",
+  "types": [
+    "fighting"
+  ],
+  "typeNames": [
+    "格鬥"
+  ],
+  "heightM": 2,
+  "weightKg": 82.8,
+  "abilities": [
+    {
+      "name": "接球手",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "不服输",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 172,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "投掷猴是白色狐猴形象的宝可梦，面部、手脚、肩膀及尾巴均为黑色，尾巴接近末端的地方还有白色花纹。投掷猴总是带着外壳坚硬的果实作为防身武器，用于防护的头盔也由果壳制成，它们还会用唾液将叶片贴在肩上来标明自己的群落。",
+  "baseStats": {
+    "values": {
+      "hp": 100,
+      "attack": 120,
+      "defense": 90,
+      "specialAttack": 40,
+      "specialDefense": 60,
+      "speed": 80
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 490
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "会形成２０只左右的团队。这样团结在一起，会非常坚固，绝对不会舍弃伙伴。",
+        "zhHant": "會組成２０隻左右的團隊。大家心連心非常團結，絕不會捨棄夥伴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "使用坚硬的树果战斗。每一代的老大会把这个技术传承给团队的伙伴们。",
+        "zhHant": "使用堅硬的樹果戰鬥。這個技術會透過每一代的老大傳承給團隊裡的夥伴們。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "使用唾液将叶片贴在肩上做标记。通过叶片的分布就能明白是哪个群体哦。",
+        "zhHant": "會用唾液將葉片貼在肩膀上當作標記。只要看葉片的排列就能得知所屬的群體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "树果是它的武器，也是主食。在群体中，能把树果投得最远的就是它们的老大。",
+        "zhHant": "樹果是牠的武器，也是主食。在群體中，誰能把樹果投得最遠，誰就是牠們的老大。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "听从老大的指挥互相帮助，通过完美的团队合作来寻找最爱的树果。",
+        "zhHant": "聽從老大的指揮互相幫助，透過完美的團隊合作來尋找最愛的樹果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "２０几只形成团队来生活。靠着每个成员明确的分工，在严苛的大自然中生存下来。",
+        "zhHant": "２０幾隻形成團隊來生活。靠著每個成員明確的分工，在嚴苛的大自然中生存下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "投出坚硬的树果战斗。若是投球技术差的训练家来下指示，它不会听从。",
+        "zhHant": "會投出堅硬的樹果戰鬥。不會聽從投球技術差勁的訓練家所下的指示。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "老大会选出１０只外出狩猎，并把它们带回来的食物平均分配给群体中的伙伴。",
+        "zhHant": "老大會選出１０隻出外狩獵，並把牠們帶回來的食物平均分配給群體內的夥伴。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "投掷猴",
+        "sprite": "766Passimian",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格鬥"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "passimian-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ＰＣ的投掷猴",
+      "levelText": "1",
+      "originalTrainer": "主角",
+      "games": "SM",
+      "region": "日韩版",
+      "period": "2017年3月18日~2017年4月9日\n2017年4月29日~2017年5月7日",
+      "details": "寶可夢的蛋",
+      "contextLabels": [
+        "格斗",
+        "格斗"
+      ],
+      "fields": [
+        "ＰＣ的投掷猴",
+        "1",
+        "主角",
+        "SM",
+        "日韩版",
+        "2017年3月18日~2017年4月9日\n2017年4月29日~2017年5月7日",
+        "寶可夢的蛋"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "passimian-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦虚拟银行的投掷猴",
+      "levelText": "50",
+      "originalTrainer": "主角",
+      "games": "SMUSUM",
+      "region": "所有版本",
+      "period": "2019年3月29日~2019年10月31日",
+      "details": "不服输",
+      "contextLabels": [
+        "格斗",
+        "格斗"
+      ],
+      "fields": [
+        "宝可梦虚拟银行的投掷猴",
+        "50",
+        "主角",
+        "SMUSUM",
+        "所有版本",
+        "2019年3月29日~2019年10月31日",
+        "不服输"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "passimian-event-encounter-003",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "平时无法见到的宝可梦大量出现！（第2弹）",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年10月18日~2024年10月21日",
+      "details": null,
+      "contextLabels": [
+        "格斗",
+        "格斗",
+        "活动地点"
+      ],
+      "fields": [
+        "SV",
+        "平时无法见到的宝可梦大量出现！（第2弹）",
+        "帕底亚地区",
+        "2024年10月18日~2024年10月21日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "766Passimian Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 100,
+      "attack": 120,
+      "defense": 90,
+      "specialAttack": 40,
+      "specialDefense": 60,
+      "speed": 80
+    },
+    "baseStatTotal": 490,
+    "abilityPool": [
+      "接球手",
+      "不服输"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "投掷猴",
+    "sourceName": "0766-passimian.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

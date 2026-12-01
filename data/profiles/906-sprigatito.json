@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "sprigatito",
+  "nationalDex": 906,
+  "pageTitle": "新叶喵",
+  "names": {
+    "zh": "新葉喵",
+    "ja": "ニャオハ",
+    "en": "Sprigatito"
+  },
+  "category": "草猫宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 0.4,
+  "weightKg": 4.1,
+  "abilities": [
+    {
+      "name": "茂盛",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "变幻自如",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "植物"
+  ],
+  "catchRate": 45,
+  "baseExperience": 62,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "绿",
+  "summary": "新叶喵的外形像一只小猫，它的身体是浅绿色的。在它脸部正中有如同四片叶子重叠的深绿色花纹，它的胸前也有着绿色的类似领子的毛发。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 61,
+      "defense": 54,
+      "specialAttack": 45,
+      "specialDefense": 45,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 310
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "毛茸茸的体毛有着近似于植物的成分。会勤于洗脸以防止干燥。",
+        "zhHant": "毛茸茸的體毛有著近似於植物的成分。會勤快地洗臉以防止乾燥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "通过身体发出的甜甜香气来让周围的一切为之倾倒。晒到阳光后香气会更加浓郁。",
+        "zhHant": "會用身體發出甜甜香氣，讓周圍的一切為之傾倒。照到陽光後香氣會變得更濃郁。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "新叶喵",
+        "sprite": "906Sprigatito",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "蒂蕾喵",
+        "sprite": "907Floragato",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "魔幻假面喵",
+        "sprite": "908Meowscarada",
+        "types": [
+          "grass",
+          "dark"
+        ],
+        "typeNames": [
+          "草",
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "sprigatito-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "《宝可梦 朱／紫》关联纪念的新叶喵",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "HOME",
+      "region": "所有版本",
+      "period": "2023年5月30日至今",
+      "details": "雄性，爽朗，变幻自如",
+      "contextLabels": [
+        "草",
+        "草"
+      ],
+      "fields": [
+        "《宝可梦 朱／紫》关联纪念的新叶喵",
+        "5",
+        "主角",
+        "HOME",
+        "所有版本",
+        "2023年5月30日至今",
+        "雄性，爽朗，变幻自如"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "sprigatito-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "莉可的新叶喵/活动赠送宝可梦|莉可的新叶喵",
+      "levelText": "5",
+      "originalTrainer": "莉可",
+      "games": "SV",
+      "region": "所有版本",
+      "period": "2024年3月15日至2024年9月30日",
+      "details": "雌性，浮躁，同伴奖章",
+      "contextLabels": [
+        "草",
+        "草"
+      ],
+      "fields": [
+        "莉可的新叶喵/活动赠送宝可梦|莉可的新叶喵",
+        "5",
+        "莉可",
+        "SV",
+        "所有版本",
+        "2024年3月15日至2024年9月30日",
+        "雌性，浮躁，同伴奖章"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "906Sprigatito Dream.png",
+    "906Sprigatito Dream 1.png",
+    "906Sprigatito Dream 2.png",
+    "906Sprigatito Dream 3.png",
+    "906Sprigatito Dream 4.png",
+    "906Sprigatito Dream 5.png",
+    "906Sprigatito Dream 6.png",
+    "906Sprigatito Dream 7.png",
+    "906Sprigatito Dream 8.png",
+    "906Sprigatito Dream 9.png",
+    "906Sprigatito Dream 10.png",
+    "906Sprigatito Dream 11.png",
+    "906Sprigatito Dream 12.png",
+    "906Sprigatito Dream 13.png",
+    "906Sprigatito Dream 14.png",
+    "906Sprigatito Dream 15.png",
+    "906Sprigatito Dream 16.png",
+    "906Sprigatito Dream 17.png",
+    "906Sprigatito Dream 18.png",
+    "906Sprigatito Dream 19.png",
+    "906Sprigatito Dream 20.png",
+    "906Sprigatito Dream 21.png",
+    "906Sprigatito Dream 22.png",
+    "906Sprigatito Dream 23.png",
+    "906Sprigatito Dream 24.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 61,
+      "defense": 54,
+      "specialAttack": 45,
+      "specialDefense": 45,
+      "speed": 65
+    },
+    "baseStatTotal": 310,
+    "abilityPool": [
+      "茂盛",
+      "变幻自如"
+    ],
+    "speciesTags": [
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "新叶喵",
+    "sourceName": "0906-sprigatito.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

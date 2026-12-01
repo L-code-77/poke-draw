@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "glimmet",
+  "nationalDex": 969,
+  "pageTitle": "晶光芽",
+  "names": {
+    "zh": "晶光芽",
+    "ja": "キラーメ",
+    "en": "Glimmet"
+  },
+  "category": "矿石宝可梦",
+  "types": [
+    "rock",
+    "poison"
+  ],
+  "typeNames": [
+    "岩石",
+    "毒"
+  ],
+  "heightM": 0.7,
+  "weightKg": 8,
+  "abilities": [
+    {
+      "name": "毒满地",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "腐蚀",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 70,
+  "baseExperience": null,
+  "eggCycles": 30,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "晶光芽紧紧贴在洞窟的顶部，从洞窟的壁上吸取营养，用充满有毒成分的花苞撞击敌人来自我保护。它包覆在身上的花瓣是用毒所凝聚的结晶做成的，会像撒花粉一样撒出毒粉来保护自身安全。\n{|class=\"bd-毒 bgl-岩石 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-岩石 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-岩石 bw-2\"|64px||class=\"bgwhite roundy bl-岩石 bw-2\"|64px||class=\"bgwhite roundy bl-岩石 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 48,
+      "attack": 35,
+      "defense": 42,
+      "specialAttack": 105,
+      "specialDefense": 60,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 350
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "从洞窟的壁上吸取营养。包覆在身上的花瓣是用毒所凝聚的结晶做成的。",
+        "zhHant": "會從洞窟的壁上吸取養分。包覆在身上的花瓣是用毒的結晶做成的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "成分为毒的结晶看起来就像是花瓣。会像撒花粉一样撒出毒粉来保护自身安全。",
+        "zhHant": "以毒構成的結晶看似花瓣。會如灑花粉般地灑出毒粉來保護自身安全。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "紧紧贴在洞窟的顶部。它会用充满有毒成分的花苞撞击敌人来自我保护。",
+        "zhHant": "緊貼在洞窟的頂部。會將充滿了毒素的花苞砸向敵人，藉此保護自己。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "晶光芽",
+        "sprite": "969Glimmet",
+        "types": [
+          "rock",
+          "poison"
+        ],
+        "typeNames": [
+          "岩石",
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "晶光花",
+        "sprite": "970Glimmora",
+        "types": [
+          "rock",
+          "poison"
+        ],
+        "typeNames": [
+          "岩石",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "969Glimmet Dream.png",
+    "969Glimmet Dream 1.png",
+    "969Glimmet Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 48,
+      "attack": 35,
+      "defense": 42,
+      "specialAttack": 105,
+      "specialDefense": 60,
+      "speed": 60
+    },
+    "baseStatTotal": 350,
+    "abilityPool": [
+      "毒满地",
+      "腐蚀"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "晶光芽",
+    "sourceName": "0969-glimmet.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

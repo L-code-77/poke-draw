@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "mandibuzz",
+  "nationalDex": 630,
+  "pageTitle": "秃鹰娜",
+  "names": {
+    "zh": "禿鷹娜",
+    "ja": "バルジーナ",
+    "en": "Mandibuzz"
+  },
+  "category": "骨鹰宝可梦",
+  "types": [
+    "dark",
+    "flying"
+  ],
+  "typeNames": [
+    "恶",
+    "飞行"
+  ],
+  "heightM": 1.2,
+  "weightKg": 39.5,
+  "abilities": [
+    {
+      "name": "健壮胸肌",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "防尘",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "碎裂铠甲",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 60,
+  "baseExperience": 179,
+  "eggCycles": 20,
+  "genderCode": 254,
+  "color": "褐",
+  "summary": "秃鹰娜的外貌像一只兀鹫，但她头上有羽毛束成的马尾并以骨头棒作发簪，腰上还佩戴着布满尖牙的下颚骨。秃鹰娜只有雌性，与它对应的雄性寶可夢是勇士雄鷹。",
+  "baseStats": {
+    "values": {
+      "hp": 110,
+      "attack": 65,
+      "defense": 105,
+      "specialAttack": 55,
+      "specialDefense": 95,
+      "speed": 80
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 510
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "会捡拾并收集骨头来筑巢。能够用脚抓住虚弱的猎物，再轻松地运回骨头筑的巢。",
+        "zhHant": "會收集骨頭來築巢。當發現衰弱的獵物，會用腳輕鬆地捉起運回巢穴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "从空中观察地面情况，袭击衰弱的猎物。有用骨头做装饰的习性。",
+        "zhHant": "從空中觀察地面，襲擊衰弱的獵物。有用骨頭裝扮的習性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "在天空绕着圈圈飞行，一旦发现猎物就发动袭击，并轻松地运到巢中。",
+        "zhHant": "在空中如畫圓般地飛行，一旦發現獵物就會發動襲擊，並輕鬆地將獵物搬回巢中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "在天空绕着圈圈飞行，一旦发现猎物就发动袭击，并轻松地运到巢中。",
+        "zhHant": "在空中如畫圓般地飛行，一旦發現獵物就會發動襲擊，並輕鬆地將獵物搬回巢中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "从空中观察地面情况，袭击衰弱的猎物。有用骨头做装饰的习性。",
+        "zhHant": "從空中觀察地面，襲擊衰弱的獵物。有用骨頭裝扮的習性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "在天空绕着圈圈飞行，一旦发现猎物就发动袭击，并轻松地运到巢中。",
+        "zhHant": "在空中如畫圓般地飛行，一旦發現獵物就會發動襲擊，並輕鬆地將獵物搬回巢中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "从空中观察地面情况，袭击衰弱的猎物。有用骨头做装饰的习性。",
+        "zhHant": "從空中觀察地面，襲擊衰弱的獵物。有用骨頭裝扮的習性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "据说，用骨头华丽地装饰是为了吸引♂，但还没有发现过♂的秃鹰娜。",
+        "zhHant": "據說，用骨頭華麗地裝飾是為了吸引♂，但還沒有發現過♂的禿鷹娜。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "一边在天空盘旋，一边瞄准弱小的宝可梦。最喜欢吃的是卡拉卡拉。",
+        "zhHant": "一邊在天空盤旋，一邊瞄準弱小的寶可夢。最喜歡吃的是卡拉卡拉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "会使用所吃猎物的骨头灵巧地做成自己的巢穴。大多数骨头都是卡拉卡拉的。",
+        "zhHant": "會利用吃掉獵物後剩下的骨頭靈巧地做成自己的巢穴。大部分的骨頭是來自卡拉卡拉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "为了秃鹰丫头而一直寻找着食物。一旦找到体弱的宝可梦就会掳去自己的巢穴。",
+        "zhHant": "為了禿鷹丫頭不斷尋找食物。只要發現衰弱的寶可夢，就會捉起來帶回巢穴去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "虽然性情粗暴，如果遇到了迷路的秃鹰丫头，便会精心照顾它，直到它长大离巢。",
+        "zhHant": "雖然性情粗暴，如果遇到了迷路的禿鷹丫頭，便會細心照顧牠，直到牠長大離巢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "把捡来的骨头装饰在身上。在骨头形状这方面似乎也是有流行趋势的。",
+        "zhHant": "把撿來的骨頭裝飾在身上。在骨頭形狀這方面似乎也是有流行趨勢的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "为了秃鹰丫头而一直寻找着食物。一旦找到体弱的宝可梦就会掳去自己的巢穴。",
+        "zhHant": "為了禿鷹丫頭不斷尋找食物。只要發現衰弱的寶可夢，就會捉起來帶回巢穴去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "从空中观察地面情况，袭击衰弱的猎物。有用骨头做装饰的习性。",
+        "zhHant": "從空中觀察地面，襲擊衰弱的獵物。有用骨頭裝扮的習性。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "秃鹰丫头",
+        "sprite": "629Vullaby",
+        "types": [
+          "dark",
+          "flying"
+        ],
+        "typeNames": [
+          "恶",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "秃鹰娜",
+        "sprite": "630Mandibuzz",
+        "types": [
+          "dark",
+          "flying"
+        ],
+        "typeNames": [
+          "恶",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 54,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "630Mandibuzz Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 110,
+      "attack": 65,
+      "defense": 105,
+      "specialAttack": 55,
+      "specialDefense": 95,
+      "speed": 80
+    },
+    "baseStatTotal": 510,
+    "abilityPool": [
+      "健壮胸肌",
+      "防尘",
+      "碎裂铠甲"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "秃鹰娜",
+    "sourceName": "0630-mandibuzz.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

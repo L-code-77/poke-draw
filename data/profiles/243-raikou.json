@@ -1,0 +1,486 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "raikou",
+  "nationalDex": 243,
+  "pageTitle": "雷公",
+  "names": {
+    "zh": "雷公",
+    "ja": "ライコウ",
+    "en": "Raikou"
+  },
+  "category": "天雷宝可梦",
+  "types": [
+    "electric"
+  ],
+  "typeNames": [
+    "电"
+  ],
+  "heightM": 1.9,
+  "weightKg": 178,
+  "abilities": [
+    {
+      "name": "压迫感",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "精神力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": 216,
+  "eggCycles": 80,
+  "genderCode": 255,
+  "color": "黄",
+  "summary": "雷公形似劍齒虎，有金黄色的毛发，健壮的四肢以及锋利的獠牙。雷公的前额長有黑色的钢铁头饰，头饰覆盖过额头、鼻子和嘴巴，头饰之下是X型的胡须。它长有电光形的浅蓝色尾巴，尾尖呈火花状。",
+  "baseStats": {
+    "values": {
+      "hp": 90,
+      "attack": 85,
+      "defense": 75,
+      "specialAttack": 115,
+      "specialDefense": 100,
+      "speed": 115
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 580
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "因为背着雨云，所以无论何时都能释放雷电。据说是和雷电一同降临的宝可梦。",
+        "zhHant": "因為背著雨雲，所以無論何時都能釋放雷電。據說是和雷電一起降臨的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "发出如落雷般的吼声，在大地上四处奔跑的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "会一边以雷击的形式释放体内激荡的力量，一边在大地上四处奔跑的凶猛宝可梦。",
+        "zhHant": "會一邊以雷擊的形式釋放體內激盪的力量，一邊在大地上四處奔馳的兇猛寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "体内蕴藏着雷电般速度的宝可梦。它的长嚎会如同天雷落地时一样震动空气，摇撼大地。",
+        "zhHant": "體內蘊藏著雷電般速度的寶可夢。牠的長嚎就像天雷落地一般，能震動空氣，搖撼大地。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "发出如落雷般的吼声，在大地上四处奔跑的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "因为背着雨云，所以无论何时都能释放雷电。据说是和雷电一同降临的宝可梦。",
+        "zhHant": "因為背著雨雲，所以無論何時都能釋放雷電。據說是和雷電一起降臨的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "据说是和雷电一同降临的宝可梦。能够从背上的雨云放射出雷电。",
+        "zhHant": "據說牠會和雷電一起降臨。能夠從背上的雨雲放射出雷電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "因为背着雨云，所以无论何时都能释放雷电。据说是和雷电一同降临的宝可梦。",
+        "zhHant": "因為背著雨雲，所以無論何時都能釋放雷電。據說是和雷電一起降臨的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "发出如落雷般的吼声，在大地上四处奔跑的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "据说是和雷电一同降临的宝可梦。能够从背上的雨云放射出雷电。",
+        "zhHant": "據說牠會和雷電一起降臨。能夠從背上的雨雲放射出雷電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "据说是和雷电一同降临的宝可梦。能够从背上的雨云放射出雷电。",
+        "zhHant": "據說牠會和雷電一起降臨。能夠從背上的雨雲放射出雷電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "因为背着雨云，所以无论何时都能释放雷电。据说是和雷电一同降临的宝可梦。",
+        "zhHant": "因為背著雨雲，所以無論何時都能釋放雷電。據說是和雷電一起降臨的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会一边以雷击的形式释放体内激荡的力量，一边在大地上四处奔跑的凶猛宝可梦。",
+        "zhHant": "會一邊以雷擊的形式釋放體內激盪的力量，一邊在大地上四處奔馳的兇猛寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "体内蕴藏着雷电般速度的宝可梦。它的长嚎会如同天雷落地时一样震动空气，摇撼大地。",
+        "zhHant": "體內蘊藏著雷電般速度的寶可夢。牠的長嚎就像天雷落地一般，能震動空氣，搖撼大地。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "据说是和雷电一同降临的宝可梦。能够从背上的雨云放射出雷电。",
+        "zhHant": "據說牠會和雷電一起降臨。能夠從背上的雨雲放射出雷電。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "雷公",
+        "sprite": "243Raikou",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "raikou-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的雷公",
+      "levelText": "40",
+      "originalTrainer": "美国\n美国\n美国\n美国",
+      "games": "GSC",
+      "region": "美版",
+      "period": "美国\n美国\n美国\n美国\n美国",
+      "details": null,
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的雷公",
+        "40",
+        "美国\n美国\n美国\n美国",
+        "GSC",
+        "美版",
+        "美国\n美国\n美国\n美国\n美国"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "raikou-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "10周年的雷公",
+      "levelText": "70",
+      "originalTrainer": "美国\n英国，法国，荷兰\n意大利\n西班牙\n德国",
+      "games": "RSEFRLG",
+      "region": "美欧澳版",
+      "period": "美国\n美国布莱恩特公园\n欧版",
+      "details": null,
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "10周年的雷公",
+        "70",
+        "美国\n英国，法国，荷兰\n意大利\n西班牙\n德国",
+        "RSEFRLG",
+        "美欧澳版",
+        "美国\n美国布莱恩特公园\n欧版"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "raikou-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "电影的雷公",
+      "levelText": "30",
+      "originalTrainer": "クラウン",
+      "games": "DPPtHGSS",
+      "region": "日版",
+      "period": "2010年6月18日~2010年8月30日",
+      "details": "异色，电磁炮，气象球，波导弹，神速，携带奇秘果",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "电影的雷公",
+        "30",
+        "クラウン",
+        "DPPtHGSS",
+        "日版",
+        "2010年6月18日~2010年8月30日",
+        "异色，电磁炮，气象球，波导弹，神速，携带奇秘果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "raikou-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Gamestop游戏店的雷公",
+      "levelText": "30",
+      "originalTrainer": "GAMESTP",
+      "games": "DPPtHGSS",
+      "region": "美欧版",
+      "period": "2011年1月31日~2011年2月7日",
+      "details": "异色，携带奇秘果",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "Gamestop游戏店的雷公",
+        "30",
+        "GAMESTP",
+        "DPPtHGSS",
+        "美欧版",
+        "2011年1月31日~2011年2月7日",
+        "异色，携带奇秘果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "raikou-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Wi-Fi赠送的雷公",
+      "levelText": "30",
+      "originalTrainer": "WIN2011\nINV2011\nHVR2011",
+      "games": "DPPtHGSS",
+      "region": "美欧版",
+      "period": "2011年2月7日~2011年2月13日",
+      "details": "异色，携带奇秘果",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "Wi-Fi赠送的雷公",
+        "30",
+        "WIN2011\nINV2011\nHVR2011",
+        "DPPtHGSS",
+        "美欧版",
+        "2011年2月7日~2011年2月13日",
+        "异色，携带奇秘果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "raikou-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2018年传说的雷公",
+      "levelText": "60M\n100UM",
+      "originalTrainer": "2018 Legends\nLégendes2018\nLeyendas2018",
+      "games": "MUM",
+      "region": "美版",
+      "period": "2018年4月2日~2018年7月23日",
+      "details": "携带金色王冠UM",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "2018年传说的雷公",
+        "60M\n100UM",
+        "2018 Legends\nLégendes2018\nLeyendas2018",
+        "MUM",
+        "美版",
+        "2018年4月2日~2018年7月23日",
+        "携带金色王冠UM"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "raikou-gift-007",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2018年传说的雷公",
+      "levelText": "60M\n100UM",
+      "originalTrainer": "2018 Legends",
+      "games": "MUM",
+      "region": "台湾·香港版",
+      "period": "2018年4月4日~2018年4月25日",
+      "details": "携带金色王冠UM",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "2018年传说的雷公",
+        "60M\n100UM",
+        "2018 Legends",
+        "MUM",
+        "台湾·香港版",
+        "2018年4月4日~2018年4月25日",
+        "携带金色王冠UM"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "raikou-gift-008",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2018年传说的雷公",
+      "levelText": "60M\n100UM",
+      "originalTrainer": "2018 Legends\nLégendes2018\nLegenden2018\nLeggende2018\nLeyendas2018",
+      "games": "MUM",
+      "region": "歐澳版",
+      "period": "2018年4月4日~2018年4月25日",
+      "details": "携带金色王冠UM",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "2018年传说的雷公",
+        "60M\n100UM",
+        "2018 Legends\nLégendes2018\nLegenden2018\nLeggende2018\nLeyendas2018",
+        "MUM",
+        "歐澳版",
+        "2018年4月4日~2018年4月25日",
+        "携带金色王冠UM"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "raikou-gift-009",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦联盟的雷公",
+      "levelText": "100",
+      "originalTrainer": "코리안리그",
+      "games": "US",
+      "region": "所有版本",
+      "period": "2018年12月22日~2018年12月23日",
+      "details": "携带金色王冠",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "宝可梦联盟的雷公",
+        "100",
+        "코리안리그",
+        "US",
+        "所有版本",
+        "2018年12月22日~2018年12月23日",
+        "携带金色王冠"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "243Raikou Dream.png",
+    "243Raikou Dream 1.png",
+    "243Raikou Dream 2.png",
+    "243Raikou Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 90,
+      "attack": 85,
+      "defense": 75,
+      "specialAttack": 115,
+      "specialDefense": 100,
+      "speed": 115
+    },
+    "baseStatTotal": 580,
+    "abilityPool": [
+      "压迫感",
+      "精神力"
+    ],
+    "speciesTags": [
+      "legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "雷公",
+    "sourceName": "0243-raikou.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

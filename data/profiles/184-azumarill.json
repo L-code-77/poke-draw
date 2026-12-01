@@ -1,0 +1,358 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "azumarill",
+  "nationalDex": 184,
+  "pageTitle": "玛力露丽",
+  "names": {
+    "zh": "玛力露丽",
+    "ja": "マリルリ",
+    "en": "Azumarill"
+  },
+  "category": "水兔宝可梦",
+  "types": [
+    "water",
+    "fairy"
+  ],
+  "typeNames": [
+    "水",
+    "妖精"
+  ],
+  "heightM": 0.8,
+  "weightKg": 28.5,
+  "abilities": [
+    {
+      "name": "厚脂肪",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "大力士",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "食草",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "妖精"
+  ],
+  "catchRate": 75,
+  "baseExperience": 153,
+  "eggCycles": 10,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "玛力露丽有两只长长的耳朵，耳朵内部为红色，身体接近圆形，呈蓝色，上有六个大小不一的白色球形的花纹，在它的腹部有白色的波浪形花纹。尾巴根部是黑色的弯曲形，到了末端有一个蓝色球体。",
+  "baseStats": {
+    "values": {
+      "hp": 100,
+      "attack": 50,
+      "defense": 80,
+      "specialAttack": 60,
+      "specialDefense": 80,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 420
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "只要静静地聆听，就能分辨出湍急的河流中有些什么。",
+        "zhHant": "只要細細聆聽，就能分辨出在湍急的河川中有些什麼。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "玩水的时候为了不让水流进耳朵而将长耳朵卷起来。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "肚子上像泡泡一样的花纹会成为自己在水中时的伪装。",
+        "zhHant": "肚子上像泡泡一樣的花紋在水中便成了隱藏自己身影的迷彩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "长长的耳朵是玛力露丽重要的感应器。只要注意听，即使是在湍急的河流中，也能分辨出那里猎物的种类。",
+        "zhHant": "長長的耳朵是瑪力露麗重要的感應器。只要注意聽，即使是在湍急的河流中也能分辨出獵物的種類。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "可以制造空气球。如果碰到溺水的宝可梦，就会把空气球拿出来给它，以便让它能够呼吸。",
+        "zhHant": "能夠用空氣製造氣球。碰到溺水的寶可夢時會做出氣球，讓對方能夠呼吸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "一天里绝大部分时间都在水中生活。身体的颜色与花纹，是为了不容易被敌人发现的伪装。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "玩水的时候为了不让水流进耳朵而将长耳朵卷起来。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "只要静静地聆听，就能分辨出湍急的河流中有些什么。",
+        "zhHant": "只要細細聆聽，就能分辨出在湍急的河川中有些什麼。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "栖息在河川或湖泊里。在水中可以凭借身上的花纹和体色骗过敌人的眼睛。",
+        "zhHant": "棲息在河川或湖泊裡。身體的顏色和花紋能讓牠在水中騙過敵人的眼睛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "长长的耳朵是灵敏的感应器。能够听出生物在河底移动的声音。",
+        "zhHant": "長長的耳朵是靈敏的感應器。能夠分辨出在河底移動的生物的聲音。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "能一天整天都在水中度过是因为一次吸入并储存了足够大量的空气。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "只要静静地聆听，就能分辨出湍急的河流中有些什么。",
+        "zhHant": "只要細細聆聽，就能分辨出在湍急的河川中有些什麼。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "玩水的时候为了不让水流进耳朵而将长耳朵卷起来。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "能一天整天都在水中度过是因为一次吸入并储存了足够大量的空气。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "长长的耳朵是灵敏的感应器。通过聆听水中的声音，能分辨出是什么在动。",
+        "zhHant": "長長的耳朵是靈敏的感應器。能夠藉著聆聽水中的聲音來分辨出是什麼在動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "长长的耳朵是灵敏的感应器。能够听出生物在河底移动的声音。",
+        "zhHant": "長長的耳朵是靈敏的感應器。能夠分辨出在河底移動的生物的聲音。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "肚子上像泡泡一样的花纹会成为自己在水中时的伪装。",
+        "zhHant": "肚子上像泡泡一樣的花紋在水中便成了隱藏自己身影的迷彩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "长长的耳朵是玛力露丽重要的感应器。只要注意听，即使是在湍急的河流中，也能分辨出那里猎物的种类。",
+        "zhHant": "長長的耳朵是瑪力露麗重要的感應器。只要注意聽，即使是在湍急的河流中也能分辨出獵物的種類。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "可以制造空气球。如果碰到溺水的宝可梦，就会把空气球拿出来给它，以便让它能够呼吸。",
+        "zhHant": "能夠用空氣製造氣球。碰到溺水的寶可夢時會做出氣球，讓對方能夠呼吸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "一天大部分的时间都在水中度过。天晴时会浮到水面上晒太阳。",
+        "zhHant": "整天幾乎都是在水中度過。天氣晴朗時會浮在水面上曬太陽。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会制作填满空气的泡泡。当露力丽在河里玩的时候，它就会用这个泡泡包住露力丽。",
+        "zhHant": "會製作填滿空氣的泡泡。當露力麗到河裡玩耍的時候，牠就會用泡泡把露力麗包起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "栖息在河川或湖泊里。在水中可以凭借身上的花纹和体色骗过敌人的眼睛。",
+        "zhHant": "棲息在河川或湖泊裡。身體的顏色和花紋能讓牠在水中騙過敵人的眼睛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "长长的耳朵是灵敏的感应器。能够听出生物在河底移动的声音。",
+        "zhHant": "長長的耳朵是靈敏的感應器。能夠分辨出在河底移動的生物的聲音。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "长长的耳朵是灵敏的感应器。通过聆听水中的声音，能分辨出是什么在动。",
+        "zhHant": "長長的耳朵是靈敏的感應器。能夠藉著聆聽水中的聲音來分辨出是什麼在動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "只要静静地聆听，就能分辨出湍急的河流中有些什么。",
+        "zhHant": "只要細細聆聽，就能分辨出在湍急的河川中有些什麼。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Incense",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "露力丽",
+        "sprite": "298Azurill",
+        "types": [
+          "normal",
+          "fairy"
+        ],
+        "typeNames": [
+          "一般",
+          "妖精"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "玛力露",
+        "sprite": "183Marill",
+        "types": [
+          "water",
+          "fairy"
+        ],
+        "typeNames": [
+          "水",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "玛力露丽",
+        "sprite": "184Azumarill",
+        "types": [
+          "water",
+          "fairy"
+        ],
+        "typeNames": [
+          "水",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 18,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "184Azumarill Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 100,
+      "attack": 50,
+      "defense": 80,
+      "specialAttack": 60,
+      "specialDefense": 80,
+      "speed": 50
+    },
+    "baseStatTotal": 420,
+    "abilityPool": [
+      "厚脂肪",
+      "大力士",
+      "食草"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "玛力露丽",
+    "sourceName": "0184-azumarill.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

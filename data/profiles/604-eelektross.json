@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "eelektross",
+  "nationalDex": 604,
+  "pageTitle": "麻麻鳗鱼王",
+  "names": {
+    "zh": "麻麻鳗鱼王",
+    "ja": "シビルドン",
+    "en": "Eelektross"
+  },
+  "category": "电鱼宝可梦",
+  "types": [
+    "electric"
+  ],
+  "typeNames": [
+    "电"
+  ],
+  "heightM": 2.1,
+  "weightKg": 80.5,
+  "abilities": [
+    {
+      "name": "飘浮",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "不定形"
+  ],
+  "catchRate": 30,
+  "baseExperience": 232,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "麻麻鳗鱼王有着灰蓝色的身体。有着两条灰蓝色的手臂，手臂前端有3个刺型爪子。",
+  "baseStats": {
+    "values": {
+      "hp": 85,
+      "attack": 115,
+      "defense": 80,
+      "specialAttack": 105,
+      "specialDefense": 80,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 515
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "用手臂的力量从海里爬出，袭击水边的猎物。在一瞬间将对方拖入海中。",
+        "zhHant": "用手臂的力量從大海裡爬出，襲擊水邊的獵物。會瞬間將獵物拖入海中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "用吸盘一样的嘴巴吸住猎物，并从刺入的牙齿中释放电流，使对方触电。",
+        "zhHant": "用吸盤般的嘴吸住獵物，並從刺入的牙齒釋放電流，使獵物觸電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会用吸盘的嘴吸附在对手身上，然后用牙齿刺入并放出强大的电流。",
+        "zhHant": "會用吸盤的嘴吸附在對手身上，然後刺進牙齒放出強大的電流。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "用吸盘一样的嘴巴吸住猎物，并从刺入的牙齿中释放电流，使对方触电。",
+        "zhHant": "用吸盤般的嘴吸住獵物，並從刺入的牙齒釋放電流，使獵物觸電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "用手臂的力量从海里爬出，袭击水边的猎物。在一瞬间将对方拖入海中。",
+        "zhHant": "用手臂的力量從大海裡爬出，襲擊水邊的獵物。會瞬間將獵物拖入海中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "用吸盘一样的嘴巴吸住猎物，并从刺入的牙齿中释放电流，使对方触电。",
+        "zhHant": "用吸盤般的嘴吸住獵物，並從刺入的牙齒釋放電流，使獵物觸電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "用手臂的力量从海里爬出，袭击水边的猎物。在一瞬间将对方拖入海中。",
+        "zhHant": "用手臂的力量從大海裡爬出，襲擊水邊的獵物。會瞬間將獵物拖入海中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "用手臂的力量从海里爬出，袭击水边的猎物。在一瞬间将对方拖入海中。",
+        "zhHant": "用手臂的力量從大海裡爬出，襲擊水邊的獵物。會瞬間將獵物拖入海中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会用吸盘的嘴吸附在对手身上，然后用牙齿刺入并放出强大的电流。",
+        "zhHant": "會用吸盤的嘴吸附在對手身上，然後刺進牙齒放出強大的電流。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "用吸盘一样的嘴巴吸住猎物，并从刺入的牙齿中释放电流，使对方触电。",
+        "zhHant": "用吸盤般的嘴吸住獵物，並從刺入的牙齒釋放電流，使獵物觸電。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "麻麻小鱼",
+        "sprite": "602Tynamo",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "麻麻鳗",
+        "sprite": "603Eelektrik",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 39,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "麻麻鳗鱼王",
+        "sprite": "604Eelektross",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "604Eelektross.png",
+    "604Eelektross-Mega.png",
+    "604Eelektross Dream.png",
+    "604Eelektross-Mega Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 85,
+      "attack": 115,
+      "defense": 80,
+      "specialAttack": 105,
+      "specialDefense": 80,
+      "speed": 50
+    },
+    "baseStatTotal": 515,
+    "abilityPool": [
+      "飘浮"
+    ],
+    "speciesTags": [
+      "mega-evolution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "麻麻鳗鱼王",
+    "sourceName": "0604-eelektross.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

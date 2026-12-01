@@ -1,0 +1,316 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "beedrill",
+  "nationalDex": 15,
+  "pageTitle": "大针蜂",
+  "names": {
+    "zh": "大针蜂",
+    "ja": "スピアー",
+    "en": "Beedrill"
+  },
+  "category": "毒蜂宝可梦",
+  "types": [
+    "bug",
+    "poison"
+  ],
+  "typeNames": [
+    "虫",
+    "毒"
+  ],
+  "heightM": 1,
+  "weightKg": 29.5,
+  "abilities": [
+    {
+      "name": "虫之预感",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "狙击手",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 45,
+  "baseExperience": 159,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "大针蜂的身体分为三节，有四条腿。牠的头部比较圆，长有两个触角，眼睛是红色的，嘴部是尖的。它的腹部很圆，四条腿都附着在腹部上。它的尾部黄黑相间，在末端长有毒针。它的双足细长，双手上有又大又粗的白色针。背部有两对翅膀，翅膀上有繁复的纹路。\n超级大针蜂身体的三部分不再直接连接，之间长出了黑色的链接部分。头上的触角变短且向头部后方延伸了很长一段它的尾部变为锥形，前面有两个锥形凹槽。尾部整体指向前方，末端的毒针也更加长。双手的毒针长出了类似骑枪护手的部分，双足也变为带有黑黄条纹的双针。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 90,
+      "defense": 40,
+      "specialAttack": 45,
+      "specialDefense": 80,
+      "speed": 75
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 395
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "有时会成群结队地出现。能以超快的速度飞来飞去，并用尾部的毒针不断刺击对手。",
+        "zhHant": "有時會成群結隊地出現。能以極快的速度飛來飛去，並用尾部的毒針不斷刺擊對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "一面高速飞舞，一面用前脚和尾部的巨大毒针展开攻击。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "它会用双手和尾部的３根毒针反复刺伤敌人。",
+        "zhHant": "會用雙手和屁股上的３根毒針不斷猛刺來攻擊對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "無論是怎麼樣的敵人，一遇到毒針強力的攻擊，也難逃一死，偶爾會集體攻擊對手。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "三個毒針中，就以尾部附有的毒性攻擊力最強。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "遇到多么可怕的敌人都会用锐利的毒刺攻击，然后带回巢穴作为食物。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "有时会成群结队地出现。能以超快的速度飞来飞去，并用尾部的毒针不断刺击对手。",
+        "zhHant": "有時會成群結隊地出現。能以極快的速度飛來飛去，並用尾部的毒針不斷刺擊對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "一面高速飞舞，一面用前脚和尾部的巨大毒针展开攻击。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "大针蜂的领地意识非常强，所以为了安全起见，不要接近它的住处。它一生气，就会群起而攻之。",
+        "zhHant": "大針蜂非常重視自己的地盤，為了安全起見，最好不要接近牠的住處。一旦生氣就會成群結隊襲擊而來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "能以极快的速度飞来飞去，用毒针攻击后迅速飞离的战法是它的拿手绝招。",
+        "zhHant": "在高速飛行中使用毒針攻擊後隨即飛離的戰術，是牠的拿手絕招。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "無論是怎麼樣的敵人，一遇到毒針強力的攻擊，也難逃一死，偶爾會集體攻擊對手。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "三個毒針中，就以尾部附有的毒性攻擊力最強。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "能以极快的速度飞来飞去，用毒针攻击后迅速飞离的战法是它的拿手绝招。",
+        "zhHant": "在高速飛行中使用毒針攻擊後隨即飛離的戰術，是牠的拿手絕招。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "能以极快的速度飞来飞去，用毒针攻击后迅速飞离的战法是它的拿手绝招。",
+        "zhHant": "在高速飛行中使用毒針攻擊後隨即飛離的戰術，是牠的拿手絕招。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会用双手及尾部的３根毒针刺击、刺击、不断地刺击对手。",
+        "zhHant": "會用雙手及尾部的３根毒針不斷地刺擊再刺擊，將對手刺得體無完膚。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "有时会成群结队地出现。能以超快的速度飞来飞去，并用尾部的毒针不断刺击对手。",
+        "zhHant": "有時會成群結隊地出現。能以極快的速度飛來飛去，並用尾部的毒針不斷刺擊對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "大针蜂的领地意识非常强，所以为了安全起见，不要接近它的住处。它一生气，就会群起而攻之。",
+        "zhHant": "大針蜂非常重視自己的地盤，為了安全起見，最好不要接近牠的住處。一旦生氣就會成群結隊襲擊而來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "它会用双手和尾部的３根毒针反复刺伤敌人。",
+        "zhHant": "會用雙手和屁股上的３根毒針不斷猛刺來攻擊對手。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "能以极快的速度飞来飞去，用毒针攻击后迅速飞离的战法是它的拿手绝招。",
+        "zhHant": "在高速飛行中使用毒針攻擊後隨即飛離的戰術，是牠的拿手絕招。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "有时会成群结队地出现。能以超快的速度飞来飞去，并用尾部的毒针不断刺击对手。",
+        "zhHant": "有時會成群結隊地出現。能以極快的速度飛來飛去，並用尾部的毒針不斷刺擊對手。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "独角虫",
+        "sprite": "013Weedle",
+        "types": [
+          "bug",
+          "poison"
+        ],
+        "typeNames": [
+          "虫",
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "铁壳蛹",
+        "sprite": "014Kakuna",
+        "types": [
+          "bug",
+          "poison"
+        ],
+        "typeNames": [
+          "虫",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 7,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "大针蜂",
+        "sprite": "015Beedrill",
+        "types": [
+          "bug",
+          "poison"
+        ],
+        "typeNames": [
+          "虫",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 10,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "015Beedrill.png",
+    "015Beedrill-Mega.png",
+    "015Beedrill Dream.png",
+    "015Beedrill-Mega Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 90,
+      "defense": 40,
+      "specialAttack": 45,
+      "specialDefense": 80,
+      "speed": 75
+    },
+    "baseStatTotal": 395,
+    "abilityPool": [
+      "虫之预感",
+      "狙击手"
+    ],
+    "speciesTags": [
+      "mega-evolution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "大针蜂",
+    "sourceName": "0015-beedrill.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

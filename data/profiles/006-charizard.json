@@ -1,0 +1,826 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "charizard",
+  "nationalDex": 6,
+  "pageTitle": "喷火龙",
+  "names": {
+    "zh": "喷火龙",
+    "ja": "リザードン",
+    "en": "Charizard"
+  },
+  "category": "火焰宝可梦",
+  "types": [
+    "fire",
+    "flying"
+  ],
+  "typeNames": [
+    "火",
+    "飞行"
+  ],
+  "heightM": 1.7,
+  "weightKg": 90.5,
+  "abilities": [
+    {
+      "name": "猛火",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "太阳之力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "龙"
+  ],
+  "catchRate": 45,
+  "baseExperience": 209,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "红",
+  "summary": "喷火龙是双足行走的具有西方龙特点的宝可梦。皮肤主要为橙色，颜色比火恐龙浅一些，从腹部至尾巴尖端以及脚底是奶油色的。牠长着短而粗壮的下肢和相对细小的上肢，上肢有着三根锐利的爪子，同时脚上也长着三颗尖爪。喷火龙背后长有可以用来飞翔的巨大翅膀。翅膀的内侧呈蓝绿色，第三个关节处长着角状的突起。牠有着长长的脖子，蓝色的小眼睛，后脑勺上长着两个角状突起，长而粗的尾巴末端燃烧着火焰。",
+  "baseStats": {
+    "values": {
+      "hp": 78,
+      "attack": 84,
+      "defense": 78,
+      "specialAttack": 109,
+      "specialDefense": 85,
+      "speed": 100
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 534
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "能用翅膀飞到距地面１４００米的高度。会吐出高温火焰。",
+        "zhHant": "能用翅膀飛到距離地面１４００公尺的高度。會吐出高溫的火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "能够喷出猛烈的火焰，仿佛连岩石都能烤焦。有时会引发森林火灾。",
+        "zhHant": "會噴出連岩石都會被烤焦的猛烈火焰，有時會引發森林火災。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "从口中喷出灼热的火焰时，尾巴尖端的红色火焰会燃烧得更加猛烈。",
+        "zhHant": "從口中噴出熾熱的火焰時，尾巴尖端的紅色火焰會燃燒得更加激烈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "当喷火龙真的生气时，它的尾巴前端就会燃起青白色的火焰。",
+        "zhHant": "當噴火龍憤怒至極時，尾巴前端就會燃起藍白色的火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "噴出宛如會熔解一切的灼熱火焰，來折磨敵人。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "用翅膀在高空翱翔。积累的战斗经验越多，火焰的温度越高。",
+        "zhHant": "用翅膀在高空翱翔。累積越多戰鬥經驗，火焰溫度就會越高。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "能用翅膀飞到距地面１４００米的高度。会吐出高温火焰。",
+        "zhHant": "能用翅膀飛到距離地面１４００公尺的高度。會吐出高溫的火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "能够喷出猛烈的火焰，仿佛连岩石都能烤焦。有时会引发森林火灾。",
+        "zhHant": "會噴出連岩石都會被烤焦的猛烈火焰，有時會引發森林火災。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "据说经历过越多苦战的喷火龙，其火焰的温度就会越高。",
+        "zhHant": "據說經歷過越多苦戰的噴火龍，其火焰的溫度就會越高。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "当喷火龙真的生气时，它的尾巴前端就会燃起青白色的火焰。",
+        "zhHant": "當噴火龍憤怒至極時，尾巴前端就會燃起藍白色的火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "噴出宛如會熔解一切的灼熱火焰，來折磨敵人。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "会在空中飞来飞去寻找强大的对手。对于比它弱小的对手，它不会吐出那可熔化一切的高温火焰。",
+        "zhHant": "會在空中四處飛翔尋找強大的對手。在面對比自己弱小的對手時，牠不會吐出那可熔化一切的高溫火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwb2w2dex",
+      "text": {
+        "zhHans": "据说经历过越多苦战的喷火龙，其火焰的温度就会越高。",
+        "zhHant": "據說經歷過越多苦戰的噴火龍，其火焰的溫度就會越高。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "从嘴里吐出灼热的火焰时，尾巴尖端就会燃起更加鲜红炽烈的火焰。",
+        "zhHant": "從口中吐出灼熱的火焰時，尾巴尖端就會燃起更加鮮紅熾烈的火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "能用翅膀飞到距地面１４００米的高度。会吐出高温火焰。",
+        "zhHant": "能用翅膀飛到距離地面１４００公尺的高度。會吐出高溫的火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "会在空中飞来飞去寻找强大的对手。对于比它弱小的对手，它不会吐出那可熔化一切的高温火焰。",
+        "zhHant": "會在空中四處飛翔尋找強大的對手。在面對比自己弱小的對手時，牠不會吐出那可熔化一切的高溫火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "从口中喷出灼热的火焰时，尾巴尖端的红色火焰会燃烧得更加猛烈。",
+        "zhHant": "從口中噴出熾熱的火焰時，尾巴尖端的紅色火焰會燃燒得更加激烈。",
+        "plain": "（超級噴火龍Ｘ）（超級噴火龍Ｙ）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "能够喷出猛烈的火焰，仿佛连岩石都能烤焦。有时会引发森林火灾。",
+        "zhHant": "會噴出彷彿連岩石都能燒焦的灼熱火焰。有時會引發森林火災。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "能用翅膀飞到距地面１４００米的高度。会吐出高温火焰。",
+        "zhHant": "能用翅膀飛到距離地面１４００公尺的高度。會吐出高溫的火焰。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "据说经历过越多苦战的喷火龙，其火焰的温度就会越高。",
+        "zhHant": "據說經歷過越多苦戰的噴火龍，其火焰的溫度就會越高。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "当喷火龙真的生气时，它的尾巴前端就会燃起青白色的火焰。",
+        "zhHant": "當噴火龍憤怒至極時，尾巴前端就會燃起藍白色的火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "用翅膀在高空翱翔。积累的战斗经验越多，火焰的温度越高。",
+        "zhHant": "用翅膀在高空翱翔。累積越多戰鬥經驗，火焰溫度就會越高。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "能用翅膀飞到距地面１４００米的高度。会吐出高温火焰。",
+        "zhHant": "能用翅膀飛到距離地面１４００公尺的高度。會吐出高溫的火焰。",
+        "plain": "（超级喷火龙Ｘ）（超级喷火龙Ｙ）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小火龙",
+        "sprite": "004Charmander",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "火恐龙",
+        "sprite": "005Charmeleon",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "喷火龙",
+        "sprite": "006Charizard",
+        "types": [
+          "fire",
+          "flying"
+        ],
+        "typeNames": [
+          "火",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "charizard-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的喷火龙",
+      "levelText": "40",
+      "originalTrainer": "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+      "games": "GSC",
+      "region": "美版",
+      "period": "2002年3月15日~2002年3月21日\n2002年9月27日~2002年10月3日\n2003年2月14日~2003年2月20日",
+      "details": "雄性，异色",
+      "contextLabels": [
+        "火",
+        "飞行"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的喷火龙",
+        "40",
+        "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+        "GSC",
+        "美版",
+        "2002年3月15日~2002年3月21日\n2002年9月27日~2002年10月3日\n2003年2月14日~2003年2月20日",
+        "雄性，异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "charizard-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "10周年的喷火龙",
+      "levelText": "70",
+      "originalTrainer": "美国\n其他\n意大利\n西班牙\n德国",
+      "games": "RSEFRLG",
+      "region": "美欧澳版",
+      "period": "美国\n美国布莱恩特公园\n欧洲\n丹麦",
+      "details": null,
+      "contextLabels": [
+        "火",
+        "飞行"
+      ],
+      "fields": [
+        "10周年的喷火龙",
+        "70",
+        "美国\n其他\n意大利\n西班牙\n德国",
+        "RSEFRLG",
+        "美欧澳版",
+        "美国\n美国布莱恩特公园\n欧洲\n丹麦"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "charizard-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "XY的喷火龙",
+      "levelText": "36",
+      "originalTrainer": "コロコロ\n올레tv\nGAME 2014\nXY\nGAMESTOP14",
+      "games": "XY",
+      "region": "所有版本",
+      "period": "2014年3月15日~2014年8月29日\n2014年4月11日~2014年4月30日\n2014年7月11日~2014年7月27日\n2014年7月11日~2014年8月10日\n2014年8月1日~2014年8月17日\n2014年9月2日~2014年9月30日",
+      "details": "雄性，炼狱XLv. 36\n携带喷火龙进化石ＹX/喷火龙进化石ＸY",
+      "contextLabels": [
+        "火",
+        "飞行"
+      ],
+      "fields": [
+        "XY的喷火龙",
+        "36",
+        "コロコロ\n올레tv\nGAME 2014\nXY\nGAMESTOP14",
+        "XY",
+        "所有版本",
+        "2014年3月15日~2014年8月29日\n2014年4月11日~2014年4月30日\n2014年7月11日~2014年7月27日\n2014年7月11日~2014年8月10日\n2014年8月1日~2014年8月17日\n2014年9月2日~2014年9月30日",
+        "雄性，炼狱XLv. 36\n携带喷火龙进化石ＹX/喷火龙进化石ＸY"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "charizard-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "超级进化的喷火龙",
+      "levelText": "36",
+      "originalTrainer": "メガトウキョ\nFRÜHL. 2015\nSPRING 2015\nPRINT. 2015\nPRIMAV2015\nPRIMAVERA14\n올레tv\n메가배틀",
+      "games": "XYORAS",
+      "region": "日韩欧版",
+      "period": "2014年12月11日~2015年1月16日XYORAS\n2015年4月1日~2015年6月21日\n2015年4月30日~2015年5月10日ORAS\n2015年8月8日~8月9日ORAS\n2016年1月1日~2016年1月31日ORAS",
+      "details": "雄性韩，异色，牵手日欧\n携带喷火龙进化石Ｙ",
+      "contextLabels": [
+        "火",
+        "飞行"
+      ],
+      "fields": [
+        "超级进化的喷火龙",
+        "36",
+        "メガトウキョ\nFRÜHL. 2015\nSPRING 2015\nPRINT. 2015\nPRIMAV2015\nPRIMAVERA14\n올레tv\n메가배틀",
+        "XYORAS",
+        "日韩欧版",
+        "2014年12月11日~2015年1月16日XYORAS\n2015年4月1日~2015年6月21日\n2015年4月30日~2015年5月10日ORAS\n2015年8月8日~8月9日ORAS\n2016年1月1日~2016年1月31日ORAS",
+        "雄性韩，异色，牵手日欧\n携带喷火龙进化石Ｙ"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "charizard-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "EXPO道馆的喷火龙",
+      "levelText": "36",
+      "originalTrainer": "マオ",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2015年11月19日~2015年12月7日",
+      "details": "雄性，认真，携带喷火龙进化石Ｙ",
+      "contextLabels": [
+        "火",
+        "飞行"
+      ],
+      "fields": [
+        "EXPO道馆的喷火龙",
+        "36",
+        "マオ",
+        "XYORAS",
+        "日版",
+        "2015年11月19日~2015年12月7日",
+        "雄性，认真，携带喷火龙进化石Ｙ"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "charizard-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦纸片的喷火龙",
+      "levelText": "100",
+      "originalTrainer": "Ｐスクラップ",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2016年4月28日~2016年8月31日",
+      "details": "太阳之力，携带喷火龙进化石Ｙ",
+      "contextLabels": [
+        "火",
+        "飞行"
+      ],
+      "fields": [
+        "宝可梦纸片的喷火龙",
+        "100",
+        "Ｐスクラップ",
+        "XYORAS",
+        "日版",
+        "2016年4月28日~2016年8月31日",
+        "太阳之力，携带喷火龙进化石Ｙ"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "charizard-gift-007",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "COROCORO40周年的喷火龙",
+      "levelText": "40",
+      "originalTrainer": "コロコロ",
+      "games": "SM",
+      "region": "日版",
+      "period": "2017年3月15日~2017年5月14日",
+      "details": null,
+      "contextLabels": [
+        "火",
+        "飞行"
+      ],
+      "fields": [
+        "COROCORO40周年的喷火龙",
+        "40",
+        "コロコロ",
+        "SM",
+        "日版",
+        "2017年3月15日~2017年5月14日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "charizard-gift-008",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "小智的喷火龙",
+      "levelText": "40",
+      "originalTrainer": "サトシ\n지우",
+      "games": "SMUSUM\nSWSH",
+      "region": "所有版本",
+      "period": "2017年8月1日~2017年9月3日SM\n2017年12月15日~2017年12月25日SMUSUM\n2020年9月30日~2020年11月30日SWSH",
+      "details": "雄性，固执，地球上投，龙尾SWSH",
+      "contextLabels": [
+        "火",
+        "飞行"
+      ],
+      "fields": [
+        "小智的喷火龙",
+        "40",
+        "サトシ\n지우",
+        "SMUSUM\nSWSH",
+        "所有版本",
+        "2017年8月1日~2017年9月3日SM\n2017年12月15日~2017年12月25日SMUSUM\n2020年9月30日~2020年11月30日SWSH",
+        "雄性，固执，地球上投，龙尾SWSH"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "charizard-gift-009",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "喷火龙GX特级收藏的喷火龙",
+      "levelText": "50",
+      "originalTrainer": "Bullseye",
+      "games": "SM",
+      "region": "美版",
+      "period": "2017年10月1日~2017年10月14日",
+      "details": "携带红牌",
+      "contextLabels": [
+        "火",
+        "飞行"
+      ],
+      "fields": [
+        "喷火龙GX特级收藏的喷火龙",
+        "50",
+        "Bullseye",
+        "SM",
+        "美版",
+        "2017年10月1日~2017年10月14日",
+        "携带红牌"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "charizard-gift-010",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "全球表演赛的喷火龙",
+      "levelText": "100",
+      "originalTrainer": "Leonardo",
+      "games": "SWSH",
+      "region": "所有版本",
+      "period": "2021年10月31日~2021年11月3日",
+      "details": "雄性，胆小，可超极巨化",
+      "contextLabels": [
+        "火",
+        "飞行"
+      ],
+      "fields": [
+        "全球表演赛的喷火龙",
+        "100",
+        "Leonardo",
+        "SWSH",
+        "所有版本",
+        "2021年10月31日~2021年11月3日",
+        "雄性，胆小，可超极巨化"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "charizard-gift-011",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "恶太晶属性的喷火龙",
+      "levelText": "50",
+      "originalTrainer": "主角",
+      "games": "SV",
+      "region": "所有版本",
+      "period": "2023年7月21日~2023年9月1日",
+      "details": "雄性，固执",
+      "contextLabels": [
+        "火",
+        "飞行"
+      ],
+      "fields": [
+        "恶太晶属性的喷火龙",
+        "50",
+        "主角",
+        "SV",
+        "所有版本",
+        "2023年7月21日~2023年9月1日",
+        "雄性，固执"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "charizard-gift-012",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "大型喷火龙（头目）",
+      "levelText": "36",
+      "originalTrainer": "主角",
+      "games": "ZA",
+      "region": "所有版本",
+      "period": "2025年12月9日~2026年1月19日",
+      "details": "头目",
+      "contextLabels": [
+        "火",
+        "飞行"
+      ],
+      "fields": [
+        "大型喷火龙（头目）",
+        "36",
+        "主角",
+        "ZA",
+        "所有版本",
+        "2025年12月9日~2026年1月19日",
+        "头目"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "charizard-gift-013",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "日本锦标赛2026的喷火龙",
+      "levelText": "--",
+      "originalTrainer": "Champ",
+      "games": "所有版本",
+      "region": "2026年6月6日~2026年6月14日",
+      "period": "雄性，拥有活动奖章称号",
+      "details": null,
+      "contextLabels": [
+        "火",
+        "飞行"
+      ],
+      "fields": [
+        "日本锦标赛2026的喷火龙",
+        "--",
+        "Champ",
+        "所有版本",
+        "2026年6月6日~2026年6月14日",
+        "雄性，拥有活动奖章称号"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "charizard-event-encounter-014",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年3月26日~2020年4月27日\n2020年4月10日~2020年4月15日",
+      "details": null,
+      "contextLabels": [
+        "火",
+        "飞行",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "是",
+        "2020年3月26日~2020年4月27日\n2020年4月10日~2020年4月15日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "charizard-event-encounter-015",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SH",
+      "region": null,
+      "period": "2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日",
+      "details": null,
+      "contextLabels": [
+        "火",
+        "飞行",
+        "超极巨化"
+      ],
+      "fields": [
+        "SH",
+        "旷野地带新闻",
+        "是",
+        "2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "charizard-event-encounter-016",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的喷火龙",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2022年12月2日~2022年12月4日\n2022年12月16日~2022年12月18日\n2024年3月6日~2024年3月12日\n2026年1月16日～2026年1月23日",
+      "details": "雄性，内敛，太阳之力\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "火",
+        "飞行"
+      ],
+      "fields": [
+        "SV",
+        "最强的喷火龙",
+        "龙",
+        "2022年12月2日~2022年12月4日\n2022年12月16日~2022年12月18日\n2024年3月6日~2024年3月12日\n2026年1月16日～2026年1月23日",
+        "雄性，内敛，太阳之力\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "006Charizard.png",
+    "006Charizard-Mega X.png",
+    "006Charizard-Mega Y.png",
+    "006Charizard-Gigantamax.png",
+    "006Charizard Dream.png",
+    "006Charizard Dream 1.png",
+    "006Charizard Dream 2.png",
+    "006Charizard Dream 3.png",
+    "006Charizard Dream 4.png",
+    "006Charizard Dream 5.png",
+    "006Charizard Dream 6.png",
+    "006Charizard Dream 7.png",
+    "006Charizard Dream 8.png",
+    "006Charizard Dream 9.png",
+    "006Charizard Dream 10.png",
+    "006Charizard Dream 11.png",
+    "006Charizard Dream 12.png",
+    "006Charizard Dream 13.png",
+    "006Charizard Dream 14.png",
+    "006Charizard Dream 15.png",
+    "006Charizard Dream 16.png",
+    "006Charizard Dream 17.png",
+    "006Charizard Dream 18.png",
+    "006Charizard Dream 19.png",
+    "006Charizard Mega X Dream.png",
+    "006Charizard Mega X Dream 1.png",
+    "006Charizard Mega X Dream 2.png",
+    "006Charizard Mega X Dream 3.png",
+    "006Charizard Mega Y Dream.png",
+    "006Charizard Mega Y Dream 1.png",
+    "006Charizard Mega Y Dream 2.png",
+    "006Charizard Mega Y Dream 3.png",
+    "006Charizard-Gigantamax Dream.png",
+    "006Charizard-Gigantamax Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 78,
+      "attack": 84,
+      "defense": 78,
+      "specialAttack": 109,
+      "specialDefense": 85,
+      "speed": 100
+    },
+    "baseStatTotal": 534,
+    "abilityPool": [
+      "猛火",
+      "太阳之力"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "gigantamax",
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "喷火龙",
+    "sourceName": "0006-charizard.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

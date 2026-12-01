@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "panpour",
+  "nationalDex": 515,
+  "pageTitle": "冷水猴",
+  "names": {
+    "zh": "冷水猴",
+    "ja": "ヒヤップ",
+    "en": "Panpour"
+  },
+  "category": "泼水宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 0.6,
+  "weightKg": 13.5,
+  "abilities": [
+    {
+      "name": "贪吃鬼",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "激流",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 190,
+  "baseExperience": 63,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "冷水猴有一双巨大的扇形耳朵，头顶有一團如水蓝色的穗子般的絨毛。冷水猴的上半身的小部分区域为水蓝色，下方为淺黄色，由一条波浪状的纹路所相隔。冷水猴的臀部后方长出一条又细又长的土黄色的尾巴。在尾巴的末端，是一团水蓝色云朵状的绒毛。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 53,
+      "defense": 48,
+      "specialAttack": 53,
+      "specialDefense": 48,
+      "speed": 64
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 316
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "头上的毛发丛里储藏的水充满了营养。如果给植物浇了，就会茁壮成长。",
+        "zhHant": "頭上的毛髮叢裡儲藏的水充滿營養。如果拿來灌溉，植物就會茁壯成長。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "对干燥的环境苦手。头部穗子里储存的水从尾部喷洒出来湿润四周。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "头上的毛发丛里储藏的水充满了营养。会用尾巴给草木浇这种水。",
+        "zhHant": "頭上的毛髮叢裡儲藏的水營養非常豐富。牠會用尾巴拿這種水來灌溉草木。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "头上的毛发丛里储藏的水充满了营养。会用尾巴给草木浇这种水。",
+        "zhHant": "頭上的毛髮叢裡儲藏的水營養非常豐富。牠會用尾巴拿這種水來灌溉草木。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "头上的毛发丛里储藏的水充满了营养。如果给植物浇了，就会茁壮成长。",
+        "zhHant": "頭上的毛髮叢裡儲藏的水充滿營養。如果拿來灌溉，植物就會茁壯成長。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "头上的毛发丛里储藏的水充满了营养。会用尾巴给草木浇这种水。",
+        "zhHant": "頭上的毛髮叢裡儲藏的水營養非常豐富。牠會用尾巴拿這種水來灌溉草木。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "头上的毛发丛里储藏的水充满了营养。如果给植物浇了，就会茁壮成长。",
+        "zhHant": "頭上的毛髮叢裡儲藏的水充滿營養。如果拿來灌溉，植物就會茁壯成長。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "头上的毛发丛里储藏的水充满了营养。会用尾巴给草木浇这种水。",
+        "zhHant": "頭上的毛髮叢裡儲藏的水營養非常豐富。牠會用尾巴拿這種水來灌溉草木。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "冷水猴",
+        "sprite": "515Panpour",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "冷水猿",
+        "sprite": "516Simipour",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "panpour-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "全球连接的冷水猴",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "B2W2",
+      "region": "日版",
+      "period": "2012年11月15日~2013年1月10日",
+      "details": "雄性",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "全球连接的冷水猴",
+        "10",
+        "主角",
+        "B2W2",
+        "日版",
+        "2012年11月15日~2013年1月10日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "515Panpour Dream.png",
+    "515Panpour Dream 1.png",
+    "515Panpour Dream 2.png",
+    "515Panpour Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 53,
+      "defense": 48,
+      "specialAttack": 53,
+      "specialDefense": 48,
+      "speed": 64
+    },
+    "baseStatTotal": 316,
+    "abilityPool": [
+      "贪吃鬼",
+      "激流"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "冷水猴",
+    "sourceName": "0515-panpour.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,349 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "fearow",
+  "nationalDex": 22,
+  "pageTitle": "大嘴雀",
+  "names": {
+    "zh": "大嘴雀",
+    "ja": "オニドリル",
+    "en": "Fearow"
+  },
+  "category": "鸟嘴宝可梦",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "typeNames": [
+    "一般",
+    "飞行"
+  ],
+  "heightM": 1.2,
+  "weightKg": 38,
+  "abilities": [
+    {
+      "name": "锐利目光",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "狙击手",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 90,
+  "baseExperience": 162,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "大嘴雀的羽毛呈橙色，背后两翅间的部分和羽翼末端为乳白色。它的头部有红色的冠，粉色的嘴长而尖锐。它脖子修长，胸前有粗糙凌乱的羽毛，有四根褐色尾羽。它的翅膀又宽又大，浅粉色的爪子是四趾的，三趾朝前，一趾朝后。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 90,
+      "defense": 65,
+      "specialAttack": 61,
+      "specialDefense": 61,
+      "speed": 100
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 442
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "可以用巨大的翅膀持續地在天空飛翔，就算一天都沒有降落下來，也不會有問題。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "可以用大大的翅膀持续地在空中翱翔。就算一直不降落也没问题。",
+        "zhHant": "能夠用大大的翅膀持續不斷在空中飛翔。就算一直不降落也沒問題。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "很久以前就存在的宝可梦。哪怕只察觉到一丝危险，都会立即飞向高空。",
+        "zhHant": "從很久以前就已存在的寶可夢。只要察覺到絲毫的危險，就會立刻飛上高空躲避。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "會一氣呵成地飛到天空，然後再直衝地突襲而下。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "擅於使用細長的鳥喙，捕捉並啄食地面上的小蟲。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "会使用长长的嘴攻击，如果突然伸长嘴就要注意。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "长长的脖子和鸟嘴便于捕捉土里或水中的猎物。能灵巧地使用细长的鸟嘴夹住猎物。",
+        "zhHant": "長長的脖子和鳥嘴十分便於捕捉土裡或水中的獵物。能靈巧地用細長的鳥嘴夾住獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "可以用巨大的翅膀持續地在天空飛翔，就算一天都沒有降落下來，也不會有問題。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "可以用大大的翅膀持续地在空中翱翔。就算一直不降落也没问题。",
+        "zhHant": "能夠用大大的翅膀持續不斷在空中飛翔。就算一直不降落也沒問題。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "有着可以用大大的翅膀来回飞上一整天的体力。会用锋利的鸟嘴战斗。",
+        "zhHant": "有著能用大大的翅膀來回飛行一整天的體力。會用銳利的鳥嘴戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "會一氣呵成地飛到天空，然後再直衝地突襲而下。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "擅於使用細長的鳥喙，捕捉並啄食地面上的小蟲。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "有着可以用大大的翅膀来回飞上一整天的体力。会用锋利的鸟嘴战斗。",
+        "zhHant": "有著能用大大的翅膀來回飛行一整天的體力。會用銳利的鳥嘴戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "有着可以用大大的翅膀来回飞上一整天的体力。会用锋利的鸟嘴战斗。",
+        "zhHant": "有著能用大大的翅膀來回飛行一整天的體力。會用銳利的鳥嘴戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "可以用大大的翅膀持续地在空中翱翔。就算一直不降落也没问题。",
+        "zhHant": "能夠用大大的翅膀持續不斷在空中飛翔。就算一直不降落也沒問題。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "有着可以用大大的翅膀来回飞上一整天的体力。会用锋利的鸟嘴战斗。",
+        "zhHant": "有著能用大大的翅膀來回飛行一整天的體力。會用銳利的鳥嘴戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "长长的脖子和鸟嘴便于捕捉土里或水中的猎物。能灵巧地使用细长的鸟嘴夹住猎物。",
+        "zhHant": "長長的脖子和鳥嘴十分便於捕捉土裡或水中的獵物。能靈巧地用細長的鳥嘴夾住獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "因为很强壮而持久力优秀。即使载着很重的货物持续飞行一整天也平心静气。",
+        "zhHant": "強壯且擁有優秀的持久力。即使載著很重的貨物持續飛行一整天也沒問題。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "经查证，在遥远的太古时代壁画中描绘有形似大嘴雀的宝可梦。",
+        "zhHant": "經調查發現，在遙遠太古時代的壁畫描繪著形似大嘴雀的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "在大嘴雀的领地上拿着食物走动可是相当危险的。食物转眼间就会被抢走。",
+        "zhHant": "在大嘴雀的地盤上帶著食物走動是件危險的事，食物轉眼間就會被奪走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "在阿罗拉，它的猎物是鱼宝可梦。能看到它盘旋在海上觅食的景象。",
+        "zhHant": "在阿羅拉，牠的獵物是魚寶可夢，所以能看見牠盤旋在海上尋找食物的景象。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "很久以前就存在的宝可梦。哪怕只察觉到一丝危险，都会立即飞向高空。",
+        "zhHant": "從很久以前就已存在的寶可夢。只要察覺到絲毫的危險，就會立刻飛上高空躲避。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "有着可以用大大的翅膀来回飞上一整天的体力。会用锋利的鸟嘴战斗。",
+        "zhHant": "有著能用大大的翅膀來回飛行一整天的體力。會用銳利的鳥嘴戰鬥。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "烈雀",
+        "sprite": "021Spearow",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "大嘴雀",
+        "sprite": "022Fearow",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "fearow-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦邮票的大嘴雀",
+      "levelText": "25",
+      "originalTrainer": "？",
+      "games": "RGB",
+      "region": "日版",
+      "period": "1998年8月",
+      "details": "聚宝功，携带果实*",
+      "contextLabels": [
+        "一般",
+        "飞行"
+      ],
+      "fields": [
+        "宝可梦邮票的大嘴雀",
+        "25",
+        "？",
+        "RGB",
+        "日版",
+        "1998年8月",
+        "聚宝功，携带果实*"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "022Fearow Dream.png",
+    "022Fearow Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 90,
+      "defense": 65,
+      "specialAttack": 61,
+      "specialDefense": 61,
+      "speed": 100
+    },
+    "baseStatTotal": 442,
+    "abilityPool": [
+      "锐利目光",
+      "狙击手"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "大嘴雀",
+    "sourceName": "0022-fearow.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

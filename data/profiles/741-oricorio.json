@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "oricorio",
+  "nationalDex": 741,
+  "pageTitle": "花舞鸟",
+  "names": {
+    "zh": "花舞鳥",
+    "ja": "オドリドリ",
+    "en": "Oricorio"
+  },
+  "category": "舞蹈宝可梦",
+  "types": [
+    "fire",
+    "flying"
+  ],
+  "typeNames": [
+    "火",
+    "飞行"
+  ],
+  "heightM": 0.6,
+  "weightKg": 3.4,
+  "abilities": [
+    {
+      "name": "舞者",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 45,
+  "baseExperience": 167,
+  "eggCycles": 20,
+  "genderCode": 191,
+  "color": "红",
+  "summary": "热辣热辣风格的花舞鸟是吸食了朱红色花蜜的花舞鸟。它非常热情，跳舞时体内会充满力量，就像热情的弗拉明戈舞者。它会用热情的舞蹈抓住敌人的心，趁对方疏忽的间隙，用熊熊燃烧的火焰将其烧尽。热辣热辣风格的花舞鸟通过拍打翅膀生火，一边踩着华丽的步伐，一边洒下猛烈的火焰。它会在舞蹈中发射羽毛，通过将羽毛引火，作出火之舞的攻击。如果训练家弄错指示的话它就会非常生气，是情感变化非常剧烈的家伙。热情的舞蹈与帕底亚人们的性情似乎很合得来，因此非常受欢迎。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 70,
+      "defense": 70,
+      "specialAttack": 98,
+      "specialDefense": 70,
+      "speed": 93
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 476
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "拍打翅膀生火。一边踩着华丽的步伐，一边洒下猛烈的火焰。",
+        "zhHant": "拍打翅膀生火。一邊踩著華麗的步伐，一邊灑下猛烈的火焰。",
+        "plain": "（熱辣熱辣風格）（啪滋啪滋風格）（呼拉呼拉風格）（輕盈輕盈風格）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "吸食了朱红色花蜜的花舞鸟。以热情的步伐将敌人的身心全部燃烧殆尽。",
+        "zhHant": "吸食了朱紅色花蜜的花舞鳥。以熱情的舞步將敵人的身心全部燃燒殆盡。",
+        "plain": "（熱辣熱辣風格）（啪滋啪滋風格）（呼拉呼拉風格）（輕盈輕盈風格）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "用热情的舞蹈抓住敌人的心，趁对方疏忽的间隙，用熊熊燃烧的火焰将其烧尽。",
+        "zhHant": "會用熱情的舞蹈抓住敵人的心，再趁對手失去戒心的空檔用熊熊燃燒的火焰把對方燒成灰。",
+        "plain": "（熱辣熱辣風格）（啪滋啪滋風格）（呼拉呼拉風格）（輕盈輕盈風格）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "吸食了朱红色花蜜的花舞鸟。训练家弄错指示的话就会非常生气。是情感变化非常剧烈的家伙。",
+        "zhHant": "吸食了朱紅色花蜜的花舞鳥。訓練家如果做出了錯誤的指示，感情起伏激烈的牠就會非常生氣。",
+        "plain": "（熱辣熱辣風格）（啪滋啪滋風格）（呼拉呼拉風格）（輕盈輕盈風格）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "热情的舞蹈与帕底亚人们的性情似乎很合得来，因此非常受欢迎。",
+        "zhHant": "熱情的舞姿似乎很符合帕底亞人們的性情，因此非常地受歡迎。",
+        "plain": "（热辣热辣风格）（啪滋啪滋风格）（呼拉呼拉风格）（轻盈轻盈风格）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "吸食了朱红色花蜜的样子。会踩着热情的舞步，卷起猛烈的火焰。",
+        "zhHant": "吸食了朱紅色花蜜的樣子。會踩著熱情的舞步，席捲起猛烈的火焰。",
+        "plain": "（热辣热辣风格）（啪滋啪滋风格）（呼拉呼拉风格）（轻盈轻盈风格）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "花舞鸟",
+        "sprite": "741Oricorio-Baile",
+        "types": [
+          "fire",
+          "flying"
+        ],
+        "typeNames": [
+          "火",
+          "飛行"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "741Oricorio-Baile.png",
+    "741Oricorio-Pom-Pom.png",
+    "741Oricorio-Pa'u.png",
+    "741Oricorio-Sensu.png",
+    "741Oricorio-Baile Dream.png",
+    "741Oricorio-Pa'u Dream.png",
+    "741Oricorio-Pom-Pom Dream.png",
+    "741Oricorio-Sensu Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 70,
+      "defense": 70,
+      "specialAttack": 98,
+      "specialDefense": 70,
+      "speed": 93
+    },
+    "baseStatTotal": 476,
+    "abilityPool": [
+      "舞者"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "花舞鸟",
+    "sourceName": "0741-oricorio.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

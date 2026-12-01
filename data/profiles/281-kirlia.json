@@ -1,0 +1,320 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "kirlia",
+  "nationalDex": 281,
+  "pageTitle": "奇鲁莉安",
+  "names": {
+    "zh": "奇鲁莉安",
+    "ja": "キルリア",
+    "en": "Kirlia"
+  },
+  "category": "感情宝可梦",
+  "types": [
+    "psychic",
+    "fairy"
+  ],
+  "typeNames": [
+    "超能力",
+    "妖精"
+  ],
+  "heightM": 0.8,
+  "weightKg": 20.2,
+  "abilities": [
+    {
+      "name": "同步",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "复制",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "心灵感应",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "人型",
+    "不定形"
+  ],
+  "catchRate": 120,
+  "baseExperience": 140,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "奇鲁莉安的外貌像是身着芭蕾舞裙的舞者，身体是白色的，有纤细的绿色的双腿。它的前发没有完全挡住眼睛，且有着垂肩的侧发。牠的两个红色的角也变了位置，位于头的两侧。",
+  "baseStats": {
+    "values": {
+      "hp": 38,
+      "attack": 35,
+      "defense": 35,
+      "specialAttack": 65,
+      "specialDefense": 55,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 278
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "据说经常接触训练家开朗情绪的奇鲁莉安会成长得十分美丽。会用发达的头脑来操纵精神力量。",
+        "zhHant": "據說經常接觸到訓練家開朗情緒的奇魯莉安會成長得十分美麗。會用發達的頭腦來操縱精神力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "据说使用被头上的角增强过的精神力量时，周围的空间会出现扭曲，并能看见现实中没有的景色。",
+        "zhHant": "據說使用被頭上的角增幅過的精神力量時，周圍的空間會出現扭曲，並能看見現實中沒有的景色。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "具有能从以超能力形成的空间缺口里看见未来所发生之事的力量，据说在晴朗的早晨会非常开心地跳着舞。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "训练家开朗的情绪是精神力量的源泉。开心时会旋转着跳舞。",
+        "zhHant": "訓練家開朗的情緒是牠的精神力量源泉。開心時會轉圈跳舞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "能够敏锐地感受到训练家的情绪。在心情好时它会翩翩起舞。",
+        "zhHant": "擁有可以敏銳察覺訓練家心情的能力。一開心就會翩翩起舞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "当训练家高兴的时候，奇鲁莉安会充满能量，开心地转着圈跳舞。",
+        "zhHant": "當訓練家高興的時候，奇魯莉安會充滿能量，開心地轉著圈跳舞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "可以通过操纵精神力量扭曲周围的空间来看清未来。",
+        "zhHant": "能夠操縱精神力量來扭曲周圍的空間，讓自己看見未來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "当训练家高兴的时候，奇鲁莉安会充满能量，开心地转着圈跳舞。",
+        "zhHant": "當訓練家高興的時候，奇魯莉安會充滿能量，開心地轉著圈跳舞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "当训练家高兴的时候，奇鲁莉安会充满能量，开心地转着圈跳舞。",
+        "zhHant": "當訓練家高興的時候，奇魯莉安會充滿能量，開心地轉著圈跳舞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "训练家开朗的情绪是精神力量的源泉。开心时会旋转着跳舞。",
+        "zhHant": "訓練家開朗的情緒是牠的精神力量源泉。開心時會轉圈跳舞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "可以通过操纵精神力量扭曲周围的空间来看清未来。",
+        "zhHant": "能夠操縱精神力量來扭曲周圍的空間，讓自己看見未來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "据说经常接触训练家开朗情绪的奇鲁莉安会成长得十分美丽。会用发达的头脑来操纵精神力量。",
+        "zhHant": "據說經常接觸到訓練家開朗情緒的奇魯莉安會成長得十分美麗。會用發達的頭腦來操縱精神力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "据说使用被头上的角增强过的精神力量时，周围的空间会出现扭曲，并能看见现实中没有的景色。",
+        "zhHant": "據說使用被頭上的角增幅過的精神力量時，周圍的空間會出現扭曲，並能看見現實中沒有的景色。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "当训练家高兴的时候，奇鲁莉安会充满能量，开心地转着圈跳舞。",
+        "zhHant": "當訓練家高興的時候，奇魯莉安會充滿能量，開心地轉著圈跳舞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "可以通过操纵精神力量扭曲周围的空间来看清未来。",
+        "zhHant": "能夠操縱精神力量來扭曲周圍的空間，讓自己看見未來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "能够敏锐地感受到训练家的情绪。在心情好时它会翩翩起舞。",
+        "zhHant": "擁有可以敏銳察覺訓練家心情的能力。一開心就會翩翩起舞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "外貌宛若清纯少女，却身怀特异能力，能映照出乐园景象。据推测其秘密就在红色发饰之中。",
+        "zhHant": "外貌宛若清純少女，卻身懷特異能力，能映照出樂園景象。據推測其秘密就在紅色髮飾之中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "可以通过操纵精神力量扭曲周围的空间来看清未来。",
+        "zhHant": "能夠操縱精神力量來扭曲周圍的空間，讓自己看見未來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "训练家开朗的情绪是精神力量的源泉。开心时会旋转着跳舞。",
+        "zhHant": "訓練家開朗的情緒是牠的精神力量源泉。開心時會轉圈跳舞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "训练家开朗的情绪是精神力量的源泉。开心时会旋转着跳舞。",
+        "zhHant": "訓練家開朗的情緒是牠的精神力量源泉。開心時會轉圈跳舞。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "拉鲁拉丝",
+        "sprite": "280Ralts",
+        "types": [
+          "psychic",
+          "fairy"
+        ],
+        "typeNames": [
+          "超能力",
+          "妖精"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "奇鲁莉安",
+        "sprite": "281Kirlia",
+        "types": [
+          "psychic",
+          "fairy"
+        ],
+        "typeNames": [
+          "超能力",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "沙奈朵",
+        "sprite": "282Gardevoir",
+        "types": [
+          "psychic",
+          "fairy"
+        ],
+        "typeNames": [
+          "超能力",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "281Kirlia Dream.png",
+    "281Kirlia Dream 1.png",
+    "281Kirlia Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 38,
+      "attack": 35,
+      "defense": 35,
+      "specialAttack": 65,
+      "specialDefense": 55,
+      "speed": 50
+    },
+    "baseStatTotal": 278,
+    "abilityPool": [
+      "同步",
+      "复制",
+      "心灵感应"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "奇鲁莉安",
+    "sourceName": "0281-kirlia.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

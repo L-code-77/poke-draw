@@ -1,0 +1,384 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "rhyhorn",
+  "nationalDex": 111,
+  "pageTitle": "独角犀牛",
+  "names": {
+    "zh": "独角犀牛",
+    "ja": "サイホーン",
+    "en": "Rhyhorn"
+  },
+  "category": "尖尖宝可梦",
+  "types": [
+    "ground",
+    "rock"
+  ],
+  "typeNames": [
+    "地面",
+    "岩石"
+  ],
+  "heightM": 1,
+  "weightKg": 115,
+  "abilities": [
+    {
+      "name": "避雷针",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "坚硬脑袋",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "舍身",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "陆上"
+  ],
+  "catchRate": 120,
+  "baseExperience": 135,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "独角犀牛全身为灰色，头部有一个小小的角，雌性的角较小。它身上的皮肤坚硬无比，四肢较短背部的一块铠甲带有弧形的缺口，有一个很小的尾巴。它的骨头很结实，是人类硬度的1000倍。",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 85,
+      "defense": 95,
+      "specialAttack": 30,
+      "specialDefense": 30,
+      "speed": 25
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 345
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "虽然头脑很差但力气很大，可以用撞击把高楼大厦撞得粉粹。",
+        "zhHant": "頭腦很差但力氣很大，只要撞擊就能把高樓大廈撞得粉粹。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "骨头很结实，比人类的硬1000倍。可以用撞击把大型拖车撞飞。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "单细胞的脑子只能思考一件事情。一旦它开始猛撞，直到睡着前都不会停止。",
+        "zhHant": "頭腦簡單，一次只能思考一件事。一旦牠開始猛衝，在睡著之前都不會停下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "４条腿很短不容易转弯。只能一味地猛撞而已。",
+        "zhHant": "４條腿很短不容易轉彎。所以只能不停地往前猛衝。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "自己前进的方向如果有什么东西在也不在意，只会用猛撞弄坏。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "脑子里只能记住一件事。一旦开始猛冲，不管理由是什么都会很快感到无所谓而忘掉。",
+        "zhHant": "腦子裡只能記住一件事。一旦開始猛衝，不管理由是什麼都會很快感到無所謂而忘掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "会一个劲儿地向前直冲不停地破坏。即使是撞上钢块也完全没事，但过了１天会感到稍微有点疼。",
+        "zhHant": "會直直地不斷向前衝並瘋狂破壞。就算撞上銅牆鐵壁也完全沒事，但過了１天會感到有點痛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "大脑很小，头脑很差，跑着跑着就会忘记是为什么而跑。好像破坏了什么东西后，偶尔也会记起奔跑的目的。",
+        "zhHant": "腦容量小所以頭腦很差，會跑著跑著就忘了原本的目的。偶爾會在破壞了什麼東西之後想起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "一旦开始跑起来就停不下来。因为脑子很小，头脑很差，甚至会忘记为什么会跑。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "虽然头脑很差但力气很大，可以用撞击把高楼大厦撞得粉粹。",
+        "zhHant": "頭腦很差但力氣很大，只要撞擊就能把高樓大廈撞得粉粹。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "骨头很结实，比人类的硬1000倍。可以用撞击把大型拖车撞飞。"
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "身上的皮肤坚硬无比，用冲撞就能撞倒大楼。但遗憾的是头脑很差。",
+        "zhHant": "堅硬的皮膚包覆著全身。牠的撞擊就連高樓大廈都能撞倒。可惜頭腦很差。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "拥有可以用撞击把任何东西弄坏的身体，但头脑不好，所以没办法帮人干活。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "４条腿很短不容易转弯。只能一味地猛撞而已。",
+        "zhHant": "４條腿很短不容易轉彎。所以只能不停地往前猛衝。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "自己前进的方向如果有什么东西在也不在意，只会用猛撞弄坏。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "拥有可以用撞击把任何东西弄坏的身体，但头脑不好，所以没办法帮人干活。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "拥有可以用撞击把任何东西弄坏的身体，但头脑不好，所以没办法帮人干活。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "虽然头脑很差但力气很大，可以用撞击把高楼大厦撞得粉粹。",
+        "zhHant": "頭腦很差但力氣很大，只要撞擊就能把高樓大廈撞得粉粹。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "４条腿很短不容易转弯。只能一味地猛撞而已。",
+        "zhHant": "４條腿很短不容易轉彎。所以只能不停地往前猛衝。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会一个劲儿地向前直冲不停地破坏。即使是撞上钢块也完全没事，但过了１天会感到稍微有点疼。",
+        "zhHant": "會直直地不斷向前衝並瘋狂破壞。就算撞上銅牆鐵壁也完全沒事，但過了１天會感到有點痛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "大脑很小，头脑很差，跑着跑着就会忘记是为什么而跑。好像破坏了什么东西后，偶尔也会记起奔跑的目的。",
+        "zhHant": "腦容量小所以頭腦很差，會跑著跑著就忘了原本的目的。偶爾會在破壞了什麼東西之後想起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "单细胞的脑子只能思考一件事情。一旦它开始猛撞，直到睡着前都不会停止。",
+        "zhHant": "頭腦簡單，一次只能思考一件事。一旦牠開始猛衝，在睡著之前都不會停下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "虽然头脑很差但力气很大，可以用撞击把高楼大厦撞得粉粹。",
+        "zhHant": "頭腦很差但力氣很大，只要撞擊就能把高樓大廈撞得粉粹。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "脑子里只能记住一件事。一旦开始猛冲，不管理由是什么都会很快感到无所谓而忘掉。",
+        "zhHant": "腦子裡只能記住一件事。一旦開始猛衝，不管理由是什麼都會很快感到無所謂而忘掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "身上的皮肤坚硬无比，用冲撞就能撞倒大楼。但遗憾的是头脑很差。",
+        "zhHant": "堅硬的皮膚包覆著全身。牠的撞擊就連高樓大廈都能撞倒。可惜頭腦很差。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "力大无穷，可用头撞碎山岩。四只短腿不擅长回旋，在撞上东西之前无法停止。",
+        "zhHant": "力大無窮，可用頭撞碎山岩。四隻短腿不擅長迴旋，在撞上東西之前無法停止。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会把半径１０公里的范围作为自己的地盘，但当它跑着跑着，似乎就会忘记地盘的事。",
+        "zhHant": "雖然會把半徑１０公里的範圍當作地盤，但跑著跑著似乎就會忘記自己的地盤在哪裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "一旦跑起来，即使撞到大石头也不会停下来。这种性情令它的栖息地变得越来越广阔。",
+        "zhHant": "一旦開始奔跑，即使撞上了大岩石也不會停下來。這性情使牠的棲息地變得越來越廣。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "独角犀牛",
+        "sprite": "111Rhyhorn",
+        "types": [
+          "ground",
+          "rock"
+        ],
+        "typeNames": [
+          "地面",
+          "岩石"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "钻角犀兽",
+        "sprite": "112Rhydon",
+        "types": [
+          "ground",
+          "rock"
+        ],
+        "typeNames": [
+          "地面",
+          "岩石"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 42,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "超甲狂犀",
+        "sprite": "464Rhyperior",
+        "types": [
+          "ground",
+          "rock"
+        ],
+        "typeNames": [
+          "地面",
+          "岩石"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "111Rhyhorn Dream.png",
+    "111Rhyhorn Dream 1.png",
+    "111Rhyhorn Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 85,
+      "defense": 95,
+      "specialAttack": 30,
+      "specialDefense": 30,
+      "speed": 25
+    },
+    "baseStatTotal": 345,
+    "abilityPool": [
+      "避雷针",
+      "坚硬脑袋",
+      "舍身"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "独角犀牛",
+    "sourceName": "0111-rhyhorn.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

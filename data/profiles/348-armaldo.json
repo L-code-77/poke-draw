@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "armaldo",
+  "nationalDex": 348,
+  "pageTitle": "太古盔甲",
+  "names": {
+    "zh": "太古盔甲",
+    "ja": "アーマルド",
+    "en": "Armaldo"
+  },
+  "category": "甲胄宝可梦",
+  "types": [
+    "rock",
+    "bug"
+  ],
+  "typeNames": [
+    "岩石",
+    "虫"
+  ],
+  "heightM": 1.5,
+  "weightKg": 68.2,
+  "abilities": [
+    {
+      "name": "战斗盔甲",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "悠游自如",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中3"
+  ],
+  "catchRate": 45,
+  "baseExperience": 199,
+  "eggCycles": 30,
+  "genderCode": 31,
+  "color": "灰",
+  "summary": "太古盔甲是一只蓝色的甲壳宝可梦，全身被坚固的铠甲所覆盖，十分结实。它下颚、翅膀边缘和腹部有黄色花纹。它的脑袋中央、前肢末端、膝盖、翅膀和尾巴上的鳍状物都是黑色的，头上的黑色斑块上还有两块红色斑点，薄薄的眼睛在脑袋两边。太古盔甲的脖子两边各有三片白色配红色的羽状物，它的背后有一块带刺的甲壳，压着两片巨大的翅膀。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 125,
+      "defense": 100,
+      "specialAttack": 70,
+      "specialDefense": 80,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 495
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "身上的甲壳能反弹一切攻击。２只能伸缩的巨爪有着连铁板都能刺穿的威力。",
+        "zhHant": "甲殼能夠反彈一切攻擊。可伸縮的２隻巨爪有著能夠刺穿鐵板的威力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "很久以前就灭绝了的某种宝可梦。据说为了能在地上更便利地生活，变成了用双脚走路。",
+        "zhHant": "很久以前就已絕種的寶可夢的一種。據說為了便於在地面上生活，變得會用２隻腳走路。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "虽然太古盔甲平常都住在地底下，不过在捕捉猎物的时候就会潜入海中，利用两片巨大的翅膀来游泳。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "覆盖有甲壳的身体十分结实。会用锋利的爪子刺穿猎物，然后将其吃掉。",
+        "zhHant": "被甲殼覆蓋著的身體非常結實。會用尖銳的爪子刺穿獵物來吃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "通过进化适应了陆地上的生活。全身被坚固的铠甲所覆盖。",
+        "zhHant": "進化後變得能在地面上生活。全身上下都被結實堅固的鎧甲所包裹著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "会用能伸缩的巨大爪子刺穿并捕捉猎物。身披坚固的铠甲。",
+        "zhHant": "用能伸縮的巨大爪子刺穿並捕獲獵物。身披堅固的鎧甲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "通过进化适应了陆地上的生活。全身被坚固的铠甲所覆盖。",
+        "zhHant": "進化後變得能在地面上生活。全身上下都被結實堅固的鎧甲所包裹著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "通过进化适应了陆地上的生活。全身被坚固的铠甲所覆盖。",
+        "zhHant": "進化後變得能在地面上生活。全身上下都被結實堅固的鎧甲所包裹著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会用能伸缩的巨大爪子刺穿并捕捉猎物。身披坚固的铠甲。",
+        "zhHant": "用能伸縮的巨大爪子刺穿並捕獲獵物。身披堅固的鎧甲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "覆盖有甲壳的身体十分结实。会用锋利的爪子刺穿猎物，然后将其吃掉。",
+        "zhHant": "被甲殼覆蓋著的身體非常結實。會用尖銳的爪子刺穿獵物來吃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "身上的甲壳能反弹一切攻击。２只能伸缩的巨爪有着连铁板都能刺穿的威力。",
+        "zhHant": "甲殼能夠反彈一切攻擊。可伸縮的２隻巨爪有著能夠刺穿鐵板的威力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "很久以前就灭绝了的某种宝可梦。据说为了能在地上更便利地生活，变成了用双脚走路。",
+        "zhHant": "很久以前就已絕種的寶可夢的一種。據說為了便於在地面上生活，變得會用２隻腳走路。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "生活在陆地上，曾为了寻找猎物而出发去海里狩猎。锐利的爪子是它最大的武器。",
+        "zhHant": "過去的牠生活在陸地上，會為了尋找獵物而去海中狩獵。銳利的爪子是牠最大的武器。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "从海里变成了在陆地生活。据了解，是一部分虫宝可梦的祖先。",
+        "zhHant": "從海裡搬到了陸地上生活。根據了解，牠是一部份蟲寶可夢的祖先。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "进化之后登上了陆地。下半身得到了强化，尾巴的攻击破坏力极强。",
+        "zhHant": "進化後搬到了陸地上生活，且下半身獲得了強化。用尾巴使出的一擊破壞力十分驚人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "栖息在陆地，但也擅长游泳。会潜入大海寻找猎物，用锋利的爪子给予致命一击。",
+        "zhHant": "生活在陸地上，但也擅長游泳。會為了尋找獵物而潛入海中，用銳利的爪子解決對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "通过进化适应了陆地上的生活。全身被坚固的铠甲所覆盖。",
+        "zhHant": "進化後變得能在地面上生活。全身上下都被結實堅固的鎧甲所包裹著。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "太古羽虫",
+        "sprite": "347Anorith",
+        "types": [
+          "rock",
+          "bug"
+        ],
+        "typeNames": [
+          "岩石",
+          "虫"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "太古盔甲",
+        "sprite": "348Armaldo",
+        "types": [
+          "rock",
+          "bug"
+        ],
+        "typeNames": [
+          "岩石",
+          "虫"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 40,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "348Armaldo Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 125,
+      "defense": 100,
+      "specialAttack": 70,
+      "specialDefense": 80,
+      "speed": 45
+    },
+    "baseStatTotal": 495,
+    "abilityPool": [
+      "战斗盔甲",
+      "悠游自如"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "太古盔甲",
+    "sourceName": "0348-armaldo.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

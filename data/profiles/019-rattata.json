@@ -1,0 +1,322 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "rattata",
+  "nationalDex": 19,
+  "pageTitle": "小拉达",
+  "names": {
+    "zh": "小拉达",
+    "ja": "コラッタ",
+    "en": "Rattata"
+  },
+  "category": "鼠宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 0.3,
+  "weightKg": 3.5,
+  "abilities": [
+    {
+      "name": "逃跑",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "毅力",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "活力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 255,
+  "baseExperience": 57,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "小拉达外形是四足行走的老鼠。身体主要为淡紫色，脸颊、下颔直至腹部以及四只脚掌为奶油色。其最大的特征就是两颗大门牙。小拉达长有大耳朵，三角形的眼睛中有红色的眼珠。脸颊长着一根奶油色的长胡须。尾巴微卷。它的门牙又长又锋利，会终生生长，所以必须要保养。如果长得太长，就会因无法进食而饿死。雌性的胡须较短。阿罗拉小拉达的身体是黑色的，腹部的颜色接近于土黄色，在鼻子两侧、耳朵上方以及尾巴上长有纺锤状的特殊毛发。",
+  "baseStats": {
+    "values": {
+      "hp": 30,
+      "attack": 56,
+      "defense": 35,
+      "specialAttack": 25,
+      "specialDefense": 35,
+      "speed": 72
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 253
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "牙齿又长又锋利。因为一生之中都在长牙，所以要靠啃咬坚硬的东西来磨牙。",
+        "zhHant": "牙齒又長又鋒利。由於牙齒會一輩子不斷生長，所以要靠啃咬堅硬的東西來磨牙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "攻击时什么都咬。又小又快，到处可见。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "有两颗大门牙，见什么咬什么。只要看到１只小拉达出没，附近肯定还住着40只以上。",
+        "zhHant": "長著２顆大牙，碰到什麼都會先咬上一口。只要看見１隻出沒，附近肯定還住著40隻以上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "什麼東西都吃的牠，會在食物出沒的場所築巢，並繁殖後代。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "只要是有食物的地方，不管哪里都可以生存。整天都在觅食。",
+        "zhHant": "只要是有食物的地方，不管哪裡都可以生存。整天都在覓食。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "有着无论住在什么地方都可以的生命力，繁殖速度很快。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "牙齿又长又锋利。因为一生之中都在长牙，所以要靠啃咬坚硬的东西来磨牙。",
+        "zhHant": "牙齒又長又鋒利。由於牙齒會一輩子不斷生長，所以要靠啃咬堅硬的東西來磨牙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "攻击时什么都咬。又小又快，到处可见。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "戒备心很强，就算睡着的时候也会动耳聆听周围的动静。会筑巢，能定居在任何地方。",
+        "zhHant": "戒心很強，就算睡著的時候也會轉動耳朵聆聽周圍的動靜。會在任何地方築巢定居。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "生命力非常顽强，不管住在哪里都能够生存。拥有很强的戒备心。",
+        "zhHant": "擁有不管在什麼地方都能定居生存的生命力。警戒心非常強烈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "什麼東西都吃的牠，會在食物出沒的場所築巢，並繁殖後代。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "只要是有食物的地方，不管哪里都可以生存。整天都在觅食。",
+        "zhHant": "只要是有食物的地方，不管哪裡都可以生存。整天都在覓食。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "生命力非常顽强，不管住在哪里都能够生存。拥有很强的戒备心。",
+        "zhHant": "擁有不管在什麼地方都能定居生存的生命力。警戒心非常強烈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "一天到晚都在寻找食物。由于门牙一生都在不断长长，必须不停地啃咬硬物。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "只要是有食物的地方，不管哪里都可以生存。整天都在觅食。",
+        "zhHant": "只要是有食物的地方，不管哪裡都可以生存。整天都在覓食。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "牙齿又长又锋利。因为一生之中都在长牙，所以要靠啃咬坚硬的东西来磨牙。",
+        "zhHant": "牙齒又長又鋒利。由於牙齒會一輩子不斷生長，所以要靠啃咬堅硬的東西來磨牙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "戒备心很强，就算睡着的时候也会动耳聆听周围的动静。会筑巢，能定居在任何地方。",
+        "zhHant": "戒心很強，就算睡著的時候也會轉動耳朵聆聽周圍的動靜。會在任何地方築巢定居。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "门牙会终生生长，所以必须要保养。不准备好锉刀的话，会把柱子都啃掉。",
+        "zhHant": "門牙會終生生長，所以要隨時保養。不幫牠準備好銼刀的話，牠就會去咬柱子來磨牙。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "生命力很强，即使在肮脏的地方也能坦然生活。放任不管的话会不停繁殖。",
+        "zhHant": "生命力很強，即使在骯髒的地方也能安然生活。放任不管的話會不停繁殖。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "门牙会终生生长。但要是长得太长，就会因无法进食而饿死。",
+        "zhHant": "門牙會終生生長，如果長得太長，就會因為無法進食而餓死。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "虽是常见的宝可梦，但也不能掉以轻心。锋利的门牙甚至连坚硬的木材都能轻易咬断。",
+        "zhHant": "雖然是常見的寶可夢，但還是要小心。銳利的門牙十分堅硬，就連木材也能輕易咬斷。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "有两颗大门牙，见什么咬什么。只要看到１只小拉达出没，附近肯定还住着４０只以上。",
+        "zhHant": "長著２顆大牙，碰到什麼都會先咬上一口。只要看見１隻出沒，附近肯定還住著40隻以上。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "生命力非常顽强，不管住在哪里都能够生存。拥有很强的戒备心。",
+        "zhHant": "擁有不管在什麼地方都能定居生存的生命力。警戒心非常強烈。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小拉达",
+        "sprite": "019Rattata",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "拉达",
+        "sprite": "020Raticate",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "019Rattata.png",
+    "019Rattata-Alola.png",
+    "019Rattata Dream.png",
+    "019Rattata Dream 1.png",
+    "019Rattata-Alola Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 30,
+      "attack": 56,
+      "defense": 35,
+      "specialAttack": 25,
+      "specialDefense": 35,
+      "speed": 72
+    },
+    "baseStatTotal": 253,
+    "abilityPool": [
+      "逃跑",
+      "毅力",
+      "活力"
+    ],
+    "speciesTags": [
+      "regional-form"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "小拉达",
+    "sourceName": "0019-rattata.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

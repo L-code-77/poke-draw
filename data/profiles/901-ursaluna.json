@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "ursaluna",
+  "nationalDex": 901,
+  "pageTitle": "月月熊",
+  "names": {
+    "zh": "月月熊",
+    "ja": "ガチグマ",
+    "en": "Ursaluna"
+  },
+  "category": "泥炭宝可梦",
+  "types": [
+    "ground",
+    "normal"
+  ],
+  "typeNames": [
+    "地面",
+    "一般"
+  ],
+  "heightM": 2.4,
+  "weightKg": 290,
+  "abilities": [
+    {
+      "name": "毅力",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "防弹",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "紧张感",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 20,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "月月熊嘴部为浅黄色，鼻子和眉毛一样为灰色。月月熊有棕色的毛发，背部、头两边、腰部和腹部的毛发为方形片状。上半身和四肢覆盖灰色的泥炭。它额上有一个黄色的圆，与圆内的灰色眉毛搭配呈现“云遮月”的图案。",
+  "baseStats": {
+    "values": {
+      "hp": 130,
+      "attack": 140,
+      "defense": 105,
+      "specialAttack": 45,
+      "specialDefense": 80,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 550
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "考察结果显示，正是遍布在洗翠大地上的湿地土壤，造就了它坚实的躯体和自在运用泥炭的新能力。",
+        "zhHant": "考察結果顯示，正是遍布在洗翠大地上的濕地土壤，造就了牠堅實的軀體和自在運用泥炭的新能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "在飘洋过海所到达的土地上存活下来的结果，让它的样子和能力起了特别的变化。",
+        "zhHant": "在飄洋過海到達的土地上努力生存下來的結果，使牠擁有了特別的樣子和能力。",
+        "plain": "（赫月）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "很特别的月月熊，会用如铁般坚硬的泥土保护身体，并拥有能看穿黑暗的左眼。",
+        "zhHant": "會用堅硬如鐵的泥巴保護身體，且擁有能夠看穿黑暗的左眼。是特別的月月熊。",
+        "plain": "（赫月）"
+      }
+    }
+  ],
+  "evolution": null,
+  "eventDistributions": [],
+  "artworks": [
+    "901Ursaluna.png",
+    "901BUrsaluna-Bloodmoon.png",
+    "901Ursaluna Dream.png",
+    "901Ursaluna Dream 1.png",
+    "901Ursaluna Dream 2.png",
+    "901Ursaluna Dream 3.png",
+    "901Ursaluna Dream 4.png",
+    "901BUrsaluna-Bloodmoon Dream.png",
+    "901BUrsaluna-Bloodmoon Dream 1.png",
+    "901BUrsaluna-Bloodmoon Dream 2.png",
+    "901BUrsaluna-Bloodmoon Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 130,
+      "attack": 140,
+      "defense": 105,
+      "specialAttack": 45,
+      "specialDefense": 80,
+      "speed": 50
+    },
+    "baseStatTotal": 550,
+    "abilityPool": [
+      "毅力",
+      "防弹",
+      "紧张感"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "月月熊",
+    "sourceName": "0901-ursaluna.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

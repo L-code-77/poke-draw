@@ -1,0 +1,338 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "houndour",
+  "nationalDex": 228,
+  "pageTitle": "戴鲁比",
+  "names": {
+    "zh": "戴鲁比",
+    "ja": "デルビル",
+    "en": "Houndour"
+  },
+  "category": "阴暗宝可梦",
+  "types": [
+    "dark",
+    "fire"
+  ],
+  "typeNames": [
+    "恶",
+    "火"
+  ],
+  "heightM": 0.6,
+  "weightKg": 10.8,
+  "abilities": [
+    {
+      "name": "早起",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "引火",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "紧张感",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 120,
+  "baseExperience": 114,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黑",
+  "summary": "戴鲁比看起来像是一只黑色的狗，背上有两条骨状物体，腹部和嘴部为橙色，脚腕上各有一块骨状物，有着粗短的尾巴。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 60,
+      "defense": 30,
+      "specialAttack": 80,
+      "specialDefense": 50,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 330
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "在联络伙伴和追赶猎物的时候，会分别发出不同种类的叫声。",
+        "zhHant": "聯絡夥伴和追趕獵物的時候，會分別發出不同種類的叫聲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "会用只有伙伴才能理解的叫声一边确定各自的位置一边猛追猎物。",
+        "zhHant": "會用只有夥伴才能理解的叫聲一邊確定彼此的位置一邊猛追獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "黎明时分，会用响彻附近一带的恐怖长嚎来宣示它们自己的领地。",
+        "zhHant": "會在黎明時分用響徹附近一帶的嚇人長嚎來宣示牠們自己的地盤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "会使用各种不同的叫声联络伙伴，并将猎物逼入绝境。优秀的团队合作能力在宝可梦中首屈一指。",
+        "zhHant": "會用各種不同的叫聲聯絡夥伴，並將獵物逼入絕境。優秀的團隊合作能力在寶可夢中首屈一指。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "会用只有伙伴才能理解的叫声一边确定各自的位置一边猛追猎物。",
+        "zhHant": "會用只有夥伴才能理解的叫聲一邊確定彼此的位置一邊猛追獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "在联络伙伴和追赶猎物的时候，会分别发出不同种类的叫声。",
+        "zhHant": "聯絡夥伴和追趕獵物的時候，會分別發出不同種類的叫聲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "能用各种不同的叫声来传递心情。它们凭借出色的团队合作来将猎物逼入绝境后解决掉。",
+        "zhHant": "用不同的叫聲來表達不同的心情。會以優秀的團隊合作把獵物逼入絕境，給予致命一擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "拥有十足的智慧，会在狩猎时使用多种不同的叫声来与伙伴沟通。",
+        "zhHant": "擁有在狩獵的時候能使用各式各樣的叫聲來與夥伴溝通的智慧。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "在联络伙伴和追赶猎物的时候，会分别发出不同种类的叫声。",
+        "zhHant": "聯絡夥伴和追趕獵物的時候，會分別發出不同種類的叫聲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "会用只有伙伴才能理解的叫声一边确定各自的位置一边猛追猎物。",
+        "zhHant": "會用只有夥伴才能理解的叫聲一邊確定彼此的位置一邊猛追獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "拥有十足的智慧，会在狩猎时使用多种不同的叫声来与伙伴沟通。",
+        "zhHant": "擁有在狩獵的時候能使用各式各樣的叫聲來與夥伴溝通的智慧。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "拥有十足的智慧，会在狩猎时使用多种不同的叫声来与伙伴沟通。",
+        "zhHant": "擁有在狩獵的時候能使用各式各樣的叫聲來與夥伴溝通的智慧。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "黎明时分，会用响彻附近一带的恐怖长嚎来宣示它们自己的领地。",
+        "zhHant": "會在黎明時分用響徹附近一帶的嚇人長嚎來宣示牠們自己的地盤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会用只有伙伴才能理解的叫声一边确定各自的位置一边猛追猎物。",
+        "zhHant": "會用只有夥伴才能理解的叫聲一邊確定彼此的位置一邊猛追獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "会使用各种不同的叫声联络伙伴，并将猎物逼入绝境。优秀的团队合作能力在宝可梦中首屈一指。",
+        "zhHant": "會用各種不同的叫聲聯絡夥伴，並將獵物逼入絕境。優秀的團隊合作能力在寶可夢中首屈一指。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "擅长与伙伴的合作。如果成为同伴，就会非常听从训练家的命令。",
+        "zhHant": "擅長與夥伴合作。只要與訓練家成為搭檔，就會徹底服從訓練家的命令。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "会在天亮之前反复发出恐怖的长嚎，并以此来彰显自己群体的存在。",
+        "zhHant": "會在天亮前反覆發出令人不寒而慄的長嚎，藉此強調自己群體的存在。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "能用各种不同的叫声来传递心情。它们凭借出色的团队合作来将猎物逼入绝境后解决掉。",
+        "zhHant": "用不同的叫聲來表達不同的心情。會以優秀的團隊合作把獵物逼入絕境，給予致命一擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "拥有十足的智慧，会在狩猎时使用多种不同的叫声来与伙伴沟通。",
+        "zhHant": "擁有在狩獵的時候能使用各式各樣的叫聲來與夥伴溝通的智慧。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "在联络伙伴和追赶猎物的时候，会分别发出不同种类的叫声。",
+        "zhHant": "聯絡夥伴和追趕獵物的時候，會分別發出不同種類的叫聲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "黎明时分，会用响彻附近一带的恐怖长嚎来宣示它们自己的领地。",
+        "zhHant": "會在黎明時分用響徹附近一帶的嚇人長嚎來宣示牠們自己的地盤。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "戴鲁比",
+        "sprite": "228Houndour",
+        "types": [
+          "dark",
+          "fire"
+        ],
+        "typeNames": [
+          "恶",
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "黑鲁加",
+        "sprite": "229Houndoom",
+        "types": [
+          "dark",
+          "fire"
+        ],
+        "typeNames": [
+          "恶",
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 24,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "houndour-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Gotta Catch 'Em All第六期的戴鲁比",
+      "levelText": "10",
+      "originalTrainer": "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年4月22日~2006年5月7日",
+      "details": "雄性",
+      "contextLabels": [
+        "恶",
+        "火"
+      ],
+      "fields": [
+        "Gotta Catch 'Em All第六期的戴鲁比",
+        "10",
+        "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年4月22日~2006年5月7日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "228Houndour Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 60,
+      "defense": 30,
+      "specialAttack": 80,
+      "specialDefense": 50,
+      "speed": 65
+    },
+    "baseStatTotal": 330,
+    "abilityPool": [
+      "早起",
+      "引火",
+      "紧张感"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "戴鲁比",
+    "sourceName": "0228-houndour.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

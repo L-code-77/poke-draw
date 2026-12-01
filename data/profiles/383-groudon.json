@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "groudon",
+  "nationalDex": 383,
+  "pageTitle": "固拉多",
+  "names": {
+    "zh": "固拉多",
+    "ja": "グラードン",
+    "en": "Groudon"
+  },
+  "category": "大陆宝可梦",
+  "types": [
+    "ground"
+  ],
+  "typeNames": [
+    "地面"
+  ],
+  "heightM": 3.5,
+  "weightKg": 950,
+  "abilities": [
+    {
+      "name": "日照",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": 218,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "红",
+  "summary": "固拉多是一只全身被红色、片状皮肤包裹着的宝可梦。其身体的暗面呈现灰色，大型的尖刺从头部、躯干和尾部伸出。固拉多的每只手都长有四个爪子，四个推土机般的齿在其尾部末端翘起，每只足长有三个爪子，足底有灰色标记。它皮肤的接缝内也长有蓝色的尖刺，在固拉多积蓄力量时能被看到。原始固拉多的皮肤接缝呈现出熔岩状的橙黄色。在它的手臂根部的圆形部分上有一个“Ω”的图标样式，这个图样也出现在{{i|朱红色宝珠}}上。",
+  "baseStats": {
+    "values": {
+      "hp": 100,
+      "attack": 150,
+      "defense": 140,
+      "specialAttack": 100,
+      "specialDefense": 90,
+      "speed": 90
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 670
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "长久以来固拉多在神话中都被描述为创造土地，扩张大陆的宝可梦。这只宝可梦在和盖欧卡殊死战斗后就陷入了沉睡。"
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "固拉多拥有使雨云消失，用强光和高温蒸发水分的力量。牠曾作为救星出现在饱受洪水灾害的人们面前。"
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "以陆地的创造者在神话中登场。在地底的熔岩中沉睡着，据说一旦醒来火山就会喷发。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "与盖欧卡殊死战斗后，便一直沉睡着。被称为大地化身的传说的宝可梦。",
+        "zhHant": "與蓋歐卡殊死戰鬥後，便一直沉睡著。被稱為大地化身的傳說的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "很久以前与盖欧卡殊死搏斗后，一直在地下岩浆里沉睡的宝可梦。",
+        "zhHant": "很久以前與蓋歐卡殊死戰鬥後，便一直在地下熔岩裡沉睡的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "据说能用高温蒸发水分扩张大地。曾与盖欧卡激烈交战。",
+        "zhHant": "據說能用高溫蒸發水分來擴張大地。曾與蓋歐卡激烈交戰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "很久以前与盖欧卡殊死搏斗后，一直在地下岩浆里沉睡的宝可梦。",
+        "zhHant": "很久以前與蓋歐卡殊死戰鬥後，便一直在地下熔岩裡沉睡的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "很久以前与盖欧卡殊死搏斗后，一直在地下岩浆里沉睡的宝可梦。",
+        "zhHant": "很久以前與蓋歐卡殊死戰鬥後，便一直在地下熔岩裡沉睡的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "据说能用高温蒸发水分扩张大地。曾与盖欧卡激烈交战。",
+        "zhHant": "據說能用高溫蒸發水分來擴張大地。曾與蓋歐卡激烈交戰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "与盖欧卡殊死战斗后，便一直沉睡着。被称为大地化身的传说的宝可梦。",
+        "zhHant": "與蓋歐卡殊死戰鬥後，便一直沉睡著。被稱為大地化身的傳說的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "该宝可梦据说是大地的化身。传说，为了寻求自然的能量，它曾不断与盖欧卡争斗。",
+        "zhHant": "被認為是大地化身的寶可夢。傳說中牠為了尋求自然的能量，曾不斷與蓋歐卡爭鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "通过自然的能量进行原始回归，恢复原本的样子。其力量可以产生熔岩扩张大地。",
+        "zhHant": "利用自然能量進行原始回歸，回到了原本的樣子。擁有產生熔岩擴張大地的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "很久以前与盖欧卡殊死搏斗后，一直在地下岩浆里沉睡的宝可梦。",
+        "zhHant": "很久以前與蓋歐卡殊死戰鬥後，便一直在地下熔岩裡沉睡的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "据说能用高温蒸发水分扩张大地。曾与盖欧卡激烈交战。",
+        "zhHant": "據說能用高溫蒸發水分來擴張大地。曾與蓋歐卡激烈交戰。",
+        "plain": "（原始回归）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "固拉多",
+        "sprite": "383Groudon",
+        "types": [
+          "ground"
+        ],
+        "typeNames": [
+          "地面"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "groudon-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "福冈ＰＣ的固拉多",
+      "levelText": "80",
+      "originalTrainer": "フクオカ",
+      "games": "BW",
+      "region": "日版",
+      "period": "2012年3月17日~2012年4月15日",
+      "details": "有可能异色",
+      "contextLabels": [
+        "地面"
+      ],
+      "fields": [
+        "福冈ＰＣ的固拉多",
+        "80",
+        "フクオカ",
+        "BW",
+        "日版",
+        "2012年3月17日~2012年4月15日",
+        "有可能异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "groudon-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "红宝石／蓝宝石十周年的固拉多",
+      "levelText": "100",
+      "originalTrainer": "ルビー",
+      "games": "B2",
+      "region": "日版",
+      "period": "2012年11月21日~2013年1月10日",
+      "details": "携带火之宝石",
+      "contextLabels": [
+        "地面"
+      ],
+      "fields": [
+        "红宝石／蓝宝石十周年的固拉多",
+        "100",
+        "ルビー",
+        "B2",
+        "日版",
+        "2012年11月21日~2013年1月10日",
+        "携带火之宝石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "groudon-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "电影院的固拉多",
+      "levelText": "100",
+      "originalTrainer": "デセルシティ\n데세르시티",
+      "games": "XYORAS",
+      "region": "日韩版",
+      "period": "日本\n韩国",
+      "details": "携带讲究头带",
+      "contextLabels": [
+        "地面"
+      ],
+      "fields": [
+        "电影院的固拉多",
+        "100",
+        "デセルシティ\n데세르시티",
+        "XYORAS",
+        "日韩版",
+        "日本\n韩国",
+        "携带讲究头带"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "groudon-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "异色的固拉多",
+      "levelText": "60",
+      "originalTrainer": "ウルトラ",
+      "games": "UM",
+      "region": "所有版本",
+      "period": "2018年1月13日~2018年3月19日\n2018年1月27日~2018年1月28日\n2018年2月14日~2018年3月14日",
+      "details": "异色",
+      "contextLabels": [
+        "地面"
+      ],
+      "fields": [
+        "异色的固拉多",
+        "60",
+        "ウルトラ",
+        "UM",
+        "所有版本",
+        "2018年1月13日~2018年3月19日\n2018年1月27日~2018年1月28日\n2018年2月14日~2018年3月14日",
+        "异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "groudon-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2018年传说的固拉多",
+      "levelText": "60M\n100UM",
+      "originalTrainer": "2018 Legends\nLégendes2018\nLegenden2018\nLeggende2018\nLeyendas2018",
+      "games": "MUM",
+      "region": "所有版本",
+      "period": "2018年8月3日~2018年11月28日",
+      "details": "携带金色王冠UM",
+      "contextLabels": [
+        "地面"
+      ],
+      "fields": [
+        "2018年传说的固拉多",
+        "60M\n100UM",
+        "2018 Legends\nLégendes2018\nLegenden2018\nLeggende2018\nLeyendas2018",
+        "MUM",
+        "所有版本",
+        "2018年8月3日~2018年11月28日",
+        "携带金色王冠UM"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "383Groudon.png",
+    "383Groudon-Primal.png",
+    "383Groudon Dream.png",
+    "383Groudon Dream 1.png",
+    "383Groudon Dream 2.png",
+    "383Groudon Dream 4.png",
+    "383Groudon Dream 5.png",
+    "383Groudon Dream 6.png",
+    "383Groudon-Primal Dream.png",
+    "383Groudon-Primal Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 100,
+      "attack": 150,
+      "defense": 140,
+      "specialAttack": 100,
+      "specialDefense": 90,
+      "speed": 90
+    },
+    "baseStatTotal": 670,
+    "abilityPool": [
+      "日照"
+    ],
+    "speciesTags": [
+      "legendary",
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "固拉多",
+    "sourceName": "0383-groudon.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

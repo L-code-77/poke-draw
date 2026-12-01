@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "greavard",
+  "nationalDex": 971,
+  "pageTitle": "墓仔狗",
+  "names": {
+    "zh": "墓仔狗",
+    "ja": "ボチ",
+    "en": "Greavard"
+  },
+  "category": "鬼犬宝可梦",
+  "types": [
+    "ghost"
+  ],
+  "typeNames": [
+    "幽灵"
+  ],
+  "heightM": 0.6,
+  "weightKg": 35,
+  "abilities": [
+    {
+      "name": "捡拾",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "毛茸茸",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 120,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "据说墓仔狗是由还未接触人类就去世的流浪犬宝可梦转生而来的。它平时会在地下安静地睡觉，几乎纹丝不动。它会将头部伸出地面，并点亮其顶端阴森的光芒，等待人类靠近自己。一旦有人靠近，它就会发出诡异的叫声并跳上地面，因此会让很多人吓一跳，但它似乎并没有恶意。它性情温和，爱亲近人，害怕寂寞，非常喜欢嬉闹玩耍。只要有人陪它玩一下，它就会很开心，并一直跟在那人身后。在帕底亚地区生活的宝可梦当中，它也以容易成为伙伴而闻名。不过，它会在不自觉的情况下逐渐吸取人类的精气，因此千万不能和它玩太久。它会摩擦体毛来吸取对手的精气直至枯竭。\n{|class=\"bd-幽靈 bgl-幽靈 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-幽靈 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-幽靈 bw-2\"|64px||class=\"bgwhite roundy bl-幽靈 bw-2\"|64px||class=\"bgwhite roundy bl-幽靈 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 61,
+      "defense": 60,
+      "specialAttack": 30,
+      "specialDefense": 55,
+      "speed": 34
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 290
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "据说它是由还未接触人类就去世的流浪犬宝可梦转生而来的。",
+        "zhHant": "據說牠是不曾接觸過人類就死去的流浪犬寶可夢轉生而來的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "爱亲近人，害怕寂寞。即使只和它玩了一小会儿，它也会一直跟在身后。",
+        "zhHant": "愛親近人，害怕寂寞。就算只跟牠玩了一下下，牠也會一直跟在後面。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "非常喜欢嬉闹玩耍。会摩擦体毛来吸取对手的精气直至枯竭。",
+        "zhHant": "非常喜歡嬉戲玩耍。會用體毛磨蹭對方，將對方的精氣吸至乾枯。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "墓仔狗",
+        "sprite": "971Greavard",
+        "types": [
+          "ghost"
+        ],
+        "typeNames": [
+          "幽灵"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "墓扬犬",
+        "sprite": "972Houndstone",
+        "types": [
+          "ghost"
+        ],
+        "typeNames": [
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "greavard-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "幽灵属性的宝可梦大量出现！来欢度万圣节吧！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年10月27日～2023年11月1日",
+      "details": null,
+      "contextLabels": [
+        "幽灵",
+        "幽灵",
+        "活动地点"
+      ],
+      "fields": [
+        "SV",
+        "幽灵属性的宝可梦大量出现！来欢度万圣节吧！",
+        "帕底亚地区\n北上乡",
+        "2023年10月27日～2023年11月1日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "971Greavard Dream.png",
+    "971Greavard Dream 1.png",
+    "971Greavard Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 61,
+      "defense": 60,
+      "specialAttack": 30,
+      "specialDefense": 55,
+      "speed": 34
+    },
+    "baseStatTotal": 290,
+    "abilityPool": [
+      "捡拾",
+      "毛茸茸"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "墓仔狗",
+    "sourceName": "0971-greavard.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

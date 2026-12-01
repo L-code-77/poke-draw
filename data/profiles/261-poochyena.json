@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "poochyena",
+  "nationalDex": 261,
+  "pageTitle": "土狼犬",
+  "names": {
+    "zh": "土狼犬",
+    "ja": "ポチエナ",
+    "en": "Poochyena"
+  },
+  "category": "紧咬宝可梦",
+  "types": [
+    "dark"
+  ],
+  "typeNames": [
+    "恶"
+  ],
+  "heightM": 0.5,
+  "weightKg": 13.6,
+  "abilities": [
+    {
+      "name": "逃跑",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "飞毛腿",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "胆怯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 255,
+  "baseExperience": 55,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "土狼犬是一只小型宝可梦，全身被有灰色的毛，面部及四肢均有深灰色的纹理。目呈红色，眼白呈黄色。比起身体来，大大的牙齿是其特征。",
+  "baseStats": {
+    "values": {
+      "hp": 35,
+      "attack": 55,
+      "defense": 35,
+      "specialAttack": 30,
+      "specialDefense": 30,
+      "speed": 35
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 220
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "找到动的东西就会立刻咬上去。虽然在猎物精疲力尽之前会一直追着不放，但受到反击的话，有时也会被吓退。",
+        "zhHant": "看到會動的東西就會立刻咬上去。雖然在獵物精疲力盡之前會一直追著不放，但如果受到反擊，有時也會嚇得跌倒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "什么都吃的杂食性宝可梦。比起身体来，大大的牙齿是其特征。会将尾巴上的毛竖起来威吓敌人。",
+        "zhHant": "什麼都吃的雜食性寶可夢。跟體型相比顯得特別大的牙齒是牠的特徵。會將尾巴上的毛豎起來威嚇敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "会露出利牙凶猛地威吓对方。对于逃跑的对手会固执地追上去，一旦遭到反击就会夹着尾巴逃走。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "有着敏锐的嗅觉，绝对不会放跑被它盯上的猎物。性格非常执着。",
+        "zhHant": "有著敏銳的嗅覺，絕對不會放過自己盯上的獵物。個性非常執著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "性格执着的宝可梦。一旦盯上某个猎物，就会追到对方精疲力尽。",
+        "zhHant": "個性執著的寶可夢。一旦盯上某個獵物，就會不停追逐直到對方精疲力盡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "会一直追逐被盯上的猎物，直到对方精疲力尽，受到反击就会立刻逃走。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "性格执着的宝可梦。一旦盯上某个猎物，就会追到对方精疲力尽。",
+        "zhHant": "個性執著的寶可夢。一旦盯上某個獵物，就會不停追逐直到對方精疲力盡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "性格执着的宝可梦。一旦盯上某个猎物，就会追到对方精疲力尽。",
+        "zhHant": "個性執著的寶可夢。一旦盯上某個獵物，就會不停追逐直到對方精疲力盡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "性格执着的宝可梦。一旦盯上某个猎物，就会追到对方精疲力尽。",
+        "zhHant": "個性執著的寶可夢。一旦盯上某個獵物，就會不停追逐直到對方精疲力盡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "有着敏锐的嗅觉，绝对不会放跑被它盯上的猎物。性格非常执着。",
+        "zhHant": "有著敏銳的嗅覺，絕對不會放過自己盯上的獵物。個性非常執著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "找到动的东西就会立刻咬上去。虽然在猎物精疲力尽之前会一直追着不放，但受到反击的话，有时也会被吓退。",
+        "zhHant": "看到會動的東西就會立刻咬上去。雖然在獵物精疲力盡之前會一直追著不放，但如果受到反擊，有時也會嚇得跌倒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "什么都吃的杂食性宝可梦。比起身体来，大大的牙齿是其特征。会将尾巴上的毛竖起来威吓敌人。",
+        "zhHant": "什麼都吃的雜食性寶可夢。跟體型相比顯得特別大的牙齒是牠的特徵。會將尾巴上的毛豎起來威嚇敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "性格执着的宝可梦。一旦盯上某个猎物，就会追到对方精疲力尽。",
+        "zhHant": "個性執著的寶可夢。一旦盯上某個獵物，就會不停追逐直到對方精疲力盡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "露出大大的獠牙猛吠威吓对手的行为是它性格胆小的表现。",
+        "zhHant": "會露出大大的獠牙不停猛叫來威嚇對手，這是牠膽小性格的表現。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会成群地追捕猎物，趁目标筋疲力尽时干掉对方，但有时会因遭到反击而逃跑。",
+        "zhHant": "會成群追擊獵物，並在其筋疲力盡時給予致命一擊，但有時會因遭到反擊而逃走。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "土狼犬",
+        "sprite": "261Poochyena",
+        "types": [
+          "dark"
+        ],
+        "typeNames": [
+          "恶"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "大狼犬",
+        "sprite": "262Mightyena",
+        "types": [
+          "dark"
+        ],
+        "typeNames": [
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 18,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "261Poochyena Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 35,
+      "attack": 55,
+      "defense": 35,
+      "specialAttack": 30,
+      "specialDefense": 30,
+      "speed": 35
+    },
+    "baseStatTotal": 220,
+    "abilityPool": [
+      "逃跑",
+      "飞毛腿",
+      "胆怯"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "土狼犬",
+    "sourceName": "0261-poochyena.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

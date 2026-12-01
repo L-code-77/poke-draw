@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "slugma",
+  "nationalDex": 218,
+  "pageTitle": "熔岩虫",
+  "names": {
+    "zh": "熔岩虫",
+    "ja": "マグマッグ",
+    "en": "Slugma"
+  },
+  "category": "熔岩宝可梦",
+  "types": [
+    "fire"
+  ],
+  "typeNames": [
+    "火"
+  ],
+  "heightM": 0.7,
+  "weightKg": 35,
+  "abilities": [
+    {
+      "name": "熔岩铠甲",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "火焰之躯",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "碎裂铠甲",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "不定形"
+  ],
+  "catchRate": 190,
+  "baseExperience": 78,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "熔岩虫全身是红色的，有着由熔岩构成的身体。它有一双黄色的眼睛，头顶有一对火焰状的触角。嘴巴两侧下方垂下来了水滴状物。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 40,
+      "defense": 40,
+      "specialAttack": 70,
+      "specialDefense": 40,
+      "speed": 20
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 250
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "一直不动的话熔岩构成的身体便会冷却硬化，因此会不眠不休地走动。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "大量出现在火山地带。为了寻找温暖的地方，会慢吞吞地爬来爬去。",
+        "zhHant": "大量出現在火山地帶。為了尋找溫暖的地方，會慢吞吞地爬來爬去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "熔岩虫聚集的地方地面温度较高。变冷的话皮肤也会变硬。"
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "虽然体内有灼热的熔岩不断卷动，但变冷后就会凝固崩裂，身体也会变小。",
+        "zhHant": "雖然體內有灼熱的熔岩不斷捲動，但變冷後就會凝固崩裂，身體也會因此變小。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "代替了体内血液的灼热熔岩正在不断循环，为身体输送着必要的营养和氧气。",
+        "zhHant": "灼熱的熔岩代替了血液在體內不斷循環，輸送身體所需的營養和氧氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "住在火山地带的宝可梦。因为身体变冷后，皮肤就会变硬而无法行动， 所以在岩浆附近睡觉。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "大量出现在火山地带。为了寻找温暖的地方，会慢吞吞地爬来爬去。",
+        "zhHant": "大量出現在火山地帶。為了尋找溫暖的地方，會慢吞吞地爬來爬去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "一直不动的话熔岩构成的身体便会冷却硬化，因此会不眠不休地走动。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "有着由熔岩构成的身体。如果不持续运动，身体就会因变冷而凝固。",
+        "zhHant": "有著由熔岩構成的身體。如果不持續運動，身體就會因變冷而凝固。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "一直不动的话熔岩构成的身体便会冷却硬化，因此会不眠不休地走动。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "大量出现在火山地带。为了寻找温暖的地方，会慢吞吞地爬来爬去。",
+        "zhHant": "大量出現在火山地帶。為了尋找溫暖的地方，會慢吞吞地爬來爬去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "有着由熔岩构成的身体。如果不持续运动，身体就会因变冷而凝固。",
+        "zhHant": "有著由熔岩構成的身體。如果不持續運動，身體就會因變冷而凝固。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "有着由熔岩构成的身体。如果不持续运动，身体就会因变冷而凝固。",
+        "zhHant": "有著由熔岩構成的身體。如果不持續運動，身體就會因變冷而凝固。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "大量出现在火山地带。为了寻找温暖的地方，会慢吞吞地爬来爬去。",
+        "zhHant": "大量出現在火山地帶。為了尋找溫暖的地方，會慢吞吞地爬來爬去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "有着由熔岩构成的身体。如果不持续运动，身体就会因变冷而凝固。",
+        "zhHant": "有著由熔岩構成的身體。如果不持續運動，身體就會因變冷而凝固。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "虽然体内有灼热的熔岩不断卷动，但变冷后就会凝固崩裂，身体也会变小。",
+        "zhHant": "雖然體內有灼熱的熔岩不斷捲動，但變冷後就會凝固崩裂，身體也會因此變小。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "代替了体内血液的灼热熔岩正在不断循环，为身体输送着必要的营养和氧气。",
+        "zhHant": "灼熱的熔岩代替了血液在體內不斷循環，輸送身體所需的營養和氧氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "有着由熔岩构成的身体。如果不持续运动，身体就会因变冷而凝固。",
+        "zhHant": "有著由熔岩構成的身體。如果不持續運動，身體就會因變冷而凝固。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "由熔岩构成的身体有时会因变冷而缺损，但只要泡到熔岩中就能恢复。",
+        "zhHant": "由熔岩構成的身體有時會因冷卻而碎缺，但只要浸泡在岩漿中就會恢復了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "据说在火山活动频繁的太古时代，世界上生活着比现在还多的熔岩虫。",
+        "zhHant": "聽說在火山活動頻繁的太古時代，世界上生活著比現在更多的熔岩蟲。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "熔岩虫",
+        "sprite": "218Slugma",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "熔岩蜗牛",
+        "sprite": "219Magcargo",
+        "types": [
+          "fire",
+          "rock"
+        ],
+        "typeNames": [
+          "火",
+          "岩石"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 38,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "218Slugma Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 40,
+      "defense": 40,
+      "specialAttack": 70,
+      "specialDefense": 40,
+      "speed": 20
+    },
+    "baseStatTotal": 250,
+    "abilityPool": [
+      "熔岩铠甲",
+      "火焰之躯",
+      "碎裂铠甲"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "熔岩虫",
+    "sourceName": "0218-slugma.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

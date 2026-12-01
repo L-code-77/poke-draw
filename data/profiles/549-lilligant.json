@@ -1,0 +1,266 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "lilligant",
+  "nationalDex": 549,
+  "pageTitle": "裙儿小姐",
+  "names": {
+    "zh": "裙兒小姐",
+    "ja": "ドレディア",
+    "en": "Lilligant"
+  },
+  "category": "花饰宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 1.1,
+  "weightKg": 16.3,
+  "abilities": [
+    {
+      "name": "叶绿素",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "我行我素",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "叶子防守",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物"
+  ],
+  "catchRate": 75,
+  "baseExperience": 168,
+  "eggCycles": 20,
+  "genderCode": 254,
+  "color": "绿",
+  "summary": "裙儿小姐的头上戴着一朵亮红色的花饰，花瓣上有白色斑点，花蕊由金色的花丝和红色的花药组成，外形仿佛一顶王冠。花朵下方有深绿色的长叶，再下方又有浅绿色的叶片，其中一片像头发一样披在身后，另有两片松散地从头上垂下。牠的头腹均为白色的，眼睛为亮红色。牠以深绿的长叶作为手臂，颈部长有一圈金色的{{wp|花萼}}，下身被浅绿色的{{wp|郁金香}}形的叶片包裹，就像穿着一条裙子。两片深绿色的长叶从牠的背上长出，一直延伸到“裙子”的底部。牠的脚也由金色的花萼构成。裙儿小姐只有雌性，没有对应的雄性宝可梦与牠配对。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 60,
+      "defense": 75,
+      "specialAttack": 110,
+      "specialDefense": 75,
+      "speed": 90
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 480
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "即便是资深训练家，要让它开出美丽的花也很难。是很受名流喜爱的宝可梦。",
+        "zhHant": "即使是資深訓練家也難以讓牠綻開美麗花朵。是很受上流社會喜愛的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "头上花饰的香气具有令人精神舒缓的效果。如果疏于打理就会枯萎。",
+        "zhHant": "頭上花飾的香氣具有使人身心舒緩的效果。如果疏於打理就會枯萎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "只要闻了它头上花饰所散发出的香气就能感到精神舒缓，但却非常难以打理。",
+        "zhHant": "頭上的花飾會散發出聞了就能舒緩情緒的香氣，但卻極為難以照料。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "头上花饰的香气具有令人精神舒缓的效果。如果疏于打理就会枯萎。",
+        "zhHant": "頭上花飾的香氣具有使人身心舒緩的效果。如果疏於打理就會枯萎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "即便是资深训练家，要让它开出美丽的花也很难。是很受名流喜爱的宝可梦。",
+        "zhHant": "即使是資深訓練家也難以讓牠綻開美麗花朵。是很受上流社會喜愛的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "头上花饰的香气具有令人精神舒缓的效果。如果疏于打理就会枯萎。",
+        "zhHant": "頭上花飾的香氣具有使人身心舒緩的效果。如果疏於打理就會枯萎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "即便是资深训练家，要让它开出美丽的花也很难。是很受名流喜爱的宝可梦。",
+        "zhHant": "即使是資深訓練家也難以讓牠綻開美麗花朵。是很受上流社會喜愛的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "无论花多少工夫和金钱，比起借助人工手段让它开放，在野外绽放的花更美。",
+        "zhHant": "無論花多少功夫和金錢，比起借助人工手段培育出的花，在野外綻放的花更美。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "一旦找到了♂作为同伴，美丽的花就会渐渐黯淡，变得枯萎。",
+        "zhHant": "一旦和♂成為伴侶，美麗的花就會漸漸黯淡，變得枯萎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "根据栽培土壤的成分不同，花香也会略微不一样。闻一下就能治愈心灵，心情舒畅。",
+        "zhHant": "隨著栽培用的土壤不同，花香也會有些不一樣。聞一下就能舒緩心情，帶來安寧。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "因为美丽而受其他宝可梦喜爱。头上的花如果疏于照料，很快就会腐烂枯萎。",
+        "zhHant": "因為美麗的模樣而受到其他寶可夢的喜愛。頭上的花如果疏於照料，很快就會腐爛枯萎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "据说即使对一流的园艺家来说，让它头上的花朵绽放也是一件极其困难的事。",
+        "zhHant": "據說即使是一流的園藝家，要讓牠的頭上綻放美麗花朵也是極為困難的事。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "用它的花朵制成的精油虽有着极致香气，但价格同时也贵得令人大跌眼镜。",
+        "zhHant": "由牠的花朵提煉的精油有著極致的香氣，但價格同時也是貴得令人眼睛幾乎要掉出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "据考察，雪山深处的栖息环境为其带来了发达的脚力。会从头冠般的花中发出鼓舞周围伙伴的香气。",
+        "zhHant": "據考察，雪山深處的棲息環境為其帶來了發達的腳力。會從頭冠般的花中發出鼓舞周遭夥伴的香氣。",
+        "plain": "（洗翠的样子）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "只要闻了它头上花饰所散发出的香气就能感到精神舒缓，但却非常难以打理。",
+        "zhHant": "頭上的花飾會散發出聞了就能舒緩情緒的香氣，但卻極為難以照料。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "无论花多少工夫和金钱，比起借助人工手段让它开放，在野外绽放的花更美。",
+        "zhHant": "無論花多少功夫和金錢，比起借助人工手段培育出的花，在野外綻放的花更美。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "百合根娃娃",
+        "sprite": "548Petilil",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "裙儿小姐",
+        "sprite": "549Lilligant",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "549Lilligant.png",
+    "549Lilligant-Hisui.png",
+    "549Lilligant Dream.png",
+    "549Lilligant Dream 1.png",
+    "549Lilligant-Hisui Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 60,
+      "defense": 75,
+      "specialAttack": 110,
+      "specialDefense": 75,
+      "speed": 90
+    },
+    "baseStatTotal": 480,
+    "abilityPool": [
+      "叶绿素",
+      "我行我素",
+      "叶子防守"
+    ],
+    "speciesTags": [
+      "regional-form"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "裙儿小姐",
+    "sourceName": "0549-lilligant.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

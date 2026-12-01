@@ -1,0 +1,323 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "omastar",
+  "nationalDex": 139,
+  "pageTitle": "多刺菊石兽",
+  "names": {
+    "zh": "多刺菊石兽",
+    "ja": "オムスター",
+    "en": "Omastar"
+  },
+  "category": "漩涡宝可梦",
+  "types": [
+    "rock",
+    "water"
+  ],
+  "typeNames": [
+    "岩石",
+    "水"
+  ],
+  "heightM": 1,
+  "weightKg": 35,
+  "abilities": [
+    {
+      "name": "悠游自如",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "硬壳盔甲",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "碎裂铠甲",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "水中3"
+  ],
+  "catchRate": 45,
+  "baseExperience": 199,
+  "eggCycles": 30,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "多刺菊石兽拥有和蜗牛差不多的壳附在身上，壳上整齐地排布着一排尖刺。他的瞳孔细长，以至于看上去令人感到有些恐惧。牠的触手变得更加细长，口部长出了十字形的獠牙。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 60,
+      "defense": 125,
+      "specialAttack": 115,
+      "specialDefense": 70,
+      "speed": 55
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 495
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "触手像手脚一般发达。在紧紧抓住对手的同时会咬上去。",
+        "zhHant": "觸手像手腳一般發達。一旦緊緊抓住對手就會同時咬上去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "拥有锋利的牙齿和触手，但据说因为壳太大，无法捕食而灭绝了。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "它拥有锋利的牙齿，但据说它由于外壳过大，不易移动而导致灭绝。",
+        "zhHant": "擁有尖銳的牙齒，但似乎因為甲殼太大而不易移動，最後陷入了滅絕。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "似乎就连藏在壳里的大舌贝也能用锋利的牙咬破，吸出里面的东西。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "一旦缠上就绝不会松开。会用锋利的牙齿撕碎并吃掉猎物。",
+        "zhHant": "一旦纏上對手就絕不會鬆開。會用鋒利的牙齒將獵物狠狠撕碎然後吃掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "据传闻是因为背上的壳太重，而抓不到除了接近自己以外的猎物，从而灭绝的。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "会操纵触手捕捉猎物。人们认为它是因为壳长得太大，导致行动迟缓所以才会灭绝。",
+        "zhHant": "會操縱觸手捕捉獵物。人們認為牠是因為殼長得太大，導致行動遲緩所以才會滅絕。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "触手像手脚一般发达。在紧紧抓住对手的同时会咬上去。",
+        "zhHant": "觸手像手腳一般發達。一旦緊緊抓住對手就會同時咬上去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "拥有锋利的牙齿和触手，但据说因为壳太大，无法捕食而灭绝了。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "人们认为这种宝可梦灭绝的原因是螺旋状的壳长得太大了。",
+        "zhHant": "人們認為這種寶可夢之所以會滅絕，是因為螺旋狀的殼長得太大了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "似乎就连藏在壳里的大舌贝也能用锋利的牙咬破，吸出里面的东西。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "一旦缠上就绝不会松开。会用锋利的牙齿撕碎并吃掉猎物。",
+        "zhHant": "一旦纏上對手就絕不會鬆開。會用鋒利的牙齒將獵物狠狠撕碎然後吃掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "人们认为这种宝可梦灭绝的原因是螺旋状的壳长得太大了。",
+        "zhHant": "人們認為這種寶可夢之所以會滅絕，是因為螺旋狀的殼長得太大了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "人们认为这种宝可梦灭绝的原因是螺旋状的壳长得太大了。",
+        "zhHant": "人們認為這種寶可夢之所以會滅絕，是因為螺旋狀的殼長得太大了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "触手像手脚一般发达。在紧紧抓住对手的同时会咬上去。",
+        "zhHant": "觸手像手腳一般發達。一旦緊緊抓住對手就會同時咬上去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "一旦缠上就绝不会松开。会用锋利的牙齿撕碎并吃掉猎物。",
+        "zhHant": "一旦纏上對手就絕不會鬆開。會用鋒利的牙齒將獵物狠狠撕碎然後吃掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "会操纵触手捕捉猎物。人们认为它是因为壳长得太大，导致行动迟缓所以才会灭绝。",
+        "zhHant": "會操縱觸手捕捉獵物。人們認為牠是因為殼長得太大，導致行動遲緩所以才會滅絕。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "被认为是由于身上沉重的壳而灭绝的古代宝可梦。好像是章鱼桶的远祖。",
+        "zhHant": "被認為是因為身上沉重的殼而滅絕的古代寶可夢。似乎是章魚桶的遠祖。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "用触手缠住猎物并让其无法动弹后，就会用锋利的牙齿使出致命一击。",
+        "zhHant": "會用觸手纏住獵物，封鎖對手的行動，然後用銳利的牙齒給予致命一擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "它拥有锋利的牙齿，但据说它由于外壳过大，不易移动而导致灭绝。",
+        "zhHant": "擁有尖銳的牙齒，但似乎因為甲殼太大而不易移動，最後陷入了滅絕。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "据说它是因为背上的壳又大又重，导致行动迟缓，无法捕捉到猎物，因此才会灭绝的。",
+        "zhHant": "據說是又大又重的殼導致牠的行動變得遲緩到無法捕捉獵物，因此才會滅絕的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "拥有足以咬碎岩石的锋利牙齿，但是能够袭击的猎物仅限触手可以伸展的范围之内。",
+        "zhHant": "尖銳的牙齒足以咬碎岩石，但能夠襲擊的獵物僅限在牠的觸手可及的範圍之內。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "人们认为这种宝可梦灭绝的原因是螺旋状的壳长得太大了。",
+        "zhHant": "人們認為這種寶可夢之所以會滅絕，是因為螺旋狀的殼長得太大了。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "菊石兽",
+        "sprite": "138Omanyte",
+        "types": [
+          "rock",
+          "water"
+        ],
+        "typeNames": [
+          "岩石",
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "多刺菊石兽",
+        "sprite": "139Omastar",
+        "types": [
+          "rock",
+          "water"
+        ],
+        "typeNames": [
+          "岩石",
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 40,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "139Omastar Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 60,
+      "defense": 125,
+      "specialAttack": 115,
+      "specialDefense": 70,
+      "speed": 55
+    },
+    "baseStatTotal": 495,
+    "abilityPool": [
+      "悠游自如",
+      "硬壳盔甲",
+      "碎裂铠甲"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "多刺菊石兽",
+    "sourceName": "0139-omastar.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "heatran",
+  "nationalDex": 485,
+  "pageTitle": "席多蓝恩",
+  "names": {
+    "zh": "席多蓝恩",
+    "ja": "ヒードラン",
+    "en": "Heatran"
+  },
+  "category": "火山口宝可梦",
+  "types": [
+    "fire",
+    "steel"
+  ],
+  "typeNames": [
+    "火",
+    "钢"
+  ],
+  "heightM": 1.7,
+  "weightKg": 430,
+  "abilities": [
+    {
+      "name": "引火",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "火焰之躯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": 215,
+  "eggCycles": 10,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "席多蓝恩是一只形似乌龟的宝可梦。席多蓝恩有橘红色的眼睛，它的头部像是覆盖着金属面甲。牠的躯体则是红棕色的，上有棕色和橘色混合的斑点，腿上有类似金属脚镯的结构。每只足上有四只爪，呈十字分布。席多蓝恩身体的暗面呈现灰色。",
+  "baseStats": {
+    "values": {
+      "hp": 91,
+      "attack": 90,
+      "defense": 106,
+      "specialAttack": 130,
+      "specialDefense": 106,
+      "speed": 77
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 600
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "栖息在火山的洞穴里。用十字形的爪子钩住墙壁和洞顶爬来爬去。",
+        "zhHant": "棲息在火山的洞穴裡。以十字形的爪子勾住牆壁或洞頂爬行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "虽说有着坚硬的钢铁身躯，也因为自己发出的高温而一点一点地熔化。"
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "像熔岩般沸腾的血液在体内流动着。栖息在火山的洞穴里。",
+        "zhHant": "體內流著如熔岩般滾燙的血液。棲息在火山的洞穴裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "虽说有着坚硬的钢铁身躯，也因为自己发出的高温而一点一点地熔化。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "虽说有着坚硬的钢铁身躯，也因为自己发出的高温而一点一点地熔化。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "栖息在火山的洞穴里。用十字形的爪子钩住墙壁和洞顶爬来爬去。",
+        "zhHant": "棲息在火山的洞穴裡。以十字形的爪子勾住牆壁或洞頂爬行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "像熔岩般沸腾的血液在体内流动着。栖息在火山的洞穴里。",
+        "zhHant": "體內流著如熔岩般滾燙的血液。棲息在火山的洞穴裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "栖息在火山的洞穴里。用十字形的爪子钩住墙壁和洞顶爬来爬去。",
+        "zhHant": "棲息在火山的洞穴裡。以十字形的爪子勾住牆壁或洞頂爬行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "像熔岩般沸腾的血液在体内流动着。栖息在火山的洞穴里。",
+        "zhHant": "體內流著如熔岩般滾燙的血液。棲息在火山的洞穴裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "栖息在火山的洞穴里。用十字形的爪子钩住墙壁和洞顶爬来爬去。",
+        "zhHant": "棲息在火山的洞穴裡。以十字形的爪子勾住牆壁或洞頂爬行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "传说中诞生自天冠山内部滚烫熔岩之中。由熔化的钢铁构成的身体充满未解之谜。",
+        "zhHant": "傳說中誕生自天冠山內部滾燙熔岩之中。由熔化的鋼鐵構成的身體，充滿未解之謎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "像熔岩般沸腾的血液在体内流动着。栖息在火山的洞穴里。",
+        "zhHant": "體內流著如熔岩般滾燙的血液。棲息在火山的洞穴裡。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "席多蓝恩",
+        "sprite": "485Heatran",
+        "types": [
+          "fire",
+          "steel"
+        ],
+        "typeNames": [
+          "火",
+          "钢"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "heatran-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "巡护员网络#光的轨迹|宝可梦巡护员光之轨迹的席多蓝恩",
+      "levelText": "50",
+      "originalTrainer": "オブリビア\nOblivia",
+      "games": "DPPtHGSS",
+      "region": "日美欧版",
+      "period": "2010年3月18日~2010年5月17日\n2010年10月14日~2011年1月11日\n2010年11月28日~2011年1月11日",
+      "details": "冷静，喷火\n完成活动任务后联动",
+      "contextLabels": [
+        "火",
+        "钢"
+      ],
+      "fields": [
+        "巡护员网络#光的轨迹|宝可梦巡护员光之轨迹的席多蓝恩",
+        "50",
+        "オブリビア\nOblivia",
+        "DPPtHGSS",
+        "日美欧版",
+        "2010年3月18日~2010年5月17日\n2010年10月14日~2011年1月11日\n2010年11月28日~2011年1月11日",
+        "冷静，喷火\n完成活动任务后联动"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "heatran-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2018年传说的席多蓝恩",
+      "levelText": "60M\n100UM",
+      "originalTrainer": "2018 Legends\nLégendes2018\nLegenden2018\nLeggende2018\nLeyendas2018",
+      "games": "MUM",
+      "region": "所有版本",
+      "period": "2018年3月1日~2018年3月24日\n2018年3月16日~2018年6月28日",
+      "details": "携带金色王冠UM",
+      "contextLabels": [
+        "火",
+        "钢"
+      ],
+      "fields": [
+        "2018年传说的席多蓝恩",
+        "60M\n100UM",
+        "2018 Legends\nLégendes2018\nLegenden2018\nLeggende2018\nLeyendas2018",
+        "MUM",
+        "所有版本",
+        "2018年3月1日~2018年3月24日\n2018年3月16日~2018年6月28日",
+        "携带金色王冠UM"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "485Heatran.png",
+    "485Heatran-Mega.png",
+    "485Heatran Dream.png",
+    "485Heatran Dream 1.png",
+    "485Heatran-Mega Dream.png",
+    "485Heatran-Mega Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 91,
+      "attack": 90,
+      "defense": 106,
+      "specialAttack": 130,
+      "specialDefense": 106,
+      "speed": 77
+    },
+    "baseStatTotal": 600,
+    "abilityPool": [
+      "引火",
+      "火焰之躯"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "席多蓝恩",
+    "sourceName": "0485-heatran.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

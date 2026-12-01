@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "dratini",
+  "nationalDex": 147,
+  "pageTitle": "迷你龙",
+  "names": {
+    "zh": "迷你龙",
+    "ja": "ミニリュウ",
+    "en": "Dratini"
+  },
+  "category": "龙宝可梦",
+  "types": [
+    "dragon"
+  ],
+  "typeNames": [
+    "龙"
+  ],
+  "heightM": 1.8,
+  "weightKg": 3.3,
+  "abilities": [
+    {
+      "name": "蜕皮",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "神奇鱗片",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "龙"
+  ],
+  "catchRate": 45,
+  "baseExperience": 67,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "迷你龙是一种蛇形的宝可梦，全身覆盖着淡蓝色的鳞片，腹部为亮白色。它有一双紫色的眼睛，前额有一点白色凸起是正在发育的角。它的头部两侧长有白鳍，脸上有大大的圆形白色鼻子。",
+  "baseStats": {
+    "values": {
+      "hp": 41,
+      "attack": 64,
+      "defense": 45,
+      "specialAttack": 50,
+      "specialDefense": 50,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 300
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "幼年时身长就超过2米，随着反复蜕皮而长得更大。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "过去一向认为这是一种虚构的宝可梦，但最近在水中发现了1小支族群。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "原本被认为只存在于幻想之中，直到最近有人将它钓起，它的存在才得到了证实。",
+        "zhHant": "原本被認為只存在於幻想之中，直到最近才被人釣起，存在因此得到了證實。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "出生的时候就已经很大了。在反复蜕皮的成长过程中，身体会变得越来越长。",
+        "zhHant": "從出生開始就已經很大一隻。在反覆蛻皮的成長過程中，身體會變得越來越長。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "该宝可梦体内充满着生命力，身体会随反复蜕皮而不断变大。",
+        "zhHant": "體型會隨著一次次的蛻皮而不斷變大，是一種充滿生命力的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "在飞流直下的瀑布的保护下反复蜕皮，逐渐变得越来越大。",
+        "zhHant": "會在直瀉而下的瀑布保護下反覆蛻皮，使身體變得越來越大。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "迷你龙之所以会反复蜕皮，是因为体内的生命能量在不断膨胀，无法抑制的缘故。",
+        "zhHant": "迷你龍之所以會反覆蛻皮，是因為體內的生命能量不斷膨脹，無法抑制的緣故。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "幼年时身长就超过2米，随着反复蜕皮而长得更大。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "过去一向认为这是一种虚构的宝可梦，但最近在水中发现了1小支族群。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "因为目击者非常少，所以过去它被称为幻之宝可梦。现在还找到过它蜕下的皮。",
+        "zhHant": "因為目擊者非常少，所以過去被稱為幻之寶可夢。有人找到過牠蛻下的皮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "出生的时候就已经很大了。在反复蜕皮的成长过程中，身体会变得越来越长。",
+        "zhHant": "從出生開始就已經很大一隻。在反覆蛻皮的成長過程中，身體會變得越來越長。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "该宝可梦体内充满着生命力，身体会随反复蜕皮而不断变大。",
+        "zhHant": "體型會隨著一次次的蛻皮而不斷變大，是一種充滿生命力的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "因为目击者非常少，所以过去它被称为幻之宝可梦。现在还找到过它蜕下的皮。",
+        "zhHant": "因為目擊者非常少，所以過去被稱為幻之寶可夢。有人找到過牠蛻下的皮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "因为目击者非常少，所以过去它被称为幻之宝可梦。现在还找到过它蜕下的皮。",
+        "zhHant": "因為目擊者非常少，所以過去被稱為幻之寶可夢。有人找到過牠蛻下的皮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "因为目击者非常少，所以过去它被称为幻之宝可梦。现在还找到过它蜕下的皮。",
+        "zhHant": "因為目擊者非常少，所以過去被稱為幻之寶可夢。有人找到過牠蛻下的皮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "该宝可梦体内充满着生命力，身体会随反复蜕皮而不断变大。",
+        "zhHant": "體型會隨著一次次的蛻皮而不斷變大，是一種充滿生命力的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "迷你龙之所以会反复蜕皮，是因为体内的生命能量在不断膨胀，无法抑制的缘故。",
+        "zhHant": "迷你龍之所以會反覆蛻皮，是因為體內的生命能量不斷膨脹，無法抑制的緣故。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "通过反复蜕皮一点点长大。将蜕下的皮鞣制后做成的靴子是超高级商品。",
+        "zhHant": "藉由反覆脫皮一點點地長大。將脫下的皮加工後制成的靴子是超高級商品。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "某个钓鱼人经过１０个小时的奋战才最终将其钓获，它的存在也终于被确认。",
+        "zhHant": "某個釣手經過１０個小時的奮戰，最後才成功將牠釣上來，而牠的存在也終於被證實。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "由于还很弱小，所以会潜伏在水底悄悄地生活．靠着吃沉入水中的东西为生。",
+        "zhHant": "由於還很弱小，所以會潛伏在水底悄悄地生活，靠著吃沉入水底的東西為生。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "以接近每天一次的频率反复蜕皮并长大。刚蜕完皮的皮肤很娇嫩。",
+        "zhHant": "以接近每天一次的頻率反覆脫皮並長大。剛脫完皮的皮膚很柔軟。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "原本被认为只存在于幻想之中，直到最近有人将它钓起，它的存在才得到了证实。",
+        "zhHant": "原本被認為只存在於幻想之中，直到最近才被人釣起，存在因此得到了證實。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "栖息在瀑布潭之类水流湍急的水边。通过反复蜕皮不断成长。",
+        "zhHant": "棲息在瀑布潭等水流湍急的水邊。會藉由反覆蛻皮不斷地長大。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "长久以来被认为只存在于幻想之中。额头小小的突起是正在发育的角。",
+        "zhHant": "長久以來被認為只存在於幻想之中。額頭上小小的突起是正在成長的角。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "因为目击者非常少，所以过去它被称为幻之宝可梦。现在还找到过它蜕下的皮。",
+        "zhHant": "因為目擊者非常少，所以過去被稱為幻之寶可夢。有人找到過牠蛻下的皮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "在飞流直下的瀑布的保护下反复蜕皮，逐渐变得越来越大。",
+        "zhHant": "會在直瀉而下的瀑布保護下反覆蛻皮，使身體變得越來越大。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "出生的时候就已经很大了。在反复蜕皮的成长过程中，身体会变得越来越长。",
+        "zhHant": "從出生開始就已經很大一隻。在反覆蛻皮的成長過程中，身體會變得越來越長。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "该宝可梦体内充满着生命力，身体会随反复蜕皮而不断变大。",
+        "zhHant": "體型會隨著一次次的蛻皮而不斷變大，是一種充滿生命力的寶可夢。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "迷你龙",
+        "sprite": "147Dratini",
+        "types": [
+          "dragon"
+        ],
+        "typeNames": [
+          "龙"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "哈克龙",
+        "sprite": "148Dragonair",
+        "types": [
+          "dragon"
+        ],
+        "typeNames": [
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "快龙",
+        "sprite": "149Dragonite",
+        "types": [
+          "dragon",
+          "flying"
+        ],
+        "typeNames": [
+          "龙",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 55,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "dratini-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "龙属性大量出现！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年12月25日~2024年1月4日",
+      "details": null,
+      "contextLabels": [
+        "龙",
+        "龙",
+        "活动地点"
+      ],
+      "fields": [
+        "SV",
+        "龙属性大量出现！",
+        "帕底亚地区",
+        "2023年12月25日~2024年1月4日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "147Dratini Dream.png",
+    "147Dratini Dream 1.png",
+    "147Dratini Dream 2.png",
+    "147Dratini Dream 3.png",
+    "147Dratini Dream 4.png",
+    "147Dratini Dream 5.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 41,
+      "attack": 64,
+      "defense": 45,
+      "specialAttack": 50,
+      "specialDefense": 50,
+      "speed": 50
+    },
+    "baseStatTotal": 300,
+    "abilityPool": [
+      "蜕皮",
+      "神奇鱗片"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "迷你龙",
+    "sourceName": "0147-dratini.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "dusclops",
+  "nationalDex": 356,
+  "pageTitle": "彷徨夜灵",
+  "names": {
+    "zh": "彷徨夜灵",
+    "ja": "サマヨール",
+    "en": "Dusclops"
+  },
+  "category": "招手宝可梦",
+  "types": [
+    "ghost"
+  ],
+  "typeNames": [
+    "幽灵"
+  ],
+  "heightM": 1.6,
+  "weightKg": 30.6,
+  "abilities": [
+    {
+      "name": "压迫感",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "察觉",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "不定形"
+  ],
+  "catchRate": 90,
+  "baseExperience": 179,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "黑",
+  "summary": "彷徨夜灵全身被灰色的绷带所包裹。牠有一双长有五指的淡灰色大手，身上有淡灰色的飘带一样的装饰，头顶也有这样的结构。牠的独眼非常大，瞳孔的颜色是红色。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 70,
+      "defense": 130,
+      "specialAttack": 60,
+      "specialDefense": 130,
+      "speed": 25
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 455
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "身体内部是空洞，什么都没有。据说会像黑洞般，无论什么都吸进去，一旦被吸进去就回不来了。",
+        "zhHant": "身體內部是空洞，什麼都沒有。據說空洞像黑洞般會將一切東西吸進去，一旦被吸進去就回不來了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "无论多大的东西都能吸进去。会用怪异的手部动作和独眼的力量让对手陷入催眠状态，将其控制。",
+        "zhHant": "無論多大的東西都能吸進去。會用怪異的手部動作和獨眼的力量讓對手陷入催眠狀態來控制對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "被认为身体里面完全是空的，只有一个灵魂在里面燃烧着。不过还没有人确认这一点。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "身体内部是空的。只要一张开嘴就会像黑洞一样吸入所有东西。",
+        "zhHant": "身體內部是空的。只要一張開嘴就會像黑洞一樣吸入所有東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "身体内部是空洞，据说会把窥视自己的对手吸进去。",
+        "zhHant": "身體內部是空洞，據說會把試圖窺看的對手吸進去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "寻找游走的灵魂，吸入自己空洞的身体里。没人知道被吸入后会发生什么事。",
+        "zhHant": "尋找遊盪的靈魂，吸入自己空洞的身體裡。沒人知道被吸入後會發生什麼事。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "一旦窥视到其体内燃烧着的灵火，自己的灵魂就会被其吸走。",
+        "zhHant": "一旦窺看牠體內燃燒著的靈火，靈魂就會被吸走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "寻找游走的灵魂，吸入自己空洞的身体里。没人知道被吸入后会发生什么事。",
+        "zhHant": "尋找遊盪的靈魂，吸入自己空洞的身體裡。沒人知道被吸入後會發生什麼事。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "寻找游走的灵魂，吸入自己空洞的身体里。没人知道被吸入后会发生什么事。",
+        "zhHant": "尋找遊盪的靈魂，吸入自己空洞的身體裡。沒人知道被吸入後會發生什麼事。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "一旦窥视到其体内燃烧着的灵火，自己的灵魂就会被其吸走。",
+        "zhHant": "一旦窺看牠體內燃燒著的靈火，靈魂就會被吸走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "身体内部是空洞，据说会把窥视自己的对手吸进去。",
+        "zhHant": "身體內部是空洞，據說會把試圖窺看的對手吸進去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "身体内部是空洞，什么都没有。据说会像黑洞般，无论什么都吸进去，一旦被吸进去就回不来了。",
+        "zhHant": "身體內部是空洞，什麼都沒有。據說空洞像黑洞般會將一切東西吸進去，一旦被吸進去就回不來了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "无论多大的东西都能吸进去。会用怪异的手部动作和独眼的力量让对手陷入催眠状态，将其控制。",
+        "zhHant": "無論多大的東西都能吸進去。會用怪異的手部動作和獨眼的力量讓對手陷入催眠狀態來控制對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "身体内部是空的。只要一张开嘴就会像黑洞一样吸入所有东西。",
+        "zhHant": "身體內部是空的。只要一張開嘴就會像黑洞一樣吸入所有東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "寻找游走的灵魂，吸入自己空洞的身体里。没人知道被吸入后会发生什么事。",
+        "zhHant": "尋找遊盪的靈魂，吸入自己空洞的身體裡。沒人知道被吸入後會發生什麼事。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "身体内部是空洞，据说会把窥视自己的对手吸进去。",
+        "zhHant": "身體內部是空洞，據說會把試圖窺看的對手吸進去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "全身被绷带所包裹。传闻若试图去窥看绷带内侧，就会被吸进绷带缝隙里永远失踪。由于太过可怕，本人不敢确认传闻是否属实。",
+        "zhHant": "全身被繃帶所包裹。傳聞若試圖去窺看繃帶內側，就會被吸進繃帶縫隙裡永遠失蹤。由於太過可怕，吾人不敢確認傳聞是否屬實。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "据说盯着它神秘手部动作看的话，灵魂会被它从身体里抽走，因此被大家所深深恐惧。",
+        "zhHant": "據說要是盯著牠神秘的手部動作看，靈魂就會被牠從身體裡抽走，因此被人們深深恐懼。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "据说在体内燃烧着的鲜红独眼才是彷徨夜灵的真身，但并没有人亲眼见过。",
+        "zhHant": "據說在體內燃燒著的鮮紅獨眼是彷徨夜靈的本體，但沒有人親眼見過。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "夜巡灵",
+        "sprite": "355Duskull",
+        "types": [
+          "ghost"
+        ],
+        "typeNames": [
+          "幽灵"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "彷徨夜灵",
+        "sprite": "356Dusclops",
+        "types": [
+          "ghost"
+        ],
+        "typeNames": [
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 37,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "黑夜魔灵",
+        "sprite": "477Dusknoir",
+        "types": [
+          "ghost"
+        ],
+        "typeNames": [
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "356Dusclops Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 70,
+      "defense": 130,
+      "specialAttack": 60,
+      "specialDefense": 130,
+      "speed": 25
+    },
+    "baseStatTotal": 455,
+    "abilityPool": [
+      "压迫感",
+      "察觉"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "彷徨夜灵",
+    "sourceName": "0356-dusclops.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,146 @@
+# 宝可梦卡包抽卡
+
+一个以 52poke 百科数据为基础的宝可梦卡包抽取与收藏应用。项目包含服务端抽卡结算、玩家存档、地区/属性/主题卡包、动态稀有度、异色与闪光卡面、活动赠送记录，以及 96 个超级进化形态。
+
+> 非官方同人项目，与 Nintendo、Creatures、GAME FREAK 或 52poke 无隶属关系。宝可梦名称、图片及相关素材的权利归各自权利人所有。
+
+## 公网试玩
+
+当前免费公网通道：
+
+**[https://b7b6113ceaa68d8c-223-65-111-215.serveousercontent.com/](https://b7b6113ceaa68d8c-223-65-111-215.serveousercontent.com/)**
+
+该地址由 Serveo 免费 HTTP 隧道提供，依赖本机服务和隧道进程保持运行，适合试玩与分享，不等同于永久托管。需要长期固定网址时，请按下方 Render 或自有服务器方案部署。
+
+## 功能
+
+- 34 个可用卡包：基础包、9 个地区包、18 个属性包和 6 个主题/活动包。
+- 新玩家只有基础包；升级和每十分钟轮换的免费补给站会发放其他卡包。
+- 卡片随机生成等级、六项个体值、努力值、性格、特性、异色和闪光卡面。
+- 稀有度由等级、个体值、努力值、最终能力值、异色和闪光共同结算。
+- 传说、幻兽、活动赠送、异色图和丰富卡牌详情均使用已抓取数据。
+- 96 个 Mega 形态拥有独立属性、特性、种族值和官方绘图，并自动进入对应卡池。
+- 支持逐张翻牌、高稀有度演出、六维个体值图、收藏、图鉴筛选和音效。
+- 玩家库存、经验、收藏、保底和抽卡记录保存在服务端 SQLite 中。
+
+## 数据概览
+
+| 数据 | 数量 |
+| --- | ---: |
+| 物种与形态记录 | 1178 |
+| 基础物种 | 1025 |
+| Mega 形态 | 96 |
+| 可抽取卡池主体 | 2650 |
+| 活动赠送/活动遭遇 | 1416 |
+| 普通绘图 | 1178 |
+| 真实异色绘图 | 1177 |
+
+花叶蒂超级进化在 52poke 媒体库没有对应异色文件，因此系统只生成普通卡，不使用基础形态图片或 CSS 改色冒充异色。
+
+所有数据与绘图来源：
+
+- [52poke 全国图鉴](https://wiki.52poke.com/wiki/宝可梦列表（按全国图鉴编号）)
+- [52poke 超级进化](https://wiki.52poke.com/wiki/超级进化)
+- 52poke 宝可梦详情页、活动赠送页面与 `media.52poke.com` 媒体文件
+
+## 本地运行
+
+要求 Python 3.11 或 3.12。
+
+```powershell
+cd C:\Users\86187\Desktop\poke-draw
+py -m venv .venv
+.\.venv\Scripts\Activate.ps1
+py -m pip install -r requirements.txt
+py server.py --host 0.0.0.0 --port 8000
+```
+
+打开 [http://127.0.0.1:8000/](http://127.0.0.1:8000/)。同一局域网的其他设备可使用 `http://本机局域网IP:8000/` 访问。
+
+仓库已包含运行所需生成数据，正常启动不需要重新抓取。需要重建数据时执行：
+
+```powershell
+py scripts\build_mega_evolutions.py --data data
+py scripts\build_app_assets.py
+py scripts\build_card_pool.py --data data
+```
+
+## 玩家存档
+
+- 每个浏览器通过 Flask 签名 Cookie 获得独立玩家 ID。
+- 默认数据库为 `data/poke-draw.sqlite3`。
+- 可用 `POKE_DRAW_DB` 指定数据库路径。
+- 公网部署必须设置长期稳定的 `POKE_DRAW_SECRET_KEY`。
+- `data/.session-secret`、数据库文件和 `.env` 不会进入发布压缩包。
+
+## 免费公网访问
+
+### 临时分享
+
+本机服务启动后，在另一个 PowerShell 窗口运行：
+
+```powershell
+ssh -R 80:127.0.0.1:8000 serveo.net
+```
+
+终端会输出一个 `https://...serveousercontent.com` 地址。关闭本机、服务器或 SSH 隧道后地址失效。
+
+### Render 免费实例
+
+仓库根目录已经提供适用于 Render Blueprint 的 [render.yaml](./render.yaml)：
+
+1. 将项目上传到 GitHub 仓库。
+2. 登录 Render，选择 **New > Blueprint** 并连接仓库。
+3. Render 会创建免费 Docker Web Service，健康检查为 `/healthz`。
+4. 构建完成后会得到 `https://...onrender.com` 公网地址。
+
+Render 免费实例没有持久磁盘，休眠、重启或重新部署后 SQLite 存档会重置；游戏本身仍可正常运行。需要长期保留玩家数据时，请挂载付费持久磁盘，或把数据层迁移到外部 PostgreSQL。
+
+更完整的 Railway、Docker、自有服务器和备份说明见 [DEPLOY.md](./DEPLOY.md)。
+
+## 验证
+
+```powershell
+$env:PYTHONDONTWRITEBYTECODE = "1"
+py -m pytest -q -p no:cacheprovider
+py scripts\validate_data.py --data data
+py -m py_compile server.py wsgi.py scripts\build_mega_evolutions.py scripts\build_app_assets.py scripts\build_card_pool.py
+node --check app.js
+node --check store.js
+node --check icons.js
+```
+
+预期结果：
+
+- `38 passed`
+- 数据校验 `valid: true`、`errors: 0`
+- 普通图 `1178/1178`
+- 异色图 `1177/1178`，仅缺少 `floette-mega`
+
+## 项目结构
+
+```text
+poke-draw/
+├─ index.html               页面骨架
+├─ app.js                   路由、开包、结果、图鉴与交互
+├─ store.js                 服务端 API 客户端
+├─ styles.css               基础样式
+├─ theme-100b.css           100bcards 风格主题与移动端适配
+├─ server.py                Flask API、抽卡引擎与 SQLite
+├─ wsgi.py                  Gunicorn 入口
+├─ Dockerfile               容器运行环境
+├─ render.yaml              Render 免费实例配置
+├─ data/                    卡池、图鉴、活动、Mega 与详情数据
+├─ scripts/                 抓取、生成和校验脚本
+└─ tests/                   数据管线与服务端测试
+```
+
+## 发布包
+
+发布包位于：
+
+```text
+dist/poke-draw-web.zip
+```
+
+压缩包不包含本地数据库、签名密钥、图片缓存、抓取原始缓存、测试缓存和浏览器验收截图。

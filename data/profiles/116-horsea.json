@@ -1,0 +1,422 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "horsea",
+  "nationalDex": 116,
+  "pageTitle": "墨海马",
+  "names": {
+    "zh": "墨海马",
+    "ja": "タッツー",
+    "en": "Horsea"
+  },
+  "category": "龙宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 0.4,
+  "weightKg": 8,
+  "abilities": [
+    {
+      "name": "悠游自如",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "狙击手",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "湿气",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "龙"
+  ],
+  "catchRate": 225,
+  "baseExperience": 83,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "墨海马身体大部分为蓝色，前腹部以及背后的鳍为浅黄色。牠的虹膜是红色的，头部左右两侧各有三个尖刺，有长长的柱形嘴巴。它的尾巴向前卷曲，呈逆时针状。",
+  "baseStats": {
+    "values": {
+      "hp": 30,
+      "attack": 40,
+      "defense": 70,
+      "specialAttack": 70,
+      "specialDefense": 25,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 295
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "会用像发条一样圆圆卷起的尾巴来保持身体平衡。有时会从口中吐出墨汁。",
+        "zhHant": "會用像蕨菜那樣捲起的尾巴來保持身體的平衡。有時候會從口中吐出墨汁。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "据说有时会从水面上猛烈地喷射墨汁，击落飞行的虫子。",
+        "zhHant": "據說有時會從水面上猛烈地噴射墨汁，擊落飛在空中的蟲子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "在感到危险时会从嘴里用力地喷出水或者特殊的墨汁。",
+        "zhHant": "當遇上生命危險的時候，會從口中噴出強勁的水流和特殊的墨汁。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "即使被体型大的对手袭击，也能操控发达的背鳍，在水中自由自在地逃跑。",
+        "zhHant": "即使被體型大的對手襲擊，也能操控發達的背鰭，在水中自由自在地逃跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "通过迅速地摆动又大又发达的鳍，能面朝前地向后移动。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在安全的地方可以看到伙伴间相互缠绕尾巴玩耍的墨海马。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "会用像发条一样圆圆卷起的尾巴来保持身体平衡。有时会从口中吐出墨汁。",
+        "zhHant": "會用像蕨菜那樣捲起的尾巴來保持身體的平衡。有時候會從口中吐出墨汁。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "据说有时会从水面上猛烈地喷射墨汁，击落飞行的虫子。",
+        "zhHant": "據說有時會從水面上猛烈地噴射墨汁，擊落飛在空中的蟲子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "吃小虫子或岩石滩上的苔藓。海流变快后，为了不让自己被冲走，就会用尾巴缠住岩石或珊瑚。",
+        "zhHant": "吃小蟲子或岩石灘上的苔蘚。海流變快時，為了不讓自己被沖走，會用尾巴纏住岩石或珊瑚。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "如果感到危险，就会条件反射地从嘴里吐出漆黑的墨汁逃跑。能灵巧地摆动背鳍游动。",
+        "zhHant": "一感覺到危險就會反射性地從口中吐出漆黑的墨汁並逃跑。會靈巧地擺動背鰭來游動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "能灵活地靠背上的背鳍移动，面朝前地向四面八方移动。一旦察觉危险时就会吐出墨汁逃跑。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "会在珊瑚的阴影处安家。如果感到危险，就会从嘴里吐出漆黑的墨汁逃跑。",
+        "zhHant": "會在珊瑚的陰影處安家。如果感到危險，就會從口中吐出漆黑的墨汁逃跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "即使被体型大的对手袭击，也能操控发达的背鳍，在水中自由自在地逃跑。",
+        "zhHant": "即使被體型大的對手襲擊，也能操控發達的背鰭，在水中自由自在地逃跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "通过迅速地摆动又大又发达的鳍，能面朝前地向后移动。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会在珊瑚的阴影处安家。如果感到危险，就会从嘴里吐出漆黑的墨汁逃跑。",
+        "zhHant": "會在珊瑚的陰影處安家。如果感到危險，就會從口中吐出漆黑的墨汁逃跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会在珊瑚的阴影处安家。如果感到危险，就会从嘴里吐出漆黑的墨汁逃跑。",
+        "zhHant": "會在珊瑚的陰影處安家。如果感到危險，就會從口中吐出漆黑的墨汁逃跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "据说有时会从水面上猛烈地喷射墨汁，击落飞行的虫子。",
+        "zhHant": "據說有時會從水面上猛烈地噴射墨汁，擊落飛在空中的蟲子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会在珊瑚的阴影处安家。如果感到危险，就会从嘴里吐出漆黑的墨汁逃跑。",
+        "zhHant": "會在珊瑚的陰影處安家。如果感到危險，就會從口中吐出漆黑的墨汁逃跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "吃小虫子或岩石滩上的苔藓。海流变快后，为了不让自己被冲走，就会用尾巴缠住岩石或珊瑚。",
+        "zhHant": "吃小蟲子或岩石灘上的苔蘚。海流變快時，為了不讓自己被沖走，會用尾巴纏住岩石或珊瑚。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "如果感到危险，就会条件反射地从嘴里吐出漆黑的墨汁逃跑。能灵巧地摆动背鳍游动。",
+        "zhHant": "一感覺到危險就會反射性地從口中吐出漆黑的墨汁並逃跑。會靈巧地擺動背鰭來游動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "在感到危险时会从嘴里用力地喷出水或者特殊的墨汁。",
+        "zhHant": "當遇上生命危險的時候，會從口中噴出強勁的水流和特殊的墨汁。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "栖息在海浪平稳的海里。受到袭击时，会喷出漆黑墨汁并趁机逃跑。",
+        "zhHant": "棲息在海流平穩的海域。被襲擊時會吐出漆黑的墨汁，然後趁機逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会像跳舞一样在水中游动以制造漩涡。作为娱乐，会和伙伴比拼谁的漩涡更大。",
+        "zhHant": "會在水中跳舞似地游動來製造漩渦。玩耍時會和夥伴比賽誰做出的漩渦比較大。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会在珊瑚的阴影处安家。如果感到危险，就会从嘴里吐出漆黑的墨汁逃跑。",
+        "zhHant": "會在珊瑚的陰影處安家。如果感到危險，就會從口中吐出漆黑的墨汁逃跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "即使被体型大的对手袭击，也能操控发达的背鳍，在水中自由自在地逃跑。",
+        "zhHant": "即使被體型大的對手襲擊，也能操控發達的背鰭，在水中自由自在地逃跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会用像发条一样圆圆卷起的尾巴来保持身体平衡。有时会从口中吐出墨汁。",
+        "zhHant": "會用像蕨菜那樣捲起的尾巴來保持身體的平衡。有時候會從口中吐出墨汁。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "墨海马",
+        "sprite": "116Horsea",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "海刺龙",
+        "sprite": "117Seadra",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "刺龙王",
+        "sprite": "230Kingdra",
+        "types": [
+          "water",
+          "dragon"
+        ],
+        "typeNames": [
+          "水",
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "horsea-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的墨海马",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "GSC",
+      "region": "美版",
+      "period": "2002年6月8日~2002年6月21日",
+      "details": "蛋，黑雾",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的墨海马",
+        "5",
+        "主角",
+        "GSC",
+        "美版",
+        "2002年6月8日~2002年6月21日",
+        "蛋，黑雾"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "horsea-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2012年龙年！蛋礼物和龙属性宝可梦 完全征服任务的宝可梦#墨海马|2012年龙年的墨海马",
+      "levelText": "1",
+      "originalTrainer": "主角",
+      "games": "BWB2W2",
+      "region": "日韩版",
+      "period": "2012年1月6日~2012年2月5日\n2012年8月23日~2012年10月4日",
+      "details": "异色，蛋BW",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "2012年龙年！蛋礼物和龙属性宝可梦 完全征服任务的宝可梦#墨海马|2012年龙年的墨海马",
+        "1",
+        "主角",
+        "BWB2W2",
+        "日韩版",
+        "2012年1月6日~2012年2月5日\n2012年8月23日~2012年10月4日",
+        "异色，蛋BW"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "116Horsea Dream.png",
+    "116Horsea Dream 1.png",
+    "116Horsea Dream 2.png",
+    "116Horsea Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 30,
+      "attack": 40,
+      "defense": 70,
+      "specialAttack": 70,
+      "specialDefense": 25,
+      "speed": 60
+    },
+    "baseStatTotal": 295,
+    "abilityPool": [
+      "悠游自如",
+      "狙击手",
+      "湿气"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "墨海马",
+    "sourceName": "0116-horsea.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

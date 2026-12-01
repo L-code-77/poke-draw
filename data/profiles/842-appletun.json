@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "appletun",
+  "nationalDex": 842,
+  "pageTitle": "丰蜜龙",
+  "names": {
+    "zh": "豐蜜龍",
+    "ja": "タルップル",
+    "en": "Appletun"
+  },
+  "category": "苹果汁宝可梦",
+  "types": [
+    "grass",
+    "dragon"
+  ],
+  "typeNames": [
+    "草",
+    "龙"
+  ],
+  "heightM": 0.4,
+  "weightKg": 13,
+  "abilities": [
+    {
+      "name": "熟成",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "贪吃鬼",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "厚脂肪",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物",
+    "龙"
+  ],
+  "catchRate": 45,
+  "baseExperience": 170,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "丰蜜龙是啃果虫吃了甜苹果后进化而成。它的身体结构类似龟，頭上戴著的蘋果頭盔是可以脫落的構造，高高隆起的后背上覆盖着编织状的果派蕾丝，背部顶端有着像是啃果虫时期眼睑的兩片葉子，葉子外側為綠色內側為紅色，实际上头部下垂像耳朵的部位才是牠真正的眼睛。超极巨化之后的丰蜜龙看起来就像是一个大大的苹果和身体融为了一体，它的头部以及尾巴从苹果冒出来，苹果的顶部留着蜜汁，超极巨化之力使它的蜜量增加，最后外貌变成了巨大的苹果。",
+  "baseStats": {
+    "values": {
+      "hp": 110,
+      "attack": 85,
+      "defense": 80,
+      "specialAttack": 100,
+      "specialDefense": 80,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 485
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "啃果虫吃了甜苹果后进化而成。以虫宝可梦为食，会从体内发出甜甜的香味引诱它们上钩。",
+        "zhHant": "啃果蟲吃了甜蘋果後進化而成。以蟲寶可夢為食，會從體內發出甜甜的香味引誘牠們上鉤。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "身体被甜甜的蜜汁包裹，背部的皮尤其甘甜，过去曾经是小孩的零食。",
+        "zhHant": "身體被甜甜的蜜汁包裹，背部的皮尤其甘甜，過去曾經是小孩的零食。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "主食是甜苹果。也会食用被它甜甜的蜜汁吸引而来的小型虫宝可梦。",
+        "zhHant": "主食是甜蘋果。除此之外也會吃被牠甜甜的蜜汁吸引而來的小型蟲寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "当有爱吃豚来舔食自己背上的甜甜蜜时，会吐出黏糊糊的蜜汁来将其击退。",
+        "zhHant": "當有愛吃豚跑來舔食自己背上的甜甜蜜時，會吐出黏糊糊的蜜來擊退。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "啃果虫",
+        "sprite": "840Applin",
+        "types": [
+          "grass",
+          "dragon"
+        ],
+        "typeNames": [
+          "草",
+          "龙"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "丰蜜龙",
+        "sprite": "842Appletun",
+        "types": [
+          "grass",
+          "dragon"
+        ],
+        "typeNames": [
+          "草",
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "appletun-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2022年11月1日至今",
+      "details": null,
+      "contextLabels": [
+        "草",
+        "龙",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "是",
+        "2022年11月1日至今"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "appletun-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SW",
+      "region": null,
+      "period": "2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日\n2020年9月1日~2020年9月30日",
+      "details": null,
+      "contextLabels": [
+        "草",
+        "龙",
+        "超极巨化"
+      ],
+      "fields": [
+        "SW",
+        "旷野地带新闻",
+        "是",
+        "2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日\n2020年9月1日~2020年9月30日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "appletun-event-encounter-003",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SH",
+      "region": null,
+      "period": "2020年1月9日~2020年1月31日\n2020年1月31日~2020年2月6日",
+      "details": null,
+      "contextLabels": [
+        "草",
+        "龙",
+        "超极巨化"
+      ],
+      "fields": [
+        "SH",
+        "旷野地带新闻",
+        "是",
+        "2020年1月9日~2020年1月31日\n2020年1月31日~2020年2月6日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "appletun-event-encounter-004",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SH",
+      "region": null,
+      "period": "2020年1月9日~2020年1月31日",
+      "details": null,
+      "contextLabels": [
+        "草",
+        "龙",
+        "超极巨化"
+      ],
+      "fields": [
+        "SH",
+        "旷野地带新闻",
+        "否",
+        "2020年1月9日~2020年1月31日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "842Appletun.png",
+    "842Appletun Dream.png",
+    "842Appletun Dream 1.png",
+    "842Appletun Dream 2.png",
+    "842Appletun Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 110,
+      "attack": 85,
+      "defense": 80,
+      "specialAttack": 100,
+      "specialDefense": 80,
+      "speed": 30
+    },
+    "baseStatTotal": 485,
+    "abilityPool": [
+      "熟成",
+      "贪吃鬼",
+      "厚脂肪"
+    ],
+    "speciesTags": [
+      "gigantamax",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "丰蜜龙",
+    "sourceName": "0842-appletun.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

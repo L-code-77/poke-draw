@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "froakie",
+  "nationalDex": 656,
+  "pageTitle": "呱呱泡蛙",
+  "names": {
+    "zh": "呱呱泡蛙",
+    "ja": "ケロマツ",
+    "en": "Froakie"
+  },
+  "category": "泡蛙宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 0.3,
+  "weightKg": 7,
+  "abilities": [
+    {
+      "name": "激流",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "变幻自如",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1"
+  ],
+  "catchRate": 45,
+  "baseExperience": 63,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "呱呱泡蛙是一只浅蓝色的蛙类宝可梦。牠有着大大的黄色双眼，瞳孔有时为椭圆，有时眯成一条线。头部有一深蓝色条纹。双手及手掌与手臂交界处为白色，像戴了一副白手套。口鼻部和背部、颈部有白色的呱呱泡沫，背部和颈部的泡沫形似包袱。",
+  "baseStats": {
+    "values": {
+      "hp": 41,
+      "attack": 56,
+      "defense": 40,
+      "specialAttack": 62,
+      "specialDefense": 44,
+      "speed": 71
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 314
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "从胸部和背部发出泡泡。用具有弹力的泡泡抵挡攻击，减少伤害。",
+        "zhHant": "從胸口和背上做出泡泡。以富有彈力的泡泡抵擋攻擊，減少所受的傷害。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "用细腻的泡泡包住身体，保护皮肤。装得无忧无虑的，实则很精明地窥视着四周。",
+        "zhHant": "以細膩的泡泡包住身體，保護皮膚。裝出一副悠閒的樣子，但其實精明地打量著四周。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "从胸部和背部发出泡泡。用具有弹力的泡泡抵挡攻击，减少伤害。",
+        "zhHant": "從胸口和背上做出泡泡。以富有彈力的泡泡抵擋攻擊，減少所受的傷害。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "用细腻的泡泡包住身体，保护皮肤。装得无忧无虑的，实则很精明地窥视着四周。",
+        "zhHant": "以細膩的泡泡包住身體，保護皮膚。裝出一副悠閒的樣子，但其實精明地打量著四周。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "看起来悠哉的样子其实是用来欺骗敌人的演技。会冷不防地用迅雷不及掩耳的速度压制敌人。",
+        "zhHant": "看起來悠哉的樣子其實是欺瞞敵人的演技。會冷不防地用迅雷不及掩耳的速度壓制敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "发挥卓越的弹跳力，从敌人头上扔下富有弹力的泡泡来玩弄对方。",
+        "zhHant": "會活用超乎尋常的跳躍力從敵人頭上扔下富有彈力的泡泡來耍弄對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "用细腻的泡泡包住身体，保护皮肤。装得无忧无虑的，实则很精明地窥视着四周。",
+        "zhHant": "以細膩的泡泡包住身體，保護皮膚。裝出一副悠閒的樣子，但其實精明地打量著四周。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "呱呱泡蛙",
+        "sprite": "656Froakie",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "呱头蛙",
+        "sprite": "657Frogadier",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "甲賀忍蛙",
+        "sprite": "658Greninja",
+        "types": [
+          "water",
+          "dark"
+        ],
+        "typeNames": [
+          "水",
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "froakie-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "东京宝可梦中心的呱呱泡蛙",
+      "levelText": "7",
+      "originalTrainer": "ハママツチョ",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2014年12月7日",
+      "details": null,
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "东京宝可梦中心的呱呱泡蛙",
+        "7",
+        "ハママツチョ",
+        "XYORAS",
+        "日版",
+        "2014年12月7日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "656Froakie Dream.png",
+    "656Froakie Dream 1.png",
+    "656Froakie Dream 2.png",
+    "656Froakie Dream 3.png",
+    "656Froakie Dream 4.png",
+    "656Froakie Dream 5.png",
+    "656Froakie Dream 6.png",
+    "656Froakie Dream 7.png",
+    "656Froakie Dream 8.png",
+    "656Froakie Dream 9.png",
+    "656Froakie Dream 10.png",
+    "656Froakie Dream 11.png",
+    "656Froakie Dream 12.png",
+    "656Froakie Dream 13.png",
+    "656Froakie Dream 14.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 41,
+      "attack": 56,
+      "defense": 40,
+      "specialAttack": 62,
+      "specialDefense": 44,
+      "speed": 71
+    },
+    "baseStatTotal": 314,
+    "abilityPool": [
+      "激流",
+      "变幻自如"
+    ],
+    "speciesTags": [
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "呱呱泡蛙",
+    "sourceName": "0656-froakie.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

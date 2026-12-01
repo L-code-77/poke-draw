@@ -1,0 +1,435 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "keldeo",
+  "nationalDex": 647,
+  "pageTitle": "凯路迪欧",
+  "names": {
+    "zh": "凱路迪歐",
+    "ja": "ケルディオ",
+    "en": "Keldeo"
+  },
+  "category": "幼马宝可梦",
+  "types": [
+    "water",
+    "fighting"
+  ],
+  "typeNames": [
+    "水",
+    "格斗"
+  ],
+  "heightM": 1.4,
+  "weightKg": 48.5,
+  "abilities": [
+    {
+      "name": "正义之心",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": 261,
+  "eggCycles": 80,
+  "genderCode": 255,
+  "color": "黄",
+  "summary": "平常的样子的凯路迪欧形似马驹，拥有奶油色的身体以及看起来特别大的脑袋。它拥有红色的鬃毛，睫毛般向外伸出的深蓝色板状结构，在红色鬃毛的下方的前额是奶油色的、利刃般的独角。在后脑勺以及脖子上都有天蓝色的绒毛，蓬松的大尾巴也是天蓝色。觉悟的样子的凯路迪欧原本的独角变得又长又粗且变成了一节一节的深蓝色，之前的两道深蓝色板状伸出结构由两片三角形结构代替。除此之外凯路迪欧的红色鬃毛上还多了几片彩色翎羽。",
+  "baseStats": {
+    "values": {
+      "hp": 91,
+      "attack": 72,
+      "defense": 90,
+      "specialAttack": 129,
+      "specialDefense": 90,
+      "speed": 108
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 580
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "会从蹄子里喷出水，从而在水面上滑行移动。用擅长的腿技战斗。",
+        "zhHant": "從蹄噴出水得以在水面像是在滑行般地移動。用擅長的腿技戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "在江河湖海的水面奔跑，驰骋全世界。会出现在美丽的水边。",
+        "zhHant": "在河海等水面奔跑，馳騁在整個世界。會在美麗的水邊現身。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "通过令自己觉悟，让全身充满力量，变得敏捷，如果跳起来，只能看到残影。",
+        "zhHant": "透過下定決心來讓全身充滿力量並變得敏捷。當跳躍起來的時候能看到殘影。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "在江河湖海的水面奔跑，驰骋全世界。会出现在美丽的水边。",
+        "zhHant": "在河海等水面奔跑，馳騁在整個世界。會在美麗的水邊現身。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "通过令自己觉悟，让全身充满力量，变得敏捷，如果跳起来，只能看到残影。",
+        "zhHant": "透過下定決心來讓全身充滿力量並變得敏捷。當跳躍起來的時候能看到殘影。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "在江河湖海的水面奔跑，驰骋全世界。会出现在美丽的水边。",
+        "zhHant": "在河海等水面奔跑，馳騁在整個世界。會在美麗的水邊現身。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "通过令自己觉悟，让全身充满力量，变得敏捷，如果跳起来，只能看到残影。",
+        "zhHant": "透過下定決心來讓全身充滿力量並變得敏捷。當跳躍起來的時候能看到殘影。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "从勾帕路翁、代拉基翁和毕力吉翁那里学会了战斗。驰骋全世界，不断修行。",
+        "zhHant": "從勾帕路翁、代拉基翁和畢力吉翁那裡學會了戰鬥。馳騁全世界，不斷修行。",
+        "plain": "（平常的样子）（觉悟的样子）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "据说当它挺过了艰难的战斗，额头上的角就能得到锻炼，从而激发出自己真正的力量。",
+        "zhHant": "據說當牠歷經艱難的戰鬥，藉此鍛鍊了額頭上的角之後，就能激發出自己真正的力量。",
+        "plain": "（平常的样子）（觉悟的样子）"
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会从蹄子里喷出水，从而在水面上滑行移动。用擅长的腿技战斗。",
+        "zhHant": "從蹄噴出水得以在水面像是在滑行般地移動。用擅長的腿技戰鬥。",
+        "plain": "（平常的样子）（觉悟的样子）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "凯路迪欧",
+        "sprite": "647Keldeo",
+        "types": [
+          "water",
+          "fighting"
+        ],
+        "typeNames": [
+          "水",
+          "格斗"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "keldeo-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "电影的凯路迪欧",
+      "levelText": "15",
+      "originalTrainer": "しょこたん\n성검사",
+      "games": "BWB2W2",
+      "region": "日韩版",
+      "period": "2012年6月23日~2012年8月31日\n2012年9月20日~2012年10月20日\n2012年11月11日~2013年1月6日",
+      "details": "携带ＰＰ极限提升剂",
+      "contextLabels": [
+        "水",
+        "格斗"
+      ],
+      "fields": [
+        "电影的凯路迪欧",
+        "15",
+        "しょこたん\n성검사",
+        "BWB2W2",
+        "日韩版",
+        "2012年6月23日~2012年8月31日\n2012年9月20日~2012年10月20日\n2012年11月11日~2013年1月6日",
+        "携带ＰＰ极限提升剂"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "keldeo-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2012年的凯路迪欧",
+      "levelText": "15",
+      "originalTrainer": "SMR2012\nVER2012\nEST2012\nETE2012",
+      "games": "BWB2W2",
+      "region": "美欧澳版",
+      "period": "2012年8月27日~2012年8月31日BWB2W2\n2012年9月1日~2012年10月11日BW\n2012年9月15日~2012年10月10日BW",
+      "details": "携带ＰＰ极限提升剂",
+      "contextLabels": [
+        "水",
+        "格斗"
+      ],
+      "fields": [
+        "2012年的凯路迪欧",
+        "15",
+        "SMR2012\nVER2012\nEST2012\nETE2012",
+        "BWB2W2",
+        "美欧澳版",
+        "2012年8月27日~2012年8月31日BWB2W2\n2012年9月1日~2012年10月11日BW\n2012年9月15日~2012年10月10日BW",
+        "携带ＰＰ极限提升剂"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "keldeo-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2013年的凯路迪欧",
+      "levelText": "50",
+      "originalTrainer": "WIN2013\nHVR2013",
+      "games": "B2W2",
+      "region": "美欧澳版",
+      "period": "2013年1月16日~2013年2月12日\n2013年1月25日~2013年2月12日",
+      "details": "携带ＰＰ极限提升剂",
+      "contextLabels": [
+        "水",
+        "格斗"
+      ],
+      "fields": [
+        "2013年的凯路迪欧",
+        "50",
+        "WIN2013\nHVR2013",
+        "B2W2",
+        "美欧澳版",
+        "2013年1月16日~2013年2月12日\n2013年1月25日~2013年2月12日",
+        "携带ＰＰ极限提升剂"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "keldeo-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Ｐスクラップ的凯路迪欧",
+      "levelText": "15",
+      "originalTrainer": "Ｐスクラップ",
+      "games": "ORAS",
+      "region": "日版",
+      "period": "2014年12月1日~2015年4月30日",
+      "details": null,
+      "contextLabels": [
+        "水",
+        "格斗"
+      ],
+      "fields": [
+        "Ｐスクラップ的凯路迪欧",
+        "15",
+        "Ｐスクラップ",
+        "ORAS",
+        "日版",
+        "2014年12月1日~2015年4月30日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "keldeo-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ORAS攻略书的凯路迪欧",
+      "levelText": "15",
+      "originalTrainer": "속성클리어",
+      "games": "ORAS",
+      "region": "韩版",
+      "period": "2015年2月25日~2016年1月31日",
+      "details": null,
+      "contextLabels": [
+        "水",
+        "格斗"
+      ],
+      "fields": [
+        "ORAS攻略书的凯路迪欧",
+        "15",
+        "속성클리어",
+        "ORAS",
+        "韩版",
+        "2015年2月25日~2016年1月31日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "keldeo-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "20周年的凯路迪欧",
+      "levelText": "100",
+      "originalTrainer": "GF",
+      "games": "XYORAS",
+      "region": "美欧澳版",
+      "period": "2016年10月1日~2016年10月24日",
+      "details": "携带ＰＰ极限提升剂",
+      "contextLabels": [
+        "水",
+        "格斗"
+      ],
+      "fields": [
+        "20周年的凯路迪欧",
+        "100",
+        "GF",
+        "XYORAS",
+        "美欧澳版",
+        "2016年10月1日~2016年10月24日",
+        "携带ＰＰ极限提升剂"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "keldeo-gift-007",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "幻之宝可梦凯路迪欧",
+      "levelText": "50",
+      "originalTrainer": "だいさくせん\n대작전",
+      "games": "SV",
+      "region": "日韩版",
+      "period": "2024年11月22日~2025年5月30日",
+      "details": "坦率",
+      "contextLabels": [
+        "水",
+        "格斗"
+      ],
+      "fields": [
+        "幻之宝可梦凯路迪欧",
+        "50",
+        "だいさくせん\n대작전",
+        "SV",
+        "日韩版",
+        "2024年11月22日~2025年5月30日",
+        "坦率"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "keldeo-gift-008",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "软件图鉴完成纪念的凯路迪欧",
+      "levelText": "50",
+      "originalTrainer": "HOME",
+      "games": "HOME",
+      "region": "所有版本",
+      "period": "2025年2月12日~达成条件后",
+      "details": "异色，内敛",
+      "contextLabels": [
+        "水",
+        "格斗"
+      ],
+      "fields": [
+        "软件图鉴完成纪念的凯路迪欧",
+        "50",
+        "HOME",
+        "HOME",
+        "所有版本",
+        "2025年2月12日~达成条件后",
+        "异色，内敛"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "647Keldeo.png",
+    "647Keldeo-Resolution.png",
+    "647Keldeo Dream.png",
+    "647Keldeo Dream 1.png",
+    "647Keldeo Dream 2.png",
+    "647Keldeo Dream 3.png",
+    "647Keldeo Dream 4.png",
+    "647Keldeo Dream 5.png",
+    "647Keldeo Dream 6.png",
+    "647Keldeo-Resolute Dream.png",
+    "647Keldeo-Resolute Dream 2.png",
+    "647Keldeo-Resolute Dream 3.png",
+    "647Keldeo-Resolute Dream 4.png",
+    "647Keldeo-Resolute Dream 5.png",
+    "647Keldeo-Resolution Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 91,
+      "attack": 72,
+      "defense": 90,
+      "specialAttack": 129,
+      "specialDefense": 90,
+      "speed": 108
+    },
+    "baseStatTotal": 580,
+    "abilityPool": [
+      "正义之心"
+    ],
+    "speciesTags": [
+      "mythical",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "凯路迪欧",
+    "sourceName": "0647-keldeo.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

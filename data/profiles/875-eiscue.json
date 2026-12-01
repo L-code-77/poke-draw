@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "eiscue",
+  "nationalDex": 875,
+  "pageTitle": "冰砌鹅",
+  "names": {
+    "zh": "冰砌鵝",
+    "ja": "コオリッポ",
+    "en": "Eiscue"
+  },
+  "category": "企鹅宝可梦",
+  "types": [
+    "ice"
+  ],
+  "typeNames": [
+    "冰"
+  ],
+  "heightM": 1.4,
+  "weightKg": 89,
+  "abilities": [
+    {
+      "name": "结冻头",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "陆上"
+  ],
+  "catchRate": 60,
+  "baseExperience": 165,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "冰砌鹅是一只黑色的企鹅，它的肚皮是白色，有蓝色花纹，它的腿部是橘黄色的。它的头上有一根弯折的毛发。结冻头的冰砌鹅有着巨大的冰块头，解冻头的冰砌鹅则露出蓝色的椭球形头部，它的眼睛和嘴部均为白色。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 80,
+      "defense": 110,
+      "specialAttack": 65,
+      "specialDefense": 90,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 470
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "从非常寒冷的地方漂流而来。随时都用冰块冰镇着自己的脸。",
+        "zhHant": "從非常寒冷的地方漂流而來。隨時都用冰塊冰鎮著自己的臉。",
+        "plain": "（结冻头）（解冻头）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "无论何时都用冰块冰镇着自己怕热的脸。会把头顶上的毛垂到海里钓食物吃。",
+        "zhHant": "無論何時都用冰塊冰鎮著自己怕熱的臉。會把頭頂上的毛垂到海裡釣食物吃。",
+        "plain": "（结冻头）（解冻头）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "在高温的日子里，伙伴之间会互相紧贴着头上的冰块，借此来给彼此降温度日。",
+        "zhHant": "在氣溫高的日子裡，會把頭的冰塊和夥伴們的緊貼在一起，冰鎮彼此來度日。",
+        "plain": "（结冻头）（解冻头）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "脸部的冰块舔起来略带咸味。它是乘着海流从遥远的寒冷地带来到这里的。",
+        "zhHant": "臉的冰塊舔起來略帶鹹味。牠是乘著海流從遙遠的寒冷地帶來到這裡的。",
+        "plain": "（结冻头）（解冻头）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "None",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "冰砌鹅",
+        "sprite": "875Eiscue",
+        "types": [
+          "ice"
+        ],
+        "typeNames": [
+          "冰"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "eiscue-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "平时无法见到的宝可梦在活动特设的太晶团体战登场！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年2月16日~2024年2月19日",
+      "details": null,
+      "contextLabels": [
+        "冰",
+        "冰"
+      ],
+      "fields": [
+        "SV",
+        "平时无法见到的宝可梦在活动特设的太晶团体战登场！",
+        "随机",
+        "2024年2月16日~2024年2月19日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "875Eiscue.png",
+    "875Eiscue Thawed.png",
+    "875Eiscue Dream.png",
+    "875Eiscue Dream 1.png",
+    "875Eiscue Dream 2.png",
+    "875Eiscue Dream 3.png",
+    "875Eiscue Dream 4.png",
+    "875Eiscue Thawed Dream.png",
+    "875Eiscue Thawed Dream 1.png",
+    "875Eiscue Thawed Dream 2.png",
+    "875Eiscue Thawed Dream 3.png",
+    "875Eiscue Thawed Dream 4.png",
+    "875Eiscue Thawed Dream 5.png",
+    "875Eiscue Thawed Dream 6.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 80,
+      "defense": 110,
+      "specialAttack": 65,
+      "specialDefense": 90,
+      "speed": 50
+    },
+    "baseStatTotal": 470,
+    "abilityPool": [
+      "结冻头"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "冰砌鹅",
+    "sourceName": "0875-eiscue.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

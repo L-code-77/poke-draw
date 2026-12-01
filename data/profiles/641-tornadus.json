@@ -1,0 +1,265 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "tornadus",
+  "nationalDex": 641,
+  "pageTitle": "龙卷云",
+  "names": {
+    "zh": "龍捲雲",
+    "ja": "トルネロス",
+    "en": "Tornadus"
+  },
+  "category": "旋风宝可梦",
+  "types": [
+    "flying"
+  ],
+  "typeNames": [
+    "飞行"
+  ],
+  "heightM": 1.5,
+  "weightKg": 63,
+  "abilities": [
+    {
+      "name": "恶作剧之心",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "不服输",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": 261,
+  "eggCycles": 120,
+  "genderCode": 0,
+  "color": "绿",
+  "summary": "化身形态的龙卷云有着白色、波浪状的头发，尖尖的胡须和两只绿色尖耳，前额长有两个紫色的长尖角。牠有着一双炯炯有神的黄眼睛，白色的瞳孔小而圆。以深绿色为底的上半身随机分布着大小、形状不一的紫色斑点，胸部呈紫色。它的肩部、肘部和肚脐均有雨滴状的图案装饰。龙卷云的双臂肌肉发达，有分五指的手。牠的下半身完全由洁白的云包裹，紫色缀有黄色螺旋花纹的长而卷的大尾巴从云里盘曲而出。这种近似人类的形态才是假象而非真身。灵兽形态的龙卷云变得有点像鸟，脚下的云转移到了双尾巴根部，吻部变得像是鸟类的喙部，头上的尖角也更加细长。牠的胸前有两个菱形的紫色花纹，肚脐处有一颗红色宝石。它的双手变成了双翼，每侧上方五片羽毛的末端为紫色。龙卷云只有雄性，没有对应的雌性宝可梦与牠配对。",
+  "baseStats": {
+    "values": {
+      "hp": 79,
+      "attack": 115,
+      "defense": 70,
+      "specialAttack": 125,
+      "specialDefense": 80,
+      "speed": 111
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 580
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "下半身被云一样的能量体包裹着。以３００公里的时速在空中飞行。",
+        "zhHant": "下半身被雲一般的能量包裹著。能以時速３００公里的速度在空中飛行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "从龙卷云的尾部喷出的能量会引起猛烈的暴风雨。有着吹飞民宅的力量。",
+        "zhHant": "從龍捲雲尾部噴出的能量會引起暴風雨。威力足以將整棟房屋吹走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "會到處飛來飛去。飛行時掀起的風太過強烈，無論什麼東西都會被吹走。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "下半身被云一样的能量体包裹着。以３００公里的时速在空中飞行。",
+        "zhHant": "下半身被雲一般的能量包裹著。能以時速３００公里的速度在空中飛行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "从龙卷云的尾部喷出的能量会引起猛烈的暴风雨。有着吹飞民宅的力量。",
+        "zhHant": "從龍捲雲尾部噴出的能量會引起暴風雨。威力足以將整棟房屋吹走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "下半身被云一样的能量体包裹着。以３００公里的时速在空中飞行。",
+        "zhHant": "下半身被雲一般的能量包裹著。能以時速３００公里的速度在空中飛行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "从龙卷云的尾部喷出的能量会引起猛烈的暴风雨。有着吹飞民宅的力量。",
+        "zhHant": "從龍捲雲尾部噴出的能量會引起暴風雨。威力足以將整棟房屋吹走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "可引发风暴的宝可梦。传说由于它搅拌大气，季节因此得以循环不息。据本人考察，近似人类的形态才是假象而非真身。",
+        "zhHant": "引發風暴的寶可夢。傳說由於牠攪拌大氣，季節因此得以循環不息。據吾人考察，近似人類的形態才是假象而非真身。",
+        "plain": "（化身形态）（灵兽形态）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "龙卷云",
+        "sprite": "641Tornadus",
+        "types": [
+          "flying"
+        ],
+        "typeNames": [
+          "飞行"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "tornadus-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "三云岛的龙卷云",
+      "levelText": "70",
+      "originalTrainer": "ミロスとう",
+      "games": "W",
+      "region": "日版",
+      "period": "2011年12月16日~2012年1月10日",
+      "details": "携带复活草",
+      "contextLabels": [
+        "飞行"
+      ],
+      "fields": [
+        "三云岛的龙卷云",
+        "70",
+        "ミロスとう",
+        "W",
+        "日版",
+        "2011年12月16日~2012年1月10日",
+        "携带复活草"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "tornadus-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2018年传说的龙卷云",
+      "levelText": "60M\n100UM",
+      "originalTrainer": "2018 Legends\nLégendes2018\nLegenden2018\nLeggende2018\nLeyendas2018",
+      "games": "MUM",
+      "region": "所有版本",
+      "period": "2018年7月1日~2018年10月29日\n2018年7月6日~2018年7月22日\n2018年7月6日~2018年7月22日",
+      "details": "携带金色王冠UM",
+      "contextLabels": [
+        "飞行"
+      ],
+      "fields": [
+        "2018年传说的龙卷云",
+        "60M\n100UM",
+        "2018 Legends\nLégendes2018\nLegenden2018\nLeggende2018\nLeyendas2018",
+        "MUM",
+        "所有版本",
+        "2018年7月1日~2018年10月29日\n2018年7月6日~2018年7月22日\n2018年7月6日~2018年7月22日",
+        "携带金色王冠UM"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "tornadus-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦联盟的龙卷云",
+      "levelText": "100",
+      "originalTrainer": "코리안리그",
+      "games": "UM",
+      "region": "韩版",
+      "period": "2019年2月16日~2019年2月17日",
+      "details": "携带金色王冠",
+      "contextLabels": [
+        "飞行"
+      ],
+      "fields": [
+        "宝可梦联盟的龙卷云",
+        "100",
+        "코리안리그",
+        "UM",
+        "韩版",
+        "2019年2月16日~2019年2月17日",
+        "携带金色王冠"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "641Tornadus.png",
+    "641Tornadus-Therian.png",
+    "641Tornadus Dream.png",
+    "641Tornadus Dream 2.png",
+    "641Tornadus-Therian Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 79,
+      "attack": 115,
+      "defense": 70,
+      "specialAttack": 125,
+      "specialDefense": 80,
+      "speed": 111
+    },
+    "baseStatTotal": 580,
+    "abilityPool": [
+      "恶作剧之心",
+      "不服输"
+    ],
+    "speciesTags": [
+      "legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "龙卷云",
+    "sourceName": "0641-tornadus.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

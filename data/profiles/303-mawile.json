@@ -1,0 +1,362 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "mawile",
+  "nationalDex": 303,
+  "pageTitle": "大嘴娃",
+  "names": {
+    "zh": "大嘴娃",
+    "ja": "クチート",
+    "en": "Mawile"
+  },
+  "category": "欺骗宝可梦",
+  "types": [
+    "steel",
+    "fairy"
+  ],
+  "typeNames": [
+    "钢",
+    "妖精"
+  ],
+  "heightM": 0.6,
+  "weightKg": 11.5,
+  "abilities": [
+    {
+      "name": "怪力钳",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "威吓",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "强行",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "妖精"
+  ],
+  "catchRate": 45,
+  "baseExperience": 98,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黑",
+  "summary": "大嘴娃有一个黄色的，像娃娃一样的身体。它巨大的下颚是由钢质的角变形而成。超级大嘴娃背后嘴巴的数量会变成两个。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 85,
+      "defense": 85,
+      "specialAttack": 55,
+      "specialDefense": 55,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 380
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "钢角变化成了一张大颚。如果因为它温顺的长相而大意的话，就会被它突然转过来的大颚咬住。",
+        "zhHant": "鋼角變化成了大顎。如果因為牠溫順的長相而大意的話，就會被牠突然轉過來的大顎咬住。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "让对手大意后会用大颚去咬对手。被它可爱的长相骗到的话可是很危险的哦。那钢颚其实是由角变化而来的。",
+        "zhHant": "讓對手大意後，用大顎去咬對手。被牠可愛的長相騙到的話是很危險的。鋼顎是由角變化而來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "会用温顺的长相让对手大意，然后再用大颚一口咬住对手。咬住后就绝不会松口。",
+        "zhHant": "用溫順的長相讓對手大意，然後用大顎一口咬住對手。咬住後就絕不會鬆口。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "巨大的下颚是由钢质的角变形而成。对于因牠可爱动作而一时大意的对手会以巨大的下颚一口咬住。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "头上长着由角变化而来的大颚。连工字钢都可以咬断。",
+        "zhHant": "頭上長著由角變化而來的大顎。連鋼骨都可以咬斷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "大嘴娃能用自己那由钢角变化而成的巨大颚部将对手一口紧紧咬住。",
+        "zhHant": "大嘴娃能用自己那由鋼角變化而成的巨大顎部將對手一口緊緊咬住。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "头上长着由角变化而来的大颚。连工字钢都可以咬断。",
+        "zhHant": "頭上長著由角變化而來的大顎。連鋼骨都可以咬斷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "头上长着由角变化而来的大颚。连工字钢都可以咬断。",
+        "zhHant": "頭上長著由角變化而來的大顎。連鋼骨都可以咬斷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会用温顺的长相让对手大意，然后再用大颚一口咬住对手。咬住后就绝不会松口。",
+        "zhHant": "用溫順的長相讓對手大意，然後用大顎一口咬住對手。咬住後就絕不會鬆口。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "头上长着由角变化而来的大颚。连工字钢都可以咬断。",
+        "zhHant": "頭上長著由角變化而來的大顎。連鋼骨都可以咬斷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "钢角变化成了一张大颚。如果因为它温顺的长相而大意的话，就会被它突然转过来的大颚咬住。",
+        "zhHant": "鋼角變化成了大顎。如果因為牠溫順的長相而大意的話，就會被牠突然轉過來的大顎咬住。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "让对手大意后会用大颚去咬对手。被它可爱的长相骗到的话可是很危险的哦。那钢颚其实是由角变化而来的。",
+        "zhHant": "讓對手大意後，用大顎去咬對手。被牠可愛的長相騙到的話是很危險的。鋼顎是由角變化而來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "狡黠而又恐怖的宝可梦。用可爱的举止让人麻痹大意，然后出其不意地用大颚一口吞下。",
+        "zhHant": "聰明又狡猾，可怕的寶可夢。會用可愛的動作使對手掉以輕心，然後出其不意地用大顎一口吞下。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "拥有２张嘴。因为头部后面的大颚里没有味觉，所以那里用来吃不喜欢的东西。",
+        "zhHant": "擁有２張嘴。頭部後面的大顎沒有味覺，所以會用來吃那些自己不喜歡的東西。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会用温顺的长相让对手大意，然后再用大颚一口咬住对手。咬住后就绝不会松口。",
+        "zhHant": "用溫順的長相讓對手大意，然後用大顎一口咬住對手。咬住後就絕不會鬆口。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "大嘴娃能用自己那由钢角变化而成的巨大颚部将对手一口紧紧咬住。",
+        "zhHant": "大嘴娃能用自己那由鋼角變化而成的巨大顎部將對手一口緊緊咬住。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "头上长着由角变化而来的大颚。连工字钢都可以咬断。",
+        "zhHant": "頭上長著由角變化而來的大顎。連鋼骨都可以咬斷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "头上长着由角变化而来的大颚。连工字钢都可以咬断。",
+        "zhHant": "頭上長著由角變化而來的大顎。連鋼骨都可以咬斷。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "大嘴娃",
+        "sprite": "303Mawile",
+        "types": [
+          "steel",
+          "fairy"
+        ],
+        "typeNames": [
+          "钢",
+          "妖精"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "mawile-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的大嘴娃",
+      "levelText": "10",
+      "originalTrainer": "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年3月21日~2006年4月9日",
+      "details": "雄性",
+      "contextLabels": [
+        "钢",
+        "妖精"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的大嘴娃",
+        "10",
+        "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年3月21日~2006年4月9日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "mawile-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "超级进化的宝可梦|超级进化的宝可梦的大嘴娃",
+      "levelText": "50",
+      "originalTrainer": "ポケセン",
+      "games": "XY",
+      "region": "所有版本",
+      "period": "2014年6月16日~2014年6月22日\n2014年7月7日~2014年7月21日",
+      "details": "携带大嘴娃进化石",
+      "contextLabels": [
+        "钢",
+        "妖精"
+      ],
+      "fields": [
+        "超级进化的宝可梦|超级进化的宝可梦的大嘴娃",
+        "50",
+        "ポケセン",
+        "XY",
+        "所有版本",
+        "2014年6月16日~2014年6月22日\n2014年7月7日~2014年7月21日",
+        "携带大嘴娃进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "mawile-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ＸＹ＆Ｚ的大嘴娃",
+      "levelText": "100",
+      "originalTrainer": "XY&Z",
+      "games": "XYORAS",
+      "region": "韓版",
+      "period": "2016年10月19日~2016年11月15日",
+      "details": "密语POKEMON4U，携带大嘴娃进化石",
+      "contextLabels": [
+        "钢",
+        "妖精"
+      ],
+      "fields": [
+        "ＸＹ＆Ｚ的大嘴娃",
+        "100",
+        "XY&Z",
+        "XYORAS",
+        "韓版",
+        "2016年10月19日~2016年11月15日",
+        "密语POKEMON4U，携带大嘴娃进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "303Mawile.png",
+    "303Mawile-Mega.png",
+    "303Mawile Dream.png",
+    "303Mawile Dream 1.png",
+    "303Mawile Dream 2.png",
+    "303Mawile Dream 3.png",
+    "303Mawile Dream 4.png",
+    "303Mawile-Mega Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 85,
+      "defense": 85,
+      "specialAttack": 55,
+      "specialDefense": 55,
+      "speed": 50
+    },
+    "baseStatTotal": 380,
+    "abilityPool": [
+      "怪力钳",
+      "威吓",
+      "强行"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "大嘴娃",
+    "sourceName": "0303-mawile.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

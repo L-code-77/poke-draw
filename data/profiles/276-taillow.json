@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "taillow",
+  "nationalDex": 276,
+  "pageTitle": "傲骨燕",
+  "names": {
+    "zh": "傲骨燕",
+    "ja": "スバメ",
+    "en": "Taillow"
+  },
+  "category": "幼燕宝可梦",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "typeNames": [
+    "一般",
+    "飞行"
+  ],
+  "heightM": 0.3,
+  "weightKg": 2.3,
+  "abilities": [
+    {
+      "name": "毅力",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "胆量",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 200,
+  "baseExperience": 59,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "傲骨燕如同一只家燕，深蓝色的羽毛占身体的大半部分，肚子的羽毛则是纯洁的白色，头部和颈部均有红色的羽毛。它有灰色的双目和黄色的鸟喙，脚爪和羽毛一样呈深蓝色。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 55,
+      "defense": 30,
+      "specialAttack": 30,
+      "specialDefense": 30,
+      "speed": 85
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 270
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "不管是怎样强大的对手都会勇敢地前去挑战。有着就算输了也不会气馁的毅力。肚子饿了就会大声痛哭。",
+        "zhHant": "不管面對多麼強大的對手都會勇敢挑戰。有著就算輸了也不會氣餒的骨氣。肚子餓了就會大聲痛哭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "由于才刚刚离巢，所以到了晚上有时会因太寂寞而哭出来。以捕捉住在森林里的刺尾虫为食。",
+        "zhHant": "由於才剛剛離巢，所以到了晚上有時會因為太寂寞而哭出來。以捕捉住在森林裡的刺尾蟲為食。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "身材矮小，但却十分勇敢。虽然能和巨大的盔甲鸟互相抗衡，不过一旦肚子饿了就会变得很懦弱。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "不擅长应付寒冷的季节。为了寻找温暖的土地，会１天飞上３００公里的距离。",
+        "zhHant": "不擅長應付寒冷的季節。為了尋找溫暖的地帶，會１天飛上３００公里的距離。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "有着不管是怎样强大的对手都敢于前去迎战的毅力。会向着温暖的土地飞行。",
+        "zhHant": "有著不管面對多麼強大的對手都敢於迎戰的骨氣。會向著溫暖的地帶飛行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "寒冷季节到来的时候，会一天飞行300公里。以刺尾虫作为食物。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "有着不管是怎样强大的对手都敢于前去迎战的毅力。会向着温暖的土地飞行。",
+        "zhHant": "有著不管面對多麼強大的對手都敢於迎戰的骨氣。會向著溫暖的地帶飛行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "有着不管是怎样强大的对手都敢于前去迎战的毅力。会向着温暖的土地飞行。",
+        "zhHant": "有著不管面對多麼強大的對手都敢於迎戰的骨氣。會向著溫暖的地帶飛行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "有着不管是怎样强大的对手都敢于前去迎战的毅力。会向着温暖的土地飞行。",
+        "zhHant": "有著不管面對多麼強大的對手都敢於迎戰的骨氣。會向著溫暖的地帶飛行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "不擅长应付寒冷的季节。为了寻找温暖的土地，会１天飞上３００公里的距离。",
+        "zhHant": "不擅長應付寒冷的季節。為了尋找溫暖的地帶，會１天飛上３００公里的距離。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "不管是怎样强大的对手都会勇敢地前去挑战。有着就算输了也不会气馁的毅力。肚子饿了就会大声痛哭。",
+        "zhHant": "不管面對多麼強大的對手都會勇敢挑戰。有著就算輸了也不會氣餒的骨氣。肚子餓了就會大聲痛哭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "由于才刚刚离巢，所以到了晚上有时会因太寂寞而哭出来。以捕捉住在森林里的刺尾虫为食。",
+        "zhHant": "由於才剛剛離巢，所以到了晚上有時會因為太寂寞而哭出來。以捕捉住在森林裡的刺尾蟲為食。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "有着不管是怎样强大的对手都敢于前去迎战的毅力。会向着温暖的土地飞行。",
+        "zhHant": "有著不管面對多麼強大的對手都敢於迎戰的骨氣。會向著溫暖的地帶飛行。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "傲骨燕",
+        "sprite": "276Taillow",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "大王燕",
+        "sprite": "277Swellow",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 22,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "taillow-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可公园的傲骨燕",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2005年3月12日~2005年5月8日",
+      "details": "蛋活动赠送，羽毛舞",
+      "contextLabels": [
+        "一般",
+        "飞行"
+      ],
+      "fields": [
+        "宝可公园的傲骨燕",
+        "5",
+        "主角",
+        "RSEFRLG",
+        "日版",
+        "2005年3月12日~2005年5月8日",
+        "蛋活动赠送，羽毛舞"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "276Taillow Dream.png",
+    "276Taillow Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 55,
+      "defense": 30,
+      "specialAttack": 30,
+      "specialDefense": 30,
+      "speed": 85
+    },
+    "baseStatTotal": 270,
+    "abilityPool": [
+      "毅力",
+      "胆量"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "傲骨燕",
+    "sourceName": "0276-taillow.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

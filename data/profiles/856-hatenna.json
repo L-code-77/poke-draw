@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "hatenna",
+  "nationalDex": 856,
+  "pageTitle": "迷布莉姆",
+  "names": {
+    "zh": "迷布莉姆",
+    "ja": "ミブリム",
+    "en": "Hatenna"
+  },
+  "category": "宁静宝可梦",
+  "types": [
+    "psychic"
+  ],
+  "typeNames": [
+    "超能力"
+  ],
+  "heightM": 0.4,
+  "weightKg": 3.4,
+  "abilities": [
+    {
+      "name": "治愈之心",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "危险预知",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "魔法镜",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "妖精"
+  ],
+  "catchRate": 235,
+  "baseExperience": 53,
+  "eggCycles": 20,
+  "genderCode": 254,
+  "color": "粉红",
+  "summary": "迷布莉姆拥有娇小可爱的球形身体，拥有浅粉色的皮肤、小小的嘴巴和小脚。浅蓝色的头发拥有向内卷起的刘海，长长的鬓角从身体两侧延伸到地面，它们的鬓角可以像人手一样活动。迷布莉姆显著的特征是牠豎立起來的尾巴，顶端拥有和发色一样的浅蓝色的球。这种尾巴构造从正面看上去像是戴在头上的一顶帽子，其上的斑纹类似于派对帽或者儿童睡帽。迷布莉姆只有雌性，对应的雄性宝可梦为捣蛋小妖。",
+  "baseStats": {
+    "values": {
+      "hp": 42,
+      "attack": 30,
+      "defense": 45,
+      "specialAttack": 56,
+      "specialDefense": 53,
+      "speed": 39
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 265
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "通过头部的突起物来感应生物的情感。只对温和的人敞开心扉。",
+        "zhHant": "透過頭部的突起物來感應生物的情感。只對溫和的人敞開心扉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "喜欢没有人烟的地方。一旦感觉到强烈的感情，就会一溜烟地逃走。",
+        "zhHant": "喜歡沒有人煙的地方。一旦感覺到強烈的情感，就會一溜煙地逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "总是有生物的情感会传进它的大脑里，因此平时喜欢待在只有自己的环境。",
+        "zhHant": "由於隨時都會有生物的情感流進大腦裡，因此平時喜好待在附近沒有任何生物的環境。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "能够捕捉生物的心情。如果持续接收强烈的情感就会累坏，因此要当心。",
+        "zhHant": "能夠察覺生物的心情。小心別讓牠不停接收強烈的情感，否則牠會累壞的。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "迷布莉姆",
+        "sprite": "856Hatenna",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "提布莉姆",
+        "sprite": "857Hattrem",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "布莉姆温",
+        "sprite": "858Hatterene",
+        "types": [
+          "psychic",
+          "fairy"
+        ],
+        "typeNames": [
+          "超能力",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 42,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "hatenna-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SH",
+      "region": null,
+      "period": "2020年2月16日~2020年3月8日",
+      "details": null,
+      "contextLabels": [
+        "超能力",
+        "超极巨化"
+      ],
+      "fields": [
+        "SH",
+        "旷野地带新闻",
+        "否",
+        "2020年2月16日~2020年3月8日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "856Hatenna Dream.png",
+    "856Hatenna Dream 1.png",
+    "856Hatenna Dream 2.png",
+    "856Hatenna Dream 3.png",
+    "856Hatenna Dream 4.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 42,
+      "attack": 30,
+      "defense": 45,
+      "specialAttack": 56,
+      "specialDefense": 53,
+      "speed": 39
+    },
+    "baseStatTotal": 265,
+    "abilityPool": [
+      "治愈之心",
+      "危险预知",
+      "魔法镜"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "迷布莉姆",
+    "sourceName": "0856-hatenna.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

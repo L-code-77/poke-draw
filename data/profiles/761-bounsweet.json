@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "bounsweet",
+  "nationalDex": 761,
+  "pageTitle": "甜竹竹",
+  "names": {
+    "zh": "甜竹竹",
+    "ja": "アマカジ",
+    "en": "Bounsweet"
+  },
+  "category": "水果宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 0.3,
+  "weightKg": 3.2,
+  "abilities": [
+    {
+      "name": "叶子防守",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "迟钝",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "甜幕",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物"
+  ],
+  "catchRate": 235,
+  "baseExperience": 42,
+  "eggCycles": 20,
+  "genderCode": 254,
+  "color": "紫",
+  "summary": "甜竹竹的身體很像山竹，身體的最下面的部分是白色的，像是露出来的果肉，從中伸出兩隻可愛的腳。頭上則是頂著三片花萼，其中兩片是橫着的。牠有着黃色的眼睛，看上去很可愛。甜竹竹只有雌性，也没有对应的雄性宝可梦与牠配对。",
+  "baseStats": {
+    "values": {
+      "hp": 42,
+      "attack": 30,
+      "defense": 38,
+      "specialAttack": 30,
+      "specialDefense": 38,
+      "speed": 32
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 210
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "闻起来很美味的香气从体内渗透出来。会被受气味诱惑的铳嘴大鸟整个吞下。",
+        "zhHant": "聞起來很美味的香氣從體內滲透出來。會被受氣味誘惑的銃嘴大鳥整個吞下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "人要是直接吃的话，就太甜了。但是如果把甜竹竹的汗用水兑一下，就会成为甜度刚刚好的果汁。",
+        "zhHant": "人若直接吃下的話就太甜了。但若把甜竹竹的汗利用水稀釋一下，便會成為甜度剛剛好的果汁。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "因为闻起来又甜又香的气味而被鸟宝可梦袭击，但是不太聪明，所以根本没在意。",
+        "zhHant": "甜美的香味讓牠成了鳥寶可夢襲擊的對象，但因為牠不怎麼聰明，所以根本不在意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "如果快要被鸟宝可梦吞进去了，就会旋转头部的壳盖进行抵抗，不过基本上是没用的。",
+        "zhHant": "快要被鳥寶可夢吞下去的時候會旋轉頭部的果蒂來抵抗，但大部分情況下都是徒勞無功。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "从它体内渗透出来的水果香气会强烈地刺激鸟宝可梦的食欲。",
+        "zhHant": "從牠體內滲透出來的水果香氣會強烈地刺激鳥寶可夢的食慾。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "受到袭击时流下的汗水非常甜美可口。那种香气会吸引更多敌人的注意。",
+        "zhHant": "受到襲擊時流下的汗水非常甜美可口。那種香氣會吸引更多敵人的注意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "它的汗水像是煮干的水果甜味，在甜食较少的过去颇受重视。",
+        "zhHant": "汗水帶著像是經過熬煮的水果甜味，在過去甜食尚少的時代相當受到人們珍視。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "被它甜甜的香气吸引而来的藏饱栗鼠会用尾巴将它和树果一起裹起来带走。",
+        "zhHant": "被牠甜甜的香氣吸引而來的藏飽栗鼠，會把牠和樹果用尾巴裹起來一併帶走。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "甜竹竹",
+        "sprite": "761Bounsweet",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "甜舞妮",
+        "sprite": "762Steenee",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 18,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "甜冷美后",
+        "sprite": "763Tsareena",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Move",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "761Bounsweet Dream.png",
+    "761Bounsweet Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 42,
+      "attack": 30,
+      "defense": 38,
+      "specialAttack": 30,
+      "specialDefense": 38,
+      "speed": 32
+    },
+    "baseStatTotal": 210,
+    "abilityPool": [
+      "叶子防守",
+      "迟钝",
+      "甜幕"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "甜竹竹",
+    "sourceName": "0761-bounsweet.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

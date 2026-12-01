@@ -1,0 +1,464 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "ditto",
+  "nationalDex": 132,
+  "pageTitle": "百变怪",
+  "names": {
+    "zh": "百变怪",
+    "ja": "メタモン",
+    "en": "Ditto"
+  },
+  "category": "变身宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 0.3,
+  "weightKg": 4,
+  "abilities": [
+    {
+      "name": "柔软",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "变身者",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "百变怪"
+  ],
+  "catchRate": 35,
+  "baseExperience": 61,
+  "eggCycles": 20,
+  "genderCode": 255,
+  "color": "紫",
+  "summary": "百变怪的身体是淡紫色的。牠拥有一双小小的黑眼睛，身体软而富有弹性。",
+  "baseStats": {
+    "values": {
+      "hp": 48,
+      "attack": 48,
+      "defense": 48,
+      "specialAttack": 48,
+      "specialDefense": 48,
+      "speed": 48
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 288
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "会自己重组身体细胞的结构，变身成其他的生命体。",
+        "zhHant": "會自己重組身體細胞的結構，變身成其他的生命體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "拥有瞬间复制细胞组织，变得和对手一模一样的能力。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "看到敌人的一瞬间身体便如同要融化一般开始转变，几乎能变身成和对方完全相同的样子。",
+        "zhHant": "在看見對手的瞬間，身體就會像融化般開始變化，最後變成與對手幾乎相同的模樣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "可以变成任何东西。睡觉的时候变成石头防止被袭击。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "虽然可以变身得很完美，但一旦被逗笑，就会因松懈而解除变身。",
+        "zhHant": "雖然可以變身得很完美，但一旦被逗笑，就會因鬆懈而解除變身。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "当两只百变怪相遇的时候，为了能变成和对方相同的样子，它们动起来会比平常更加剧烈。",
+        "zhHant": "當兩隻百變怪相遇的時候，為了能變成和對方相同的樣子，牠們動起來會比平常更加劇烈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "会重组身体的细胞来变身。如果一边回忆一边变成以前看过的东西，外形就会变得稍微有点不一样。",
+        "zhHant": "會重組身體的細胞來變身。如果一邊回憶一邊變成以前看過的東西，外形就會變得稍微有點不一樣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "会自己重组身体细胞的结构，变身成其他的生命体。",
+        "zhHant": "會自己重組身體細胞的結構，變身成其他的生命體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "拥有瞬间复制细胞组织，变得和对手一模一样的能力。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "有着可以重组全身的细胞，变身成与看到的东西一模一样的能力。",
+        "zhHant": "有著能夠重組全身的細胞，將自己變身成與看到的東西一模一樣的能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "可以变成任何东西。睡觉的时候变成石头防止被袭击。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "虽然可以变身得很完美，但一旦被逗笑，就会因松懈而解除变身。",
+        "zhHant": "雖然可以變身得很完美，但一旦被逗笑，就會因鬆懈而解除變身。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "有着可以重组全身的细胞，变身成与看到的东西一模一样的能力。",
+        "zhHant": "有著能夠重組全身的細胞，將自己變身成與看到的東西一模一樣的能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "能够通过重组全身的细胞，变得与看到的东西一模一样，然而一旦放松就会变回原形。",
+        "zhHant": "能夠藉由重組全身的細胞，變得與看到的東西一模一樣，然而一旦放鬆就會變回原形。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "有着可以重组全身的细胞，变身成与看到的东西一模一样的能力。",
+        "zhHant": "有著能夠重組全身的細胞，將自己變身成與看到的東西一模一樣的能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会自己重组身体细胞的结构，变身成其他的生命体。",
+        "zhHant": "會自己重組身體細胞的結構，變身成其他的生命體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "会重组身体的细胞来变身。如果一边回忆一边变成以前看过的东西，外形就会变得稍微有点不一样。",
+        "zhHant": "會重組身體的細胞來變身。如果一邊回憶一邊變成以前看過的東西，外形就會變得稍微有點不一樣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "通过重组细胞让自己样子变得和眼前的对手一模一样。相似度依个体而有所不同。",
+        "zhHant": "利用細胞重組將自己的模樣變成和眼前的對手一模一樣。相似度會因個體而異。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "因其惊人的变身能力，无论与谁都能成为伙伴。但是百变怪同类间关系恶劣。",
+        "zhHant": "因其驚人的變身能力，無論與誰都能成為夥伴。但是百變怪同類之間的關係惡劣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "可以变身成任何东西，但好像每只百变怪都有着自己擅长和不擅长变形的东西。",
+        "zhHant": "能夠變身成任何東西，但每隻百變怪似乎各自有擅長和不擅長變形的對象。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "会变身成它看到的东西。但对于不在眼前的东西，它只能靠记忆来变身，所以有时也会失败。",
+        "zhHant": "能變身成自己看過的東西。但當對象不在眼前時，因為只能靠記憶來變身，所以有時會失敗。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "看到敌人的一瞬间身体便如同要融化一般开始转变，几乎能变身成和对方完全相同的样子。",
+        "zhHant": "在看見對手的瞬間，身體就會像融化般開始變化，最後變成與對手幾乎相同的模樣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "能够通过重组全身的细胞，变得与看到的东西一模一样，然而一旦放松就会变回原形。",
+        "zhHant": "能夠藉由重組全身的細胞，變得與看到的東西一模一樣，然而一旦放鬆就會變回原形。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "当两只百变怪相遇的时候，为了能变成和对方相同的样子，它们动起来会比平常更加剧烈。",
+        "zhHant": "當兩隻百變怪相遇的時候，為了能變成和對方相同的樣子，牠們動起來會比平常更加劇烈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "有着可以重组全身的细胞，变身成与看到的东西一模一样的能力。",
+        "zhHant": "有著能夠重組全身的細胞，將自己變身成與看到的東西一模一樣的能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "虽然可以变身得很完美，但一旦被逗笑，就会因松懈而解除变身。",
+        "zhHant": "雖然可以變身得很完美，但一旦被逗笑，就會因鬆懈而解除變身。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会自己重组身体细胞的结构，变身成其他的生命体。",
+        "zhHant": "會自己重組身體細胞的結構，變身成其他的生命體。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "百变怪",
+        "sprite": "132Ditto",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "ditto-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "皮卡丘嘉年华游行的百变怪",
+      "levelText": "10",
+      "originalTrainer": "カーニバル",
+      "games": "SM",
+      "region": "日版",
+      "period": "2017年8月14日",
+      "details": "柔软，携带电气球",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "皮卡丘嘉年华游行的百变怪",
+        "10",
+        "カーニバル",
+        "SM",
+        "日版",
+        "2017年8月14日",
+        "柔软，携带电气球"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "ditto-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦小镇的百变怪",
+      "levelText": "30",
+      "originalTrainer": "포켓몬타운",
+      "games": "SV",
+      "region": "韩版",
+      "period": "2025年4月25日~2025年6月30日",
+      "details": "柔软",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "宝可梦小镇的百变怪",
+        "30",
+        "포켓몬타운",
+        "SV",
+        "韩版",
+        "2025年4月25日~2025年6月30日",
+        "柔软"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "ditto-event-encounter-003",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2022年11月1日至今",
+      "details": null,
+      "contextLabels": [
+        "一般",
+        "一般",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2022年11月1日至今"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "ditto-event-encounter-004",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "“最棒”的百变怪扑过来了！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年4月7日~2023年4月10日",
+      "details": null,
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "SV",
+        "“最棒”的百变怪扑过来了！",
+        "随机",
+        "2023年4月7日~2023年4月10日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "132Ditto Dream.png",
+    "132Ditto Dream 1.png",
+    "132Ditto Dream 2.png",
+    "132Ditto Dream 3.png",
+    "132Ditto Dream 4.png",
+    "132Ditto Dream 5.png",
+    "132Ditto Dream 6.png",
+    "132Ditto Dream 7.png",
+    "132Ditto Dream 8.png",
+    "132Ditto Dream 9.png",
+    "132Ditto Dream 10.png",
+    "132Ditto Dream 11.png",
+    "132Ditto Dream 12.png",
+    "132Ditto Dream 13.png",
+    "132Ditto Dream 14.png",
+    "132Ditto Dream 15.png",
+    "132Ditto Dream 16.png",
+    "132Ditto Dream 17.png",
+    "132Ditto Dream 18.png",
+    "132Ditto Dream 19.png",
+    "132Ditto Dream 20.png",
+    "132Ditto Dream 21.png",
+    "132Ditto Dream 22.png",
+    "132Ditto Dream 23.png",
+    "132Ditto Dream 24.png",
+    "132Ditto Dream 25.png",
+    "132Ditto Dream 26.png",
+    "132Ditto Dream 27.png",
+    "132Ditto Dream 28.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 48,
+      "attack": 48,
+      "defense": 48,
+      "specialAttack": 48,
+      "specialDefense": 48,
+      "speed": 48
+    },
+    "baseStatTotal": 288,
+    "abilityPool": [
+      "柔软",
+      "变身者"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "百变怪",
+    "sourceName": "0132-ditto.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

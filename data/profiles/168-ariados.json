@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "ariados",
+  "nationalDex": 168,
+  "pageTitle": "阿利多斯",
+  "names": {
+    "zh": "阿利多斯",
+    "ja": "アリアドス",
+    "en": "Ariados"
+  },
+  "category": "长腿宝可梦",
+  "types": [
+    "bug",
+    "poison"
+  ],
+  "typeNames": [
+    "虫",
+    "毒"
+  ],
+  "heightM": 1.1,
+  "weightKg": 33.5,
+  "abilities": [
+    {
+      "name": "蟲之預感",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "不眠",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "狙击手",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 90,
+  "baseExperience": 134,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "阿利多斯的外形像蜘蛛，只有头与腹部。牠红色的头部长出了一条角，眼睛是紫色的。牠的腹部红黑相间，有两对黄紫相间的足。腹部后面有两个黑点，还长有一条黄色的角。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 90,
+      "defense": 70,
+      "specialAttack": 60,
+      "specialDefense": 70,
+      "speed": 40
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 400
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "不仅会从臀部，还会从口中吐出丝来，所以仅凭眼睛看，无法分清哪边才是头。",
+        "zhHant": "不僅會從臀部，還會從口中吐出絲線。所以光用眼睛看無法分辨哪邊才是頭部。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "总会从屁股放出一根特别的丝，沿着这根丝就能到达它的巢。",
+        "zhHant": "總是從屁股放出一條特別的絲。沿著這條絲，就能抵達牠的巢穴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "不会在固定的地方筑巢。会等周围都暗下来了，再开始四处寻找食物。",
+        "zhHant": "不會在固定的地方築巢，會在周圍都暗下來之後，才開始四處尋找食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "脚的前端有小小的钩爪，甚至能在天花板或垂直的墙壁上行走。会用又细又结实的丝缠紧敌人。",
+        "zhHant": "腳的前端有小小的鉤爪，在天花板或垂直的牆壁也能行走。會用又細又結實的絲纏緊敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "总会从屁股放出一根特别的丝，沿着这根丝就能到达它的巢。",
+        "zhHant": "總是從屁股放出一條特別的絲。沿著這條絲，就能抵達牠的巢穴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "不仅会从臀部，还会从口中吐出丝来，所以仅凭眼睛看，无法分清哪边才是头。",
+        "zhHant": "不僅會從臀部，還會從口中吐出絲線。所以光用眼睛看無法分辨哪邊才是頭部。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "会将丝缠在猎物身上，然后故意放走。只要沿着丝就能把猎物和它的伙伴一网打尽。",
+        "zhHant": "會把絲纏在獵物身上然後故意放走。只要沿著絲去找就能把獵物和牠的夥伴一網打盡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "不仅会从臀部，还会从口中吐出丝来，所以仅凭眼睛看，无法分清哪边才是头。",
+        "zhHant": "不僅會從臀部，還會從口中吐出絲線。所以光用眼睛看無法分辨哪邊才是頭部。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "总会从屁股放出一根特别的丝，沿着这根丝就能到达它的巢。",
+        "zhHant": "總是從屁股放出一條特別的絲。沿著這條絲，就能抵達牠的巢穴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会将丝缠在猎物身上，然后故意放走。只要沿着丝就能把猎物和它的伙伴一网打尽。",
+        "zhHant": "會把絲纏在獵物身上然後故意放走。只要沿著絲去找就能把獵物和牠的夥伴一網打盡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会将丝缠在猎物身上，然后故意放走。只要沿着丝就能把猎物和它的伙伴一网打尽。",
+        "zhHant": "會把絲纏在獵物身上然後故意放走。只要沿著絲去找就能把獵物和牠的夥伴一網打盡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "不仅会从臀部，还会从口中吐出丝来，所以仅凭眼睛看，无法分清哪边才是头。",
+        "zhHant": "不僅會從臀部，還會從口中吐出絲線。所以光用眼睛看無法分辨哪邊才是頭部。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会将丝缠在猎物身上，然后故意放走。只要沿着丝就能把猎物和它的伙伴一网打尽。",
+        "zhHant": "會把絲纏在獵物身上然後故意放走。只要沿著絲去找就能把獵物和牠的夥伴一網打盡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "脚的前端有小小的钩爪，甚至能在天花板或垂直的墙壁上行走。会用又细又结实的丝缠紧敌人。",
+        "zhHant": "腳的前端有小小的鉤爪，在天花板或垂直的牆壁也能行走。會用又細又結實的絲纏緊敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "也有地区会使用阿利多斯的丝来织布。因布料结实而广受好评。",
+        "zhHant": "也有地方會使用阿利多斯的絲來織布。結實的布料廣受好評。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "屁股和嘴里都会吐出丝。用丝绑住猎物，慢慢地吸食它的体液。",
+        "zhHant": "屁股和嘴裡都會吐出絲。用絲綁住獵物，慢慢地吸食獵物的體液。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "每晚都会为了寻求猎物而四处游走。发现猎物时会吐丝封住对方的行动，然后用牙齿啃食。",
+        "zhHant": "每晚都為了尋求獵物而四處徘徊，發現獵物時會吐絲封鎖對方的行動，然後用牙齒啃食。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "会通过吐丝来捕捉猎物。到了晚上，就会离开巢穴并积极地狩猎。",
+        "zhHant": "會吐絲來捕捉獵物。每到夜晚就會離開巢穴，積極地展開狩獵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会将丝缠在猎物身上，然后故意放走。只要沿着丝就能把猎物和它的伙伴一网打尽。",
+        "zhHant": "會把絲纏在獵物身上然後故意放走。只要沿著絲去找就能把獵物和牠的夥伴一網打盡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "总会从屁股放出一根特别的丝，沿着这根丝就能到达它的巢。",
+        "zhHant": "總是從屁股放出一條特別的絲。沿著這條絲，就能抵達牠的巢穴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "不会在固定的地方筑巢。会等周围都暗下来了，再开始四处寻找食物。",
+        "zhHant": "不會在固定的地方築巢，會在周圍都暗下來之後，才開始四處尋找食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "不仅会从臀部，还会从口中吐出丝来，所以仅凭眼睛看，无法分清哪边才是头。",
+        "zhHant": "不僅會從臀部，還會從口中吐出絲線。所以光用眼睛看無法分辨哪邊才是頭部。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "圆丝蛛",
+        "sprite": "167Spinarak",
+        "types": [
+          "bug",
+          "poison"
+        ],
+        "typeNames": [
+          "虫",
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "阿利多斯",
+        "sprite": "168Ariados",
+        "types": [
+          "bug",
+          "poison"
+        ],
+        "typeNames": [
+          "虫",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 22,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "168Ariados Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 90,
+      "defense": 70,
+      "specialAttack": 60,
+      "specialDefense": 70,
+      "speed": 40
+    },
+    "baseStatTotal": 400,
+    "abilityPool": [
+      "蟲之預感",
+      "不眠",
+      "狙击手"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "阿利多斯",
+    "sourceName": "0168-ariados.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

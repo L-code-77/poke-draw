@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "accelgor",
+  "nationalDex": 617,
+  "pageTitle": "敏捷虫",
+  "names": {
+    "zh": "敏捷蟲",
+    "ja": "アギルダー",
+    "en": "Accelgor"
+  },
+  "category": "脱壳宝可梦",
+  "types": [
+    "bug"
+  ],
+  "typeNames": [
+    "虫"
+  ],
+  "heightM": 0.8,
+  "weightKg": 25.3,
+  "abilities": [
+    {
+      "name": "湿润之躯",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "黏着",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "轻装",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 75,
+  "baseExperience": 173,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "敏捷虫是直立型的宝可梦，它经常以雙手抱胸的姿态站着，全身被粘膜包裹着，无法看到它的脚。它的头部有一个四角星的形状，头顶可以看到螺旋形状部位，背后有两条延伸出去的带子。",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 70,
+      "defense": 40,
+      "specialAttack": 100,
+      "specialDefense": 60,
+      "speed": 145
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 495
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "身体干燥的话就会变弱。身上卷着一层又一层的薄膜，用来防止干燥。",
+        "zhHant": "一旦身體乾燥就會變得衰弱。身上卷著一層又一層的薄膜以防止乾燥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "因为脱掉了沉重的壳，而变得轻巧。会用简直是忍者般的身手战斗。",
+        "zhHant": "由於脫掉了沉重的殼，身體變得輕巧。以忍者般的身手戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "由于身体干燥就会变弱，所以用黏膜覆盖身体来防护，同时喷出毒液来战斗。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "因为脱掉了沉重的壳，而变得轻巧。会用简直是忍者般的身手战斗。",
+        "zhHant": "由於脫掉了沉重的殼，身體變得輕巧。以忍者般的身手戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "身体干燥的话就会变弱。身上卷着一层又一层的薄膜，用来防止干燥。",
+        "zhHant": "一旦身體乾燥就會變得衰弱。身上捲著一層又一層的薄膜以防止乾燥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "因为脱掉了沉重的壳，而变得轻巧。会用简直是忍者般的身手战斗。",
+        "zhHant": "由於脫掉了沉重的殼，身體變得輕巧。以忍者般的身手戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "身体干燥的话就会变弱。身上卷着一层又一层的薄膜，用来防止干燥。",
+        "zhHant": "一旦身體乾燥就會變得衰弱。身上捲著一層又一層的薄膜以防止乾燥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "行动迅速，会喷出毒液来战斗。敏捷虫担任主角的电影和漫画拥有极高的人气。",
+        "zhHant": "行動迅速，會噴出毒液來戰鬥。敏捷蟲擔綱主角的電影和漫畫擁有極高的人氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "脱壳后变得更轻巧了。为了防止干燥，会将带状的粘膜裹在身上。",
+        "zhHant": "脫殼後變得更輕巧了。為了防止乾燥，會將帶狀的黏膜裹在身上。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小嘴蜗",
+        "sprite": "616Shelmet",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "虫"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "敏捷虫",
+        "sprite": "617Accelgor",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "虫"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "accelgor-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年3月19日~2020年3月25日",
+      "details": null,
+      "contextLabels": [
+        "虫",
+        "虫",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年3月19日~2020年3月25日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "617Accelgor Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 70,
+      "defense": 40,
+      "specialAttack": 100,
+      "specialDefense": 60,
+      "speed": 145
+    },
+    "baseStatTotal": 495,
+    "abilityPool": [
+      "湿润之躯",
+      "黏着",
+      "轻装"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "敏捷虫",
+    "sourceName": "0617-accelgor.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

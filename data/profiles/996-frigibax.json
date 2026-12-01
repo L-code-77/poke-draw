@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "frigibax",
+  "nationalDex": 996,
+  "pageTitle": "凉脊龙",
+  "names": {
+    "zh": "涼脊龍",
+    "ja": "セビエ",
+    "en": "Frigibax"
+  },
+  "category": "冰鳍宝可梦",
+  "types": [
+    "dragon",
+    "ice"
+  ],
+  "typeNames": [
+    "龙",
+    "冰"
+  ],
+  "heightM": 0.5,
+  "weightKg": 17,
+  "abilities": [
+    {
+      "name": "热交换",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "冰冻之躯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "龙",
+    "矿物"
+  ],
+  "catchRate": 45,
+  "baseExperience": null,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "凉脊龙栖息在岩石地带或森林里。它会用背鳍来吸收热量，并将其转换成冰之能量。温度越高，积累的能量就越多。然后将巢穴里的温度降到如冷冻库般寒冷。冰宝如果遇上它就会大打出手。\n{|class=\"bd-冰 bgl-龍 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-龍 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-龍 bw-2\"|64px||class=\"bgwhite roundy bl-龍 bw-2\"|64px||class=\"bgwhite roundy bl-龍 bw-2\"|64px||class=\"bgwhite roundy bl-龍 bw-2\"|64px||class=\"bgwhite roundy bl-龍 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 75,
+      "defense": 45,
+      "specialAttack": 35,
+      "specialDefense": 45,
+      "speed": 55
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 320
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会用背鳍来吸收热量，并将其转换成冰之能量。温度越高，积累的能量就越多。",
+        "zhHant": "會用背鰭吸收熱能以轉換成冰之能量。溫度越高，累積的能量就越多。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "栖息在岩石地带或森林里。会用背鳍的力量将巢穴里的温度降到如冷冻库般寒冷。",
+        "zhHant": "棲息在岩石地帶或森林裡。會用背鰭的力量將巢穴裡的溫度降到如冷凍庫般寒冷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "背鳍能将火属性招式的热能转换为冰属性的能量并冻结空气。",
+        "zhHant": "背鰭能將火屬性招式的熱能轉換成冰屬性的能量，並使空氣結凍。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "凉脊龙",
+        "sprite": "996Frigibax",
+        "types": [
+          "dragon",
+          "ice"
+        ],
+        "typeNames": [
+          "龙",
+          "冰"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "冻脊龙",
+        "sprite": "997Arctibax",
+        "types": [
+          "dragon",
+          "ice"
+        ],
+        "typeNames": [
+          "龙",
+          "冰"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "戟脊龙",
+        "sprite": "998Baxcalibur",
+        "types": [
+          "dragon",
+          "ice"
+        ],
+        "typeNames": [
+          "龙",
+          "冰"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 54,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "996Frigibax Dream.png",
+    "996Frigibax Dream 1.png",
+    "996Frigibax Dream 2.png",
+    "996Frigibax Dream 3.png",
+    "996Frigibax Dream 4.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 75,
+      "defense": 45,
+      "specialAttack": 35,
+      "specialDefense": 45,
+      "speed": 55
+    },
+    "baseStatTotal": 320,
+    "abilityPool": [
+      "热交换",
+      "冰冻之躯"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "凉脊龙",
+    "sourceName": "0996-frigibax.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

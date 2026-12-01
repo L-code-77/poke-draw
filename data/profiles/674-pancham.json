@@ -1,0 +1,255 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "pancham",
+  "nationalDex": 674,
+  "pageTitle": "顽皮熊猫",
+  "names": {
+    "zh": "顽皮熊猫",
+    "ja": "ヤンチャム",
+    "en": "Pancham"
+  },
+  "category": "顽皮宝可梦",
+  "types": [
+    "fighting"
+  ],
+  "typeNames": [
+    "格鬥"
+  ],
+  "heightM": 0.6,
+  "weightKg": 8,
+  "abilities": [
+    {
+      "name": "铁拳",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "破格",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "胆量",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "人型"
+  ],
+  "catchRate": 220,
+  "baseExperience": 70,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "顽皮熊猫的外貌就如同一只幼年的{{wp|大熊猫}}，有着圆滚滚的身体，黑色的眼圈。而与现实世界的大熊猫不同的是，牠头上的毛是白色的，其余部分则是深灰色和近黑色的。下肢毛发为深灰色，看起来像是穿着一条裤子，而肚子上的毛发构成了一个“山”字形。牠的尾巴是白色的，像一个圆圆的小球。叼着的叶子是它的独特特征，嘴里叼着的叶子没有任何意义，只是为了装酷。",
+  "baseStats": {
+    "values": {
+      "hp": 67,
+      "attack": 82,
+      "defense": 62,
+      "specialAttack": 46,
+      "specialDefense": 48,
+      "speed": 43
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 348
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "为了不被敌人轻视而努力瞪眼，但收效甚微。叼着的叶子是它的独特特征。",
+        "zhHant": "為了不被敵人看輕而努力瞪視對手，但沒什麼效果。叼著的葉子是牠的獨特象徵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "拼命做出可怕的表情瞪着对手，但只要被摸到头，就会忍不住一下子笑起来。",
+        "zhHant": "努力擺出可怕的表情瞪視對手。但一被摸到頭就會忍不住偷笑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "为了不被敌人轻视而努力瞪眼，但收效甚微。叼着的叶子是它的独特特征。",
+        "zhHant": "為了不被敵人看輕而努力瞪視對手，但沒什麼效果。叼著的葉子是牠的獨特象徵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "拼命做出可怕的表情瞪着对手，但只要被摸到头，就会忍不住一下子笑起来。",
+        "zhHant": "努力擺出可怕的表情瞪視對手。但一被摸到頭就會忍不住偷笑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "模仿像头领那样敬仰着的霸道熊猫的举止，渐渐变得独当一面。",
+        "zhHant": "不斷模仿被自己當成老大哥般敬仰著的流氓熊貓的舉止，由此漸漸變得獨當一面。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "嘴里叼着的叶子没有任何意义，只是为了装酷。因为很顽皮，所以不适合没经验的训练家。",
+        "zhHant": "嘴裡叼著的葉子沒有任何意義，只是為了裝酷。因為很頑皮，所以不適合沒經驗的訓練家。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "像跟班那样跟在霸道熊猫后头。如果犯了重大错误，叶子就会被拿走。",
+        "zhHant": "像跟班似地跟在流氓熊貓後面。如果犯了重大的錯誤，葉子就會被沒收。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "拼命地想让对手惧怕。如果它用尽全力瞪着你的话，就装作自己很害怕吧。",
+        "zhHant": "拼命地想讓對手害怕。如果牠用盡全力瞪著你看，就裝作自己很害怕吧。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会模仿自己敬为头头的霸道熊猫，向它学习战斗及捕捉猎物的方法。",
+        "zhHant": "會模仿自己敬為頭領的流氓熊貓，向牠學習戰鬥及捕捉獵物的方法。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "为了不被小看而一直瞪着对手，然而绷紧的神经一旦稍有放松，它就会在无意中露出笑脸。",
+        "zhHant": "為了不被小看而一直瞪著對手，然而繃緊的神經一旦稍有放鬆，牠就會在無意中露出笑臉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "拼命做出可怕的表情瞪着对手，但只要被摸到头，就会忍不住一下子笑起来。",
+        "zhHant": "努力擺出可怕的表情瞪視對手。但一被摸到頭就會忍不住偷笑。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "顽皮熊猫",
+        "sprite": "674Pancham",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格鬥"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "流氓熊猫",
+        "sprite": "675Pangoro",
+        "types": [
+          "fighting",
+          "dark"
+        ],
+        "typeNames": [
+          "格鬥",
+          "惡"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "pancham-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "莎莉娜的顽皮熊猫",
+      "levelText": "30",
+      "originalTrainer": "セレナ",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2015年7月18日~2015年7月31日\n2015年8月17日~2015年8月23日",
+      "details": "雄性，固执，携带黑色眼镜",
+      "contextLabels": [
+        "格斗"
+      ],
+      "fields": [
+        "莎莉娜的顽皮熊猫",
+        "30",
+        "セレナ",
+        "XYORAS",
+        "日版",
+        "2015年7月18日~2015年7月31日\n2015年8月17日~2015年8月23日",
+        "雄性，固执，携带黑色眼镜"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "674Pancham Dream.png",
+    "674Pancham Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 67,
+      "attack": 82,
+      "defense": 62,
+      "specialAttack": 46,
+      "specialDefense": 48,
+      "speed": 43
+    },
+    "baseStatTotal": 348,
+    "abilityPool": [
+      "铁拳",
+      "破格",
+      "胆量"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "顽皮熊猫",
+    "sourceName": "0674-pancham.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

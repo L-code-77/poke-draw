@@ -1,0 +1,440 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "sylveon",
+  "nationalDex": 700,
+  "pageTitle": "仙子伊布",
+  "names": {
+    "zh": "仙子伊布",
+    "ja": "ニンフィア",
+    "en": "Sylveon"
+  },
+  "category": "连结宝可梦",
+  "types": [
+    "fairy"
+  ],
+  "typeNames": [
+    "妖精"
+  ],
+  "heightM": 1,
+  "weightKg": 23.5,
+  "abilities": [
+    {
+      "name": "迷人之軀",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "妖精皮肤",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 184,
+  "eggCycles": 35,
+  "genderCode": 31,
+  "color": "粉红",
+  "summary": "仙子伊布的身体以白色为主。牠的头顶、耳朵、尾巴和腿的下半部分是粉色，耳朵内侧是蓝色。眼睛是淡蓝色的。牠的左耳和脖子上各有一只蝴蝶结，蝴蝶结上有两条缎带，缎带末端的颜色依次是粉、深蓝、浅蓝。",
+  "baseStats": {
+    "values": {
+      "hp": 95,
+      "attack": 65,
+      "defense": 65,
+      "specialAttack": 110,
+      "specialDefense": 130,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 525
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "从缎带般的触角里发送出令心情平和的波动来终止战斗。",
+        "zhHant": "用緞帶般的觸角送出使對手心情平和的波動，藉此阻止戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "用缎带般的触角挽住非常喜爱的训练家的手臂，一起步行。",
+        "zhHant": "用緞帶般的觸角挽著最喜歡的訓練家的手臂，一起行動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "从缎带般的触角里发送出令心情平和的波动来终止战斗。",
+        "zhHant": "用緞帶般的觸角送出使對手心情平和的波動，藉此阻止戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "用缎带般的触角挽住非常喜爱的训练家的手臂，一起步行。",
+        "zhHant": "用緞帶般的觸角挽著最喜歡的訓練家的手臂，一起行動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "从蝴蝶结那样的触角里释放出削弱敌意的波动，令猎物大意后袭击对方。",
+        "zhHant": "從有如蝴蝶結的觸角裡釋放出削弱敵意的波動，令獵物大意後襲擊對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "发现猎物后，就会摇晃蝴蝶结状的触角让对方大意，一旦出现可趁之机就会猛扑过去。",
+        "zhHant": "發現獵物後，就會搖晃蝴蝶結形狀的觸角讓對方大意，一旦有機可乘就會猛撲過去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "一旦进入战斗状态，即使面对比自己大几倍的龙宝可梦，也会毫不畏惧地飞扑过去。",
+        "zhHant": "一旦進入戰鬥狀態，即便對手是比自己大幾倍的龍寶可夢，也會毫不畏懼地飛撲過去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "会用缎带般的触角缠住训练家的手臂。因为只要触碰后就能知道对方的心情。",
+        "zhHant": "會用緞帶般的觸角纏住訓練家的手臂，因為牠可以透過觸碰來得知對方的心情。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会从蝴蝶结般的触角里释放能够消除敌意的波动，借此平息纷争。",
+        "zhHant": "會從蝴蝶結般的觸角裡釋放能夠消除敵意的波動，藉此平息紛爭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "伽勒尔地区的童话中有着美丽的仙子伊布击退了可怕的龙宝可梦的故事。",
+        "zhHant": "伽勒爾地區的童話中有著美麗的仙子伊布擊退了可怕的龍寶可夢的故事。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "从缎带状器官发出的气可平息怒意。发生斗争时，它会用此器官卷住当事者，让现场在一瞬间归于平静。",
+        "zhHant": "從緞帶狀器官發出的氣可平息怒意。發生鬥爭時，牠會用此器官捲住當事者，讓現場在一瞬間歸於平靜。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会从蝴蝶结般的触角中释放能够消除敌意的波动，并将其传送进对手的体内。",
+        "zhHant": "會從如蝴蝶結般的觸角把消除敵意的波動傳送進對手的體內。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "摇曳着触角跳着轻快的舞蹈的样子十分优雅，但招式却会直击对手要害。",
+        "zhHant": "搖曳著觸角跳著輕快舞蹈的樣子相當優雅，但招式卻會直搗對手要害。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "用缎带般的触角挽住非常喜爱的训练家的手臂，一起步行。",
+        "zhHant": "用緞帶般的觸角挽著最喜歡的訓練家的手臂，一起行動。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "伊布",
+        "sprite": "133Eevee",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "仙子伊布",
+        "sprite": "700Sylveon",
+        "types": [
+          "fairy"
+        ],
+        "typeNames": [
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Affection",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "sylveon-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "生日的仙子伊布",
+      "levelText": "10",
+      "originalTrainer": "ポケセン♪",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2013年10月12日~2014年9月30日XY\n2014年10月1日~2015年9月30日XYORAS\n2015年10月1日~2016年9月30日XYORAS\n2016年10月1日~2016年12月31日XYORAS",
+      "details": "雄性，庆祝",
+      "contextLabels": [
+        "妖精"
+      ],
+      "fields": [
+        "生日的仙子伊布",
+        "10",
+        "ポケセン♪",
+        "XYORAS",
+        "日版",
+        "2013年10月12日~2014年9月30日XY\n2014年10月1日~2015年9月30日XYORAS\n2015年10月1日~2016年9月30日XYORAS\n2016年10月1日~2016年12月31日XYORAS",
+        "雄性，庆祝"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "sylveon-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "XY的仙子伊布",
+      "levelText": "10",
+      "originalTrainer": "XY",
+      "games": "XY",
+      "region": "台湾·香港版",
+      "period": "2014年1月4日~2014年1月19日",
+      "details": "圆瞳，电光一闪Lv. 10，吸取之吻Lv. 10\n携带弱点保险",
+      "contextLabels": [
+        "妖精"
+      ],
+      "fields": [
+        "XY的仙子伊布",
+        "10",
+        "XY",
+        "XY",
+        "台湾·香港版",
+        "2014年1月4日~2014年1月19日",
+        "圆瞳，电光一闪Lv. 10，吸取之吻Lv. 10\n携带弱点保险"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "sylveon-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "伊布之家的仙子伊布",
+      "levelText": "10",
+      "originalTrainer": "이브이하우스",
+      "games": "XY",
+      "region": "韩版",
+      "period": "2014年1月9日~2014年1月15日",
+      "details": "圆瞳，电光一闪Lv. 10，吸取之吻Lv. 10\n携带弱点保险",
+      "contextLabels": [
+        "妖精"
+      ],
+      "fields": [
+        "伊布之家的仙子伊布",
+        "10",
+        "이브이하우스",
+        "XY",
+        "韩版",
+        "2014年1月9日~2014年1月15日",
+        "圆瞳，电光一闪Lv. 10，吸取之吻Lv. 10\n携带弱点保险"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "sylveon-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ＰＣ的仙子伊布",
+      "levelText": "50",
+      "originalTrainer": "ポケセン",
+      "games": "SM",
+      "region": "所有版本",
+      "period": "2017年5月13日~2017年6月23日",
+      "details": "雌性，妖精皮肤",
+      "contextLabels": [
+        "妖精"
+      ],
+      "fields": [
+        "ＰＣ的仙子伊布",
+        "50",
+        "ポケセン",
+        "SM",
+        "所有版本",
+        "2017年5月13日~2017年6月23日",
+        "雌性，妖精皮肤"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "sylveon-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ＰＣ的仙子伊布|宝可梦商店的仙子伊布",
+      "levelText": "50",
+      "originalTrainer": "포켓몬스토어",
+      "games": "SM",
+      "region": "所有版本",
+      "period": "2017年7月15日~2017年7月23日",
+      "details": "雌性，妖精皮肤",
+      "contextLabels": [
+        "妖精"
+      ],
+      "fields": [
+        "ＰＣ的仙子伊布|宝可梦商店的仙子伊布",
+        "50",
+        "포켓몬스토어",
+        "SM",
+        "所有版本",
+        "2017年7月15日~2017年7月23日",
+        "雌性，妖精皮肤"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "sylveon-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "トモヤ的仙子伊布",
+      "levelText": "50",
+      "originalTrainer": "トモヤ",
+      "games": "SV",
+      "region": "所有版本",
+      "period": "2024年8月17日~2024年8月20日",
+      "details": "雄性，妖精皮肤，携带讲究眼镜",
+      "contextLabels": [
+        "妖精"
+      ],
+      "fields": [
+        "トモヤ的仙子伊布",
+        "50",
+        "トモヤ",
+        "SV",
+        "所有版本",
+        "2024年8月17日~2024年8月20日",
+        "雄性，妖精皮肤，携带讲究眼镜"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "sylveon-event-encounter-007",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "精选特辑！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年2月17日~2023年2月20日",
+      "details": null,
+      "contextLabels": [
+        "妖精"
+      ],
+      "fields": [
+        "SV",
+        "精选特辑！",
+        "随机，妖精*",
+        "2023年2月17日~2023年2月20日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "700Sylveon Dream.png",
+    "700Sylveon Dream 1.png",
+    "700Sylveon Dream 2.png",
+    "700Sylveon Dream 3.png",
+    "700Sylveon Dream 4.png",
+    "700Sylveon Dream 5.png",
+    "700Sylveon Dream 6.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 95,
+      "attack": 65,
+      "defense": 65,
+      "specialAttack": 110,
+      "specialDefense": 130,
+      "speed": 60
+    },
+    "baseStatTotal": 525,
+    "abilityPool": [
+      "迷人之軀",
+      "妖精皮肤"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "仙子伊布",
+    "sourceName": "0700-sylveon.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "silicobra",
+  "nationalDex": 843,
+  "pageTitle": "沙包蛇",
+  "names": {
+    "zh": "沙包蛇",
+    "ja": "スナヘビ",
+    "en": "Silicobra"
+  },
+  "category": "沙蛇宝可梦",
+  "types": [
+    "ground"
+  ],
+  "typeNames": [
+    "地面"
+  ],
+  "heightM": 2.2,
+  "weightKg": 7.6,
+  "abilities": [
+    {
+      "name": "吐沙",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "蜕皮",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "沙隐",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "龙"
+  ],
+  "catchRate": 255,
+  "baseExperience": 63,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "沙包蛇看起来是一条背着包袱的小蛇，有着耷拉着的眼睑和大鼻孔，眼部花纹像是哭泣的眼泪。",
+  "baseStats": {
+    "values": {
+      "hp": 52,
+      "attack": 57,
+      "defense": 75,
+      "specialAttack": 35,
+      "specialDefense": 50,
+      "speed": 46
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 315
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "一边挖洞一边把吃掉的沙子储存在颈部的囊里。囊里面能装进８公斤的沙子。",
+        "zhHant": "一邊挖洞一邊把吃掉的沙子儲存在頸部的囊裡。囊裡面能裝進８公斤的沙子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会从鼻孔喷射出沙子，趁敌人看不清的时候躲进地底下藏身。",
+        "zhHant": "會從鼻孔噴射出沙子，趁敵人看不清的時候躲進地底下藏身。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "颈部的囊就像气球一样能伸缩自如，而随着不断蜕皮，伸缩性就会增加。",
+        "zhHant": "頸部的囊袋就像氣球一樣能伸縮自如，而隨著不斷蛻皮，伸縮性會隨之增加。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "它大大的鼻孔是专门为了喷射沙子而特别进化的，因此很不擅长分辨气味。",
+        "zhHant": "牠大大的鼻孔是專為噴射沙子而演變而成的，因此很不擅長分辨氣味。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "沙包蛇",
+        "sprite": "843Silicobra",
+        "types": [
+          "ground"
+        ],
+        "typeNames": [
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "沙螺蟒",
+        "sprite": "844Sandaconda",
+        "types": [
+          "ground"
+        ],
+        "typeNames": [
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "843Silicobra Dream.png",
+    "843Silicobra Dream 1.png",
+    "843Silicobra Dream 2.png",
+    "843Silicobra Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 52,
+      "attack": 57,
+      "defense": 75,
+      "specialAttack": 35,
+      "specialDefense": 50,
+      "speed": 46
+    },
+    "baseStatTotal": 315,
+    "abilityPool": [
+      "吐沙",
+      "蜕皮",
+      "沙隐"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "沙包蛇",
+    "sourceName": "0843-silicobra.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

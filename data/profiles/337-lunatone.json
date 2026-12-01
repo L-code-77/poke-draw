@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "lunatone",
+  "nationalDex": 337,
+  "pageTitle": "月石",
+  "names": {
+    "zh": "月石",
+    "ja": "ルナトーン",
+    "en": "Lunatone"
+  },
+  "category": "陨石宝可梦",
+  "types": [
+    "rock",
+    "psychic"
+  ],
+  "typeNames": [
+    "岩石",
+    "超能力"
+  ],
+  "heightM": 1,
+  "weightKg": 168,
+  "abilities": [
+    {
+      "name": "飘浮",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 45,
+  "baseExperience": 150,
+  "eggCycles": 25,
+  "genderCode": 255,
+  "color": "黄",
+  "summary": "月石样似一个新月形的月亮。在牠身体两边有红色的眼睛，在身体前部有特别的鸟喙状结构。",
+  "baseStats": {
+    "values": {
+      "hp": 90,
+      "attack": 55,
+      "defense": 65,
+      "specialAttack": 95,
+      "specialDefense": 85,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 460
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "由于是从陨石坠落的地方发现的，所以也有该宝可梦来自宇宙一说，不过这种说法尚未被证明。",
+        "zhHant": "由於牠是在隕石墜落的地點被發現的，因此有牠是來自宇宙的寶可夢的說法，但這說法還沒被證實。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "有着会在满月期间变得活跃起来的习性。会飘浮在空中移动，红色的眼睛充满魄力，能让看到它的对方心生恐惧。",
+        "zhHant": "有著在滿月時期會變得活躍的習性。會飄浮在空中移動，紅色的眼眸有著將看到的對手震懾住的威嚇力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "身体的状态随着月亮的圆缺发生变化。沐浴着满月的光辉时力量也会充满全身。"
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在满月的夜里会异常活跃。是在40年前陨石坠落的现场里首度被人发现的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "满月之夜会变得特别活跃，因此它的这一习性据说和月亮的圆缺有关。",
+        "zhHant": "在滿月的夜裡會變得特別活躍，因此據說牠的活動與月亮的圓缺有關。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "第一次发现它是在４０年前陨石坠落的地方。只要注视敌人就能使其入睡。",
+        "zhHant": "在４０年前隕石墜落的地點第一次被發現。瞪一眼就能使敵人沉睡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "满月之夜会变得特别活跃，因此它的这一习性据说和月亮的圆缺有关。",
+        "zhHant": "在滿月的夜裡會變得特別活躍，因此據說牠的活動與月亮的圓缺有關。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "月亮的盈缺似乎会影响它力量的增减。每到满月之夜就会变得活跃。",
+        "zhHant": "月亮的盈虧似乎會影響牠力量的增減。每到滿月之夜就會變得活躍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "满月之夜会变得特别活跃，因此它的这一习性据说和月亮的圆缺有关。",
+        "zhHant": "在滿月的夜裡會變得特別活躍，因此據說牠的活動與月亮的圓缺有關。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "第一次发现它是在４０年前陨石坠落的地方。只要注视敌人就能使其入睡。",
+        "zhHant": "在４０年前隕石墜落的地點第一次被發現。瞪一眼就能使敵人沉睡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "由于是从陨石坠落的地方发现的，所以也有该宝可梦来自宇宙一说，不过这种说法尚未被证明。",
+        "zhHant": "由於牠是在隕石墜落的地點被發現的，因此有牠是來自宇宙的寶可夢的說法，但這說法還沒被證實。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "有着会在满月期间变得活跃起来的习性。会飘浮在空中移动，红色的眼睛充满魄力，能让看到它的对方心生恐惧。",
+        "zhHant": "有著在滿月時期會變得活躍的習性。會飄浮在空中移動，紅色的眼眸有著將看到的對手震懾住的威嚇力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "月亮的盈缺似乎会影响它力量的增减。每到满月之夜就会变得活跃。",
+        "zhHant": "月亮的盈虧似乎會影響牠力量的增減。每到滿月之夜就會變得活躍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "第一次发现它是在４０年前陨石坠落的地方。只要注视敌人就能使其入睡。",
+        "zhHant": "在４０年前隕石墜落的地點第一次被發現。瞪一眼就能使敵人沉睡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "满月之夜会变得特别活跃，因此它的这一习性据说和月亮的圆缺有关。",
+        "zhHant": "在滿月的夜裡會變得特別活躍，因此據說牠的活動與月亮的圓缺有關。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "月石",
+        "sprite": "337Lunatone",
+        "types": [
+          "rock",
+          "psychic"
+        ],
+        "typeNames": [
+          "岩石",
+          "超能力"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "lunatone-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的月石",
+      "levelText": "10",
+      "originalTrainer": "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年3月21日~2006年4月9日",
+      "details": "雄性",
+      "contextLabels": [
+        "岩石",
+        "超能力"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的月石",
+        "10",
+        "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年3月21日~2006年4月9日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "lunatone-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦发烧友俱乐部的月石",
+      "levelText": "30",
+      "originalTrainer": "サクジ",
+      "games": "M",
+      "region": "日版",
+      "period": "2017年7月26日~2017年10月31日",
+      "details": "携带彗星碎片",
+      "contextLabels": [
+        "岩石",
+        "超能力"
+      ],
+      "fields": [
+        "宝可梦发烧友俱乐部的月石",
+        "30",
+        "サクジ",
+        "M",
+        "日版",
+        "2017年7月26日~2017年10月31日",
+        "携带彗星碎片"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "337Lunatone Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 90,
+      "attack": 55,
+      "defense": 65,
+      "specialAttack": 95,
+      "specialDefense": 85,
+      "speed": 70
+    },
+    "baseStatTotal": 460,
+    "abilityPool": [
+      "飘浮"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "月石",
+    "sourceName": "0337-lunatone.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

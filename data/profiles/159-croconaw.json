@@ -1,0 +1,293 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "croconaw",
+  "nationalDex": 159,
+  "pageTitle": "蓝鳄",
+  "names": {
+    "zh": "蓝鳄",
+    "ja": "アリゲイツ",
+    "en": "Croconaw"
+  },
+  "category": "大颚宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 1.1,
+  "weightKg": 25,
+  "abilities": [
+    {
+      "name": "激流",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "强行",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "水中1"
+  ],
+  "catchRate": 45,
+  "baseExperience": 143,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "蓝鳄的身体是蓝色的，肚子上有着米色的花纹。它的嘴里总是长满着48颗牙齿。它的头部、背部、尾部均分布着红色的骨板。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 80,
+      "defense": 80,
+      "specialAttack": 59,
+      "specialDefense": 63,
+      "speed": 58
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 405
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "即便牙齿掉了也会不断地重新长出来。嘴里总是长满着４８颗牙齿。",
+        "zhHant": "即使牙齒掉了也會不斷重新長出來。嘴裡總是長滿著４８顆牙齒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "会张开大嘴进行攻击。在咬住时弄掉的牙齿会一个接一个地重新长出。",
+        "zhHant": "會張開大嘴發動攻擊。在咬住獵物時脫落的牙齒會不斷重新長出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "向后弯曲的牙齿尖端让它一旦叼住猎物，就绝不会松口。",
+        "zhHant": "牙齒尖端向後彎曲，讓牠一旦叼住獵物，就絕不讓獵物掉落。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "一旦咬住就绝不会松口。牙齿尖端像鱼钩那样向后弯曲，一旦刺进去就拔不出来了。",
+        "zhHant": "一旦咬住就絕不會鬆口。牙齒尖端像魚鉤那樣向後彎曲，一旦刺進去就拔不出來了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "即便牙齿掉了也会不断地重新长出来。嘴里总是长满着４８颗牙齿。",
+        "zhHant": "即使牙齒掉了也會不斷重新長出來。嘴裡總是長滿著４８顆牙齒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "会张开大嘴进行攻击。在咬住时弄掉的牙齿会一个接一个地重新长出。",
+        "zhHant": "會張開大嘴發動攻擊。在咬住獵物時脫落的牙齒會不斷重新長出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "一旦咬住，除非牙齿脱落，否则绝不会松口。脱落的牙齿马上就能再长出来。",
+        "zhHant": "一旦咬住，除非牙齒脫落，否則絕不會鬆口。脫落的牙齒馬上就能再長出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "即便牙齿掉了也会不断地重新长出来。嘴里总是长满着４８颗牙齿。",
+        "zhHant": "即使牙齒掉了也會不斷重新長出來。嘴裡總是長滿著４８顆牙齒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "会张开大嘴进行攻击。在咬住时弄掉的牙齿会一个接一个地重新长出。",
+        "zhHant": "會張開大嘴發動攻擊。在咬住獵物時脫落的牙齒會不斷重新長出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "一旦咬住，除非牙齿脱落，否则绝不会松口。脱落的牙齿马上就能再长出来。",
+        "zhHant": "一旦咬住，除非牙齒脫落，否則絕不會鬆口。脫落的牙齒馬上就能再長出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "一旦咬住，除非牙齿脱落，否则绝不会松口。脱落的牙齿马上就能再长出来。",
+        "zhHant": "一旦咬住，除非牙齒脫落，否則絕不會鬆口。脫落的牙齒馬上就能再長出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "即便牙齿掉了也会不断地重新长出来。嘴里总是长满着４８颗牙齿。",
+        "zhHant": "即使牙齒掉了也會不斷重新長出來。嘴裡總是長滿著４８顆牙齒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "一旦咬住，除非牙齿脱落，否则绝不会松口。脱落的牙齿马上就能再长出来。",
+        "zhHant": "一旦咬住，除非牙齒脫落，否則絕不會鬆口。脫落的牙齒馬上就能再長出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "一旦咬住就绝不会松口。牙齿尖端像鱼钩那样向后弯曲，一旦刺进去就拔不出来了。",
+        "zhHant": "一旦咬住就絕不會鬆口。牙齒尖端像魚鉤那樣向後彎曲，一旦刺進去就拔不出來了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "一旦咬住，除非牙齿脱落，否则绝不会松口。脱落的牙齿马上就能再长出来。",
+        "zhHant": "一旦咬住，除非牙齒脫落，否則絕不會鬆口。脫落的牙齒馬上就能再長出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "向后弯曲的牙齿尖端让它一旦叼住猎物，就绝不会松口。",
+        "zhHant": "牙齒尖端向後彎曲，讓牠一旦叼住獵物，就絕不讓獵物掉落。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会张开大嘴进行攻击。在咬住时弄掉的牙齿会一个接一个地重新长出。",
+        "zhHant": "會張開大嘴發動攻擊。在咬住獵物時脫落的牙齒會不斷重新長出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "即便牙齿掉了也会不断地重新长出来。嘴里总是长满着４８颗牙齿。",
+        "zhHant": "即使牙齒掉了也會不斷重新長出來。嘴裡總是長滿著４８顆牙齒。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小锯鳄",
+        "sprite": "158Totodile",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "蓝鳄",
+        "sprite": "159Croconaw",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 18,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "大力鳄",
+        "sprite": "160Feraligatr",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "159Croconaw Dream.png",
+    "159Croconaw Dream 1.png",
+    "159Croconaw Dream 2.png",
+    "159Croconaw Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 80,
+      "defense": 80,
+      "specialAttack": 59,
+      "specialDefense": 63,
+      "speed": 58
+    },
+    "baseStatTotal": 405,
+    "abilityPool": [
+      "激流",
+      "强行"
+    ],
+    "speciesTags": [
+      "starter"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "蓝鳄",
+    "sourceName": "0159-croconaw.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

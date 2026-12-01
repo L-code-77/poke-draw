@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "gothita",
+  "nationalDex": 574,
+  "pageTitle": "哥德宝宝",
+  "names": {
+    "zh": "哥德寶寶",
+    "ja": "ゴチム",
+    "en": "Gothita"
+  },
+  "category": "凝视宝可梦",
+  "types": [
+    "psychic"
+  ],
+  "typeNames": [
+    "超能力"
+  ],
+  "heightM": 0.4,
+  "weightKg": 5.8,
+  "abilities": [
+    {
+      "name": "察觉",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "好胜",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "踩影",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "人型"
+  ],
+  "catchRate": 200,
+  "baseExperience": 58,
+  "eggCycles": 20,
+  "genderCode": 191,
+  "color": "紫",
+  "summary": "哥德宝宝的头部由大部分的淡粉红色组成。牠的瞳孔是蓝色的，拥有红色的嘴巴。头顶上有黑色倒尖刺皮肤，而牠的头上也有一个圆形物体。牠的耳朵位置中有一对巨大的类似蝴蝶的白色触角，牠的颈部中也有这个白色触角。牠的下半身都由黑色组成，腹部上拥有白色的条纹，牠也拥有一双娇小的手和脚。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 30,
+      "defense": 50,
+      "specialAttack": 55,
+      "specialDefense": 65,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 290
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "用蝴蝶结一样的触角让精神力量增强。一直都目不转睛地盯着什么。",
+        "zhHant": "用蝴蝶結般的觸角讓精神力量增幅。好像直盯著某樣東西看。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "目不转睛地观察宝可梦和训练家。好像正盯着某样只有哥德宝宝才能看见的东西。",
+        "zhHant": "會直盯著寶可夢或訓練家觀察。好像是在盯著某種只有哥德寶寶才能看見的東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "不论什么都能聚精会神地凝视。有时也会在凝视中进入梦乡，而没能注意到自己被攻击。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "用蝴蝶结一样的触角让精神力量增强。一直都目不转睛地盯着什么。",
+        "zhHant": "用蝴蝶結般的觸角讓精神力量增幅。好像直盯著某樣東西看。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "目不转睛地观察宝可梦和训练家。好像正盯着某样只有哥德宝宝才能看见的东西。",
+        "zhHant": "會直盯著寶可夢或訓練家觀察。好像是在盯著某種只有哥德寶寶才能看見的東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "用蝴蝶结一样的触角让精神力量增强。一直都目不转睛地盯着什么。",
+        "zhHant": "用蝴蝶結般的觸角讓精神力量增幅。好像直盯著某樣東西看。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "目不转睛地观察宝可梦和训练家。好像正盯着某样只有哥德宝宝才能看见的东西。",
+        "zhHant": "會直盯著寶可夢或訓練家觀察。好像是在盯著某種只有哥德寶寶才能看見的東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "虽然还是宝宝，有时也会用储存在像蝴蝶结一样的触角里的精神力量来战斗。",
+        "zhHant": "雖然還是寶寶，有時也會用儲存在像蝴蝶結一樣的觸角裡的精神力量來戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "哥德宝宝会在看似无人的地方轻声地叫。它好像是在与某种只有它才看得见的东西说话。",
+        "zhHant": "哥德寶寶會在看似無人的地方輕聲地叫。牠好像是在與某種只有牠才看得見的東西說話。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "总是一副天真无邪的样子。当它看着原本不可见的东西时，就会眼都不眨地一语不发。",
+        "zhHant": "總是一副天真無邪的樣子。看見肉眼看不見的東西時，就會眼都不眨地一語不發。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "一旦触碰它那能够操控精神力量的蝴蝶结型触角，就会让它放声大哭，千万小心。",
+        "zhHant": "一旦觸碰到牠那用來控制精神力量的觸角，牠就會放聲大哭，千萬要小心。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "哥德宝宝",
+        "sprite": "574Gothita",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "哥德小童",
+        "sprite": "575Gothorita",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "哥德小姐",
+        "sprite": "576Gothitelle",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 41,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "574Gothita Dream.png",
+    "574Gothita Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 30,
+      "defense": 50,
+      "specialAttack": 55,
+      "specialDefense": 65,
+      "speed": 45
+    },
+    "baseStatTotal": 290,
+    "abilityPool": [
+      "察觉",
+      "好胜",
+      "踩影"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "哥德宝宝",
+    "sourceName": "0574-gothita.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

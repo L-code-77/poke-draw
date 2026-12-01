@@ -1,0 +1,365 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "infernape",
+  "nationalDex": 392,
+  "pageTitle": "烈焰猴",
+  "names": {
+    "zh": "烈焰猴",
+    "ja": "ゴウカザル",
+    "en": "Infernape"
+  },
+  "category": "火焰宝可梦",
+  "types": [
+    "fire",
+    "fighting"
+  ],
+  "typeNames": [
+    "火",
+    "格斗"
+  ],
+  "heightM": 1.2,
+  "weightKg": 55,
+  "abilities": [
+    {
+      "name": "猛火",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "铁拳",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "人型"
+  ],
+  "catchRate": 45,
+  "baseExperience": 209,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "褐",
+  "summary": "烈焰猴头上顶着一团长燃不熄的火焰。牠全身以红褐色为主，头部、胸口、小腿和脚部长着白色的绒毛，肩部、胸口、手背及膝盖则有金黄色的漩涡状鳞甲。烈焰猴脸部上方的面纹变为红色，牠双眼有神，蓝色的眼珠镶嵌在黄色的巩膜中。牠四肢修长，手指脚趾均为蓝色，手指和脚趾一样有五根，手脚上都缠绕着火焰，背后有一根长长的尾巴。",
+  "baseStats": {
+    "values": {
+      "hp": 76,
+      "attack": 104,
+      "defense": 71,
+      "specialAttack": 104,
+      "specialDefense": 71,
+      "speed": 108
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 534
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "会使出手脚并用的特殊格斗招式。身上的火焰一生都不会熄灭。",
+        "zhHant": "會使用手腳並用的獨特格鬥招式。火焰一輩子都不會熄滅。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "性格像头上燃烧的火焰一样激烈。在速度方面无可匹敌。",
+        "zhHant": "性格像頭上燃燒的火焰般激烈。在速度方面沒有任何寶可夢可以匹敵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "会使用手脚缠绕着火焰的独特格斗技，无论什么样的对手都会勇敢对抗。",
+        "zhHant": "會使出手腳上纏繞著火焰的獨特格鬥技。面對任何對手都會勇於對抗。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "用速度玩弄对手。会使用手脚并用的独特战斗方式。",
+        "zhHant": "用速度玩弄對手。會使用手腳並用的獨特戰鬥方式。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会使用手脚缠绕着火焰的独特格斗技，无论什么样的对手都会勇敢对抗。",
+        "zhHant": "會使出手腳上纏繞著火焰的獨特格鬥技。面對任何對手都會勇於對抗。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会使用手脚缠绕着火焰的独特格斗技，无论什么样的对手都会勇敢对抗。",
+        "zhHant": "會使出手腳上纏繞著火焰的獨特格鬥技。面對任何對手都會勇於對抗。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "性格像头上燃烧的火焰一样激烈。在速度方面无可匹敌。",
+        "zhHant": "性格像頭上燃燒的火焰般激烈。在速度方面沒有任何寶可夢可以匹敵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "用速度玩弄对手。会使用手脚并用的独特战斗方式。",
+        "zhHant": "用速度玩弄對手。會使用手腳並用的獨特戰鬥方式。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "性格像头上燃烧的火焰一样激烈。在速度方面无可匹敌。",
+        "zhHant": "性格像頭上燃燒的火焰般激烈。在速度方面沒有任何寶可夢可以匹敵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "用速度玩弄对手。会使用手脚并用的独特战斗方式。",
+        "zhHant": "用速度玩弄對手。會使用手腳並用的獨特戰鬥方式。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "会使出手脚并用的特殊格斗招式。身上的火焰一生都不会熄灭。",
+        "zhHant": "會使用手腳並用的獨特格鬥招式。火焰一輩子都不會熄滅。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "性格像头上燃烧的火焰一样激烈。在速度方面无可匹敌。",
+        "zhHant": "性格像頭上燃燒的火焰般激烈。在速度方面沒有任何寶可夢可以匹敵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "拥有绚烂的容貌与奇伟的身姿。它在战斗时带着火焰舞动身躯的模样，令人大饱眼福，叹为观止。",
+        "zhHant": "擁有絢爛的容貌與奇偉的身姿。牠在戰鬥時帶著火焰舞動身軀的模樣，令人大飽眼福，嘆為觀止。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "用速度玩弄对手。会使用手脚并用的独特战斗方式。",
+        "zhHant": "用速度玩弄對手。會使用手腳並用的獨特戰鬥方式。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会使用手脚缠绕着火焰的独特格斗技，无论什么样的对手都会勇敢对抗。",
+        "zhHant": "會使出手腳上纏繞著火焰的獨特格鬥技。面對任何對手都會勇於對抗。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小火焰猴",
+        "sprite": "390Chimchar",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "猛火猴",
+        "sprite": "391Monferno",
+        "types": [
+          "fire",
+          "fighting"
+        ],
+        "typeNames": [
+          "火",
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 14,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "烈焰猴",
+        "sprite": "392Infernape",
+        "types": [
+          "fire",
+          "fighting"
+        ],
+        "typeNames": [
+          "火",
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "infernape-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "15周年名古屋的烈焰猴",
+      "levelText": "100",
+      "originalTrainer": "PCN",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2013年6月12日~2013年6月18日",
+      "details": "雄性，携带气势披带",
+      "contextLabels": [
+        "火",
+        "格斗"
+      ],
+      "fields": [
+        "15周年名古屋的烈焰猴",
+        "100",
+        "PCN",
+        "BWB2W2",
+        "日版",
+        "2013年6月12日~2013年6月18日",
+        "雄性，携带气势披带"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "infernape-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "香港任天堂猴年的烈焰猴",
+      "levelText": "88",
+      "originalTrainer": "Jade",
+      "games": "XYORAS",
+      "region": "港版",
+      "period": "2016年1月28日~2016年2月29日",
+      "details": "铁拳，携带金珠",
+      "contextLabels": [
+        "火",
+        "格斗"
+      ],
+      "fields": [
+        "香港任天堂猴年的烈焰猴",
+        "88",
+        "Jade",
+        "XYORAS",
+        "港版",
+        "2016年1月28日~2016年2月29日",
+        "铁拳，携带金珠"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "infernape-event-encounter-003",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的烈焰猴",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年10月4日~2024年10月7日\n2024年10月11日~2024年10月14日\n2026年3月20日～2026年3月27日",
+      "details": "雄性，顽皮，铁拳\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "火",
+        "格斗"
+      ],
+      "fields": [
+        "SV",
+        "最强的烈焰猴",
+        "岩石",
+        "2024年10月4日~2024年10月7日\n2024年10月11日~2024年10月14日\n2026年3月20日～2026年3月27日",
+        "雄性，顽皮，铁拳\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "392Infernape Dream.png",
+    "392Infernape Dream 1.png",
+    "392Infernape Dream 2.png",
+    "392Infernape Dream 3.png",
+    "392Infernape Dream 4.png",
+    "392Infernape Dream 5.png",
+    "392Infernape Dream 6.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 76,
+      "attack": 104,
+      "defense": 71,
+      "specialAttack": 104,
+      "specialDefense": 71,
+      "speed": 108
+    },
+    "baseStatTotal": 534,
+    "abilityPool": [
+      "猛火",
+      "铁拳"
+    ],
+    "speciesTags": [
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "烈焰猴",
+    "sourceName": "0392-infernape.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

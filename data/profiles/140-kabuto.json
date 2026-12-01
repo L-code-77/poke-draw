@@ -1,0 +1,356 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "kabuto",
+  "nationalDex": 140,
+  "pageTitle": "化石盔",
+  "names": {
+    "zh": "化石盔",
+    "ja": "カブト",
+    "en": "Kabuto"
+  },
+  "category": "甲壳宝可梦",
+  "types": [
+    "rock",
+    "water"
+  ],
+  "typeNames": [
+    "岩石",
+    "水"
+  ],
+  "heightM": 0.5,
+  "weightKg": 11.5,
+  "abilities": [
+    {
+      "name": "悠游自如",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "战斗盔甲",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "碎裂铠甲",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "水中3"
+  ],
+  "catchRate": 45,
+  "baseExperience": 99,
+  "eggCycles": 30,
+  "genderCode": 31,
+  "color": "褐",
+  "summary": "化石盔有着棕色的半球形的外壳，壳上的两个黑色圆点与身体下方的红色圆点都是牠的眼睛。",
+  "baseStats": {
+    "values": {
+      "hp": 30,
+      "attack": 80,
+      "defense": 90,
+      "specialAttack": 55,
+      "specialDefense": 45,
+      "speed": 55
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 355
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "由化石复活而成的宝可梦。在藏匿于海底时似乎会用背上的眼睛观察周围的情况。",
+        "zhHant": "從化石復活而來的寶可夢。似乎會躲在海底，用背上的眼睛來觀察四周。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "从古代生物的化石中再生的宝可梦。一直在用坚硬的壳保护自己。",
+        "zhHant": "從古代生物的化石中重生的寶可夢。用堅硬的殼保護著自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "从远古海床中发现的化石复活而来的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在偶然中被发现的保持隐藏在海底的样子而变成化石的东西。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "远古的宝可梦，偶尔有作为活化石而被发现的实例。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "3亿年前隐藏在海底，背上也有闪着光的眼睛的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "虽然是从化石中复活的宝可梦，但偶尔也能发现存活至今的化石盔。它的样子在３亿年中丝毫未变。",
+        "zhHant": "雖然是從化石中復活的寶可夢，但偶爾也能發現存活至今的化石盔。牠的樣子在３億年間絲毫未變。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "从古代生物的化石中再生的宝可梦。一直在用坚硬的壳保护自己。",
+        "zhHant": "從古代生物的化石中重生的寶可夢。用堅硬的殼保護著自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "从远古海床中发现的化石复活而来的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "人们认为它生活在３亿年前的沙滩上。会用坚硬的壳来保护自己。",
+        "zhHant": "人們認為牠曾經生活在３億年前的沙灘上。會用堅硬的殼來保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在偶然中被发现的保持隐藏在海底的样子而变成化石的东西。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "远古的宝可梦，偶尔有作为活化石而被发现的实例。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "人们认为它生活在３亿年前的沙滩上。会用坚硬的壳来保护自己。",
+        "zhHant": "人們認為牠曾經生活在３億年前的沙灘上。會用堅硬的殼來保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "人们认为它生活在３亿年前的沙滩上。会用坚硬的壳来保护自己。",
+        "zhHant": "人們認為牠曾經生活在３億年前的沙灘上。會用堅硬的殼來保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "人们认为它生活在３亿年前的沙滩上。会用坚硬的壳来保护自己。",
+        "zhHant": "人們認為牠曾經生活在３億年前的沙灘上。會用堅硬的殼來保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "从古代生物的化石中再生的宝可梦。一直在用坚硬的壳保护自己。",
+        "zhHant": "從古代生物的化石中重生的寶可夢。用堅硬的殼保護著自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "虽然是从化石中复活的宝可梦，但偶尔也能发现存活至今的化石盔。它的样子在３亿年中丝毫未变。",
+        "zhHant": "雖然是從化石中復活的寶可夢，但偶爾也能發現存活至今的化石盔。牠的樣子在３億年間絲毫未變。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "３亿年前繁衍兴旺的宝可梦。据说在某些地区，至今仍能偶尔看见活着的化石盔。",
+        "zhHant": "３億年前十分常見的寶可夢。據說在某個地區至今仍偶爾能看見活著的化石盔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "除某些极少数地方外，该宝可梦已基本灭绝。会用坚硬的外壳保护身体。",
+        "zhHant": "除了極少數的區域之外，這種寶可夢幾乎已經絕種。會用堅硬的外殼保護身體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "由化石复活而成的宝可梦。在藏匿于海底时似乎会用背上的眼睛观察周围的情况。",
+        "zhHant": "從化石復活而來的寶可夢。似乎會躲在海底，用背上的眼睛來觀察四周。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "几乎已灭绝的宝可梦。每３天会脱一次皮，使自己的壳变得越来越坚硬。",
+        "zhHant": "幾乎滅絕的寶可夢。每３天就會脫一次皮，讓殼變得越來越堅硬。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "虽然存在已经灭绝的说法，但据说在一部分地区还是经常能见到它的身影。",
+        "zhHant": "雖然有人說這種寶可夢已經滅絕，但牠在一部分地區似乎是相當常見的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "人们认为它生活在３亿年前的沙滩上。会用坚硬的壳来保护自己。",
+        "zhHant": "人們認為牠曾經生活在３億年前的沙灘上。會用堅硬的殼來保護自己。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "化石盔",
+        "sprite": "140Kabuto",
+        "types": [
+          "rock",
+          "water"
+        ],
+        "typeNames": [
+          "岩石",
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "镰刀盔",
+        "sprite": "141Kabutops",
+        "types": [
+          "rock",
+          "water"
+        ],
+        "typeNames": [
+          "岩石",
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 40,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "kabuto-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦冒险营地的化石盔",
+      "levelText": "15",
+      "originalTrainer": "キャンプ",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2012年7月21日",
+      "details": "雄性，携带莲蒲果",
+      "contextLabels": [
+        "岩石",
+        "水"
+      ],
+      "fields": [
+        "宝可梦冒险营地的化石盔",
+        "15",
+        "キャンプ",
+        "BWB2W2",
+        "日版",
+        "2012年7月21日",
+        "雄性，携带莲蒲果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "140Kabuto Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 30,
+      "attack": 80,
+      "defense": 90,
+      "specialAttack": 55,
+      "specialDefense": 45,
+      "speed": 55
+    },
+    "baseStatTotal": 355,
+    "abilityPool": [
+      "悠游自如",
+      "战斗盔甲",
+      "碎裂铠甲"
+    ],
+    "speciesTags": [
+      "fossil",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "化石盔",
+    "sourceName": "0140-kabuto.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

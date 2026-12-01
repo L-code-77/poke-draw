@@ -1,0 +1,348 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "spearow",
+  "nationalDex": 21,
+  "pageTitle": "烈雀",
+  "names": {
+    "zh": "烈雀",
+    "ja": "オニスズメ",
+    "en": "Spearow"
+  },
+  "category": "小鸟宝可梦",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "typeNames": [
+    "一般",
+    "飞行"
+  ],
+  "heightM": 0.3,
+  "weightKg": 2,
+  "abilities": [
+    {
+      "name": "锐利目光",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "狙击手",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 255,
+  "baseExperience": 58,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "烈雀是一种鸟类宝可梦。烈雀背上为黑色，整个胸腹部为米色且有细条纹。牠的头上有蓬乱的褐色羽冠。鸟喙形状短而有钩。 烈雀的浅粉红色的脚有三个爪子。牠的翅膀为粉红色，边缘为浅粉色的。它有三个褐色的尾羽。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 60,
+      "defense": 30,
+      "specialAttack": 31,
+      "specialDefense": 31,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 262
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "總是顯的很忙碌的樣子，來回的飛來飛去，體力雖然很弱，但若進行反擊時則會非常可怕。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "以草丛里的虫子等为食。因为翅膀比较短的缘故，所以会一直频繁地拍动翅膀。",
+        "zhHant": "主食是草叢裡的蟲子等。因為翅膀比較短的緣故，總是忙碌地不斷拍動翅膀。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "不擅长高空飞行。会以超高速在地盘里四处盘旋，以保护自己的地盘不被侵犯。",
+        "zhHant": "不擅長高空飛行。會以超高速在地盤裡四處盤旋，確保自己的地盤不被侵犯。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "急促拍動翅膀，將草叢裡的小蟲趕出，並快速啄食。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "为了保护自己的领地，会拍打着短短的翅膀，忙碌地飞来飞去。",
+        "zhHant": "為了保護自己的地盤，會拍打短短的翅膀，忙碌地飛來飛去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "为了保护自己的领地，会发出高亢的声音，不停地飞来飞去。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "响亮的叫声可以传到１公里之外。到处都能听到高亢的声音时，就是它在通知伙伴们有危险的信号。",
+        "zhHant": "響亮的叫聲可以傳到１公里之外。當四處傳來高亢的叫聲時，就是牠們通知夥伴有危險的信號。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "總是顯的很忙碌的樣子，來回的飛來飛去，體力雖然很弱，但若進行反擊時則會非常可怕。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "以草丛里的虫子等为食。因为翅膀比较短的缘故，所以会一直频繁地拍动翅膀。",
+        "zhHant": "主食是草叢裡的蟲子等。因為翅膀比較短的緣故，總是忙碌地不斷拍動翅膀。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "会频繁拍打它短短的翅膀来飞行，用鸟嘴找出在草丛里的猎物。",
+        "zhHant": "會忙碌地拍動牠小小的翅膀來飛行，用鳥嘴來找出在草叢裡的獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "急促拍動翅膀，將草叢裡的小蟲趕出，並快速啄食。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "为了保护自己的领地，会拍打着短短的翅膀，忙碌地飞来飞去。",
+        "zhHant": "為了保護自己的地盤，會拍打短短的翅膀，忙碌地飛來飛去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会频繁拍打它短短的翅膀来飞行，用鸟嘴找出在草丛里的猎物。",
+        "zhHant": "會忙碌地拍動牠小小的翅膀來飛行，用鳥嘴來找出在草叢裡的獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会频繁拍打它短短的翅膀来飞行，用鸟嘴找出在草丛里的猎物。",
+        "zhHant": "會忙碌地拍動牠小小的翅膀來飛行，用鳥嘴來找出在草叢裡的獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "为了保护自己的领地，会拍打着短短的翅膀，忙碌地飞来飞去。",
+        "zhHant": "為了保護自己的地盤，會拍打短短的翅膀，忙碌地飛來飛去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "以草丛里的虫子等为食。因为翅膀比较短的缘故，所以会一直频繁地拍动翅膀。",
+        "zhHant": "主食是草叢裡的蟲子等。因為翅膀比較短的緣故，總是忙碌地不斷拍動翅膀。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "响亮的叫声可以传到１公里之外。到处都能听到高亢的声音时，就是它在通知伙伴们有危险的信号。",
+        "zhHant": "響亮的叫聲可以傳到１公里之外。當四處傳來高亢的叫聲時，就是牠們通知夥伴有危險的信號。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "翅膀很短，飞行也不大在行。忙忙碌碌地来回走动，啄食草丛里的虫宝可梦。",
+        "zhHant": "翅膀很短，不太擅長飛行。總是忙碌地來回走動，啄食草叢裡的蟲寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "食欲旺盛而吃得很多。因虫宝可梦而烦恼的农户对烈雀非常重视。",
+        "zhHant": "食欲旺盛所以很會吃。因蟲寶可夢而煩惱的農戶對烈雀非常重視。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "生性鲁莽，只要是为了保护自己的领地，即便对手是大型宝可梦，也仍会冲向对手。",
+        "zhHant": "生性魯莽衝動，只要是為了守護自己的地盤，即使對手是大型寶可夢也會正面迎戰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "翅膀短，无法飞远。会跳来跳去忙个不停地啄食虫宝可梦。",
+        "zhHant": "翅膀很短，無法長距離飛行。總是不停地四處跳來跳去，忙著啄食蟲寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "不擅长高空飞行。会以超高速在地盘里四处盘旋，以保护自己的地盘不被侵犯。",
+        "zhHant": "不擅長高空飛行。會以超高速在地盤裡四處盤旋，確保自己的地盤不被侵犯。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会频繁拍打它短短的翅膀来飞行，用鸟嘴找出在草丛里的猎物。",
+        "zhHant": "會忙碌地拍動牠小小的翅膀來飛行，用鳥嘴來找出在草叢裡的獵物。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "烈雀",
+        "sprite": "021Spearow",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "大嘴雀",
+        "sprite": "022Fearow",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "spearow-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的烈雀",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "GSC",
+      "region": "美版",
+      "period": "2002年8月30日~2002年9月26日",
+      "details": "音爆",
+      "contextLabels": [
+        "一般",
+        "飞行"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的烈雀",
+        "5",
+        "主角",
+        "GSC",
+        "美版",
+        "2002年8月30日~2002年9月26日",
+        "音爆"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "021Spearow Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 60,
+      "defense": 30,
+      "specialAttack": 31,
+      "specialDefense": 31,
+      "speed": 70
+    },
+    "baseStatTotal": 262,
+    "abilityPool": [
+      "锐利目光",
+      "狙击手"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "烈雀",
+    "sourceName": "0021-spearow.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

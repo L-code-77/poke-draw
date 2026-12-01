@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "morpeko",
+  "nationalDex": 877,
+  "pageTitle": "莫鲁贝可",
+  "names": {
+    "zh": "莫魯貝可",
+    "ja": "モルペコ",
+    "en": "Morpeko"
+  },
+  "category": "双面宝可梦",
+  "types": [
+    "electric",
+    "dark"
+  ],
+  "typeNames": [
+    "电",
+    "恶"
+  ],
+  "heightM": 0.3,
+  "weightKg": 3,
+  "abilities": [
+    {
+      "name": "饱了又饿",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "妖精"
+  ],
+  "catchRate": 180,
+  "baseExperience": 153,
+  "eggCycles": 10,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "莫鲁贝可的身体在饱腹时分为三种颜色，左侧为黑色，右侧为褐色，中间和下身为黄色。瞳孔为黑色，两侧有粉色脸颊。在空腹状态时，两侧统一为黑色，中间和下身则变为紫色。同时瞳孔变为红色，牙齿紧闭，眼睛和嘴型均呈残月状。",
+  "baseStats": {
+    "values": {
+      "hp": 58,
+      "attack": 95,
+      "defense": 58,
+      "specialAttack": 70,
+      "specialDefense": 58,
+      "speed": 97
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 436
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "总是饿着肚子。会吃掉装在像口袋一样的袋子里的种子来发电。",
+        "zhHant": "總是餓著肚子。會吃掉裝在像口袋一樣的袋子裡的種子來發電。",
+        "plain": "（满腹花纹）（空腹花纹）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "无论怎么吃都会马上肚子饿。十分珍爱自己用电烘烤过的种子，随时都带在身上。",
+        "zhHant": "無論怎麼吃都會馬上肚子餓。十分珍愛自己用電烘烤過的種子，隨時都帶在身上。",
+        "plain": "（满腹花纹）（空腹花纹）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "虽然总是在靠吃种子来抑制饥饿感，但若是饿过头，就会心烦意乱变得粗暴。",
+        "zhHant": "總是靠吃種子來抑制飢餓感。但若是餓肚子餓過了頭，就會心煩意亂，變得粗暴。",
+        "plain": "（满腹花纹）（空腹花纹）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "胃很小，所以不常吃袋子里的种子的话，肚子马上就会饿。",
+        "zhHant": "胃很小，所以如果不一直拿口袋裡的種子來吃的話，馬上就會因空腹而感到餓。",
+        "plain": "（满腹花纹）（空腹花纹）"
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "总是饿着肚子。会吃掉装在像口袋一样的袋子里的种子来发电。",
+        "zhHant": "總是餓著肚子。會吃掉裝在像口袋一樣的袋子裡的種子來發電。",
+        "plain": "（满腹花纹）（空腹花纹）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "None",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "莫鲁贝可",
+        "sprite": "877Morpeko",
+        "types": [
+          "electric",
+          "dark"
+        ],
+        "typeNames": [
+          "電",
+          "恶"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "morpeko-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年10月1日~2020年10月31日",
+      "details": null,
+      "contextLabels": [
+        "电",
+        "恶",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年10月1日~2020年10月31日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "morpeko-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "平时无法见到的宝可梦大量出现！（第2弹）",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年10月18日~2024年10月21日",
+      "details": null,
+      "contextLabels": [
+        "电",
+        "恶",
+        "活动地点"
+      ],
+      "fields": [
+        "SV",
+        "平时无法见到的宝可梦大量出现！（第2弹）",
+        "北上乡",
+        "2024年10月18日~2024年10月21日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "877Morpeko.png",
+    "877Morpeko-Hangry.png",
+    "877Morpeko Full Belly Dream.png",
+    "877Morpeko Full Belly Dream 1.png",
+    "877Morpeko Full Belly Dream 2.png",
+    "877Morpeko Full Belly Dream 3.png",
+    "877Morpeko Full Belly Dream 4.png",
+    "877Morpeko Full Belly Dream 5.png",
+    "877Morpeko Full Belly Dream 6.png",
+    "877Morpeko Full Belly Dream 7.png",
+    "877Morpeko Full Belly Dream 8.png",
+    "877Morpeko Full Belly Dream 9.png",
+    "877Morpeko-Hangry Dream.png",
+    "877Morpeko-Hangry Dream 1.png",
+    "877Morpeko-Hangry Dream 2.png",
+    "877Morpeko-Hangry Dream 3.png",
+    "877Morpeko-Hangry Dream 4.png",
+    "877Morpeko-Hangry Dream 5.png",
+    "877Morpeko-Hangry Dream 6.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 58,
+      "attack": 95,
+      "defense": 58,
+      "specialAttack": 70,
+      "specialDefense": 58,
+      "speed": 97
+    },
+    "baseStatTotal": 436,
+    "abilityPool": [
+      "饱了又饿"
+    ],
+    "speciesTags": [
+      "electric-cheek-pouch",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "莫鲁贝可",
+    "sourceName": "0877-morpeko.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

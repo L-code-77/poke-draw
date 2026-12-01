@@ -1,0 +1,356 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "omanyte",
+  "nationalDex": 138,
+  "pageTitle": "菊石兽",
+  "names": {
+    "zh": "菊石兽",
+    "ja": "オムナイト",
+    "en": "Omanyte"
+  },
+  "category": "漩涡宝可梦",
+  "types": [
+    "rock",
+    "water"
+  ],
+  "typeNames": [
+    "岩石",
+    "水"
+  ],
+  "heightM": 0.4,
+  "weightKg": 7.5,
+  "abilities": [
+    {
+      "name": "悠游自如",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "硬壳盔甲",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "碎裂铠甲",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "水中3"
+  ],
+  "catchRate": 45,
+  "baseExperience": 99,
+  "eggCycles": 30,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "菊石兽与蜗牛十分相似，又十分像远古时期的生物菊石虫。牠有着许多蓝色的触手，背上有一个十分巨大的壳。",
+  "baseStats": {
+    "values": {
+      "hp": 35,
+      "attack": 40,
+      "defense": 100,
+      "specialAttack": 90,
+      "specialDefense": 55,
+      "speed": 35
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 355
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "用化石复原出的宝可梦，靠巧妙地弯曲它的10条腿在古代的大海里飘荡。",
+        "zhHant": "復原自能夠靈活地扭動10隻腳在古代海上漂浮的寶可夢的化石。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "是很久以前生活在海里的古代宝可梦。靠弯曲１０只脚来游动。",
+        "zhHant": "很久以前生活在海裡的古代寶可夢。靠扭動１０隻腳來游動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "本是已经灭绝的宝可梦，但由于偶然间发现的化石，因此得以复活。"
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "从古代化石中复活而来。靠着壳里储存的空气在水中沉浮。",
+        "zhHant": "從古代化石中復活而來。靠著殼裡儲存的空氣在水中沉浮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "熟练弯曲10只脚在海中畅游的远古宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "以很久以前在海底游动的浮游生物为食。偶尔能发现化石。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "很久以前灭绝了，但又通过人类之手从化石中复活的宝可梦之一。受到敌人袭击时会躲进坚硬的壳里。",
+        "zhHant": "很久以前就已滅絕，但又藉著人類之手從化石中復活的寶可夢之一。受到敵人襲擊時會躲進堅硬的殼裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "是很久以前生活在海里的古代宝可梦。靠弯曲１０只脚来游动。",
+        "zhHant": "很久以前生活在海裡的古代寶可夢。靠扭動１０隻腳來游動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "本是已经灭绝的宝可梦，但由于偶然间发现的化石，因此得以复活。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "用先进的现代科技从化石中复活的宝可梦。曾经遨游在古代的海洋里。",
+        "zhHant": "用現代先進的科學力量使其從化石中復活的寶可夢。曾經暢游在古代的海裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "从古代化石中复活而来。靠着壳里储存的空气在水中沉浮。",
+        "zhHant": "從古代化石中復活而來。靠著殼裡儲存的空氣在水中沉浮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "熟练弯曲10只脚在海中畅游的远古宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "用先进的现代科技从化石中复活的宝可梦。曾经遨游在古代的海洋里。",
+        "zhHant": "用現代先進的科學力量使其從化石中復活的寶可夢。曾經暢游在古代的海裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "用先进的现代科技从化石中复活的宝可梦。曾经遨游在古代的海洋里。",
+        "zhHant": "用現代先進的科學力量使其從化石中復活的寶可夢。曾經暢游在古代的海裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "是很久以前生活在海里的古代宝可梦。靠弯曲１０只脚来游动。",
+        "zhHant": "很久以前生活在海裡的古代寶可夢。靠扭動１０隻腳來游動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "从古代化石中复活而来。靠着壳里储存的空气在水中沉浮。",
+        "zhHant": "從古代化石中復活而來。靠著殼裡儲存的空氣在水中沉浮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "很久以前灭绝了，但又通过人类之手从化石中复活的宝可梦之一。受到敌人袭击时会躲进坚硬的壳里。",
+        "zhHant": "很久以前就已滅絕，但又藉著人類之手從化石中復活的寶可夢之一。受到敵人襲擊時會躲進堅硬的殼裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "生活在古代海洋中的宝可梦。好像曾是始祖大鸟的食物，发现过带有齿痕的化石。",
+        "zhHant": "生活在古代海洋中的寶可夢。似乎是始祖大鳥的食物，曾被發現過帶有齒痕的化石。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "从古代的化石复原而来。在很久以前还是海洋的地方能发掘出它的贝壳化石。",
+        "zhHant": "從古代的化石復原而來。在很久以前曾經是海洋的地方能夠發掘到牠的貝殼化石。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "用化石复原出的宝可梦，靠巧妙地弯曲它的１０条腿在古代的大海里飘荡。",
+        "zhHant": "復原自能夠靈活地扭動10隻腳在古代海上漂浮的寶可夢的化石。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "从化石被复原后有些逃了出去，有些则被人放走。这些散逸在外的菊石兽越来越成问题了。",
+        "zhHant": "從化石復原後有些菊石獸會逃走，有些則被放生。近來這個問題越來越明顯。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "已经灭绝的古代宝可梦。依靠１０只脚来划水，在水中轻盈地游曳。",
+        "zhHant": "一度滅絕的古代寶可夢。會使用１０隻腳划水，在水中一漂一浮地游動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "用先进的现代科技从化石中复活的宝可梦。曾经遨游在古代的海洋里。",
+        "zhHant": "用現代先進的科學力量使其從化石中復活的寶可夢。曾經暢游在古代的海裡。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "菊石兽",
+        "sprite": "138Omanyte",
+        "types": [
+          "rock",
+          "water"
+        ],
+        "typeNames": [
+          "岩石",
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "多刺菊石兽",
+        "sprite": "139Omastar",
+        "types": [
+          "rock",
+          "water"
+        ],
+        "typeNames": [
+          "岩石",
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 40,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "omanyte-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦冒险营地的菊石兽",
+      "levelText": "15",
+      "originalTrainer": "キャンプ",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2012年7月21日",
+      "details": "雄性，携带罗子果",
+      "contextLabels": [
+        "岩石",
+        "水"
+      ],
+      "fields": [
+        "宝可梦冒险营地的菊石兽",
+        "15",
+        "キャンプ",
+        "BWB2W2",
+        "日版",
+        "2012年7月21日",
+        "雄性，携带罗子果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "138Omanyte Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 35,
+      "attack": 40,
+      "defense": 100,
+      "specialAttack": 90,
+      "specialDefense": 55,
+      "speed": 35
+    },
+    "baseStatTotal": 355,
+    "abilityPool": [
+      "悠游自如",
+      "硬壳盔甲",
+      "碎裂铠甲"
+    ],
+    "speciesTags": [
+      "fossil",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "菊石兽",
+    "sourceName": "0138-omanyte.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "shroodle",
+  "nationalDex": 944,
+  "pageTitle": "滋汁鼹",
+  "names": {
+    "zh": "滋汁鼴",
+    "ja": "シルシュルー",
+    "en": "Shroodle"
+  },
+  "category": "毒鼠宝可梦",
+  "types": [
+    "poison",
+    "normal"
+  ],
+  "typeNames": [
+    "毒",
+    "一般"
+  ],
+  "heightM": 0.2,
+  "weightKg": 0.7,
+  "abilities": [
+    {
+      "name": "轻装",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "顺手牵羊",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "恶作剧之心",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 190,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "滋汁鼹虽然性格温和，但一旦被谁激怒，就会用渗入了毒的锋利门牙咬住对方，使其全身麻痹。它凭借与其小小身体不相称的又长又大的门牙和毒唾液来抵抗敌人，保卫自身。为了不让敌人靠近地盘，它会用带着刺鼻臭味的毒液在巢的周围画出图形。\n{|class=\"bd-一般 bgl-毒 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-毒 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-毒 bw-2\"|64px||class=\"bgwhite roundy bl-毒 bw-2\"|64px||class=\"bgwhite roundy bl-毒 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 65,
+      "defense": 35,
+      "specialAttack": 40,
+      "specialDefense": 35,
+      "speed": 75
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 290
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "虽然性格温和，但一旦被谁激怒，就会用渗入了毒的锋利门牙咬住对方，使其全身麻痹。",
+        "zhHant": "雖然性情溫馴，但一旦被激怒，就會用滲入了毒素的尖銳門牙過來咬住你，讓你全身麻痺不已。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "为了不让敌人靠近地盘，会用带着刺鼻臭味的毒液在巢的周围画出图形。",
+        "zhHant": "為了不讓敵人靠近地盤，會用有刺鼻臭味的毒液，在巢的周圍描繪圖形。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "凭借与其小小身体不相称的又长又大的门牙和毒唾液来抵抗敌人，保卫自身。",
+        "zhHant": "利用與小小身體格格不入的又長又大的門牙和毒唾液來抵禦敵人，保護自身安危。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "滋汁鼹",
+        "sprite": "944Shroodle",
+        "types": [
+          "poison",
+          "normal"
+        ],
+        "typeNames": [
+          "毒",
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "涂标客",
+        "sprite": "945Grafaiai",
+        "types": [
+          "poison",
+          "normal"
+        ],
+        "typeNames": [
+          "毒",
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 28,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "944Shroodle Dream.png",
+    "944Shroodle Dream 1.png",
+    "944Shroodle Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 65,
+      "defense": 35,
+      "specialAttack": 40,
+      "specialDefense": 35,
+      "speed": 75
+    },
+    "baseStatTotal": 290,
+    "abilityPool": [
+      "轻装",
+      "顺手牵羊",
+      "恶作剧之心"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "滋汁鼹",
+    "sourceName": "0944-shroodle.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "klang",
+  "nationalDex": 600,
+  "pageTitle": "齿轮组",
+  "names": {
+    "zh": "齒輪組",
+    "ja": "ギギアル",
+    "en": "Klang"
+  },
+  "category": "齿轮宝可梦",
+  "types": [
+    "steel"
+  ],
+  "typeNames": [
+    "钢"
+  ],
+  "heightM": 0.6,
+  "weightKg": 51,
+  "abilities": [
+    {
+      "name": "正电",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "负电",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "恒净之躯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 60,
+  "baseExperience": 154,
+  "eggCycles": 20,
+  "genderCode": 255,
+  "color": "灰",
+  "summary": "齿轮组身体分为大齿轮和小齿轮。右边的齿轮后有一个更大的深灰色齿轮，有8个齿，与前面的小齿轮保持相同的旋转速度。眼睛和嘴巴出现在了大齿轮上。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 80,
+      "defense": 95,
+      "specialAttack": 70,
+      "specialDefense": 85,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 440
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "通过改变旋转的方向来向伙伴传递感情。越是生气，旋转得就越快。",
+        "zhHant": "藉由改變旋轉方向向夥伴傳達心情。愈生氣轉得越快。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "小齿轮高速旋转着弹出去攻击。小齿轮若是回不来会很危险。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "身体分为大齿轮和小齿轮。如果攻击时发射出去的小齿轮回不来的话，就会死去。",
+        "zhHant": "分為大齒輪與小齒輪。為了攻擊而射出的小齒輪如果回不來，就會死亡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "通过改变旋转的方向来向伙伴传递感情。越是生气，旋转得就越快。",
+        "zhHant": "藉由改變旋轉方向向夥伴傳達心情。越生氣轉得越快。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "身体分为大齿轮和小齿轮。如果攻击时发射出去的小齿轮回不来的话，就会死去。",
+        "zhHant": "分為大齒輪與小齒輪。為了攻擊而射出的小齒輪如果回不來，就會死亡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "通过改变旋转的方向来向伙伴传递感情。越是生气，旋转得就越快。",
+        "zhHant": "藉由改變旋轉方向向夥伴傳達心情。越生氣轉得越快。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "身体分为大齿轮和小齿轮。如果攻击时发射出去的小齿轮回不来的话，就会死去。",
+        "zhHant": "分為大齒輪與小齒輪。為了攻擊而射出的小齒輪如果回不來，就會死亡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "如果认真起来，大齿轮外圈的齿轮会和小齿轮完全接合。此时转速将会大幅提升。",
+        "zhHant": "如果認真起來，大齒輪外圈的齒輪會和小齒輪完全接合。此時轉速將會大幅提升。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "被认为是工业技术的象征。有许多伽勒尔当地的公司选择它作为企业的标志。",
+        "zhHant": "被認為是工業技術的象徵。有許多伽勒爾當地的公司選擇牠作為企業的標誌。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "齿轮儿",
+        "sprite": "599Klink",
+        "types": [
+          "steel"
+        ],
+        "typeNames": [
+          "钢"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "齿轮组",
+        "sprite": "600Klang",
+        "types": [
+          "steel"
+        ],
+        "typeNames": [
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 38,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "齿轮怪",
+        "sprite": "601Klinklang",
+        "types": [
+          "steel"
+        ],
+        "typeNames": [
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 49,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "600Klang Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 80,
+      "defense": 95,
+      "specialAttack": 70,
+      "specialDefense": 85,
+      "speed": 50
+    },
+    "baseStatTotal": 440,
+    "abilityPool": [
+      "正电",
+      "负电",
+      "恒净之躯"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "齿轮组",
+    "sourceName": "0600-klang.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

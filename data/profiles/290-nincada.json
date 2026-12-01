@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "nincada",
+  "nationalDex": 290,
+  "pageTitle": "土居忍士",
+  "names": {
+    "zh": "土居忍士",
+    "ja": "ツチニン",
+    "en": "Nincada"
+  },
+  "category": "入门宝可梦",
+  "types": [
+    "bug",
+    "ground"
+  ],
+  "typeNames": [
+    "虫",
+    "地面"
+  ],
+  "heightM": 0.5,
+  "weightKg": 5.5,
+  "abilities": [
+    {
+      "name": "复眼",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "逃跑",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 255,
+  "baseExperience": 65,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "土居忍士的身体是白色的，有一对褐色的前足和白色的后肢，牠的嘴巴旁边有两根类似触角的东西，身上有一对绿色的小翅膀。",
+  "baseStats": {
+    "values": {
+      "hp": 31,
+      "attack": 45,
+      "defense": 90,
+      "specialAttack": 30,
+      "specialDefense": 30,
+      "speed": 40
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 266
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "长年生活在漆黑的土里。会从树根处吸取营养，一动不动地等待进化时刻的到来。",
+        "zhHant": "長年生活在漆黑的土裡。會從樹根吸取營養，動也不動地等待進化的時刻到來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "会用锋利的爪子削开树木的根部，并吸取其中的水分和营养。不适应耀眼的阳光。",
+        "zhHant": "會用鋒利的爪子削開樹木的根部，吸取其中的水分和營養。不適應耀眼的陽光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "会在大树的树根下筑巢而居。在漆黑的地底时，会以胡须般的触角来探路。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "因为长时间生活在地下，所以眼睛几乎什么都看不到。会靠触角来探察周围的情况。",
+        "zhHant": "因為長時間生活在地底下，所以眼睛幾乎什麼都看不到。會靠觸角來探察周圍的狀況。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "在地下成长。会用触角代替几乎看不到东西的眼睛来探察周围的情况。",
+        "zhHant": "在地下成長。會用觸角代替幾乎什麼都看不到的眼睛，來探察周圍的狀況。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "有时能在土里生活１０年以上。会从树木的根部那里吸取营养。",
+        "zhHant": "有時會在土裡生活１０年以上。會從樹木的根部吸取營養。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "在地下成长。会用触角代替几乎看不到东西的眼睛来探察周围的情况。",
+        "zhHant": "在地下成長。會用觸角代替幾乎什麼都看不到的眼睛，來探察周圍的狀況。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "在地下成长。会用触角代替几乎看不到东西的眼睛来探察周围的情况。",
+        "zhHant": "在地下成長。會用觸角代替幾乎什麼都看不到的眼睛，來探察周圍的狀況。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "因为长时间生活在地下，所以眼睛几乎什么都看不到。会靠触角来探察周围的情况。",
+        "zhHant": "因為長時間生活在地底下，所以眼睛幾乎什麼都看不到。會靠觸角來探察周圍的狀況。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "有时能在土里生活１０年以上。会从树木的根部那里吸取营养。",
+        "zhHant": "有時會在土裡生活１０年以上。會從樹木的根部吸取營養。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "长年生活在漆黑的土里。会从树根处吸取营养，一动不动地等待进化时刻的到来。",
+        "zhHant": "長年生活在漆黑的土裡。會從樹根吸取營養，動也不動地等待進化的時刻到來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会用锋利的爪子削开树木的根部，并吸取其中的水分和营养。不适应耀眼的阳光。",
+        "zhHant": "會用鋒利的爪子削開樹木的根部，吸取其中的水分和營養。不適應耀眼的陽光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "因为长时间生活在地下，所以眼睛几乎什么都看不到。会靠触角来探察周围的情况。",
+        "zhHant": "因為長時間生活在地底下，所以眼睛幾乎什麼都看不到。會靠觸角來探察周圍的狀況。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "有时能在土里生活１０年以上。会从树木的根部那里吸取营养。",
+        "zhHant": "有時會在土裡生活１０年以上。會從樹木的根部吸取營養。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "在地下成长。会用触角代替几乎看不到东西的眼睛来探察周围的情况。",
+        "zhHant": "在地下成長。會用觸角代替幾乎什麼都看不到的眼睛，來探察周圍的狀況。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": null,
+  "eventDistributions": [],
+  "artworks": [
+    "290Nincada Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 31,
+      "attack": 45,
+      "defense": 90,
+      "specialAttack": 30,
+      "specialDefense": 30,
+      "speed": 40
+    },
+    "baseStatTotal": 266,
+    "abilityPool": [
+      "复眼",
+      "逃跑"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "土居忍士",
+    "sourceName": "0290-nincada.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

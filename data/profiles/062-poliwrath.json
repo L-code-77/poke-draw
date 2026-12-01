@@ -1,0 +1,370 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "poliwrath",
+  "nationalDex": 62,
+  "pageTitle": "蚊香泳士",
+  "names": {
+    "zh": "蚊香泳士",
+    "ja": "ニョロボン",
+    "en": "Poliwrath"
+  },
+  "category": "蝌蚪宝可梦",
+  "types": [
+    "water",
+    "fighting"
+  ],
+  "typeNames": [
+    "水",
+    "格斗"
+  ],
+  "heightM": 1.3,
+  "weightKg": 54,
+  "abilities": [
+    {
+      "name": "储水",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "湿气",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "悠游自如",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1"
+  ],
+  "catchRate": 45,
+  "baseExperience": 185,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "蚊香泳士的身体是蓝色的。牠有强壮的手臂，手上有三根手指，似乎带着白色的手套，脚上则没有脚趾。牠的两眼从头上突出，时常半睁半闭。牠白色的肚子上有黑色的漩涡状花纹。它的体脂率基本是0％。",
+  "baseStats": {
+    "values": {
+      "hp": 90,
+      "attack": 95,
+      "defense": 95,
+      "specialAttack": 70,
+      "specialDefense": 90,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 510
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "擅长游泳，蛙泳和自由泳都可以。奥林匹克选手也难以匹敌的快。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "因为很擅长自由泳和蝶泳，所以即使是奥林匹克选手，它也能很快地超过。",
+        "zhHant": "擅長游自由式和蝶式，就算對手是奧運選手，牠也能很快地超越過去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "他会用全身的肌肉奋力游泳，连奥林匹克选手都甘拜下风。",
+        "zhHant": "會用全身上下強而有力的肌肉來游泳，就算對手是奧運游泳選手也能輕鬆超越。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "只用双脚打水就可以横渡太平洋的游泳高手。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "擅长运用全身肌肉来强而有力地游泳，但不知为何生活在陆地上。",
+        "zhHant": "擅長運用全身所有的肌肉展現躍動感十足的泳技，但不知為何卻生活在陸地上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "如果只是一瞬间的话，它能够利用发达的四肢在水上奔跑。",
+        "zhHant": "如果只是一瞬間的話，牠能夠用肌肉發達的四肢在水上奔跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "发达强韧的肌肉无论怎样运动都不会觉得疲劳。甚至可以轻松横渡太平洋。",
+        "zhHant": "發達強韌的肌肉無論怎麼運動都不會覺得疲勞。甚至可以輕鬆橫渡太平洋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "擅长游泳，蛙泳和自由泳都可以。奥林匹克选手也难以匹敌的快。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "因为很擅长自由泳和蝶泳，所以即使是奥林匹克选手，它也能很快地超过。",
+        "zhHant": "擅長游自由式和蝶式，就算對手是奧運選手，牠也能很快地超越過去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "拥有强韧的肌肉。可以中途无休地游泳穿越太平洋。",
+        "zhHant": "擁有強韌的肌肉。可以毫不歇息地游泳穿越太平洋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "只用双脚打水就可以横渡太平洋的游泳高手。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "擅长运用全身肌肉来强而有力地游泳，但不知为何生活在陆地上。",
+        "zhHant": "擅長運用全身所有的肌肉展現躍動感十足的泳技，但不知為何卻生活在陸地上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "拥有强韧的肌肉。可以中途无休地游泳穿越太平洋。",
+        "zhHant": "擁有強韌的肌肉。可以毫不歇息地游泳穿越太平洋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "拥有强韧的肌肉。可以中途无休地游泳穿越太平洋。",
+        "zhHant": "擁有強韌的肌肉。可以毫不歇息地游泳穿越太平洋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "拥有强韧的肌肉。可以中途无休地游泳穿越太平洋。",
+        "zhHant": "擁有強韌的肌肉。可以毫不歇息地游泳穿越太平洋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "因为很擅长自由泳和蝶泳，所以即使是奥林匹克选手，它也能很快地超过。",
+        "zhHant": "擅長游自由式和蝶式，就算對手是奧運選手，牠也能很快地超越過去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "发达强韧的肌肉无论怎样运动都不会觉得疲劳。甚至可以轻松横渡太平洋。",
+        "zhHant": "發達強韌的肌肉無論怎麼運動都不會覺得疲勞。甚至可以輕鬆橫渡太平洋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "阿罗拉的蚊香泳士擅长蛙泳。模仿蚊香泳士学习游泳的孩子也很多。",
+        "zhHant": "阿羅拉的蚊香泳士擅長蛙泳。模仿蚊香泳士學習游泳的孩子也有很多。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "体脂率基本是０％。因全身都是肌肉且很重，所以游泳能力很发达。",
+        "zhHant": "體脂肪率基本是０％。因全身都是肌肉而且很重，所以游泳能力很發達。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "虽然在水宝可梦中是属于游泳健将那一类的，但平时却生活在陆地上。",
+        "zhHant": "在水屬性寶可夢中是屬於游泳健將那一類型，但平時卻生活在陸地上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "通过游泳锻炼出来的肌肉结实又健硕。正面直拳连巨大的岩石都能击碎。",
+        "zhHant": "靠著游泳鍛鍊出的肌肉非常粗壯結實。牠使出的正拳就連巨大的岩石也能擊碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "它会用全身的肌肉奋力游泳，连世界级的选手都甘拜下风。",
+        "zhHant": "會用全身上下強而有力的肌肉來游泳，就算對手是世界級的游泳選手也能輕鬆超越。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "全身都是肌肉。即使是在寒冷的大海中也能用健壮的手臂击碎浮冰，奋勇前进。",
+        "zhHant": "全身都是肌肉。即使是在寒冷的大海也能用結實的手臂擊碎浮冰，奮勇前進。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "除了游泳还擅长格斗技。能用经过锻炼的手臂使出豪迈强力的拳击。",
+        "zhHant": "除了游泳之外，也擅長使用格鬥技。完美鍛鍊的手臂可以使出豪邁的拳擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "拥有强韧的肌肉。可以中途无休地游泳穿越太平洋。",
+        "zhHant": "擁有強韌的肌肉。可以毫不歇息地游泳穿越太平洋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "擅长运用全身肌肉来强而有力地游泳，但不知为何生活在陆地上。",
+        "zhHant": "擅長運用全身所有的肌肉展現躍動感十足的泳技，但不知為何卻生活在陸地上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "如果只是一瞬间的话，它能够利用发达的四肢在水上奔跑。",
+        "zhHant": "如果只是一瞬間的話，牠能夠用肌肉發達的四肢在水上奔跑。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "蚊香蝌蚪",
+        "sprite": "060Poliwag",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "蚊香君",
+        "sprite": "061Poliwhirl",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 25,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "蚊香泳士",
+        "sprite": "062Poliwrath",
+        "types": [
+          "water",
+          "fighting"
+        ],
+        "typeNames": [
+          "水",
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "062Poliwrath Dream.png",
+    "062Poliwrath Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 90,
+      "attack": 95,
+      "defense": 95,
+      "specialAttack": 70,
+      "specialDefense": 90,
+      "speed": 70
+    },
+    "baseStatTotal": 510,
+    "abilityPool": [
+      "储水",
+      "湿气",
+      "悠游自如"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "蚊香泳士",
+    "sourceName": "0062-poliwrath.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

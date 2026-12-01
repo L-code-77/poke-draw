@@ -1,0 +1,457 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "gastrodon",
+  "nationalDex": 423,
+  "pageTitle": "海兔兽",
+  "names": {
+    "zh": "海兔兽",
+    "ja": "トリトドン",
+    "en": "Gastrodon"
+  },
+  "category": "海兔宝可梦",
+  "types": [
+    "water",
+    "ground"
+  ],
+  "typeNames": [
+    "水",
+    "地面"
+  ],
+  "heightM": 0.9,
+  "weightKg": 29.9,
+  "abilities": [
+    {
+      "name": "黏着",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "引水",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "沙之力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "不定形"
+  ],
+  "catchRate": 75,
+  "baseExperience": 176,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "海兔兽有像牛角一样的触角，额头上有类似眼睛的花纹，使它看起来好像有三只眼睛。它有西海和东海两种不同的形态，西海海兔兽头和背部为红褐色，腹部为粉红色；东海海兔兽头和背部为叶绿色，腹部为天蓝色。另外由于形态的不同，牠头上的角状物和背上的球状物也有所不同，",
+  "baseStats": {
+    "values": {
+      "hp": 111,
+      "attack": 83,
+      "defense": 68,
+      "specialAttack": 92,
+      "specialDefense": 82,
+      "speed": 39
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 475
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "没有骨头，身体软瘫瘫的。即使身体的一部分断掉，也很快就会再生并恢复原状。",
+        "zhHant": "身體裡沒有骨頭所以軟綿綿的。即使身體的一部分斷了，也會立刻長回原樣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "在遥远的过去，好像会用结实的壳保护身体。栖息在海边的浅滩。",
+        "zhHant": "在遙遠的過去，身體好像有堅硬的殼保護。棲息在海邊的淺灘。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在很早以前，整个背部都被坚硬的甲壳覆盖。现在细胞上还留有痕迹。"
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "被天敌袭击的时候，会从体内释放出紫色液体逃命。",
+        "zhHant": "被天敵襲擊的時候，會從體內釋放出紫色液體並逃跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在很早以前，整个背部都被坚硬的甲壳覆盖。现在细胞上还留有痕迹。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在很早以前，整个背部都被坚硬的甲壳覆盖。现在细胞上还留有痕迹。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "被天敌袭击的时候，会从体内释放出紫色液体逃命。",
+        "zhHant": "被天敵襲擊的時候，會從體內釋放出紫色液體並逃跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "在遥远的过去，好像会用结实的壳保护身体。栖息在海边的浅滩。",
+        "zhHant": "在遙遠的過去，身體好像有堅硬的殼保護。棲息在海邊的淺灘。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "被天敌袭击的时候，会从体内释放出紫色液体逃命。",
+        "zhHant": "被天敵襲擊的時候，會從體內釋放出紫色液體並逃跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "在遥远的过去，好像会用结实的壳保护身体。栖息在海边的浅滩。",
+        "zhHant": "在遙遠的過去，身體好像有堅硬的殼保護。棲息在海邊的淺灘。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "再生能力很高。即使被鱼宝可梦咬断，也会在几小时内恢复原状哦。",
+        "zhHant": "再生能力很高。即使被魚寶可夢咬斷也會在幾小時內恢復原狀哦。",
+        "plain": "（西海）（東海）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "无形的浮游生物是它的主要食物。会到陆地上来，但原因尚不清楚。",
+        "zhHant": "牠的主要食物是無形的浮游生物。會到陸地上來，但原因尚不清楚。",
+        "plain": "（西海）（東海）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "曾经一直背着壳。在背的里面有着又硬又薄的壳的痕迹。",
+        "zhHant": "過去背上曾經有殼，如今只在背部內側殘留著又硬又薄的弧狀物。",
+        "plain": "（西海）（東海）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "受栖息地和食物的影响，颜色和形状会发生变化。在波浪平稳的岩岸有很多。",
+        "zhHant": "體色和外型會隨著棲息地和食物而變化。經常出現在波浪平緩的岩岸。",
+        "plain": "（西海）（東海）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "为了觅食也会登上陆地。海兔兽经过的地方会留下黏糊糊的粘液。",
+        "zhHant": "為了覓食也會登上陸地。海兔獸經過的地方會留下黏糊糊的黏液。",
+        "plain": "（西海）（东海）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "身体软瘫瘫的但十分强韧。因为它身体的软度可以帮助分散它所受到的冲击。",
+        "zhHant": "身體軟綿綿的但十分強韌。因為牠身體的軟度可以幫助牠分散所受到的衝擊。",
+        "plain": "（西海）（東海）"
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "没有骨头，身体软瘫瘫的。即使身体的一部分断掉，也很快就会再生并恢复原状。",
+        "zhHant": "身體裡沒有骨頭所以軟綿綿的。即使身體的一部分斷了，也會立刻長回原樣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "在遥远的过去，好像会用结实的壳保护身体。栖息在海边的浅滩。",
+        "zhHant": "在遙遠的過去，身體好像有堅硬的殼保護。棲息在海邊的淺灘。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "以海中沙子作为粮食。不同颜色的海兔兽相遇时，将会展开激烈无比的斗争。",
+        "zhHant": "以海中沙子作為糧食。不同顏色的海兔獸相遇時，將會展開激烈無比的鬥爭。",
+        "plain": "（西海）（东海）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "全身都是稠稠的黏液。过去这个样子的它，数量可谓压倒性地多。",
+        "zhHant": "滿身黏液，濕濕稠稠。以前這個樣子的數量壓倒性地多。",
+        "plain": "（西海）（东海）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "能在岩岸发现它的踪影。会用黏液慢慢溶解并吸食捕捉到的猎物。",
+        "zhHant": "能在水淺的岩岸發現牠。會用黏液慢慢溶解並吸食捕捉到的獵物。",
+        "plain": "（西海）（东海）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "无壳海兔",
+        "sprite": "422Shellos west",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "海兔兽",
+        "sprite": "423Gastrodon west",
+        "types": [
+          "water",
+          "ground"
+        ],
+        "typeNames": [
+          "水",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "gastrodon-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "世界冠军的海兔兽",
+      "levelText": "50",
+      "originalTrainer": "Paul",
+      "games": "SMUSUM",
+      "region": "所有版本",
+      "period": "2019年6月21日~2019年6月23日",
+      "details": "西海，雌性\n异色，内敛",
+      "contextLabels": [
+        "水",
+        "地面"
+      ],
+      "fields": [
+        "世界冠军的海兔兽",
+        "50",
+        "Paul",
+        "SMUSUM",
+        "所有版本",
+        "2019年6月21日~2019年6月23日",
+        "西海，雌性\n异色，内敛"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "gastrodon-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦日本锦标赛的海兔兽",
+      "levelText": "50",
+      "originalTrainer": "カ・エール",
+      "games": "SWSH",
+      "region": "所有版本",
+      "period": "2020年8月22日~2020年8月23日",
+      "details": "东海，雌性\n冷静，携带达人带",
+      "contextLabels": [
+        "水",
+        "地面"
+      ],
+      "fields": [
+        "宝可梦日本锦标赛的海兔兽",
+        "50",
+        "カ・エール",
+        "SWSH",
+        "所有版本",
+        "2020年8月22日~2020年8月23日",
+        "东海，雌性\n冷静，携带达人带"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "gastrodon-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦北美锦标赛的海兔兽",
+      "levelText": "50",
+      "originalTrainer": "Eric",
+      "games": "SWSH",
+      "region": "所有版本",
+      "period": "2022年6月24日~2022年6月26日",
+      "details": "东海，雌性\n自大，携带吃剩的东西",
+      "contextLabels": [
+        "水",
+        "地面"
+      ],
+      "fields": [
+        "宝可梦北美锦标赛的海兔兽",
+        "50",
+        "Eric",
+        "SWSH",
+        "所有版本",
+        "2022年6月24日~2022年6月26日",
+        "东海，雌性\n自大，携带吃剩的东西"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "gastrodon-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "정원석的海兔兽",
+      "levelText": "50",
+      "originalTrainer": "정원석",
+      "games": "SV",
+      "region": "所有版本",
+      "period": "2023年6月17日～2023年6月19日",
+      "details": "东海，雄性\n大胆，携带吃剩的东西",
+      "contextLabels": [
+        "水",
+        "地面"
+      ],
+      "fields": [
+        "정원석的海兔兽",
+        "50",
+        "정원석",
+        "SV",
+        "所有版本",
+        "2023年6月17日～2023年6月19日",
+        "东海，雄性\n大胆，携带吃剩的东西"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "gastrodon-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Eduardo的海兔兽",
+      "levelText": "50",
+      "originalTrainer": "Eduardo",
+      "games": "SV",
+      "region": "所有版本",
+      "period": "2023年8月11日～2023年8月13日",
+      "details": "东海，雌性\n温和，携带吃剩的东西",
+      "contextLabels": [
+        "水",
+        "地面"
+      ],
+      "fields": [
+        "Eduardo的海兔兽",
+        "50",
+        "Eduardo",
+        "SV",
+        "所有版本",
+        "2023年8月11日～2023年8月13日",
+        "东海，雌性\n温和，携带吃剩的东西"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "423Gastrodon-West.png",
+    "423Gastrodon-East.png",
+    "423Gastrodon Dream.png",
+    "423Gastrodon east Dream.png",
+    "423Gastrodon west Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 111,
+      "attack": 83,
+      "defense": 68,
+      "specialAttack": 92,
+      "specialDefense": 82,
+      "speed": 39
+    },
+    "baseStatTotal": 475,
+    "abilityPool": [
+      "黏着",
+      "引水",
+      "沙之力"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "海兔兽",
+    "sourceName": "0423-gastrodon.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

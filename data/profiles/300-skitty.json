@@ -1,0 +1,357 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "skitty",
+  "nationalDex": 300,
+  "pageTitle": "向尾喵",
+  "names": {
+    "zh": "向尾喵",
+    "ja": "エネコ",
+    "en": "Skitty"
+  },
+  "category": "小猫宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 0.6,
+  "weightKg": 11,
+  "abilities": [
+    {
+      "name": "迷人之躯",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "一般皮肤",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "奇迹皮肤",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "妖精"
+  ],
+  "catchRate": 255,
+  "baseExperience": 65,
+  "eggCycles": 15,
+  "genderCode": 191,
+  "color": "粉红",
+  "summary": "向尾喵像一只小猫。牠的頭部、背部、耳朵外側连同尾巴都是粉色的，腹部是淡黄色，尾巴末端有三個帶杆的淡黃色小球。牠的眼睛是眯着的，四个脚很小。牠的耳朵尖部有三個刺狀分叉，耳朵內側是紫色的。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 45,
+      "defense": 45,
+      "specialAttack": 35,
+      "specialDefense": 35,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 260
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "该宝可梦有看到动的东西就会不顾一切追着到处跑的习性。会追自己的尾巴追得头晕眼花。",
+        "zhHant": "這種寶可夢有著看到動的東西就會不顧一切追著到處跑的習性。會追自己的尾巴追得頭昏眼花。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "会追着自己尾巴到处跑的宝可梦。野生的向尾喵生活在森林中的树洞里。有着可爱的脸蛋，作为宠物非常受欢迎。",
+        "zhHant": "會追著自己尾巴到處跑的寶可夢。野生的向尾喵生活在森林中的樹洞裡。有著可愛臉蛋的牠是很受歡迎的寵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "以其非常怜爱的动作大受欢迎。战斗的时候会拍动尾巴上的毛。能发出尖锐的叫声威吓敌人。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "虽然据说不容易亲近训练家，但由于外貌和动作非常可爱，是非常受欢迎的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "不由自主地就会去追动的东西。会追着自己的尾巴，一圈圈地原地打转。",
+        "zhHant": "看見在動的東西會不由自主地追上去。會追著自己的尾巴，一圈圈地原地打轉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "喜欢追着自己的尾巴，转动眼睛的表情大受人们欢迎，不过很难与训练家亲近。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "不由自主地就会去追动的东西。会追着自己的尾巴，一圈圈地原地打转。",
+        "zhHant": "看見在動的東西會不由自主地追上去。會追著自己的尾巴，一圈圈地原地打轉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "它有时也会展现出可爱的一面。比如追自己的尾巴玩，但玩着玩着就会头晕眼花。",
+        "zhHant": "有時會展現出追著自己的尾巴玩，但玩著玩著就會頭昏眼花的可愛一面。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "不由自主地就会去追动的东西。会追着自己的尾巴，一圈圈地原地打转。",
+        "zhHant": "看見在動的東西會不由自主地追上去。會追著自己的尾巴，一圈圈地原地打轉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "它有时也会展现出可爱的一面。比如追自己的尾巴玩，但玩着玩着就会头晕眼花。",
+        "zhHant": "有時會展現出追著自己的尾巴玩，但玩著玩著就會頭昏眼花的可愛一面。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "该宝可梦有看到动的东西就会不顾一切追着到处跑的习性。会追自己的尾巴追得头晕眼花。",
+        "zhHant": "這種寶可夢有著看到動的東西就會不顧一切追著到處跑的習性。會追自己的尾巴追得頭昏眼花。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会追着自己尾巴到处跑的宝可梦。野生的向尾喵生活在森林中的树洞里。有着可爱的脸蛋，作为宠物非常受欢迎。",
+        "zhHant": "會追著自己尾巴到處跑的寶可夢。野生的向尾喵生活在森林中的樹洞裡。有著可愛臉蛋的牠是很受歡迎的寵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "不由自主地就会去追动的东西。会追着自己的尾巴，一圈圈地原地打转。",
+        "zhHant": "看見在動的東西會不由自主地追上去。會追著自己的尾巴，一圈圈地原地打轉。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "向尾喵",
+        "sprite": "300Skitty",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "优雅猫",
+        "sprite": "301Delcatty",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "skitty-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦盒子的向尾喵",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2003年5月30日~至今",
+      "details": "蛋活动赠送，聚宝功",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "宝可梦盒子的向尾喵",
+        "5",
+        "主角",
+        "RSEFRLG",
+        "日版",
+        "2003年5月30日~至今",
+        "蛋活动赠送，聚宝功"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "skitty-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦盒子的向尾喵",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "RSEFRLG",
+      "region": "美欧澳版",
+      "period": "2004年5月14日~至今\n2004年7月12日~至今\n2004年7月16日~至今",
+      "details": "蛋活动赠送，聚宝功",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "宝可梦盒子的向尾喵",
+        "5",
+        "主角",
+        "RSEFRLG",
+        "美欧澳版",
+        "2004年5月14日~至今\n2004年7月12日~至今\n2004年7月16日~至今",
+        "蛋活动赠送，聚宝功"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "skitty-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可公园的向尾喵",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2005年3月18日~2005年5月8日",
+      "details": "蛋活动赠送，滚动",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "宝可公园的向尾喵",
+        "5",
+        "主角",
+        "RSEFRLG",
+        "日版",
+        "2005年3月18日~2005年5月8日",
+        "蛋活动赠送，滚动"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "skitty-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的向尾喵",
+      "levelText": "10",
+      "originalTrainer": "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年3月21日~2006年4月9日",
+      "details": "雄性",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的向尾喵",
+        "10",
+        "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年3月21日~2006年4月9日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "300Skitty Dream.png",
+    "300Skitty Dream 1.png",
+    "300Skitty Dream 2.png",
+    "300Skitty Dream 3.png",
+    "300Skitty Dream 4.png",
+    "300Skitty Dream 5.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 45,
+      "defense": 45,
+      "specialAttack": 35,
+      "specialDefense": 35,
+      "speed": 50
+    },
+    "baseStatTotal": 260,
+    "abilityPool": [
+      "迷人之躯",
+      "一般皮肤",
+      "奇迹皮肤"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "向尾喵",
+    "sourceName": "0300-skitty.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

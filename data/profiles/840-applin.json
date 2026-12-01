@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "applin",
+  "nationalDex": 840,
+  "pageTitle": "啃果虫",
+  "names": {
+    "zh": "啃果蟲",
+    "ja": "カジッチュ",
+    "en": "Applin"
+  },
+  "category": "苹果居宝可梦",
+  "types": [
+    "grass",
+    "dragon"
+  ],
+  "typeNames": [
+    "草",
+    "龙"
+  ],
+  "heightM": 0.2,
+  "weightKg": 0.5,
+  "abilities": [
+    {
+      "name": "熟成",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "贪吃鬼",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "防弹",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物",
+    "龙"
+  ],
+  "catchRate": 255,
+  "baseExperience": 52,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "啃果虫看上去像一颗苹果，只是苹果上露出了藏身其中的青虫的眼睛和尾巴。不过啃果虫身上的苹果看起来和普通的苹果并不一样，普通苹果上的蒂在苹果虫这里变成了它的双眼，而啃果虫身上的苹果下半部分的花纹看起来就像是苹果虫的嘴巴，有两个小尖牙状花纹。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 40,
+      "defense": 80,
+      "specialAttack": 40,
+      "specialDefense": 40,
+      "speed": 20
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 260
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "终其一生都在苹果里度过。遇到天敌鸟宝可梦时，会装成苹果保护自己。",
+        "zhHant": "終其一生都在蘋果裡度過。遇到天敵鳥寶可夢時，會裝成蘋果保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "一出生就躲进了苹果中。一边吃果肉一边成长。进化方向因苹果的味道而定。",
+        "zhHant": "一出生就躲進了蘋果中，一邊吃果肉一邊成長。進化方向依蘋果的味道而定。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "吃苹果的果肉长大。会用体液提高苹果外皮的强度，同时避免苹果腐烂。",
+        "zhHant": "吃蘋果的果肉長大。會用體液增加蘋果外皮的強度，同時避免蘋果腐爛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "平时生活在苹果中。如果失去了苹果，身体的水分就会流失，从而逐渐虚弱。",
+        "zhHant": "平時都在蘋果中生活。如果失去了蘋果，身體的水分就會流失而變得虛弱。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": null,
+  "eventDistributions": [],
+  "artworks": [
+    "840Applin Dream.png",
+    "840Applin Dream 1.png",
+    "840Applin Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 40,
+      "defense": 80,
+      "specialAttack": 40,
+      "specialDefense": 40,
+      "speed": 20
+    },
+    "baseStatTotal": 260,
+    "abilityPool": [
+      "熟成",
+      "贪吃鬼",
+      "防弹"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "啃果虫",
+    "sourceName": "0840-applin.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

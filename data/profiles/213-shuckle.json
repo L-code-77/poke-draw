@@ -1,0 +1,315 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "shuckle",
+  "nationalDex": 213,
+  "pageTitle": "壶壶",
+  "names": {
+    "zh": "壶壶",
+    "ja": "ツボツボ",
+    "en": "Shuckle"
+  },
+  "category": "发酵宝可梦",
+  "types": [
+    "bug",
+    "rock"
+  ],
+  "typeNames": [
+    "虫",
+    "岩石"
+  ],
+  "heightM": 0.6,
+  "weightKg": 20.5,
+  "abilities": [
+    {
+      "name": "结实",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "贪吃鬼",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "唱反调",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 190,
+  "baseExperience": 80,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "壶壶是看起来像一只小龟的宝可梦。牠的身体是一个可以存放树果的红色中空硬壳，上面有很多孔洞直通身体内部，孔洞的边沿是白色的环形凸起，头部及四肢从其中一些孔洞中伸出。",
+  "baseStats": {
+    "values": {
+      "hp": 20,
+      "attack": 10,
+      "defense": 230,
+      "specialAttack": 10,
+      "specialDefense": 230,
+      "speed": 5
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 505
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "据说像壶一般的甲壳里储存的树果溶解后会发酵出粘稠稠的液体。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "甲壳里储存着树果。为了避免受到袭击，它会一动不动地躲在岩石下面。",
+        "zhHant": "甲殼裡儲存著樹果。為了避免受到襲擊，會一動不動地躲在岩石下面。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "为了在岩石上挖洞筑巢而从触手尖端分泌出的体液是树果混合而成的果汁。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "会在岩石下面一边吃着甲壳里储存的树果一边隐藏身体。树果和体液混合后会变成果汁。",
+        "zhHant": "會待在岩石下面一邊吃著甲殼裡儲存的樹果一邊隱藏自己。樹果和體液混合後會變成果汁。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "甲壳里储存着树果。为了避免受到袭击，它会一动不动地躲在岩石下面。",
+        "zhHant": "甲殼裡儲存著樹果。為了避免受到襲擊，會一動不動地躲在岩石下面。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "据说像壶一般的甲壳里储存的树果溶解后会发酵出粘稠稠的液体。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "甲壳里储藏着树果。树果会渐渐与体液相混合，然后变成美味的果汁。",
+        "zhHant": "會把樹果儲存在甲殼裡。樹果最終會和體液融合成美味的果汁。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "据说像壶一般的甲壳里储存的树果溶解后会发酵出粘稠稠的液体。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "甲壳里储存着树果。为了避免受到袭击，它会一动不动地躲在岩石下面。",
+        "zhHant": "甲殼裡儲存著樹果。為了避免受到襲擊，會一動不動地躲在岩石下面。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "甲壳里储藏着树果。树果会渐渐与体液相混合，然后变成美味的果汁。",
+        "zhHant": "會把樹果儲存在甲殼裡。樹果最終會和體液融合成美味的果汁。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "储存在壶形甲壳里的树果会在不知不觉间变成黏糊糊的果汁。",
+        "zhHant": "儲存在壺形甲殼裡的樹果會在不知不覺間變成黏糊糊的果汁。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "储存在壶形甲壳里的树果会在不知不觉间变成黏糊糊的果汁。",
+        "zhHant": "儲存在壺形甲殼裡的樹果會在不知不覺間變成黏糊糊的果汁。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "甲壳里储存着树果。为了避免受到袭击，它会一动不动地躲在岩石下面。",
+        "zhHant": "甲殼裡儲存著樹果。為了避免受到襲擊，會一動不動地躲在岩石下面。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "会在岩石下面一边吃着甲壳里储存的树果一边隐藏身体。树果和体液混合后会变成果汁。",
+        "zhHant": "會待在岩石下面一邊吃著甲殼裡儲存的樹果一邊隱藏自己。樹果和體液混合後會變成果汁。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "甲壳里储存着树果。为了避免受到袭击，它会一动不动地躲在岩石下面。",
+        "zhHant": "甲殼裡儲存著樹果。為了避免受到襲擊，會一動不動地躲在岩石下面。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "储存在壶形甲壳里的树果会在不知不觉间变成黏糊糊的果汁。",
+        "zhHant": "儲存在壺形甲殼裡的樹果會在不知不覺間變成黏糊糊的果汁。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "甲壳里储藏着树果。树果会渐渐与体液相混合，然后变成美味的果汁。",
+        "zhHant": "會把樹果儲存在甲殼裡。樹果最終會和體液融合成美味的果汁。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "壶壶",
+        "sprite": "213Shuckle",
+        "types": [
+          "bug",
+          "rock"
+        ],
+        "typeNames": [
+          "虫",
+          "岩石"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "shuckle-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Gotta Catch 'Em All第六期的壶壶",
+      "levelText": "10",
+      "originalTrainer": "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年4月22日~2006年5月7日",
+      "details": "雄性",
+      "contextLabels": [
+        "虫",
+        "岩石"
+      ],
+      "fields": [
+        "Gotta Catch 'Em All第六期的壶壶",
+        "10",
+        "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年4月22日~2006年5月7日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "shuckle-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年11月2日~2020年11月30日",
+      "details": null,
+      "contextLabels": [
+        "虫",
+        "岩石",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年11月2日~2020年11月30日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "213Shuckle Dream.png",
+    "213Shuckle Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 20,
+      "attack": 10,
+      "defense": 230,
+      "specialAttack": 10,
+      "specialDefense": 230,
+      "speed": 5
+    },
+    "baseStatTotal": 505,
+    "abilityPool": [
+      "结实",
+      "贪吃鬼",
+      "唱反调"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "壶壶",
+    "sourceName": "0213-shuckle.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

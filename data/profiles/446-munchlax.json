@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "munchlax",
+  "nationalDex": 446,
+  "pageTitle": "小卡比兽",
+  "names": {
+    "zh": "刚比",
+    "ja": "ゴンベ",
+    "en": "Munchlax"
+  },
+  "category": "大胃王宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 0.6,
+  "weightKg": 105,
+  "abilities": [
+    {
+      "name": "捡拾",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "厚脂肪",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "贪吃鬼",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 50,
+  "baseExperience": 94,
+  "eggCycles": 40,
+  "genderCode": 31,
+  "color": "黑",
+  "summary": "小卡比兽的皮肤是深蓝色的，它的头部下方、肚皮和脚是白色的。它的头上有两只大耳朵，高高地向上竖起。它的眼睛很大，但眼珠很小，眼睛下面的大嘴里长有两颗小小的尖牙。它的脚上长有三根指甲，藏在长长的毛下，只有走路时才会露出来。",
+  "baseStats": {
+    "values": {
+      "hp": 135,
+      "attack": 85,
+      "defense": 40,
+      "specialAttack": 40,
+      "specialDefense": 85,
+      "speed": 5
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 390
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "每天都要一口气吞下一次与体重相当的食物。基本上不怎么咀嚼，直接吞下去。",
+        "zhHant": "每天都要吃下一次與自己體重同等份量的食物。幾乎不咀嚼就直接吞下去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "有着把食物藏在长长体毛下的习性。不过又会将藏了食物的事忘得一干二净。",
+        "zhHant": "有著把食物藏在長長體毛下的習性。但又會把藏了食物的事忘得一乾二淨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "会在拼命进食的途中忘记藏到体毛下的食物。",
+        "zhHant": "會埋頭拼命吃東西，吃著吃著就忘記了藏在體毛下的食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "把食物藏在蓬松的体毛里带着走。吃的时候会咕嘟一口吞下。",
+        "zhHant": "把食物藏在蓬鬆的體毛裡帶著走。吃的時候會一口吞下去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会在拼命进食的途中忘记藏到体毛下的食物。",
+        "zhHant": "會埋頭拼命吃東西，吃著吃著就忘記了藏在體毛下的食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会在拼命进食的途中忘记藏到体毛下的食物。",
+        "zhHant": "會埋頭拼命吃東西，吃著吃著就忘記了藏在體毛下的食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "有着把食物藏在长长体毛下的习性。不过又会将藏了食物的事忘得一干二净。",
+        "zhHant": "有著把食物藏在長長體毛下的習性。但又會把藏了食物的事忘得一乾二淨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "把食物藏在蓬松的体毛里带着走。吃的时候会咕嘟一口吞下。",
+        "zhHant": "把食物藏在蓬鬆的體毛裡帶著走。吃的時候會一口吞下去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "有着把食物藏在长长体毛下的习性。不过又会将藏了食物的事忘得一干二净。",
+        "zhHant": "有著把食物藏在長長體毛下的習性。但又會把藏了食物的事忘得一乾二淨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "把食物藏在蓬松的体毛里带着走。吃的时候会咕嘟一口吞下。",
+        "zhHant": "把食物藏在蓬鬆的體毛裡帶著走。吃的時候會一口吞下去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "每天必须要吃和自重同等分量的食物。味道的好坏并不在意。",
+        "zhHant": "每天必須要吃和自身體重同等份量的食物。並不在意味道的好壞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "一旦找到看起来能吃的东西，就不管三七二十一先捡起来吞了。所以就这么一天天地变胖起来。",
+        "zhHant": "一旦找到看起來能吃的東西，就不管三七二十一先撿起來吞了。所以就這麼一天天地變胖起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "长长的毛发下面藏着食物，但有时也会忘记藏了东西而发生异臭的问题。",
+        "zhHant": "牠會把食物藏在長長的毛裡面，但有時會忘了自己藏著東西的事，造成惡臭四散的問題。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "只要是看着能吃的东西，就先捡起来一口吞下。拥有强韧的胃，即便是腐烂的食物也不要紧。",
+        "zhHant": "只要是看起來能吃的東西，就會撿起來吞下去。有著強韌的胃，就算是腐爛的食物也不怕。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "总之全神贯注地大吃大喝，完全不去讲究食物的味道，就算是腐烂的东西也照吃不误。",
+        "zhHant": "總是全神專注地大吃大喝，完全不去講究食物的味道，就算是腐爛的東西也照吃不誤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "在体毛下面储存食物。如果是自己信赖的对象，也会把食物分给对方一口。",
+        "zhHant": "在體毛下儲存食物。如果是自己信賴的對象，也會把食物分給對方一口。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "每天都要一口气吞下一次与体重相当的食物。基本上不怎么咀嚼，直接吞下去。",
+        "zhHant": "每天都要吃下一次與自己體重同等份量的食物。幾乎不咀嚼就直接吞下去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "有着把食物藏在长长体毛下的习性。不过又会将藏了食物的事忘得一干二净。",
+        "zhHant": "有著把食物藏在長長體毛下的習性。但又會把藏了食物的事忘得一乾二淨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "拥有强健的胃，即使是腐烂的食物也能大快朵颐。会出没在村落中，寻找被当成堆肥原料的残羹剩饭。",
+        "zhHant": "擁有強健的胃臟，即使是腐敗的食物也能大快朵頤。會出沒在村落中，尋找被當成堆肥原料的殘羹剩飯。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "每天必须要吃和自重同等分量的食物。味道的好坏并不在意。",
+        "zhHant": "每天必須要吃和自身體重同等份量的食物。並不在意味道的好壞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会在拼命进食的途中忘记藏到体毛下的食物。",
+        "zhHant": "會埋頭拼命吃東西，吃著吃著就忘記了藏在體毛下的食物。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Incense",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小卡比兽",
+        "sprite": "446Munchlax",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "卡比兽",
+        "sprite": "143Snorlax",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "munchlax-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "卡比兽Ｚ的小卡比兽",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "SM",
+      "region": "所有版本",
+      "period": "2016年11月18日~2017年1月11日\n2016年11月23日~2017年1月11日",
+      "details": "SM早期购入特典活动赠送，手下留情、欢乐时光，携带卡比獸Ｚ",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "卡比兽Ｚ的小卡比兽",
+        "5",
+        "主角",
+        "SM",
+        "所有版本",
+        "2016年11月18日~2017年1月11日\n2016年11月23日~2017年1月11日",
+        "SM早期购入特典活动赠送，手下留情、欢乐时光，携带卡比獸Ｚ"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "munchlax-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2019年12月4日~2020年1月9日\n2020年3月9日~2020年3月18日\n2020年4月10日~2020年4月15日",
+      "details": null,
+      "contextLabels": [
+        "一般",
+        "一般",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2019年12月4日~2020年1月9日\n2020年3月9日~2020年3月18日\n2020年4月10日~2020年4月15日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "446Munchlax Dream.png",
+    "446Munchlax Dream 1.png",
+    "446Munchlax Dream 2.png",
+    "446Munchlax Dream 3.png",
+    "446Munchlax Dream 4.png",
+    "446Munchlax Dream 5.png",
+    "446Munchlax Dream 6.png",
+    "446Munchlax Dream 7.png",
+    "446Munchlax Dream 8.png",
+    "446Munchlax Dream 9.png",
+    "446Munchlax Dream 10.png",
+    "446Munchlax Dream 11.png",
+    "446Munchlax Dream 12.png",
+    "446Munchlax Dream 13.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 135,
+      "attack": 85,
+      "defense": 40,
+      "specialAttack": 40,
+      "specialDefense": 85,
+      "speed": 5
+    },
+    "baseStatTotal": 390,
+    "abilityPool": [
+      "捡拾",
+      "厚脂肪",
+      "贪吃鬼"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "小卡比兽",
+    "sourceName": "0446-munchlax.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

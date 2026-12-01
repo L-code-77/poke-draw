@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "flittle",
+  "nationalDex": 955,
+  "pageTitle": "飘飘雏",
+  "names": {
+    "zh": "飄飄雛",
+    "ja": "ヒラヒナ",
+    "en": "Flittle"
+  },
+  "category": "褶边宝可梦",
+  "types": [
+    "psychic"
+  ],
+  "typeNames": [
+    "超能力"
+  ],
+  "heightM": 0.2,
+  "weightKg": 1.5,
+  "abilities": [
+    {
+      "name": "危险预知",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "察觉",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "加速",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 120,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "飘飘雏会在荒地跑来跑去来度过时间。如果最喜欢的树果被拿走，就会穷追不舍地展开报复。由腹部的褶边放射出的精神力量能让它浮在脚尖距离地面仅有1厘米的空中。<!--",
+  "baseStats": {
+    "values": {
+      "hp": 30,
+      "attack": 35,
+      "defense": 30,
+      "specialAttack": 55,
+      "specialDefense": 30,
+      "speed": 75
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 255
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "由腹部的褶边放射出的精神力量能让它浮在脚尖距离地面仅有１厘米的空中。",
+        "zhHant": "從肚子的褶邊放射出的精神力量，能夠讓牠浮在腳尖和地面距離僅有區區１公分的空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会在荒地跑来跑去来度过时间。如果最喜欢的树果被拿走，就会穷追不舍地展开报复。",
+        "zhHant": "會在荒地跑來跑去生活。如果最喜歡的樹果被搶走，就會窮追不捨地展開報復。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "飘飘雏",
+        "sprite": "955Flittle",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "超能艳鸵",
+        "sprite": "956Espathra",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "955Flittle Dream.png",
+    "955Flittle Dream 1.png",
+    "955Flittle Dream 2.png",
+    "955Flittle Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 30,
+      "attack": 35,
+      "defense": 30,
+      "specialAttack": 55,
+      "specialDefense": 30,
+      "speed": 75
+    },
+    "baseStatTotal": 255,
+    "abilityPool": [
+      "危险预知",
+      "察觉",
+      "加速"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "飘飘雏",
+    "sourceName": "0955-flittle.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

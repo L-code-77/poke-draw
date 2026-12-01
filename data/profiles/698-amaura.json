@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "amaura",
+  "nationalDex": 698,
+  "pageTitle": "冰雪龙",
+  "names": {
+    "zh": "冰雪龍",
+    "ja": "アマルス",
+    "en": "Amaura"
+  },
+  "category": "冻原宝可梦",
+  "types": [
+    "rock",
+    "ice"
+  ],
+  "typeNames": [
+    "岩石",
+    "冰"
+  ],
+  "heightM": 1.3,
+  "weightKg": 25.2,
+  "abilities": [
+    {
+      "name": "冰冻皮肤",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "降雪",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽"
+  ],
+  "catchRate": 45,
+  "baseExperience": 72,
+  "eggCycles": 30,
+  "genderCode": 31,
+  "color": "藍",
+  "summary": "冰雪龙有着恐龙形态的身体，通体浅蓝色，有一双蓝色眼睛，眼睛上方有着大大的翼状薄膜，肚皮是白色的，身体两侧各有一个菱形的宝石状部分。它的脖子很长，很多现实的草食性恐龙都有这般脖子很长的特征，而尾巴则相对比较短，呈四肢行走。在對戰中如果打敗冰雪龍，牠頭上的肉鰭會變為淺藍色的，與牠互动接觸則會變為青綠色的。",
+  "baseStats": {
+    "values": {
+      "hp": 77,
+      "attack": 59,
+      "defense": 50,
+      "specialAttack": 67,
+      "specialDefense": 63,
+      "speed": 46
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 362
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "从１亿年前起就处于冰封状态的身体的一部分复活而来的古代宝可梦。",
+        "zhHant": "從１億年前陷入冰封狀態的身體的一部分復活而來的古代寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "性格慢吞吞的宝可梦。居住在没有怪颚龙等粗暴敌人的寒冷土地上。",
+        "zhHant": "性格溫和的寶可夢。住在沒有怪顎龍等凶暴敵人棲息的寒冷土地上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "从１亿年前起就处于冰封状态的身体的一部分复活而来的古代宝可梦。",
+        "zhHant": "從１億年前陷入冰封狀態的身體的一部分復活而來的古代寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "性格慢吞吞的宝可梦。居住在没有怪颚龙等粗暴敌人的寒冷土地上。",
+        "zhHant": "性格溫和的寶可夢。住在沒有怪顎龍等凶暴敵人棲息的寒冷土地上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "曾栖息在古代寒冷的土地上。据说，冰雪龙鸣叫的时候，夜空中会出现极光。",
+        "zhHant": "曾經棲息在古代的寒冷地帶。據說當冰雪龍發出鳴叫時，夜空中就會出現極光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "虽然复原成功了，但由于现在的环境过热，被认为无法长期生存。",
+        "zhHant": "雖然從化石中復原成功，但因為現代的環境太熱了，被認為無法長久生存。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "从化石中成功复原。曾经在没什么天敌的寒冷地区群居。",
+        "zhHant": "從化石復原成功的寶可夢。曾經群居在天敵不多的寒冷地區。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "已经灭绝的古代宝可梦。有时候它还会以冰封的状态被发现喔。",
+        "zhHant": "已經滅絕的古代寶可夢。有時候還會以冰封狀態被發現喔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "从１亿年前起就处于冰封状态的身体的一部分复活而来的古代宝可梦。",
+        "zhHant": "從１億年前陷入冰封狀態的身體的一部分復活而來的古代寶可夢。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "冰雪龙",
+        "sprite": "698Amaura",
+        "types": [
+          "rock",
+          "ice"
+        ],
+        "typeNames": [
+          "岩石",
+          "冰"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "冰雪巨龙",
+        "sprite": "699Aurorus",
+        "types": [
+          "rock",
+          "ice"
+        ],
+        "typeNames": [
+          "岩石",
+          "冰"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 39,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "amaura-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ＰＧＬ的冰雪龙",
+      "levelText": "10",
+      "originalTrainer": "ＰＧＬ",
+      "games": "ORAS",
+      "region": "所有版本",
+      "period": "2015年3月31日~2015年5月31日",
+      "details": "降雪",
+      "contextLabels": [
+        "岩石",
+        "冰"
+      ],
+      "fields": [
+        "ＰＧＬ的冰雪龙",
+        "10",
+        "ＰＧＬ",
+        "ORAS",
+        "所有版本",
+        "2015年3月31日~2015年5月31日",
+        "降雪"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "698Amaura Dream.png",
+    "698Amaura Dream 1.png",
+    "698Amaura Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 77,
+      "attack": 59,
+      "defense": 50,
+      "specialAttack": 67,
+      "specialDefense": 63,
+      "speed": 46
+    },
+    "baseStatTotal": 362,
+    "abilityPool": [
+      "冰冻皮肤",
+      "降雪"
+    ],
+    "speciesTags": [
+      "fossil",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "冰雪龙",
+    "sourceName": "0698-amaura.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

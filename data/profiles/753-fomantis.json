@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "fomantis",
+  "nationalDex": 753,
+  "pageTitle": "伪螳草",
+  "names": {
+    "zh": "偽螳草",
+    "ja": "カリキリ",
+    "en": "Fomantis"
+  },
+  "category": "镰草宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 0.3,
+  "weightKg": 1.5,
+  "abilities": [
+    {
+      "name": "叶子防守",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "唱反调",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物"
+  ],
+  "catchRate": 190,
+  "baseExperience": 50,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "粉红",
+  "summary": "伪螳草有着粉紅色的小身體和小臉，頭頂上有類似草冠的綠綠的東西，頸部有綠色的葉子，手掌呈白色，一雙腿之間有一條深粉紅色的間條，眼珠也是深粉紅色的。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 55,
+      "defense": 35,
+      "specialAttack": 50,
+      "specialDefense": 35,
+      "speed": 35
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 250
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "白天的时候，沐浴着阳光睡觉。到了晚上就会开始走动，寻找更安全的睡床。",
+        "zhHant": "白天的時候，一邊沐浴陽光一邊睡覺。到了晚上就會為尋找更安全的睡床而走出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "会发出清爽而又甘甜的香味。在伪螳草藏匿的草丛里，经常聚集着萌虻。",
+        "zhHant": "會發出清爽而甘甜的香味。萌虻經常聚集在偽螳草藏匿的草叢裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "太阳升起后，就会展开４片叶子进行日光浴。会从头顶发出好闻的味道哦。",
+        "zhHant": "太陽出來時，會張開４片葉子來做日光浴。會從頭頂發出宜人的香味。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "非常喜欢阳光。通过充分地沐浴阳光，颜色会长得很鲜艳。",
+        "zhHant": "最喜歡太陽光。會透過充分沐浴陽光，讓自己長得色彩鮮豔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "由于沐浴阳光后会发出甜甜的香味，虫宝可梦会聚集过来。",
+        "zhHant": "沐浴陽光後就會散發出甘甜迷人的香味，因此蟲寶可夢會被吸引而來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "白天沐浴阳光，呼呼大睡。到了半夜才醒来并开始活动。",
+        "zhHant": "白天時會沐浴著陽光酣酣睡覺。到了半夜才會醒來活動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "非常讨厌在睡午觉时被打扰。会用通过日光浴储存的能量放射出光束。",
+        "zhHant": "極度厭惡睡午覺的時候遭到打擾。會用日光浴儲存的能量放射出光束。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "有很多训练家会给伪螳草它专用的花盆，好让它能平静地享受日光浴。",
+        "zhHant": "有很多訓練家會給牠偽螳草專用的花盆，好讓牠能平靜地享受日光浴。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "伪螳草",
+        "sprite": "753Fomantis",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "兰螳花",
+        "sprite": "754Lurantis",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 34,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "753Fomantis Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 55,
+      "defense": 35,
+      "specialAttack": 50,
+      "specialDefense": 35,
+      "speed": 35
+    },
+    "baseStatTotal": 250,
+    "abilityPool": [
+      "叶子防守",
+      "唱反调"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "伪螳草",
+    "sourceName": "0753-fomantis.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

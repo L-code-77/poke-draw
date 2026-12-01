@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "wailmer",
+  "nationalDex": 320,
+  "pageTitle": "吼吼鲸",
+  "names": {
+    "zh": "吼吼鲸",
+    "ja": "ホエルコ",
+    "en": "Wailmer"
+  },
+  "category": "球鲸宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 2,
+  "weightKg": 130,
+  "abilities": [
+    {
+      "name": "水幕",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "迟钝",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "压迫感",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "水中2"
+  ],
+  "catchRate": 125,
+  "baseExperience": 137,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "吼吼鲸为球形的鯨魚，外型為鬚鯨。它会张着嘴游泳，将食物连同海水一起吃下去，不要的水会从鼻子里喷出来舍弃。每天要吃一吨弱丁鱼这样的食物。",
+  "baseStats": {
+    "values": {
+      "hp": 130,
+      "attack": 70,
+      "defense": 35,
+      "specialAttack": 70,
+      "specialDefense": 35,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 400
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "它是很喜欢将体内储存的海水，从眼睛上面的鼻孔中喷出来吓唬人的宝可梦。",
+        "zhHant": "最喜歡將體內儲存的海水從眼睛上方的鼻孔中噴出來嚇唬人的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "体内储存了海水后，就会变得像球一样能从地面上弹跳起来。储存的海水越多跳得也就越高。",
+        "zhHant": "體內儲存了海水後，就會變得像球一樣能在地面上彈跳。儲存的海水越多就能跳得越高。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "虽然平时是住在海里的宝可梦，不过只是短时间的话也可以在陆地生活。如果身体干燥的话就会很没有精神。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "喝入大量的海水之后，身体会鼓成像球一样。每天要吃掉１吨的食物。",
+        "zhHant": "喝入大量的海水之後，身體會鼓成像球一樣。每天要吃掉１噸的食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "天晴时会游上沙滩，像球一样弹跳着玩耍。通过鼻子把水喷得很高。",
+        "zhHant": "天氣晴朗時會游上沙灘，像球一樣彈跳著玩耍。會用鼻子讓水噴湧而出。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "会像球一样弹跳着玩耍。喝的海水越多弹得也就越高。",
+        "zhHant": "會像球一樣彈跳著玩耍。吞下越多的海水就能彈跳得越高。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "天晴时会游上沙滩，像球一样弹跳着玩耍。通过鼻子把水喷得很高。",
+        "zhHant": "天氣晴朗時會游上沙灘，像球一樣彈跳著玩耍。會用鼻子讓水噴湧而出。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "每天要吃１吨的食物。会通过鼻子将储存的海水猛地喷出来玩。",
+        "zhHant": "每天要吃１噸的食物。玩耍的時候會用鼻子將儲存的海水猛地噴出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会像球一样弹跳着玩耍。喝的海水越多弹得也就越高。",
+        "zhHant": "會像球一樣彈跳著玩耍。吞下越多的海水就能彈跳得越高。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "每天要吃１吨的食物。会通过鼻子将储存的海水猛地喷出来玩。",
+        "zhHant": "每天要吃１噸的食物。玩耍的時候會用鼻子將儲存的海水猛地噴出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "它是很喜欢将体内储存的海水，从眼睛上面的鼻孔中喷出来吓唬人的宝可梦。",
+        "zhHant": "最喜歡將體內儲存的海水從眼睛上方的鼻孔中噴出來嚇唬人的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "体内储存了海水后，就会变得像球一样能从地面上弹跳起来。储存的海水越多跳得也就越高。",
+        "zhHant": "體內儲存了海水後，就會變得像球一樣能在地面上彈跳。儲存的海水越多就能跳得越高。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "喜欢吓人。喝入海水鼓成球一样，弹跳着玩。",
+        "zhHant": "很喜歡嚇人。會喝海水把肚子撐得跟球一樣來玩彈跳遊戲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "把喝入的海水从眼睛上方的鼻孔中喷出来吸引他人。每天要吃１吨弱丁鱼。",
+        "zhHant": "把喝入的海水從眼睛上方的鼻孔中噴出來吸引他人。每天要吃１噸弱丁魚。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "会张着嘴游泳，将食物连同海水一起吃下去。不要的水会从鼻子里喷出来舍弃。",
+        "zhHant": "會張著嘴巴游泳，把食物連同海水一起吃下去。不要的水會從鼻子噴出去捨棄掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "在极其偶然的情况下它们会群体冲上沙滩，据说这是源自它们远古时代居住在陆地时的习性。",
+        "zhHant": "在極少數情況下，吼吼鯨的群體會衝上沙灘。據說這是源自牠們在遠古時代棲息於陸地上的習性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "把喝入的海水从眼睛上方的鼻孔中喷出来吸引他人。每天要吃１吨弱丁鱼。",
+        "zhHant": "把喝入的海水從眼睛上方的鼻孔中噴出來吸引他人。每天要吃１噸弱丁魚。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "喝入大量的海水之后，身体会鼓成像球一样。每天要吃掉１吨的食物。",
+        "zhHant": "喝入大量的海水之後，身體會鼓成像球一樣。每天要吃掉１噸的食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "天晴时会游上沙滩，像球一样弹跳着玩耍。通过鼻子把水喷得很高。",
+        "zhHant": "天氣晴朗時會游上沙灘，像球一樣彈跳著玩耍。會用鼻子讓水噴湧而出。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "吼吼鲸",
+        "sprite": "320Wailmer",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "吼鲸王",
+        "sprite": "321Wailord",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 40,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "320Wailmer Dream.png",
+    "320Wailmer Dream 1.png",
+    "320Wailmer Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 130,
+      "attack": 70,
+      "defense": 35,
+      "specialAttack": 70,
+      "specialDefense": 35,
+      "speed": 60
+    },
+    "baseStatTotal": 400,
+    "abilityPool": [
+      "水幕",
+      "迟钝",
+      "压迫感"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "吼吼鲸",
+    "sourceName": "0320-wailmer.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

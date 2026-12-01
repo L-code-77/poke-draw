@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "mudkip",
+  "nationalDex": 258,
+  "pageTitle": "水跃鱼",
+  "names": {
+    "zh": "水跃鱼",
+    "ja": "ミズゴロウ",
+    "en": "Mudkip"
+  },
+  "category": "沼鱼宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 0.4,
+  "weightKg": 7.6,
+  "abilities": [
+    {
+      "name": "激流",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "湿气",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "水中1"
+  ],
+  "catchRate": 45,
+  "baseExperience": 65,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "水跃鱼拥有黏滑的蓝色皮肤和小巧灵活的身材。头上高立的鳍、两边显眼的橙色腮瓣以及巨大的尾鳍都给人深刻的印象。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 70,
+      "defense": 50,
+      "specialAttack": 50,
+      "specialDefense": 50,
+      "speed": 40
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 310
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "头上的鳍是非常灵敏的雷达。可以不靠眼睛，从水或空气的流动中探测周围的情况。",
+        "zhHant": "頭上的鰭是非常靈敏的雷達。可以不靠眼睛，從水或空氣的流動中感知周圍的狀況。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "在水里时会用脸颊上的腮呼吸。如果遇到危险，会发挥出惊人的力量，能击碎比自己身体还大的岩石。",
+        "zhHant": "在水中會用臉頰上的腮呼吸。如果遇到危險，就會發揮出能擊碎比自己身體還大的岩石的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在陆地上，会用4只脚用力蹬地，发挥出举起巨大岩石的力量。会把身体埋在水边的泥土里睡觉。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "会用头上的鳍感知水流，从而了解周围的情况。有着能举起岩石的力量。",
+        "zhHant": "會用頭上的鰭感知水流，藉此了解周圍的狀況。是個能舉起岩石的大力士。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "拥有能粉碎巨大岩石的力量。会把自己的身体埋在河底的泥土中休息。",
+        "zhHant": "擁有能擊碎巨大岩石的力量。會把身體埋進河底的泥巴裡休息。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会用头上的鳍感知水流，从而了解周围的情况。有着能举起岩石的力量。",
+        "zhHant": "會用頭上的鰭感知水流，藉此了解周圍的狀況。是個能舉起岩石的大力士。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "如果用大大的尾鳍划水的话，速度就会快速提升。身体虽小却充满了力量。",
+        "zhHant": "如果用大大的尾鰭划水，速度就會快速提升。身體雖小卻很有力氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会用头上的鳍感知水流，从而了解周围的情况。有着能举起岩石的力量。",
+        "zhHant": "會用頭上的鰭感知水流，藉此了解周圍的狀況。是個能舉起岩石的大力士。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "如果用大大的尾鳍划水的话，速度就会快速提升。身体虽小却充满了力量。",
+        "zhHant": "如果用大大的尾鰭划水，速度就會快速提升。身體雖小卻很有力氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会用头上的鳍感知水流，从而了解周围的情况。有着能举起岩石的力量。",
+        "zhHant": "會用頭上的鰭感知水流，藉此了解周圍的狀況。是個能舉起岩石的大力士。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "头上的鳍是非常灵敏的雷达。可以不靠眼睛，从水或空气的流动中探测周围的情况。",
+        "zhHant": "頭上的鰭是非常靈敏的雷達。可以不靠眼睛，從水或空氣的流動中感知周圍的狀況。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "在水里时会用脸颊上的腮呼吸。如果遇到危险，会发挥出惊人的力量，能击碎比自己身体还大的岩石。",
+        "zhHant": "在水中會用臉頰上的腮呼吸。如果遇到危險，就會發揮出能擊碎比自己身體還大的岩石的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会用头上的鳍感知水流，从而了解周围的情况。有着能举起岩石的力量。",
+        "zhHant": "會用頭上的鰭感知水流，藉此了解周圍的狀況。是個能舉起岩石的大力士。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "拥有能粉碎巨大岩石的力量。会把自己的身体埋在河底的泥土中休息。",
+        "zhHant": "擁有能擊碎巨大岩石的力量。會把身體埋進河底的泥巴裡休息。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "如果用大大的尾鳍划水的话，速度就会快速提升。身体虽小却充满了力量。",
+        "zhHant": "如果用大大的尾鰭划水，速度就會快速提升。身體雖小卻很有力氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会用头上的鳍感知水流，从而了解周围的情况。有着能举起岩石的力量。",
+        "zhHant": "會用頭上的鰭感知水流，藉此了解周圍的狀況。是個能舉起岩石的大力士。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "水跃鱼",
+        "sprite": "258Mudkip",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "沼跃鱼",
+        "sprite": "259Marshtomp",
+        "types": [
+          "water",
+          "ground"
+        ],
+        "typeNames": [
+          "水",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "巨沼怪",
+        "sprite": "260Swampert",
+        "types": [
+          "water",
+          "ground"
+        ],
+        "typeNames": [
+          "水",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "mudkip-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的水跃鱼",
+      "levelText": "10",
+      "originalTrainer": "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2005年11月26日~2005年12月11日",
+      "details": "雄性",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的水跃鱼",
+        "10",
+        "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2005年11月26日~2005年12月11日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "mudkip-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦黑白指南的水跃鱼",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "日版",
+      "period": "2010年11月24日~2011年8月31日",
+      "details": "雄性",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "宝可梦黑白指南的水跃鱼",
+        "10",
+        "主角",
+        "BW",
+        "日版",
+        "2010年11月24日~2011年8月31日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "258Mudkip Dream.png",
+    "258Mudkip Dream 1.png",
+    "258Mudkip Dream 2.png",
+    "258Mudkip Dream 3.png",
+    "258Mudkip Dream 4.png",
+    "258Mudkip Dream 5.png",
+    "258Mudkip Dream 6.png",
+    "258Mudkip Dream 7.png",
+    "258Mudkip Dream 8.png",
+    "258Mudkip Dream 9.png",
+    "258Mudkip Dream 10.png",
+    "258Mudkip Dream 11.png",
+    "258Mudkip Dream 12.png",
+    "258Mudkip Dream 13.png",
+    "258Mudkip Dream 14.png",
+    "258Mudkip Dream 15.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 70,
+      "defense": 50,
+      "specialAttack": 50,
+      "specialDefense": 50,
+      "speed": 40
+    },
+    "baseStatTotal": 310,
+    "abilityPool": [
+      "激流",
+      "湿气"
+    ],
+    "speciesTags": [
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "水跃鱼",
+    "sourceName": "0258-mudkip.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

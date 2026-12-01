@@ -1,0 +1,438 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "clefable",
+  "nationalDex": 36,
+  "pageTitle": "皮可西",
+  "names": {
+    "zh": "皮可西",
+    "ja": "ピクシー",
+    "en": "Clefable"
+  },
+  "category": "妖精宝可梦",
+  "types": [
+    "fairy"
+  ],
+  "typeNames": [
+    "妖精"
+  ],
+  "heightM": 1.3,
+  "weightKg": 40,
+  "abilities": [
+    {
+      "name": "迷人之躯",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "魔法防守",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "纯朴",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "妖精"
+  ],
+  "catchRate": 25,
+  "baseExperience": 129,
+  "eggCycles": 10,
+  "genderCode": 191,
+  "color": "粉红",
+  "summary": "皮可西是粉色的星形宝可梦，两足行走，有着卷卷的尾巴。牠长着长长的尖耳朵，耳尖是黑色的。它黑色的小眼睛旁边有着皱纹，头上的卷毛较长。它翅膀也变得更大，每个有三个尖。",
+  "baseStats": {
+    "values": {
+      "hp": 95,
+      "attack": 70,
+      "defense": 73,
+      "specialAttack": 95,
+      "specialDefense": 90,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 483
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "耳朵非常好，连１公里外针落地的声音都能听得一清二楚。",
+        "zhHant": "聽覺靈敏，連１公里以外針落地的聲音都能夠分辨得一清二楚。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "妖精的一种，极少出现在人前。察觉到有人存在后，好像就会立刻逃走。",
+        "zhHant": "妖精的一種，極少出現在人類面前。一感覺到有人就會立刻逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "妖精的一种。似乎非常珍惜自己的世界，很少在人类面前现身。",
+        "zhHant": "妖精的一種。似乎非常珍惜自己的世界，很少在人們面前現身。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "因为無論是多遠的聲音都能清楚辨別，所以平常牠都會躲在安靜的地方。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "因为耳力極好之故，無論多遙遠的聲音都能清楚辨別，所以平時喜歡躲在安靜的場所。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "妖精的一种，不喜欢被人看见自己的身影。据说生活在幽静的深山里。",
+        "zhHant": "妖精的一種。不喜歡被看見身影。據說是住在寧靜的深山裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "会用翅膀像飞一样跳着走。就算要在水面上行走也没问题。会在寂静的月夜漫步湖上。",
+        "zhHant": "會用翅膀像飛一樣地跳著走。就算要在水面上行走也沒問題。會在寂靜的月夜漫步湖上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "耳朵非常好，连１公里外针落地的声音都能听得一清二楚。",
+        "zhHant": "聽覺靈敏，連１公里以外針落地的聲音都能夠分辨得一清二楚。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "妖精的一种，极少出现在人前。察觉到有人存在后，好像就会立刻逃走。",
+        "zhHant": "妖精的一種，極少出現在人類面前。一感覺到有人就會立刻逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "极少在人类面前现身。据说会被满月所吸引，来到杳无人影的湖上玩耍。",
+        "zhHant": "很少在人們面前現身。據說會被滿月吸引，在杳無人煙的湖泊玩耍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "有着连１公里外针落地的声音都能听见的优秀耳朵。住在宁静的深山里。",
+        "zhHant": "有著連１公里外針落地的聲音都聽得到的優秀耳朵。住在寧靜的深山裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "非常机警，很少会被人看到。耳朵能听到一公里外掉了一根针的声音。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "因为無論是多遠的聲音都能清楚辨別，所以平常牠都會躲在安靜的地方。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "因为耳力極好之故，無論多遙遠的聲音都能清楚辨別，所以平時喜歡躲在安靜的場所。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "非常机警，很少会被人看到。耳朵能听到一公里外掉了一根针的声音。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "听觉灵敏，连１公里以外针落地的声音都听得见，因此平时会待在安静的地方。",
+        "zhHant": "聽覺靈敏，連１公里以外針落地的聲音都聽得見，因此平時會待在安靜的地方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "有着连１公里外针落地的声音都能听见的优秀耳朵。住在宁静的深山里。",
+        "zhHant": "有著連１公里外針落地的聲音都聽得到的優秀耳朵。住在寧靜的深山裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "妖精的一种，极少出现在人前。察觉到有人存在后，好像就会立刻逃走。",
+        "zhHant": "妖精的一種，極少出現在人類面前。一感覺到有人就會立刻逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "会用翅膀像飞一样跳着走。就算要在水面上行走也没问题。会在寂静的月夜漫步湖上。",
+        "zhHant": "會用翅膀像飛一樣地跳著走。就算要在水面上行走也沒問題。會在寂靜的月夜漫步湖上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "不喜欢在人面前现身。喜欢群居在深山里静静地生活。",
+        "zhHant": "不喜歡在人面前現身。喜歡群居在深山裡靜靜地生活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "据说，如果看到一对皮可西蹦蹦跳跳的样子，就能获得幸福的婚姻。",
+        "zhHant": "據說，如果看到一對皮可西蹦蹦跳跳的樣子，就能獲得幸福的婚姻。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "连１公里外针落地的声音都能听到，所以它生活在鲜有人或宝可梦出入的深山里。",
+        "zhHant": "由於連１公里外針落地的聲音也能聽見，所以牠生活在很少有人或寶可夢出現的深山裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "也有科学家认为，它之所以会在满月的晚上盯着夜空看，是因为它患上了思乡病。",
+        "zhHant": "也有科學家認為，牠之所以會在滿月的晚上盯著夜空看，是因為牠在想家。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "妖精的一种。似乎非常珍惜自己的世界，很少在人类面前现身。",
+        "zhHant": "妖精的一種。似乎非常珍惜自己的世界，很少在人們面前現身。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "妖精的一种，极少出现在人前。察觉到有人存在后，好像就会立刻逃走。",
+        "zhHant": "妖精的一種。極少出現在人類面前。一感覺到有人就會立刻逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "听觉灵敏，连１公里以外针落地的声音都听得见，因此平时会待在安静的地方。",
+        "zhHant": "聽覺靈敏，連１公里以外針落地的聲音都聽得見，因此平時會待在安靜的地方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "极少在人类面前现身。据说会被满月所吸引，来到杳无人影的湖上玩耍。",
+        "zhHant": "很少在人們面前現身。據說會被滿月吸引，在杳無人煙的湖泊玩耍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "有着连１公里外针落地的声音都能听见的优秀耳朵。住在宁静的深山里。",
+        "zhHant": "有著連１公里外針落地的聲音都聽得到的優秀耳朵。住在寧靜的深山裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "传说中，它会在寂静的月夜里侧耳倾听月亮上伙伴们的声音。那身影就仿佛是思念着远方故乡的本人。",
+        "zhHant": "傳說中，牠會在寂靜的月夜裡側耳傾聽月亮上夥伴們的聲音。那身影就彷彿是思念遠方故鄉的吾人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "妖精的一种，不喜欢被人看见自己的身影。据说生活在幽静的深山里。",
+        "zhHant": "妖精的一種。不喜歡被看見身影。據說是住在寧靜的深山裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "耳朵非常好，连１公里外针落地的声音都能听得一清二楚。",
+        "zhHant": "聽覺靈敏，連１公里以外針落地的聲音都能夠分辨得一清二楚。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "妖精的一种，极少出现在人前。察觉到有人存在后，好像就会立刻逃走。",
+        "zhHant": "妖精的一種，極少出現在人類面前。一感覺到有人就會立刻逃走。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Baby",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "皮宝宝",
+        "sprite": "173Cleffa",
+        "types": [
+          "fairy"
+        ],
+        "typeNames": [
+          "妖精"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "皮皮",
+        "sprite": "035Clefairy",
+        "types": [
+          "fairy"
+        ],
+        "typeNames": [
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "皮可西",
+        "sprite": "036Clefable",
+        "types": [
+          "fairy"
+        ],
+        "typeNames": [
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "clefable-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年9月17日~2020年9月20日",
+      "details": null,
+      "contextLabels": [
+        "妖精",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年9月17日~2020年9月20日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "036Clefable.png",
+    "036Clefable-Mega.png",
+    "036Clefable Dream.png",
+    "036Clefable-Mega Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 95,
+      "attack": 70,
+      "defense": 73,
+      "specialAttack": 95,
+      "specialDefense": 90,
+      "speed": 60
+    },
+    "baseStatTotal": 483,
+    "abilityPool": [
+      "迷人之躯",
+      "魔法防守",
+      "纯朴"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "皮可西",
+    "sourceName": "0036-clefable.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

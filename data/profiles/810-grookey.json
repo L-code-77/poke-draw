@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "grookey",
+  "nationalDex": 810,
+  "pageTitle": "敲音猴",
+  "names": {
+    "zh": "敲音猴",
+    "ja": "サルノリ",
+    "en": "Grookey"
+  },
+  "category": "小猴宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 0.3,
+  "weightKg": 5,
+  "abilities": [
+    {
+      "name": "茂盛",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "青草制造者",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "植物"
+  ],
+  "catchRate": 45,
+  "baseExperience": 62,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "绿",
+  "summary": "敲音猴拥有绿色的身躯，四肢末端则为橘红色。其尾巴与耳朵呈棕色，脸庞上则有着米黄色的眼眶与橘红色的嘴廓。敲音猴的头顶另有一株形似绿叶的构造，其中串着一根木棍，且有5隻手指與3隻腳趾。绿色的体毛能够利用阳光来生成能量。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 65,
+      "defense": 50,
+      "specialAttack": 40,
+      "specialDefense": 40,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 310
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "当它用特别的木棒敲奏时，能够给予花草活力的力量就会变成音波扩散开来。",
+        "zhHant": "當牠用特別的木棒敲奏時，能夠給予花草活力的力量就會變成音波擴散開來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会用木棒连续击打来攻击。在以飞快的速度击打的同时，情绪也会变得越来越高涨。",
+        "zhHant": "會用木棒連續擊打來攻擊。在以飛快的速度擊打的同時，情緒也會變得越來越高漲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "拿着的木棒在沐浴了来自敲音猴体内的能量后，坚硬度和柔韧度都有了提升。",
+        "zhHant": "手中的木棒因為沐浴著來自敲音猴體內的能量，於是變得更加堅硬且柔韌。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "在用木棒敲打各种东西的过程中变得越来越愉快，节奏也会变得越来越好。",
+        "zhHant": "用木棒見到什麼就敲什麼，隨著牠越敲越覺得開心，節奏感也變得越來越好。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "敲音猴",
+        "sprite": "810Grookey",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "啪咚猴",
+        "sprite": "811Thwackey",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "轰擂金刚猩",
+        "sprite": "812Rillaboom",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "grookey-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "《宝可梦 剑／盾》连动纪念的敲音猴",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "HOME",
+      "region": "所有版本",
+      "period": "2020年6月2日~至今",
+      "details": "雄性，固执，青草制造者",
+      "contextLabels": [
+        "草"
+      ],
+      "fields": [
+        "《宝可梦 剑／盾》连动纪念的敲音猴",
+        "5",
+        "主角",
+        "HOME",
+        "所有版本",
+        "2020年6月2日~至今",
+        "雄性，固执，青草制造者"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "810Grookey Dream.png",
+    "810Grookey Dream 1.png",
+    "810Grookey Dream 2.png",
+    "810Grookey Dream 3.png",
+    "810Grookey Dream 4.png",
+    "810Grookey Dream 5.png",
+    "810Grookey Dream 6.png",
+    "810Grookey Dream 7.png",
+    "810Grookey Dream 8.png",
+    "810Grookey Dream 9.png",
+    "810Grookey Dream 10.png",
+    "810Grookey Dream 11.png",
+    "810Grookey Dream 12.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 65,
+      "defense": 50,
+      "specialAttack": 40,
+      "specialDefense": 40,
+      "speed": 65
+    },
+    "baseStatTotal": 310,
+    "abilityPool": [
+      "茂盛",
+      "青草制造者"
+    ],
+    "speciesTags": [
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "敲音猴",
+    "sourceName": "0810-grookey.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

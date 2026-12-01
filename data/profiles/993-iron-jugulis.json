@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "iron-jugulis",
+  "nationalDex": 993,
+  "pageTitle": "铁脖颈",
+  "names": {
+    "zh": "鐵脖頸",
+    "ja": "テツノコウベ",
+    "en": "Iron Jugulis"
+  },
+  "category": "悖谬宝可梦",
+  "types": [
+    "dark",
+    "flying"
+  ],
+  "typeNames": [
+    "恶",
+    "飞行"
+  ],
+  "heightM": 1.3,
+  "weightKg": 111,
+  "abilities": [
+    {
+      "name": "夸克充能",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 30,
+  "baseExperience": null,
+  "eggCycles": 50,
+  "genderCode": 255,
+  "color": "蓝",
+  "summary": "在帕底亚某处被人目击与三首恶龙相似的铁脖颈，据说它会放射高能将建筑物彻底破坏，随后仿佛寻求下一个目标般飞走不见。有传闻认为，由于该物体集合了三首恶龙的凶暴和机械的冷酷，因此可能是机械与三首恶龙的结合体。<!--",
+  "baseStats": {
+    "values": {
+      "hp": 94,
+      "attack": 80,
+      "defense": 86,
+      "specialAttack": 122,
+      "specialDefense": 80,
+      "speed": 108
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 570
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "它与超自然杂志曾报道过的宝可梦很相似。报道中的宝可梦是爱上机器人的三首恶龙所生的孩子。",
+        "zhHant": "牠與超自然雜誌曾報導過的寶可夢很相似。報導中的寶可夢是愛上機器人的三首惡龍所生的孩子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "古老的书籍中所记载的叫做铁脖颈的物体说不定就是这只宝可梦。",
+        "zhHant": "古書裡所記載的叫做鐵脖頸的物體，說不定就是這隻寶可夢。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "铁脖颈",
+        "sprite": "993Iron Jugulis",
+        "types": [
+          "dark",
+          "flying"
+        ],
+        "typeNames": [
+          "恶",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "iron-jugulis-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "COROCORO的铁脖颈",
+      "levelText": "75",
+      "originalTrainer": "コロコロ",
+      "games": "SV",
+      "region": "日本",
+      "period": "2024年1月15日~2024年3月14日",
+      "details": null,
+      "contextLabels": [
+        "恶",
+        "飞行"
+      ],
+      "fields": [
+        "COROCORO的铁脖颈",
+        "75",
+        "コロコロ",
+        "SV",
+        "日本",
+        "2024年1月15日~2024年3月14日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "iron-jugulis-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "精选特辑！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "V",
+      "region": null,
+      "period": "2024年1月26日~2024年1月29日",
+      "details": null,
+      "contextLabels": [
+        "恶",
+        "飞行"
+      ],
+      "fields": [
+        "V",
+        "精选特辑！",
+        "随机",
+        "2024年1月26日~2024年1月29日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "993Iron Jugulis Dream.png",
+    "993Iron Jugulis Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 94,
+      "attack": 80,
+      "defense": 86,
+      "specialAttack": 122,
+      "specialDefense": 80,
+      "speed": 108
+    },
+    "baseStatTotal": 570,
+    "abilityPool": [
+      "夸克充能"
+    ],
+    "speciesTags": [
+      "paradox",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "铁脖颈",
+    "sourceName": "0993-iron-jugulis.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

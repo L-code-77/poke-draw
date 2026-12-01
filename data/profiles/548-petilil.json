@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "petilil",
+  "nationalDex": 548,
+  "pageTitle": "百合根娃娃",
+  "names": {
+    "zh": "百合根娃娃",
+    "ja": "チュリネ",
+    "en": "Petilil"
+  },
+  "category": "根茎宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 0.5,
+  "weightKg": 6.6,
+  "abilities": [
+    {
+      "name": "叶绿素",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "我行我素",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "叶子防守",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物"
+  ],
+  "catchRate": 190,
+  "baseExperience": 56,
+  "eggCycles": 20,
+  "genderCode": 254,
+  "color": "绿",
+  "summary": "百合根娃娃身体大部分是绿色的。圆形的头和条纹使牠看起来像洋葱一类植物的球根。牠头上长有三根椭圆形的叶子，白色的臉蛋上看起来没有鼻子或嘴，只有一雙细长的褐色竖卵形的眼睛。牠的脖子上有绿色的托叶，下方的身体有五个粗短的桩，其中两个像是手臂，两个像是腿。百合根娃娃只有雌性，也没有对应的雄性宝可梦与牠配对。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 35,
+      "defense": 50,
+      "specialAttack": 70,
+      "specialDefense": 50,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 280
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "头上的叶子咬起来非常苦。但是具有缓解身体疲劳，恢复精神的效果。",
+        "zhHant": "頭上的葉子咬起來非常苦。但是有著緩解身體疲勞，恢復精神的效果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "因为非常喜欢水分和营养充足的土壤，所以百合根娃娃居住的土地，作物生长旺盛。",
+        "zhHant": "喜歡水分及營養充足的土地。因此有百合根娃娃居住的土地，農作物就會生長興旺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "头上的叶子就算落了也会立马长回来。叶子的味道很苦，但用来一咬就能瞬间恢复精神。",
+        "zhHant": "頭上的葉子就算掉了也會立刻長回來。葉子味道很苦，但拿來嚼卻能瞬間恢復精神。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "头上的叶子咬起来非常苦。但是具有缓解身体疲劳，恢复精神的效果。",
+        "zhHant": "頭上的葉子咬起來非常苦，但是有著緩解身體疲勞，恢復精神的效果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "因为非常喜欢水分和营养充足的土壤，所以百合根娃娃居住的土地，作物生长旺盛。",
+        "zhHant": "喜歡水分及營養充足的土地。因此有百合根娃娃居住的土地，農作物就會生長興旺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "头上的叶子咬起来非常苦。但是具有缓解身体疲劳，恢复精神的效果。",
+        "zhHant": "頭上的葉子咬起來非常苦，但是有著緩解身體疲勞，恢復精神的效果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "因为非常喜欢水分和营养充足的土壤，所以百合根娃娃居住的土地，作物生长旺盛。",
+        "zhHant": "喜歡水分及營養充足的土地。因此有百合根娃娃居住的土地，農作物就會生長興旺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "头上的叶子苦得让人头晕眼花，但是对疲惫的身体很有效果。如果煎服饮用会更有效。",
+        "zhHant": "頭上的葉子味道苦得讓人頭昏，但是對疲倦的身體很有效果。如果煎服飲用會更有效。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "如果时不时修剪叶子，就会长成圆鼓鼓很华丽的样子。",
+        "zhHant": "如果偶爾修剪葉子，就會長成圓鼓鼓很華麗的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "如果利用阳光晒干它头上的叶子，再煎煮后饮用，会马上变得有活力，在老年人中很受欢迎。",
+        "zhHant": "把牠頭上的葉子放在太陽下曬乾，煎煮之後服用就能回復精力，因此很受老年人的喜愛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "很喜欢干净的水和土壤。如果栖息地的环境变差，就会群体迁移到新的地方去。",
+        "zhHant": "喜歡乾淨的水和土壤。如果棲息地的環境變差，就會成群遷移到新的地方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会出现在清澈的水边。用它头上的叶子煮出的汤有时会被作为驱虫剂使用。",
+        "zhHant": "會出現在乾淨的水邊。用牠頭上的葉子熬出的汁有時會被當作除蟲劑使用。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "叶子的颜色越深就越健康。有时也会在被精心照料过的田地或花坛里定居下来。",
+        "zhHant": "葉子的顏色越深就越健康。有時也會在整理得很好的田地或花壇定居下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "头上的叶片是人们爱用的药材。在太阳下晒干后煎煮服用，虽然味苦但能有效地消除疲劳。",
+        "zhHant": "頭上的葉片是人們愛用的藥材。在太陽下曬乾後煎煮服用，雖然味苦但能有效地消除疲勞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "头上的叶子就算落了也会立马长回来。叶子的味道很苦，但用来一咬就能瞬间恢复精神。",
+        "zhHant": "頭上的葉子就算掉了也會立刻長回來。葉子味道很苦，但拿來嚼卻能瞬間恢復精神。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "如果时不时修剪叶子，就会长成圆鼓鼓很华丽的样子。",
+        "zhHant": "如果偶爾修剪葉子，就會長成圓鼓鼓很華麗的樣子。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "百合根娃娃",
+        "sprite": "548Petilil",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "裙儿小姐",
+        "sprite": "549Lilligant",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "548Petilil Dream.png",
+    "548Petilil Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 35,
+      "defense": 50,
+      "specialAttack": 70,
+      "specialDefense": 50,
+      "speed": 30
+    },
+    "baseStatTotal": 280,
+    "abilityPool": [
+      "叶绿素",
+      "我行我素",
+      "叶子防守"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "百合根娃娃",
+    "sourceName": "0548-petilil.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

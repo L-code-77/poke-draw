@@ -1,0 +1,381 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "altaria",
+  "nationalDex": 334,
+  "pageTitle": "七夕青鸟",
+  "names": {
+    "zh": "七夕青鸟",
+    "ja": "チルタリス",
+    "en": "Altaria"
+  },
+  "category": "哼唱宝可梦",
+  "types": [
+    "dragon",
+    "flying"
+  ],
+  "typeNames": [
+    "龙",
+    "飞行"
+  ],
+  "heightM": 1.1,
+  "weightKg": 20.6,
+  "abilities": [
+    {
+      "name": "自然回复",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "无关天气",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行",
+    "龙"
+  ],
+  "catchRate": 45,
+  "baseExperience": 188,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "七夕青鸟拥有天蓝色的身躯，蓬松的翅膀仿佛棉花一般。超级七夕青鸟更像是一团巨大的棉花，它的尾巴变得更长了一些，原本洁白蓬松的羽毛大量分布于背部，不再分布在胸前。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 70,
+      "defense": 90,
+      "specialAttack": 70,
+      "specialDefense": 105,
+      "speed": 80
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 490
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "会混在棉花云里在空中起舞。如果用通透的声音鸣出旋律，就会让听者心醉神迷，仿佛置身梦境。",
+        "zhHant": "會混在雲朵中在空中輕快飛行。當牠用通透的嗓音唱出旋律，聽者就會心醉神迷，彷彿置身夢境。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "会用优美的高音歌唱的宝可梦。能用棉花云一样的翅膀借助上升气流飞向高空。",
+        "zhHant": "會用優美高音歌唱的寶可夢。能用雲朵般的翅膀，藉上升氣流之力飛向天空。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "哼唱出优美的女高音。在蓝天与白云的交界处飞行。能从口中吐出灼热的火球。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "如果在远离人烟的深山中听到了美妙的音色，那就是七夕青鸟的哼唱。"
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "在天空飞翔的身姿看上去就像棉花云一样。会用高音哼唱旋律。",
+        "zhHant": "牠飛在空中的樣子，看起來就像片雲朵。會用高音哼唱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "有了与之心意相通的人时候，会用柔软美丽的翅膀包裹对方轻轻哼唱。"
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "会悠然地飞翔在天空之中。听见七夕青鸟优美的哼唱，就会让人心醉神迷，仿佛置身梦境。",
+        "zhHant": "會悠然地飛翔在天空中。聽見七夕青鳥優美的哼唱，就會心醉神迷，彷彿置身夢境。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "当它有了心意相通的人时，会用柔软又美丽的翅膀轻轻包裹对方并哼唱。",
+        "zhHant": "只要與牠心意相通的人在場，牠就會用柔軟的美麗翅膀輕輕包住對方，哼唱起旋律。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "在晴朗日子里会混在棉花云里自由地在空中飞来飞去，会用优美的高音歌唱。",
+        "zhHant": "在晴朗的日子會混在雲朵中，自在地在空中來回飛行。會用美妙的高音歌唱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会悠然地飞翔在天空之中。听见七夕青鸟优美的哼唱，就会让人心醉神迷，仿佛置身梦境。",
+        "zhHant": "會悠然地飛翔在天空中。聽見七夕青鳥優美的哼唱，就會心醉神迷，彷彿置身夢境。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "在晴朗日子里会混在棉花云里自由地在空中飞来飞去，会用优美的高音歌唱。",
+        "zhHant": "在晴朗的日子會混在雲朵中，自在地在空中來回飛行。會用美妙的高音歌唱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会混在棉花云里在空中起舞。如果用通透的声音鸣出旋律，就会让听者心醉神迷，仿佛置身梦境。",
+        "zhHant": "會混在雲朵中在空中輕快飛行。當牠用通透的嗓音唱出旋律，聽者就會心醉神迷，彷彿置身夢境。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会用优美的高音歌唱的宝可梦。能用棉花云一样的翅膀借助上升气流飞向高空。",
+        "zhHant": "會用優美高音歌唱的寶可夢。能用雲朵般的翅膀，藉上升氣流之力飛向天空。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "一边舒适地在天空中飞翔，一边发出优美的哼唱，让听到之人都为之沉醉。",
+        "zhHant": "會一邊在天空中悠然飛翔，一邊哼唱出令人心醉神迷的美妙旋律。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "虽然性情温顺，但如果被惹怒，就会用尖锐的叫声威吓对方，并且毫不留情地发动进攻。",
+        "zhHant": "性情溫柔，但一旦被激怒，就會用尖銳的叫聲威嚇對方，並且毫不留情地施加攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "在天空飞翔的身姿看上去就像棉花云一样。会用高音哼唱旋律。",
+        "zhHant": "牠飛在空中的樣子，看起來就像片雲朵。會用高音哼唱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "当它有了心意相通的人时，会用柔软又美丽的翅膀轻轻包裹对方并哼唱。",
+        "zhHant": "只要與牠心意相通的人在場，牠就會用柔軟的美麗翅膀輕輕包住對方，哼唱起旋律。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "在晴朗日子里会混在棉花云里自由地在空中飞来飞去，会用优美的高音歌唱。",
+        "zhHant": "在晴朗的日子會混在雲朵中，自在地在空中來回飛行。會用美妙的高音歌唱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会悠然地飞翔在天空之中。听见七夕青鸟优美的哼唱，就会让人心醉神迷，仿佛置身梦境。",
+        "zhHant": "會悠然地飛翔在天空中。聽見七夕青鳥優美的哼唱，就會心醉神迷，彷彿置身夢境。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "青绵鸟",
+        "sprite": "333Swablu",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "七夕青鸟",
+        "sprite": "334Altaria",
+        "types": [
+          "dragon",
+          "flying"
+        ],
+        "typeNames": [
+          "龙",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "altaria-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2003年纽约ＰＣ的七夕青鸟",
+      "levelText": "45",
+      "originalTrainer": "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+      "games": "RS",
+      "region": "美版",
+      "period": "2003年9月29日~2003年10月3日",
+      "details": "携带龙之鳞片或龙之牙",
+      "contextLabels": [
+        "龙",
+        "飞行"
+      ],
+      "fields": [
+        "2003年纽约ＰＣ的七夕青鸟",
+        "45",
+        "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+        "RS",
+        "美版",
+        "2003年9月29日~2003年10月3日",
+        "携带龙之鳞片或龙之牙"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "altaria-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "PGL的七夕青鸟",
+      "levelText": "35",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "日版",
+      "period": "2011年11月18日~2012年11月30日",
+      "details": "雄性，连入之森捕捉，无关天气，点到为止",
+      "contextLabels": [
+        "龙",
+        "飞行"
+      ],
+      "fields": [
+        "PGL的七夕青鸟",
+        "35",
+        "主角",
+        "BW",
+        "日版",
+        "2011年11月18日~2012年11月30日",
+        "雄性，连入之森捕捉，无关天气，点到为止"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "altaria-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "强★可爱_皮卡丘的超宣传活动的七夕青鸟",
+      "levelText": "100",
+      "originalTrainer": "ポケセン",
+      "games": "ORAS",
+      "region": "所有版本",
+      "period": "2016年1月1日~2016年1月31日",
+      "details": "无关天气，携带七夕青鸟进化石",
+      "contextLabels": [
+        "龙",
+        "飞行"
+      ],
+      "fields": [
+        "强★可爱_皮卡丘的超宣传活动的七夕青鸟",
+        "100",
+        "ポケセン",
+        "ORAS",
+        "所有版本",
+        "2016年1月1日~2016年1月31日",
+        "无关天气，携带七夕青鸟进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "334Altaria.png",
+    "334Altaria-Mega.png",
+    "334Altaria Dream.png",
+    "334Altaria Dream 1.png",
+    "334Altaria-Mega Dream.png",
+    "334Altaria-Mega Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 70,
+      "defense": 90,
+      "specialAttack": 70,
+      "specialDefense": 105,
+      "speed": 80
+    },
+    "baseStatTotal": 490,
+    "abilityPool": [
+      "自然回复",
+      "无关天气"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "七夕青鸟",
+    "sourceName": "0334-altaria.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

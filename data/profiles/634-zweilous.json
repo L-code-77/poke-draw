@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "zweilous",
+  "nationalDex": 634,
+  "pageTitle": "双首暴龙",
+  "names": {
+    "zh": "双首暴龙",
+    "ja": "ジヘッド",
+    "en": "Zweilous"
+  },
+  "category": "粗暴宝可梦",
+  "types": [
+    "dark",
+    "dragon"
+  ],
+  "typeNames": [
+    "恶",
+    "龙"
+  ],
+  "heightM": 1.4,
+  "weightKg": 50,
+  "abilities": [
+    {
+      "name": "活力",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "龙"
+  ],
+  "catchRate": 45,
+  "baseExperience": 147,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "双首暴龙拥有两个脑袋，身体主色为蓝色。它前身有黑色的毛皮覆盖，肚子上有两排紫色的条纹，背上也长出了一对翅。",
+  "baseStats": {
+    "values": {
+      "hp": 72,
+      "attack": 85,
+      "defense": 70,
+      "specialAttack": 65,
+      "specialDefense": 70,
+      "speed": 58
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 420
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "如果吃光了领地内的食物，就会向其他土地移动。２个头之间关系恶劣。",
+        "zhHant": "吃光地盤裡的食物後，就會向其他地方移動。２顆頭的感情不好。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "两颗脑袋关系很差，摄食时经常争夺食物结果一直吃撑。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "２个头之间关系恶劣，都想比对方吃得更多来学会主导权。",
+        "zhHant": "２顆頭的感情不好。希望比對方吃得更多，來学会主導權。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "２个头之间关系恶劣，都想比对方吃得更多来掌握主导权。",
+        "zhHant": "２顆頭的感情不好。希望比對方吃得更多，來掌握主導權。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "如果吃光了领地内的食物，就会向其他土地移动。２个头之间关系恶劣。",
+        "zhHant": "吃光地盤裡的食物後，就會向其他地方移動。２顆頭的感情不好。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "２个头之间关系恶劣，都想比对方吃得更多来掌握主导权。",
+        "zhHant": "２顆頭的感情不好。希望比對方吃得更多，來掌握主導權。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "如果吃光了领地内的食物，就会向其他土地移动。２个头之间关系恶劣。",
+        "zhHant": "吃光地盤裡的食物後，就會向其他地方移動。２顆頭的感情不好。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "在自己的领地走来走去，寻找食物。２个头时常会为了前进的方向而争吵。",
+        "zhHant": "在自己的領地走來走去，尋找食物。２個頭時常會為了前進的方向而爭吵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "２个头会争抢同一个食物。明明没有去和别人战斗，却总是遍体鳞伤。",
+        "zhHant": "２個頭會爭搶同一個食物。明明沒有去和別人戰鬥，卻總是遍體鱗傷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "２颗头之间的关系很糟糕。如果没有得到公平对等的疼爱，就会因争风吃醋而开始大吵。",
+        "zhHant": "２顆頭的感情很差。如果兩邊疼愛的程度不同，就會因爭風吃醋而開始大吵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "２个头各有喜好。由于头之间也互相争斗，因此不靠外力也能变强。",
+        "zhHant": "２顆頭各有喜好。由於頭之間會互相爭鬥，因此不靠外力也能變強。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "单首龙",
+        "sprite": "633Deino",
+        "types": [
+          "dark",
+          "dragon"
+        ],
+        "typeNames": [
+          "恶",
+          "龙"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "双首暴龙",
+        "sprite": "634Zweilous",
+        "types": [
+          "dark",
+          "dragon"
+        ],
+        "typeNames": [
+          "恶",
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 50,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "三首恶龙",
+        "sprite": "635Hydreigon",
+        "types": [
+          "dark",
+          "dragon"
+        ],
+        "typeNames": [
+          "恶",
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 64,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "zweilous-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年10月1日~2020年10月31日",
+      "details": null,
+      "contextLabels": [
+        "恶",
+        "龙",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年10月1日~2020年10月31日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "634Zweilous Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 72,
+      "attack": 85,
+      "defense": 70,
+      "specialAttack": 65,
+      "specialDefense": 70,
+      "speed": 58
+    },
+    "baseStatTotal": 420,
+    "abilityPool": [
+      "活力"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "双首暴龙",
+    "sourceName": "0634-zweilous.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

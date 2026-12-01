@@ -1,0 +1,340 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "porygon-z",
+  "nationalDex": 474,
+  "pageTitle": "多边兽Ｚ",
+  "names": {
+    "zh": "多边兽Ｚ",
+    "ja": "ポリゴンＺ",
+    "en": "Porygon-Z"
+  },
+  "category": "虚拟宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 0.9,
+  "weightKg": 34,
+  "abilities": [
+    {
+      "name": "适应力",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "下载",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "分析",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 30,
+  "baseExperience": 185,
+  "eggCycles": 20,
+  "genderCode": 255,
+  "color": "红",
+  "summary": "多边兽Ｚ的頭跟身體分離，身体还上下顛倒。牠沒有可見的脖子，黃色的眼睛上有標靶的圖案，嘴變得更圓了。多边兽Ｚ的雙腳看起來像翅膀，胸前的藍色圖案現在跟翅膀状的雙腳連在一起了。",
+  "baseStats": {
+    "values": {
+      "hp": 85,
+      "attack": 80,
+      "defense": 70,
+      "specialAttack": 135,
+      "specialDefense": 75,
+      "speed": 90
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 535
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "为了使其成为更优秀的宝可梦而追加了程序。但不知为何其行动反而变得奇怪了。",
+        "zhHant": "為了讓牠成為更優秀的寶可夢而新增了程式。但不知為何牠的行動開始變得奇怪。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "为了让它在异次元也能大显身手而修改了程序，但没有达到预期目标。",
+        "zhHant": "為了要在異次元空間也能大展身手而修正了程式，但結果卻不如預期。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "为了能在异次元空间自由地移动而修正了程序，但好像出了点错。",
+        "zhHant": "為了能在異次元空間裡自由移動而修正了程式，但好像出了點差錯。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "为了让它在异次元也能大显身手而修改了程序，但没有达到预期目标。",
+        "zhHant": "為了要在異次元空間也能大展身手而修正了程式，但結果卻不如預期。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "为了让它在异次元也能大显身手而修改了程序，但没有达到预期目标。",
+        "zhHant": "為了要在異次元空間也能大展身手而修正了程式，但結果卻不如預期。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "为了使其成为更优秀的宝可梦而追加了程序。但不知为何其行动反而变得奇怪了。",
+        "zhHant": "為了讓牠成為更優秀的寶可夢而新增了程式。但不知為何牠的行動開始變得奇怪。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "为了能在异次元空间自由地移动而修正了程序，但好像出了点错。",
+        "zhHant": "為了能在異次元空間裡自由移動而修正了程式，但好像出了點差錯。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "为了使其成为更优秀的宝可梦而追加了程序。但不知为何其行动反而变得奇怪了。",
+        "zhHant": "為了讓牠成為更優秀的寶可夢而新增了程式。但不知為何牠的行動開始變得奇怪。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "为了能在异次元空间自由地移动而修正了程序，但好像出了点错。",
+        "zhHant": "為了能在異次元空間裡自由移動而修正了程式，但好像出了點差錯。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "以更优秀的宝可梦为目标，好像新追加的程序状况不佳，动作很奇怪。",
+        "zhHant": "以成為更優秀的寶可夢為目標所新追加的程式好像狀況不佳，使得動作變得很奇怪。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "为了在异次元空间行动而更新了程序，但是其怪异的举动却很惹人注目。",
+        "zhHant": "以能夠在異次元空間活動為目標更新了程式，但是怪異的動作非常惹人注目。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "不稳定的举动很惹人注目。这问题好像要归咎于负责升级程序的技术人员的水平。",
+        "zhHant": "動作明顯地不穩定。這個問題似乎要歸咎於負責升級程式的技術人員。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "追加的程序不太好。因为其怪异的举动很惹人注目，所以或许是实验失败了。",
+        "zhHant": "新追加的程式大有問題，做出的動作明顯地有些怪異。實驗或許可說是失敗了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "在追加了能够进出异次元空间的程序之后，运行状况就不稳定了。",
+        "zhHant": "在追加了能夠自由進出異次元空間的程式後，動作就變得不穩定了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "有人说它是通过追加程序进化的，但关于它的改变是否真是进化，在学会中也存在着意见分歧。",
+        "zhHant": "據說是在追加程式後進化了，但牠的改變是否真的是進化，在學術界也是意見分歧。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "为了使其成为更优秀的宝可梦而追加了程序。但不知为何其行动反而变得奇怪了。",
+        "zhHant": "為了讓牠成為更優秀的寶可夢而新增了程式。但不知為何牠的行動開始變得奇怪。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "凭借奇异的道具再次进化而成。虽然攻击力大幅提升，但随之而来的是更多难解的行为，令人担心。",
+        "zhHant": "憑藉奇異的道具再次進化而成。雖然攻擊力大幅提升，但隨之而來的是更多難解的行為，令人擔心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "以更优秀的宝可梦为目标，好像新追加的程序状况不佳，动作很奇怪。",
+        "zhHant": "以成為更優秀的寶可夢為目標所新追加的程式好像狀況不佳，使得動作變得很奇怪。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "为了让它在异次元也能大显身手而修改了程序，但没有达到预期目标。",
+        "zhHant": "為了要在異次元空間也能大展身手而修正了程式，但結果卻不如預期。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "为了在异次元空间行动而更新了程序，但是其怪异的举动却很惹人注目。",
+        "zhHant": "以能夠在異次元空間活動為目標更新了程式，但是怪異的動作非常惹人注目。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "多边兽",
+        "sprite": "137Porygon",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "多边兽Ⅱ",
+        "sprite": "233Porygon2",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "多边兽Ｚ",
+        "sprite": "474Porygon-Z",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "porygon-z-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦训练家杯的多边兽Ｚ",
+      "levelText": "50",
+      "originalTrainer": "정상윤",
+      "games": "SWSH",
+      "region": "所有版本",
+      "period": "2021年8月21日~2021年8月22日",
+      "details": "胆小，适应力，携带丝绸围巾",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "宝可梦训练家杯的多边兽Ｚ",
+        "50",
+        "정상윤",
+        "SWSH",
+        "所有版本",
+        "2021年8月21日~2021年8月22日",
+        "胆小，适应力，携带丝绸围巾"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "474Porygon-Z Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 85,
+      "attack": 80,
+      "defense": 70,
+      "specialAttack": 135,
+      "specialDefense": 75,
+      "speed": 90
+    },
+    "baseStatTotal": 535,
+    "abilityPool": [
+      "适应力",
+      "下载",
+      "分析"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "多边兽Ｚ",
+    "sourceName": "0474-porygon-z.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

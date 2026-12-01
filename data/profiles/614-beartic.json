@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "beartic",
+  "nationalDex": 614,
+  "pageTitle": "冻原熊",
+  "names": {
+    "zh": "凍原熊",
+    "ja": "ツンベアー",
+    "en": "Beartic"
+  },
+  "category": "冻结宝可梦",
+  "types": [
+    "ice"
+  ],
+  "typeNames": [
+    "冰"
+  ],
+  "heightM": 2.6,
+  "weightKg": 260,
+  "abilities": [
+    {
+      "name": "雪隐",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "拨雪",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "悠游自如",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 60,
+  "baseExperience": 170,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "冻原熊身材高大，有白色的皮毛。",
+  "baseStats": {
+    "values": {
+      "hp": 95,
+      "attack": 130,
+      "defense": 80,
+      "specialAttack": 70,
+      "specialDefense": 80,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 505
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "能够随意冻结吐出的气息。擅长游泳，会在北方的海中四处游动来捕捉猎物。",
+        "zhHant": "能自由地讓吐出的氣息結凍。擅長游泳，為了捕捉獵物會在北方的大海游來游去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "让吐出的气息冻结，制造冰牙和冰爪进行战斗。生活在北方的寒冷土地上。",
+        "zhHant": "讓吐出的氣息結凍，做出冰牙和冰爪來應戰。在北方的寒冷地帶生活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "喜欢北方冰冷的大海。将嘴里吐出的气息冻结，在海上铺成道路来行走。",
+        "zhHant": "喜歡北方的冰冷大海。從口中吐出氣息並使其結凍，在海面上做出道路前行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "喜欢北方冰冷的大海。将嘴里吐出的气息冻结，在海上铺成道路来行走。",
+        "zhHant": "喜歡北方的冰冷大海。從口中吐出氣息並使其結凍，在海面上做出道路前行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "让吐出的气息冻结，制造冰牙和冰爪进行战斗。生活在北方的寒冷土地上。",
+        "zhHant": "讓吐出的氣息結凍，做出冰牙和冰爪來應戰。在北方的寒冷地帶生活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "喜欢北方冰冷的大海。将嘴里吐出的气息冻结，在海上铺成道路来行走。",
+        "zhHant": "喜歡北方的冰冷大海。從口中吐出氣息並使其結凍，在海面上做出道路前行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "让吐出的气息冻结，制造冰牙和冰爪进行战斗。生活在北方的寒冷土地上。",
+        "zhHant": "讓吐出的氣息結凍，做出冰牙和冰爪來應戰。在北方的寒冷地帶生活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "吐出的气息冻结而成的冰牙比钢铁还硬。为了寻找食物，会在寒冷的海里游动徘徊。",
+        "zhHant": "吐出的氣息凍結而成的冰牙比鋼鐵還硬。為了尋找食物，會在寒冷的海裡游動徘徊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "在冰冷的大海里精力十足地游泳。感到疲劳的时候会吐出气息冻结海水，在冰面上休息。",
+        "zhHant": "在冰冷的大海裡精力十足地游泳。感到疲勞的時候會吐出氣息凍結海水，在冰面上休息。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "性情凶猛的肉食性宝可梦。一旦捕到猎物就会吐出寒气来把猎物冻结起来保存。",
+        "zhHant": "性情殘暴的肉食性寶可夢。會吐出寒氣把捕獲的獵物凍結起來保存。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "在北国拥有白色恶魔之称，被当地人畏惧。会用带有寒气的爪和牙来袭击猎物。",
+        "zhHant": "在北國有白色惡魔之稱，深受當地人們的畏懼。會用帶有寒氣的爪牙襲擊獵物。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "喷嚏熊",
+        "sprite": "613Cubchoo",
+        "types": [
+          "ice"
+        ],
+        "typeNames": [
+          "冰"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "冻原熊",
+        "sprite": "614Beartic",
+        "types": [
+          "ice"
+        ],
+        "typeNames": [
+          "冰"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 37,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "614Beartic Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 95,
+      "attack": 130,
+      "defense": 80,
+      "specialAttack": 70,
+      "specialDefense": 80,
+      "speed": 50
+    },
+    "baseStatTotal": 505,
+    "abilityPool": [
+      "雪隐",
+      "拨雪",
+      "悠游自如"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "冻原熊",
+    "sourceName": "0614-beartic.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

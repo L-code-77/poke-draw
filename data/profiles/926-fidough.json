@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "fidough",
+  "nationalDex": 926,
+  "pageTitle": "狗仔包",
+  "names": {
+    "zh": "狗仔包",
+    "ja": "パピモッチ",
+    "en": "Fidough"
+  },
+  "category": "小狗宝可梦",
+  "types": [
+    "fairy"
+  ],
+  "typeNames": [
+    "妖精"
+  ],
+  "heightM": 0.3,
+  "weightKg": 10.9,
+  "abilities": [
+    {
+      "name": "我行我素",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "笨拙",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "矿物"
+  ],
+  "catchRate": 190,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "狗仔包是一只像小狗的宝可梦。它身体的颜色像发酵的面团一样，上面还有一些黄色的部分。它的身体就像几块拼起来的面包。它有黑色的眼睛，眼睛上方有黄色的眉毛。",
+  "baseStats": {
+    "values": {
+      "hp": 37,
+      "attack": 55,
+      "defense": 70,
+      "specialAttack": 30,
+      "specialDefense": 55,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 312
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "摸起来既湿润又光滑。吐息中包含的酵母可以让周围的东西发酵。",
+        "zhHant": "摸起來既濕潤又絲滑。吐出的氣息裡含有酵母，可以使周圍的東西發酵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "吐出的气息中所含有的酵母能在制作料理时派上用场，因此自古以来都受到人们的保护。",
+        "zhHant": "吐出的氣息中含有酵母，能在製作料理時派上用場，因此自古以來就受到人們保護。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会在自己体内培育酵母。自古以来便与人类共生，并带来丰富的饮食生活。",
+        "zhHant": "在體內培育著酵母。自古以來就和人們一起生活，並成為飲食生活的支柱。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "狗仔包",
+        "sprite": "926Fidough",
+        "types": [
+          "fairy"
+        ],
+        "typeNames": [
+          "妖精"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "麻花犬",
+        "sprite": "927Dachsbun",
+        "types": [
+          "fairy"
+        ],
+        "typeNames": [
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 26,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "fidough-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "韩国快闪店的狗仔包",
+      "levelText": "5",
+      "originalTrainer": "포켓몬스토어",
+      "games": "SV",
+      "region": "韩版",
+      "period": "2023年11月3日~2023年11月15日\n2023年11月17日~2023年11月30日",
+      "details": null,
+      "contextLabels": [
+        "妖精"
+      ],
+      "fields": [
+        "韩国快闪店的狗仔包",
+        "5",
+        "포켓몬스토어",
+        "SV",
+        "韩版",
+        "2023年11月3日~2023年11月15日\n2023年11月17日~2023年11月30日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "fidough-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "生日的宝可梦（第九世代）#生日的狗仔包|生日的狗仔包",
+      "levelText": "5",
+      "originalTrainer": "ポケセン\nPokéCenter\n-{寶可夢中心}-",
+      "games": "SVHOME",
+      "region": "日本\n日本、新加坡、泰国、台湾",
+      "period": "2025年11月1日~2026年10月31日\n2026年11月1日~2027年10月31日",
+      "details": "庆祝",
+      "contextLabels": [
+        "妖精"
+      ],
+      "fields": [
+        "生日的宝可梦（第九世代）#生日的狗仔包|生日的狗仔包",
+        "5",
+        "ポケセン\nPokéCenter\n-{寶可夢中心}-",
+        "SVHOME",
+        "日本\n日本、新加坡、泰国、台湾",
+        "2025年11月1日~2026年10月31日\n2026年11月1日~2027年10月31日",
+        "庆祝"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "926Fidough Dream.png",
+    "926Fidough Dream 1.png",
+    "926Fidough Dream 2.png",
+    "926Fidough Dream 3.png",
+    "926Fidough Dream 4.png",
+    "926Fidough Dream 5.png",
+    "926Fidough Dream 6.png",
+    "926Fidough Dream 7.png",
+    "926Fidough Dream 8.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 37,
+      "attack": 55,
+      "defense": 70,
+      "specialAttack": 30,
+      "specialDefense": 55,
+      "speed": 65
+    },
+    "baseStatTotal": 312,
+    "abilityPool": [
+      "我行我素",
+      "笨拙"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "狗仔包",
+    "sourceName": "0926-fidough.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

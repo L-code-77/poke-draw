@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "zacian",
+  "nationalDex": 888,
+  "pageTitle": "苍响",
+  "names": {
+    "zh": "苍响",
+    "ja": "ザシアン",
+    "en": "Zacian"
+  },
+  "category": "强者宝可梦",
+  "types": [
+    "fairy"
+  ],
+  "typeNames": [
+    "妖精"
+  ],
+  "heightM": 2.8,
+  "weightKg": 110,
+  "abilities": [
+    {
+      "name": "不挠之剑",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 10,
+  "baseExperience": 335,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "蓝",
+  "summary": "苍响是伽勒爾地區的传说的宝可梦。苍响和藏玛然特作为传说的英雄，牠们故事出现在了传说中，并且代代流传。它被认为是沉睡已久的藏玛然特的姐姐，并曾和藏玛然特一起阻止了闇夜，但也有人认为它们之间是劲敌关系。",
+  "baseStats": {
+    "values": {
+      "hp": 92,
+      "attack": 120,
+      "defense": 115,
+      "specialAttack": 80,
+      "specialDefense": 115,
+      "speed": 138
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 660
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "被称为传说中的英雄。能够吸收金属，将之转化为武器来战斗。",
+        "zhHant": "被稱為傳說中的英雄。能夠吸收金屬，將之轉化為武器來戰鬥。",
+        "plain": "（百战勇者）（剑之王）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "这只宝可梦被认为是沉睡已久的藏玛然特的姐姐，也有人认为它们之间是劲敌关系。",
+        "zhHant": "這隻寶可夢被認為是沉睡已久的藏瑪然特的姐姐，也有人認為牠們之間是勁敵關係。",
+        "plain": "（百战勇者）（剑之王）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "苍响",
+        "sprite": "888Zacian",
+        "types": [
+          "fairy"
+        ],
+        "typeNames": [
+          "妖精"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "zacian-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "异色的传说的英雄活动#异色的苍响|异色的苍响",
+      "levelText": "100",
+      "originalTrainer": "ガラル\nLancer\n가라르\n伽勒尔",
+      "games": "SH",
+      "region": "所有版本",
+      "period": "2021年10月22日~2021年11月18日\n2021年11月19日~2021年12月31日",
+      "details": "异色，固执，携带腐朽的剑",
+      "contextLabels": [
+        "妖精"
+      ],
+      "fields": [
+        "异色的传说的英雄活动#异色的苍响|异色的苍响",
+        "100",
+        "ガラル\nLancer\n가라르\n伽勒尔",
+        "SH",
+        "所有版本",
+        "2021年10月22日~2021年11月18日\n2021年11月19日~2021年12月31日",
+        "异色，固执，携带腐朽的剑"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "888Zacian-Hero.png",
+    "888Zacian.png",
+    "888Zacian Crowned Sword Dream.png",
+    "888Zacian Crowned Sword Dream 1.png",
+    "888Zacian Crowned Sword Dream 2.png",
+    "888Zacian Crowned Sword Dream 3.png",
+    "888Zacian Crowned Sword Dream 4.png",
+    "888Zacian Crowned Sword Dream 5.png",
+    "888Zacian Crowned Sword Dream 6.png",
+    "888Zacian Dream.png",
+    "888Zacian Dream 1.png",
+    "888Zacian Dream 2.png",
+    "888Zacian Dream 3.png",
+    "888Zacian Dream 4.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 92,
+      "attack": 120,
+      "defense": 115,
+      "specialAttack": 80,
+      "specialDefense": 115,
+      "speed": 138
+    },
+    "baseStatTotal": 660,
+    "abilityPool": [
+      "不挠之剑"
+    ],
+    "speciesTags": [
+      "legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "苍响",
+    "sourceName": "0888-zacian.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

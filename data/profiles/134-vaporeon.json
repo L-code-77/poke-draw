@@ -1,0 +1,517 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "vaporeon",
+  "nationalDex": 134,
+  "pageTitle": "水伊布",
+  "names": {
+    "zh": "水伊布",
+    "ja": "シャワーズ",
+    "en": "Vaporeon"
+  },
+  "category": "吐泡宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 1,
+  "weightKg": 29,
+  "abilities": [
+    {
+      "name": "储水",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "湿润之躯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 196,
+  "eggCycles": 35,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "水伊布的身体是蓝色的，颈部上有白色状物，还有两个看上去像是耳朵的鱼鳍。它的身上有深蓝色的条纹，这种颜色的条纹延伸到尾巴处，尾巴残留着像鱼一样的鳍。",
+  "baseStats": {
+    "values": {
+      "hp": 130,
+      "attack": 65,
+      "defense": 60,
+      "specialAttack": 110,
+      "specialDefense": 95,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 525
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "身体细胞的结构与水分子相似。它能和水融为一体，让别人无法看见它。",
+        "zhHant": "身體細胞的結構與水分子相似。牠能和水融為一體，讓別人無法看見牠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "虽然栖息在水边，但由于尾巴上有像鱼的鳍，因此也有人会把它错认为人鱼。",
+        "zhHant": "雖然棲息在水邊，但由於尾巴上有像是魚的鰭，因此有的人會把牠誤認成人魚。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "它的细胞与水分子相似，在它溶入于水后，你就完全看不见它了。",
+        "zhHant": "細胞組織與水分子相似，因此當牠溶入水中後，就完全看不見牠的樣子了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "当水伊布开始微微颤动它全身上下的鳍，就表示几个小时之后要下雨了。",
+        "zhHant": "水伊布全身的鰭微微顫抖的話，那是幾小時後將要下雨的徵兆。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "喜欢清澈见底的水边。因为细胞和水分子很相似，所以也能和水融为一体。",
+        "zhHant": "喜歡清澈潔淨的水邊。因為細胞和水分子相似，所以也能和水融為一體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "摆动残留在尾巴上的鳍游动的时候，就像是溶解在水中一样无法看到。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "因突然变异长出了鳍和腮，从而变得能在水中生活。有着可以自由操控水的力量。",
+        "zhHant": "因突變而長出了鰭和鰓，變得能夠在水中生活。有著可以自在地操控水的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "身体细胞的结构与水分子相似。它能和水融为一体，让别人无法看见它。",
+        "zhHant": "身體細胞的結構與水分子相似。牠能和水融為一體，讓別人無法看見牠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "虽然栖息在水边，但由于尾巴上有像鱼的鳍，因此也有人会把它错认为人鱼。",
+        "zhHant": "雖然棲息在水邊，但由於尾巴上有像是魚的鰭，因此有的人會把牠誤認成人魚。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "进化出了适应水中生活的身体。如果和水融为一体就无法看见它了。",
+        "zhHant": "進化成了適應水中生活的身體。當牠與水融為一體時將無法看見牠的身影。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "身体细胞的结构和水分子的相似，所以能够溶解在水中。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "当水伊布开始微微颤动它全身上下的鳍，就表示几个小时之后要下雨了。",
+        "zhHant": "水伊布全身的鰭微微顫抖的話，那是幾小時後將要下雨的徵兆。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "喜欢清澈见底的水边。因为细胞和水分子很相似，所以也能和水融为一体。",
+        "zhHant": "喜歡清澈潔淨的水邊。因為細胞和水分子相似，所以也能和水融為一體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "身体细胞的结构和水分子的相似，所以能够溶解在水中。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "身体细胞的结构与水分子相似，因此当它与水融为一体时，就会看不见它的身影。",
+        "zhHant": "身體細胞的結構與水分子相似，因此當牠與水融為一體時將無法看見牠的身影。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "喜欢清澈见底的水边。因为细胞和水分子很相似，所以也能和水融为一体。",
+        "zhHant": "喜歡清澈潔淨的水邊。因為細胞和水分子相似，所以也能和水融為一體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "进化出了适应水中生活的身体。如果和水融为一体就无法看见它了。",
+        "zhHant": "進化成了適應水中生活的身體。當牠與水融為一體時將無法看見牠的身影。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "因突然变异长出了鳍和腮，从而变得能在水中生活。有着可以自由操控水的力量。",
+        "zhHant": "因突變而長出了鰭和鰓，變得能夠在水中生活。有著可以自在地操控水的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "细胞构造与水分子非常相似。在水边栖息，所以有时候会被错认为是人鱼。",
+        "zhHant": "細胞構造與水分子非常相似。由於在水邊棲息，有時候會被誤認為是人魚。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "与水融为一体，隐藏自己的气息，一动不动地埋伏着等待猎物——鱼宝可梦的到来。",
+        "zhHant": "與水融為一體，隱藏自己的氣息，一動不動地埋伏著等待獵物──魚寶可夢的到來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "美丽的水边是其主要的栖息地。如果感觉有外敌来袭，它就会跳入水中躲起来。",
+        "zhHant": "主要的棲息地是乾淨的水邊。一旦有遭到外敵侵襲的危險，就會跳進水中躲起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "会通过鳍来感知周围的水分。如果它开始微微颤抖，那么数小时后就会下雨。",
+        "zhHant": "會用鰭感知周圍的水分。如果牠開始微微顫抖，幾個小時之後就會下雨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "它的细胞与水分子相似，在它溶入于水后，你就完全看不见它了。",
+        "zhHant": "細胞組織與水分子相似，因此當牠溶入水中後，就完全看不見牠的樣子了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "当水伊布开始微微颤动它全身上下的鳍，就表示几个小时之后要下雨了。",
+        "zhHant": "當水伊布開始微微顫動牠全身上下的鰭，就表示幾個小時之後要下雨了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "身体细胞的结构与水分子相似。它能和水融为一体，让别人无法看见它。",
+        "zhHant": "身體細胞的結構與水分子相似。牠能和水融為一體，讓別人無法看見牠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "进化出了适应水中生活的身体。如果和水融为一体就无法看见它了。",
+        "zhHant": "進化成了適應水中生活的身體。當牠與水融為一體時將無法看見牠的身影。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "从它身上可检出酷似水分子的细胞。本人推测这就是它潜水时得以隐身的原因，而这也是人鱼传说的真相。",
+        "zhHant": "從牠身上可檢出酷似水分子的細胞。吾人推測這就是牠潛水時得以隱身的原因，而這也是人魚傳說的真相。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "虽然栖息在水边，但由于尾巴上有像鱼的鳍，因此也有人会把它错认为人鱼。",
+        "zhHant": "雖然棲息在水邊，但由於尾巴上有像是魚的鰭，因此有的人會把牠誤認成人魚。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "身体细胞的结构与水分子相似，因此当它与水融为一体时，就会看不见它的身影。",
+        "zhHant": "身體細胞的結構與水分子相似，因此當牠與水融為一體時將無法看見牠的身影。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "进化出了适应水中生活的身体。如果和水融为一体就无法看见它了。",
+        "zhHant": "進化成了適應水中生活的身體。當牠與水融為一體時將無法看見牠的身影。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "伊布",
+        "sprite": "133Eevee",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "水伊布",
+        "sprite": "134Vaporeon",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "vaporeon-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦迷宫的水伊布",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "日版",
+      "period": "2010年10月20日~2011年1月31日",
+      "details": "雄性，濕潤之軀，连入之森捕捉",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "宝可梦迷宫的水伊布",
+        "10",
+        "主角",
+        "BW",
+        "日版",
+        "2010年10月20日~2011年1月31日",
+        "雄性，濕潤之軀，连入之森捕捉"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "vaporeon-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "交朋友活动的水伊布",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "欧美版",
+      "period": "2011年5月19日~2011年6月19日",
+      "details": "雄性，濕潤之軀，连入之森捕捉",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "交朋友活动的水伊布",
+        "10",
+        "主角",
+        "BW",
+        "欧美版",
+        "2011年5月19日~2011年6月19日",
+        "雄性，濕潤之軀，连入之森捕捉"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "vaporeon-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦中心生日的水伊布",
+      "levelText": "10",
+      "originalTrainer": "ポケセン♪",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2013年10月12日~2014年9月30日XY\n2014年10月1日~2015年9月30日XYORAS\n2015年10月1日~2016年9月30日XYORAS\n2016年10月1日~2016年12月31日XYORAS",
+      "details": "庆祝",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "宝可梦中心生日的水伊布",
+        "10",
+        "ポケセン♪",
+        "XYORAS",
+        "日版",
+        "2013年10月12日~2014年9月30日XY\n2014年10月1日~2015年9月30日XYORAS\n2015年10月1日~2016年9月30日XYORAS\n2016年10月1日~2016年12月31日XYORAS",
+        "庆祝"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "vaporeon-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦中心伊布短片的水伊布",
+      "levelText": "50",
+      "originalTrainer": "ポケセン",
+      "games": "SM",
+      "region": "所有版本",
+      "period": "2017年5月13日~2017年6月23日",
+      "details": "雌性，湿润之躯",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "宝可梦中心伊布短片的水伊布",
+        "50",
+        "ポケセン",
+        "SM",
+        "所有版本",
+        "2017年5月13日~2017年6月23日",
+        "雌性，湿润之躯"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "vaporeon-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦中心伊布短片的水伊布|宝可梦商店的水伊布",
+      "levelText": "50",
+      "originalTrainer": "포켓몬스토어",
+      "games": "SM",
+      "region": "所有版本",
+      "period": "2017年7月15日~2017年7月23日",
+      "details": "雌性，湿润之躯",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "宝可梦中心伊布短片的水伊布|宝可梦商店的水伊布",
+        "50",
+        "포켓몬스토어",
+        "SM",
+        "所有版本",
+        "2017年7月15日~2017年7月23日",
+        "雌性，湿润之躯"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "134Vaporeon Dream.png",
+    "134Vaporeon Dream 1.png",
+    "134Vaporeon Dream 2.png",
+    "134Vaporeon Dream 3.png",
+    "134Vaporeon Dream 4.png",
+    "134Vaporeon Dream 5.png",
+    "134Vaporeon Dream 6.png",
+    "134Vaporeon Dream 7.png",
+    "134Vaporeon Dream 8.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 130,
+      "attack": 65,
+      "defense": 60,
+      "specialAttack": 110,
+      "specialDefense": 95,
+      "speed": 65
+    },
+    "baseStatTotal": 525,
+    "abilityPool": [
+      "储水",
+      "湿润之躯"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "水伊布",
+    "sourceName": "0134-vaporeon.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

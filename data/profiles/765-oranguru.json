@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "oranguru",
+  "nationalDex": 765,
+  "pageTitle": "智挥猩",
+  "names": {
+    "zh": "智揮猩",
+    "ja": "ヤレユータン",
+    "en": "Oranguru"
+  },
+  "category": "贤者宝可梦",
+  "types": [
+    "normal",
+    "psychic"
+  ],
+  "typeNames": [
+    "一般",
+    "超能力"
+  ],
+  "heightM": 1.5,
+  "weightKg": 76,
+  "abilities": [
+    {
+      "name": "精神力",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "心灵感应",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "共生",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 172,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "智挥猩是白色猩猩形象的宝可梦，面部和手脚为浅灰色，额头上有类似四角星的图案，如同斗篷般的紫色体毛覆盖了它的后背并垂肩而下，随着年龄越来越长。它手持着像扇子一样的东西是它自己手制的，据说是通过堆叠叶子并用自己的体毛把它们固定起来制成。",
+  "baseStats": {
+    "values": {
+      "hp": 90,
+      "attack": 60,
+      "defense": 80,
+      "specialAttack": 90,
+      "specialDefense": 110,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 490
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "因为非常聪明而被知晓。看不起没经验的训练家，是面向资深训练家的宝可梦。",
+        "zhHant": "因為非常聰明而被聞名。看不起沒經驗的訓練家，是種適合資深訓練家的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "栖息在丛林深处的树上。偶尔出现在海边，与呆呆王较量谁更聪明。",
+        "zhHant": "棲息在叢林深處的樹上。偶爾會出現在海邊，與呆呆王較量誰聰明。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "平常就在树上冥想着度日。会随意投掷精灵球，命令宝可梦。",
+        "zhHant": "平時待在樹上冥想度日。會隨意投擲精靈球，對寶可夢下達命令。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "智挥猩同类之间关系很差，总是反反复复地斗智，看谁更聪明，水平更高。",
+        "zhHant": "智揮猩同類之間的關係很差，總是反覆不斷地鬥智，看誰比較聰明。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "智挥猩能够通过挥动由树叶和体毛所制成的扇子，随心所欲地指挥宝可梦。",
+        "zhHant": "智揮猩能夠透過揮動由樹葉和體毛所製成的扇子，隨心所欲地指揮寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "对森林的各个角落都了如指掌。如果有宝可梦受伤了，就会去寻找药草为它们治疗。",
+        "zhHant": "對森林的各個角落都瞭若指掌。如果有寶可夢受傷了，就會去尋找藥草為牠們治療。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "它那对着森林的宝可梦们接二连三下达指示的样子，使其曾经被认为是人类。",
+        "zhHant": "牠對著森林的寶可夢們接二連三下達指示的樣子，讓牠以前被認為是人類。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "在森林深处过着安静的生活。如同斗篷般的紫色体毛会随着年龄越来越长。",
+        "zhHant": "在森林深處過著安靜的生活。如同斗蓬般的紫色體毛會隨著年齡而越變越長。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "智挥猩",
+        "sprite": "765Oranguru",
+        "types": [
+          "normal",
+          "psychic"
+        ],
+        "typeNames": [
+          "一般",
+          "超能力"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "oranguru-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ＰＣ的智挥猩",
+      "levelText": "1",
+      "originalTrainer": "主角",
+      "games": "SM",
+      "region": "日韩版",
+      "period": "2017年3月18日~2017年4月9日\n2017年4月29日~2017年5月7日",
+      "details": "寶可夢的蛋",
+      "contextLabels": [
+        "一般",
+        "超能力"
+      ],
+      "fields": [
+        "ＰＣ的智挥猩",
+        "1",
+        "主角",
+        "SM",
+        "日韩版",
+        "2017年3月18日~2017年4月9日\n2017年4月29日~2017年5月7日",
+        "寶可夢的蛋"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "oranguru-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦虚拟银行的智挥猩",
+      "levelText": "50",
+      "originalTrainer": "主角",
+      "games": "SMUSUM",
+      "region": "所有版本",
+      "period": "2019年3月28日~2019年10月31日",
+      "details": "共生",
+      "contextLabels": [
+        "一般",
+        "超能力"
+      ],
+      "fields": [
+        "宝可梦虚拟银行的智挥猩",
+        "50",
+        "主角",
+        "SMUSUM",
+        "所有版本",
+        "2019年3月28日~2019年10月31日",
+        "共生"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "oranguru-event-encounter-003",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "平时无法见到的宝可梦大量出现！（第2弹）",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年10月18日~2024年10月21日",
+      "details": null,
+      "contextLabels": [
+        "一般",
+        "超能力",
+        "活动地点"
+      ],
+      "fields": [
+        "SV",
+        "平时无法见到的宝可梦大量出现！（第2弹）",
+        "帕底亚地区",
+        "2024年10月18日~2024年10月21日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "765Oranguru Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 90,
+      "attack": 60,
+      "defense": 80,
+      "specialAttack": 90,
+      "specialDefense": 110,
+      "speed": 60
+    },
+    "baseStatTotal": 490,
+    "abilityPool": [
+      "精神力",
+      "心灵感应",
+      "共生"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "智挥猩",
+    "sourceName": "0765-oranguru.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "swinub",
+  "nationalDex": 220,
+  "pageTitle": "小山猪",
+  "names": {
+    "zh": "小山猪",
+    "ja": "ウリムー",
+    "en": "Swinub"
+  },
+  "category": "小猪宝可梦",
+  "types": [
+    "ice",
+    "ground"
+  ],
+  "typeNames": [
+    "冰",
+    "地面"
+  ],
+  "heightM": 0.4,
+  "weightKg": 6.5,
+  "abilities": [
+    {
+      "name": "迟钝",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "雪隐",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "厚脂肪",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 225,
+  "baseExperience": 78,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "小山猪被厚厚的褐色条纹毛发覆盖着，遮住了牠的腿部。它有一个粉色的鼻子，眼睛似乎永远是闭着的。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 50,
+      "defense": 40,
+      "specialAttack": 30,
+      "specialDefense": 30,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 250
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "为了寻找食物，会用鼻子摩擦地面并进行挖掘。偶尔会挖到温泉。",
+        "zhHant": "為了尋找食物，會用鼻子摩擦地面來挖掘。偶爾會挖到溫泉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "嗅到诱人的香味时，便会不顾一切地朝着气味的方向飞奔过去。",
+        "zhHant": "一聞到誘人的香味時，就會不顧一切地朝香味傳來的方向飛奔而去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "会用鼻子的前端挖掘地面寻找食物，即使是结冰的地面也毫无问题。",
+        "zhHant": "會用鼻子先端在地面挖洞找出食物。即使地面結了冰也絲毫不會受阻礙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "会用鼻子摩擦地面觅食。喜欢吃枯草下长出的蘑菇。偶尔也会挖到温泉哦。",
+        "zhHant": "會用鼻子摩擦地面覓食。喜歡吃枯草下長出的蘑菇。偶爾還會挖到溫泉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "嗅到诱人的香味时，便会不顾一切地朝着气味的方向飞奔过去。",
+        "zhHant": "一聞到誘人的香味時，就會不顧一切地朝香味傳來的方向飛奔而去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "为了寻找食物，会用鼻子摩擦地面并进行挖掘。偶尔会挖到温泉。",
+        "zhHant": "為了尋找食物，會用鼻子摩擦地面來挖掘。偶爾會挖到溫泉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "很喜欢吃长在枯草下的蘑菇。在靠气味寻找蘑菇的过程中会找到温泉。",
+        "zhHant": "枯草下長出的蘑菇是牠的最愛。會在憑著氣味尋找蘑菇的過程中發現溫泉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "嗅觉非常灵敏。不仅是冰层下埋藏的蘑菇和树果，就连地下温泉都能找出来。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "为了寻找食物，会用鼻子摩擦地面并进行挖掘。偶尔会挖到温泉。",
+        "zhHant": "為了尋找食物，會用鼻子摩擦地面來挖掘。偶爾會挖到溫泉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "嗅到诱人的香味时，便会不顾一切地朝着气味的方向飞奔过去。",
+        "zhHant": "一聞到誘人的香味時，就會不顧一切地朝香味傳來的方向飛奔而去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "嗅觉非常灵敏。不仅是冰层下埋藏的蘑菇和树果，就连地下温泉都能找出来。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会通过摩擦鼻尖来挖掘地面并觅食。偶尔会挖到温泉。",
+        "zhHant": "會用鼻子前端摩擦地面一邊挖地一邊覓食。偶爾會挖到溫泉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "为了寻找食物，会用鼻子摩擦地面并进行挖掘。偶尔会挖到温泉。",
+        "zhHant": "為了尋找食物，會用鼻子摩擦地面來挖掘。偶爾會挖到溫泉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "嗅到诱人的香味时，便会不顾一切地朝着气味的方向飞奔过去。",
+        "zhHant": "一聞到誘人的香味時，就會不顧一切地朝香味傳來的方向飛奔而去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "会用鼻子摩擦地面觅食。喜欢吃枯草下长出的蘑菇。偶尔也会挖到温泉哦。",
+        "zhHant": "會用鼻子摩擦地面覓食。喜歡吃枯草下長出的蘑菇。偶爾還會挖到溫泉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "为了寻找食物，会用鼻子摩擦地面并进行挖掘。偶尔会挖到温泉。",
+        "zhHant": "為了尋找食物，會用鼻子摩擦地面來挖掘。偶爾會挖到溫泉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "嗅到诱人的香味时，便会不顾一切地朝着气味的方向飞奔过去。",
+        "zhHant": "一聞到誘人的香味時，就會不顧一切地朝香味傳來的方向飛奔而去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "很喜欢吃长在枯草下的蘑菇。在靠气味寻找蘑菇的过程中会找到温泉。",
+        "zhHant": "枯草下長出的蘑菇是牠的最愛。會在憑著氣味尋找蘑菇的過程中發現溫泉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "擅长靠气味寻找埋藏于草丛或雪中的菇蕈。自古以来，洗翠的居民便十分依靠它的此项天赋。",
+        "zhHant": "擅長靠氣味尋找埋藏於草叢或雪中的菇蕈。自古以來，洗翠的居民便十分借重牠的此項天賦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会用鼻子的前端挖掘地面寻找食物，即使是结冰的地面也毫无问题。",
+        "zhHant": "會用鼻子先端在地面挖洞找出食物。即使地面結了冰也絲毫不會受阻礙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会通过摩擦鼻尖来挖掘地面并觅食。偶尔会挖到温泉。",
+        "zhHant": "會用鼻子前端摩擦地面一邊挖地一邊覓食。偶爾會挖到溫泉。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小山猪",
+        "sprite": "220Swinub",
+        "types": [
+          "ice",
+          "ground"
+        ],
+        "typeNames": [
+          "冰",
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "长毛猪",
+        "sprite": "221Piloswine",
+        "types": [
+          "ice",
+          "ground"
+        ],
+        "typeNames": [
+          "冰",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 33,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "象牙猪",
+        "sprite": "473Mamoswine",
+        "types": [
+          "ice",
+          "ground"
+        ],
+        "typeNames": [
+          "冰",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Move",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "220Swinub Dream.png",
+    "220Swinub Dream 1.png",
+    "220Swinub Dream 2.png",
+    "220Swinub Dream 3.png",
+    "220Swinub Dream 4.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 50,
+      "defense": 40,
+      "specialAttack": 30,
+      "specialDefense": 30,
+      "speed": 50
+    },
+    "baseStatTotal": 250,
+    "abilityPool": [
+      "迟钝",
+      "雪隐",
+      "厚脂肪"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "小山猪",
+    "sourceName": "0220-swinub.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

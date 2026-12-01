@@ -1,0 +1,318 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "meditite",
+  "nationalDex": 307,
+  "pageTitle": "玛沙那",
+  "names": {
+    "zh": "玛沙那",
+    "ja": "アサナン",
+    "en": "Meditite"
+  },
+  "category": "冥想宝可梦",
+  "types": [
+    "fighting",
+    "psychic"
+  ],
+  "typeNames": [
+    "格斗",
+    "超能力"
+  ],
+  "heightM": 0.6,
+  "weightKg": 11.2,
+  "abilities": [
+    {
+      "name": "瑜伽之力",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "心灵感应",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "人型"
+  ],
+  "catchRate": 180,
+  "baseExperience": 91,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "玛沙那的身躯以天蓝色为主，同时手臂上有乳白色的环状花纹，腹部亦为乳白色，它的脚也是白色的。它的头部形状类似于包子，两侧有圆形卷状物凸起，颜色为白色。它的眼睛相对较大，瞳孔为黑色。在脸部有叶状粉色的花纹。它的嘴位于眼睛正下方正对着竖线环纹处。雄性玛沙那的耳朵比雌性的更高。",
+  "baseStats": {
+    "values": {
+      "hp": 30,
+      "attack": 40,
+      "defense": 55,
+      "specialAttack": 40,
+      "specialDefense": 55,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 280
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "会在深山里进行瑜伽的修行。但冥想时注意力总会被打断，所以修行一直无法结束。",
+        "zhHant": "在深山裡進行著瑜伽修行。總是會在冥想的途中分心，所以修行一直無法結束。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "会通过冥想来提高精神能量。１天只吃１个树果。少吃也是修行的一个环节。",
+        "zhHant": "會用冥想來提高精神能量。每天只吃１個樹果。少吃也是修行的一部分。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "每天都要持续冥想好几个钟头，能以锻炼出来的超能力在空中飞行。这是持续不断修炼瑜伽所得的成果。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "对它来说每天的瑜伽修行是不可或缺的，会通过冥想来提高精神力。",
+        "zhHant": "每天都少不了瑜珈的修行。會藉著冥想提高自身的精神力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "１天只吃１个树果。会通过忍饥挨饿来磨砺己心。",
+        "zhHant": "１天只吃１個樹果。藉由忍耐飢餓來磨練自己的心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "瑜伽修行对它来说是每天都不可或缺的。会通过冥想来提高精神力。",
+        "zhHant": "瑜伽修行對牠來說是每天都不可或缺的。會用冥想來提高精神力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "总是在深山里修行。通过冥想提高精神力后，身体就会飘浮起来。",
+        "zhHant": "總是在深山裡修行。當透過冥想提高精神力時，身體會飄浮起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "通过冥想提高精神力量后，就能让自己浮在空中。１天吃１个树果。",
+        "zhHant": "用冥想提高精神能量後，就可以浮在空中。１天會吃下１個樹果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "总是在深山里修行。通过冥想提高精神力后，身体就会飘浮起来。",
+        "zhHant": "總是在深山裡修行。當透過冥想提高精神力時，身體會飄浮起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "总是在深山里修行。通过冥想提高精神力后，身体就会飘浮起来。",
+        "zhHant": "總是在深山裡修行。當透過冥想提高精神力時，身體會飄浮起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "总是在深山里修行。通过冥想提高精神力后，身体就会飘浮起来。",
+        "zhHant": "總是在深山裡修行。當透過冥想提高精神力時，身體會飄浮起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "１天只吃１个树果。会通过忍饥挨饿来磨砺己心。",
+        "zhHant": "１天只吃１個樹果。藉由忍耐飢餓來磨練自己的心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会在深山里进行瑜伽的修行。但冥想时注意力总会被打断，所以修行一直无法结束。",
+        "zhHant": "在深山裡進行著瑜伽修行。總是會在冥想的途中分心，所以修行一直無法結束。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会通过冥想来提高精神能量。１天只吃１个树果。少吃也是修行的一个环节。",
+        "zhHant": "會用冥想來提高精神能量。每天只吃１個樹果。少吃也是修行的一部分。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "１天只吃１个树果。会通过忍饥挨饿来磨砺己心。",
+        "zhHant": "１天只吃１個樹果。藉由忍耐飢餓來磨練自己的心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "瑜伽修行对它来说是每天都不可或缺的。会通过冥想来提高精神力。",
+        "zhHant": "瑜伽修行對牠來說是每天都不可或缺的。會用冥想來提高精神力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "对它来说每天的瑜伽修行是不可或缺的，会通过冥想来提高精神力。",
+        "zhHant": "每天都少不了瑜伽的修行。會藉著冥想提高自身的精神力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "通过冥想提高精神力量后，就能让自己浮在空中。１天吃１个树果。",
+        "zhHant": "用冥想提高精神能量後，就可以浮在空中。１天會吃下１個樹果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "１天只吃１个树果。会通过忍饥挨饿来磨砺己心。",
+        "zhHant": "１天只吃１個樹果。藉由忍耐飢餓來磨練自己的心。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "玛沙那",
+        "sprite": "307Meditite",
+        "types": [
+          "fighting",
+          "psychic"
+        ],
+        "typeNames": [
+          "格斗",
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "恰雷姆",
+        "sprite": "308Medicham",
+        "types": [
+          "fighting",
+          "psychic"
+        ],
+        "typeNames": [
+          "格斗",
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 37,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "meditite-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Gotta Catch 'Em Al第五期的玛沙那",
+      "levelText": "10",
+      "originalTrainer": "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年3月21日~2006年4月9日",
+      "details": "雄性",
+      "contextLabels": [
+        "格斗",
+        "超能力"
+      ],
+      "fields": [
+        "Gotta Catch 'Em Al第五期的玛沙那",
+        "10",
+        "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年3月21日~2006年4月9日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "307Meditite Dream.png",
+    "307Meditite Dream 1.png",
+    "307Meditite Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 30,
+      "attack": 40,
+      "defense": 55,
+      "specialAttack": 40,
+      "specialDefense": 55,
+      "speed": 60
+    },
+    "baseStatTotal": 280,
+    "abilityPool": [
+      "瑜伽之力",
+      "心灵感应"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "玛沙那",
+    "sourceName": "0307-meditite.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "ninjask",
+  "nationalDex": 291,
+  "pageTitle": "铁面忍者",
+  "names": {
+    "zh": "铁面忍者",
+    "ja": "テッカニン",
+    "en": "Ninjask"
+  },
+  "category": "忍者宝可梦",
+  "types": [
+    "bug",
+    "flying"
+  ],
+  "typeNames": [
+    "虫",
+    "飞行"
+  ],
+  "heightM": 0.8,
+  "weightKg": 12,
+  "abilities": [
+    {
+      "name": "加速",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "穿透",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 120,
+  "baseExperience": 155,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "铁面忍者的脑袋是黄色的，两眼间有一道黑色的条纹，条纹中间是一个小圆。牠的身子是黑色的，有一双灰色的前肢，还有两对翅膀。",
+  "baseStats": {
+    "values": {
+      "hp": 61,
+      "attack": 90,
+      "defense": 45,
+      "specialAttack": 50,
+      "specialDefense": 50,
+      "speed": 160
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 456
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "会在四周飞快地移动，无法看见它的身影。因为只能听见叫声，所以很长一段时间里，它一直被认为是透明的宝可梦。",
+        "zhHant": "會飛快地動來動去，無法看見牠的身影。因為只能聽見叫聲，所以在很長一段時間裡，牠一直被認為是透明的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "如果没有好好培育，它就会不听话，会持续大叫，所以据说它是用来测试训练家本领的宝可梦。",
+        "zhHant": "如果沒有好好培育，牠就會不聽話，會不斷地大叫，所以被認為是用來測試訓練家本領的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "由于会高速且激烈地到处移动，因此很难捕捉到牠的身影。若是一直持续听到其叫声的话就会开始头痛。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "行动十分迅速的宝可梦。说它无论什么攻击都能避开也不夸张。非常喜欢甘甜的树液。",
+        "zhHant": "行動十分迅速的寶可夢。說牠無論什麼攻擊都能避開也不誇張。非常喜歡甘甜的樹液。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "由于移动的速度过快，有时很难看到它的身影。会聚集在树液周围。",
+        "zhHant": "由於移動的速度太快，有時甚至無法看清牠的身影。會聚集在樹液周圍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "如果一直听它的叫声，就会让人头痛不止。会以眼睛无法看清的速度移动。",
+        "zhHant": "一直聽牠的叫聲會讓人頭痛不止。會以肉眼無法看清的速度移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "由于移动的速度过快，有时很难看到它的身影。会聚集在树液周围。",
+        "zhHant": "由於移動的速度太快，有時甚至無法看清牠的身影。會聚集在樹液周圍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "由于移动的速度过快，有时很难看到它的身影。会聚集在树液周围。",
+        "zhHant": "由於移動的速度太快，有時甚至無法看清牠的身影。會聚集在樹液周圍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "如果一直听它的叫声，就会让人头痛不止。会以眼睛无法看清的速度移动。",
+        "zhHant": "一直聽牠的叫聲會讓人頭痛不止。會以肉眼無法看清的速度移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "由于移动的速度过快，有时很难看到它的身影。会聚集在树液周围。",
+        "zhHant": "由於移動的速度太快，有時甚至無法看清牠的身影。會聚集在樹液周圍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会在四周飞快地移动，无法看见它的身影。因为只能听见叫声，所以很长一段时间里，它一直被认为是透明的宝可梦。",
+        "zhHant": "會飛快地動來動去，無法看見牠的身影。因為只能聽見叫聲，所以在很長一段時間裡，牠一直被認為是透明的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "如果没有好好培育，它就会不听话，会持续大叫，所以据说它是用来测试训练家本领的宝可梦。",
+        "zhHant": "如果沒有好好培育，牠就會不聽話，會不斷地大叫，所以被認為是用來測試訓練家本領的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "如果一直听它的叫声，就会让人头痛不止。会以眼睛无法看清的速度移动。",
+        "zhHant": "一直聽牠的叫聲會讓人頭痛不止。會以肉眼無法看清的速度移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "行动十分迅速的宝可梦。说它无论什么攻击都能避开也不夸张。非常喜欢甘甜的树液。",
+        "zhHant": "行動十分迅速的寶可夢。說牠無論什麼攻擊都能避開也不誇張。非常喜歡甘甜的樹液。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "由于移动的速度过快，有时很难看到它的身影。会聚集在树液周围。",
+        "zhHant": "由於移動的速度太快，有時甚至無法看清牠的身影。會聚集在樹液周圍。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "土居忍士",
+        "sprite": "290Nincada",
+        "types": [
+          "bug",
+          "ground"
+        ],
+        "typeNames": [
+          "虫",
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "铁面忍者",
+        "sprite": "291Ninjask",
+        "types": [
+          "bug",
+          "flying"
+        ],
+        "typeNames": [
+          "虫",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "291Ninjask Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 61,
+      "attack": 90,
+      "defense": 45,
+      "specialAttack": 50,
+      "specialDefense": 50,
+      "speed": 160
+    },
+    "baseStatTotal": 456,
+    "abilityPool": [
+      "加速",
+      "穿透"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "铁面忍者",
+    "sourceName": "0291-ninjask.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

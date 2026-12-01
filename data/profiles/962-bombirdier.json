@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "bombirdier",
+  "nationalDex": 962,
+  "pageTitle": "下石鸟",
+  "names": {
+    "zh": "下石鳥",
+    "ja": "オトシドリ",
+    "en": "Bombirdier"
+  },
+  "category": "掉东西宝可梦",
+  "types": [
+    "flying",
+    "dark"
+  ],
+  "typeNames": [
+    "飞行",
+    "恶"
+  ],
+  "heightM": 1.5,
+  "weightKg": 42.9,
+  "abilities": [
+    {
+      "name": "健壮胸肌",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "锐利目光",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "搬岩",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 25,
+  "baseExperience": null,
+  "eggCycles": 35,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "下石鸟会用胸部的绒毛和脱落的羽毛做成袋子，然后把东西放进去，并从高处往下丢着玩耍，以弄掉会发出响亮声音的东西为乐。它还会用胸口的袋子包住食物，然后带回巢里。\n{|class=\"bd-惡 bgl-飛行 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-飛行 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-飛行 bw-2\"|64px||class=\"bgwhite roundy bl-飛行 bw-2\"|64px||class=\"bgwhite roundy bl-飛行 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 103,
+      "defense": 85,
+      "specialAttack": 60,
+      "specialDefense": 85,
+      "speed": 82
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 485
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "用胸部的绒毛和脱落的羽毛做成袋子，然后把东西放进去，并从高处往下丢着玩耍。",
+        "zhHant": "會把東西裝在用胸部的絨羽和脫落的羽毛做成的袋子裡，然後從高處往下丟來玩耍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会用胸口的袋子包住食物，然后带回巢里。以弄掉会发出响亮声音的东西为乐。",
+        "zhHant": "會用胸口的袋子包住食物，然後帶回巢裡。以弄掉會發出響亮聲音的東西為樂。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "下石鸟",
+        "sprite": "962Bombirdier",
+        "types": [
+          "flying",
+          "dark"
+        ],
+        "typeNames": [
+          "飞行",
+          "恶"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "962Bombirdier Dream.png",
+    "962Bombirdier Dream 1.png",
+    "962Bombirdier Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 103,
+      "defense": 85,
+      "specialAttack": 60,
+      "specialDefense": 85,
+      "speed": 82
+    },
+    "baseStatTotal": 485,
+    "abilityPool": [
+      "健壮胸肌",
+      "锐利目光",
+      "搬岩"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "下石鸟",
+    "sourceName": "0962-bombirdier.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

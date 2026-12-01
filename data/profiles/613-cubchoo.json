@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "cubchoo",
+  "nationalDex": 613,
+  "pageTitle": "喷嚏熊",
+  "names": {
+    "zh": "噴嚏熊",
+    "ja": "クマシュン",
+    "en": "Cubchoo"
+  },
+  "category": "结冰宝可梦",
+  "types": [
+    "ice"
+  ],
+  "typeNames": [
+    "冰"
+  ],
+  "heightM": 0.5,
+  "weightKg": 8.5,
+  "abilities": [
+    {
+      "name": "雪隐",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "拨雪",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "胆怯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 120,
+  "baseExperience": 61,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "喷嚏熊头部是蓝色的，鼻子周围是更深的蓝色。总是垂着鼻涕。",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 70,
+      "defense": 40,
+      "specialAttack": 60,
+      "specialDefense": 40,
+      "speed": 40
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 305
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "身体不舒服时，鼻涕就会变稀，冰属性招式的威力也会随之降低。",
+        "zhHant": "一旦身體不舒服的時候，鼻涕就會變得像水一樣稀，冰屬性招式的威力會降低。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "总是流着鼻涕。吸着鼻涕使出招式。鼻涕是招式的本源。",
+        "zhHant": "總是掛著一沱鼻涕。會吸著鼻涕使出招式。鼻涕是招式的材料。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "鼻涕是健康的晴雨表。身体状况好，粘性就变强，冰的招式威力也会增强。",
+        "zhHant": "鼻涕是健康的指標。身體狀況好的時候黏性會增強，冰的招式威力也會增強。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "总是流着鼻涕。吸着鼻涕使出招式。鼻涕是招式的本源。",
+        "zhHant": "總是掛著一沱鼻涕。會吸著鼻涕使出招式。鼻涕是招式的材料。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "鼻涕是健康的晴雨表。身体状况好，粘性就变强，冰的招式威力也会增强。",
+        "zhHant": "鼻涕是健康的指標。身體狀況好的時候黏性會增強，冰的招式威力也會增強。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "总是流着鼻涕。吸着鼻涕使出招式。鼻涕是招式的本源。",
+        "zhHant": "總是掛著一沱鼻涕。會吸著鼻涕使出招式。鼻涕是招式的材料。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "鼻涕是健康的晴雨表。身体状况好，粘性就变强，冰的招式威力也会增强。",
+        "zhHant": "鼻涕是健康的指標。身體狀況好的時候黏性會增強，冰的招式威力也會增強。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "健康时鼻涕的粘度会变强。只要遇到自己讨厌的对手，就会把鼻涕擦到对方身上。",
+        "zhHant": "健康時鼻涕的黏度會變強。只要遇到自己討厭的對手，就會把鼻涕擦到對方身上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "使出招式前会先倒吸鼻涕。鼻涕里所含有的强烈冷气是冰属性招式的能量来源。",
+        "zhHant": "使出招式前會先倒吸鼻涕。鼻涕裡所含有的強烈冷氣是冰屬性招式的能量來源。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "经常出现在寒冷地区的海边。当它没有挂着鼻涕时，就代表它可能生病了。",
+        "zhHant": "經常出現在寒冷地帶的海邊。沒掛著一沱鼻涕的時候，就代表牠可能是生病了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "当它要打喷嚏时就得小心了。如果被它那带有寒气的鼻涕喷到，可是会冻伤的。",
+        "zhHant": "當牠開始打噴嚏時，就要提高警覺了。如果被牠那帶著寒氣的鼻涕噴到，可是會凍傷的。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "喷嚏熊",
+        "sprite": "613Cubchoo",
+        "types": [
+          "ice"
+        ],
+        "typeNames": [
+          "冰"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "冻原熊",
+        "sprite": "614Beartic",
+        "types": [
+          "ice"
+        ],
+        "typeNames": [
+          "冰"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 37,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "cubchoo-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Wi-Fi神秘礼物的喷嚏熊",
+      "levelText": "15",
+      "originalTrainer": "ポケスマ",
+      "games": "BW",
+      "region": "日版",
+      "period": "2010年10月22日~2010年11月29日",
+      "details": "携带全满药",
+      "contextLabels": [
+        "冰"
+      ],
+      "fields": [
+        "Wi-Fi神秘礼物的喷嚏熊",
+        "15",
+        "ポケスマ",
+        "BW",
+        "日版",
+        "2010年10月22日~2010年11月29日",
+        "携带全满药"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "613Cubchoo Dream.png",
+    "613Cubchoo Dream 1.png",
+    "613Cubchoo Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 70,
+      "defense": 40,
+      "specialAttack": 60,
+      "specialDefense": 40,
+      "speed": 40
+    },
+    "baseStatTotal": 305,
+    "abilityPool": [
+      "雪隐",
+      "拨雪",
+      "胆怯"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "喷嚏熊",
+    "sourceName": "0613-cubchoo.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

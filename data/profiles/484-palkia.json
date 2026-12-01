@@ -1,0 +1,404 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "palkia",
+  "nationalDex": 484,
+  "pageTitle": "帕路奇亚",
+  "names": {
+    "zh": "帕路奇亚",
+    "ja": "パルキア",
+    "en": "Palkia"
+  },
+  "category": "空间宝可梦",
+  "types": [
+    "water",
+    "dragon"
+  ],
+  "typeNames": [
+    "水",
+    "龙"
+  ],
+  "heightM": 4.2,
+  "weightKg": 336,
+  "abilities": [
+    {
+      "name": "压迫感",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "心灵感应",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": 220,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "紫",
+  "summary": "帕路奇亞是一种通体淡紫色、有兽脚亚目特征的寶可夢，长有紫黑色的条纹，手臂内侧呈灰色。在其肩部长有缀有紫色条纹的盘状物，其中各嵌有一颗珍珠，分别被灰色环环绕。帕路奇亞的手臂上有与金属手套相像的伸长结构，在每个手腕上各有一个紫色带状物。帕路奇亞的颈长，头上有尖冠并一直连向其翼，嘴旁长有两个象牙般的角，尾部粗壮。",
+  "baseStats": {
+    "values": {
+      "hp": 90,
+      "attack": 120,
+      "defense": 100,
+      "specialAttack": 150,
+      "specialDefense": 120,
+      "speed": 100
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 680
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "拥有扭曲空间的能力，在神奥地区的神话里被描述成神。",
+        "zhHant": "擁有扭曲空間的能力。在神奧地區的神話裡被描述為神。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "据说居住在平行排列的空间狭缝中，是出现在神话中的宝可梦。",
+        "zhHant": "據說住在互相平行的空間之間的狹縫。是在神話中登場的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "随着帕路奇亚的每一次呼吸，空间变得更加安定。神奥地区的传说的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "凭借自己操纵空间的连接从而能够移动到远处的异空间。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "随着帕路奇亚的每一次呼吸，空间变得更加安定。神奥地区的传说的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "随着帕路奇亚的每一次呼吸，空间变得更加安定。神奥地区的传说的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "据说居住在平行排列的空间狭缝中，是出现在神话中的宝可梦。",
+        "zhHant": "據說住在互相平行的空間之間的狹縫。是在神話中登場的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "拥有扭曲空间的能力，在神奥地区的神话里被描述成神。",
+        "zhHant": "擁有扭曲空間的能力。在神奧地區的神話裡被描述為神。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "据说居住在平行排列的空间狭缝中，是出现在神话中的宝可梦。",
+        "zhHant": "據說住在互相平行的空間之間的狹縫。是在神話中登場的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "拥有扭曲空间的能力，在神奥地区的神话里被描述成神。",
+        "zhHant": "擁有扭曲空間的能力。在神奧地區的神話裡被描述為神。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "拥有扭曲空间的能力，在神奥地区的神话里被描述成神。",
+        "zhHant": "擁有扭曲空間的能力。在神奧地區的神話裡被描述為神。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "据说居住在平行排列的空间狭缝中，是出现在神话中的宝可梦。",
+        "zhHant": "據說住在互相平行的空間之間的狹縫。是在神話中登場的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "洗翠地区流传着这样的神话传说：当此神诞生，阻隔现世的屏障消失，出现了无边无际的空间。",
+        "zhHant": "洗翠地區流傳著這樣的神話傳說：當此神誕生，阻隔現世的屏障消失，出現了無邊無際的空間。",
+        "plain": "（起源形态）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "帕路奇亚",
+        "sprite": "484Palkia",
+        "types": [
+          "water",
+          "dragon"
+        ],
+        "typeNames": [
+          "水",
+          "龙"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "palkia-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "GameStop的帕路奇亚",
+      "levelText": "100",
+      "originalTrainer": "SUM2013\nÉTÉ2013\nSOM2013\nEST2013\nVER2013\n10/12",
+      "games": "BWB2W2",
+      "region": "美欧澳版\n日韩版",
+      "period": "2013年8月19日~2013年9月8日\n2013年8月30日~2013年9月14日",
+      "details": "异色，压迫感",
+      "contextLabels": [
+        "水",
+        "龙"
+      ],
+      "fields": [
+        "GameStop的帕路奇亚",
+        "100",
+        "SUM2013\nÉTÉ2013\nSOM2013\nEST2013\nVER2013\n10/12",
+        "BWB2W2",
+        "美欧澳版\n日韩版",
+        "2013年8月19日~2013年9月8日\n2013年8月30日~2013年9月14日",
+        "异色，压迫感"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "palkia-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "电影院的帕路奇亚",
+      "levelText": "100",
+      "originalTrainer": "デセルシティ\n데세르시티",
+      "games": "XYORAS",
+      "region": "日韩版",
+      "period": "2015年6月20日~2015年8月31日\n2015年11月20日~2015年12月27日",
+      "details": "胆小，心灵感应，携带白玉宝珠",
+      "contextLabels": [
+        "水",
+        "龙"
+      ],
+      "fields": [
+        "电影院的帕路奇亚",
+        "100",
+        "デセルシティ\n데세르시티",
+        "XYORAS",
+        "日韩版",
+        "2015年6月20日~2015年8月31日\n2015年11月20日~2015年12月27日",
+        "胆小，心灵感应，携带白玉宝珠"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "palkia-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2018年传说的帕路奇亚",
+      "levelText": "60S\n100US",
+      "originalTrainer": "2018 Legends\nLégendes2018\nLegenden2018\nLeggende2018\nLeyendas2018",
+      "games": "SUS",
+      "region": "所有版本",
+      "period": "2018年2月2日~2018年5月28日",
+      "details": "压迫感，携带金色王冠US",
+      "contextLabels": [
+        "水",
+        "龙"
+      ],
+      "fields": [
+        "2018年传说的帕路奇亚",
+        "60S\n100US",
+        "2018 Legends\nLégendes2018\nLegenden2018\nLeggende2018\nLeyendas2018",
+        "SUS",
+        "所有版本",
+        "2018年2月2日~2018年5月28日",
+        "压迫感，携带金色王冠US"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "palkia-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "白杨镇的帕路奇亚",
+      "levelText": "50",
+      "originalTrainer": "아라모스",
+      "games": "SUS",
+      "region": "韩版",
+      "period": "2018年6月6日~2018年8月31日",
+      "details": "压迫感",
+      "contextLabels": [
+        "水",
+        "龙"
+      ],
+      "fields": [
+        "白杨镇的帕路奇亚",
+        "50",
+        "아라모스",
+        "SUS",
+        "韩版",
+        "2018年6月6日~2018年8月31日",
+        "压迫感"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "palkia-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "25周年电影祭活动#电影祭的帕路奇亚|25周年电影祭的帕路奇亚",
+      "levelText": "70",
+      "originalTrainer": "アラモス",
+      "games": "SW",
+      "region": "所有版本",
+      "period": "2022年8月26日~2022年9月30日",
+      "details": "心灵感应，携带白玉宝珠",
+      "contextLabels": [
+        "水",
+        "龙"
+      ],
+      "fields": [
+        "25周年电影祭活动#电影祭的帕路奇亚|25周年电影祭的帕路奇亚",
+        "70",
+        "アラモス",
+        "SW",
+        "所有版本",
+        "2022年8月26日~2022年9月30日",
+        "心灵感应，携带白玉宝珠"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "palkia-event-encounter-006",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "帝牙卢卡&帕路奇亚降临！～宣告新月来临的达克莱伊～",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "V",
+      "region": null,
+      "period": "2023年12月8日~2023年12月22日",
+      "details": "内敛，心灵感应\n只能捕捉1只",
+      "contextLabels": [
+        "水",
+        "龙"
+      ],
+      "fields": [
+        "V",
+        "帝牙卢卡&帕路奇亚降临！～宣告新月来临的达克莱伊～",
+        "龙",
+        "2023年12月8日~2023年12月22日",
+        "内敛，心灵感应\n只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "484Palkia.png",
+    "484Palkia-Origin.png",
+    "484Palkia Dream.png",
+    "484Palkia Dream 1.png",
+    "484Palkia Dream 2.png",
+    "484Palkia Dream 3.png",
+    "484Palkia Dream 4.png",
+    "484Palkia Dream 5.png",
+    "484Palkia Dream 6.png",
+    "484Palkia Dream 7.png",
+    "484Palkia-Origin Dream.png",
+    "484Palkia-Origin Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 90,
+      "attack": 120,
+      "defense": 100,
+      "specialAttack": 150,
+      "specialDefense": 120,
+      "speed": 100
+    },
+    "baseStatTotal": 680,
+    "abilityPool": [
+      "压迫感",
+      "心灵感应"
+    ],
+    "speciesTags": [
+      "legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "帕路奇亚",
+    "sourceName": "0484-palkia.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

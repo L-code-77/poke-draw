@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "sirfetchd",
+  "nationalDex": 865,
+  "pageTitle": "葱游兵",
+  "names": {
+    "zh": "蔥遊兵",
+    "ja": "ネギガナイト",
+    "en": "Sirfetch'd"
+  },
+  "category": "黃嘴鴨宝可梦",
+  "types": [
+    "fighting"
+  ],
+  "typeNames": [
+    "格鬥"
+  ],
+  "heightM": 0.8,
+  "weightKg": 117,
+  "abilities": [
+    {
+      "name": "不屈之心",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "胆量",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行",
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 177,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "葱游兵的外形与大葱鸭相似，但羽毛为白色，大葱鸭时期的“V”字状斑纹变得更粗大，像连在一起的眉毛。葱游兵的双手分别持有葱茎状的剑和葱叶构成的盾。它的{{i|大葱|葱}}既是武器也是食材。",
+  "baseStats": {
+    "values": {
+      "hp": 62,
+      "attack": 135,
+      "defense": 95,
+      "specialAttack": 68,
+      "specialDefense": 82,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 507
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "只有经历过无数战斗的大葱鸭才能进化成这个样子。当大葱枯萎了就会离开战场。",
+        "zhHant": "只有歷經過無數戰鬥的大蔥鴨才能進化成這個樣子。當大蔥枯萎了就會離開戰場。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会用坚硬的葱叶抵挡攻击，接着用锋利的茎反击。它的葱既是武器也是食材。",
+        "zhHant": "會用堅硬的蔥葉抵擋攻擊，接著用鋒利的莖反擊。牠的蔥既是武器也是食材。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "对于葱游兵来说，倾注心血培育的葱比任何事物都重要。以华丽的葱术在战场上立功。",
+        "zhHant": "傾注精力心血栽培出來的蔥，對蔥遊兵而言如同生命般重要。以華麗的蔥術在戰場上立下功績。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "大葱鸭",
+        "sprite": "083Farfetch'd-Galar",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "葱游兵",
+        "sprite": "865Sirfetch'd",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Critical",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "sirfetchd-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "小智的葱游兵",
+      "levelText": "80",
+      "originalTrainer": "サトシ",
+      "games": "SWSH",
+      "region": "所有版本",
+      "period": "2022年9月9日~2022年9月22日",
+      "details": "雄性，勇敢",
+      "contextLabels": [
+        "格斗",
+        "格斗"
+      ],
+      "fields": [
+        "小智的葱游兵",
+        "80",
+        "サトシ",
+        "SWSH",
+        "所有版本",
+        "2022年9月9日~2022年9月22日",
+        "雄性，勇敢"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "865Sirfetch'd Dream.png",
+    "865Sirfetchd Dream 1.png",
+    "865Sirfetchd Dream 2.png",
+    "865Sirfetchd Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 62,
+      "attack": 135,
+      "defense": 95,
+      "specialAttack": 68,
+      "specialDefense": 82,
+      "speed": 65
+    },
+    "baseStatTotal": 507,
+    "abilityPool": [
+      "不屈之心",
+      "胆量"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "葱游兵",
+    "sourceName": "0865-sirfetchd.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

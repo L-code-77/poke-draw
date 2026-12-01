@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "braviary",
+  "nationalDex": 628,
+  "pageTitle": "勇士雄鹰",
+  "names": {
+    "zh": "勇士雄鷹",
+    "ja": "ウォーグル",
+    "en": "Braviary"
+  },
+  "category": "勇猛宝可梦",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "typeNames": [
+    "一般",
+    "飞行"
+  ],
+  "heightM": 1.5,
+  "weightKg": 41,
+  "abilities": [
+    {
+      "name": "锐利目光",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "强行",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "不服输",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 60,
+  "baseExperience": 179,
+  "eggCycles": 20,
+  "genderCode": 0,
+  "color": "红",
+  "summary": "勇士雄鹰是一种大型鸟类宝可梦，头部有由三枚羽毛构成的白色冠羽，冠羽根部为红褐色。脸颊两侧各有三枚白色羽毛，后颈有一簇白色绒毛。上体和双翅的覆羽呈红褐色，胸、腹、腿部及翅膀内侧为藏青色，红褐色的尾羽末端有一道黄色带和一道蓝色带。喙、脚为黄色，上喙边端具弧形垂突，双腿粗壮，脚爪巨大，有四个足趾，三个在前，一个在后。足趾顶端长有长而弯曲的爪。洗翠勇士雄鹰的体型比至今为止所发现的勇士雄鹰更大，是勇猛的大鸟。它的羽毛为灰黑色，翅膀末端与尾羽为白色。额上的三片冠羽为火焰状，中间的由紫色和淡粉色组成，两边的则由淡粉、紫、浅蓝三色组成，形似眼睛。勇士雄鹰只有雄性，与它对应的雌性寶可夢是禿鷹娜。",
+  "baseStats": {
+    "values": {
+      "hp": 100,
+      "attack": 123,
+      "defense": 75,
+      "specialAttack": 57,
+      "specialDefense": 75,
+      "speed": 80
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 510
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "为了伙伴，会不顾危险战斗。能抓住汽车在天空飞舞。",
+        "zhHant": "會為了夥伴不顧危險地戰鬥。可以抓起汽車在空中飛舞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "勇猛果敢的天空战士。身上受的伤越多，就越会受到伙伴的尊敬。",
+        "zhHant": "勇猛果敢的天空戰士。身上受的傷越多，就越會受到夥伴的尊敬。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "为了伙伴的话，无论受多重的伤都不会放弃战斗，是勇敢的天空战士。",
+        "zhHant": "只要是為了夥伴，即使身受重傷也不會停止戰鬥。是勇敢的天空戰士。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "为了伙伴的话，无论受多重的伤都不会放弃战斗，是勇敢的天空战士。",
+        "zhHant": "只要是為了夥伴，即使身受重傷也不會停止戰鬥。是勇敢的天空戰士。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "为了伙伴，会不顾危险战斗。能抓住汽车在天空飞舞。",
+        "zhHant": "會為了夥伴不顧危險地戰鬥。可以抓起汽車在空中飛舞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "为了伙伴的话，无论受多重的伤都不会放弃战斗，是勇敢的天空战士。",
+        "zhHant": "只要是為了夥伴，即使身受重傷也不會停止戰鬥。是勇敢的天空戰士。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "为了伙伴，会不顾危险战斗。能抓住汽车在天空飞舞。",
+        "zhHant": "會為了夥伴不顧危險地戰鬥。可以抓起汽車在空中飛舞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "连死都毫不畏惧的勇敢性格。太古时代，阿罗拉的人们称之为天空的勇士，并尊敬着它。",
+        "zhHant": "連死都毫不畏懼的勇敢性格。太古時代，阿羅拉的人們稱之為天空的勇士，並尊敬著牠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "据说，人类过去曾经威胁过它们的栖息地，勇士雄鹰们团结一致进行了抵抗。",
+        "zhHant": "據說過去棲息地曾經遭受人類的威脅，而勇士雄鷹們團結一致進行了抵抗。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "正面伤越多，就表示越勇敢，而背面受伤多的则会在群体中受到轻视。",
+        "zhHant": "正面的傷越多就表示越勇敢，而背後受傷較多的則會在群體中受到輕視。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "别名天空的勇士。即便受伤也绝不逃跑，是以此为傲的勇猛的宝可梦。",
+        "zhHant": "擁有空之勇者的別名。即使受傷也絕不會逃跑，是一種重視榮譽的勇猛寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "勇猛高傲的宝可梦。英勇的身姿使得它成为人们设计纹章时的热门题材。",
+        "zhHant": "勇猛高傲的寶可夢。英勇的身姿使得牠成為人們設計紋章時的熱門題材。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "性格粗暴、血气方刚，因此被钢铠鸦夺走了伽勒尔运送员的地位。",
+        "zhHant": "性情粗暴、血氣方剛，因此被鋼鎧鴉奪走了伽勒爾運送員的地位。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "勇猛的大鸟。狩猎时会发出气势骇人的战吼，朝湖水发出冲击波，捕捉浮出水面的猎物。",
+        "zhHant": "勇猛的大鳥。狩獵時會發出氣勢駭人的戰吼，朝湖水發出衝擊波，捕捉浮出水面的獵物。",
+        "plain": "（洗翠的样子）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "勇猛果敢的天空战士。身上受的伤越多，就越会受到伙伴的尊敬。",
+        "zhHant": "勇猛果敢的天空戰士。身上受的傷越多，就越會受到夥伴的尊敬。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "为了伙伴的话，无论受多重的伤都不会放弃战斗，是勇敢的天空战士。",
+        "zhHant": "只要是為了夥伴，即使身受重傷也不會停止戰鬥。是勇敢的天空戰士。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "毛头小鹰",
+        "sprite": "627Rufflet",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "勇士雄鹰",
+        "sprite": "628Braviary",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 54,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "628Braviary.png",
+    "628Braviary-Hisui.png",
+    "628Braviary Dream.png",
+    "628Braviary Dream 1.png",
+    "628Braviary Dream 2.png",
+    "628Braviary-Hisui Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 100,
+      "attack": 123,
+      "defense": 75,
+      "specialAttack": 57,
+      "specialDefense": 75,
+      "speed": 80
+    },
+    "baseStatTotal": 510,
+    "abilityPool": [
+      "锐利目光",
+      "强行",
+      "不服输"
+    ],
+    "speciesTags": [
+      "regional-form"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "勇士雄鹰",
+    "sourceName": "0628-braviary.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

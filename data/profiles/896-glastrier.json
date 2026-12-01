@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "glastrier",
+  "nationalDex": 896,
+  "pageTitle": "雪暴马",
+  "names": {
+    "zh": "雪暴马",
+    "ja": "ブリザポス",
+    "en": "Glastrier"
+  },
+  "category": "烈马宝可梦",
+  "types": [
+    "ice"
+  ],
+  "typeNames": [
+    "冰"
+  ],
+  "heightM": 2.2,
+  "weightKg": 800,
+  "abilities": [
+    {
+      "name": "苍白嘶鸣",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": 290,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "白",
+  "summary": "雪暴马是通体雪白的马类宝可梦，它能够在体内生成强烈的冷气，然后从鼻子和马蹄释放出去。释放出的冷气覆盖在面部和足部后形成了冰甲，能够使出破坏力超群的攻击。有着强壮健硕的腿，是种力量与耐力俱佳的宝可梦。拥有十分惊人的怪力。戴在脸上的冰之面罩硬度是钻石的100倍。",
+  "baseStats": {
+    "values": {
+      "hp": 100,
+      "attack": 145,
+      "defense": 130,
+      "specialAttack": 65,
+      "specialDefense": 110,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 580
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会从蹄子释放出强力的冷气。性格粗暴，只要是自己想要的东西，就会竭尽全力去抢夺。",
+        "zhHant": "會從蹄子釋放出強烈的寒氣。性情暴躁，只要是自己想要的東西，就會強行去搶奪。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "拥有十分惊人的怪力。戴在脸上的冰之面罩硬度是钻石的１００倍。",
+        "zhHant": "擁有十分驚人的怪力。遮住臉部的冰面罩比鑽石還要堅硬１００倍。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "雪暴马",
+        "sprite": "896Glastrier",
+        "types": [
+          "ice"
+        ],
+        "typeNames": [
+          "冰"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "896Glastrier Dream.png",
+    "896Glastrier Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 100,
+      "attack": 145,
+      "defense": 130,
+      "specialAttack": 65,
+      "specialDefense": 110,
+      "speed": 30
+    },
+    "baseStatTotal": 580,
+    "abilityPool": [
+      "苍白嘶鸣"
+    ],
+    "speciesTags": [
+      "legendary"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "雪暴马",
+    "sourceName": "0896-glastrier.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

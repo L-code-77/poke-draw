@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "heatmor",
+  "nationalDex": 631,
+  "pageTitle": "熔蚁兽",
+  "names": {
+    "zh": "熔蚁兽",
+    "ja": "クイタラン",
+    "en": "Heatmor"
+  },
+  "category": "食蚁兽宝可梦",
+  "types": [
+    "fire"
+  ],
+  "typeNames": [
+    "火"
+  ],
+  "heightM": 1.4,
+  "weightKg": 58,
+  "abilities": [
+    {
+      "name": "贪吃鬼",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "引火",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "白色煙霧",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 90,
+  "baseExperience": 169,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "熔蚁兽的外观很像食蚁兽，有着尖尖的嘴巴以及相对比较肥壮的身体。熔蚁兽全身通红，身上有着偏橙黄色的花纹。它的腹部有着链接到尾部的管状部位，其手臂有着环形的类似手环的器官，上面有很多黑色的孔。它的手指要比脚趾长得多。",
+  "baseStats": {
+    "values": {
+      "hp": 85,
+      "attack": 97,
+      "defense": 66,
+      "specialAttack": 105,
+      "specialDefense": 66,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 484
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "会从尾部的孔洞吸入空气，在体内燃烧火焰。是铁蚁的天敌。",
+        "zhHant": "從尾部的孔洞吸入空氣，在體內燃起火焰。是鐵蟻的天敵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "用高温燃烧的火焰舌头熔化铁蚁的钢铁身体，并吃掉其内部。",
+        "zhHant": "用高溫燃燒的火焰舌頭熔化鐵蟻的鋼鐵身體，把裡面的肉吃掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "把从尾部吸入的空气变成火焰，像舌头一样使用，熔化铁蚁后吃掉。",
+        "zhHant": "從尾部吸入空氣化為火焰，並如舌頭般地使用，會將鐵蟻熔化後吃掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "用高温燃烧的火焰舌头熔化铁蚁的钢铁身体，并吃掉其内部。",
+        "zhHant": "用高溫燃燒的火焰舌頭熔化鐵蟻的鋼鐵身體，把裡面的肉吃掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "把从尾部吸入的空气变成火焰，像舌头一样使用，熔化铁蚁后吃掉。",
+        "zhHant": "從尾部吸入空氣化為火焰，並如舌頭般地使用，會將鐵蟻熔化後吃掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "用高温燃烧的火焰舌头熔化铁蚁的钢铁身体，并吃掉其内部。",
+        "zhHant": "用高溫燃燒的火焰舌頭熔化鐵蟻的鋼鐵身體，把裡面的肉吃掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "把从尾部吸入的空气变成火焰，像舌头一样使用，熔化铁蚁后吃掉。",
+        "zhHant": "從尾部吸入空氣化為火焰，並如舌頭般地使用，會將鐵蟻熔化後吃掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "从尾部的孔洞吸入空气，燃起火焰。如果孔洞被堵住了，身体就会不舒服。",
+        "zhHant": "從尾部的孔洞吸入空氣，燃起火焰。如果孔洞被堵住了，身體就會不舒服。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "将火焰当成舌头来使用。会一点一点地熔化铁蚁坚硬的外骨骼，然后把它吃掉。",
+        "zhHant": "將火焰當成舌頭來使用。會一點一點地熔化鐵蟻堅硬的外骨骼，然後把牠吃掉。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "none",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "熔蚁兽",
+        "sprite": "631Heatmor",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "631Heatmor Dream.png",
+    "631Heatmor Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 85,
+      "attack": 97,
+      "defense": 66,
+      "specialAttack": 105,
+      "specialDefense": 66,
+      "speed": 65
+    },
+    "baseStatTotal": 484,
+    "abilityPool": [
+      "贪吃鬼",
+      "引火",
+      "白色煙霧"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "熔蚁兽",
+    "sourceName": "0631-heatmor.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

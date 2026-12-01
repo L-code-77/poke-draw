@@ -1,0 +1,613 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "bulbasaur",
+  "nationalDex": 1,
+  "pageTitle": "妙蛙种子",
+  "names": {
+    "zh": "妙蛙种子",
+    "ja": "フシギダネ",
+    "en": "Bulbasaur"
+  },
+  "category": "种子宝可梦",
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "typeNames": [
+    "草",
+    "毒"
+  ],
+  "heightM": 0.7,
+  "weightKg": 6.9,
+  "abilities": [
+    {
+      "name": "茂盛",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "叶绿素",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "植物"
+  ],
+  "catchRate": 45,
+  "baseExperience": 64,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "绿",
+  "summary": "妙蛙种子是一只四足爬行的小型生物，整体呈圆润的蓝绿色，皮肤光滑且带有光泽感；头部较大，眼睛大而圆，虹膜为鲜艳的血红色，瞳孔亮白，口鼻部较短，嘴部微张露出两颗白色小尖牙，额头与脸颊分布着深绿色的三角形斑纹；背部共生着一颗巨大的深绿色种子，表面带有清晰的纹理与自然褶皱；四肢短而粗壮，前肢和后肢上均带有深绿色斑块，每只脚长有三根尖锐的白色小爪。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 49,
+      "defense": 49,
+      "specialAttack": 65,
+      "specialDefense": 65,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 318
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "从出生的时候开始，背上就有一颗植物种子。这颗种子会渐渐地长大。",
+        "zhHant": "從出生的時候開始背上就有一顆植物種子。這顆種子會漸漸地長大。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "据说在它出生的时候，背上就种有一个会和它身体一同成长的神奇种子。",
+        "zhHant": "據說從牠出生的時候開始，背上就種著奇妙的種子，和牠的身體一起成長。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "背上的种子里储存着营养，所以即使好几天不吃东西也可以活得好好的！",
+        "zhHant": "背上的種子裡存著很多營養，所以就算好幾天不吃東西也能活得好好的！",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "牠背上的种子充满了营养。那种子跟着牠的身体慢慢成长。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "从出生的时候开始，背上就背着一颗种子。每当身体长大时，种子也会跟着变大。",
+        "zhHant": "從出生的時候開始背上就背著一顆種子。隨著身體長大，種子也會跟著變大。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "在出生后的一段时间内，它会吸收背上种子里储存着的营养成长。",
+        "zhHant": "在出生後的一段時間內，牠會吸收背上種子裡儲存著的營養成長。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "会看到它在太阳底下睡午觉的样子。在沐浴了充足的阳光后，它背上的种子就会茁壮成长。",
+        "zhHant": "經常可見牠在太陽下睡午覺的樣子。在沐浴了充足的陽光之後，牠背上的種子就會成長茁壯。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "从出生的时候开始，背上就有一颗植物种子。这颗种子会渐渐地长大。",
+        "zhHant": "從出生的時候開始背上就有一顆植物種子。這顆種子會漸漸地長大。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "据说在它出生的时候，背上就种有一个会和它身体一同成长的神奇种子。",
+        "zhHant": "據說從牠出生的時候開始，背上就種著奇妙的種子，和牠的身體一起成長。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "在出生后的一段时间里，它会从背上的种子里汲取营养茁壮成长。",
+        "zhHant": "在出生後的一段時間裡，牠會從背上的種子裡汲取營養成長茁壯。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "牠背上的种子充满了营养。那种子跟着牠的身体慢慢成长。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "从出生的时候开始，背上就背着一颗种子。每当身体长大时，种子也会跟着变大。",
+        "zhHant": "從出生的時候開始背上就背著一顆種子。隨著身體長大，種子也會跟著變大。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwb2w2dex",
+      "text": {
+        "zhHans": "在出生后的一段时间里，它会从背上的种子里汲取营养茁壮成长。",
+        "zhHant": "在出生後的一段時間裡，牠會從背上的種子裡汲取營養成長茁壯。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "据说在它出生的时候，背上就种有一个会和它身体一同成长的神奇种子。",
+        "zhHant": "據說從牠出生的時候開始，背上就種著奇妙的種子，和牠的身體一起成長。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "在出生后的一段时间里，它会从背上的种子里汲取营养茁壮成长。",
+        "zhHant": "在出生後的一段時間裡，牠會從背上的種子裡汲取營養成長茁壯。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "会看到它在太阳底下睡午觉的样子。在沐浴了充足的阳光后，它背上的种子就会茁壮成长。",
+        "zhHant": "經常可見牠在太陽下睡午覺的樣子。在沐浴了充足的陽光之後，牠背上的種子就會成長茁壯。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "背上的种子里储存着营养，所以即使好几天不吃东西也可以活得好好的！",
+        "zhHant": "背上的種子裡存著很多營養，所以就算好幾天不吃東西也能活得好好的！",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "从出生的时候开始，背上就有一颗植物种子。这颗种子会渐渐地长大。",
+        "zhHant": "從出生的時候開始背上就有一顆植物種子。這顆種子會漸漸地長大。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "在出生后的一段时间内，它会吸收背上种子里储存着的营养成长。",
+        "zhHant": "在出生後的一段時間內，牠會吸收背上種子裡儲存著的營養成長。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "在出生后的一段时间里，它会从背上的种子里汲取营养茁壮成长。",
+        "zhHant": "在出生後的一段時間裡，牠會從背上的種子裡汲取營養成長茁壯。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "在出生后的一段时间内，它会吸收背上种子里储存着的营养成长。",
+        "zhHant": "在出生後的一段時間內，牠會吸收背上種子裡儲存著的營養成長。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "从出生的时候开始，背上就背着一颗种子。每当身体长大时，种子也会跟着变大。",
+        "zhHant": "從出生的時候開始背上就背著一顆種子。隨著身體長大，種子也會跟著變大。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "据说在它出生的时候，背上就种有一个会和它身体一同成长的神奇种子。",
+        "zhHant": "據說從牠出生的時候開始，背上就種著奇妙的種子，和牠的身體一起成長。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "妙蛙种子",
+        "sprite": "001Bulbasaur",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "妙蛙草",
+        "sprite": "002Ivysaur",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "妙蛙花",
+        "sprite": "003Venusaur",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "bulbasaur-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的妙蛙种子",
+      "levelText": "5\n10",
+      "originalTrainer": "主角\nトウキョー\nオーサカ\nナゴヤ\nフクオカ\nヨコハマ\nサッポロ",
+      "games": "GSC\nRSEFRLG",
+      "region": "美日版",
+      "period": "2001年12月28日~2002年1月31日GSC\n2003年1月17日~2003年1月23日GSC\n2006年2月11日~2006年2月28日RSEFRLG",
+      "details": "雄性RSEFRLG，原始之力GSC",
+      "contextLabels": [
+        "草",
+        "毒"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的妙蛙种子",
+        "5\n10",
+        "主角\nトウキョー\nオーサカ\nナゴヤ\nフクオカ\nヨコハマ\nサッポロ",
+        "GSC\nRSEFRLG",
+        "美日版",
+        "2001年12月28日~2002年1月31日GSC\n2003年1月17日~2003年1月23日GSC\n2006年2月11日~2006年2月28日RSEFRLG",
+        "雄性RSEFRLG，原始之力GSC"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "bulbasaur-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "神秘之蛋的妙蛙种子",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "GSC",
+      "region": "日版",
+      "period": "2002年4月27日~2002年5月12日",
+      "details": "蛋活动赠送，原始之力",
+      "contextLabels": [
+        "草",
+        "毒"
+      ],
+      "fields": [
+        "神秘之蛋的妙蛙种子",
+        "5",
+        "主角",
+        "GSC",
+        "日版",
+        "2002年4月27日~2002年5月12日",
+        "蛋活动赠送，原始之力"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "bulbasaur-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "10周年的妙蛙种子",
+      "levelText": "70",
+      "originalTrainer": "10 ANIV",
+      "games": "RSEFRLG",
+      "region": "美版",
+      "period": "2006年2月25日~2006年7月23日\n2006年8月8日",
+      "details": null,
+      "contextLabels": [
+        "草",
+        "毒"
+      ],
+      "fields": [
+        "10周年的妙蛙种子",
+        "70",
+        "10 ANIV",
+        "RSEFRLG",
+        "美版",
+        "2006年2月25日~2006年7月23日\n2006年8月8日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "bulbasaur-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "全球连接的妙蛙种子",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "日韩版",
+      "period": "2010年10月14日~2011年3月31日\n2011年5月11日~2012年5月11日",
+      "details": "雄性，连入之森捕捉，叶绿素",
+      "contextLabels": [
+        "草",
+        "毒"
+      ],
+      "fields": [
+        "全球连接的妙蛙种子",
+        "10",
+        "主角",
+        "BW",
+        "日韩版",
+        "2010年10月14日~2011年3月31日\n2011年5月11日~2012年5月11日",
+        "雄性，连入之森捕捉，叶绿素"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "bulbasaur-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "关都最初的宝可梦的妙蛙种子",
+      "levelText": "1",
+      "originalTrainer": "主角",
+      "games": "BWB2W2",
+      "region": "日韩版",
+      "period": "2012年9月1日~2012年9月30日B2W2\n2012年11月8日~2012年11月11日BWB2W2\n2013年2月14日~2013年3月31日BWB2W2",
+      "details": "蛋活动赠送\n点到为止，挡路，疯狂植物，气象球",
+      "contextLabels": [
+        "草",
+        "毒"
+      ],
+      "fields": [
+        "关都最初的宝可梦的妙蛙种子",
+        "1",
+        "主角",
+        "BWB2W2",
+        "日韩版",
+        "2012年9月1日~2012年9月30日B2W2\n2012年11月8日~2012年11月11日BWB2W2\n2013年2月14日~2013年3月31日BWB2W2",
+        "蛋活动赠送\n点到为止，挡路，疯狂植物，气象球"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "bulbasaur-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦研究所的妙蛙种子",
+      "levelText": "5",
+      "originalTrainer": "ポケモンラボ",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2015年7月8日~2015年10月12日",
+      "details": "雄性，携带妙蛙花进化石",
+      "contextLabels": [
+        "草",
+        "毒"
+      ],
+      "fields": [
+        "宝可梦研究所的妙蛙种子",
+        "5",
+        "ポケモンラボ",
+        "XYORAS",
+        "日版",
+        "2015年7月8日~2015年10月12日",
+        "雄性，携带妙蛙花进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "bulbasaur-gift-007",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "世锦赛的妙蛙种子",
+      "levelText": "5",
+      "originalTrainer": "WORLDS16",
+      "games": "ORAS",
+      "region": "所有版本",
+      "period": "2016年8月19日~2016年8月21日",
+      "details": "雄性，叶绿素，庆祝，携带妙蛙花进化石",
+      "contextLabels": [
+        "草",
+        "毒"
+      ],
+      "fields": [
+        "世锦赛的妙蛙种子",
+        "5",
+        "WORLDS16",
+        "ORAS",
+        "所有版本",
+        "2016年8月19日~2016年8月21日",
+        "雄性，叶绿素，庆祝，携带妙蛙花进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "bulbasaur-gift-008",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Pokémon HOME智能手机版Ver.1.4.0上线纪念的妙蛙种子",
+      "levelText": "14",
+      "originalTrainer": "HOME",
+      "games": "SWSHHOME",
+      "region": "所有版本",
+      "period": "2021年6月17日~2021年6月30日",
+      "details": "雄性，大胆，可超极巨化",
+      "contextLabels": [
+        "草",
+        "毒"
+      ],
+      "fields": [
+        "Pokémon HOME智能手机版Ver.1.4.0上线纪念的妙蛙种子",
+        "14",
+        "HOME",
+        "SWSHHOME",
+        "所有版本",
+        "2021年6月17日~2021年6月30日",
+        "雄性，大胆，可超极巨化"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "bulbasaur-event-encounter-009",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年2月27日~2020年3月1日",
+      "details": null,
+      "contextLabels": [
+        "草",
+        "毒",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年2月27日~2020年3月1日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "001Bulbasaur Dream.png",
+    "001Bulbasaur Dream 1.png",
+    "001Bulbasaur Dream 2.png",
+    "001Bulbasaur Dream 3.png",
+    "001Bulbasaur Dream 4.png",
+    "001Bulbasaur Dream 5.png",
+    "001Bulbasaur Dream 6.png",
+    "001Bulbasaur Dream 7.png",
+    "001Bulbasaur Dream 8.png",
+    "001Bulbasaur Dream 9.png",
+    "001Bulbasaur Dream 10.png",
+    "001Bulbasaur Dream 11.png",
+    "001Bulbasaur Dream 12.png",
+    "001Bulbasaur Dream 13.png",
+    "001Bulbasaur Dream 14.png",
+    "001Bulbasaur Dream 15.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 49,
+      "defense": 49,
+      "specialAttack": 65,
+      "specialDefense": 65,
+      "speed": 45
+    },
+    "baseStatTotal": 318,
+    "abilityPool": [
+      "茂盛",
+      "叶绿素"
+    ],
+    "speciesTags": [
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "妙蛙种子",
+    "sourceName": "0001-bulbasaur.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

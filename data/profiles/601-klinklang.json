@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "klinklang",
+  "nationalDex": 601,
+  "pageTitle": "齿轮怪",
+  "names": {
+    "zh": "齒輪怪",
+    "ja": "ギギギアル",
+    "en": "Klinklang"
+  },
+  "category": "齿轮宝可梦",
+  "types": [
+    "steel"
+  ],
+  "typeNames": [
+    "钢"
+  ],
+  "heightM": 0.6,
+  "weightKg": 81,
+  "abilities": [
+    {
+      "name": "正电",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "负电",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "恒净之躯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 30,
+  "baseExperience": 234,
+  "eggCycles": 20,
+  "genderCode": 255,
+  "color": "灰",
+  "summary": "齿轮怪有3个齿轮，新增出来的那个带着尖刺的齿轮并不是生物。新加的小齿轮在右边齿轮的下前方，与其保持垂直旋转，牠的中央是红色的。这个小齿轮还带动了外面的一个漂浮的金属环，虽不与之连接却保持着相同的旋转速度。金属环环住了齿轮怪的整个身体，外侧有6根尖刺，可以向外发射能量。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 100,
+      "defense": 115,
+      "specialAttack": 70,
+      "specialDefense": 85,
+      "speed": 90
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 520
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "红色核心担当着能量罐的角色。填充好的能量会从尖刺射向周围。",
+        "zhHant": "紅色的核心是能量庫。會將充填的能量從尖刺射向四周。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "让带有红色核心的齿轮高速旋转，便能快速填充能量。",
+        "zhHant": "讓有紅色核心的齒輪高速旋轉，以快速充填能量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "通过小齿轮的高速旋转，将红色核心中蓄积的能量充入小齿轮中一口气释放出去。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "让带有红色核心的齿轮高速旋转，便能快速填充能量。",
+        "zhHant": "讓有紅色核心的齒輪高速旋轉，以快速充填能量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "红色核心担当着能量罐的角色。填充好的能量会从尖刺射向周围。",
+        "zhHant": "紅色的核心是能量庫。會將充填的能量從尖刺射向四周。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "让带有红色核心的齿轮高速旋转，便能快速填充能量。",
+        "zhHant": "讓有紅色核心的齒輪高速旋轉，以快速充填能量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "红色核心担当着能量罐的角色。填充好的能量会从尖刺射向周围。",
+        "zhHant": "紅色的核心是能量庫。會將充填的能量從尖刺射向四周。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会从尖刺的前端发出强力电击。红色核心里填充着非常多的能量。",
+        "zhHant": "會從尖刺的前端發出強力電擊。紅色核心裡填充著非常多的能量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "让３个齿轮高速旋转。新增出来的那个带着尖刺的齿轮并不是生物。",
+        "zhHant": "讓３個齒輪高速旋轉。新增出來的那個帶著尖刺的齒輪並不是生物。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "齿轮儿",
+        "sprite": "599Klink",
+        "types": [
+          "steel"
+        ],
+        "typeNames": [
+          "钢"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "齿轮组",
+        "sprite": "600Klang",
+        "types": [
+          "steel"
+        ],
+        "typeNames": [
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 38,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "齿轮怪",
+        "sprite": "601Klinklang",
+        "types": [
+          "steel"
+        ],
+        "typeNames": [
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 49,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "601Klinklang Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 100,
+      "defense": 115,
+      "specialAttack": 70,
+      "specialDefense": 85,
+      "speed": 90
+    },
+    "baseStatTotal": 520,
+    "abilityPool": [
+      "正电",
+      "负电",
+      "恒净之躯"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "齿轮怪",
+    "sourceName": "0601-klinklang.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

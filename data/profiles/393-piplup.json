@@ -1,0 +1,601 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "piplup",
+  "nationalDex": 393,
+  "pageTitle": "波加曼",
+  "names": {
+    "zh": "波加曼",
+    "ja": "ポッチャマ",
+    "en": "Piplup"
+  },
+  "category": "企鹅宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 0.4,
+  "weightKg": 5.2,
+  "abilities": [
+    {
+      "name": "激流",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "好胜",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 66,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "波加曼类似于企鹅，牠的背和头顶都是深蓝色的，拥有一个黄色的喙。波加曼眼睛周围是白色，在眼睛中间还有一个浅蓝色的王冠状图形。它长长的绒毛能抵御寒冷。",
+  "baseStats": {
+    "values": {
+      "hp": 53,
+      "attack": 51,
+      "defense": 53,
+      "specialAttack": 61,
+      "specialDefense": 56,
+      "speed": 40
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 314
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "自尊心很强，讨厌从人那里接受食物。长长的绒毛能抵御寒冷。",
+        "zhHant": "自尊心很強，討厭從人那裡接受食物。長長的絨毛能抵禦寒冷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "栖息于北国的海岸线。很擅长游泳。为寻找食物会在海里潜水超过１０分钟。",
+        "zhHant": "生活在北國的海岸線上。擅長游泳。會潛進海裡找尋食物長達１０分鐘以上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "不擅长走路，有时还会跌倒，但波加曼强烈的自尊心会让它挺起胸膛，毫不在意。",
+        "zhHant": "不擅長走路，有時還會跌倒，但波加曼強烈的自尊心會讓牠威風地挺起胸膛，不當一回事。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "非常讨厌被别人照顾。因为不听训练家的指示，所以要和它关系变好是很困难的。",
+        "zhHant": "非常討厭被別人照顧。因為不肯聽訓練家的指示，要和牠變得親密是很困難的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "不擅长走路，有时还会跌倒，但波加曼强烈的自尊心会让它挺起胸膛，毫不在意。",
+        "zhHant": "不擅長走路，有時還會跌倒，但波加曼強烈的自尊心會讓牠威風地挺起胸膛，不當一回事。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "不擅长走路，有时还会跌倒，但波加曼强烈的自尊心会让它挺起胸膛，毫不在意。",
+        "zhHant": "不擅長走路，有時還會跌倒，但波加曼強烈的自尊心會讓牠威風地挺起胸膛，不當一回事。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "非常讨厌被别人照顾。因为不听训练家的指示，所以要和它关系变好是很困难的。",
+        "zhHant": "非常討厭被別人照顧。因為不肯聽訓練家的指示，要和牠變得親密是很困難的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "自尊心很强，讨厌从人那里接受食物。长长的绒毛能抵御寒冷。",
+        "zhHant": "自尊心很強，討厭從人那裡接受食物。長長的絨毛能抵禦寒冷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "非常讨厌被别人照顾。因为不听训练家的指示，所以要和它关系变好是很困难的。",
+        "zhHant": "非常討厭被別人照顧。因為不肯聽訓練家的指示，要和牠變得親密是很困難的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "自尊心很强，讨厌从人那里接受食物。长长的绒毛能抵御寒冷。",
+        "zhHant": "自尊心很強，討厭從人那裡接受食物。長長的絨毛能抵禦寒冷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "自尊心很强，讨厌从人那里接受食物。长长的绒毛能抵御寒冷。",
+        "zhHant": "自尊心很強，討厭從人那裡接受食物。長長的絨毛能抵禦寒冷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "栖息于北国的海岸线。很擅长游泳。为寻找食物会在海里潜水超过１０分钟。",
+        "zhHant": "生活在北國的海岸線上。擅長游泳。會潛進海裡找尋食物長達１０分鐘以上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "喜爱寒冷，会出现在海边。外表如孩童般可爱，但心高气傲，不愿接受来自人类的施舍。",
+        "zhHant": "喜愛寒冷，會出現在海邊。外表如孩童般可愛，但心高氣傲，不願接受來自人類的施捨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "不擅长走路，有时还会跌倒，但波加曼强烈的自尊心会让它挺起胸膛，毫不在意。",
+        "zhHant": "不擅長走路，有時還會跌倒，但波加曼強烈的自尊心會讓牠威風地挺起胸膛，不當一回事。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "讨厌被别人照顾。因为不听训练家的指示，所以要和它关系变好是很困难的。",
+        "zhHant": "討厭被別人照顧。因為不肯聽訓練家的指示，要和牠變得親密是很困難的。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "波加曼",
+        "sprite": "393Piplup",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "波皇子",
+        "sprite": "394Prinplup",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "帝王拿波",
+        "sprite": "395Empoleon",
+        "types": [
+          "water",
+          "steel"
+        ],
+        "typeNames": [
+          "水",
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "piplup-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦Pia的波加曼",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "日版",
+      "period": "2010年10月29日~2011年11月30日",
+      "details": "雄性，领取后在连入之森捕捉",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "宝可梦Pia的波加曼",
+        "10",
+        "主角",
+        "BW",
+        "日版",
+        "2010年10月29日~2011年11月30日",
+        "雄性，领取后在连入之森捕捉"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "piplup-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "黑白活动的波加曼",
+      "levelText": "15",
+      "originalTrainer": "サーチャー",
+      "games": "BW",
+      "region": "日版",
+      "period": "2012年4月28日~2012年5月6日",
+      "details": "携带水之宝石",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "黑白活动的波加曼",
+        "15",
+        "サーチャー",
+        "BW",
+        "日版",
+        "2012年4月28日~2012年5月6日",
+        "携带水之宝石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "piplup-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "唱歌的波加曼",
+      "levelText": "15",
+      "originalTrainer": "リサイタル",
+      "games": "B2W2",
+      "region": "日版",
+      "period": "2012年7月20日~2012年8月9日",
+      "details": "雄性，唱歌，携带节拍器",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "唱歌的波加曼",
+        "15",
+        "リサイタル",
+        "B2W2",
+        "日版",
+        "2012年7月20日~2012年8月9日",
+        "雄性，唱歌，携带节拍器"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "piplup-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "沃尔玛的波加曼",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "B2W2",
+      "region": "美版",
+      "period": "2012年12月6日~2013年7月31日",
+      "details": "雄性，领取后在连入之森捕捉",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "沃尔玛的波加曼",
+        "10",
+        "主角",
+        "B2W2",
+        "美版",
+        "2012年12月6日~2013年7月31日",
+        "雄性，领取后在连入之森捕捉"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "piplup-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "东京宝可梦中心的波加曼",
+      "levelText": "10",
+      "originalTrainer": "はままつちょ",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2014年12月6日~2014年12月7日",
+      "details": null,
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "东京宝可梦中心的波加曼",
+        "10",
+        "はままつちょ",
+        "XYORAS",
+        "日版",
+        "2014年12月6日~2014年12月7日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "piplup-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "誠子的波加曼",
+      "levelText": "30",
+      "originalTrainer": "マコト",
+      "games": "SM",
+      "region": "所有版本",
+      "period": "2017年8月1日~2017年8月20日\n2017年8月22日~2017年9月3日\n2017年11月4日~2017年11月12日",
+      "details": null,
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "誠子的波加曼",
+        "30",
+        "マコト",
+        "SM",
+        "所有版本",
+        "2017年8月1日~2017年8月20日\n2017年8月22日~2017年9月3日\n2017年11月4日~2017年11月12日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "piplup-gift-007",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦中心的波加曼",
+      "levelText": "15",
+      "originalTrainer": "プロポチャ",
+      "games": "BDSPLA",
+      "region": "所有版本",
+      "period": "2022年2月5日~2022年2月24日",
+      "details": "不服输",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "宝可梦中心的波加曼",
+        "15",
+        "プロポチャ",
+        "BDSPLA",
+        "所有版本",
+        "2022年2月5日~2022年2月24日",
+        "不服输"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "piplup-gift-008",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "《宝可梦 晶灿钻石／明亮珍珠》关联纪念的波加曼",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "HOME",
+      "region": "所有版本",
+      "period": "2022年5月18日~至今",
+      "details": "雄性，内敛，不服输",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "《宝可梦 晶灿钻石／明亮珍珠》关联纪念的波加曼",
+        "5",
+        "主角",
+        "HOME",
+        "所有版本",
+        "2022年5月18日~至今",
+        "雄性，内敛，不服输"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "piplup-gift-009",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "小光的波加曼",
+      "levelText": "50",
+      "originalTrainer": "빛나",
+      "games": "BDSP",
+      "region": "所有版本",
+      "period": "2022年6月1日~2022年7月31日",
+      "details": "雄性，携带不变之石",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "小光的波加曼",
+        "50",
+        "빛나",
+        "BDSP",
+        "所有版本",
+        "2022年6月1日~2022年7月31日",
+        "雄性，携带不变之石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "piplup-gift-010",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "小光的波加曼",
+      "levelText": "50",
+      "originalTrainer": "빛나",
+      "games": "LA",
+      "region": "所有版本",
+      "period": "2022年6月1日~2022年7月31日",
+      "details": "雄性",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "小光的波加曼",
+        "50",
+        "빛나",
+        "LA",
+        "所有版本",
+        "2022年6月1日~2022年7月31日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "393Piplup Dream.png",
+    "393Piplup Dream 1.png",
+    "393Piplup Dream 2.png",
+    "393Piplup Dream 3.png",
+    "393Piplup Dream 4.png",
+    "393Piplup Dream 5.png",
+    "393Piplup Dream 6.png",
+    "393Piplup Dream 7.png",
+    "393Piplup Dream 8.png",
+    "393Piplup Dream 9.png",
+    "393Piplup Dream 10.png",
+    "393Piplup Dream 11.png",
+    "393Piplup Dream 12.png",
+    "393Piplup Dream 13.png",
+    "393Piplup Dream 14.png",
+    "393Piplup Dream 15.png",
+    "393Piplup Dream 16.png",
+    "393Piplup Dream 17.png",
+    "393Piplup Dream 18.png",
+    "393Piplup Dream 19.png",
+    "393Piplup Dream 20.png",
+    "393Piplup Dream 21.png",
+    "393Piplup Dream 22.png",
+    "393Piplup Dream 23.png",
+    "393Piplup Dream 24.png",
+    "393Piplup Dream 25.png",
+    "393Piplup Dream 26.png",
+    "393Piplup Dream 27.png",
+    "393Piplup Dream 28.png",
+    "393Piplup Dream 29.png",
+    "393Piplup Dream 30.png",
+    "393Piplup Dream 31.png",
+    "393Piplup Dream 32.png",
+    "393Piplup Dream 33.png",
+    "393Piplup Dream 34.png",
+    "393Piplup Dream 35.png",
+    "393Piplup Dream 36.png",
+    "393Piplup Dream 37.png",
+    "393Piplup Dream 38.png",
+    "393Piplup Dream 39.png",
+    "393Piplup Dream 40.png",
+    "393Piplup Dream 41.png",
+    "393Piplup Dream 42.png",
+    "393Piplup Dream 43.png",
+    "393Piplup Dream 44.png",
+    "393Piplup Dream 45.png",
+    "393Piplup Dream 46.png",
+    "393Piplup Dream 47.png",
+    "393Piplup Dream 48.png",
+    "393Piplup Dream 49.png",
+    "393Piplup Dream 50.png",
+    "393Piplup Dream 51.png",
+    "393Piplup Dream 52.png",
+    "393Piplup Dream 53.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 53,
+      "attack": 51,
+      "defense": 53,
+      "specialAttack": 61,
+      "specialDefense": 56,
+      "speed": 40
+    },
+    "baseStatTotal": 314,
+    "abilityPool": [
+      "激流",
+      "好胜"
+    ],
+    "speciesTags": [
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "波加曼",
+    "sourceName": "0393-piplup.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

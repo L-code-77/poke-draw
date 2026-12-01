@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "lycanroc",
+  "nationalDex": 745,
+  "pageTitle": "鬃岩狼人",
+  "names": {
+    "zh": "鬃岩狼人",
+    "ja": "ルガルガン",
+    "en": "Lycanroc"
+  },
+  "category": "狼宝可梦",
+  "types": [
+    "rock"
+  ],
+  "typeNames": [
+    "岩石"
+  ],
+  "heightM": 0.8,
+  "weightKg": 25,
+  "abilities": [
+    {
+      "name": "锐利目光",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "拨沙",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "不屈之心",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 90,
+  "baseExperience": 170,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "岩狗狗大量吸收太阳的能量成长后便会进化成白昼的样子。白昼的样子的鬃岩狼人选择在石山或沙漠中生活，不会成群结队。它们各自拥有自己的地盘，为了避免不必要的斗争，采取互不干预的态度生活着。白昼的样子的鬃岩狼人会对猎物穷追不舍，用尖爪和利牙袭击猎物。它能用敏捷的动作将猎物一点一点逼入绝境戏弄对手，待其慢慢虚弱后再给予致命一击。除了爪子和牙齿之外，鬃毛里比刀子还要锋利的尖锐岩石也是它的武器之一。它会闪过对手的攻击，并在擦身而过的一瞬间用尖锐的鬃岩进行攻击。它既冷静又慎重，会忠实地服从训练家的指示，从小时候就开始好好培育的话，会成为值得信赖的好伙伴。只要是信赖的训练家所下的指令，它都会忠诚地听从，尤其是对于包容即将进化前处于反抗期自己的训练家绝不背叛。从鬃毛里掉落的碎片会作为护身符而被人们收藏。为了防止田地被四季鹿入侵，许多农家会拜托四季鹿的天敌鬃岩狼人来站岗。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 115,
+      "defense": 65,
+      "specialAttack": 55,
+      "specialDefense": 65,
+      "speed": 112
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 487
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "快速移动迷惑敌人。除了爪子和牙齿之外，鬃毛里的尖锐岩石也是武器之一。",
+        "zhHant": "快速移動迷惑敵人。除了爪子和牙齒之外，鬃毛裡的尖銳岩石也是武器之一。",
+        "plain": "（白晝的樣子）（黑夜的樣子）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "从小时候就开始好好培育的话，会成为绝不背叛训练家，值得信赖的好伙伴。",
+        "zhHant": "從小開始好好培育的話，會成為絕不背叛訓練家，值得信賴的好夥伴。",
+        "plain": "（白晝的樣子）（黑夜的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "鬃毛里的岩石像刀子一样锋利。会对猎物穷追不舍，待其慢慢虚弱后再给予致命一击。",
+        "zhHant": "鬃毛裡的岩石像刀子一樣鋒利。會對獵物窮追不捨，等獵物筋疲力盡時再給予致命一擊。",
+        "plain": "（白晝的樣子）（黑夜的樣子）（黃昏的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "鬃毛里的岩石比刀子还要锋利。掉落的碎片作为护身符而被人们收藏。",
+        "zhHant": "鬃毛裡的岩石比刀子還要鋒利。掉落的碎片會被人當成護身符好好收藏著。",
+        "plain": "（白晝的樣子）（黑夜的樣子）（黃昏的樣子）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "既冷静又慎重。鬃毛里的岩石像剃刀那样锋利。",
+        "zhHant": "個性既冷靜又慎重。鬃毛裡的岩石就像剃刀那樣鋒利。",
+        "plain": "（白昼的样子）（黑夜的样子）（黄昏的样子）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会用敏捷的动作将猎物一点一点逼入绝境。利齿总是瞄准着对方的要害。",
+        "zhHant": "會用敏捷的動作將獵物一步步地逼入絕境。尖牙總是瞄準著對方的要害。",
+        "plain": "（白昼的样子）（黑夜的样子）（黄昏的样子）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会用尖爪和利牙袭击猎物。只要是信赖的训练家所下的指令，它都会忠诚地听从。",
+        "zhHant": "會用尖牙和利爪襲擊獵物。只要是信賴的訓練家下的指令，牠都會忠實地聽從。",
+        "plain": "（白昼的样子）（黑夜的样子）（黄昏的样子）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "性情沉着冷静。会迅速地接近猎物，然后用鬃毛岩石将其击碎。",
+        "zhHant": "性情沉著冷靜。會迅速地接近獵物，然後用鬃毛的岩石將其斬碎。",
+        "plain": "（白昼的样子）（黑夜的样子）（黄昏的样子）"
+      }
+    }
+  ],
+  "evolution": null,
+  "eventDistributions": [
+    {
+      "eventId": "lycanroc-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "守護神崛起的鬃岩狼人",
+      "levelText": "50",
+      "originalTrainer": "Rocky",
+      "games": "SM",
+      "region": "美歐澳版",
+      "period": "2017年5月5日~2017年8月4日\n2017年5月15日~2017年8月4日",
+      "details": "黑夜的样子，无防守",
+      "contextLabels": [
+        "岩石",
+        "岩石"
+      ],
+      "fields": [
+        "守護神崛起的鬃岩狼人",
+        "50",
+        "Rocky",
+        "SM",
+        "美歐澳版",
+        "2017年5月5日~2017年8月4日\n2017年5月15日~2017年8月4日",
+        "黑夜的样子，无防守"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "745Lycanroc-Midday.png",
+    "745Lycanroc-Midnight.png",
+    "745Lycanroc-Dusk.png",
+    "745Lycanroc Dream.png",
+    "745Lycanroc-Dusk Dream.png",
+    "745Lycanroc-Dusk Dream 1.png",
+    "745Lycanroc-Midday Dream.png",
+    "745Lycanroc-Midnight Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 115,
+      "defense": 65,
+      "specialAttack": 55,
+      "specialDefense": 65,
+      "speed": 112
+    },
+    "baseStatTotal": 487,
+    "abilityPool": [
+      "锐利目光",
+      "拨沙",
+      "不屈之心"
+    ],
+    "speciesTags": [
+      "exclusive-z-move",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "鬃岩狼人",
+    "sourceName": "0745-lycanroc.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

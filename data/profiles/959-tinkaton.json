@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "tinkaton",
+  "nationalDex": 959,
+  "pageTitle": "巨锻匠",
+  "names": {
+    "zh": "巨鍛匠",
+    "ja": "デカヌチャン",
+    "en": "Tinkaton"
+  },
+  "category": "锤子宝可梦",
+  "types": [
+    "fairy",
+    "steel"
+  ],
+  "typeNames": [
+    "妖精",
+    "钢"
+  ],
+  "heightM": 0.7,
+  "weightKg": 112.8,
+  "abilities": [
+    {
+      "name": "破格",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "我行我素",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "顺手牵羊",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "妖精"
+  ],
+  "catchRate": 45,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 254,
+  "color": "粉红",
+  "summary": "巨锻匠的身材娇小，手中却拿着比一个它身躯还要大得多的铁锤。它的身体主要是粉色的，双手是白色的，大拇指与脚掌心则是粉色的。它的白色头发长至地面，靠近额头的部分则是粉色的M型，且一直向下延伸开来。它的头顶长出了四撮毛，中间的两撮比旁边的还要长，且顶部为粉色。在睡觉时，它会躺上自己的锤子。",
+  "baseStats": {
+    "values": {
+      "hp": 85,
+      "attack": 75,
+      "defense": 77,
+      "specialAttack": 70,
+      "specialDefense": 105,
+      "speed": 94
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 506
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "智力高超，性格豪迈。会用锤子打飞岩石来攻击飞在空中的钢铠鸦。",
+        "zhHant": "智商高超，性格豪邁。會用錘子打飛岩石來攻擊飛在空中的鋼鎧鴉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会轻松地挥舞超过１００公斤的锤子来夺取想要的东西，然后带回自己的住处。",
+        "zhHant": "會輕鬆地揮舞著超過１００公斤的錘子來奪取想要的東西，然後帶回自己的住處。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会把技术传授给自己率领的群体里的小锻匠，教它们如何把金属敲打成形。",
+        "zhHant": "率領群體的巨鍛匠會教導群體中的小鍛匠，如何將金屬敲打成形的技術。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小锻匠",
+        "sprite": "957Tinkatink",
+        "types": [
+          "fairy",
+          "steel"
+        ],
+        "typeNames": [
+          "妖精",
+          "钢"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "巧锻匠",
+        "sprite": "958Tinkatuff",
+        "types": [
+          "fairy",
+          "steel"
+        ],
+        "typeNames": [
+          "妖精",
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 24,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "巨锻匠",
+        "sprite": "959Tinkaton",
+        "types": [
+          "fairy",
+          "steel"
+        ],
+        "typeNames": [
+          "妖精",
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 38,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "959Tinkaton Dream.png",
+    "959Tinkaton Dream 1.png",
+    "959Tinkaton Dream 2.png",
+    "959Tinkaton Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 85,
+      "attack": 75,
+      "defense": 77,
+      "specialAttack": 70,
+      "specialDefense": 105,
+      "speed": 94
+    },
+    "baseStatTotal": 506,
+    "abilityPool": [
+      "破格",
+      "我行我素",
+      "顺手牵羊"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "巨锻匠",
+    "sourceName": "0959-tinkaton.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

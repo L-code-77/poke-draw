@@ -1,0 +1,321 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "shelgon",
+  "nationalDex": 372,
+  "pageTitle": "甲壳龙",
+  "names": {
+    "zh": "甲壳龙",
+    "ja": "コモルー",
+    "en": "Shelgon"
+  },
+  "category": "耐力宝可梦",
+  "types": [
+    "dragon"
+  ],
+  "typeNames": [
+    "龙"
+  ],
+  "heightM": 1.1,
+  "weightKg": 110.5,
+  "abilities": [
+    {
+      "name": "坚硬脑袋",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "防尘",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "龙"
+  ],
+  "catchRate": 45,
+  "baseExperience": 144,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "甲壳龙全身被白色的壳包围，只露出眼睛和四肢。它覆盖着身体的是像骨头一样的东西，分为大小接近的六瓣将甲壳龙整个包裹住，上面三瓣还有凸起的花纹。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 95,
+      "defense": 100,
+      "specialAttack": 60,
+      "specialDefense": 50,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 420
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "在坚硬的壳内部，细胞正在变化，并形成崭新的身体。因为壳非常重，所以动作迟缓。",
+        "zhHant": "堅硬的外殼內部，細胞正為了形成新的身體而變化著。因為殼非常重，所以動作遲緩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "覆盖着身体的是像骨头一样的东西。非常坚硬，能反弹敌人的攻击。藏身于洞穴中，等待着进化。",
+        "zhHant": "覆蓋著身體的是像骨頭一樣的東西。非常堅硬，能反彈敵人的攻擊。藏身在洞穴裡等待著進化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "几乎都不吃粮食地等待进化。籍由挺住空腹让自己变强。在进化的瞬间外壳会剥落下来。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "能反弹任何攻击。因为太结实，身体很重，所以动作有点迟缓。",
+        "zhHant": "能反彈任何攻擊。太過結實的身體非常沉重，所以動作有點遲緩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "在坚硬的壳中，细胞开始发生变化。壳会在进化的瞬间脱落。",
+        "zhHant": "在堅硬的外殼內部，細胞開始發生變化。外殼會在進化的瞬間剝落。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "有着如铁一样坚硬的壳，为了身体进化得更大而积蓄着能量。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "在坚硬的壳中，细胞开始发生变化。壳会在进化的瞬间脱落。",
+        "zhHant": "在堅硬的外殼內部，細胞開始發生變化。外殼會在進化的瞬間剝落。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "在坚硬的壳中，细胞开始发生变化。壳会在进化的瞬间脱落。",
+        "zhHant": "在堅硬的外殼內部，細胞開始發生變化。外殼會在進化的瞬間剝落。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "在坚硬的壳中，细胞开始发生变化。壳会在进化的瞬间脱落。",
+        "zhHant": "在堅硬的外殼內部，細胞開始發生變化。外殼會在進化的瞬間剝落。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "能反弹任何攻击。因为太结实，身体很重，所以动作有点迟缓。",
+        "zhHant": "能反彈任何攻擊。太過結實的身體非常沉重，所以動作有點遲緩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "在坚硬的壳内部，细胞正在变化，并形成崭新的身体。因为壳非常重，所以动作迟缓。",
+        "zhHant": "堅硬的外殼內部，細胞正為了形成新的身體而變化著。因為殼非常重，所以動作遲緩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "覆盖着身体的是像骨头一样的东西。非常坚硬，能反弹敌人的攻击。藏身于洞穴中，等待着进化。",
+        "zhHant": "覆蓋著身體的是像骨頭一樣的東西。非常堅硬，能反彈敵人的攻擊。藏身在洞穴裡等待著進化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "细胞在壳中以爆发般的速度变化，为进化做准备。",
+        "zhHant": "細胞在殼中以爆發般的速度變化，正在為進化做準備。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "一动不动地潜伏在洞穴深处，不吃也不喝。不知为何不会死掉。",
+        "zhHant": "一動不動地潛伏在洞穴深處，不吃也不喝。不知為何不會死掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "体内的细胞正处于千变万化的时期。坚硬的壳与骨头的成分相同。",
+        "zhHant": "體內的細胞以令人目不暇給的速度不斷變化。堅硬的外殼成分與骨骼相同。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "栖息在洞窟的深处，躲在坚硬的外壳里，梦想着飞上天空的那一天。",
+        "zhHant": "棲息在洞窟深處。總是躲在堅硬的外殼裡，夢想著飛上天空的那一天。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "覆盖着身体的硬壳成分和骨头相同。正在储备进化的能量。",
+        "zhHant": "用成分與骨頭相同的硬殼覆蓋身體。體內蓄積著進化所需的能量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "可以不吃食物忍受饥饿。据说当它用尽积蓄的能量后，就会开始进化。",
+        "zhHant": "忍耐飢餓，不吃任何食物。據說當牠用盡了儲存的能量後，就會開始進化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "在坚硬的壳中，细胞开始发生变化。壳会在进化的瞬间脱落。",
+        "zhHant": "在堅硬的外殼內部，細胞開始發生變化。外殼會在進化的瞬間剝落。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "细胞在壳中以爆发般的速度变化，为进化做准备。",
+        "zhHant": "細胞在殼中以爆發般的速度變化，正在為進化做準備。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "能反弹任何攻击。因为太结实，身体很重，所以动作有点迟缓。",
+        "zhHant": "能反彈任何攻擊。太過結實的身體非常沉重，所以動作有點遲緩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "在坚硬的壳中，细胞开始发生变化。壳会在进化的瞬间脱落。",
+        "zhHant": "在堅硬的外殼內部，細胞開始發生變化。外殼會在進化的瞬間剝落。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "宝贝龙",
+        "sprite": "371Bagon",
+        "types": [
+          "dragon"
+        ],
+        "typeNames": [
+          "龙"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "甲壳龙",
+        "sprite": "372Shelgon",
+        "types": [
+          "dragon"
+        ],
+        "typeNames": [
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "暴飞龙",
+        "sprite": "373Salamence",
+        "types": [
+          "dragon",
+          "flying"
+        ],
+        "typeNames": [
+          "龙",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 50,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "372Shelgon Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 95,
+      "defense": 100,
+      "specialAttack": 60,
+      "specialDefense": 50,
+      "speed": 50
+    },
+    "baseStatTotal": 420,
+    "abilityPool": [
+      "坚硬脑袋",
+      "防尘"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "甲壳龙",
+    "sourceName": "0372-shelgon.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

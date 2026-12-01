@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "sandile",
+  "nationalDex": 551,
+  "pageTitle": "黑眼鳄",
+  "names": {
+    "zh": "黑眼鳄",
+    "ja": "メグロコ",
+    "en": "Sandile"
+  },
+  "category": "沙漠鳄鱼宝可梦",
+  "types": [
+    "ground",
+    "dark"
+  ],
+  "typeNames": [
+    "地面",
+    "恶"
+  ],
+  "heightM": 0.7,
+  "weightKg": 15.2,
+  "abilities": [
+    {
+      "name": "威吓",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "自信过度",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "愤怒穴位",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 180,
+  "baseExperience": 58,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "黑眼鱷的外表是一隻陸上鱷魚，身體底色是褐色，腹部是淡粉紅色，全身共有四條黑色條紋，其中三條分布在身體與尾巴，將身體圍繞一圈，另外一條則是在鼻子上的黑色塊。四隻短短的腳各有三個爪子。它最明顯的特徵就是凸起的眼睛，外面有黑色的膜保护着眼睛。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 72,
+      "defense": 35,
+      "specialAttack": 35,
+      "specialDefense": 35,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 292
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "在沙漠的沙子里生活。被太阳烘得暖暖的沙子会防止体温降低。",
+        "zhHant": "在沙漠的沙子裡生活。被太陽曬得溫暖的沙可以防止體溫下降。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "潜伏在沙子里，露出眼睛和鼻子移动。黑色的膜保护着眼睛。",
+        "zhHant": "會潛入沙中，露出眼睛和鼻子移動。黑色的膜保護著眼睛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "为了避免体温下降，会进入沙漠的热沙中，让自己隐藏起来生活。",
+        "zhHant": "為了避免體溫下降，會潛進沙漠的熱沙中，過著隱居的生活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "潜伏在沙子里，露出眼睛和鼻子移动。黑色的膜保护着眼睛。",
+        "zhHant": "會潛入沙中，露出眼睛和鼻子移動。黑色的膜保護著眼睛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "在沙漠的沙子里生活。被太阳烘得暖暖的沙子会防止体温降低。",
+        "zhHant": "在沙漠的沙子裡生活。被太陽曬得溫暖的沙可以防止體溫下降。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "潜伏在沙子里，露出眼睛和鼻子移动。黑色的膜保护着眼睛。",
+        "zhHant": "會潛入沙中，露出眼睛和鼻子移動。黑色的膜保護著眼睛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "在沙漠的沙子里生活。被太阳烘得暖暖的沙子会防止体温降低。",
+        "zhHant": "在沙漠的沙子裡生活。被太陽曬得溫暖的沙可以防止體溫下降。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "潜藏在沙中像游泳一样移动。是为了不被敌人发现和不让体温下降而采取的机智行为。",
+        "zhHant": "潛藏在沙中像游泳一樣移動。這是種兼具不被敵人發現和保持體溫效果的生存智慧。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "把身体潜藏在沙子中，一口吃掉在上面行走的猎物的脚。最喜欢吃的东西是大颚蚁。",
+        "zhHant": "把身體潛藏在沙子中，一口吃掉在上面行走的獵物的腳。最喜歡吃的東西是大顎蟻。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "对它来说，全年温暖的阿罗拉是很容易生活的环境。即使在沙漠以外也时常能见到。",
+        "zhHant": "一年到頭都很溫暖的阿羅拉對牠來說是很適合居住的環境。在沙漠以外的地方也能時常見到牠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "因为还不太擅长狩猎，所以主要是吃倒毙在沙漠里的东西。被称为沙漠的清扫者。",
+        "zhHant": "因為還不太擅長狩獵，主要是吃倒斃在沙漠裡的東西維生，被稱為沙漠的清道夫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "沙漠到了夜里会比较冷，因此它会潜伏到沙子深处，睡到太阳出来为止。",
+        "zhHant": "沙漠的夜晚比較寒冷，因此牠會潛到沙子深處，一直睡到太陽出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "个头虽小，腰腿却很有力。会拨开沙子，在沙漠里犹如游泳般地自在移动。",
+        "zhHant": "體型雖小，但下盤很有力。會撥開沙子，在沙漠中像是游泳般地自在移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "潜藏在沙中像游泳一样移动。是为了不被敌人发现和不让体温下降而采取的机智行为。",
+        "zhHant": "潛藏在沙中像游泳一樣移動。這是種兼具不被敵人發現和保持體溫效果的生存智慧。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "为了避免体温下降，会进入沙漠的热沙中，让自己隐藏起来生活。",
+        "zhHant": "為了避免體溫下降，會潛進沙漠的熱沙中，過著隱居的生活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "潜伏在沙子里，露出眼睛和鼻子移动。黑色的膜保护着眼睛。",
+        "zhHant": "會潛入沙中，露出眼睛和鼻子移動。黑色的膜保護著眼睛。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "黑眼鳄",
+        "sprite": "551Sandile",
+        "types": [
+          "ground",
+          "dark"
+        ],
+        "typeNames": [
+          "地面",
+          "恶"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "混混鳄",
+        "sprite": "552Krokorok",
+        "types": [
+          "ground",
+          "dark"
+        ],
+        "typeNames": [
+          "地面",
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 29,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "流氓鳄",
+        "sprite": "553Krookodile",
+        "types": [
+          "ground",
+          "dark"
+        ],
+        "typeNames": [
+          "地面",
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 40,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "551Sandile Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 72,
+      "defense": 35,
+      "specialAttack": 35,
+      "specialDefense": 35,
+      "speed": 65
+    },
+    "baseStatTotal": 292,
+    "abilityPool": [
+      "威吓",
+      "自信过度",
+      "愤怒穴位"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "黑眼鳄",
+    "sourceName": "0551-sandile.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

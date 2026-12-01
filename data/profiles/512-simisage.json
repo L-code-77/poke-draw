@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "simisage",
+  "nationalDex": 512,
+  "pageTitle": "花椰猿",
+  "names": {
+    "zh": "花椰猿",
+    "ja": "ヤナッキー",
+    "en": "Simisage"
+  },
+  "category": "刺猴宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 1.1,
+  "weightKg": 30.5,
+  "abilities": [
+    {
+      "name": "贪吃鬼",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "茂盛",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 75,
+  "baseExperience": 174,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "绿",
+  "summary": "花椰猿的头顶是一搓犹如挺拔的長草丛般的毛发，上面有同{{wp|花椰菜}}一樣的三颗黄色的菜籽。扇形的大耳朵配合椭圆形的脸组合成了一张帅气的脸。花椰猿的双眼十分犀利而又目光尖锐，双眼上方紧挨着兩撇白色的眉毛。花椰猿的身型顯得牠霸气侧漏，并且颇有点摇滚风格。四肢腕踝处充满了尖锐刺刺的绿色的皮毛，双手双脚掌心巨大且厚实强壮。花椰猿的尾巴粗长翠绿，且尾巴末端有两片与“山”字相似的半圆形花瓣叶状結構重叠。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 98,
+      "defense": 63,
+      "specialAttack": 98,
+      "specialDefense": 63,
+      "speed": 101
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 498
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "性格粗暴，会挥动着带有尖刺的尾巴战斗。头上的叶子非常苦。",
+        "zhHant": "性情凶暴，會猛烈地揮舞帶刺的尾巴戰鬥。頭上的葉子非常苦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "用带有很多尖刺的尾巴摔打对手进行攻击。是性格很粗暴的宝可梦。",
+        "zhHant": "將帶有許多尖刺的尾巴甩向對手進行攻擊。是性情凶暴的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "挥舞带刺的尾巴，用将对手甩出去的方式攻击。头顶的叶片味道很苦。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "用带有很多尖刺的尾巴摔打对手进行攻击。是性格很粗暴的宝可梦。",
+        "zhHant": "將帶有許多尖刺的尾巴甩向對手進行攻擊。是性情凶暴的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "性格粗暴，会挥动着带有尖刺的尾巴战斗。头上的叶子非常苦。",
+        "zhHant": "性情凶暴，會猛烈地揮舞帶刺的尾巴戰鬥。頭上的葉子非常苦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "用带有很多尖刺的尾巴摔打对手进行攻击。是性格很粗暴的宝可梦。",
+        "zhHant": "將帶有許多尖刺的尾巴甩向對手進行攻擊。是性情凶暴的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "性格粗暴，会挥动着带有尖刺的尾巴战斗。头上的叶子非常苦。",
+        "zhHant": "性情凶暴，會猛烈地揮舞帶刺的尾巴戰鬥。頭上的葉子非常苦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "性格粗暴，会挥动着带有尖刺的尾巴战斗。头上的叶子非常苦。",
+        "zhHant": "性情凶暴，會猛烈地揮舞帶刺的尾巴戰鬥。頭上的葉子非常苦。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "花椰猴",
+        "sprite": "511Pansage",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "花椰猿",
+        "sprite": "512Simisage",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "512Simisage Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 98,
+      "defense": 63,
+      "specialAttack": 98,
+      "specialDefense": 63,
+      "speed": 101
+    },
+    "baseStatTotal": 498,
+    "abilityPool": [
+      "贪吃鬼",
+      "茂盛"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "花椰猿",
+    "sourceName": "0512-simisage.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

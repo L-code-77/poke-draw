@@ -1,0 +1,300 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "dunsparce",
+  "nationalDex": 206,
+  "pageTitle": "土龙弟弟",
+  "names": {
+    "zh": "土龙弟弟",
+    "ja": "ノコッチ",
+    "en": "Dunsparce"
+  },
+  "category": "地蛇宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 1.5,
+  "weightKg": 14,
+  "abilities": [
+    {
+      "name": "天恩",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "逃跑",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "胆怯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 190,
+  "baseExperience": 125,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "土龙弟弟身体是黄色的，身上有蓝色条纹。它有白色的小翅膀，尾巴像一个钻头。",
+  "baseStats": {
+    "values": {
+      "hp": 100,
+      "attack": 70,
+      "defense": 70,
+      "specialAttack": 65,
+      "specialDefense": 65,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 415
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "如果被看到了，就会用尾巴挖掘地面，向后逃走。",
+        "zhHant": "如果被看到了，就會用尾巴挖掘地面，向後逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "一旦被谁看见了它的身影，就会用尾巴挖洞逃走。能用翅膀稍微浮在空中。",
+        "zhHant": "一旦被誰看見了身影，就會用尾巴挖洞逃走。能用翅膀稍微浮在空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "只在洞窟深处光线无法抵达的地方一动不动地呆着。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "该宝可梦会用钻头一样的尾巴挖掘地面向后移动，并在地下深处制造形状复杂的巢穴。",
+        "zhHant": "這種寶可夢會用鑽頭般的尾巴向後挖掘地面，在地下深處製造形狀複雜的巢穴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "一旦被谁看见了它的身影，就会用尾巴挖洞逃走。能用翅膀稍微浮在空中。",
+        "zhHant": "一旦被誰看見了身影，就會用尾巴挖洞逃走。能用翅膀稍微浮在空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "如果被看到了，就会用尾巴挖掘地面，向后逃走。",
+        "zhHant": "如果被看到了，就會用尾巴挖掘地面，向後逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "会用尾巴挖掘地面，做出像迷宫一样的巢穴。能用翅膀稍微飞上一段距离。",
+        "zhHant": "會用尾巴挖掘地面，製造出迷宮一般的巢穴。能用翅膀稍微飛上一段距離。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "如果被看到了，就会用尾巴挖掘地面，向后逃走。",
+        "zhHant": "如果被看到了，就會用尾巴挖掘地面，向後逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "一旦被谁看见了它的身影，就会用尾巴挖洞逃走。能用翅膀稍微浮在空中。",
+        "zhHant": "一旦被誰看見了身影，就會用尾巴挖洞逃走。能用翅膀稍微浮在空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会用尾巴挖掘地面，做出像迷宫一样的巢穴。能用翅膀稍微飞上一段距离。",
+        "zhHant": "會用尾巴挖掘地面，製造出迷宮一般的巢穴。能用翅膀稍微飛上一段距離。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "在阴暗的地方制造迷宫。一旦被发现，就用尾巴挖掘地面逃之夭夭。",
+        "zhHant": "會在陰暗處做出迷宮。只要被誰看見就會用尾巴挖掘地面逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "如果被看到了，就会用尾巴挖掘地面，向后逃走。",
+        "zhHant": "如果被看到了，就會用尾巴挖掘地面，向後逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会用尾巴挖掘地面，做出像迷宫一样的巢穴。能用翅膀稍微飞上一段距离。",
+        "zhHant": "會用尾巴挖掘地面，製造出迷宮一般的巢穴。能用翅膀稍微飛上一段距離。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "该宝可梦会用钻头一样的尾巴挖掘地面向后移动，并在地下深处制造形状复杂的巢穴。",
+        "zhHant": "這種寶可夢會用鑽頭般的尾巴向後挖掘地面，在地下深處製造形狀複雜的巢穴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "能挖掘地面移动。会友好地和地鼠共用各自的隧道。",
+        "zhHant": "會挖掘地面來移動。與地鼠保持著友好的關係，會共用彼此的隧道。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "一看到人就会用尾巴挖洞逃走。如果遇到了它，就说明你很幸运哦。",
+        "zhHant": "一看到人就會用尾巴挖洞逃走。如果能夠遇見牠，代表你很幸運。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "因为长着小小的翅膀，有些学者认为它在很久以前是会飞的。",
+        "zhHant": "因為牠擁有小小的翅膀，有些學者主張很久以前牠曾是在天上飛的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "栖息在像迷宫一样的巢穴里。能通过土壤的气味来判断自己的位置，所以绝对不会迷路。",
+        "zhHant": "居住在像是迷宮的巢穴裡。能憑土壤的氣味知道自己的位置，所以絕對不會迷路。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会用尾巴挖掘地面，做出像迷宫一样的巢穴。能用翅膀稍微飞上一段距离。",
+        "zhHant": "會用尾巴挖掘地面，製造出迷宮一般的巢穴。能用翅膀稍微飛上一段距離。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "在阴暗的地方制造迷宫。一旦被发现，就用尾巴挖掘地面逃之夭夭。",
+        "zhHant": "會在陰暗處做出迷宮。只要被誰看見就會用尾巴挖掘地面逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "一旦被谁看见了它的身影，就会用尾巴挖洞逃走。能用翅膀稍微浮在空中。",
+        "zhHant": "一旦被誰看見了身影，就會用尾巴挖洞逃走。能用翅膀稍微浮在空中。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "土龙弟弟",
+        "sprite": "206Dunsparce",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "土龙节节",
+        "sprite": "982Dudunsparce-Two",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Move",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "206Dunsparce Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 100,
+      "attack": 70,
+      "defense": 70,
+      "specialAttack": 65,
+      "specialDefense": 65,
+      "speed": 45
+    },
+    "baseStatTotal": 415,
+    "abilityPool": [
+      "天恩",
+      "逃跑",
+      "胆怯"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "土龙弟弟",
+    "sourceName": "0206-dunsparce.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

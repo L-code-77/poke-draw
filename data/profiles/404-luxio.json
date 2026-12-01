@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "luxio",
+  "nationalDex": 404,
+  "pageTitle": "勒克猫",
+  "names": {
+    "zh": "勒克猫",
+    "ja": "ルクシオ",
+    "en": "Luxio"
+  },
+  "category": "电光宝可梦",
+  "types": [
+    "electric"
+  ],
+  "typeNames": [
+    "电"
+  ],
+  "heightM": 0.9,
+  "weightKg": 30.5,
+  "abilities": [
+    {
+      "name": "斗争心",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "威吓",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "毅力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 120,
+  "baseExperience": 117,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "勒克猫的头部和前半段身体是蓝颜色，后半段身体是黑色。它有一头茂盛的黑色鬃毛，前足上各有两圈黄色，尾巴是黄色的四芒星。雌性勒克猫会露出腳踝，头顶的毛更短。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 85,
+      "defense": 49,
+      "specialAttack": 60,
+      "specialDefense": 49,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 363
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "从爪子释放出一击就能令人晕厥的电流。由数只组成团队生活。",
+        "zhHant": "從爪子釋放出足以一擊令人暈厥的電流。平時由數隻組成群體來生活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "会用前脚碰触伙伴的身体。通过从爪子流出的电流节奏来传递自己的心情。",
+        "zhHant": "會用前腳觸碰夥伴的身體。靠著從爪子流出的電流節奏來傳達自己的心情。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "在锐利的爪子尖端有强烈的电流流过，只要稍稍碰擦到，就能让对手晕厥。",
+        "zhHant": "在銳利的爪子尖端有強烈的電流流過，只要稍微擦到，就能讓對手暈厥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "当把尾巴和伙伴连接在一起时，就能从爪子释放出更为强大的电击。",
+        "zhHant": "只要與夥伴的尾巴互相串聯，就能將更加強大的電擊從爪子釋放出去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "在锐利的爪子尖端有强烈的电流流过，只要稍稍碰擦到，就能让对手晕厥。",
+        "zhHant": "在銳利的爪子尖端有強烈的電流流過，只要稍微擦到，就能讓對手暈厥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "在锐利的爪子尖端有强烈的电流流过，只要稍稍碰擦到，就能让对手晕厥。",
+        "zhHant": "在銳利的爪子尖端有強烈的電流流過，只要稍微擦到，就能讓對手暈厥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "从爪子释放出一击就能令人晕厥的电流。由数只组成团队生活。",
+        "zhHant": "從爪子釋放出足以一擊令人暈厥的電流。平時由數隻組成群體來生活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "在锐利的爪子尖端有强烈的电流流过，只要稍稍碰擦到，就能让对手晕厥。",
+        "zhHant": "在銳利的爪子尖端有強烈的電流流過，只要稍微擦到，就能讓對手暈厥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "从爪子释放出一击就能令人晕厥的电流。由数只组成团队生活。",
+        "zhHant": "從爪子釋放出足以一擊令人暈厥的電流。平時由數隻組成群體來生活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "在锐利的爪子尖端有强烈的电流流过，只要稍稍碰擦到，就能让对手晕厥。",
+        "zhHant": "在銳利的爪子尖端有強烈的電流流過，只要稍微擦到，就能讓對手暈厥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "当把尾巴和伙伴连接在一起时，可以分享到对方的电能，从而释放出更加强力的电击。",
+        "zhHant": "如果與夥伴尾巴牽尾巴，就能借用對方的電能，然後發出更強的電擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "遇到敌人时会从脚伸出有着百万伏特威力的爪子来迎战。",
+        "zhHant": "遇見敵人時會從腳伸出有百萬伏特威力的爪子，為對戰做好準備。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "从爪子释放出一击就能令人晕厥的电流。由数只组成团队生活。",
+        "zhHant": "從爪子釋放出足以一擊令人暈厥的電流。平時由數隻組成群體來生活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "会用前脚碰触伙伴的身体。通过从爪子流出的电流节奏来传递自己的心情。",
+        "zhHant": "會用前腳觸碰夥伴的身體。靠著從爪子流出的電流節奏來傳達自己的心情。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "带电的爪子是它引以为傲的武器。拥有一颗仁义之心，会将狩猎所得的成果分享给自己的伙伴。",
+        "zhHant": "帶電的爪子是牠引以為傲的武器。擁有一顆仁義之心，會將狩獵所得的成果分享給自己的夥伴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "在锐利的爪子尖端有强烈的电流流过，只要稍稍碰擦到，就能让敌人晕厥。",
+        "zhHant": "在銳利的爪子尖端有強烈的電流流過，只要稍微擦到，就能讓敵人暈厥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "当把尾巴和伙伴连接在一起时，就能从爪子释放出更为强大的电击。",
+        "zhHant": "只要與夥伴的尾巴互相串聯，就能將更加強大的電擊從爪子釋放出去。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小猫怪",
+        "sprite": "403Shinx",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "勒克猫",
+        "sprite": "404Luxio",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 15,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "伦琴猫",
+        "sprite": "405Luxray",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "404Luxio Dream.png",
+    "404Luxio Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 85,
+      "defense": 49,
+      "specialAttack": 60,
+      "specialDefense": 49,
+      "speed": 60
+    },
+    "baseStatTotal": 363,
+    "abilityPool": [
+      "斗争心",
+      "威吓",
+      "毅力"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "勒克猫",
+    "sourceName": "0404-luxio.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

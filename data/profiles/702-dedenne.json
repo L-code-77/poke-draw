@@ -1,0 +1,226 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "dedenne",
+  "nationalDex": 702,
+  "pageTitle": "咚咚鼠",
+  "names": {
+    "zh": "咚咚鼠",
+    "ja": "デデンネ",
+    "en": "Dedenne"
+  },
+  "category": "天线宝可梦",
+  "types": [
+    "electric",
+    "fairy"
+  ],
+  "typeNames": [
+    "电",
+    "妖精"
+  ],
+  "heightM": 0.2,
+  "weightKg": 2.2,
+  "abilities": [
+    {
+      "name": "颊囊",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "捡拾",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "正电",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "妖精"
+  ],
+  "catchRate": 200,
+  "baseExperience": 151,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黃",
+  "summary": "咚咚鼠外形像只老鼠。牠有着圆滚滚的身体，脑袋上长着两个花瓣形的耳朵，脸颊两边红色的电囊上有似天线一样的触须。上面的胡子是探索周边的感应器，下面长出的胡子是释放电的器官。尾巴像一根黑色的细绳。身体呈橘黄色。",
+  "baseStats": {
+    "values": {
+      "hp": 67,
+      "attack": 58,
+      "defense": 57,
+      "specialAttack": 81,
+      "specialDefense": 67,
+      "speed": 101
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 431
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "胡子起着天线的作用。用它来收发电波，与远处的伙伴保持联络。",
+        "zhHant": "鬍鬚有著天線功能。可以收發電波，與遠方的夥伴相互聯絡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "用尾巴从发电厂或民宅的插座上吸取电，然后从胡子射出电击来。",
+        "zhHant": "用尾巴從發電廠或民宅的插座吸取電力，並從鬍鬚放出電擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "胡子起着天线的作用。用它来收发电波，与远处的伙伴保持联络。",
+        "zhHant": "鬍鬚有著天線功能。可以收發電波，與遠方的夥伴相互聯絡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "用尾巴从发电厂或民宅的插座上吸取电，然后从胡子射出电击来。",
+        "zhHant": "用尾巴從發電廠或民宅的插座吸取電力，並從鬍鬚放出電擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "潜入民居，从插座里偷电。电费很奇怪的时候，就是这家伙的杰作。",
+        "zhHant": "會潛入人們家裡，從插座偷電。如果發現電費不正常，那就是這傢伙幹的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "上面的胡子是探索周边的感应器。下面长出的胡子是释放电的器官。",
+        "zhHant": "上面的鬍鬚是探索周遭環境的感應器，長在下面的鬍鬚是釋放電流的器官。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "用胡子来感知伙伴发出的电波。它们通过这种方式告诉彼此哪里有食物和电。",
+        "zhHant": "能用鬍鬚接收來自夥伴們的電波，藉此向彼此分享哪裡有食物或電力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "由于发电的能力弱，会从插座或其他的电气宝可梦那里偷电。",
+        "zhHant": "由於發電的能力不強，因此會從插座或其他的電氣寶可夢那裡偷電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "由于体型娇小，发电器官尚未发达，因此会用尾巴吸取人类住宅的电力来充电。",
+        "zhHant": "由於體型嬌小，發電器官尚未發達，因此會用尾巴吸取住家的電力來充電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会从脸颊上的胡须发出电波来与伙伴互相联络。电力变少时会蜷缩起来睡觉。",
+        "zhHant": "會從雙頰上的鬍鬚發出電波來與同伴相互聯絡。電力變少時會蜷縮起來睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "胡子起着天线的作用。用它来收发电波，与远处的伙伴保持联络。",
+        "zhHant": "鬍鬚有著天線功能。可以收發電波，與遠方的夥伴相互聯絡。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "None",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "咚咚鼠",
+        "sprite": "702Dedenne",
+        "types": [
+          "electric",
+          "fairy"
+        ],
+        "typeNames": [
+          "電",
+          "妖精"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "702Dedenne Dream.png",
+    "702Dedenne Dream 1.png",
+    "702Dedenne Dream 2.png",
+    "702Dedenne Dream 3.png",
+    "702Dedenne Dream 4.png",
+    "702Dedenne Dream 5.png",
+    "702Dedenne Dream 6.png",
+    "702Dedenne Dream 7.png",
+    "702Dedenne Dream 8.png",
+    "702Dedenne Dream 9.png",
+    "702Dedenne Dream 10.png",
+    "702Dedenne Dream 11.png",
+    "702Dedenne Dream 12.png",
+    "702Dedenne Dream 13.png",
+    "702Dedenne Dream 14.png",
+    "702Dedenne Dream 15.png",
+    "702Dedenne Dream 16.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 67,
+      "attack": 58,
+      "defense": 57,
+      "specialAttack": 81,
+      "specialDefense": 67,
+      "speed": 101
+    },
+    "baseStatTotal": 431,
+    "abilityPool": [
+      "颊囊",
+      "捡拾",
+      "正电"
+    ],
+    "speciesTags": [
+      "electric-cheek-pouch"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "咚咚鼠",
+    "sourceName": "0702-dedenne.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

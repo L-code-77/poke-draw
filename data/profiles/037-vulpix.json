@@ -1,0 +1,544 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "vulpix",
+  "nationalDex": 37,
+  "pageTitle": "六尾",
+  "names": {
+    "zh": "六尾",
+    "ja": "ロコン",
+    "en": "Vulpix"
+  },
+  "category": "狐狸宝可梦",
+  "types": [
+    "fire"
+  ],
+  "typeNames": [
+    "火"
+  ],
+  "heightM": 0.6,
+  "weightKg": 9.9,
+  "abilities": [
+    {
+      "name": "引火",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "日照",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 190,
+  "baseExperience": 63,
+  "eggCycles": 20,
+  "genderCode": 191,
+  "color": "褐",
+  "summary": "六尾是一种长得像狐狸的小型四足宝可梦。牠有红褐色的毛皮，褐色无瞳孔、状如琥珀的眼睛，大大的尖耳朵，内耳是深褐色的。拥有六条橙色的卷尾巴。在牠的头顶有卷曲的橙色毛发。它在出生时只有一根雪白的尾巴，在长大后，尾巴前端就会分开并有了颜色，尾巴的数量也会增加成六条。六尾有乳白色的肚子，褐色的脚爪和浅褐色的爪垫。阿罗拉六尾的身体大部分都是白色的，头上的毛发和尾巴的毛发也是白色的，看上去很蓬松。眼睛为由蓝至白的渐变色。耳朵内部是深蓝色，耳朵外面有两簇厚毛。四只爪子是淡蓝色的。如果用显微镜观察它头部和尾巴上卷毛，就能看到上面涌出冰粒的样子。",
+  "baseStats": {
+    "values": {
+      "hp": 38,
+      "attack": 41,
+      "defense": 40,
+      "specialAttack": 50,
+      "specialDefense": 65,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 299
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "虽然还是幼崽，却有着６根美丽的尾巴。长大后，尾巴会变得更多。",
+        "zhHant": "雖然還是孩子，但已擁有美麗的６根尾巴。長大後尾巴會變得更多。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "出生时只有１根雪白的尾巴。长大后，尾巴前端就会分开，尾巴的数量也会增加。",
+        "zhHant": "出生時只有１根雪白的尾巴。長大後尾巴前端就會分開，讓尾巴的數量增加。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "皮毛和尾巴都非常美丽。随着自身的成长，尾巴的末端会渐渐分开，数量也会增加。",
+        "zhHant": "有著美麗的毛皮和尾巴。尾巴會隨著年齡增長而分開，逐漸形成多條尾巴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "白色的尾巴漸漸長大時，便有了颜色，並分成六条。擁入懷中時，可以感覺到溫暖。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "遭到比自己强大的对手袭击时，会假装受伤来迷惑对手，再趁机逃走。",
+        "zhHant": "遭到比自己強大的對手襲擊時，會假裝受傷來迷惑對手，然後趁機逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "随着身体的成长，６根温暖的尾巴的毛发也会变得更漂亮。",
+        "zhHant": "隨著身體的成長，溫暖的６根尾巴的毛髮也會變得更漂亮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "出生的时候是１根白色的尾巴。受到足够的爱情滋润后，就会分成６根漂亮的卷毛尾。",
+        "zhHant": "出生的時候是１根白色的尾巴。在受到了足夠的關愛之後，就會分成６根並變成漂亮的捲毛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "体内一直燃烧着火焰。白天气温上升的话，体温也会升高，所以会从口中吐出一些火焰来降温。",
+        "zhHant": "體內一直燃燒著火焰。白天氣溫上升時，體溫也會升高，所以會從口中吐出火焰來散熱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "能操纵火焰，使其像火球般飞去。到了快要进化之前，6条尾巴会带有如同燃烧般的热量。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "虽然还是幼崽，却有着６根美丽的尾巴。长大后，尾巴会变得更多。",
+        "zhHant": "雖然還是孩子，但已擁有美麗的６根尾巴。長大後尾巴會變得更多。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "出生时只有１根雪白的尾巴。长大后，尾巴前端就会分开，尾巴的数量也会增加。",
+        "zhHant": "出生時只有１根雪白的尾巴。長大後尾巴前端就會分開，讓尾巴的數量增加。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "能够操纵火球。长大后，６条尾巴的末端会分开，形成更多条尾巴。",
+        "zhHant": "能夠操縱火球。隨著成長，６根尾巴的前端會分開，形成更多根尾巴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "白色的尾巴漸漸長大時，便有了颜色，並分成六条。擁入懷中時，可以感覺到溫暖。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "遭到比自己强大的对手袭击时，会假装受伤来迷惑对手，再趁机逃走。",
+        "zhHant": "遭到比自己強大的對手襲擊時，會假裝受傷來迷惑對手，然後趁機逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "能够操纵火球。长大后，６条尾巴的末端会分开，形成更多条尾巴。",
+        "zhHant": "能夠操縱火球。隨著成長，６根尾巴的前端會分開，形成更多根尾巴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "随着身体的成长，６根尾巴的毛发也会变得更漂亮。紧紧抱着它时能感到微微的温暖。",
+        "zhHant": "隨著身體的成長，６根尾巴的毛髮也會變得更漂亮。緊緊抱著牠時能感到微微的溫暖。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "出生时只有１根雪白的尾巴。长大后，尾巴前端就会分开，尾巴的数量也会增加。",
+        "zhHant": "出生時只有１根雪白的尾巴。長大後尾巴前端就會分開，讓尾巴的數量增加。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "虽然还是幼崽，却有着６根美丽的尾巴。长大后，尾巴会变得更多。",
+        "zhHant": "雖然還是孩子，但已擁有美麗的６根尾巴。長大後尾巴會變得更多。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "出生的时候是１根白色的尾巴。受到足够的爱情滋润后，就会分成６根漂亮的卷毛尾。",
+        "zhHant": "出生的時候是１根白色的尾巴。在受到了足夠的關愛之後，就會分成６根並變成漂亮的捲毛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "体内一直燃烧着火焰。白天气温上升的话，体温也会升高，所以会从口中吐出一些火焰来降温。",
+        "zhHant": "體內一直燃燒著火焰。白天氣溫上升時，體溫也會升高，所以會從口中吐出火焰來散熱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "因为毛色和尾巴非常漂亮，所以很有人气。伴随着成长，尾巴会分开，长得越来越多。",
+        "zhHant": "因為毛色和尾巴非常漂亮，所以很受歡迎。伴隨著成長，尾巴會分開，長得越來越多。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "因为会从口中喷出好像人的灵魂一样的火焰，所以也有人把它错看成妖怪。",
+        "zhHant": "因為會從口中噴出好像人的靈魂一樣的火焰，所以也有人把牠錯看成鬼怪。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "因漂亮的尾巴而深受人们喜爱。但是，如果不经常给其梳理毛发，很快就会变得全是毛球。",
+        "zhHant": "牠美麗的尾巴深受人們喜愛。但如果沒有經常幫牠梳理，很快就會變得滿是毛球。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "会操纵火球捕捉猎物。如果从小就开始培育的话，它就会像小狗宝可梦那样亲近人哦。",
+        "zhHant": "會操縱火球捕捉獵物。如果從小就開始養育的話，牠就會像小狗寶可夢那樣親近人。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "皮毛和尾巴都非常美丽。随着自身的成长，尾巴的末端会渐渐分开，数量也会增加。",
+        "zhHant": "有著美麗的毛皮和尾巴。尾巴會隨著年齡增長而分開，逐漸形成多條尾巴。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "虽然还是幼崽，却有着６根美丽的尾巴。长大后，尾巴会变得更多。",
+        "zhHant": "雖然還是孩子，但已擁有美麗的６根尾巴。長大後尾巴會變得更多。",
+        "plain": "（阿罗拉的样子）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "随着身体的成长，６根尾巴的毛发也会变得更漂亮。紧紧抱着它时能感到微微的温暖。",
+        "zhHant": "隨著身體的成長，６根尾巴的毛髮也會變得更漂亮。緊緊抱著牠時能感到微微的溫暖。",
+        "plain": "（阿罗拉的样子）"
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "能够操纵火球。长大后，６条尾巴的末端会分开，形成更多条尾巴。",
+        "zhHant": "能夠操縱火球。隨著成長，６根尾巴的前端會分開，形成更多根尾巴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "能将腹中火焰化成火球喷吐而出。在幼龄时期只有一根的白尾，会随着年龄增长分叉为六根。",
+        "zhHant": "能將腹中火焰化成火球噴吐而出。在幼齡時期只有一根的白尾，會隨著年齡增長分叉為六根。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "遭到比自己强大的对手袭击时，会假装受伤来迷惑对手，再趁机逃走。",
+        "zhHant": "遭到比自己強大的對手襲擊時，會假裝受傷來迷惑對手，然後趁機逃走。",
+        "plain": "（阿罗拉的样子）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "随着身体的成长，６根温暖的尾巴的毛发也会变得更漂亮。",
+        "zhHant": "隨著身體的成長，溫暖的６根尾巴的毛髮也會變得更漂亮。",
+        "plain": "（阿罗拉的样子）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "六尾",
+        "sprite": "037Vulpix",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "九尾",
+        "sprite": "038Ninetales",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Item",
+          "level": null,
+          "item": "火之石",
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "vulpix-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "交换对战日的六尾",
+      "levelText": "18",
+      "originalTrainer": "JEREMY",
+      "games": "FRLG",
+      "region": "美版",
+      "period": "2004年9月25日",
+      "details": null,
+      "contextLabels": [
+        "火",
+        "火"
+      ],
+      "fields": [
+        "交换对战日的六尾",
+        "18",
+        "JEREMY",
+        "FRLG",
+        "美版",
+        "2004年9月25日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "vulpix-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦中心开业的六尾",
+      "levelText": "10",
+      "originalTrainer": "サッポロ",
+      "games": "SM",
+      "region": "所有版本",
+      "period": "2016年10月14日~2016年11月7日\n2016年12月1日~2017年1月31日\n2017年2月1日~2017年3月12日",
+      "details": "阿罗拉的样子，庆祝",
+      "contextLabels": [
+        "火",
+        "火"
+      ],
+      "fields": [
+        "宝可梦中心开业的六尾",
+        "10",
+        "サッポロ",
+        "SM",
+        "所有版本",
+        "2016年10月14日~2016年11月7日\n2016年12月1日~2017年1月31日\n2017年2月1日~2017年3月12日",
+        "阿罗拉的样子，庆祝"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "vulpix-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "电视台的六尾",
+      "levelText": "10",
+      "originalTrainer": "썬문",
+      "games": "SM",
+      "region": "韓版",
+      "period": "2017年4月4日~2017年6月30日",
+      "details": "阿罗拉的样子",
+      "contextLabels": [
+        "火",
+        "火"
+      ],
+      "fields": [
+        "电视台的六尾",
+        "10",
+        "썬문",
+        "SM",
+        "韓版",
+        "2017年4月4日~2017年6月30日",
+        "阿罗拉的样子"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "vulpix-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "白滾滾#活动赠送宝可梦|莉莉艾的六尾",
+      "levelText": "10",
+      "originalTrainer": "リーリエ\n릴리에",
+      "games": "SM",
+      "region": "日韩版",
+      "period": "2017年7月5日~2017年8月13日\n2017年8月24日~2017年10月31日",
+      "details": "雌性，阿罗拉的样子，携带丝绸围巾",
+      "contextLabels": [
+        "火",
+        "火"
+      ],
+      "fields": [
+        "白滾滾#活动赠送宝可梦|莉莉艾的六尾",
+        "10",
+        "リーリエ\n릴리에",
+        "SM",
+        "日韩版",
+        "2017年7月5日~2017年8月13日\n2017年8月24日~2017年10月31日",
+        "雌性，阿罗拉的样子，携带丝绸围巾"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "vulpix-event-encounter-005",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "平时无法见到的宝可梦大量出现！（第2弹）",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年10月18日~2024年10月21日",
+      "details": "阿罗拉的样子",
+      "contextLabels": [
+        "火",
+        "火",
+        "活动地点"
+      ],
+      "fields": [
+        "SV",
+        "平时无法见到的宝可梦大量出现！（第2弹）",
+        "蓝莓学园",
+        "2024年10月18日~2024年10月21日",
+        "阿罗拉的样子"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "037Vulpix.png",
+    "037Vulpix-Alola.png",
+    "037Vulpix Dream.png",
+    "037Vulpix Dream 1.png",
+    "037Vulpix Dream 2.png",
+    "037Vulpix Dream 3.png",
+    "037Vulpix Dream 4.png",
+    "037Vulpix Dream 5.png",
+    "037Vulpix Dream 6.png",
+    "037Vulpix Dream 7.png",
+    "037Vulpix Dream 8.png",
+    "037Vulpix Dream 9.png",
+    "037Vulpix Dream 10.png",
+    "037Vulpix Dream 11.png",
+    "037Vulpix-Alola Dream.png",
+    "037Vulpix-Alola Dream 1.png",
+    "037Vulpix-Alola Dream 2.png",
+    "037Vulpix-Alola Dream 3.png",
+    "037Vulpix-Alola Dream 4.png",
+    "037Vulpix-Alola Dream 5.png",
+    "037Vulpix-Alola Dream 6.png",
+    "037Vulpix-Alola Dream 7.png",
+    "037Vulpix-Alola Dream 8.png",
+    "037Vulpix-Alola Dream 9.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 38,
+      "attack": 41,
+      "defense": 40,
+      "specialAttack": 50,
+      "specialDefense": 65,
+      "speed": 65
+    },
+    "baseStatTotal": 299,
+    "abilityPool": [
+      "引火",
+      "日照"
+    ],
+    "speciesTags": [
+      "regional-form",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "六尾",
+    "sourceName": "0037-vulpix.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "aron",
+  "nationalDex": 304,
+  "pageTitle": "可可多拉",
+  "names": {
+    "zh": "可可多拉",
+    "ja": "ココドラ",
+    "en": "Aron"
+  },
+  "category": "铁铠宝可梦",
+  "types": [
+    "steel",
+    "rock"
+  ],
+  "typeNames": [
+    "钢",
+    "岩石"
+  ],
+  "heightM": 0.4,
+  "weightKg": 60,
+  "abilities": [
+    {
+      "name": "结实",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "坚硬脑袋",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "重金属",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽"
+  ],
+  "catchRate": 180,
+  "baseExperience": 96,
+  "eggCycles": 35,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "可可多拉有一個圓形的身體，四隻粗短的腳和一顆又大又圓的頭。牠的身體是深灰色的，一雙眼睛是淺藍色。頭上、腳上跟背上都覆盖著部分的鋼盔，背上還有一根角。盔甲的洞分佈在可可多拉的身上，頭上有六個，左右兩邊各三個。其中最大的兩個是牠的眼睛，而背部的角左右兩邊還各有一個。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 70,
+      "defense": 100,
+      "specialAttack": 40,
+      "specialDefense": 40,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 330
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "令人头疼的宝可梦。为了打造一副钢铁之躯，会从山上挖铁矿石吃，但偶尔也会去吃桥梁或铁轨。",
+        "zhHant": "為了打造鋼鐵的身體，會從山上挖鐵礦吃，但偶爾也會去吃橋樑或鐵軌，因此很令人頭痛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "如果用钢铁之躯全力撞击，就连翻斗车也能一次撞碎。会大口大口地将被撞坏的翻斗车吃掉。",
+        "zhHant": "如果用鋼鐵的身體全力撞擊，就連大卡車也能一次撞爛。會大口將被撞壞的大卡車吃掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "身体被钢铁的铠甲所包着的宝可梦。在进化的时候会有新的铠甲产生。褪下来的铠甲可作为铁制品的材料。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "以铁为食物生成钢的躯体。有时从山中出来啃食桥梁或线路的让人头疼的家伙。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "虽然平时住在深山里，但肚子饿了就会出现在山脚下，吃铁轨或者车辆。",
+        "zhHant": "平常住在深山裡，肚子餓時就會出現在山腳下，吃鐵軌或是車輛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "进化的时候，会先让覆盖全身的钢铁盔甲一次脱落，然后再长出一副新的盔甲。",
+        "zhHant": "覆蓋全身的鋼鐵盔甲會在進化時全部脫落，然後長出新的盔甲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "虽然平时住在深山里，但肚子饿了就会出现在山脚下，吃铁轨或者车辆。",
+        "zhHant": "平常住在深山裡，肚子餓時就會出現在山腳下，吃鐵軌或是車輛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "要吃铁矿石来构成钢铁的身躯。有时连铁轨也吃，实在令人头疼。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "虽然平时住在深山里，但肚子饿了就会出现在山脚下，吃铁轨或者车辆。",
+        "zhHant": "平常住在深山裡，肚子餓時就會出現在山腳下，吃鐵軌或是車輛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "进化的时候，会先让覆盖全身的钢铁盔甲一次脱落，然后再长出一副新的盔甲。",
+        "zhHant": "覆蓋全身的鋼鐵盔甲會在進化時全部脫落，然後長出新的盔甲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "令人头疼的宝可梦。为了打造一副钢铁之躯，会从山上挖铁矿石吃，但偶尔也会去吃桥梁或铁轨。",
+        "zhHant": "為了打造鋼鐵的身體，會從山上挖鐵礦吃，但偶爾也會去吃橋樑或鐵軌，因此很令人頭痛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "如果用钢铁之躯全力撞击，就连翻斗车也能一次撞碎。会大口大口地将被撞坏的翻斗车吃掉。",
+        "zhHant": "如果用鋼鐵的身體全力撞擊，就連大卡車也能一次撞爛。會大口將被撞壞的大卡車吃掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "食用铁矿石，偶尔也会吃铁路的轨道，从而打造出保护身体的钢铁盔甲。",
+        "zhHant": "保護牠身體的鋼鐵盔甲，是由牠吃下的鐵礦石以及偶爾吃下的鐵軌所製成的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "进化的时候，钢铁盔甲会全部脱落。人们曾经将其捡来活用于生活。",
+        "zhHant": "進化時身上的鋼鐵盔甲會脫落。以前的人會把它撿起來用在生活上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "虽然平时住在深山里，但肚子饿了就会出现在山脚下，吃铁轨或者车辆。",
+        "zhHant": "平常住在深山裡，肚子餓時就會出現在山腳下，吃鐵軌或是車輛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "进化的时候，会先让覆盖全身的钢铁盔甲一次脱落，然后再长出一副新的盔甲。",
+        "zhHant": "覆蓋全身的鋼鐵盔甲會在進化時全部脫落，然後長出新的盔甲。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "可可多拉",
+        "sprite": "304Aron",
+        "types": [
+          "steel",
+          "rock"
+        ],
+        "typeNames": [
+          "钢",
+          "岩石"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "可多拉",
+        "sprite": "305Lairon",
+        "types": [
+          "steel",
+          "rock"
+        ],
+        "typeNames": [
+          "钢",
+          "岩石"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "波士可多拉",
+        "sprite": "306Aggron",
+        "types": [
+          "steel",
+          "rock"
+        ],
+        "typeNames": [
+          "钢",
+          "岩石"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 42,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "304Aron Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 70,
+      "defense": 100,
+      "specialAttack": 40,
+      "specialDefense": 40,
+      "speed": 30
+    },
+    "baseStatTotal": 330,
+    "abilityPool": [
+      "结实",
+      "坚硬脑袋",
+      "重金属"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "可可多拉",
+    "sourceName": "0304-aron.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,381 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "nidoqueen",
+  "nationalDex": 31,
+  "pageTitle": "尼多后",
+  "names": {
+    "zh": "尼多后",
+    "ja": "ニドクイン",
+    "en": "Nidoqueen"
+  },
+  "category": "钻锥宝可梦",
+  "types": [
+    "poison",
+    "ground"
+  ],
+  "typeNames": [
+    "毒",
+    "地面"
+  ],
+  "heightM": 1.3,
+  "weightKg": 60,
+  "abilities": [
+    {
+      "name": "毒刺",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "斗争心",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "强行",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 45,
+  "baseExperience": 194,
+  "eggCycles": 20,
+  "genderCode": 254,
+  "color": "蓝",
+  "summary": "尼多后外表为蓝色，下巴、胸部和腹部是白色的。牠有粗大的尾巴和像老鼠一样的耳朵，前肢非常强壮，有三个细小的爪子。尼多后的额头直至尾巴沿着脊椎走向长着一排毒角。尼多后只有雌性。与牠对应的雄性宝可梦是尼多王。",
+  "baseStats": {
+    "values": {
+      "hp": 90,
+      "attack": 92,
+      "defense": 87,
+      "specialAttack": 75,
+      "specialDefense": 85,
+      "speed": 76
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 505
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "身上长满像刺一样坚硬的鳞片。兴奋时针会竖起来。",
+        "zhHant": "身上長滿像針一樣的堅硬鱗片。興奮時針會豎起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "用坚硬的鳞片保护身体免受攻击。凭借威严的身躯使出强力招式。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "坚硬的鳞片覆盖着强壮的身体。据说它的鳞片会自己长出新的。",
+        "zhHant": "堅硬的鱗片包裹著牠強壯的身體。這些鱗片似乎會不斷生長替換。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "全身覆蓋著針狀般的鱗片，無論遭到怎麼樣的攻擊，都不会表现出害怕。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "会用长满鳞片的强壮身体堵住巢穴的入口，保护幼崽不被敌人攻击。",
+        "zhHant": "會用長滿鱗片的強壯身體堵住巢穴的入口，保護孩子不被敵人攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "坚硬的鳞片覆盖着健壮的身体，无论什么样的攻击都毫不在意。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "擅长利用长满坚硬鳞片的身体将对手撞得弹飞起来的攻击。在保护幼崽的时候最为强大。",
+        "zhHant": "擅長利用長滿堅硬鱗片的身體將對手撞飛的攻擊。在保護孩子的時候會發揮最強的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "身上长满像刺一样坚硬的鳞片。兴奋时针会竖起来。",
+        "zhHant": "身上長滿像針一樣的堅硬鱗片。興奮時針會豎起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "用坚硬的鳞片保护身体免受攻击。凭借威严的身躯使出强力招式。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "坚硬的鳞片像铠甲一样包裹着全身。会拼命保护巢穴里的幼崽。",
+        "zhHant": "堅硬的鱗片像鎧甲一樣包裹全身。會拼上性命保護巢穴裡的孩子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "全身覆蓋著針狀般的鱗片，無論遭到怎麼樣的攻擊，都不会表现出害怕。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "会用长满鳞片的强壮身体堵住巢穴的入口，保护幼崽不被敌人攻击。",
+        "zhHant": "會用長滿鱗片的強壯身體堵住巢穴的入口，保護孩子不被敵人攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "坚硬的鳞片像铠甲一样包裹着全身。会拼命保护巢穴里的幼崽。",
+        "zhHant": "堅硬的鱗片像鎧甲一樣包裹全身。會拼上性命保護巢穴裡的孩子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "坚硬的鳞片像铠甲一样包裹着全身。会拼命保护巢穴里的幼崽。",
+        "zhHant": "堅硬的鱗片像鎧甲一樣包裹全身。會拼上性命保護巢穴裡的孩子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会用长满鳞片的强壮身体堵住巢穴的入口，保护幼崽不被敌人攻击。",
+        "zhHant": "會用長滿鱗片的強壯身體堵住巢穴的入口，保護孩子不被敵人攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "身上长满像刺一样坚硬的鳞片。兴奋时针会竖起来。",
+        "zhHant": "身上長滿像針一樣的堅硬鱗片。興奮時針會豎起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "擅长利用长满坚硬鳞片的身体将对手撞得弹飞起来的攻击。在保护幼崽的时候最为强大。",
+        "zhHant": "擅長利用長滿堅硬鱗片的身體將對手撞飛的攻擊。在保護孩子的時候會發揮最強的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "坚硬的鳞片覆盖着强壮的身体。据说它的鳞片会自己长出新的。",
+        "zhHant": "堅硬的鱗片包裹著牠強壯的身體。這些鱗片似乎會不斷生長替換。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "比起进攻更擅长防守。会用铠甲般的鳞片保护孩子免受任何攻击的伤害。",
+        "zhHant": "比起攻擊更擅於防守。會用像鎧甲般的堅硬鱗片保護孩子不被任何攻擊傷害。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "把孩子放在背上刺与刺的空隙里来哄它们。在这时绝对不会释放毒素。",
+        "zhHant": "會把孩子放在背上的刺與刺之間來哄牠們。這時候絕對不會釋放毒素。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "坚硬的鳞片像铠甲一样包裹着全身。会拼命保护巢穴里的幼崽。",
+        "zhHant": "堅硬的鱗片像鎧甲一樣包裹全身。會拼上性命保護巢穴裡的孩子。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "尼多兰",
+        "sprite": "029Nidoran♀",
+        "types": [
+          "poison"
+        ],
+        "typeNames": [
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "尼多娜",
+        "sprite": "030Nidorina",
+        "types": [
+          "poison"
+        ],
+        "typeNames": [
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "尼多后",
+        "sprite": "031Nidoqueen",
+        "types": [
+          "poison",
+          "ground"
+        ],
+        "typeNames": [
+          "毒",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "nidoqueen-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "坂木的尼多后",
+      "levelText": "41",
+      "originalTrainer": "サカキ",
+      "games": "ORAS",
+      "region": "日版",
+      "period": "2016年10月1日~2016年11月11日",
+      "details": null,
+      "contextLabels": [
+        "毒",
+        "地面"
+      ],
+      "fields": [
+        "坂木的尼多后",
+        "41",
+        "サカキ",
+        "ORAS",
+        "日版",
+        "2016年10月1日~2016年11月11日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "nidoqueen-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "日本锦标赛的尼多后",
+      "levelText": "50",
+      "originalTrainer": "てんさいピィ",
+      "games": "SMUSUM",
+      "region": "日版",
+      "period": "2019年6月8日~2019年6月9日",
+      "details": "携带生命宝珠",
+      "contextLabels": [
+        "毒",
+        "地面"
+      ],
+      "fields": [
+        "日本锦标赛的尼多后",
+        "50",
+        "てんさいピィ",
+        "SMUSUM",
+        "日版",
+        "2019年6月8日~2019年6月9日",
+        "携带生命宝珠"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "031Nidoqueen Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 90,
+      "attack": 92,
+      "defense": 87,
+      "specialAttack": 75,
+      "specialDefense": 85,
+      "speed": 76
+    },
+    "baseStatTotal": 505,
+    "abilityPool": [
+      "毒刺",
+      "斗争心",
+      "强行"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "尼多后",
+    "sourceName": "0031-nidoqueen.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

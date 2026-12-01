@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "meowscarada",
+  "nationalDex": 908,
+  "pageTitle": "魔幻假面喵",
+  "names": {
+    "zh": "魔幻假面喵",
+    "ja": "マスカーニャ",
+    "en": "Meowscarada"
+  },
+  "category": "魔术师宝可梦",
+  "types": [
+    "grass",
+    "dark"
+  ],
+  "typeNames": [
+    "草",
+    "恶"
+  ],
+  "heightM": 1.5,
+  "weightKg": 31.2,
+  "abilities": [
+    {
+      "name": "茂盛",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "变幻自如",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "植物"
+  ],
+  "catchRate": 45,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "绿",
+  "summary": "魔幻假面喵浅绿色的毛发覆盖了它的大部分身体，腿部则是深绿色的，身后还有一条毛茸茸的短尾巴。它有一双粉色眼睛，脸上有着的面具状的深绿色长毛。它的每只手上都有三根手指、绿色的指甲和粉红色的肉垫。它的脖子上有一个花瓣形状的粉色领子和斗篷相连。披风外侧的毛发是黑色的，而内侧则是绿色。",
+  "baseStats": {
+    "values": {
+      "hp": 76,
+      "attack": 110,
+      "defense": 70,
+      "specialAttack": 81,
+      "specialDefense": 70,
+      "speed": 123
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 530
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "花看似浮在空中，其实它是通过斗篷内的毛的反射来隐藏住了茎。",
+        "zhHant": "看似浮在空中的花，是牠利用斗蓬內側的毛的反射將莖隱藏後呈現出的假象。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会巧妙地引开敌人的注意力，然后引爆它在神不知鬼不觉间设置好的装满花粉的花炸弹。",
+        "zhHant": "會巧妙引開敵人的注意力，然後引爆牠在神不知鬼不覺間設置好的裝滿花粉的花炸彈。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "新叶喵",
+        "sprite": "906Sprigatito",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "蒂蕾喵",
+        "sprite": "907Floragato",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "魔幻假面喵",
+        "sprite": "908Meowscarada",
+        "types": [
+          "grass",
+          "dark"
+        ],
+        "typeNames": [
+          "草",
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "meowscarada-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的魔幻假面喵",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2025年2月28日～2025年3月6日\n2026年9月4日～2026年9月11日",
+      "details": "雌性，固执，变幻自如\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "草",
+        "惡"
+      ],
+      "fields": [
+        "SV",
+        "最强的魔幻假面喵",
+        "草",
+        "2025年2月28日～2025年3月6日\n2026年9月4日～2026年9月11日",
+        "雌性，固执，变幻自如\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "908Meowscarada Dream.png",
+    "908Meowscarada Dream 1.png",
+    "908Meowscarada Dream 2.png",
+    "908Meowscarada Dream 3.png",
+    "908Meowscarada Dream 4.png",
+    "908Meowscarada Dream 5.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 76,
+      "attack": 110,
+      "defense": 70,
+      "specialAttack": 81,
+      "specialDefense": 70,
+      "speed": 123
+    },
+    "baseStatTotal": 530,
+    "abilityPool": [
+      "茂盛",
+      "变幻自如"
+    ],
+    "speciesTags": [
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "魔幻假面喵",
+    "sourceName": "0908-meowscarada.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

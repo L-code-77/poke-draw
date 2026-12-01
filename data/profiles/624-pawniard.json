@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "pawniard",
+  "nationalDex": 624,
+  "pageTitle": "驹刀小兵",
+  "names": {
+    "zh": "駒刀小兵",
+    "ja": "コマタナ",
+    "en": "Pawniard"
+  },
+  "category": "利器宝可梦",
+  "types": [
+    "dark",
+    "steel"
+  ],
+  "typeNames": [
+    "恶",
+    "钢"
+  ],
+  "heightM": 0.5,
+  "weightKg": 10.2,
+  "abilities": [
+    {
+      "name": "不服输",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "精神力",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "压迫感",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "人型"
+  ],
+  "catchRate": 120,
+  "baseExperience": 68,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "驹刀小兵是人形的宝可梦，手臂比较长。它的手部由两个尖锐的刀片构成，除了手上的刀片之外，驹刀小兵的头部以及身体腹部也有着类似刀片的利器，除去刀片之外，驹刀小兵看起来就像是穿着一套盔甲。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 85,
+      "defense": 70,
+      "specialAttack": 40,
+      "specialDefense": 40,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 340
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "全身都是刀的宝可梦。如果在战斗中损伤了刀刃，就会用河滩的石头打磨。",
+        "zhHant": "全身上下都是刀刃的寶可夢。如果刀刃在戰鬥中磨損了，就會拿河邊的石頭重新磨利。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "听从劈斩司令的命令战斗。紧紧抓住猎物将刀刃插入体内慢慢折磨。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "即使自己受伤也毫不在意，整个群体一起将全身的刀刺入对手进行攻击。",
+        "zhHant": "即使自己受傷也毫不在意。集體將全身的刀刺入對手進行攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "全身都是刀的宝可梦。如果在战斗中损伤了刀刃，就会用河滩的石头打磨。",
+        "zhHant": "全身上下都是刀刃的寶可夢。如果刀刃在戰鬥中磨損了，就會拿河邊的石頭重新磨利。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "即使自己受伤也毫不在意，整个群体一起将全身的刀刺入对手进行攻击。",
+        "zhHant": "即使自己受傷也毫不在意。集體將全身的刀刺入對手進行攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "全身都是刀的宝可梦。如果在战斗中损伤了刀刃，就会用河滩的石头打磨。",
+        "zhHant": "全身上下都是刀刃的寶可夢。如果刀刃在戰鬥中磨損了，就會拿河邊的石頭重新磨利。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "即使自己受伤也毫不在意，整个群体一起将全身的刀刺入对手进行攻击。",
+        "zhHant": "即使自己受傷也毫不在意。集體將全身的刀刺入對手進行攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "在劈开猎物后，会用河滩的石头将刀刃磨快。不同的驹刀小兵都有各自喜欢的石头。",
+        "zhHant": "斬斷獵物之後，會用河灘上的石頭來磨刀。每個駒刀小兵各自有著自己喜歡的石頭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "遵照劈斩司令的命令袭击敌人。如果劈开了对手，就会击响双手的刀刃。",
+        "zhHant": "遵照劈斬司令的命令襲擊敵人。斬斷對手時，就會敲響雙手的刀刃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "挥舞锐利的刀刃将敌人逼向绝境。会用河滩的石头来精心保养刀刃。",
+        "zhHant": "揮舞銳利的刀刃將敵人逼向絕境。會用河灘的石頭來精心保養刀刃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "以劈斩司令为首领组成族群。目标是有朝一日能统领同类，所以每天都在不懈地锻炼。",
+        "zhHant": "以劈斬司令為首領組成族群。目標是有朝一日能統領同類，所以每天都在不懈地鍛鍊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "即使面对强敌也不惧挑战。在紧要关头会紧紧抓住对手，然后用身上的刀刃将其刺穿。",
+        "zhHant": "遇上強敵也是不畏挑戰。在緊要關頭時會緊緊抓住對手，以身上的刀刃將其刺穿。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "刀刃的损伤可以致命。每当战斗结束后，就会用心爱的磨刀石来精心保养。",
+        "zhHant": "刀刃的缺損可說是致命傷。每當戰鬥結束後，就會用最愛的磨刀石來精心保養。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "驹刀小兵",
+        "sprite": "624Pawniard",
+        "types": [
+          "dark",
+          "steel"
+        ],
+        "typeNames": [
+          "恶",
+          "钢"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "劈斩司令",
+        "sprite": "625Bisharp",
+        "types": [
+          "dark",
+          "steel"
+        ],
+        "typeNames": [
+          "恶",
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 52,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "仆斬將軍",
+        "sprite": "983Kingambit",
+        "types": [
+          "dark",
+          "steel"
+        ],
+        "typeNames": [
+          "恶",
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Other",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "624Pawniard Dream.png",
+    "624Pawniard Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 85,
+      "defense": 70,
+      "specialAttack": 40,
+      "specialDefense": 40,
+      "speed": 60
+    },
+    "baseStatTotal": 340,
+    "abilityPool": [
+      "不服输",
+      "精神力",
+      "压迫感"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "驹刀小兵",
+    "sourceName": "0624-pawniard.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

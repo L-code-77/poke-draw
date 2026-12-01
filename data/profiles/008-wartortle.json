@@ -1,0 +1,361 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "wartortle",
+  "nationalDex": 8,
+  "pageTitle": "卡咪龟",
+  "names": {
+    "zh": "卡咪龟",
+    "ja": "カメール",
+    "en": "Wartortle"
+  },
+  "category": "龟宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 1,
+  "weightKg": 22.5,
+  "abilities": [
+    {
+      "name": "激流",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "雨盘",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "水中1"
+  ],
+  "catchRate": 45,
+  "baseExperience": 143,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "卡咪龟的身体呈較淡的靛蓝色，橢圆的头上长着一对類似翅膀的毛茸茸耳朵。牠的眼睛呈褐色，在嘴部可看見牠微小的獠牙，脸颊上有小块的深蓝色橢圓狀斑纹。牠的前肢有三个锋利的爪子，尾巴是毛茸茸的。",
+  "baseStats": {
+    "values": {
+      "hp": 59,
+      "attack": 63,
+      "defense": 80,
+      "specialAttack": 65,
+      "specialDefense": 80,
+      "speed": 58
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 405
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "作为宠物相当受欢迎。被毛覆盖的尾巴是长寿的象征。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "经常潜伏在水中伺机袭击猎物。高速游泳时会用耳朵来保持平衡。",
+        "zhHant": "經常躲在水中伺機襲擊獵物。高速游泳時會用耳朵來保持平衡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "如果拍打它的头部，它会把头缩进壳里，但尾巴还是会露出来一点点。",
+        "zhHant": "如果有人打牠的頭，牠會縮進殼裡來躲避，但會留下一小截尾巴在外面。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "被视为长寿的象征。如果卡咪龟的壳上长着苔藓，代表它已经活了非常久了。",
+        "zhHant": "被視為長壽的象徵。如果卡咪龜的殼上長著苔蘚，那就代表牠已經活了非常久。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "会灵巧地摆动自己毛茸茸的耳朵和尾巴，借此在水中保持平衡。",
+        "zhHant": "會靈巧地擺動自己毛茸茸的耳朵和尾巴，藉此在水中保持平衡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "长而蓬松的尾巴是长寿的象征，深受长者的喜爱。",
+        "zhHant": "蓬蓬鬆鬆的長尾巴被視為是長壽的象徵。特別深受老年人喜愛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "作为宠物相当受欢迎。被毛覆盖的尾巴是长寿的象征。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "经常潜伏在水中伺机袭击猎物。高速游泳时会用耳朵来保持平衡。",
+        "zhHant": "經常躲在水中伺機襲擊獵物。高速游泳時會用耳朵來保持平衡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "长满蓬松毛发的大尾巴的颜色，会随着年龄的增长而越变越深。甲壳上的伤痕是强者的证明。",
+        "zhHant": "長滿蓬鬆毛髮的大尾巴，顏色會隨著年齡增長而變深。甲殼上的傷痕是強者的證明。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "据说它有着１万年的寿命。蓬松的尾巴是长寿的象征，深受人们的喜爱。",
+        "zhHant": "據說牠擁有１萬年的壽命。蓬鬆的尾巴被視為長壽的象徵，深受人們的喜愛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "被视为长寿的象征。如果卡咪龟的壳上长着苔藓，代表它已经活了非常久了。",
+        "zhHant": "被視為長壽的象徵。如果卡咪龜的殼上長著苔蘚，那就代表牠已經活了非常久。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "会灵巧地摆动自己毛茸茸的耳朵和尾巴，借此在水中保持平衡。",
+        "zhHant": "會靈巧地擺動自己毛茸茸的耳朵和尾巴，藉此在水中保持平衡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwb2w2dex",
+      "text": {
+        "zhHans": "据说它有着１万年的寿命。蓬松的尾巴是长寿的象征，深受人们的喜爱。",
+        "zhHant": "據說牠擁有１萬年的壽命。蓬鬆的尾巴被視為長壽的象徵，深受人們的喜愛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "被“啪”地打到头的时候，它就会缩起身体躲进甲壳里。但是会露出一小段尾巴呢。",
+        "zhHant": "當被打到頭的時候，會縮進甲殼裡躲避，但這時會露出一小段尾巴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "据说它有着１万年的寿命。蓬松的尾巴是长寿的象征，深受人们的喜爱。",
+        "zhHant": "據說牠擁有１萬年的壽命。蓬鬆的尾巴被視為長壽的象徵，深受人們的喜愛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "长满蓬松毛发的大尾巴的颜色，会随着年龄的增长而越变越深。甲壳上的伤痕是强者的证明。",
+        "zhHant": "長滿蓬鬆毛髮的大尾巴，顏色會隨著年齡增長而變深。甲殼上的傷痕是強者的證明。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "如果拍打它的头部，它会把头缩进壳里，但尾巴还是会露出来一点点。",
+        "zhHant": "如果有人打牠的頭，牠會縮進殼裡來躲避，但會留下一小截尾巴在外面。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "被视为长寿的象征。如果卡咪龟的壳上长着苔藓，代表它已经活了非常久了。",
+        "zhHant": "被視為長壽的象徵。如果卡咪龜的殼上長著苔蘚，那就代表牠已經活了非常久。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会灵巧地摆动自己毛茸茸的耳朵和尾巴，借此在水中保持平衡。",
+        "zhHant": "會靈巧地擺動自己毛茸茸的耳朵和尾巴，藉此在水中保持平衡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "据说它有着１万年的寿命。蓬松的尾巴是长寿的象征，深受人们的喜爱。",
+        "zhHant": "據說牠擁有１萬年的壽命。蓬鬆的尾巴被視為長壽的象徵，深受人們的喜愛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "长而蓬松的尾巴是长寿的象征，深受长者的喜爱。",
+        "zhHant": "蓬蓬鬆鬆的長尾巴被視為是長壽的象徵。特別深受老年人喜愛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "经常潜伏在水中伺机袭击猎物。高速游泳时会用耳朵来保持平衡。",
+        "zhHant": "經常躲在水中伺機襲擊獵物。高速游泳時會用耳朵來保持平衡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "如果拍打它的头部，它会把头缩进壳里，但尾巴还是会露出来一点点。",
+        "zhHant": "如果有人打牠的頭，牠會縮進殼裡來躲避，但會留下一小截尾巴在外面。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "杰尼龟",
+        "sprite": "007Squirtle",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "卡咪龟",
+        "sprite": "008Wartortle",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "水箭龟",
+        "sprite": "009Blastoise",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "wartortle-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年2月27日~2020年3月1日",
+      "details": null,
+      "contextLabels": [
+        "水",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年2月27日~2020年3月1日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "008Wartortle Dream.png",
+    "008Wartortle Dream 1.png",
+    "008Wartortle Dream 2.png",
+    "008Wartortle Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 59,
+      "attack": 63,
+      "defense": 80,
+      "specialAttack": 65,
+      "specialDefense": 80,
+      "speed": 58
+    },
+    "baseStatTotal": 405,
+    "abilityPool": [
+      "激流",
+      "雨盘"
+    ],
+    "speciesTags": [
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "卡咪龟",
+    "sourceName": "0008-wartortle.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

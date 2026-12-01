@@ -1,0 +1,490 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "blastoise",
+  "nationalDex": 9,
+  "pageTitle": "水箭龟",
+  "names": {
+    "zh": "水箭龟",
+    "ja": "カメックス",
+    "en": "Blastoise"
+  },
+  "category": "甲壳宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 1.6,
+  "weightKg": 85.5,
+  "abilities": [
+    {
+      "name": "激流",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "雨盘",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "水中1"
+  ],
+  "catchRate": 45,
+  "baseExperience": 210,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "水箭龟是一种以两足行走为主，体型巨大的龟形宝可梦，牠有时也会用四足行走。水箭龟身体呈深蓝色。牠的前后肢短而粗壮，因关节而分成一节一节的，并且都长有三趾。牠的尾巴不再像海浪，而变成了粗短的蓝色尾巴。牠的下颚是淡黄色的，耳朵是三角形的。牠的躯干覆盖着巨大而厚重的龟壳，龟壳背部为褐色，腹部淡黄色，之间有白色的边缘。在龟壳的前端伸出了两门水炮，这两门水炮可以缩进龟壳里。",
+  "baseStats": {
+    "values": {
+      "hp": 79,
+      "attack": 83,
+      "defense": 100,
+      "specialAttack": 85,
+      "specialDefense": 105,
+      "speed": 78
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 530
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "身体很重，压住对手后就能让对手昏厥。遇到危险时会躲进壳里。",
+        "zhHant": "會用重量驚人的身體壓住對手使其昏厥。遇到危險時會躲進殼裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "甲壳上有喷射口，是个会以火箭般气势冲向对手的厉害家伙。",
+        "zhHant": "甲殼上有噴射口，是個會以火箭般的氣勢衝向對手的厲害傢伙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "一旦锁定了目标，它会以超越了消防水枪的力道来喷水。",
+        "zhHant": "在鎖定了目標之後，會用比消防車的水龍更強的力道來射出水柱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "为了能抵挡住喷射水时的后坐力，它故意增加了体重。",
+        "zhHant": "為了讓自己能夠抵擋噴射水流時的後座力，於是會刻意增加體重。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "从龟壳上的大炮里放出的喷射水流足以贯穿厚实的铁板。",
+        "zhHant": "從甲殼上的大炮裡放出的噴射水流足以貫穿厚實的鐵板。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在从后背的喷射口中喷出强力的水柱時，會用力稳稳踩在大地上。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "身体很重，压住对手后就能让对手昏厥。遇到危险时会躲进壳里。",
+        "zhHant": "會用重量驚人的身體壓住對手使其昏厥。遇到危險時會躲進殼裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "甲壳上有喷射口，是个会以火箭般气势冲向对手的厉害家伙。",
+        "zhHant": "甲殼上有噴射口，是個會以火箭般的氣勢衝向對手的厲害傢伙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "甲壳上的喷射口能够精准地瞄准目标。打出的水弹可以命中５０米外的空罐子。",
+        "zhHant": "甲殼上的噴射口能夠精確地瞄準目標。射出的水彈可以命中５０公尺外的空罐子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "从甲壳上的大炮里放出的水流威力十足，一击就能贯穿厚实的铁板。",
+        "zhHant": "從甲殼上的大炮裡放出的水流破壞力十足，一擊就足以貫穿厚實的鐵板。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "为了能抵挡住喷射水时的后坐力，它故意增加了体重。",
+        "zhHant": "為了讓自己能夠抵擋噴射水流時的後座力，於是會刻意增加體重。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "从龟壳上的大炮里放出的喷射水流足以贯穿厚实的铁板。",
+        "zhHant": "從甲殼上的大炮裡放出的噴射水流足以貫穿厚實的鐵板。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "从甲壳上的大炮里放出的水流威力十足，一击就能贯穿厚实的铁板。",
+        "zhHant": "從甲殼上的大炮裡放出的水流破壞力十足，一擊就足以貫穿厚實的鐵板。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "从甲壳上的大炮里放出的水流威力十足，一击就能贯穿厚实的铁板。",
+        "zhHant": "從甲殼上的大炮裡放出的水流破壞力十足，一擊就足以貫穿厚實的鐵板。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "身体很重，压住对手后就能让对手昏厥。遇到危险时会躲进壳里。",
+        "zhHant": "會用重量驚人的身體壓住對手使其昏厥。遇到危險時會躲進殼裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "甲壳上有喷射口，是个会以火箭般气势冲向对手的厉害家伙。",
+        "zhHant": "甲殼上有噴射口，是個會以火箭般的氣勢衝向對手的厲害傢伙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "甲壳上的喷射口能够精准地瞄准目标。打出的水弹可以命中５０米外的空罐子。",
+        "zhHant": "甲殼上的噴射口能夠精確地瞄準目標。射出的水彈可以命中５０公尺外的空罐子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "一旦锁定了目标，它会以超越了消防水枪的力道来喷水。",
+        "zhHant": "在鎖定了目標之後，會用比消防車的水龍更強的力道來射出水柱。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "身体很重，压住对手后就能让对手昏厥。遇到危险时会躲进壳里。",
+        "zhHant": "會用重量驚人的身體壓住對手使其昏厥。遇到危險時會躲進殼裡。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "从龟壳上的大炮里放出的喷射水流足以贯穿厚实的铁板。",
+        "zhHant": "從甲殼上的大炮裡放出的噴射水流足以貫穿厚實的鐵板。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "从甲壳上的大炮里放出的水流威力十足，一击就能贯穿厚实的铁板。",
+        "zhHant": "從甲殼上的大炮裡放出的水流破壞力十足，一擊就足以貫穿厚實的鐵板。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "为了能抵挡住喷射水时的后坐力，它故意增加了体重。",
+        "zhHant": "為了讓自己能夠抵擋噴射水流時的後座力，於是會刻意增加體重。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "甲壳上有喷射口，是个会以火箭般气势冲向对手的厉害家伙。",
+        "zhHant": "甲殼上有噴射口，是個會以火箭般的氣勢衝向對手的厲害傢伙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "身体很重，压住对手后就能让对手昏厥。遇到危险时会躲进壳里。",
+        "zhHant": "會用重量驚人的身體壓住對手使其昏厥。遇到危險時會躲進殼裡。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "杰尼龟",
+        "sprite": "007Squirtle",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "卡咪龟",
+        "sprite": "008Wartortle",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "水箭龟",
+        "sprite": "009Blastoise",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "blastoise-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的水箭龟",
+      "levelText": "40",
+      "originalTrainer": "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+      "games": "GSC",
+      "region": "美版",
+      "period": "2002年3月15日~2002年3月21日\n2002年9月27日~2002年10月3日\n2003年2月14日~2003年2月20日",
+      "details": "雄性，异色",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的水箭龟",
+        "40",
+        "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+        "GSC",
+        "美版",
+        "2002年3月15日~2002年3月21日\n2002年9月27日~2002年10月3日\n2003年2月14日~2003年2月20日",
+        "雄性，异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "blastoise-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "10周年的水箭龟",
+      "levelText": "70",
+      "originalTrainer": "10 ANIV",
+      "games": "RSEFRLG",
+      "region": "美版",
+      "period": "2006年2月25日~2006年7月23日\n2006年8月8日",
+      "details": null,
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "10周年的水箭龟",
+        "70",
+        "10 ANIV",
+        "RSEFRLG",
+        "美版",
+        "2006年2月25日~2006年7月23日\n2006年8月8日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "blastoise-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦纸片的水箭龟",
+      "levelText": "100",
+      "originalTrainer": "Ｐスクラップ",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2016年4月28日~2016年8月31日",
+      "details": "携带水箭龟进化石",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "宝可梦纸片的水箭龟",
+        "100",
+        "Ｐスクラップ",
+        "XYORAS",
+        "日版",
+        "2016年4月28日~2016年8月31日",
+        "携带水箭龟进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "blastoise-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "北美国际锦标赛2026的水箭龟",
+      "levelText": "--",
+      "originalTrainer": "Champ",
+      "games": "所有版本",
+      "region": "2026年6月12日~2026年6月18日",
+      "period": "雄性，拥有活动奖章称号",
+      "details": null,
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "北美国际锦标赛2026的水箭龟",
+        "--",
+        "Champ",
+        "所有版本",
+        "2026年6月12日~2026年6月18日",
+        "雄性，拥有活动奖章称号"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "blastoise-event-encounter-005",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的水箭龟",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年3月6日~2024年3月12日\n2026年1月23日～2026年1月30日",
+      "details": "雄性，天真，雨盘\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "水",
+        "水"
+      ],
+      "fields": [
+        "SV",
+        "最强的水箭龟",
+        "钢",
+        "2024年3月6日~2024年3月12日\n2026年1月23日～2026年1月30日",
+        "雄性，天真，雨盘\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "009Blastoise.png",
+    "009Blastoise-Mega.png",
+    "009Blastoise-Gigantamax.png",
+    "009Blastoise Dream.png",
+    "009Blastoise Dream 1.png",
+    "009Blastoise Dream 2.png",
+    "009Blastoise Dream 3.png",
+    "009Blastoise Dream 4.png",
+    "009Blastoise Dream 5.png",
+    "009Blastoise Dream 6.png",
+    "009Blastoise-Mega Dream.png",
+    "009Blastoise-Gigantamax Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 79,
+      "attack": 83,
+      "defense": 100,
+      "specialAttack": 85,
+      "specialDefense": 105,
+      "speed": 78
+    },
+    "baseStatTotal": 530,
+    "abilityPool": [
+      "激流",
+      "雨盘"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "gigantamax",
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "水箭龟",
+    "sourceName": "0009-blastoise.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

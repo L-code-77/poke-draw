@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "skeledirge",
+  "nationalDex": 911,
+  "pageTitle": "骨纹巨声鳄",
+  "names": {
+    "zh": "骨紋巨聲鱷",
+    "ja": "ラウドボーン",
+    "en": "Skeledirge"
+  },
+  "category": "歌手宝可梦",
+  "types": [
+    "fire",
+    "ghost"
+  ],
+  "typeNames": [
+    "火",
+    "幽灵"
+  ],
+  "heightM": 1.6,
+  "weightKg": 326.5,
+  "abilities": [
+    {
+      "name": "猛火",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "纯朴",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "红",
+  "summary": "骨纹巨声鳄红色的身体上覆盖着长方形的鳞片，火焰围绕在头部两侧。腹部棱角分明的白色鳞片两侧有黑色的条纹，它的身上也有各种白色的图案，脚上有三只黑色的爪子。它的鼻尖上有一只火焰组成的小鸟。",
+  "baseStats": {
+    "values": {
+      "hp": 104,
+      "attack": 75,
+      "defense": 100,
+      "specialAttack": 110,
+      "specialDefense": 75,
+      "speed": 66
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 530
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "能以歌声改变外形的火鸟，据说是由灵魂寄宿在头上的火球所形成的。",
+        "zhHant": "可以透過歌聲改變外形的火鳥，據說是靈魂寄宿在頭上的火球所形成的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "温柔的歌声能治愈听者的灵魂。会使用３０００度的火焰将敌人烧成灰烬。",
+        "zhHant": "溫柔的歌聲能療癒聽者的靈魂。會使用３０００度的火焰將敵人燒成灰燼。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "呆火鳄",
+        "sprite": "909Fuecoco",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "炙烫鳄",
+        "sprite": "910Crocalor",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "骨纹巨声鳄",
+        "sprite": "911Skeledirge",
+        "types": [
+          "fire",
+          "ghost"
+        ],
+        "typeNames": [
+          "火",
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "skeledirge-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最強的骨紋巨聲鱷",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2025年3月7日～2025年3月13日\n2026年9月11日～2026年9月18日",
+      "details": "雄性，马虎，纯朴\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "火",
+        "幽靈"
+      ],
+      "fields": [
+        "SV",
+        "最強的骨紋巨聲鱷",
+        "火",
+        "2025年3月7日～2025年3月13日\n2026年9月11日～2026年9月18日",
+        "雄性，马虎，纯朴\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "911Skeledirge Dream.png",
+    "911Skeledirge Dream 1.png",
+    "911Skeledirge Dream 2.png",
+    "911Skeledirge Dream 3.png",
+    "911Skeledirge Dream 4.png",
+    "911Skeledirge Dream 5.png",
+    "911Skeledirge Dream 6.png",
+    "911Skeledirge Dream 7.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 104,
+      "attack": 75,
+      "defense": 100,
+      "specialAttack": 110,
+      "specialDefense": 75,
+      "speed": 66
+    },
+    "baseStatTotal": 530,
+    "abilityPool": [
+      "猛火",
+      "纯朴"
+    ],
+    "speciesTags": [
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "骨纹巨声鳄",
+    "sourceName": "0911-skeledirge.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

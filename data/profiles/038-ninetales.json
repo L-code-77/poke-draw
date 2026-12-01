@@ -1,0 +1,410 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "ninetales",
+  "nationalDex": 38,
+  "pageTitle": "九尾",
+  "names": {
+    "zh": "九尾",
+    "ja": "キュウコン",
+    "en": "Ninetales"
+  },
+  "category": "狐狸宝可梦",
+  "types": [
+    "fire"
+  ],
+  "typeNames": [
+    "火"
+  ],
+  "heightM": 1.1,
+  "weightKg": 19.9,
+  "abilities": [
+    {
+      "name": "引火",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "日照",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 75,
+  "baseExperience": 178,
+  "eggCycles": 20,
+  "genderCode": 191,
+  "color": "黄",
+  "summary": "九尾是狐狸外表的四足宝可梦，拥有金光灿灿的体毛以及9条长长的尾巴。牠全身披着米黄色的毛发，有一双鲜红的赤瞳。身体匀称，显得高贵而优雅。牠的九条尾巴顺滑而修长，末端有金黄色的挑染。长寿的九尾其体毛会呈现金色。阿罗拉九尾的毛色是淺藍色的，尾巴和身體相連接的部分是稍微深一點的藍色。相对于其他地区的形态，阿罗拉的样子的九尾的头部的毛发变得更长更飘逸，尾巴也是更加蓬松，飘逸了。",
+  "baseStats": {
+    "values": {
+      "hp": 73,
+      "attack": 76,
+      "defense": 75,
+      "specialAttack": 81,
+      "specialDefense": 100,
+      "speed": 100
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 505
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "拥有金光灿灿的体毛以及９条长长的尾巴。据说它可以活上１０００年。",
+        "zhHant": "擁有金光閃閃的體毛以及９根長長的尾巴。據說壽命長達１０００年。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "聪明伶俐，但爱记仇。据说如果敢乱抓它的尾巴，它就会缠着你作祟１０００年。",
+        "zhHant": "聰明伶俐但很會記仇。據說如果敢亂抓牠的尾巴，牠就會纏著你作祟１０００年。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "传说这种宝可梦是由９位圣者合体之后而诞生的。",
+        "zhHant": "傳說中這隻寶可夢是由９位聖人合而為一所誕生的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "据传它的９条尾巴里各蕴藏着不同的神秘力量。",
+        "zhHant": "傳聞牠的９根尾巴，每一根都蘊藏著不同的神秘力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "分成九份的美麗的尾巴，內含有存在了一千年之久，不可思議的力量。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "每一根尾巴里都蕴含着神通力。据说它的寿命长达１０００年。",
+        "zhHant": "每一根尾巴裡都蘊含著神通力。據說牠的壽命長達１０００年。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "能从鲜红的眼睛里放出奇异之光，自由操纵对手的心灵。据说它可以活上１０００年。",
+        "zhHant": "能從鮮紅的眼睛裡發出奇怪的光線，自由操縱對手的心靈。據說牠的壽命長達１０００年。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "传说它是９位有着神圣之力的仙人合体后所诞生出来的。智商很高，可以听懂人话。",
+        "zhHant": "傳說牠是９位有著神聖之力的仙人合體後所誕生出來的。智商很高，能聽懂人話。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "传说中在9条尾巴里，各个尾巴都寄宿着不可思议的力量。长寿的九尾其体毛会呈现金色。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "拥有金光灿灿的体毛以及９条长长的尾巴。据说它可以活上１０００年。",
+        "zhHant": "擁有金光閃閃的體毛以及９根長長的尾巴。據說壽命長達１０００年。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "聪明伶俐，但爱记仇。据说如果敢乱抓它的尾巴，它就会缠着你作祟１０００年。",
+        "zhHant": "聰明伶俐但很會記仇。據說如果敢亂抓牠的尾巴，牠就會纏著你作祟１０００年。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "据传它的９条尾巴里蕴藏着神秘的力量。似乎可以活上１０００年。",
+        "zhHant": "傳說中牠的９根尾巴蘊含著神秘力量。壽命據說長達１０００年。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "据传它的９条尾巴里各蕴藏着不同的神秘力量。",
+        "zhHant": "傳聞牠的９根尾巴，每一根都蘊藏著不同的神秘力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "分成九份的美麗的尾巴，內含有存在了一千年之久，不可思議的力量。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "据传它的９条尾巴里蕴藏着神秘的力量。似乎可以活上１０００年。",
+        "zhHant": "傳說中牠的９根尾巴蘊含著神秘力量。壽命據說長達１０００年。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "九根长长的尾巴各自蕴含着不同的秘密之力。能活一千年。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "拥有金光灿灿的体毛以及９条长长的尾巴。据说它可以活上１０００年。",
+        "zhHant": "擁有金光閃閃的體毛以及９根長長的尾巴。據說壽命長達１０００年。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "聪明伶俐，但爱记仇。据说如果敢乱抓它的尾巴，它就会缠着你作祟１０００年。",
+        "zhHant": "聰明伶俐但很會記仇。據說如果敢亂抓牠的尾巴，牠就會纏著你作祟１０００年。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "能从鲜红的眼睛里放出奇异之光，自由操纵对手的心灵。据说它可以活上１０００年。",
+        "zhHant": "能從鮮紅的眼睛裡發出奇怪的光線，自由操縱對手的心靈。據說牠的壽命長達１０００年。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "传说它是９位有着神圣之力的仙人合体后所诞生出来的。智商很高，可以听懂人话。",
+        "zhHant": "傳說牠是９位有著神聖之力的仙人合體後所誕生出來的。智商很高，能聽懂人話。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "至今还流传着９位圣者合体变成九尾的传说，是充满神秘色彩的宝可梦。",
+        "zhHant": "至今還流傳著９位聖者合體變成九尾的傳說，是充滿神秘色彩的寶可夢。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "据说生存了１０００年。利用神通力自由地操纵火焰，将猎物烧焦。",
+        "zhHant": "據說生存了１０００年。利用神通力自由地操縱火焰，將獵物燒焦。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "性格执拗，爱记仇。一旦遭到它的怨恨，它便会在１０００年间不断作祟，连对方的子孙都不放过。",
+        "zhHant": "性情執拗，一旦遭到牠的怨恨，牠會在１０００年間不斷作祟，連對方的子孫都不放過。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "非常聪明的宝可梦。能从口中吐出摇曳的火焰来使猎物进入催眠状态，继而展开袭击。",
+        "zhHant": "會從口中吐出搖曳的火焰，讓獵物陷入催眠狀態後再發動襲擊。是一種非常聰明的寶可夢。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "传说这种宝可梦是由９位圣者合体之后而诞生的。",
+        "zhHant": "傳說中這隻寶可夢是由９位聖人合而為一所誕生的。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "每一根尾巴里都蕴含着神通力。据说它的寿命长达１０００年。",
+        "zhHant": "每一根尾巴裡都蘊含著神通力。據說牠的壽命長達１０００年。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "聪明伶俐，但爱记仇。据说如果敢乱抓它的尾巴，它就会缠着你作祟１０００年。",
+        "zhHant": "聰明伶俐但很會記仇。據說如果敢亂抓牠的尾巴，牠就會纏著你作祟１０００年。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "据传它的９条尾巴里蕴藏着神秘的力量。似乎可以活上１０００年。",
+        "zhHant": "傳說中牠的９根尾巴蘊含著神秘力量。壽命據說長達１０００年。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "拥有金光闪耀的亮丽毛皮。九根长尾蕴藏神圣之力，传说可以活上千岁之久。",
+        "zhHant": "擁有金光閃耀的亮麗毛皮。九根長尾蘊藏神聖之力，傳說可以活上千歲之久。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "据传它的９条尾巴里各蕴藏着不同的神秘力量。",
+        "zhHant": "傳聞牠的９根尾巴，每一根都蘊藏著不同的神秘力量。",
+        "plain": "（阿罗拉的样子）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "拥有金光灿灿的体毛以及９条长长的尾巴。据说它可以活上１０００年。",
+        "zhHant": "擁有金光閃閃的體毛以及９根長長的尾巴。據說壽命長達１０００年。",
+        "plain": "（阿罗拉的样子）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "六尾",
+        "sprite": "037Vulpix",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "九尾",
+        "sprite": "038Ninetales",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Item",
+          "level": null,
+          "item": "火之石",
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "ninetales-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "强力组队的宝可梦#九尾|强力组队的九尾",
+      "levelText": "50",
+      "originalTrainer": "PC",
+      "games": "BW",
+      "region": "日版",
+      "period": "2012年5月7日~2015年5月31日",
+      "details": "雄性，日照，大胆，携带零余果",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "强力组队的宝可梦#九尾|强力组队的九尾",
+        "50",
+        "PC",
+        "BW",
+        "日版",
+        "2012年5月7日~2015年5月31日",
+        "雄性，日照，大胆，携带零余果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "038Ninetales.png",
+    "038Ninetales-Alola.png",
+    "038Ninetales Dream.png",
+    "038Ninetales Dream 1.png",
+    "038Ninetales-Alola Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 73,
+      "attack": 76,
+      "defense": 75,
+      "specialAttack": 81,
+      "specialDefense": 100,
+      "speed": 100
+    },
+    "baseStatTotal": 505,
+    "abilityPool": [
+      "引火",
+      "日照"
+    ],
+    "speciesTags": [
+      "regional-form",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "九尾",
+    "sourceName": "0038-ninetales.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "klefki",
+  "nationalDex": 707,
+  "pageTitle": "钥圈儿",
+  "names": {
+    "zh": "钥圈儿",
+    "ja": "クレッフィ",
+    "en": "Klefki"
+  },
+  "category": "钥匙串宝可梦",
+  "types": [
+    "steel",
+    "fairy"
+  ],
+  "typeNames": [
+    "钢",
+    "妖精"
+  ],
+  "heightM": 0.2,
+  "weightKg": 3,
+  "abilities": [
+    {
+      "name": "恶作剧之心",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "魔术师",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 60,
+  "baseExperience": 165,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "钥圈儿像一个钥匙圈，喜歡在身上挂着各种钥匙，嘴巴下面还有一个粉红色的吊饰。",
+  "baseStats": {
+    "values": {
+      "hp": 57,
+      "attack": 80,
+      "defense": 91,
+      "specialAttack": 80,
+      "specialDefense": 87,
+      "speed": 75
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 470
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "有着收集钥匙的习性。如果被敌人袭击，就会哐啷哐啷敲响钥匙威吓对方。",
+        "zhHant": "有著收集鑰匙的習性。受到襲擊時會叮啷叮啷地搖響鑰匙來威嚇敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "对于喜欢的钥匙绝对不放手，所以为了防止盗窃，会让它拿着金库的钥匙。",
+        "zhHant": "喜歡的鑰匙絕不放手。可以將金庫的鑰匙交給牠以防止偷竊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "有着收集钥匙的习性。如果被敌人袭击，就会哐啷哐啷敲响钥匙威吓对方。",
+        "zhHant": "有著收集鑰匙的習性。受到襲擊時會叮啷叮啷地搖響鑰匙來威嚇敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "对于喜欢的钥匙绝对不放手，所以为了防止盗窃，会让它拿着金库的钥匙。",
+        "zhHant": "喜歡的鑰匙絕不放手。可以將金庫的鑰匙交給牠以防止偷竊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "有着收集钥匙的习性。性格稳重，却会偷偷潜入民宅偷盗钥匙。",
+        "zhHant": "有收集鑰匙的習慣。性格穩重，卻會偷偷潛入民居偷盜鑰匙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "把头上的角刺入金属的缝隙中，吸取金属离子。不知为何在收集钥匙。",
+        "zhHant": "把頭上的角刺入金屬的縫隙中，吸取金屬離子。另外，不知為何在收集鑰匙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "不知为何要收集钥匙，但如果给它的话，就会很高兴。不过好像不是万能钥匙就不喜欢。",
+        "zhHant": "雖不知牠為何要收集鑰匙，但如果給牠鑰匙，牠就會很開心。不過，牠似乎就只喜歡萬能鑰匙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "过去一直住在矿山里，但因为作为食物的矿物不断减少，便开始出现在村落里。",
+        "zhHant": "過去棲息在礦山裡，因為作為食物的礦物逐漸減少，於是開始出現在人類的聚落中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "一直在收集钥匙的宝可梦。如果把重要的钥匙托付给它，无论发生什么它都会全力守护。",
+        "zhHant": "不斷收集鑰匙的寶可夢。如果把重要的鑰匙交給牠，無論發生什麼牠都會全力保管。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会用头的前端吸取金属离子。之所以长得像钥匙，据说是因为太过喜欢钥匙，情不自禁进行了模仿。",
+        "zhHant": "會用頭的前端吸取金屬離子。據說是因為愛鑰匙成癡，因此擬態成鑰匙的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会轻易丢掉吸取金属离子的钥匙，而自己中意的钥匙则会带在身边好几十年。",
+        "zhHant": "會二話不說就丟掉吸光金屬離子的鑰匙，但屬意的鑰匙卻會帶在身邊好幾十年。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "过去的贵族会将掌管金库钥匙的钥圈儿一代代地传承下去，好好珍惜。",
+        "zhHant": "過去的貴族會將掌管金庫鑰匙的鑰圈兒一代代地傳承下去，並對其呵護備至。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "对于喜欢的钥匙绝对不放手，所以为了防止盗窃，会让它拿着金库的钥匙。",
+        "zhHant": "喜歡的鑰匙絕不放手。可以將金庫的鑰匙交給牠以防止偷竊。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "None",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "钥圈儿",
+        "sprite": "707Klefki",
+        "types": [
+          "steel",
+          "fairy"
+        ],
+        "typeNames": [
+          "钢",
+          "妖精"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "707Klefki Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 57,
+      "attack": 80,
+      "defense": 91,
+      "specialAttack": 80,
+      "specialDefense": 87,
+      "speed": 75
+    },
+    "baseStatTotal": 470,
+    "abilityPool": [
+      "恶作剧之心",
+      "魔术师"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "钥圈儿",
+    "sourceName": "0707-klefki.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

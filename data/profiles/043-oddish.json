@@ -1,0 +1,479 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "oddish",
+  "nationalDex": 43,
+  "pageTitle": "走路草",
+  "names": {
+    "zh": "走路草",
+    "ja": "ナゾノクサ",
+    "en": "Oddish"
+  },
+  "category": "杂草宝可梦",
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "typeNames": [
+    "草",
+    "毒"
+  ],
+  "heightM": 0.5,
+  "weightKg": 5.4,
+  "abilities": [
+    {
+      "name": "叶绿素",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "逃跑",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物"
+  ],
+  "catchRate": 255,
+  "baseExperience": 78,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "走路草是有着小草外形的宝可梦。牠的头部像是一株有着圆形双脚的深蓝色植物球根。牠有红色的珠子形状的眼睛，以及一张小嘴。走路草从头上抽出五片绿色的叶子，中间一片叶子顶端向后弯折。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 50,
+      "defense": 55,
+      "specialAttack": 75,
+      "specialDefense": 65,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 320
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "别名谜行草。据说到了晚上，会用２条根走上长达３００米的距离。",
+        "zhHant": "別名謎行草。據說每到夜裡，牠會用２條根走上長達３００公尺的距離。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "白天把脸埋在地里，不怎么活动。到了晚上，会四处走动播撒种子。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "要是以为它是普通的草而将它拔起，就会听到它的叫声。这让人感到莫名的恐怖。",
+        "zhHant": "如果把牠當成普通的雜草去拔，牠就會發出叫聲，讓聽見的人莫名地感到異常恐怖。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "沐浴月光醒来后，会到处走动，白天则一动不动待在地里。",
+        "zhHant": "沐浴到月光就會醒來四處活動，白天則會靜靜地待在地面下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "沐浴月光就会开始活动。为了四处散播种子会在夜晚到处走动。",
+        "zhHant": "沐浴月光就會開始活動。為了四處散播種子，會在夜晚到處走動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "白天会为躲避太阳而钻入凉爽的地下。会通过沐浴月光成长。",
+        "zhHant": "白天為了躲避太陽，會鑽進涼爽的地下。藉由沐浴月光來成長。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "白天会把身体埋进地里，并用全身吸收土壤中的营养。据说土壤越肥沃，叶子就会变得越有光泽。",
+        "zhHant": "白天會把身體埋進地下，用全身吸收土壤中的營養。據說土壤越肥沃，葉子就越有光澤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "找到肥沃的土地后会把自己埋进去。白天埋在土里的时候，脚好像会变成像是树根那样的形状。",
+        "zhHant": "會尋找肥沃的土地來把自己埋進去。白天埋在土裡的時候，腳好像會變成像是樹根的形狀。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "沐浴在月光下才会成长的宝可梦。白天只会伸出叶子的部分而埋藏在地下，因此很难被发现。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "别名谜行草。据说到了晚上，会用２条根走上长达３００米的距离。",
+        "zhHant": "別名謎行草。據說每到夜裡，牠會用２條根走上長達３００公尺的距離。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "白天把脸埋在地里，不怎么活动。到了晚上，会四处走动播撒种子。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "白天会把根部的脚埋进地里，基本上一动不动。晚上会为了散播种子而四处走动。",
+        "zhHant": "白天通常會把自己根部的腳埋進地下，一動也不動。晚上則會四處走動散播種子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "沐浴月光醒来后，会到处走动，白天则一动不动待在地里。",
+        "zhHant": "沐浴到月光就會醒來四處活動，白天則會靜靜地待在地面下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "沐浴月光就会开始活动。为了四处散播种子会在夜晚到处走动。",
+        "zhHant": "沐浴月光就會開始活動。為了四處散播種子，會在夜晚到處走動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "白天会把根部的脚埋进地里，基本上一动不动。晚上会为了散播种子而四处走动。",
+        "zhHant": "白天通常會把自己根部的腳埋進地下，一動也不動。晚上則會四處走動散播種子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "白天会把根部的脚埋进地里，基本上一动不动。晚上会为了散播种子而四处走动。",
+        "zhHant": "白天通常會把自己根部的腳埋進地下，一動也不動。晚上則會四處走動散播種子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "白天会为躲避太阳而钻入凉爽的地下。会通过沐浴月光成长。",
+        "zhHant": "白天為了躲避太陽，會鑽進涼爽的地下。藉由沐浴月光來成長。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "别名谜行草。据说到了晚上，会用２条根走上长达３００米的距离。",
+        "zhHant": "別名謎行草。據說每到夜裡，牠會用２條根走上長達３００公尺的距離。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "白天会把身体埋进地里，并用全身吸收土壤中的营养。据说土壤越肥沃，叶子就会变得越有光泽。",
+        "zhHant": "白天會把身體埋進地下，用全身吸收土壤中的營養。據說土壤越肥沃，葉子就越有光澤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "找到肥沃的土地后会把自己埋进去。白天埋在土里的时候，脚好像会变成像是树根那样的形状。",
+        "zhHant": "會尋找肥沃的土地來把自己埋進去。白天埋在土裡的時候，腳好像會變成像是樹根的形狀。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "要是以为它是普通的草而将它拔起，就会听到它的叫声。这让人感到莫名的恐怖。",
+        "zhHant": "如果把牠當成普通的雜草去拔，牠就會發出叫聲，讓聽見的人莫名地感到異常恐怖。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "沐浴月光就会开始活动。为了四处散播种子会在夜晚到处走动。",
+        "zhHant": "沐浴月光就會開始活動。為了四處散播種子，會在夜晚到處走動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "白天会为躲避太阳而钻入凉爽的地下。会通过沐浴月光成长。",
+        "zhHant": "白天為了躲避太陽，會鑽進涼爽的地下。藉由沐浴月光來成長。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "白天会把根部的脚埋进地里，基本上一动不动。晚上会为了散播种子而四处走动。",
+        "zhHant": "白天通常會把自己根部的腳埋進地下，一動也不動。晚上則會四處走動散播種子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "别名谜行草。据说到了晚上，会用２条根走上长达３００米的距离。",
+        "zhHant": "別名謎行草。據說每到夜裡，牠會用２條根走上長達３００公尺的距離。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "沐浴月光醒来后，会到处走动，白天则一动不动待在地里。",
+        "zhHant": "沐浴到月光就會醒來四處活動，白天則會靜靜地待在地面下。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "走路草",
+        "sprite": "043Oddish",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "臭臭花",
+        "sprite": "044Gloom",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 21,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "霸王花",
+        "sprite": "045Vileplume",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "oddish-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的走路草",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "GSC",
+      "region": "美版",
+      "period": "2003年1月3日~2003年1月9日",
+      "details": "寄生种子",
+      "contextLabels": [
+        "草",
+        "毒"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的走路草",
+        "5",
+        "主角",
+        "GSC",
+        "美版",
+        "2003年1月3日~2003年1月9日",
+        "寄生种子"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "oddish-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可公园的走路草",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2005年4月18日~2005年5月8日",
+      "details": "蛋，寄生种子",
+      "contextLabels": [
+        "草",
+        "毒"
+      ],
+      "fields": [
+        "宝可公园的走路草",
+        "5",
+        "主角",
+        "RSEFRLG",
+        "日版",
+        "2005年4月18日~2005年5月8日",
+        "蛋，寄生种子"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "oddish-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "对战之旅的走路草",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2004年3月21日~2004年4月4日",
+      "details": "蛋，寄生种子",
+      "contextLabels": [
+        "草",
+        "毒"
+      ],
+      "fields": [
+        "对战之旅的走路草",
+        "5",
+        "主角",
+        "RSEFRLG",
+        "日版",
+        "2004年3月21日~2004年4月4日",
+        "蛋，寄生种子"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "oddish-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "交换对战日的走路草",
+      "levelText": "26",
+      "originalTrainer": "JEREMY",
+      "games": "FRLG",
+      "region": "美版",
+      "period": "2004年9月25日",
+      "details": "雄性",
+      "contextLabels": [
+        "草",
+        "毒"
+      ],
+      "fields": [
+        "交换对战日的走路草",
+        "26",
+        "JEREMY",
+        "FRLG",
+        "美版",
+        "2004年9月25日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "043Oddish Dream.png",
+    "043Oddish Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 50,
+      "defense": 55,
+      "specialAttack": 75,
+      "specialDefense": 65,
+      "speed": 30
+    },
+    "baseStatTotal": 320,
+    "abilityPool": [
+      "叶绿素",
+      "逃跑"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "走路草",
+    "sourceName": "0043-oddish.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

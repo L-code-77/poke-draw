@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "fuecoco",
+  "nationalDex": 909,
+  "pageTitle": "呆火鳄",
+  "names": {
+    "zh": "呆火鱷",
+    "ja": "ホゲータ",
+    "en": "Fuecoco"
+  },
+  "category": "火鳄宝可梦",
+  "types": [
+    "fire"
+  ],
+  "typeNames": [
+    "火"
+  ],
+  "heightM": 0.4,
+  "weightKg": 9.8,
+  "abilities": [
+    {
+      "name": "猛火",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "纯朴",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "红",
+  "summary": "呆火鳄形似鳄鱼，面部和腹部是白色的。它的身体是红色的，肚子和背上有着黄色的鳞片。头上晃动着的是从它体内溢出来的火之能量。",
+  "baseStats": {
+    "values": {
+      "hp": 67,
+      "attack": 45,
+      "defense": 59,
+      "specialAttack": 63,
+      "specialDefense": 40,
+      "speed": 36
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 310
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会躺在温暖的岩石上，利用四边形的鳞片吸收的热量来制造火之能量。",
+        "zhHant": "會躺在溫熱的岩石上，用四角形的鱗片所吸收的熱能來製造火之能量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "火囊很小，因此能量会从头部的凹陷处溢出来，并摇曳晃动着。",
+        "zhHant": "火囊很小，因此能量會溢出來，在牠頭上的凹槽那裡搖曳晃動。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "呆火鳄",
+        "sprite": "909Fuecoco",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "炙烫鳄",
+        "sprite": "910Crocalor",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "骨纹巨声鳄",
+        "sprite": "911Skeledirge",
+        "types": [
+          "fire",
+          "ghost"
+        ],
+        "typeNames": [
+          "火",
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "fuecoco-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "《宝可梦 朱／紫》关联纪念的呆火鳄",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "HOME",
+      "region": "所有版本",
+      "period": "2023年5月30日至今",
+      "details": "雄性，大胆，纯朴",
+      "contextLabels": [
+        "火",
+        "火"
+      ],
+      "fields": [
+        "《宝可梦 朱／紫》关联纪念的呆火鳄",
+        "5",
+        "主角",
+        "HOME",
+        "所有版本",
+        "2023年5月30日至今",
+        "雄性，大胆，纯朴"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "fuecoco-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "罗伊的呆火鳄/活动赠送宝可梦|罗伊的呆火鳄",
+      "levelText": "5",
+      "originalTrainer": "{{tt|-{罗伊}-|CHS}}\n{{tt|-{羅伊}-|CHT}}\nロイ\n로드\nRoy\nRhoy\nRory\nRod",
+      "games": "SV",
+      "region": "所有版本",
+      "period": "2024年7月24日\n2024年7月25日~2025年1月25日",
+      "details": "雄性",
+      "contextLabels": [
+        "火",
+        "火"
+      ],
+      "fields": [
+        "罗伊的呆火鳄/活动赠送宝可梦|罗伊的呆火鳄",
+        "5",
+        "{{tt|-{罗伊}-|CHS}}\n{{tt|-{羅伊}-|CHT}}\nロイ\n로드\nRoy\nRhoy\nRory\nRod",
+        "SV",
+        "所有版本",
+        "2024年7月24日\n2024年7月25日~2025年1月25日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "909Fuecoco Dream.png",
+    "909Fuecoco Dream 1.png",
+    "909Fuecoco Dream 2.png",
+    "909Fuecoco Dream 3.png",
+    "909Fuecoco Dream 4.png",
+    "909Fuecoco Dream 5.png",
+    "909Fuecoco Dream 6.png",
+    "909Fuecoco Dream 7.png",
+    "909Fuecoco Dream 8.png",
+    "909Fuecoco Dream 9.png",
+    "909Fuecoco Dream 10.png",
+    "909Fuecoco Dream 11.png",
+    "909Fuecoco Dream 12.png",
+    "909Fuecoco Dream 13.png",
+    "909Fuecoco Dream 14.png",
+    "909Fuecoco Dream 15.png",
+    "909Fuecoco Dream 16.png",
+    "909Fuecoco Dream 17.png",
+    "909Fuecoco Dream 18.png",
+    "909Fuecoco Dream 19.png",
+    "909Fuecoco Dream 20.png",
+    "909Fuecoco Dream 21.png",
+    "909Fuecoco Dream 22.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 67,
+      "attack": 45,
+      "defense": 59,
+      "specialAttack": 63,
+      "specialDefense": 40,
+      "speed": 36
+    },
+    "baseStatTotal": 310,
+    "abilityPool": [
+      "猛火",
+      "纯朴"
+    ],
+    "speciesTags": [
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "呆火鳄",
+    "sourceName": "0909-fuecoco.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "breloom",
+  "nationalDex": 286,
+  "pageTitle": "斗笠菇",
+  "names": {
+    "zh": "斗笠菇",
+    "ja": "キノガッサ",
+    "en": "Breloom"
+  },
+  "category": "蘑菇宝可梦",
+  "types": [
+    "grass",
+    "fighting"
+  ],
+  "typeNames": [
+    "草",
+    "格斗"
+  ],
+  "heightM": 1.2,
+  "weightKg": 39.2,
+  "abilities": [
+    {
+      "name": "孢子",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "毒疗",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "技术高手",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "妖精",
+    "植物"
+  ],
+  "catchRate": 90,
+  "baseExperience": 165,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "斗笠菇体型如同袋鼠，身体以绿色和米黄色为主，四肢上有两个红色的爪指。它头上的蘑菇形成了斗笠状，上方有两个红色的球形物体对称地长在两边，中间有气孔。它的尾巴尖端有四个绿色球形物体环绕。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 130,
+      "defense": 80,
+      "specialAttack": 60,
+      "specialDefense": 60,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 460
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "会用轻巧的步法接近敌人，然后用能伸缩的手臂出拳。有着能令拳击手汗颜的技术。",
+        "zhHant": "會用輕巧的步法接近敵人，然後用能伸縮的手臂出拳。有著能令拳擊手汗顏的技術。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "尾巴上的种子是由毒孢子变硬后形成的，所以吃下去的话可不得了。吃上一口肚子就会翻江倒海。",
+        "zhHant": "尾巴上的種子是由毒孢子變硬後形成的，所以吃下去的話可不得了。吃上一口肚子裡頭就會開始翻騰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "会从头部蕈伞的洞里散播孢子。最喜欢温暖潮湿的气候，以草原或森林里的草木为食。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "尾巴上的种子是由毒孢子构成的。会以肉眼无法看清的速度出拳打倒敌人。",
+        "zhHant": "尾巴上的種子是由毒孢子所構成的。會以肉眼無法看清的速度出拳打倒敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "短短的手臂在出拳时会猛地一下伸长。有着能令职业拳击手汗颜的技术。",
+        "zhHant": "短短的手臂在出拳時會猛然伸長。有著能令職業拳擊手汗顏的技術。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "会撒出毒孢子，然后再让因吸入孢子而苦痛不堪的对手吃上一记重拳。",
+        "zhHant": "會撒出毒孢子，然後再讓因吸入孢子而痛苦不堪的對手吃上一記重拳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "短短的手臂在出拳时会猛地一下伸长。有着能令职业拳击手汗颜的技术。",
+        "zhHant": "短短的手臂在出拳時會猛然伸長。有著能令職業拳擊手汗顏的技術。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "短短的手臂在出拳时会猛地一下伸长。有着能令职业拳击手汗颜的技术。",
+        "zhHant": "短短的手臂在出拳時會猛然伸長。有著能令職業拳擊手汗顏的技術。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "短短的手臂在出拳时会猛地一下伸长。有着能令职业拳击手汗颜的技术。",
+        "zhHant": "短短的手臂在出拳時會猛然伸長。有著能令職業拳擊手汗顏的技術。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会撒出毒孢子，然后再让因吸入孢子而苦痛不堪的对手吃上一记重拳。",
+        "zhHant": "會撒出毒孢子，然後再讓因吸入孢子而痛苦不堪的對手吃上一記重拳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会用轻巧的步法接近敌人，然后用能伸缩的手臂出拳。有着能令拳击手汗颜的技术。",
+        "zhHant": "會用輕巧的步法接近敵人，然後用能伸縮的手臂出拳。有著能令拳擊手汗顏的技術。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "尾巴上的种子是由毒孢子变硬后形成的，所以吃下去的话可不得了。吃上一口肚子就会翻江倒海。",
+        "zhHant": "尾巴上的種子是由毒孢子變硬後形成的，所以吃下去的話可不得了。吃上一口肚子裡頭就會開始翻騰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "短短的手臂在出拳时会猛地一下伸长。有着能令职业拳击手汗颜的技术。",
+        "zhHant": "短短的手臂在出拳時會猛然伸長。有著能令職業拳擊手汗顏的技術。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会撒出毒孢子，然后再让因吸入孢子而苦痛不堪的对手吃上一记重拳。",
+        "zhHant": "會撒出毒孢子，然後再讓因吸入孢子而痛苦不堪的對手吃上一記重拳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "尾巴上的种子是由毒孢子构成的。会以肉眼无法看清的速度出拳打倒敌人。",
+        "zhHant": "尾巴上的種子是由毒孢子所構成的。會以肉眼無法看清的速度出拳打倒敵人。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "蘑蘑菇",
+        "sprite": "285Shroomish",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "斗笠菇",
+        "sprite": "286Breloom",
+        "types": [
+          "grass",
+          "fighting"
+        ],
+        "typeNames": [
+          "草",
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 23,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "286Breloom Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 130,
+      "defense": 80,
+      "specialAttack": 60,
+      "specialDefense": 60,
+      "speed": 70
+    },
+    "baseStatTotal": 460,
+    "abilityPool": [
+      "孢子",
+      "毒疗",
+      "技术高手"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "斗笠菇",
+    "sourceName": "0286-breloom.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

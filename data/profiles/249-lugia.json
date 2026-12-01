@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "lugia",
+  "nationalDex": 249,
+  "pageTitle": "洛奇亚",
+  "names": {
+    "zh": "洛奇亚",
+    "ja": "ルギア",
+    "en": "Lugia"
+  },
+  "category": "潜水宝可梦",
+  "types": [
+    "psychic",
+    "flying"
+  ],
+  "typeNames": [
+    "超能力",
+    "飞行"
+  ],
+  "heightM": 5.2,
+  "weightKg": 216,
+  "abilities": [
+    {
+      "name": "压迫感",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "多重鳞片",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": 220,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "白",
+  "summary": "洛奇亚的肚子是浅蓝色的，尾鳍是蓝色的，其余部分均为白色。它的下颚长有尖牙，眼睛周围有着蓝色的像面罩一样的结构。它的翅膀像一只巨大的手。",
+  "baseStats": {
+    "values": {
+      "hp": 106,
+      "attack": 90,
+      "defense": 130,
+      "specialAttack": 90,
+      "specialDefense": 154,
+      "speed": 110
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 680
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "传说因为拥有过强的能力而只能在深海底部静静地消磨时光。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "被传为海神的宝可梦。流传着在暴风雨之夜见过其身影的传说。",
+        "zhHant": "傳說中被當成海神的寶可夢。有著在暴風雨之夜被人看見其身影的傳說。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "拥有能够镇压波涛汹涌的大海的惊人力量。传说有暴风雨的时候就会现身。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "有着只要轻轻挥动翅膀就可以吹飞民房的破坏力，因此去了海底隐居。",
+        "zhHant": "有著只要輕輕揮動翅膀就能吹走房屋的破壞力，因此躲在不為人知的海底生活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "被传为海神的宝可梦。流传着在暴风雨之夜见过其身影的传说。",
+        "zhHant": "傳說中被當成海神的寶可夢。有著在暴風雨之夜被人看見其身影的傳說。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "传说因为拥有过强的能力而只能在深海底部静静地消磨时光。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "沉睡在很深的海沟底部。据说洛奇亚挥动翅膀的话，就会引起长达４０天的暴风雨。",
+        "zhHant": "沉睡在很深的海溝底部。據說洛奇亞一旦揮動翅膀，就會引起長達４０天的暴風雨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "传说因为拥有过强的能力而只能在深海底部静静地消磨时光。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "被传为海神的宝可梦。流传着在暴风雨之夜见过其身影的传说。",
+        "zhHant": "傳說中被當成海神的寶可夢。有著在暴風雨之夜被人看見其身影的傳說。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "沉睡在很深的海沟底部。据说洛奇亚挥动翅膀的话，就会引起长达４０天的暴风雨。",
+        "zhHant": "沉睡在很深的海溝底部。據說洛奇亞一旦揮動翅膀，就會引起長達４０天的暴風雨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "沉睡在很深的海沟底部。据说洛奇亚挥动翅膀的话，就会引起长达４０天的暴风雨。",
+        "zhHant": "沉睡在很深的海溝底部。據說洛奇亞一旦揮動翅膀，就會引起長達４０天的暴風雨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "沉睡在很深的海沟底部。据说洛奇亚挥动翅膀的话，就会引起长达４０天的暴风雨。",
+        "zhHant": "沉睡在很深的海溝底部。據說洛奇亞一旦揮動翅膀，就會引起長達４０天的暴風雨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "被传为海神的宝可梦。流传着在暴风雨之夜见过其身影的传说。",
+        "zhHant": "傳說中被當成海神的寶可夢。有著在暴風雨之夜被人看見其身影的傳說。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "有着只要轻轻挥动翅膀就可以吹飞民房的破坏力，因此去了海底隐居。",
+        "zhHant": "有著只要輕輕揮動翅膀就能吹走房屋的破壞力，因此躲在不為人知的海底生活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "沉睡在很深的海沟底部。据说洛奇亚挥动翅膀的话，就会引起长达４０天的暴风雨。",
+        "zhHant": "沉睡在很深的海溝底部。據說洛奇亞一旦揮動翅膀，就會引起長達４０天的暴風雨。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "洛奇亚",
+        "sprite": "249Lugia",
+        "types": [
+          "psychic",
+          "flying"
+        ],
+        "typeNames": [
+          "超能力",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "lugia-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦中心的洛奇亚",
+      "levelText": "70",
+      "originalTrainer": "主角",
+      "games": "RSE",
+      "region": "日版",
+      "period": "2004年7月17日~2004年9月4日",
+      "details": "通过在活动期间获得神秘票来收取",
+      "contextLabels": [
+        "超能力",
+        "飞行"
+      ],
+      "fields": [
+        "宝可梦中心的洛奇亚",
+        "70",
+        "主角",
+        "RSE",
+        "日版",
+        "2004年7月17日~2004年9月4日",
+        "通过在活动期间获得神秘票来收取"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "lugia-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "美国宝可梦摇滚的洛奇亚",
+      "levelText": "70",
+      "originalTrainer": "主角",
+      "games": "RSE",
+      "region": "美版",
+      "period": "2005年9月17日~2005年10月22日",
+      "details": "通过在活动期间获得神秘票来收取",
+      "contextLabels": [
+        "超能力",
+        "飞行"
+      ],
+      "fields": [
+        "美国宝可梦摇滚的洛奇亚",
+        "70",
+        "主角",
+        "RSE",
+        "美版",
+        "2005年9月17日~2005年10月22日",
+        "通过在活动期间获得神秘票来收取"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "lugia-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "10周年的洛奇亚",
+      "levelText": "70",
+      "originalTrainer": "英国，法国，荷兰\n意大利\n西班牙\n德国",
+      "games": "RSEFRLG",
+      "region": "欧版",
+      "period": "2006年6月10日~2006年11月19日",
+      "details": null,
+      "contextLabels": [
+        "超能力",
+        "飞行"
+      ],
+      "fields": [
+        "10周年的洛奇亚",
+        "70",
+        "英国，法国，荷兰\n意大利\n西班牙\n德国",
+        "RSEFRLG",
+        "欧版",
+        "2006年6月10日~2006年11月19日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "lugia-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "７ ＳＰＯＴ的洛奇亚",
+      "levelText": "50",
+      "originalTrainer": "７ ＳＰＯＴ",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2015年8月1日~2015年9月30日",
+      "details": "携带吃剩的东西",
+      "contextLabels": [
+        "超能力",
+        "飞行"
+      ],
+      "fields": [
+        "７ ＳＰＯＴ的洛奇亚",
+        "50",
+        "７ ＳＰＯＴ",
+        "XYORAS",
+        "日版",
+        "2015年8月1日~2015年9月30日",
+        "携带吃剩的东西"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "lugia-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ＰＣ的洛奇亚",
+      "levelText": "50",
+      "originalTrainer": "ポケセン",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2015年9月7日~2015年9月13日",
+      "details": "携带吃剩的东西",
+      "contextLabels": [
+        "超能力",
+        "飞行"
+      ],
+      "fields": [
+        "ＰＣ的洛奇亚",
+        "50",
+        "ポケセン",
+        "XYORAS",
+        "日版",
+        "2015年9月7日~2015年9月13日",
+        "携带吃剩的东西"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "lugia-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "风来城的洛奇亚",
+      "levelText": "100",
+      "originalTrainer": "フウラシティ\n후우라시티",
+      "games": "SMUSUM",
+      "region": "台日美韩版",
+      "period": "2018年4月13日~2018年9月30日\n2018年11月12日~2019年3月31日\n2018年12月19日~2019年2月28日",
+      "details": "多重鳞片，暴风",
+      "contextLabels": [
+        "超能力",
+        "飞行"
+      ],
+      "fields": [
+        "风来城的洛奇亚",
+        "100",
+        "フウラシティ\n후우라시티",
+        "SMUSUM",
+        "台日美韩版",
+        "2018年4月13日~2018年9月30日\n2018年11月12日~2019年3月31日\n2018年12月19日~2019年2月28日",
+        "多重鳞片，暴风"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "lugia-gift-007",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2018年传说的洛奇亚",
+      "levelText": "60S\n100US",
+      "originalTrainer": "2018 Legends\nLégendes2018\nLeyendas2018",
+      "games": "SUS",
+      "region": "美版",
+      "period": "2018年11月2日~2019年2月28日",
+      "details": "携带金色王冠US",
+      "contextLabels": [
+        "超能力",
+        "飞行"
+      ],
+      "fields": [
+        "2018年传说的洛奇亚",
+        "60S\n100US",
+        "2018 Legends\nLégendes2018\nLeyendas2018",
+        "SUS",
+        "美版",
+        "2018年11月2日~2019年2月28日",
+        "携带金色王冠US"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "lugia-gift-008",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2018年传说的洛奇亚",
+      "levelText": "60S\n100US",
+      "originalTrainer": "2018 Legends\nLégendes2018\nLegenden2018\nLeggende2018\nLeyendas2018",
+      "games": "SUS",
+      "region": "歐澳版",
+      "period": "2018年11月2日~2019年2月28日",
+      "details": "携带金色王冠US",
+      "contextLabels": [
+        "超能力",
+        "飞行"
+      ],
+      "fields": [
+        "2018年传说的洛奇亚",
+        "60S\n100US",
+        "2018 Legends\nLégendes2018\nLegenden2018\nLeggende2018\nLeyendas2018",
+        "SUS",
+        "歐澳版",
+        "2018年11月2日~2019年2月28日",
+        "携带金色王冠US"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "249Lugia Dream.png",
+    "249Lugia Dream 1.png",
+    "249Lugia Dream 2.png",
+    "249Lugia Dream 3.png",
+    "249Lugia Dream 4.png",
+    "249Lugia Dream 5.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 106,
+      "attack": 90,
+      "defense": 130,
+      "specialAttack": 90,
+      "specialDefense": 154,
+      "speed": 110
+    },
+    "baseStatTotal": 680,
+    "abilityPool": [
+      "压迫感",
+      "多重鳞片"
+    ],
+    "speciesTags": [
+      "legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "洛奇亚",
+    "sourceName": "0249-lugia.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "wigglytuff",
+  "nationalDex": 40,
+  "pageTitle": "胖可丁",
+  "names": {
+    "zh": "胖可丁",
+    "ja": "プクリン",
+    "en": "Wigglytuff"
+  },
+  "category": "气球宝可梦",
+  "types": [
+    "normal",
+    "fairy"
+  ],
+  "typeNames": [
+    "一般",
+    "妖精"
+  ],
+  "heightM": 1,
+  "weightKg": 12,
+  "abilities": [
+    {
+      "name": "迷人之躯",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "好胜",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "察觉",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "妖精"
+  ],
+  "catchRate": 50,
+  "baseExperience": 109,
+  "eggCycles": 10,
+  "genderCode": 191,
+  "color": "粉红",
+  "summary": "胖可丁是球状的宝可梦，身上是粉色的。在圆圆的大眼睛的表面，总是覆盖着一层薄薄的泪膜，即使粘上灰尘也能立刻洗掉。它有短短的手脚，类似兔耳的耳朵和头上的卷毛，兔耳頂端帶有一些白色的毛。",
+  "baseStats": {
+    "values": {
+      "hp": 140,
+      "attack": 70,
+      "defense": 45,
+      "specialAttack": 85,
+      "specialDefense": 50,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 435
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "身上長的紋理細緻、非常柔軟、令人著迷的毛，牠的毛皮是高級品喔！"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "身体有弹性，惹它生气时，它便会通过吸气来让自己的身体不断胀大。",
+        "zhHant": "身體具有彈性，一旦惹牠生氣，牠就會吸進空氣讓身體不斷膨脹。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "身体非常有弹性，当它用力吸气时，身体可以无限制地膨胀。",
+        "zhHant": "身體非常有彈性，當牠用力吸氣時，身體可以無限制地膨脹。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "当２只胖可丁依偎在一起时，它们便会因对方的毛皮太过舒适而难以分开。",
+        "zhHant": "當２隻依偎在一起時，牠們會因為對方的毛皮太過舒適而難以分開。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "拥有细腻的毛皮。注意别惹它生气，否则它会不断膨胀并向你压过来。",
+        "zhHant": "擁有細緻的毛皮。小心別惹牠生氣，否則牠會不斷膨脹並朝著你壓過來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "松松软软的体毛触感绝佳，会让人一摸就舍不得离手。",
+        "zhHant": "膨膨鬆鬆的體毛觸感絕佳，會令人一摸就捨不得離手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "在圆圆的大眼睛的表面，总是覆盖着一层薄薄的泪膜。即使粘上灰尘也能立刻洗掉。",
+        "zhHant": "在圓圓的大眼睛的表面，總是覆蓋著一層薄薄的淚膜。即使黏上灰塵也能立刻洗掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "能通过深深地吸气，让充满弹性的身体越胀越大。胀大后的胖可丁会轻飘飘地跳起来哦。",
+        "zhHant": "能透過深深地吸氣讓充滿彈性的身體越脹越大。膨脹後的胖可丁會輕飄飄地跳起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "具有无比美丽毛色的宝可梦。若有胖可丁在身边就能享受顶级睡眠。当牠吸气的话身体就会逐渐地膨胀。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "身上長的紋理細緻、非常柔軟、令人著迷的毛，牠的毛皮是高級品喔！"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "身体有弹性，惹它生气时，它便会通过吸气来让自己的身体不断胀大。",
+        "zhHant": "身體具有彈性，一旦惹牠生氣，牠就會吸進空氣讓身體不斷膨脹。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "细腻的体毛摸起来极其舒服。吸气后身体会膨胀。",
+        "zhHant": "牠細緻的體毛有著極佳的觸感。會吸氣讓身體膨脹。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "当２只胖可丁依偎在一起时，它们便会因对方的毛皮太过舒适而难以分开。",
+        "zhHant": "當２隻依偎在一起時，牠們會因為對方的毛皮太過舒適而難以分開。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "拥有细腻的毛皮。注意别惹它生气，否则它会不断膨胀并向你压过来。",
+        "zhHant": "擁有細緻的毛皮。小心別惹牠生氣，否則牠會不斷膨脹並朝著你壓過來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "细腻的体毛摸起来极其舒服。吸气后身体会膨胀。",
+        "zhHant": "牠細緻的體毛有著極佳的觸感。會吸氣讓身體膨脹。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "纹理细腻的体毛手感极佳，一不小心触碰到的话就很难再分开了。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "当２只胖可丁依偎在一起时，它们便会因对方的毛皮太过舒适而难以分开。",
+        "zhHant": "當２隻依偎在一起時，牠們會因為對方的毛皮太過舒適而難以分開。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "身体有弹性，惹它生气时，它便会通过吸气来让自己的身体不断胀大。",
+        "zhHant": "身體具有彈性，一旦惹牠生氣，牠就會吸進空氣讓身體不斷膨脹。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "在圆圆的大眼睛的表面，总是覆盖着一层薄薄的泪膜。即使粘上灰尘也能立刻洗掉。",
+        "zhHant": "在圓圓的大眼睛的表面，總是覆蓋著一層薄薄的淚膜。即使黏上灰塵也能立刻洗掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "能通过深深地吸气，让充满弹性的身体越胀越大。胀大后的胖可丁会轻飘飘地跳起来哦。",
+        "zhHant": "能透過深深地吸氣讓充滿彈性的身體越脹越大。膨脹後的胖可丁會輕飄飄地跳起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "蓬松的毛发会随着季节转换而掉落。收集这些毛发后纺织成的毛线是高级商品。",
+        "zhHant": "蓬鬆的毛髮會隨季節變遷而掉落。收集這些毛髮所紡織成的毛線是高級商品。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "连续不停吸气，不断地膨胀起来。胖可丁之间会互相比较谁胀得大哦。",
+        "zhHant": "連續不停吸氣，不斷地膨脹起來。胖可丁之間會互相比試誰脹得比較大哦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "富有弹性的身体和细腻的毛皮很受人们的喜爱。抱着它睡会感觉很惬意。",
+        "zhHant": "富有彈性的身體和細緻的毛皮深受人們喜愛。抱著牠睡覺是件很舒服的事。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "生起气来就会死命地吸气让自己不断膨胀。有时甚至能胀大到原来的２０倍。",
+        "zhHant": "生氣時會拼命吸氣，讓自己的身體不斷膨脹。有時甚至能脹大到原來的２０倍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "身体非常有弹性，当它用力吸气时，身体可以无限制地膨胀。",
+        "zhHant": "身體非常有彈性，當牠用力吸氣時，身體可以無限制地膨脹。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "吸越多气，身体就会胀得越大。要是心情不好了，就会把身体胀大来威吓对方。",
+        "zhHant": "越吸氣就越會膨脹。心情變壞時，會鼓氣撐大身體來威嚇對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "以自己细腻的体毛为傲。尤其是额头上的卷毛，更是有着天堂般的极致触感。",
+        "zhHant": "以自己細緻的體毛為傲。尤其額頭上的捲毛，更是有著彷彿會一摸升天的極致觸感。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "细腻的体毛摸起来极其舒服。吸气后身体会膨胀。",
+        "zhHant": "牠細緻的體毛有著極佳的觸感。會吸氣讓身體膨脹。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "拥有细腻的毛皮。注意别惹它生气，否则它会不断膨胀并向你压过来。",
+        "zhHant": "擁有細緻的毛皮。小心別惹牠生氣，否則牠會不斷膨脹並朝著你壓過來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "松松软软的体毛触感绝佳，会让人一摸就舍不得离手。",
+        "zhHant": "膨膨鬆鬆的體毛觸感絕佳，會令人一摸就捨不得離手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "当２只胖可丁依偎在一起时，它们便会因对方的毛皮太过舒适而难以分开。",
+        "zhHant": "當２隻依偎在一起時，牠們會因為對方的毛皮太過舒適而難以分開。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Baby",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "宝宝丁",
+        "sprite": "174Igglybuff",
+        "types": [
+          "normal",
+          "fairy"
+        ],
+        "typeNames": [
+          "一般",
+          "妖精"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "胖丁",
+        "sprite": "039Jigglypuff",
+        "types": [
+          "normal",
+          "fairy"
+        ],
+        "typeNames": [
+          "一般",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "胖可丁",
+        "sprite": "040Wigglytuff",
+        "types": [
+          "normal",
+          "fairy"
+        ],
+        "typeNames": [
+          "一般",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "040Wigglytuff Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 140,
+      "attack": 70,
+      "defense": 45,
+      "specialAttack": 85,
+      "specialDefense": 50,
+      "speed": 45
+    },
+    "baseStatTotal": 435,
+    "abilityPool": [
+      "迷人之躯",
+      "好胜",
+      "察觉"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "胖可丁",
+    "sourceName": "0040-wigglytuff.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

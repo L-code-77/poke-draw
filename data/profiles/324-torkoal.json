@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "torkoal",
+  "nationalDex": 324,
+  "pageTitle": "煤炭龟",
+  "names": {
+    "zh": "煤炭龟",
+    "ja": "コータス",
+    "en": "Torkoal"
+  },
+  "category": "煤炭宝可梦",
+  "types": [
+    "fire"
+  ],
+  "typeNames": [
+    "火"
+  ],
+  "heightM": 0.5,
+  "weightKg": 80.4,
+  "abilities": [
+    {
+      "name": "白色煙霧",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "日照",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "硬壳盔甲",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 90,
+  "baseExperience": 161,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "煤炭龜是外形类似陸龜的宝可梦，身體以橘褐色為主，四肢與長脖子上各有一個黑灰色的環狀條紋，每一隻腳有三個爪子，背後則有一個短短的尾巴。龜殼以黑灰色為主，周圍有五個火紅色的凹陷處，最上端則有一個小孔。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 85,
+      "defense": 140,
+      "specialAttack": 85,
+      "specialDefense": 70,
+      "speed": 20
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 470
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "会不停地在山上挖煤，然后将它们放入甲壳的洞里燃烧的宝可梦。遭到袭击后会喷出黑烟逃走。",
+        "zhHant": "不停在山上挖掘煤炭，將煤炭放進甲殼的洞裡燃燒的寶可夢。遭到襲擊時會噴出黑煙逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "会燃烧煤炭生产能量。火势减弱后会变得无精打采，战斗时会大量地燃烧煤炭。",
+        "zhHant": "會燃燒煤炭生產能量。火勢減弱時會變得無精打采。戰鬥時會大量燃燒煤炭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "会以燃烧木炭所产生的能量战斗。当牠从鼻孔里喷出烟雾的时候，会发出宛如火车汽笛的声音。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "在甲壳内侧燃烧煤炭。遭到敌方攻击时会喷出黑烟然后逃走。",
+        "zhHant": "會在甲殼的內側燃燒煤炭。遭受到敵人攻擊時，會噴灑黑煙然後逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "会在甲壳中燃烧煤炭产生能量。危急关头会喷出黑色的煤烟。",
+        "zhHant": "會在甲殼中燃燒煤炭產生能量。遇到危機時會噴出黑色的煤煙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "在弃用的煤矿中住着很多煤炭龟，它们会不停地挖掘煤炭。",
+        "zhHant": "在廢棄不用的煤礦坑中住著許多的煤炭龜。牠們會不停地挖掘煤炭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会在甲壳中燃烧煤炭产生能量。危急关头会喷出黑色的煤烟。",
+        "zhHant": "會在甲殼中燃燒煤炭產生能量。遇到危機時會噴出黑色的煤煙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会在甲壳中燃烧煤炭产生能量。危急关头会喷出黑色的煤烟。",
+        "zhHant": "會在甲殼中燃燒煤炭產生能量。遇到危機時會噴出黑色的煤煙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "在弃用的煤矿中住着很多煤炭龟，它们会不停地挖掘煤炭。",
+        "zhHant": "在廢棄不用的煤礦坑中住著許多的煤炭龜。牠們會不停地挖掘煤炭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会在甲壳中燃烧煤炭产生能量。危急关头会喷出黑色的煤烟。",
+        "zhHant": "會在甲殼中燃燒煤炭產生能量。遇到危機時會噴出黑色的煤煙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会不停地在山上挖煤，然后将它们放入甲壳的洞里燃烧的宝可梦。遭到袭击后会喷出黑烟逃走。",
+        "zhHant": "不停在山上挖掘煤炭，將煤炭放進甲殼的洞裡燃燒的寶可夢。遭到襲擊時會噴出黑煙逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会燃烧煤炭生产能量。火势减弱后会变得无精打采，战斗时会大量地燃烧煤炭。",
+        "zhHant": "會燃燒煤炭生產能量。火勢減弱時會變得無精打采。戰鬥時會大量燃燒煤炭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "煤炭是其能量的来源。在煤炭龟栖息着的山里，沉睡着大量的煤炭。",
+        "zhHant": "煤炭是牠的能量來源。在煤炭龜棲息著的山裡，沉睡著大量的煤炭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "如果甲壳中的火焰消失就会死亡。要在家里培育的话，必须常备燃料。",
+        "zhHant": "如果甲殼中的火焰熄滅就會死亡。要在家裡培育的話，必須常備燃料。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "通过甲壳里喷出的烟就能了解它的身体状况。势头很旺时，说明很有精神。",
+        "zhHant": "從甲殼噴出的煙可以看出牠的身體狀況。煙噴得很激烈時，代表牠很有精神。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "燃烧煤炭，制作能量。如果煤炭烧尽，身体就会变得无法动弹。",
+        "zhHant": "會燃燒煤炭來製造能量。如果煤炭燒光了，身體就會變得無法動彈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会在甲壳中燃烧煤炭产生能量。危急关头会喷出黑色的煤烟。",
+        "zhHant": "會在甲殼中燃燒煤炭產生能量。遇到危機時會噴出黑色的煤煙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "在弃用的煤矿中住着很多煤炭龟，它们会不停地挖掘煤炭。",
+        "zhHant": "在廢棄不用的煤礦坑中住著許多的煤炭龜。牠們會不停地挖掘煤炭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会在甲壳中燃烧煤炭产生能量。危急关头会喷出黑色的煤烟。",
+        "zhHant": "會在甲殼中燃燒煤炭產生能量。遇到危機時會噴出黑色的煤煙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "在甲壳内侧燃烧煤炭。遭到敌方攻击时会喷出黑烟然后逃走。",
+        "zhHant": "會在甲殼的內側燃燒煤炭。遭受到敵人攻擊時，會噴灑黑煙然後逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "煤炭是其能量的来源。在煤炭龟栖息着的山里，沉睡着大量的煤炭。",
+        "zhHant": "煤炭是牠的能量來源。在煤炭龜棲息著的山裡，沉睡著大量的煤炭。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "煤炭龟",
+        "sprite": "324Torkoal",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "torkoal-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦日本锦标赛的煤炭龟",
+      "levelText": "50",
+      "originalTrainer": "クララ",
+      "games": "SWSH",
+      "region": "所有版本",
+      "period": "2021年7月18日~2021年7月19日",
+      "details": "雄性，大胆，携带文柚果",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "宝可梦日本锦标赛的煤炭龟",
+        "50",
+        "クララ",
+        "SWSH",
+        "所有版本",
+        "2021年7月18日~2021年7月19日",
+        "雄性，大胆，携带文柚果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "324Torkoal Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 85,
+      "defense": 140,
+      "specialAttack": 85,
+      "specialDefense": 70,
+      "speed": 20
+    },
+    "baseStatTotal": 470,
+    "abilityPool": [
+      "白色煙霧",
+      "日照",
+      "硬壳盔甲"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "煤炭龟",
+    "sourceName": "0324-torkoal.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "swanna",
+  "nationalDex": 581,
+  "pageTitle": "舞天鹅",
+  "names": {
+    "zh": "舞天鵝",
+    "ja": "スワンナ",
+    "en": "Swanna"
+  },
+  "category": "白鸟宝可梦",
+  "types": [
+    "water",
+    "flying"
+  ],
+  "typeNames": [
+    "水",
+    "飞行"
+  ],
+  "heightM": 1.3,
+  "weightKg": 24.2,
+  "abilities": [
+    {
+      "name": "锐利目光",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "健壮胸肌",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "湿润之躯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "飞行"
+  ],
+  "catchRate": 45,
+  "baseExperience": 166,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "舞天鹅的身体大部分由白色组成，长长的喙部呈黄色，喙最前端上有黑色的鼻膜，蹼也是黑色的。牠的頭頂有两撮连接在一起的羽毛，臉頰两旁也有向前翘起的羽毛。胸前藍色羽毛相對堅韌，保護脆弱的腹部。翅膀在牠站立的时候會呈“２”形。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 87,
+      "defense": 63,
+      "specialAttack": 87,
+      "specialDefense": 63,
+      "speed": 98
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 473
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "随着黎明的来临，舞天鹅们开始跳舞。在正中间跳的是群体的首领。",
+        "zhHant": "舞天鵝們會隨著黎明起舞。在正中間跳舞的就是群體的首領。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "用喙展开强烈攻击。修长的颈部优雅伸展施展连续啄击。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "尽管有着优雅的外表，挥动翅膀时却很用力，可以连续飞行几千公里。",
+        "zhHant": "有著優雅的外表，但卻可以有力地拍動翅膀，持續飛行數千公里。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "尽管有着优雅的外表，挥动翅膀时却很用力，可以连续飞行几千公里。",
+        "zhHant": "有著優雅的外表，但卻可以有力地拍動翅膀，持續飛行數千公里。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "随着黎明的来临，舞天鹅们开始跳舞。在正中间跳的是群体的首领。",
+        "zhHant": "舞天鵝們會隨著黎明起舞。在正中間跳舞的就是群體的首領。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "尽管有着优雅的外表，挥动翅膀时却很用力，可以连续飞行几千公里。",
+        "zhHant": "有著優雅的外表，但卻可以有力地拍動翅膀，持續飛行數千公里。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "随着黎明的来临，舞天鹅们开始跳舞。在正中间跳的是群体的首领。",
+        "zhHant": "舞天鵝們會隨著黎明起舞。在正中間跳舞的就是群體的首領。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会以群体的首领为中心，跳出丝丝入扣的舞蹈来提升凝聚力哦。",
+        "zhHant": "會以群體的首領為中心，跳出整齊劃一的舞蹈來提升群體的凝聚力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会在黎明时分跳起优美的舞蹈，据说许多艺术家从中得到过灵感。",
+        "zhHant": "據說許多藝術家都是從牠在晨曦暮色的微光中舞出的優美舞蹈獲得過靈感。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "鸭宝宝",
+        "sprite": "580Ducklett",
+        "types": [
+          "water",
+          "flying"
+        ],
+        "typeNames": [
+          "水",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "舞天鹅",
+        "sprite": "581Swanna",
+        "types": [
+          "water",
+          "flying"
+        ],
+        "typeNames": [
+          "水",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "581Swanna Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 87,
+      "defense": 63,
+      "specialAttack": 87,
+      "specialDefense": 63,
+      "speed": 98
+    },
+    "baseStatTotal": 473,
+    "abilityPool": [
+      "锐利目光",
+      "健壮胸肌",
+      "湿润之躯"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "舞天鹅",
+    "sourceName": "0581-swanna.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "darmanitan",
+  "nationalDex": 555,
+  "pageTitle": "达摩狒狒",
+  "names": {
+    "zh": "达摩狒狒",
+    "ja": "ヒヒダルマ",
+    "en": "Darmanitan"
+  },
+  "category": "爆燃宝可梦",
+  "types": [
+    "fire"
+  ],
+  "typeNames": [
+    "火"
+  ],
+  "heightM": 1.3,
+  "weightKg": 92.9,
+  "abilities": [
+    {
+      "name": "強行",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "达摩模式",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 60,
+  "baseExperience": 168,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "达摩狒狒是类似猩猩的宝可梦，身体的颜色主要以红色为主，牠的脸部、手和腿的尾部都是橙色的，牠的腹部上有橙色的三个小点，牠的眼睛上拥有向上延伸的类似眉毛的火焰，而背部上有两条橙色的海鸥状的斑纹。伽勒尔地区的达摩狒狒在整体形态上和普通的达摩狒狒一样，不过伽勒尔达摩狒狒会把大大的雪球顶在头上生活，这个雪球同样也是它的食物仓库，它会把找到的食物储存在里面。",
+  "baseStats": {
+    "values": {
+      "hp": 105,
+      "attack": 140,
+      "defense": 55,
+      "specialAttack": 30,
+      "specialDefense": 55,
+      "speed": 95
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 480
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "通过在体内燃起１４００度的火焰，可以制造出足以赤手空拳破坏翻斗车的力量。",
+        "zhHant": "透過燃燒體內１４００度的火焰，製造出足以用拳頭破壞砂石車的威力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "战斗到疲惫时会变得像石头一般一动不动。抛开杂念用精神力战斗。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "如果在激烈的战斗中受伤，就会像岩石一样一动不动，沉思着磨炼自己的心智。",
+        "zhHant": "如果在激烈戰鬥裡受傷，就會如岩石般一動也不動，靜靜思考以磨練自己的心智。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "如果在激烈的战斗中受伤，就会像岩石一样一动不动，沉思着磨炼自己的心智。",
+        "zhHant": "如果在激烈戰鬥裡受傷，就會如岩石般一動也不動，靜靜思考以磨練自己的心智。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "通过在体内燃起１４００度的火焰，可以制造出足以赤手空拳破坏翻斗车的力量。",
+        "zhHant": "透過燃燒體內１４００度的火焰，製造出足以用拳頭破壞砂石車的威力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "如果在激烈的战斗中受伤，就会像岩石一样一动不动，沉思着磨炼自己的心智。",
+        "zhHant": "如果在激烈戰鬥裡受傷，就會如岩石般一動也不動，靜靜思考以磨練自己的心智。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "通过在体内燃起１４００度的火焰，可以制造出足以赤手空拳破坏翻斗车的力量。",
+        "zhHant": "透過燃燒體內１４００度的火焰，製造出足以用拳頭破壞砂石車的威力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "总是热血沸腾的宝可梦。它厚重的手臂使出的拳击甚至能把翻斗车打得粉碎。",
+        "zhHant": "總是熱血沸騰的寶可夢。牠厚重的手臂使出的拳擊甚至能把砂石車打得粉碎。",
+        "plain": "（达摩模式）（伽勒尔的样子）（伽勒尔的样子，达摩模式）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "体内的火焰燃得越旺，力量就越大。火焰的温度有时甚至能超过１４００度。",
+        "zhHant": "體內的火焰燃得越旺，力量就越大。火焰的溫度有時甚至能超過１４００度。",
+        "plain": "（达摩模式）（伽勒尔的样子）（伽勒尔的样子，达摩模式）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "火红不倒翁",
+        "sprite": "554Darumaka",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "达摩狒狒",
+        "sprite": "555Darmanitan",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "darmanitan-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Ｎ的达摩狒狒",
+      "levelText": "35",
+      "originalTrainer": "Ｎ",
+      "games": "ORAS",
+      "region": "所有版本",
+      "period": "2016年9月6日~2016年10月24日",
+      "details": "雄性，温和",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "Ｎ的达摩狒狒",
+        "35",
+        "Ｎ",
+        "ORAS",
+        "所有版本",
+        "2016年9月6日~2016年10月24日",
+        "雄性，温和"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "555Darmanitan.png",
+    "555Darmanitan Zen Mode.png",
+    "555Darmanitan-Galar.png",
+    "555Darmanitan-Galar Zen Mode.png",
+    "555Darmanitan Dream.png",
+    "555Darmanitan Dream 1.png",
+    "555Darmanitan Zen Mode Dream.png",
+    "555Darmanitan-Galar Dream.png",
+    "555Darmanitan-Galar Dream 1.png",
+    "555Darmanitan-Galar Zen Mode Dream.png",
+    "555Darmanitan-Galar Zen Mode Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 105,
+      "attack": 140,
+      "defense": 55,
+      "specialAttack": 30,
+      "specialDefense": 55,
+      "speed": 95
+    },
+    "baseStatTotal": 480,
+    "abilityPool": [
+      "強行",
+      "达摩模式"
+    ],
+    "speciesTags": [
+      "regional-form",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "达摩狒狒",
+    "sourceName": "0555-darmanitan.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,334 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "torterra",
+  "nationalDex": 389,
+  "pageTitle": "土台龟",
+  "names": {
+    "zh": "土台龟",
+    "ja": "ドダイトス",
+    "en": "Torterra"
+  },
+  "category": "大陆宝可梦",
+  "types": [
+    "grass",
+    "ground"
+  ],
+  "typeNames": [
+    "草",
+    "地面"
+  ],
+  "heightM": 2.2,
+  "weightKg": 310,
+  "abilities": [
+    {
+      "name": "茂盛",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "硬壳盔甲",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "植物"
+  ],
+  "catchRate": 45,
+  "baseExperience": 208,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "绿",
+  "summary": "土台龜擁有一個巨大、扁平的殼，看起來像一種{{wp|甲龍下目|甲龍}}。在土台龜的殼上長著一棵類似橡樹的樹木和三個灰色的正三角形岩石。土台龜身體的上半部分和下顎是綠色的，還具有兩根突出头两边的锥体。土台龜有紅色的瞳孔。牠們的嘴巴是鋸齒狀的，嘴的尖端還有一個黑色的喙。土台龜每隻腳有四根脚趾。",
+  "baseStats": {
+    "values": {
+      "hp": 95,
+      "attack": 109,
+      "defense": 105,
+      "specialAttack": 75,
+      "specialDefense": 85,
+      "speed": 56
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 525
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "有时候小小的宝可梦们会聚集起来，在一动不动的土台龟的背上建造巢穴。",
+        "zhHant": "有時候小型的寶可夢們會聚集起來，在一動不動的土台龜背上築起巢穴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "会移动的森林其实就是为了寻找水源而迁徙的土台龟群。",
+        "zhHant": "移動的森林其實是為尋求水源而正在搬家的土台龜們。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "有的宝可梦会在土台龟背上出生，并在此度过一生。",
+        "zhHant": "有些寶可夢會在土台龜背上出生，並在此度過一生。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "在遥远的过去，人们曾假想过，在大地的下面存在着巨大土台龟。",
+        "zhHant": "古時候的人們曾經想像過，在大地的底下存在著巨大的土台龜。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "有的宝可梦会在土台龟背上出生，并在此度过一生。",
+        "zhHant": "有些寶可夢會在土台龜背上出生，並在此度過一生。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "有的宝可梦会在土台龟背上出生，并在此度过一生。",
+        "zhHant": "有些寶可夢會在土台龜背上出生，並在此度過一生。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "在遥远的过去，人们曾假想过，在大地的下面存在着巨大土台龟。",
+        "zhHant": "古時候的人們曾經想像過，在大地的底下存在著巨大的土台龜。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "有时候小小的宝可梦们会聚集起来，在一动不动的土台龟的背上建造巢穴。",
+        "zhHant": "有時候小型的寶可夢們會聚集起來，在一動不動的土台龜背上築起巢穴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "在遥远的过去，人们曾假想过，在大地的下面存在着巨大土台龟。",
+        "zhHant": "古時候的人們曾經想像過，在大地的底下存在著巨大的土台龜。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "有时候小小的宝可梦们会聚集起来，在一动不动的土台龟的背上建造巢穴。",
+        "zhHant": "有時候小型的寶可夢們會聚集起來，在一動不動的土台龜背上築起巢穴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "有时候小小的宝可梦们会聚集起来，在一动不动的土台龟的背上建造巢穴。",
+        "zhHant": "有時候小型的寶可夢們會聚集起來，在一動不動的土台龜背上築起巢穴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "会移动的森林其实就是为了寻找水源而迁徙的土台龟群。",
+        "zhHant": "移動的森林其實是為尋求水源而正在搬家的土台龜們。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "拥有形如秀丽园林般的巨躯，且是力大无穷的强者。为寻求净水而巡遍山野。",
+        "zhHant": "擁有形如雋麗林園般的巨軀，且是力大無窮的強者。為尋求淨水而巡遍山野。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "在遥远的过去，人们曾假想过，在大地的下面存在着巨大土台龟。",
+        "zhHant": "古時候的人們曾經想像過，在大地的底下存在著巨大的土台龜。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "有的宝可梦会在土台龟背上出生，并在此度过一生。",
+        "zhHant": "有些寶可夢會在土台龜背上出生，並在此度過一生。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "草苗龟",
+        "sprite": "387Turtwig",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "树林龟",
+        "sprite": "388Grotle",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 18,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "土台龟",
+        "sprite": "389Torterra",
+        "types": [
+          "grass",
+          "ground"
+        ],
+        "typeNames": [
+          "草",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "torterra-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "15周年横滨的土台龟",
+      "levelText": "100",
+      "originalTrainer": "PCY",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2013年6月5日~2013年6月11日",
+      "details": "雄性",
+      "contextLabels": [
+        "草",
+        "地面"
+      ],
+      "fields": [
+        "15周年横滨的土台龟",
+        "100",
+        "PCY",
+        "BWB2W2",
+        "日版",
+        "2013年6月5日~2013年6月11日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "torterra-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最強的土台龜",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年11月15日～2024年11月17日\n2024年11月22日～2024年11月24日\n2026年3月13日～2026年3月20日",
+      "details": "雄性，勇敢\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "草",
+        "地面"
+      ],
+      "fields": [
+        "SV",
+        "最強的土台龜",
+        "地面",
+        "2024年11月15日～2024年11月17日\n2024年11月22日～2024年11月24日\n2026年3月13日～2026年3月20日",
+        "雄性，勇敢\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "389Torterra Dream.png",
+    "389Torterra Dream 1.png",
+    "389Torterra Dream 2.png",
+    "389Torterra Dream 3.png",
+    "389Torterra Dream 4.png",
+    "389Torterra Dream 5.png",
+    "389Torterra Dream 6.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 95,
+      "attack": 109,
+      "defense": 105,
+      "specialAttack": 75,
+      "specialDefense": 85,
+      "speed": 56
+    },
+    "baseStatTotal": 525,
+    "abilityPool": [
+      "茂盛",
+      "硬壳盔甲"
+    ],
+    "speciesTags": [
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "土台龟",
+    "sourceName": "0389-torterra.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

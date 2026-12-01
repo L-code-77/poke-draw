@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "slurpuff",
+  "nationalDex": 685,
+  "pageTitle": "胖甜妮",
+  "names": {
+    "zh": "ペロリーム",
+    "ja": "ペロリーム",
+    "en": "Slurpuff"
+  },
+  "category": "泡沫奶油宝可梦",
+  "types": [
+    "fairy"
+  ],
+  "typeNames": [
+    "妖精"
+  ],
+  "heightM": 0.8,
+  "weightKg": 5,
+  "abilities": [
+    {
+      "name": "甜幕",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "轻装",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "妖精"
+  ],
+  "catchRate": 140,
+  "baseExperience": 168,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "胖甜妮头上有类似头发的粉红色附属物和一个红色球体，颈部有一条像红色圍巾的斑紋，进化后长出了脚、手和身体，身體左手边有一個红斑。它的体毛里富含空气，摸起来十分柔软，重量也比看起来要轻。",
+  "baseStats": {
+    "values": {
+      "hp": 82,
+      "attack": 80,
+      "defense": 86,
+      "specialAttack": 85,
+      "specialDefense": 75,
+      "speed": 72
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 480
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "拥有即便是细微气味也能区分的敏锐嗅觉，是西点师傅的好帮手。",
+        "zhHant": "善用能辨別細微氣味的敏銳嗅覺，幫忙分擔甜點師傅的工作。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "嗅觉比人类灵敏１亿倍。通过空气中飘浮的细微气味就能完全了解周围的情形。",
+        "zhHant": "嗅覺的敏銳度是人類的１億倍。光憑空氣中飄蕩的細微氣味，就能知道周圍的所有狀況。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "拥有即便是细微气味也能区分的敏锐嗅觉，是西点师傅的好帮手。",
+        "zhHant": "善用能辨別細微氣味的敏銳嗅覺，幫忙分擔甜點師傅的工作。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "嗅觉比人类灵敏１亿倍。通过空气中飘浮的细微气味就能完全了解周围的情形。",
+        "zhHant": "嗅覺的敏銳度是人類的１億倍。光憑空氣中飄蕩的細微氣味，就能知道周圍的所有狀況。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "能从人们身上的气味里嗅出他们的身心状态。在医疗领域的实际应用备受瞩目。",
+        "zhHant": "能從人們身上的氣味裡嗅出他們的身心狀態。在醫療領域的實際應用備受矚目。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "因为体毛里富含空气，所以摸起来十分柔软，重量也比看起来要轻。",
+        "zhHant": "因為體毛裡富含空氣，所以摸起來十分柔軟，重量也比看起來要輕。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "拥有即便是细微气味也能区分的敏锐嗅觉，是西点师傅的好帮手。",
+        "zhHant": "善用能辨別細微氣味的敏銳嗅覺，幫忙分擔甜點師傅的工作。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "绵绵泡芙",
+        "sprite": "684Swirlix",
+        "types": [
+          "fairy"
+        ],
+        "typeNames": [
+          "妖精"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "胖甜妮",
+        "sprite": "685Slurpuff",
+        "types": [
+          "fairy"
+        ],
+        "typeNames": [
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "685Slurpuff Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 82,
+      "attack": 80,
+      "defense": 86,
+      "specialAttack": 85,
+      "specialDefense": 75,
+      "speed": 72
+    },
+    "baseStatTotal": 480,
+    "abilityPool": [
+      "甜幕",
+      "轻装"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "胖甜妮",
+    "sourceName": "0685-slurpuff.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

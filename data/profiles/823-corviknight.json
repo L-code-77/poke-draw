@@ -1,0 +1,336 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "corviknight",
+  "nationalDex": 823,
+  "pageTitle": "钢铠鸦",
+  "names": {
+    "zh": "钢铠鸦",
+    "ja": "アーマーガア",
+    "en": "Corviknight"
+  },
+  "category": "乌鸦宝可梦",
+  "types": [
+    "flying",
+    "steel"
+  ],
+  "typeNames": [
+    "飞行",
+    "钢"
+  ],
+  "heightM": 2.2,
+  "weightKg": 75,
+  "abilities": [
+    {
+      "name": "压迫感",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "紧张感",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "镜甲",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 45,
+  "baseExperience": 248,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "钢铠鸦看起来像是裹着一身的盔甲。它的羽毛变得更加坚硬，羽毛的一部分变成了钢铁，即使翅膀沉重也能悠然地飞在空中。变成钢铁的翅膀非常坚硬，即使遭受攻击也毫不在意，会在空中奋力地持续飞翔。它的爪尖也长出了坚硬的趾。牠全身的颜色变得漆黑，只能稍微看到眼球。它身上唯一比较蓬松的部位就是其胸前的羽毛。超极巨钢铠鸦身上的铠甲得到强化，翅膀变得极为巨大。受超极巨化之力影响，覆盖在翅膀上的钢铠与本体分离，变为能够飞行的 “刃鸟”，各自独立去袭击敌人。",
+  "baseStats": {
+    "values": {
+      "hp": 98,
+      "attack": 87,
+      "defense": 105,
+      "specialAttack": 53,
+      "specialDefense": 85,
+      "speed": 67
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 495
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "在伽勒尔地区的空中所向披靡。它那黑得发亮的钢铁之躯有着让敌人畏惧的威慑力。",
+        "zhHant": "在伽勒爾地區的空中所向無敵。牠那黑得發亮的鋼鐵之軀有著讓敵人畏懼的威懾力。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "拥有优秀飞行能力和极度聪明头脑的它在伽勒尔地区从事飞翔出租车的工作。",
+        "zhHant": "擁有優秀飛行能力和極度聰明頭腦的牠在伽勒爾地區從事飛翔計程車的工作。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "若在飞行中遭到天敌袭击的话，对乘客来说也很危险，因此无法在帕底亚从事出租车的工作。",
+        "zhHant": "如果在飛行中遭到天敵的襲擊，也會給乘客帶來危險，因此在帕底亞無法從事計程車的工作。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "羽毛的一部分变成了钢铁。即使翅膀沉重也能悠然地飞在空中。",
+        "zhHant": "部分的羽毛變成了鋼鐵。即使翅膀沉重也能夠悠遊自在地飛在空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "变成钢铁的翅膀非常坚硬，即使遭受攻击也毫不在意，会在空中奋力地持续飞翔。",
+        "zhHant": "變成鋼鐵的羽毛非常堅硬，即使遭受攻擊也毫不在乎，會繼續奮力地在天空翱翔。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "稚山雀",
+        "sprite": "821Rookidee",
+        "types": [
+          "flying"
+        ],
+        "typeNames": [
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "蓝鸦",
+        "sprite": "822Corvisquire",
+        "types": [
+          "flying"
+        ],
+        "typeNames": [
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 18,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "钢铠鸦",
+        "sprite": "823Corviknight",
+        "types": [
+          "flying",
+          "steel"
+        ],
+        "typeNames": [
+          "飞行",
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 38,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "corviknight-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2022年11月1日至今",
+      "details": null,
+      "contextLabels": [
+        "飞行",
+        "钢",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "是",
+        "2022年11月1日至今"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "corviknight-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2022年11月1日至今",
+      "details": null,
+      "contextLabels": [
+        "飞行",
+        "钢",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2022年11月1日至今"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "corviknight-event-encounter-003",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SW",
+      "region": null,
+      "period": "2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日",
+      "details": null,
+      "contextLabels": [
+        "飞行",
+        "钢",
+        "超极巨化"
+      ],
+      "fields": [
+        "SW",
+        "旷野地带新闻",
+        "是",
+        "2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "corviknight-event-encounter-004",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SH",
+      "region": null,
+      "period": "2019年11月15日~2019年12月4日\n2019年12月4日~2020年1月9日\n2019年12月20日~2019年12月25日\n2019年12月31日~2020年1月3日",
+      "details": null,
+      "contextLabels": [
+        "飞行",
+        "钢",
+        "超极巨化"
+      ],
+      "fields": [
+        "SH",
+        "旷野地带新闻",
+        "是",
+        "2019年11月15日~2019年12月4日\n2019年12月4日~2020年1月9日\n2019年12月20日~2019年12月25日\n2019年12月31日~2020年1月3日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "corviknight-event-encounter-005",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SH",
+      "region": null,
+      "period": "2019年11月15日~2019年12月4日",
+      "details": null,
+      "contextLabels": [
+        "飞行",
+        "钢",
+        "超极巨化"
+      ],
+      "fields": [
+        "SH",
+        "旷野地带新闻",
+        "否",
+        "2019年11月15日~2019年12月4日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "823Corviknight.png",
+    "823Corviknight-Gigantamax.png",
+    "823Corviknight Dream.png",
+    "823Corviknight Dream 1.png",
+    "823Corviknight-Gigantamax Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 98,
+      "attack": 87,
+      "defense": 105,
+      "specialAttack": 53,
+      "specialDefense": 85,
+      "speed": 67
+    },
+    "baseStatTotal": 495,
+    "abilityPool": [
+      "压迫感",
+      "紧张感",
+      "镜甲"
+    ],
+    "speciesTags": [
+      "gigantamax",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "钢铠鸦",
+    "sourceName": "0823-corviknight.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,302 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "nosepass",
+  "nationalDex": 299,
+  "pageTitle": "朝北鼻",
+  "names": {
+    "zh": "朝北鼻",
+    "ja": "ノズパス",
+    "en": "Nosepass"
+  },
+  "category": "罗盘宝可梦",
+  "types": [
+    "rock"
+  ],
+  "typeNames": [
+    "岩石"
+  ],
+  "heightM": 1,
+  "weightKg": 97,
+  "abilities": [
+    {
+      "name": "结实",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "磁力",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "沙之力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 255,
+  "baseExperience": 108,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "朝北鼻看起来有短小的胳膊和腿。它的鼻子是红色的，除此之外全身都是蓝色的。手掌中心和脚底中心有一个黑色空洞。",
+  "baseStats": {
+    "values": {
+      "hp": 30,
+      "attack": 45,
+      "defense": 135,
+      "specialAttack": 45,
+      "specialDefense": 90,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 375
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "磁铁鼻子总是朝向北方。由于磁铁同极会相斥，因此朝北鼻之间无法将脸靠在一起。",
+        "zhHant": "磁鐵鼻子總是朝向北方。由於磁鐵會同極相斥，因此朝北鼻之間無法將臉靠在一起。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "在以前，据说它的磁铁鼻子会一直朝向北方，而它本身也会一动不动，但根据观察，它每年都会移动１厘米。",
+        "zhHant": "在以前，據說牠的磁鐵鼻子會一直朝向北方，而牠本身則是動也不動。但根據觀察，牠每年都會移動１公分。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "会利用从身体里发出的强烈磁力，将吸引过来的猎物吃掉。越是寒冷的季节磁力就越强。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "磁铁鼻子总是朝向北方。旅行者会通过看朝北鼻来确认方向。",
+        "zhHant": "磁鐵鼻子總是朝向北方。旅行者會看朝北鼻來確認方向。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "由于它的鼻子是由磁铁构成的，所以这种宝可梦一年到头脸都朝着北方。",
+        "zhHant": "由於鼻子就是個磁鐵，因此臉總是朝著北極所在方向的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "遇到危机时，它有时会增强磁力吸引周围的铁块来保护自身。",
+        "zhHant": "陷入危機時，有時會增強磁力將附近的鐵塊吸引過來保護身體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "相互的鼻子要靠拢时便会因为磁力的排斥而不能靠近。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "遇到危机时，它有时会增强磁力吸引周围的铁块来保护自身。",
+        "zhHant": "陷入危機時，有時會增強磁力將附近的鐵塊吸引過來保護身體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会用总是朝向北方的磁铁鼻子将附近的铁吸引过来，从而加固自己的防御。",
+        "zhHant": "會用總是朝向北方的磁鐵鼻子將附近的鐵吸引過來，藉此加固自己的防禦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会用总是朝向北方的磁铁鼻子将附近的铁吸引过来，从而加固自己的防御。",
+        "zhHant": "會用總是朝向北方的磁鐵鼻子將附近的鐵吸引過來，藉此加固自己的防禦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "磁铁鼻子总是朝向北方。旅行者会通过看朝北鼻来确认方向。",
+        "zhHant": "磁鐵鼻子總是朝向北方。旅行者會看朝北鼻來確認方向。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "磁铁鼻子总是朝向北方。由于磁铁同极会相斥，因此朝北鼻之间无法将脸靠在一起。",
+        "zhHant": "磁鐵鼻子總是朝向北方。由於磁鐵會同極相斥，因此朝北鼻之間無法將臉靠在一起。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "在以前，据说它的磁铁鼻子会一直朝向北方，而它本身也会一动不动，但根据观察，它每年都会移动１厘米。",
+        "zhHant": "在以前，據說牠的磁鐵鼻子會一直朝向北方，而牠本身則是動也不動。但根據觀察，牠每年都會移動１公分。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "朝北鼻鼻子上的磁铁绝对不会失灵，所以是训练家旅行时的良伴。",
+        "zhHant": "朝北鼻鼻子上的磁鐵絕對不會失靈，所以是訓練家旅行時的良伴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "用强劲的磁力把猎物吸过来。也会吸引并收集铁来保护身躯。",
+        "zhHant": "用強勁的磁力把獵物吸過來。也會吸引並收集鐵來保護身軀。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "１年只会移动１厘米。但在陷入危机时会旋转身体，瞬间潜入地下。",
+        "zhHant": "每年只會移動１公分，但在陷入危機時會轉動身體，在一瞬間潛入地底。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "它会一动不动地用强力的磁力将猎物吸过来狩猎。但有时也会吸到天敌。",
+        "zhHant": "牠會動也不動地用強大的磁力把獵物吸過來獵捕，但有時也會把天敵吸來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "由于它的鼻子是由磁铁构成的，所以这种宝可梦一年到头脸都朝着北方。",
+        "zhHant": "由於鼻子就是個磁鐵，因此臉總是朝著北極所在方向的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "洗翠的居民发现朝北鼻的红色鼻子总是指向北方，故在远行时十分依靠它。这与古时罗盘的原理相同。",
+        "zhHant": "洗翠的居民發現朝北鼻的紅色鼻子總是指向北方，故在遠行時大大依靠牠。這與古時羅盤的原理相同。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "朝北鼻鼻子上的磁铁绝对不会失灵，所以是训练家旅行时的良伴。",
+        "zhHant": "朝北鼻鼻子上的磁鐵絕對不會失靈，所以是訓練家旅行時的良伴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "遇到危机时，它有时会增强磁力吸引周围的铁块来保护自身。",
+        "zhHant": "陷入危機時，有時會增強磁力將附近的鐵塊吸引過來保護身體。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "朝北鼻",
+        "sprite": "299Nosepass",
+        "types": [
+          "rock"
+        ],
+        "typeNames": [
+          "岩石"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "大朝北鼻",
+        "sprite": "476Probopass",
+        "types": [
+          "rock",
+          "steel"
+        ],
+        "typeNames": [
+          "岩石",
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Location",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "299Nosepass Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 30,
+      "attack": 45,
+      "defense": 135,
+      "specialAttack": 45,
+      "specialDefense": 90,
+      "speed": 30
+    },
+    "baseStatTotal": 375,
+    "abilityPool": [
+      "结实",
+      "磁力",
+      "沙之力"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "朝北鼻",
+    "sourceName": "0299-nosepass.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

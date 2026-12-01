@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "sizzlipede",
+  "nationalDex": 850,
+  "pageTitle": "烧火蚣",
+  "names": {
+    "zh": "燒火蚣",
+    "ja": "ヤクデ",
+    "en": "Sizzlipede"
+  },
+  "category": "发热宝可梦",
+  "types": [
+    "fire",
+    "bug"
+  ],
+  "typeNames": [
+    "火",
+    "虫"
+  ],
+  "heightM": 0.7,
+  "weightKg": 1,
+  "abilities": [
+    {
+      "name": "引火",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "白色煙霧",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "火焰之躯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 190,
+  "baseExperience": 61,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "燒火蚣的身體扁而長且分成了七節，通體鮮紅，有著暗褐色的背部。燒火蚣在頭尾都有兩搓燃燒的火苗，腹部的黃色圓圈是全身溫度最高的地方。共有五對步足，嘴巴旁長著一對小附肢。第一節的上方有黃色的三角形花紋。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 65,
+      "defense": 45,
+      "specialAttack": 50,
+      "specialDefense": 50,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 305
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "靠储存在体内的可燃气体来发热。热度最高的是腹部的黄色部分。",
+        "zhHant": "靠儲存在體內的可燃氣體來發熱。熱度最高的是腹部的黃色部分。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会用滚烫的身体勒紧猎物，等到烤得恰到好处之时，就把它们大口大口地吃掉。",
+        "zhHant": "會用滾燙的身體勒緊獵物，等到烤得恰到好處之時，就把牠們大口大口地吃掉。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "烧火蚣",
+        "sprite": "850Sizzlipede",
+        "types": [
+          "fire",
+          "bug"
+        ],
+        "typeNames": [
+          "火",
+          "虫"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "焚焰蚣",
+        "sprite": "851Centiskorch",
+        "types": [
+          "fire",
+          "bug"
+        ],
+        "typeNames": [
+          "火",
+          "虫"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 28,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "sizzlipede-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2022年11月1日至今",
+      "details": null,
+      "contextLabels": [
+        "火",
+        "虫",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2022年11月1日至今"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "sizzlipede-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SH",
+      "region": null,
+      "period": "2019年11月15日~2020年1月9日",
+      "details": null,
+      "contextLabels": [
+        "火",
+        "虫",
+        "超极巨化"
+      ],
+      "fields": [
+        "SH",
+        "旷野地带新闻",
+        "否",
+        "2019年11月15日~2020年1月9日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "850Sizzlipede Dream.png",
+    "850Sizzlipede Dream 1.png",
+    "850Sizzlipede Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 65,
+      "defense": 45,
+      "specialAttack": 50,
+      "specialDefense": 50,
+      "speed": 45
+    },
+    "baseStatTotal": 305,
+    "abilityPool": [
+      "引火",
+      "白色煙霧",
+      "火焰之躯"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "烧火蚣",
+    "sourceName": "0850-sizzlipede.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

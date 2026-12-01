@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "salandit",
+  "nationalDex": 757,
+  "pageTitle": "夜盗火蜥",
+  "names": {
+    "zh": "夜盗火蜥",
+    "ja": "ヤトウモリ",
+    "en": "Salandit"
+  },
+  "category": "毒蜥宝可梦",
+  "types": [
+    "poison",
+    "fire"
+  ],
+  "typeNames": [
+    "毒",
+    "火"
+  ],
+  "heightM": 0.6,
+  "weightKg": 4.8,
+  "abilities": [
+    {
+      "name": "腐蚀",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "迟钝",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "龙"
+  ],
+  "catchRate": 120,
+  "baseExperience": 64,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "黑",
+  "summary": "夜盗火蜥的头部的样貌类似于夜盗、窃贼、抢劫犯所使用的蒙面的黑色头套，从下半身到尾尖的花纹就像缓慢流出的岩浆一样。夜盗火蜥的进化和性别有关，只有雌性的夜盗火蜥才能进化成焰后蜥。雄性基本对雌性唯命是从，获得的食物也基本都会上缴，所以因营养不足而无法进化。",
+  "baseStats": {
+    "values": {
+      "hp": 48,
+      "attack": 44,
+      "defense": 40,
+      "specialAttack": 71,
+      "specialDefense": 40,
+      "speed": 77
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 320
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "燃烧体液，释放毒瓦斯。等吸了毒气的敌人变得晕晕乎乎后就发动袭击。",
+        "zhHant": "燃燒體液製造毒瓦斯。在吸了毒瓦斯的敵人變得頭暈目眩之後發動襲擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "栖息在火山和干燥的岩石地带。放出有甜甜香味的毒瓦斯，把虫宝可梦吸引过来再袭击。",
+        "zhHant": "棲息在火山和乾燥的岩石地帶。放出帶有甜甜香味的毒瓦斯，吸引蟲寶可夢過來後進行襲擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "雄性基本对雌性唯命是从。获得的食物也基本都会上缴，所以因营养不足而无法进化。",
+        "zhHant": "雄性對雌性幾乎是唯命是從。因為獲得的食物幾乎都獻給了雌性，所以雄性因為營養不足而無法進化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "先用毒瓦斯让对手变得晕乎乎，对方变虚弱后，再发动袭击。不擅长对付总是晕乎乎的晃晃斑。",
+        "zhHant": "會先用毒氣讓對手衰弱到站都站不穩，然後再發動襲擊。不擅長應付總是一副站不穩樣子的晃晃斑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "用尾巴上的火焰燃烧毒囊里制出的体液，生成出毒气。",
+        "zhHant": "用尾巴上的火焰燃燒毒囊裡製造出的體液，生成出毒氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "悄悄地从背后靠近猎物，在对方察觉之前释放毒气，让对方动弹不得。",
+        "zhHant": "悄悄地從背後靠近獵物，在對方察覺之前釋放毒氣，讓對方動彈不得。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会挑衅猎物并将其引进狭窄的岩石地带，接着喷出能引起头晕的毒瓦斯后给予对方致命一击。",
+        "zhHant": "會挑釁獵物並引進狹窄的岩堆裡，接著噴出能造成頭暈的毒瓦斯後奪其性命。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "唯有雌性造出的气体会释放费洛蒙。被迷得神魂颠倒的雄性会对雌性唯命是从。",
+        "zhHant": "唯有雌性製造的氣體會釋放費洛蒙。被迷得神魂顛倒的雄性會對雌性唯命是從。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "夜盗火蜥",
+        "sprite": "757Salandit",
+        "types": [
+          "poison",
+          "fire"
+        ],
+        "typeNames": [
+          "毒",
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "焰后蜥",
+        "sprite": "758Salazzle",
+        "types": [
+          "poison",
+          "fire"
+        ],
+        "typeNames": [
+          "毒",
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 33,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "757Salandit Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 48,
+      "attack": 44,
+      "defense": 40,
+      "specialAttack": 71,
+      "specialDefense": 40,
+      "speed": 77
+    },
+    "baseStatTotal": 320,
+    "abilityPool": [
+      "腐蚀",
+      "迟钝"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "夜盗火蜥",
+    "sourceName": "0757-salandit.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,365 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "pelipper",
+  "nationalDex": 279,
+  "pageTitle": "大嘴鸥",
+  "names": {
+    "zh": "大嘴鸥",
+    "ja": "ペリッパー",
+    "en": "Pelipper"
+  },
+  "category": "水鸟宝可梦",
+  "types": [
+    "water",
+    "flying"
+  ],
+  "typeNames": [
+    "水",
+    "飞行"
+  ],
+  "heightM": 1.2,
+  "weightKg": 28,
+  "abilities": [
+    {
+      "name": "锐利目光",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "降雨",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "雨盘",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "飞行"
+  ],
+  "catchRate": 45,
+  "baseExperience": 164,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "大嘴鸥黄色的鸟喙占了身体的大部分，它的羽毛是白色，爪、翼尖和额头处为蓝色。它的鸟嘴鼓得大大的，幼儿园小朋友这么大的孩子正好能完全进入。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 50,
+      "defense": 100,
+      "specialAttack": 95,
+      "specialDefense": 70,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 440
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "把小型宝可梦和蛋放进鸟嘴里运送的空中运送员。会在海边的峭壁上筑巢。",
+        "zhHant": "把小型寶可夢和蛋放進鳥嘴裡運送的空中送貨員。會在海邊的峭壁上築巢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "能贴着海面飞行寻找食物。会把大大的鸟嘴伸进海里，捞起食物后一口气吞掉。",
+        "zhHant": "會貼著海面飛行尋找食物。把大大的鳥嘴伸進海裡，撈起食物後一口氣吞掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "擦着海面飞行寻找食物，发现食物之后就用巨大的嘴连同海水一起捞起来，会把蛋放在嘴里保护。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "把小型宝可梦放进鸟嘴里飞翔的空中快递员。会浮在海上让翅膀休息。",
+        "zhHant": "把小型寶可夢裝在鳥嘴裡飛翔的空中送貨員。會漂浮在海上讓翅膀休息。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "大嘴鸥将大大的鸟嘴伸进海里再抬起来后，嘴里就会装着满满的食物。",
+        "zhHant": "大嘴鷗將大大的鳥嘴伸進海裡再抬起來時，嘴裡就會裝著滿滿的食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "鸟嘴里放着小型宝可梦的飞天快递员。累了就会浮在海上休息。",
+        "zhHant": "會把小型寶可夢放進鳥嘴裡飛翔的送貨員。疲累時會漂浮在海上休息。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "把小型宝可梦和蛋放进嘴里，并运送到安全地方的空中运送员。",
+        "zhHant": "把小型寶可夢和蛋放進嘴裡，並運送到安全地方的空中送貨員。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "把孩子放进鸟嘴里保护。风平浪静的日子会浮在海面上小憩。",
+        "zhHant": "會把孩子放進鳥嘴裡保護。風平浪靜的日子會漂浮在海面上稍作休息。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "把小型宝可梦和蛋放进嘴里，并运送到安全地方的空中运送员。",
+        "zhHant": "把小型寶可夢和蛋放進嘴裡，並運送到安全地方的空中送貨員。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会贴着海面飞行，用大大的鸟嘴连着海水一起把食物捞起来带走。",
+        "zhHant": "會貼著海面飛行，用大大的鳥嘴連著海水一起把食物撈起來帶走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "大嘴鸥将大大的鸟嘴伸进海里再抬起来后，嘴里就会装着满满的食物。",
+        "zhHant": "大嘴鷗將大大的鳥嘴伸進海裡再抬起來時，嘴裡就會裝著滿滿的食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "把小型宝可梦和蛋放进嘴里，并运送到安全地方的空中运送员。",
+        "zhHant": "把小型寶可夢和蛋放進嘴裡，並運送到安全地方的空中送貨員。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "把小型宝可梦和蛋放进鸟嘴里运送的空中运送员。会在海边的峭壁上筑巢。",
+        "zhHant": "把小型寶可夢和蛋放進鳥嘴裡運送的空中送貨員。會在海邊的峭壁上築巢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "能贴着海面飞行寻找食物。会把大大的鸟嘴伸进海里，捞起食物后一口气吞掉。",
+        "zhHant": "會貼著海面飛行尋找食物。把大大的鳥嘴伸進海裡，撈起食物後一口氣吞掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "鸟嘴鼓得大大的，幼儿园小朋友这么大的孩子正好能完全进入。",
+        "zhHant": "鼓脹得大大的鳥嘴是連幼稚園生那麼大的孩子都能裝進去的大小。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "收集食物是年轻♂的活儿。在大大的鸟嘴里储藏食物，运送到伙伴等待的巢穴中。",
+        "zhHant": "收集食物是年輕♂的工作。會在大大的鳥嘴裡儲藏食物，運送到夥伴等待的巢穴中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "会将小型宝可梦放入它那鼓得大大的鸟嘴中运送。但是要把它带到哪儿去就不得而知了。",
+        "zhHant": "會把小型寶可夢裝進牠那脹鼓鼓的鳥嘴中運送，但沒人知道會被牠帶到哪裡去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "会用大大的鸟嘴捞起弱丁鱼后整个吞下。一次可吃下３０只以上。",
+        "zhHant": "會用大大的鳥嘴撈起弱丁魚然後吞下。一次可以吃下３０隻以上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "把小型宝可梦和蛋放进嘴里，并运送到安全地方的空中运送员。",
+        "zhHant": "把小型寶可夢和蛋放進嘴裡，並運送到安全地方的空中送貨員。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会贴着海面飞行，用大大的鸟嘴连着海水一起把食物捞起来带走。",
+        "zhHant": "會貼著海面飛行，用大大的鳥嘴連著海水一起把食物撈起來帶走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "大嘴鸥将大大的鸟嘴伸进海里再抬起来后，嘴里就会装着满满的食物。",
+        "zhHant": "大嘴鷗將大大的鳥嘴伸進海裡再抬起來時，嘴裡就會裝著滿滿的食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "鸟嘴里放着小型宝可梦的飞天快递员。累了就会浮在海上休息。",
+        "zhHant": "會把小型寶可夢放進鳥嘴裡飛翔的送貨員。疲累時會漂浮在海上休息。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "把小型宝可梦放进鸟嘴里飞翔的空中快递员。会浮在海上让翅膀休息。",
+        "zhHant": "把小型寶可夢裝在鳥嘴裡飛翔的空中送貨員。會漂浮在海上讓翅膀休息。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "把孩子放进鸟嘴里保护。风平浪静的日子会浮在海面上小憩。",
+        "zhHant": "會把孩子放進鳥嘴裡保護。風平浪靜的日子會漂浮在海面上稍作休息。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "长翅鸥",
+        "sprite": "278Wingull",
+        "types": [
+          "water",
+          "flying"
+        ],
+        "typeNames": [
+          "水",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "大嘴鸥",
+        "sprite": "279Pelipper",
+        "types": [
+          "water",
+          "flying"
+        ],
+        "typeNames": [
+          "水",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 25,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "pelipper-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Patrick的大嘴鸥",
+      "levelText": "50",
+      "originalTrainer": "Patrick",
+      "games": "SV",
+      "region": "所有版本",
+      "period": "2024年11月15日~2024年11月21日",
+      "details": "雄性，异色，携带气势披带",
+      "contextLabels": [
+        "水",
+        "飞行"
+      ],
+      "fields": [
+        "Patrick的大嘴鸥",
+        "50",
+        "Patrick",
+        "SV",
+        "所有版本",
+        "2024年11月15日~2024年11月21日",
+        "雄性，异色，携带气势披带"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "279Pelipper Dream.png",
+    "279Pelipper Dream 1.png",
+    "279Pelipper Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 50,
+      "defense": 100,
+      "specialAttack": 95,
+      "specialDefense": 70,
+      "speed": 65
+    },
+    "baseStatTotal": 440,
+    "abilityPool": [
+      "锐利目光",
+      "降雨",
+      "雨盘"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "大嘴鸥",
+    "sourceName": "0279-pelipper.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

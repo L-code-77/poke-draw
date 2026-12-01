@@ -1,0 +1,299 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "plusle",
+  "nationalDex": 311,
+  "pageTitle": "正电拍拍",
+  "names": {
+    "zh": "正电拍拍",
+    "ja": "プラスル",
+    "en": "Plusle"
+  },
+  "category": "加油宝可梦",
+  "types": [
+    "electric"
+  ],
+  "typeNames": [
+    "电"
+  ],
+  "heightM": 0.4,
+  "weightKg": 4.2,
+  "abilities": [
+    {
+      "name": "正电",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "避雷針",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "妖精"
+  ],
+  "catchRate": 200,
+  "baseExperience": 120,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "正电拍拍的身体是淡黄色的，耳朵、尾巴和手的前端是红色。牠的脸颊上有两个红色的圆形电气囊，上面各有一个淡黄色的正号。牠的尾巴是正号的形状。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 50,
+      "defense": 40,
+      "specialAttack": 85,
+      "specialDefense": 75,
+      "speed": 95
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 405
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "一直在给伙伴加油的宝可梦。伙伴加油努力的话，它就会让身体短路，产生噼里啪啦的火花声来表达自己的喜悦。",
+        "zhHant": "總是在為夥伴加油的寶可夢。當夥伴努力加油的時候，牠會讓身體短路，發出劈哩啪啦的火花聲來表達自己的喜悅。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "给伙伴加油的时候，会从全身发出电火花并噼里啪啦地发光。如果伙伴输了，就会放声大哭。",
+        "zhHant": "為夥伴加油的時候，會從全身發出電火花並劈哩啪啦地發光。如果夥伴輸了就會放聲大哭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "具有会为伙伴宝可梦加油的习性。可以将两手所散发出的电力发射出去，以做出火花的碰撞效果。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "从身体撒出火花来为伙伴加油。会爬上电线杆吸取电力。",
+        "zhHant": "會從體內迸發出火花來幫夥伴加油。會爬上電線桿吸取電力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "会制造火花拉拉球来给伙伴加油。能从电线杆上吸取电力。",
+        "zhHant": "會製造火花彩球來幫夥伴加油。能從電線桿上吸取電力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会制造火花拉拉球来给伙伴加油。能从电线杆上吸取电力。",
+        "zhHant": "會製造火花彩球來幫夥伴加油。能從電線桿上吸取電力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "能从电线杆上吸取电力。会通过让体内储存的电流短路来发出声音。",
+        "zhHant": "能從電線桿上吸取電力。會透過讓體內儲存的電流短路來發出聲音。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会制造火花拉拉球来给伙伴加油。能从电线杆上吸取电力。",
+        "zhHant": "會製造火花彩球來幫夥伴加油。能從電線桿上吸取電力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会制造火花拉拉球来给伙伴加油。能从电线杆上吸取电力。",
+        "zhHant": "會製造火花彩球來幫夥伴加油。能從電線桿上吸取電力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "能从电线杆上吸取电力。会通过让体内储存的电流短路来发出声音。",
+        "zhHant": "能從電線桿上吸取電力。會透過讓體內儲存的電流短路來發出聲音。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "一直在给伙伴加油的宝可梦。伙伴加油努力的话，它就会让身体短路，产生噼里啪啦的火花声来表达自己的喜悦。",
+        "zhHant": "總是在為夥伴加油的寶可夢。當夥伴努力加油的時候，牠會讓身體短路，發出劈哩啪啦的火花聲來表達自己的喜悅。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "给伙伴加油的时候，会从全身发出电火花并噼里啪啦地发光。如果伙伴输了，就会放声大哭。",
+        "zhHant": "為夥伴加油的時候，會從全身發出電火花並劈哩啪啦地發光。如果夥伴輸了就會放聲大哭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会制造火花拉拉球来给伙伴加油。能从电线杆上吸取电力。",
+        "zhHant": "會製造火花彩球來幫夥伴加油。能從電線桿上吸取電力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "从身体撒出火花来为伙伴加油。会爬上电线杆吸取电力。",
+        "zhHant": "會從體內迸發出火花來幫夥伴加油。會爬上電線桿吸取電力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "能从电线杆上吸取电力。会通过让体内储存的电流短路来发出声音。",
+        "zhHant": "能從電線桿上吸取電力。會透過讓體內儲存的電流短路來發出聲音。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "正电拍拍",
+        "sprite": "311Plusle",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "plusle-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的正电拍拍",
+      "levelText": "10",
+      "originalTrainer": "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年3月21日~2006年4月9日",
+      "details": "雄性",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的正电拍拍",
+        "10",
+        "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年3月21日~2006年4月9日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "plusle-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可公园的正电拍拍",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2005年3月18日~2005年5月8日",
+      "details": "蛋活动赠送，玩水",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "宝可公园的正电拍拍",
+        "5",
+        "主角",
+        "RSEFRLG",
+        "日版",
+        "2005年3月18日~2005年5月8日",
+        "蛋活动赠送，玩水"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "311Plusle Dream.png",
+    "311Plusle Dream 1.png",
+    "311Plusle Dream 2.png",
+    "311Plusle Dream 3.png",
+    "311Plusle Dream 4.png",
+    "311Plusle Dream 5.png",
+    "311Plusle Dream 6.png",
+    "311Plusle Dream 7.png",
+    "311Plusle Dream 8.png",
+    "311Plusle Dream 9.png",
+    "311Plusle Dream 10.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 50,
+      "defense": 40,
+      "specialAttack": 85,
+      "specialDefense": 75,
+      "speed": 95
+    },
+    "baseStatTotal": 405,
+    "abilityPool": [
+      "正电",
+      "避雷針"
+    ],
+    "speciesTags": [
+      "electric-cheek-pouch",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "正电拍拍",
+    "sourceName": "0311-plusle.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

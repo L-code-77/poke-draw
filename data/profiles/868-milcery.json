@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "milcery",
+  "nationalDex": 868,
+  "pageTitle": "小仙奶",
+  "names": {
+    "zh": "小仙奶",
+    "ja": "マホミル",
+    "en": "Milcery"
+  },
+  "category": "鲜奶油宝可梦",
+  "types": [
+    "fairy"
+  ],
+  "typeNames": [
+    "妖精"
+  ],
+  "heightM": 0.2,
+  "weightKg": 0.3,
+  "abilities": [
+    {
+      "name": "甜幕",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "芳香幕",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "妖精",
+    "不定形"
+  ],
+  "catchRate": 200,
+  "baseExperience": 54,
+  "eggCycles": 20,
+  "genderCode": 254,
+  "color": "白",
+  "summary": "小仙奶是空气中甜甜香气的成分集中之后诞生的，身体由鲜奶油构成。它有两个眼睛和一个嘴巴，眼睛看起来就像是中间鲜奶油空出来的部位，呈现白色，它身上的部位呈现液体状，这让小仙奶的形象并非是固定保持不变的，小仙奶旁边溅出来的鲜奶油看起来就像是它的两个小手，小仙奶并没有脚，但是它可以在空中飘浮保持运动。小仙奶只有雌性，也没有对应的雄性宝可梦。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 40,
+      "defense": 40,
+      "specialAttack": 50,
+      "specialDefense": 61,
+      "speed": 34
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 270
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "空气中甜甜香气的成分集中之后诞生。身体由鲜奶油构成。",
+        "zhHant": "空氣中甜甜香氣的成分集中之後誕生。身體由鮮奶油構成。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "据说有小仙奶现身过的蛋糕店保证能生意兴隆。",
+        "zhHant": "據說有小仙奶現身的蛋糕店保證能生意興隆。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "吸取越多甜甜香气，身体就会胀得越大，可当能量减少时就会蔫掉。",
+        "zhHant": "吸取了越多的香甜氣味，身體就會膨脹得越大，但能量減少時就會逐漸縮小。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "遭到敌人袭击时会使出撞击，或是令敌人沾满奶油而封住视线，或是趁敌人惊叹美味时逃之夭夭。",
+        "zhHant": "遭到襲擊時，會全身撞向對手，趁著對方沾滿鮮奶油而看不見前方，或因鮮奶油的美味而愣住時迅速逃跑。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小仙奶",
+        "sprite": "868Milcery",
+        "types": [
+          "fairy"
+        ],
+        "typeNames": [
+          "妖精"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "霜奶仙",
+        "sprite": "869Alcremie",
+        "types": [
+          "fairy"
+        ],
+        "typeNames": [
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Spin",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "milcery-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "生日的宝可梦（第八世代）#生日的小仙奶|生日的小仙奶",
+      "levelText": "5",
+      "originalTrainer": "ポケセン\nPCSG",
+      "games": "SWSH",
+      "region": "日新版",
+      "period": "2020年11月1日至2021年10月31日",
+      "details": "雌性，庆祝，携带星星糖饰/蝴蝶结糖饰",
+      "contextLabels": [
+        "妖精"
+      ],
+      "fields": [
+        "生日的宝可梦（第八世代）#生日的小仙奶|生日的小仙奶",
+        "5",
+        "ポケセン\nPCSG",
+        "SWSH",
+        "日新版",
+        "2020年11月1日至2021年10月31日",
+        "雌性，庆祝，携带星星糖饰/蝴蝶结糖饰"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "milcery-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "宝可梦们在各个舞台上大量出现，呈现出一片庆祝氛围！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年12月8日～2023年12月22日",
+      "details": null,
+      "contextLabels": [
+        "妖精",
+        "妖精",
+        "活动地点"
+      ],
+      "fields": [
+        "SV",
+        "宝可梦们在各个舞台上大量出现，呈现出一片庆祝氛围！",
+        "蓝莓学园",
+        "2023年12月8日～2023年12月22日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "868Milcery Dream.png",
+    "868Milcery Dream 1.png",
+    "868Milcery Dream 2.png",
+    "868Milcery Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 40,
+      "defense": 40,
+      "specialAttack": 50,
+      "specialDefense": 61,
+      "speed": 34
+    },
+    "baseStatTotal": 270,
+    "abilityPool": [
+      "甜幕",
+      "芳香幕"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "小仙奶",
+    "sourceName": "0868-milcery.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

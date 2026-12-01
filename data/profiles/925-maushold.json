@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "maushold",
+  "nationalDex": 925,
+  "pageTitle": "一家鼠",
+  "names": {
+    "zh": "一家鼠",
+    "ja": "イッカネズミ",
+    "en": "Maushold"
+  },
+  "category": "家族宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 0.3,
+  "weightKg": 2.3,
+  "abilities": [
+    {
+      "name": "友情防守",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "颊囊",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "技术高手",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "妖精"
+  ],
+  "catchRate": 75,
+  "baseExperience": null,
+  "eggCycles": 10,
+  "genderCode": 255,
+  "color": "白",
+  "summary": "一家鼠是一对鼠在进化时不知不觉之间多了小孩。一般会多两个小孩，组成四只为一个家庭，也可能多一个小孩，组成三只为一个家庭。虽然像一家子一样生活，但互相之间的关系仍是个迷，真相如何没人知道。它会制造巨大的巢穴，并根据用途来分出多个房间，包含寝室、餐厅等等。身型大的两只会一边保护孩子一边战斗，对抗强大的对手时会集体出阵。\n{|class=\"bd-一般 bgl-一般 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-一般 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-一般 bw-2\"|64px||class=\"bgwhite roundy bl-一般 bw-2\"|64px||class=\"bgwhite roundy bl-一般 bw-2\"|64px||class=\"bgwhite roundy bl-一般 bw-2\"|64px||class=\"bgwhite roundy bl-一般 bw-2\"|64px||class=\"bgwhite roundy bl-一般 bw-2\"|64px\n|-\n|colspan=10|\n|-\n|class=\"bgwhite roundy bl-一般 bw-2\"|64px||class=\"bgwhite roundy bl-一般 bw-2\"|64px||class=\"bgwhite roundy bl-一般 bw-2\"|64px||class=\"bgwhite roundy bl-一般 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 74,
+      "attack": 75,
+      "defense": 70,
+      "specialAttack": 65,
+      "specialDefense": 75,
+      "speed": 111
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 470
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会制造巨大的巢穴，并根据用途来分出多个房间，包含寝室、餐厅等等。",
+        "zhHant": "在自己所建的巨大巢穴裡，會有配合睡眠和用餐等用途所分出的多個房間。",
+        "plain": "（三只家庭）（四只家庭）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "不知不觉之间多了个小孩。虽然像一家子一样生活，但３只的关系仍是个迷。",
+        "zhHant": "不知不覺間多了個小孩。雖然像家族一樣生活，但３隻的關係仍然是個謎。",
+        "plain": "（三只家庭）（四只家庭）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "一对鼠",
+        "sprite": "924Tandemaus",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "一家鼠",
+        "sprite": "925Maushold-Four",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 25,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "925Maushold-Three.png",
+    "925Maushold-Four.png",
+    "925Maushold-Four Dream.png",
+    "925Maushold-Four Dream 1.png",
+    "925Maushold-Four Dream 2.png",
+    "925Maushold-Four Dream 3.png",
+    "925Maushold-Four Dream 4.png",
+    "925Maushold-Four Dream 5.png",
+    "925Maushold-Three Dream.png",
+    "925Maushold-Three Dream 1.png",
+    "925Maushold-Three Dream 2.png",
+    "925Maushold-Three Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 74,
+      "attack": 75,
+      "defense": 70,
+      "specialAttack": 65,
+      "specialDefense": 75,
+      "speed": 111
+    },
+    "baseStatTotal": 470,
+    "abilityPool": [
+      "友情防守",
+      "颊囊",
+      "技术高手"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "一家鼠",
+    "sourceName": "0925-maushold.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

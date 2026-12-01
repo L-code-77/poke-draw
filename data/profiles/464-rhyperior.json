@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "rhyperior",
+  "nationalDex": 464,
+  "pageTitle": "超甲狂犀",
+  "names": {
+    "zh": "超甲狂犀",
+    "ja": "ドサイドン",
+    "en": "Rhyperior"
+  },
+  "category": "钻锥宝可梦",
+  "types": [
+    "ground",
+    "rock"
+  ],
+  "typeNames": [
+    "地面",
+    "岩石"
+  ],
+  "heightM": 2.4,
+  "weightKg": 282.8,
+  "abilities": [
+    {
+      "name": "避雷针",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "坚硬岩石",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "舍身",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "陆上"
+  ],
+  "catchRate": 30,
+  "baseExperience": 217,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "超甲狂犀身體主要顏色為黑色及橘紅色，保留了{{i|護具}}的外貌。相较于雄性超甲狂犀，雌性頭角更小。",
+  "baseStats": {
+    "values": {
+      "hp": 115,
+      "attack": 140,
+      "defense": 130,
+      "specialAttack": 55,
+      "specialDefense": 55,
+      "speed": 40
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 535
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "在手掌的洞里塞满岩石，用肌肉的力量发射出去。偶尔会把小拳石发射出去。",
+        "zhHant": "將岩石塞進手掌的孔洞，並以肌肉的力量發射。偶爾會把小拳石發射出去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "强行收缩肌肉，然后在一瞬间伸展开，可以将手中的岩石发射出去。"
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "从手掌的洞里发射出小拳石。全身的护具连火山喷发都能经受住。",
+        "zhHant": "從手掌的孔洞射出小拳石。覆蓋全身的護具就連火山爆發也能夠抵擋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "强行收缩肌肉，然后在一瞬间伸展开，可以将手中的岩石发射出去。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "强行收缩肌肉，然后在一瞬间伸展开，可以将手中的岩石发射出去。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "从手掌的洞里发射出小拳石。全身的护具连火山喷发都能经受住。",
+        "zhHant": "從手掌的孔洞射出小拳石。覆蓋全身的護具就連火山爆發也能夠抵擋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "在手掌的洞里塞满岩石，用肌肉的力量发射出去。偶尔会把小拳石发射出去。",
+        "zhHant": "將岩石塞進手掌的孔洞，並以肌肉的力量發射。偶爾會把小拳石發射出去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "从手掌的洞里发射出小拳石。全身的护具连火山喷发都能经受住。",
+        "zhHant": "從手掌的孔洞射出小拳石。覆蓋全身的護具就連火山爆發也能夠抵擋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "在手掌的洞里塞满岩石，用肌肉的力量发射出去。偶尔会把小拳石发射出去。",
+        "zhHant": "將岩石塞進手掌的孔洞，並以肌肉的力量發射。偶爾會把小拳石發射出去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会在手掌的洞里塞进岩石和石丸子发射出去，每只手里可以装填３个。",
+        "zhHant": "會在手掌的洞裡塞進岩石和石丸子發射出去，每隻手裡可以裝填３個。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "用护具弹开敌人的攻击，在对手畏缩时用自己引以为傲的钻头贯穿对方。",
+        "zhHant": "用護具彈開敵人的攻擊，在對手畏縮時用自己引以為傲的鑽頭貫穿對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "在手掌的洞里塞满岩石，用肌肉的力量发射出去。偶尔会把小拳石发射出去。",
+        "zhHant": "將岩石塞進手掌的孔洞，並以肌肉的力量發射。偶爾會把小拳石發射出去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "凭借奇异的道具进化而成。质地类似岩石的皮肤是由未知的物质构成，硬度之高即便是名刀也无法伤其分毫。",
+        "zhHant": "憑藉奇異的道具進化而成。質地類似岩石的皮膚是由未知的物質構成，硬度之高即便是名刀也無法傷其分毫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "当遇到火山爆发时，能依靠坚固的护具保护自己。会从手掌的洞里射出圆形岩石。",
+        "zhHant": "堅固的護具能在火山爆發時保護牠不受傷害。會從手掌的孔洞發射出圓形的岩石。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "虽然脑比钻角犀兽还小，但能把相对应的那部分能量全都用在战斗上，因此很强。",
+        "zhHant": "雖然大腦比鑽角犀獸還小，但可以把因而多出的能量全用在戰鬥上，所以非常強。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "独角犀牛",
+        "sprite": "111Rhyhorn",
+        "types": [
+          "ground",
+          "rock"
+        ],
+        "typeNames": [
+          "地面",
+          "岩石"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "钻角犀兽",
+        "sprite": "112Rhydon",
+        "types": [
+          "ground",
+          "rock"
+        ],
+        "typeNames": [
+          "地面",
+          "岩石"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 42,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "超甲狂犀",
+        "sprite": "464Rhyperior",
+        "types": [
+          "ground",
+          "rock"
+        ],
+        "typeNames": [
+          "地面",
+          "岩石"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "464Rhyperior Dream.png",
+    "464Rhyperior Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 115,
+      "attack": 140,
+      "defense": 130,
+      "specialAttack": 55,
+      "specialDefense": 55,
+      "speed": 40
+    },
+    "baseStatTotal": 535,
+    "abilityPool": [
+      "避雷针",
+      "坚硬岩石",
+      "舍身"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "超甲狂犀",
+    "sourceName": "0464-rhyperior.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

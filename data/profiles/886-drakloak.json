@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "drakloak",
+  "nationalDex": 886,
+  "pageTitle": "多龙奇",
+  "names": {
+    "zh": "多龍奇",
+    "ja": "ドロンチ",
+    "en": "Drakloak"
+  },
+  "category": "保姆宝可梦",
+  "types": [
+    "dragon",
+    "ghost"
+  ],
+  "typeNames": [
+    "龙",
+    "幽灵"
+  ],
+  "heightM": 1.4,
+  "weightKg": 11,
+  "abilities": [
+    {
+      "name": "恒净之躯",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "穿透",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "诅咒之躯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "不定形",
+    "龙"
+  ],
+  "catchRate": 45,
+  "baseExperience": 144,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "多龙奇的体型比多龙梅西亚要大不少，它头部的花纹变得多了起来，线条也变得更加清晰，尾巴出现了尾端透明的情况，多龙奇的头上会固定趴着一只多龙梅西亚。",
+  "baseStats": {
+    "values": {
+      "hp": 68,
+      "attack": 80,
+      "defense": 50,
+      "specialAttack": 60,
+      "specialDefense": 50,
+      "speed": 102
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 410
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "飞行速度为每小时２００公里。与多龙梅西亚一起战斗，到它进化为止都会细心照顾。",
+        "zhHant": "飛行速度為每小時２００公里。與多龍梅西亞一起戰鬥，到牠進化為止都會細心照顧。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "要是没让自己在照顾的多龙梅西亚乘在头上就静不下心来，甚至会因此试图把别的宝可梦放到头上。",
+        "zhHant": "要是沒讓自己在照顧的多龍梅西亞乘在頭上就靜不下心來，甚至會因此試圖把別的寶可夢放到頭上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "能以时速２００公里四处飞行。一旦输了对战，多龙梅西亚会二话不说地消失无踪。",
+        "zhHant": "能以時速２００公里四處飛行。一旦輸了對戰，多龍梅西亞就會二話不說地消失無蹤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会在肺部储存能量并进行攻击。在多龙梅西亚能独当一面之前，会和它一起战斗并照顾它。",
+        "zhHant": "會用儲存在肺部的能量進行攻擊。在多龍梅西亞能獨當一面前，都會一起戰鬥並照顧起居。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "多龙梅西亚",
+        "sprite": "885Dreepy",
+        "types": [
+          "dragon",
+          "ghost"
+        ],
+        "typeNames": [
+          "龙",
+          "幽灵"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "多龙奇",
+        "sprite": "886Drakloak",
+        "types": [
+          "dragon",
+          "ghost"
+        ],
+        "typeNames": [
+          "龙",
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 50,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "多龙巴鲁托",
+        "sprite": "887Dragapult",
+        "types": [
+          "dragon",
+          "ghost"
+        ],
+        "typeNames": [
+          "龙",
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 60,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "drakloak-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年4月28日~2020年5月11日",
+      "details": null,
+      "contextLabels": [
+        "龙",
+        "幽灵",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年4月28日~2020年5月11日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "886Drakloak Dream.png",
+    "886Drakloak Dream 1.png",
+    "886Drakloak Dream 2.png",
+    "886Drakloak Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 68,
+      "attack": 80,
+      "defense": 50,
+      "specialAttack": 60,
+      "specialDefense": 50,
+      "speed": 102
+    },
+    "baseStatTotal": 410,
+    "abilityPool": [
+      "恒净之躯",
+      "穿透",
+      "诅咒之躯"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "多龙奇",
+    "sourceName": "0886-drakloak.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

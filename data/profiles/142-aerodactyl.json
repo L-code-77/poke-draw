@@ -1,0 +1,391 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "aerodactyl",
+  "nationalDex": 142,
+  "pageTitle": "化石翼龙",
+  "names": {
+    "zh": "化石翼龙",
+    "ja": "プテラ",
+    "en": "Aerodactyl"
+  },
+  "category": "化石宝可梦",
+  "types": [
+    "rock",
+    "flying"
+  ],
+  "typeNames": [
+    "岩石",
+    "飞行"
+  ],
+  "heightM": 1.8,
+  "weightKg": 59,
+  "abilities": [
+    {
+      "name": "坚硬脑袋",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "压迫感",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "紧张感",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 45,
+  "baseExperience": 202,
+  "eggCycles": 35,
+  "genderCode": 31,
+  "color": "紫",
+  "summary": "化石翼龙的身体是灰色的，瞳孔颜色则为蓝色，头部有两个角向后延伸。它的翅膀内侧是紫色的。牠的翼上有两只锋利的爪子，牙齿呈锯齿状。超级进化的力量使它的遗传基因完全复活，身体的一部分变成了石头。",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 105,
+      "defense": 65,
+      "specialAttack": 60,
+      "specialDefense": 75,
+      "speed": 130
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 515
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "通过研究从琥珀中提取出来的基因复活而成，是远古时期的凶恶宝可梦。",
+        "zhHant": "透過研究取自琥珀中的基因而誕生，是生存在遠古時代的凶猛寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "从残留在琥珀中的恐龙遗传基因复活而来。会一边高声鸣叫一边飞行。",
+        "zhHant": "從殘留在琥珀中的恐龍基因復活而來。會一邊高聲鳴叫一邊飛行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "用锯齿状的獠牙咬断对手的喉咙。是一种凶暴的古代宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "远古时期的凶猛宝可梦，似乎能张开双翼如滑翔般飞过天空。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "据说是会一边高亢地大叫，一边翱翔于古代广袤天空的凶狠宝可梦。",
+        "zhHant": "據說是會一邊高亢地大叫，一邊翱翔於古代廣闊天空的凶猛寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在远古的天空中自由自在地到处飞行，不知何为恐怖的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "通过提取琥珀中的遗传基因并使其再生，从而复活的恐龙时代的宝可梦。现在它被想象成了当时的天空王者。",
+        "zhHant": "擷取琥珀中的基因，使其再生後復活的恐龍時代寶可夢。人們把牠想像成了當時的空中王者。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "从残留在琥珀中的恐龙遗传基因复活而来。会一边高声鸣叫一边飞行。",
+        "zhHant": "從殘留在琥珀中的恐龍基因復活而來。會一邊高聲鳴叫一邊飛行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "用锯齿状的獠牙咬断对手的喉咙。是一种凶暴的古代宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "翱翔于恐龙时代天空的宝可梦。拥有锯齿状的利牙。",
+        "zhHant": "翱翔於恐龍時代廣闊天空的寶可夢。擁有如同鋸子般的牙齒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "远古时期的凶猛宝可梦，似乎能张开双翼如滑翔般飞过天空。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "据说是会一边高亢地大叫，一边翱翔于古代广袤天空的凶狠宝可梦。",
+        "zhHant": "據說是會一邊高亢地大叫，一邊翱翔於古代廣闊天空的凶猛寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "翱翔于恐龙时代天空的宝可梦。拥有锯齿状的利牙。",
+        "zhHant": "翱翔於恐龍時代廣闊天空的寶可夢。擁有如同鋸子般的牙齒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "翱翔于恐龙时代天空的宝可梦。拥有锯齿状的利牙。",
+        "zhHant": "翱翔於恐龍時代廣闊天空的寶可夢。擁有如同鋸子般的牙齒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "从残留在琥珀中的恐龙遗传基因复活而来。会一边高声鸣叫一边飞行。",
+        "zhHant": "從殘留在琥珀中的恐龍基因復活而來。會一邊高聲鳴叫一邊飛行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "据说是会一边高亢地大叫，一边翱翔于古代广袤天空的凶狠宝可梦。",
+        "zhHant": "據說是會一邊高亢地大叫，一邊翱翔於古代廣闊天空的凶猛寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "通过提取琥珀中的遗传基因并使其再生，从而复活的恐龙时代的宝可梦。现在它被想象成了当时的天空王者。",
+        "zhHant": "擷取琥珀中的基因，使其再生後復活的恐龍時代寶可夢。人們把牠想像成了當時的空中王者。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "恐龙时代的宝可梦。用锯子一样的牙齿将猎物撕碎后吞食。",
+        "zhHant": "恐龍時代的寶可夢。會用鋸子般的牙齒將獵物撕碎後吞食。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "古代广袤天空的王者。因巨大陨石的坠落而灭绝的学说在人们心中根深蒂固。",
+        "zhHant": "在古代是廣闊天空的王者。因巨大隕石的墜落而滅絕的學說在人們心中根深蒂固。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "由琥珀中残留的遗传基因复原而来。性情比想像的还要粗暴，甚至还出现了牺牲者。",
+        "zhHant": "由琥珀中殘留的基因還原而來。性情比想像中更加兇暴，甚至還出現了犧牲者。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "会以一副傲然的姿态翱翔在古代的广袤天空中。降落到地面后，它好像会变弱，走起路来也会变慢。",
+        "zhHant": "以高高在上的姿態翱翔在古代的天空中。一旦降落到地面就會變得很弱，連走路也很慢。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "通过研究从琥珀中提取出来的基因复活而成，是远古时期的凶恶宝可梦。",
+        "zhHant": "透過研究取自琥珀中的基因而誕生，是生存在遠古時代的凶猛寶可夢。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "它是一种古代的凶猛宝可梦。据说，就算运用当今最先进的科技，也无法将其完美复原。",
+        "zhHant": "古代的凶猛寶可夢。據說即使是當今的科學，也無法將牠完美地復原。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "长着锯子般的牙齿。甚至连钢属性宝可梦的皮肤都会被它的牙齿撕成碎片。",
+        "zhHant": "擁有像鋸子般的牙齒，就連鋼屬性寶可夢的皮膚都能撕裂成碎片。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "翱翔于恐龙时代天空的宝可梦。拥有锯齿状的利牙。",
+        "zhHant": "翱翔於恐龍時代廣闊天空的寶可夢。擁有如同鋸子般的牙齒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "从残留在琥珀中的恐龙遗传基因复活而来。会一边高声鸣叫一边飞行。",
+        "zhHant": "從殘留在琥珀中的恐龍基因復活而來。會一邊高聲鳴叫一邊飛行。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "化石翼龙",
+        "sprite": "142Aerodactyl",
+        "types": [
+          "rock",
+          "flying"
+        ],
+        "typeNames": [
+          "岩石",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "aerodactyl-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦冒险营地的化石翼龙",
+      "levelText": "15",
+      "originalTrainer": "キャンプ",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2012年6月21日",
+      "details": "雄性，携带霹霹果",
+      "contextLabels": [
+        "岩石"
+      ],
+      "fields": [
+        "宝可梦冒险营地的化石翼龙",
+        "15",
+        "キャンプ",
+        "BWB2W2",
+        "日版",
+        "2012年6月21日",
+        "雄性，携带霹霹果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "aerodactyl-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2019华盛顿世锦赛的化石翼龙",
+      "levelText": "50",
+      "originalTrainer": "Worlds19",
+      "games": "SMUSUM",
+      "region": "美版",
+      "period": "2019年8月16日~2019年8月18日",
+      "details": "携带贵重骨头",
+      "contextLabels": [
+        "岩石"
+      ],
+      "fields": [
+        "2019华盛顿世锦赛的化石翼龙",
+        "50",
+        "Worlds19",
+        "SMUSUM",
+        "美版",
+        "2019年8月16日~2019年8月18日",
+        "携带贵重骨头"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "142Aerodactyl.png",
+    "142Aerodactyl-Mega.png",
+    "142Aerodactyl Dream.png",
+    "142Aerodactyl-Mega Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 105,
+      "defense": 65,
+      "specialAttack": 60,
+      "specialDefense": 75,
+      "speed": 130
+    },
+    "baseStatTotal": 515,
+    "abilityPool": [
+      "坚硬脑袋",
+      "压迫感",
+      "紧张感"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "fossil",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "化石翼龙",
+    "sourceName": "0142-aerodactyl.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

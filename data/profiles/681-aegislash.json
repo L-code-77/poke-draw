@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "aegislash",
+  "nationalDex": 681,
+  "pageTitle": "坚盾剑怪",
+  "names": {
+    "zh": "坚盾剑怪",
+    "ja": "ギルガルド",
+    "en": "Aegislash"
+  },
+  "category": "王剑宝可梦",
+  "types": [
+    "steel",
+    "ghost"
+  ],
+  "typeNames": [
+    "钢",
+    "幽灵"
+  ],
+  "heightM": 1.7,
+  "weightKg": 53,
+  "abilities": [
+    {
+      "name": "战斗切换",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 45,
+  "baseExperience": 234,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "坚盾剑怪拥有巨大、厚实的剑身，剑柄、剑镡和剑脊，且剑脊呈金黄色。脱去了剑鞘，取而代之的是一个圆盾。剑锋比剑身中央要宽，呈锯齿状。剑格两侧各有一条缎带手臂。眼睛呈深紫色。手臂呈黑色，手掌呈深紫色。坚盾剑怪拥有形态变化，可以通过转换形态进行攻击和防御。处于防御状态时，会把圆盾放在身前，两手负在身后，用钢之身体和灵力的屏障来减弱一切的攻击；处于攻击状态时，会一手持盾，露出剑身，运用钢铁的重量和强度来击碎对手。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 50,
+      "defense": 140,
+      "specialAttack": 50,
+      "specialDefense": 140,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 500
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "曾跟随着历代国王。用灵力控制人和宝可梦的心，使之服从。",
+        "zhHant": "歷代國王都帶著牠。會以靈力控制人或寶可夢的心，使其臣服。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "好像能看出哪个人有成为国王的潜质。据说，被它认可的人最终会成为国王。",
+        "zhHant": "似乎能看出具有王者潛質的人。據說被牠認可的人終將成為國王。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "曾跟随着历代国王。用灵力控制人和宝可梦的心，使之服从。",
+        "zhHant": "歷代國王都帶著牠。會以靈力控制人或寶可夢的心，使其臣服。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "好像能看出哪个人有成为国王的潜质。据说，被它认可的人最终会成为国王。",
+        "zhHant": "似乎能看出具有王者潛質的人。據說被牠認可的人終將成為國王。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "处于防御状态时，会用钢之身体和灵力的屏障来减弱一切的攻击。",
+        "zhHant": "處於防禦狀態時，會用鋼之身體和靈力的屏障來減弱一切的攻擊。",
+        "plain": "（盾牌形态）（刀剑形态）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "坚盾剑怪曾经用强大的灵力控制人和宝可梦，建立了适合自己生活的国家。",
+        "zhHant": "堅盾劍怪曾經用強大的靈力控制人和寶可夢，建立了適合自己生活的國家。",
+        "plain": "（盾牌形态）（刀剑形态）"
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "好像能看出哪个人有成为国王的潜质。据说，被它认可的人最终会成为国王。",
+        "zhHant": "似乎能看出具有王者潛質的人。據說被牠認可的人終將成為國王。",
+        "plain": "（盾牌形态）（刀剑形态）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "独剑鞘",
+        "sprite": "679Honedge",
+        "types": [
+          "steel",
+          "ghost"
+        ],
+        "typeNames": [
+          "鋼",
+          "幽靈"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "双剑鞘",
+        "sprite": "680Doublade",
+        "types": [
+          "steel",
+          "ghost"
+        ],
+        "typeNames": [
+          "钢",
+          "幽靈"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "坚盾剑怪",
+        "sprite": "681Aegislash",
+        "types": [
+          "steel",
+          "ghost"
+        ],
+        "typeNames": [
+          "钢",
+          "幽靈"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "aegislash-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2014年世锦赛的坚盾剑怪",
+      "levelText": "50",
+      "originalTrainer": "WORLD14",
+      "games": "XY",
+      "region": "美版",
+      "period": "2014年8月16日~2014年8月17日",
+      "details": "雌性，冷静，携带弱点保险",
+      "contextLabels": [
+        "钢",
+        "幽灵"
+      ],
+      "fields": [
+        "2014年世锦赛的坚盾剑怪",
+        "50",
+        "WORLD14",
+        "XY",
+        "美版",
+        "2014年8月16日~2014年8月17日",
+        "雌性，冷静，携带弱点保险"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "681Aegislash-Shield.png",
+    "681Aegislash-Blade.png",
+    "681Aegislash Dream.png",
+    "681Aegislash-Blade Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 50,
+      "defense": 140,
+      "specialAttack": 50,
+      "specialDefense": 140,
+      "speed": 60
+    },
+    "baseStatTotal": 500,
+    "abilityPool": [
+      "战斗切换"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "坚盾剑怪",
+    "sourceName": "0681-aegislash.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "roserade",
+  "nationalDex": 407,
+  "pageTitle": "罗丝雷朵",
+  "names": {
+    "zh": "罗丝雷朵",
+    "ja": "ロズレイド",
+    "en": "Roserade"
+  },
+  "category": "花束宝可梦",
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "typeNames": [
+    "草",
+    "毒"
+  ],
+  "heightM": 0.9,
+  "weightKg": 14.5,
+  "abilities": [
+    {
+      "name": "自然回复",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "毒刺",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "技术高手",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "妖精",
+    "植物"
+  ],
+  "catchRate": 75,
+  "baseExperience": 204,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "罗丝雷朵像是戴着面具和披风，其身体主要颜色为绿色，而双脚则为黄色。它手上的花朵维持着蓝色和红色，但数目增多，双手的花束中藏着淬有剧毒的荆棘鞭。头上长着如同头发的玫瑰花般的白色物质。它的眼睛为红色，且有着黄色的眼睑。雄性罗丝雷朵的披风更短。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 70,
+      "defense": 65,
+      "specialAttack": 125,
+      "specialDefense": 105,
+      "speed": 90
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 515
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "会用甜甜的香气吸引猎物，然后用双臂上花朵里的毒刺鞭了结对方。",
+        "zhHant": "會先用甜甜的香氣吸引獵物接近自己後，再以雙臂上花束裡的毒刺鞭將其解決。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "用舞者般的身体动作挥动毒刺密布的鞭子进行攻击。",
+        "zhHant": "會用舞者般的動作揮動布滿毒刺的鞭子進行攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "两只手上的毒素成分不同，但不管被哪一边刺中，都离死亡不远了。"
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "用香甜味引诱猎物靠近再下毒放倒，毒性越强，香甜味也会越发的浓烈。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "两只手上的毒素成分不同，但不管被哪一边刺中，都离死亡不远了。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "用甜甜的香气引诱猎物，并用双臂的毒刺鞭刺入或勒紧，以了结对方。",
+        "zhHant": "會用甜甜的香氣引誘獵物，然後用雙臂的毒刺鞭刺入或勒緊來解決對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "用甜甜的香气引诱猎物，并用双臂的毒刺鞭刺入或勒紧，以了结对方。",
+        "zhHant": "會用甜甜的香氣引誘獵物，然後用雙臂的毒刺鞭刺入或勒緊來解決對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "用舞者般的身体动作挥动毒刺密布的鞭子进行攻击。",
+        "zhHant": "會用舞者般的動作揮動布滿毒刺的鞭子進行攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "用甜甜的香气引诱猎物，并用双臂的毒刺鞭刺入或勒紧，以了结对方。",
+        "zhHant": "會用甜甜的香氣引誘獵物，然後用雙臂的毒刺鞭刺入或勒緊來解決對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "用舞者般的身体动作挥动毒刺密布的鞭子进行攻击。",
+        "zhHant": "會用舞者般的動作揮動布滿毒刺的鞭子進行攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会用馥郁芬芳的花香迷惑敌人，并用荆棘上的鞭子猛力抽打对方。",
+        "zhHant": "會用馥郁芬芳的花香迷惑敵人，並用荊棘上的鞭子猛力抽打對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "右手的毒是速效的，左手的毒则是慢性的。无论哪边的毒性都能致命。",
+        "zhHant": "右手的毒是速效的，左手的毒則是慢性的。無論哪邊的毒性都能致命。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "会用甜甜的香气吸引猎物，然后用双臂上花朵里的毒刺鞭了结对方。",
+        "zhHant": "會先用甜甜的香氣吸引獵物接近自己後，再以雙臂上花束裡的毒刺鞭將其解決。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "用舞者般的身体动作挥动毒刺密布的鞭子进行攻击。",
+        "zhHant": "會用舞者般的動作揮動布滿毒刺的鞭子進行攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "双手的花束中藏着淬有剧毒的荆棘鞭。会以华丽的身法将猎物逼入绝境，毫不留情地用鞭子给予制裁。",
+        "zhHant": "雙手的花束中藏著淬有劇毒的荊棘鞭。會以華麗的身法將獵物逼入絕境，毫不留情地用鞭子給予制裁。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "用甜甜的香气引诱猎物，并用双臂的毒刺鞭刺入或勒紧，以了结对方。",
+        "zhHant": "會用甜甜的香氣引誘獵物，然後用雙臂的毒刺鞭刺入或勒緊來解決對方。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Incense",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "含羞苞",
+        "sprite": "406Budew",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "毒蔷薇",
+        "sprite": "315Roselia",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "罗丝雷朵",
+        "sprite": "407Roserade",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "407Roserade Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 70,
+      "defense": 65,
+      "specialAttack": 125,
+      "specialDefense": 105,
+      "speed": 90
+    },
+    "baseStatTotal": 515,
+    "abilityPool": [
+      "自然回复",
+      "毒刺",
+      "技术高手"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "罗丝雷朵",
+    "sourceName": "0407-roserade.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

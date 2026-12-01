@@ -1,0 +1,278 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "snover",
+  "nationalDex": 459,
+  "pageTitle": "雪笠怪",
+  "names": {
+    "zh": "雪笠怪",
+    "ja": "ユキカブリ",
+    "en": "Snover"
+  },
+  "category": "树冰宝可梦",
+  "types": [
+    "grass",
+    "ice"
+  ],
+  "typeNames": [
+    "草",
+    "冰"
+  ],
+  "heightM": 1,
+  "weightKg": 50.5,
+  "abilities": [
+    {
+      "name": "降雪",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "隔音",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "植物"
+  ],
+  "catchRate": 120,
+  "baseExperience": 131,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "雪笠怪是一只身形小巧的宝可梦，全身的颜色以雪白色和棕褐色为主。牠头顶戴着雪白色的斗笠，身体的上半部分也是雪白的，而下半部分则是棕褐色。牠有一双手，手的末端类似于松树的新芽。雌性雪笠怪腹部的白色部分更大。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 62,
+      "defense": 50,
+      "specialAttack": 62,
+      "specialDefense": 60,
+      "speed": 40
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 334
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "生活在雪山之上。很少见到人类，会因好奇而靠近过来。",
+        "zhHant": "生活在雪山裡。會滿懷好奇地靠近平時鮮少接觸的人類。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "到了春天，肚子的周围会生长出口感好似冰棍的树果。",
+        "zhHant": "一到春天，腹部周圍就會長出口感像冰棒的樹果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "或许是对人类感兴趣，只要在雪山发现了脚印，就会聚集到那周围去。",
+        "zhHant": "或許是因為對人類有興趣，只要在雪山裡發現了腳印，就會聚集到那周圍去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "在寒冷的季节里，会迁移到山脚下，一到春天就会返回积雪残留的山顶。",
+        "zhHant": "在寒冷的季節裡會移動到山腳下，一到春天就會返回積雪尚存的山頂。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "或许是对人类感兴趣，只要在雪山发现了脚印，就会聚集到那周围去。",
+        "zhHant": "或許是因為對人類有興趣，只要在雪山裡發現了腳印，就會聚集到那周圍去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "或许是对人类感兴趣，只要在雪山发现了脚印，就会聚集到那周围去。",
+        "zhHant": "或許是因為對人類有興趣，只要在雪山裡發現了腳印，就會聚集到那周圍去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "在寒冷的季节里，会迁移到山脚下，一到春天就会返回积雪残留的山顶。",
+        "zhHant": "在寒冷的季節裡會移動到山腳下，一到春天就會返回積雪尚存的山頂。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "到了春天，肚子的周围会生长出口感好似冰棍的树果。",
+        "zhHant": "一到春天，腹部周圍就會長出口感像冰棒的樹果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "在寒冷的季节里，会迁移到山脚下，一到春天就会返回积雪残留的山顶。",
+        "zhHant": "在寒冷的季節裡會移動到山腳下，一到春天就會返回積雪尚存的山頂。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "到了春天，肚子的周围会生长出口感好似冰棍的树果。",
+        "zhHant": "一到春天，腹部周圍就會長出口感像冰棒的樹果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "生活在积雪深厚的山上。会通过把脚踩进积雪中来吸收水分和冷气。",
+        "zhHant": "生活在積雪深厚的山上。會透過把腳踩進積雪中來吸收水分和冷氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "雪笠怪肚子上结出来的口感好似冰棍的树果是伽勒尔的火红不倒翁们的最爱。",
+        "zhHant": "雪笠怪肚子上結出來的樹果口感彷如冰棒，是伽勒爾的火紅不倒翁們的最愛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "生活在雪山之上。很少见到人类，会因好奇而靠近过来。",
+        "zhHant": "生活在雪山裡。會滿懷好奇地靠近平時鮮少接觸的人類。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "到了春天，肚子的周围会生长出口感好似冰棍的树果。",
+        "zhHant": "一到春天，腹部周圍就會長出口感像冰棒的樹果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "在雪中遇见它的可能性很高。传说它即使出现在人类村落中也不会带来危害，反而会成为孩童们的好朋友。",
+        "zhHant": "在雪中遇見牠的可能性很高。傳說牠即使出現在人類村落中也不會帶來危害，反而會成為孩童們的好朋友。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "在寒冷的季节里，会迁移到山脚下，一到春天就会返回积雪残留的山顶。",
+        "zhHant": "在寒冷的季節裡會移動到山腳下，一到春天就會返回積雪尚存的山頂。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "或许是对人类感兴趣，只要在雪山发现了脚印，就会聚集到那周围去。",
+        "zhHant": "或許是因為對人類有興趣，只要在雪山裡發現了腳印，就會聚集到那周圍去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "到了春天，肚子的周围会生长出口感好似冰棍的树果。",
+        "zhHant": "一到春天，腹部周圍就會長出口感像冰棒的樹果。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "雪笠怪",
+        "sprite": "459Snover",
+        "types": [
+          "grass",
+          "ice"
+        ],
+        "typeNames": [
+          "草",
+          "冰"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "暴雪王",
+        "sprite": "460Abomasnow",
+        "types": [
+          "grass",
+          "ice"
+        ],
+        "typeNames": [
+          "草",
+          "冰"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 40,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "459Snover Dream.png",
+    "459Snover Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 62,
+      "defense": 50,
+      "specialAttack": 62,
+      "specialDefense": 60,
+      "speed": 40
+    },
+    "baseStatTotal": 334,
+    "abilityPool": [
+      "降雪",
+      "隔音"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "雪笠怪",
+    "sourceName": "0459-snover.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "ting-lu",
+  "nationalDex": 1003,
+  "pageTitle": "古鼎鹿",
+  "names": {
+    "zh": "古鼎鹿",
+    "ja": "ディンルー",
+    "en": "Ting-Lu"
+  },
+  "category": "灾厄宝可梦",
+  "types": [
+    "dark",
+    "ground"
+  ],
+  "typeNames": [
+    "恶",
+    "地面"
+  ],
+  "heightM": 2.7,
+  "weightKg": 699.7,
+  "abilities": [
+    {
+      "name": "灾祸之鼎",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 6,
+  "baseExperience": null,
+  "eggCycles": 50,
+  "genderCode": 255,
+  "color": "褐",
+  "summary": "古鼎鹿的外表看起来就像是一只鹿顶着一个巨大的鼎，它头上的鼎有着缺口，且它那宽大的鹿角还穿过了鼎。它肩部隆起、颌部下垂，四肢是块状的。",
+  "baseStats": {
+    "values": {
+      "hp": 155,
+      "attack": 110,
+      "defense": 125,
+      "specialAttack": 55,
+      "specialDefense": 80,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 570
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "注入在古老仪式中使用的器皿里的恐惧之心周围凝聚起土石，变成了宝可梦。",
+        "zhHant": "古老儀式用的容器中注入的恐懼把土石裹在自己身上，變成了寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "当它缓缓挥下自己笨重的头部时，会让地面出现深度达５０米的巨大裂缝。",
+        "zhHant": "當牠緩緩揮下自己笨重的頭部時，會造成地面出現深度達５０公尺的巨大裂縫。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "古鼎鹿",
+        "sprite": "1003Ting-Lu",
+        "types": [
+          "dark",
+          "ground"
+        ],
+        "typeNames": [
+          "恶",
+          "地面"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "ting-lu-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "异色的灾祸之宝#异色的古鼎鹿|异色的古鼎鹿",
+      "levelText": "75",
+      "originalTrainer": "帕底亚",
+      "games": "SV",
+      "region": "所有版本",
+      "period": "2025年9月5日~2025年9月30日",
+      "details": "异色",
+      "contextLabels": [
+        "恶",
+        "地面"
+      ],
+      "fields": [
+        "异色的灾祸之宝#异色的古鼎鹿|异色的古鼎鹿",
+        "75",
+        "帕底亚",
+        "SV",
+        "所有版本",
+        "2025年9月5日~2025年9月30日",
+        "异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "1003Ting-Lu Dream.png",
+    "1003Ting-Lu Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 155,
+      "attack": 110,
+      "defense": 125,
+      "specialAttack": 55,
+      "specialDefense": 80,
+      "speed": 45
+    },
+    "baseStatTotal": 570,
+    "abilityPool": [
+      "灾祸之鼎"
+    ],
+    "speciesTags": [
+      "legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "古鼎鹿",
+    "sourceName": "1003-ting-lu.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

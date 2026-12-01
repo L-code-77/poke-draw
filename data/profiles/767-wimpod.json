@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "wimpod",
+  "nationalDex": 767,
+  "pageTitle": "胆小虫",
+  "names": {
+    "zh": "膽小蟲",
+    "ja": "コソクムシ",
+    "en": "Wimpod"
+  },
+  "category": "疾行宝可梦",
+  "types": [
+    "bug",
+    "water"
+  ],
+  "typeNames": [
+    "蟲",
+    "水"
+  ],
+  "heightM": 0.5,
+  "weightKg": 12,
+  "abilities": [
+    {
+      "name": "跃跃欲逃",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "虫",
+    "水中3"
+  ],
+  "catchRate": 90,
+  "baseExperience": 46,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "胆小虫外表看起来就像是现实生活中的海蟑螂，它有着扁平的身体，身体呈一节一节式的构造，它还有两个长长的触角以及两个经常半合着的眼睛，嘴巴就在眼睛的下方，胆小虫拥有尾巴，尾巴的每一节尾端长度是不一致的。",
+  "baseStats": {
+    "values": {
+      "hp": 25,
+      "attack": 35,
+      "defense": 40,
+      "specialAttack": 20,
+      "specialDefense": 30,
+      "speed": 80
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 230
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "因为胆小，慌慌张张地挥动着许多脚，拼命逃跑。逃跑的痕迹会闪闪发光很漂亮。",
+        "zhHant": "性格膽小，會慌慌張張地揮動著許多腳拼命逃跑。逃跑後會留下閃閃發亮的美麗痕跡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "从沙滩到海底，栖息在各式各样的地方。即使是腐烂的食物也能吃得很开心，是大自然的清洁员。",
+        "zhHant": "從沙灘到海底，會棲息在各式各樣的地方。即使是腐爛的食物也能吃得很開心，是大自然的清潔員。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "无论是什么掉落的东西，都会捡。因为有时候也会拿着硬币，所以会被黑暗鸦和喵喵袭击。",
+        "zhHant": "掉在地上的東西全都會撿起來。因為有時也會撿到硬幣，所以會被黑暗鴉和喵喵襲擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "是非常胆小的宝可梦。只要有什么靠近，就会飞快地拔腿就逃哦。",
+        "zhHant": "非常膽小的寶可夢。只要有什麼東西靠近，就會迅速地拔腿就逃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "无论是腐烂的东西还是垃圾都能吃光光，是大自然的清道夫。巢穴附近总是保持干净。",
+        "zhHant": "無論是腐爛的東西還是垃圾都能吃光光，是大自然的清道夫。巢穴附近總是保持乾淨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "成群聚集，随时提高警惕。只要察觉到有敌人，就会分散开来四处逃窜。",
+        "zhHant": "成群聚集，隨時保持警惕。只要察覺到有敵人，就會分散開來四處逃竄。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "从沙滩到海底，栖息在各式各样的地方。即使是腐烂的食物也能吃得很开心，是大自然的清洁员。",
+        "zhHant": "從沙灘到海底，會棲息在各式各樣的地方。即使是腐爛的食物也能吃得很開心，是大自然的清潔員。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "胆小虫",
+        "sprite": "767Wimpod",
+        "types": [
+          "bug",
+          "water"
+        ],
+        "typeNames": [
+          "蟲",
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "具甲武者",
+        "sprite": "768Golisopod",
+        "types": [
+          "bug",
+          "water"
+        ],
+        "typeNames": [
+          "蟲",
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "767Wimpod Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 25,
+      "attack": 35,
+      "defense": 40,
+      "specialAttack": 20,
+      "specialDefense": 30,
+      "speed": 80
+    },
+    "baseStatTotal": 230,
+    "abilityPool": [
+      "跃跃欲逃"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "胆小虫",
+    "sourceName": "0767-wimpod.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

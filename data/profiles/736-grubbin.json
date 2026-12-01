@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "grubbin",
+  "nationalDex": 736,
+  "pageTitle": "强颚鸡母虫",
+  "names": {
+    "zh": "強顎雞母蟲",
+    "ja": "アゴジムシ",
+    "en": "Grubbin"
+  },
+  "category": "幼虫宝可梦",
+  "types": [
+    "bug"
+  ],
+  "typeNames": [
+    "蟲"
+  ],
+  "heightM": 0.4,
+  "weightKg": 4.4,
+  "abilities": [
+    {
+      "name": "虫之预感",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 255,
+  "baseExperience": 60,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "強顎雞母蟲是小型幼蟲類型的寶可夢，有着橙黃相間的巨大雙颚。牠的身體大部分是白色的，兩邊各有兩個黃色圓點。強顎雞母蟲的頭部主體為褐色，頭頂有一個類似頭盔狀的橙色帶有黃色邊緣的物體，嘴部向外，呈鋸齒狀。",
+  "baseStats": {
+    "values": {
+      "hp": 47,
+      "attack": 62,
+      "defense": 45,
+      "specialAttack": 55,
+      "specialDefense": 45,
+      "speed": 46
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 300
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "用结实的颚部削树木，吸取树的汁液。平常就在地里生活。",
+        "zhHant": "會用結實的下顎切削樹木，並吸取樹的汁液。平常則是在地底下生活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "为了不被鸟宝可梦袭击，经常聚集在电属性宝可梦栖息的地方。",
+        "zhHant": "為了不被鳥寶可夢襲擊，經常聚集在電屬性寶可夢棲息的地方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "即使发现了它的巢穴，也不能贸然把手伸进去。会被强颚鸡母虫厌烦而咬住。",
+        "zhHant": "就算發現強顎雞母蟲的巢穴也絕不能把手伸進去，不然會惹起牠的反感而被咬。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "吐出黏黏的丝，制住对手的行动后，用锋利而结实的颚部夹住，给予致命一击。",
+        "zhHant": "會吐出黏黏的絲，停住對手的行動，然後用銳利而結實的顎部夾住獵物，給予致命一擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "强颚鸡母虫大大的颚部拥有能够折断粗壮树枝的威力。连天敌稚山雀都会因此逃跑。",
+        "zhHant": "強顎雞母蟲大大的顎部擁有能夠折斷粗壯樹枝的威力。連天敵稚山雀都會因此逃跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会用巨大的颚部在森林中挖地制造巢穴。最喜欢甜甜的树汁。",
+        "zhHant": "會用巨大的顎部在森林中挖地製造巢穴。最喜歡甜甜的樹汁。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "虽然平时生活在土中，但由于会被咕咕挖出来，因此会聚集到电气宝可梦附近。",
+        "zhHant": "雖然平時生活在土裡面，但由於會被咕咕挖出來，因此會聚集在電屬性寶可夢附近。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会吐出黏黏的丝缠住树枝，并摇摆身躯在树木之间轻巧地飞跃移动。",
+        "zhHant": "會吐出黏糊糊的絲纏住樹枝並猶如擺錘般地晃動身體，藉此在樹木之間輕巧地移動。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "强颚鸡母虫",
+        "sprite": "736Grubbin",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "虫"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "虫电宝",
+        "sprite": "737Charjabug",
+        "types": [
+          "bug",
+          "electric"
+        ],
+        "typeNames": [
+          "虫",
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "锹农炮虫",
+        "sprite": "738Vikavolt",
+        "types": [
+          "bug",
+          "electric"
+        ],
+        "typeNames": [
+          "虫",
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Location",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "736Grubbin Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 47,
+      "attack": 62,
+      "defense": 45,
+      "specialAttack": 55,
+      "specialDefense": 45,
+      "speed": 46
+    },
+    "baseStatTotal": 300,
+    "abilityPool": [
+      "虫之预感"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "强颚鸡母虫",
+    "sourceName": "0736-grubbin.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

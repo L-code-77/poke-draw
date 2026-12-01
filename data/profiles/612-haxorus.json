@@ -1,0 +1,270 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "haxorus",
+  "nationalDex": 612,
+  "pageTitle": "双斧战龙",
+  "names": {
+    "zh": "双斧战龙",
+    "ja": "オノノクス",
+    "en": "Haxorus"
+  },
+  "category": "颚斧宝可梦",
+  "types": [
+    "dragon"
+  ],
+  "typeNames": [
+    "龙"
+  ],
+  "heightM": 1.8,
+  "weightKg": 105.5,
+  "abilities": [
+    {
+      "name": "斗争心",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "破格",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "紧张感",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "龙"
+  ],
+  "catchRate": 45,
+  "baseExperience": 243,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "双斧战龙全身被坚硬的铠甲覆盖着，有着即使切斩工字钢也不会伤刃的坚固牙齿。它身上有着一些条纹，大部分颜色为橄榄绿，利牙最尖锐部分、手指、脚趾为红色，其余部分为黑色。脖颈处有一节节的刺。它的身体从头部到脖子的部位慢慢分出一节节的结构，尾巴也相对更长了。",
+  "baseStats": {
+    "values": {
+      "hp": 76,
+      "attack": 147,
+      "defense": 90,
+      "specialAttack": 60,
+      "specialDefense": 70,
+      "speed": 97
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 540
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "性格温和，但对于入侵领地者绝不会手软。会用削铁如泥的牙齿发起挑战。",
+        "zhHant": "性格雖然溫和，但對於入侵領地者毫不留情。用削鐵如泥的牙齒挑起戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "有着即使切斩工字钢也不会伤刃的坚固牙齿。全身被坚硬的铠甲覆盖着。",
+        "zhHant": "有著即使切了鋼筋也不會變鈍的堅固牙齒。全身被堅硬的鎧甲覆蓋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "利齿有着超群的破坏力，又粗又硬的钢铁柱子也能轻轻松松地劈断。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "性格温和，但对于入侵领地者绝不会手软。会用削铁如泥的牙齿发起挑战。",
+        "zhHant": "性格雖然溫和，但對於入侵領地者毫不留情。用削鐵如泥的牙齒挑起戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "有着即使切斩工字钢也不会伤刃的坚固牙齿。全身被坚硬的铠甲覆盖着。",
+        "zhHant": "有著即使切了鋼筋也不會變鈍的堅固牙齒。全身被堅硬的鎧甲覆蓋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "性格温和，但对于入侵领地者绝不会手软。会用削铁如泥的牙齿发起挑战。",
+        "zhHant": "性格雖然溫和，但對於入侵領地者毫不留情。用削鐵如泥的牙齒挑起戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "有着即使切斩工字钢也不会伤刃的坚固牙齿。全身被坚硬的铠甲覆盖着。",
+        "zhHant": "有著即使切了鋼筋也不會變鈍的堅固牙齒。全身被堅硬的鎧甲覆蓋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "坚固的大牙是它的骄傲。为了保持牙齿的强度，会舔泥土来补充矿物质。",
+        "zhHant": "堅固的大牙是牠的驕傲。為了保持牙齒的強度，會舔泥土來補充礦物質。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "性格温和，但生起气来非常恐怖。会用自己那引以为傲，可以削铁如泥的牙齿攻击敌人。",
+        "zhHant": "性情溫和，但生起氣來非常恐怖。會用自己那引以為傲，可以削鐵如泥的牙齒攻擊敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会把洞窟或废矿山当成睡床。平时很温顺，可一旦被摸到牙齿就会暴怒，千万要小心。",
+        "zhHant": "會把洞窟或廢礦山當成睡床。平時個性溫順，但牙齒一旦被摸到就會暴怒，千萬要小心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会以自傲的牙齿来压制敌人。獠牙的锋利程度无与伦比，就连铁塔都能一斩而断。",
+        "zhHant": "會以自傲的牙齒壓制敵人。牙齒的鋒利程度無與倫比，就連鐵塔都能夠一斬而斷。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "牙牙",
+        "sprite": "610Axew",
+        "types": [
+          "dragon"
+        ],
+        "typeNames": [
+          "龙"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "斧牙龙",
+        "sprite": "611Fraxure",
+        "types": [
+          "dragon"
+        ],
+        "typeNames": [
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 38,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "双斧战龙",
+        "sprite": "612Haxorus",
+        "types": [
+          "dragon"
+        ],
+        "typeNames": [
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 48,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "haxorus-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "艾莉丝的双斧战龙",
+      "levelText": "59",
+      "originalTrainer": "アイリス",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2013年8月17日~2013年8月18日",
+      "details": "雌性，天真，携带气势披带",
+      "contextLabels": [
+        "龙"
+      ],
+      "fields": [
+        "艾莉丝的双斧战龙",
+        "59",
+        "アイリス",
+        "BWB2W2",
+        "日版",
+        "2013年8月17日~2013年8月18日",
+        "雌性，天真，携带气势披带"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "612Haxorus Dream.png",
+    "612Haxorus Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 76,
+      "attack": 147,
+      "defense": 90,
+      "specialAttack": 60,
+      "specialDefense": 70,
+      "speed": 97
+    },
+    "baseStatTotal": 540,
+    "abilityPool": [
+      "斗争心",
+      "破格",
+      "紧张感"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "双斧战龙",
+    "sourceName": "0612-haxorus.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

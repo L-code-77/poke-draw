@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "sliggoo",
+  "nationalDex": 705,
+  "pageTitle": "黏美儿",
+  "names": {
+    "zh": "黏美儿",
+    "ja": "ヌメイル",
+    "en": "Sliggoo"
+  },
+  "category": "软体生物宝可梦",
+  "types": [
+    "dragon"
+  ],
+  "typeNames": [
+    "龙"
+  ],
+  "heightM": 0.8,
+  "weightKg": 17.5,
+  "abilities": [
+    {
+      "name": "食草",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "湿润之躯",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "黏滑",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "龙"
+  ],
+  "catchRate": 45,
+  "baseExperience": 158,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "黏美儿很像一只蜗牛，头上的触角变得更长，四只角是高性能的雷达，取代耳朵和鼻子，感知声音和气味。它的眼睛眼珠退化，看不见东西，两颊处的绿色斑点变成了两个更小更浅的斑点。主色调依然是紫色，下部是深紫色的，牠的手就长在下部，背上漩涡状的突起物里装着它的大脑和心脏等所有重要的器官。洗翠黏美儿拥有一个真正的壳。",
+  "baseStats": {
+    "values": {
+      "hp": 68,
+      "attack": 75,
+      "defense": 53,
+      "specialAttack": 83,
+      "specialDefense": 113,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 452
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "分泌出可以溶解任何物体的粘液击退敌人。眼珠退化，看不见东西。",
+        "zhHant": "分泌能夠溶解任何東西的黏液來擊退敵人。眼珠已經退化所以看不見。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "４只角是高性能的雷达。取代耳朵和鼻子，感知声音和气味。",
+        "zhHant": "４隻角是高性能的雷達。會用它們代替耳朵與鼻子，感受聲音及氣味。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "分泌出可以溶解任何物体的粘液击退敌人。眼珠退化，看不见东西。",
+        "zhHant": "分泌能夠溶解任何東西的黏液來擊退敵人。眼珠已經退化所以看不見。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "４只角是高性能的雷达。取代耳朵和鼻子，感知声音和气味。",
+        "zhHant": "４隻角是高性能的雷達。會用它們代替耳朵與鼻子，感受聲音及氣味。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "食物和伙伴的区别模糊不清。即使关系很好，有时候也会淡定地将对方溶解吸食。",
+        "zhHant": "獵物和夥伴的區別模糊不清。即使關係親密，有時候也會淡定地將對方溶解吸食。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "因为没有牙齿，所以会释放可溶解任何物体的粘液，将猎物溶化后再吸食。",
+        "zhHant": "因為沒有牙齒，所以會釋放可溶解任何物體的黏液，將獵物溶化後再吸食。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "慢吞吞地爬行移动。旋涡状的突起里装着大脑和内脏。",
+        "zhHant": "慢吞吞地爬行著移動。漩渦狀的突起部分裝著牠的大腦和內臟。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "全身包裹着能把所有东西都溶解得黏腻腻的黏液。接触的时候戴上手套吧。",
+        "zhHant": "全身包裹著能把一切東西溶解成黏糊的黏液。觸摸牠時記得戴上手套。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "虽然弱小，但它拥有可以融化一切的粘液来保护自己，因此未被捕食并得以存活至今。",
+        "zhHant": "雖然弱小，但牠擁有可以融化一切的黏液來保護自己，因此未被捕食並得以存活至今。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "背上的突起物里装着它小小的脑子，里面只想着吃饭和逃离敌人这两件事。",
+        "zhHant": "背上的突起物裡裝著牠小小的腦子，裡面只想著吃飯和逃離敵人這兩件事。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "性情阴沉。据考察，洗翠地区的水中含有的铁质对皮肤的黏液产生作用，使其变化成了金属外壳。",
+        "zhHant": "性情陰沉。據考察，洗翠地區的水中含有的鐵質對皮膚的黏液產生作用，使其變化成了金屬外殼。",
+        "plain": "（洗翠的样子）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "背上漩涡状的突起物里装着它的大脑和心脏等所有重要的器官。",
+        "zhHant": "大腦和心臟等重要的器官全都裝在背上漩渦狀的突起部分裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "感知到危险时，覆盖着全身的黏液的浓度会提升，这样一来就能溶解任何东西。",
+        "zhHant": "感覺到危險時，覆蓋著全身的黏液濃度會提升，變得能夠溶解任何東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "４只角是高性能的雷达。取代耳朵和鼻子，感知声音和气味。",
+        "zhHant": "４隻角是高性能的雷達。會用它們代替耳朵與鼻子，感受聲音及氣味。",
+        "plain": "（洗翠的样子）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "黏黏宝",
+        "sprite": "704Goomy",
+        "types": [
+          "dragon"
+        ],
+        "typeNames": [
+          "龙"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "黏美儿",
+        "sprite": "705Sliggoo",
+        "types": [
+          "dragon"
+        ],
+        "typeNames": [
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 40,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "黏美龙",
+        "sprite": "706Goodra",
+        "types": [
+          "dragon"
+        ],
+        "typeNames": [
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 50,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "sliggoo-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "夏日活动第4弹！迎战强力的宝可梦们！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年8月23日~2024年9月2日",
+      "details": "洗翠的样子",
+      "contextLabels": [
+        "龙",
+        "龙",
+        "活动地点"
+      ],
+      "fields": [
+        "SV",
+        "夏日活动第4弹！迎战强力的宝可梦们！",
+        "北上乡",
+        "2024年8月23日~2024年9月2日",
+        "洗翠的样子"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "705Sliggoo.png",
+    "705Sliggoo-Hisui.png",
+    "705Sliggoo Dream.png",
+    "705Sliggoo-Hisui Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 68,
+      "attack": 75,
+      "defense": 53,
+      "specialAttack": 83,
+      "specialDefense": 113,
+      "speed": 60
+    },
+    "baseStatTotal": 452,
+    "abilityPool": [
+      "食草",
+      "湿润之躯",
+      "黏滑"
+    ],
+    "speciesTags": [
+      "regional-form",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "黏美儿",
+    "sourceName": "0705-sliggoo.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

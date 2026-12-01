@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "roaring-moon",
+  "nationalDex": 1005,
+  "pageTitle": "轰鸣月",
+  "names": {
+    "zh": "轟鳴月",
+    "ja": "トドロクツキ",
+    "en": "Roaring Moon"
+  },
+  "category": "悖谬宝可梦",
+  "types": [
+    "dragon",
+    "dark"
+  ],
+  "typeNames": [
+    "龙",
+    "恶"
+  ],
+  "heightM": 2,
+  "weightKg": 380,
+  "abilities": [
+    {
+      "name": "古代活性",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 10,
+  "baseExperience": null,
+  "eggCycles": 50,
+  "genderCode": 255,
+  "color": "蓝",
+  "summary": "轰鸣月的样子与在其他地区暴飞龙身上发生的某种现象所产生的结果十分相似，但二者的关联性不明。它会一边散落羽毛，一边高速飞行并四处袭击猎物。推测其凶暴的性情比暴飞龙有过之而无不及，即使不慎遇上，也绝对要避免与它接触。这个名字取自奇书《朱之书》中所记载的神秘生物。\n{|class=\"bd-惡 bgl-龍 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-龍 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-龍 bw-2\"|64px||class=\"bgwhite roundy bl-龍 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 105,
+      "attack": 139,
+      "defense": 71,
+      "specialAttack": 55,
+      "specialDefense": 101,
+      "speed": 119
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 590
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "它有可能就是谜团重重的探险记中被记载为轰鸣月这个名字的生物。",
+        "zhHant": "牠有可能就是在謎團重重的探險記裡，以轟鳴月這個名字被記載下來的生物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "根据可疑杂志的报道所说，这种宝可梦好像跟某个地区会发生的现象有关联。",
+        "zhHant": "根據可疑雜誌的報導來看，這種寶可夢好像跟某個地區會發生的現象有關連。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "轰鸣月",
+        "sprite": "1005Roaring Moon",
+        "types": [
+          "dragon",
+          "dark"
+        ],
+        "typeNames": [
+          "龙",
+          "恶"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "roaring-moon-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "COROCORO的轰鸣月",
+      "levelText": "75",
+      "originalTrainer": "コロコロ",
+      "games": "SV",
+      "region": "日本",
+      "period": "2023年12月15日~2024年2月14日",
+      "details": null,
+      "contextLabels": [
+        "龙",
+        "恶"
+      ],
+      "fields": [
+        "COROCORO的轰鸣月",
+        "75",
+        "コロコロ",
+        "SV",
+        "日本",
+        "2023年12月15日~2024年2月14日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "roaring-moon-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的轰鸣月和最强的铁武者出现！？",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "S",
+      "region": null,
+      "period": "2025年10月3日~2025年10月13日",
+      "details": "固执，古代活性\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "龙",
+        "恶"
+      ],
+      "fields": [
+        "S",
+        "最强的轰鸣月和最强的铁武者出现！？",
+        "龙",
+        "2025年10月3日~2025年10月13日",
+        "固执，古代活性\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "1005Roaring Moon Dream.png",
+    "1005Roaring Moon Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 105,
+      "attack": 139,
+      "defense": 71,
+      "specialAttack": 55,
+      "specialDefense": 101,
+      "speed": 119
+    },
+    "baseStatTotal": 590,
+    "abilityPool": [
+      "古代活性"
+    ],
+    "speciesTags": [
+      "paradox",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "轰鸣月",
+    "sourceName": "1005-roaring-moon.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

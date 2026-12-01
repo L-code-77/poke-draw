@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "munkidori",
+  "nationalDex": 1015,
+  "pageTitle": "愿增猿",
+  "names": {
+    "zh": "願增猿",
+    "ja": "マシマシラ",
+    "en": "Munkidori"
+  },
+  "category": "随从宝可梦",
+  "types": [
+    "poison",
+    "psychic"
+  ],
+  "typeNames": [
+    "毒",
+    "超能力"
+  ],
+  "heightM": 1,
+  "weightKg": 12.2,
+  "abilities": [
+    {
+      "name": "毒锁链",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "察觉",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 3,
+  "baseExperience": 278,
+  "eggCycles": 120,
+  "genderCode": 0,
+  "color": "黑",
+  "summary": "够赞狗、愿增猿和吉雉鸡被当做曾经守护过北上乡的英雄而备受村民喜爱，村民为表感谢之情还为它们建了石像。",
+  "baseStats": {
+    "values": {
+      "hp": 88,
+      "attack": 75,
+      "defense": 66,
+      "specialAttack": 130,
+      "specialDefense": 90,
+      "speed": 106
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 555
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "由能激发潜能的毒素构成的锁链刺激了脑部，开发出了精神力量。",
+        "zhHant": "由能夠激發潛力的毒素所構成的鎖鏈刺激了牠的腦部，使牠的精神力量開竅了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会从安全的地方释放出能引起强烈头晕的念力，将敌人玩弄于股掌之间。",
+        "zhHant": "會從安全的地方釋放出能引起強烈頭暈的念力，把敵手戲弄得團團轉。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "None",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "愿增猿",
+        "sprite": "1015Munkidori",
+        "types": [
+          "poison",
+          "psychic"
+        ],
+        "typeNames": [
+          "毒",
+          "超能力"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "1015Munkidori Dream.png",
+    "1015Munkidori Dream 1.png",
+    "1015Munkidori Dream 2.png",
+    "1015Munkidori Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 88,
+      "attack": 75,
+      "defense": 66,
+      "specialAttack": 130,
+      "specialDefense": 90,
+      "speed": 106
+    },
+    "baseStatTotal": 555,
+    "abilityPool": [
+      "毒锁链",
+      "察觉"
+    ],
+    "speciesTags": [
+      "legendary"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "愿增猿",
+    "sourceName": "1015-munkidori.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

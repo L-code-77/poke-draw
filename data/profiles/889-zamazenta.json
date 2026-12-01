@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "zamazenta",
+  "nationalDex": 889,
+  "pageTitle": "藏玛然特",
+  "names": {
+    "zh": "藏玛然特",
+    "ja": "ザマゼンタ",
+    "en": "Zamazenta"
+  },
+  "category": "强者宝可梦",
+  "types": [
+    "fighting"
+  ],
+  "typeNames": [
+    "格斗"
+  ],
+  "heightM": 2.9,
+  "weightKg": 210,
+  "abilities": [
+    {
+      "name": "不屈之盾",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 10,
+  "baseExperience": 335,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "红",
+  "summary": "藏玛然特是伽勒爾地區的传说的宝可梦。藏玛然特和苍响作为传说的英雄，牠们故事出现在了传说中，并且代代流传。它曾和苍响一起阻止了闇夜，受到人们的畏惧与尊崇。它在与众人之王协力拯救了伽勒尔的宝可梦后以石像般的姿态陷入长久沉眠，几乎就要被人们所遗忘，即使在伽勒尔地区也少有人知晓它们的存在。",
+  "baseStats": {
+    "values": {
+      "hp": 92,
+      "attack": 120,
+      "defense": 115,
+      "specialAttack": 80,
+      "specialDefense": 115,
+      "speed": 138
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 660
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "与众人之王协力拯救了伽勒尔的宝可梦。吸收金属来进行战斗。",
+        "zhHant": "與眾人之王協力拯救了伽勒爾的寶可夢。吸收金屬來進行戰鬥。",
+        "plain": "（百战勇者）（盾之王）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "以石像般的姿态陷入长久沉眠的宝可梦。几乎就要被人们所遗忘。",
+        "zhHant": "以石像般的姿態陷入長久沉眠的寶可夢。幾乎就要被人們所遺忘。",
+        "plain": "（百战勇者）（盾之王）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "藏玛然特",
+        "sprite": "889Zamazenta",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "zamazenta-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "异色的传说的英雄活动#异色的藏玛然特|异色的藏玛然特",
+      "levelText": "100",
+      "originalTrainer": "ガラル\nArthur\n가라르\n伽勒尔",
+      "games": "SW",
+      "region": "所有版本",
+      "period": "2021年10月22日~2021年11月18日\n2021年11月19日~2021年12月31日",
+      "details": "异色，固执，携带腐朽的盾",
+      "contextLabels": [
+        "格斗",
+        "钢"
+      ],
+      "fields": [
+        "异色的传说的英雄活动#异色的藏玛然特|异色的藏玛然特",
+        "100",
+        "ガラル\nArthur\n가라르\n伽勒尔",
+        "SW",
+        "所有版本",
+        "2021年10月22日~2021年11月18日\n2021年11月19日~2021年12月31日",
+        "异色，固执，携带腐朽的盾"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "889Zamazenta-Hero.png",
+    "889Zamazenta.png",
+    "889Zamazenta Crowned Shield Dream.png",
+    "889Zamazenta Crowned Shield Dream 1.png",
+    "889Zamazenta Crowned Shield Dream 2.png",
+    "889Zamazenta Crowned Shield Dream 3.png",
+    "889Zamazenta Crowned Shield Dream 4.png",
+    "889Zamazenta Crowned Shield Dream 5.png",
+    "889Zamazenta Dream.png",
+    "889Zamazenta Dream 1.png",
+    "889Zamazenta Dream 2.png",
+    "889Zamazenta Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 92,
+      "attack": 120,
+      "defense": 115,
+      "specialAttack": 80,
+      "specialDefense": 115,
+      "speed": 138
+    },
+    "baseStatTotal": 660,
+    "abilityPool": [
+      "不屈之盾"
+    ],
+    "speciesTags": [
+      "legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "藏玛然特",
+    "sourceName": "0889-zamazenta.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,375 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "croagunk",
+  "nationalDex": 453,
+  "pageTitle": "不良蛙",
+  "names": {
+    "zh": "不良蛙",
+    "ja": "グレッグル",
+    "en": "Croagunk"
+  },
+  "category": "毒击宝可梦",
+  "types": [
+    "poison",
+    "fighting"
+  ],
+  "typeNames": [
+    "毒",
+    "格斗"
+  ],
+  "heightM": 0.7,
+  "weightKg": 23,
+  "abilities": [
+    {
+      "name": "危险预知",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "干燥皮肤",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "毒手",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "人型"
+  ],
+  "catchRate": 140,
+  "baseExperience": 83,
+  "eggCycles": 10,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "不良蛙是深藍色的寶可夢。牠有黃色的眼睛。臉頰上有橙色可擴展的小袋，牙齒寬而扁平。胸部周圍有白色條紋。脸颊上带有毒囊。由于奇妙的叫声与滑稽的长相，使它颇受人们欢迎。相较于雄性不良蛙，雌性不良蛙的繃帶更高。",
+  "baseStats": {
+    "values": {
+      "hp": 48,
+      "attack": 61,
+      "defense": 40,
+      "specialAttack": 61,
+      "specialDefense": 40,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 300
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "脸颊上带有毒囊。会抓住对手的空当，用渗透了剧毒的手指猛戳。",
+        "zhHant": "臉頰上有著毒囊。會趁對手不注意時，以浸透著劇毒的手指猛戳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "会将毒囊鼓得非常大，发出咕嘟咕嘟的诡异声音，起到威吓对手的作用。",
+        "zhHant": "會將毒囊大大地鼓起，發出咕嘟咕嘟的詭異聲音，這麼做是為了要威嚇對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "很少会堂堂正正地战斗，但那都是为了生存。作为吉祥物非常受欢迎。",
+        "zhHant": "很少會堂堂正正地戰鬥，但那都是為了要生存下去。作為吉祥物非常受歡迎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "指尖分泌出的毒液能作为缓解腰痛的药物的材料。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "很少会堂堂正正地战斗，但那都是为了生存。作为吉祥物非常受欢迎。",
+        "zhHant": "很少會堂堂正正地戰鬥，但那都是為了要生存下去。作為吉祥物非常受歡迎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "鼓起毒囊鸣叫，让周围响起诡异的声音，如果对手畏缩了，便施以毒击。",
+        "zhHant": "會鼓起毒囊鳴叫。讓四周響起詭異的聲音，等對手畏縮，便施以毒擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "脸颊上带有毒囊。会抓住对手的空当，用渗透了剧毒的手指猛戳。",
+        "zhHant": "臉頰上有著毒囊。會趁對手不注意時，以浸透著劇毒的手指猛戳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "鼓起毒囊鸣叫，让周围响起诡异的声音，如果对手畏缩了，便施以毒击。",
+        "zhHant": "會鼓起毒囊鳴叫。讓四周響起詭異的聲音，等對手畏縮，便施以毒擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "脸颊上带有毒囊。会抓住对手的空当，用渗透了剧毒的手指猛戳。",
+        "zhHant": "臉頰上有著毒囊。會趁對手不注意時，以浸透著劇毒的手指猛戳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "鼓起毒囊鸣叫，让周围响起诡异的声音，如果对手畏缩了，便施以毒击。",
+        "zhHant": "會鼓起毒囊鳴叫。讓四周響起詭異的聲音，等對手畏縮，便施以毒擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会从自己脸颊上的毒囊发出声音来威吓对手，趁对手畏惧的时间使出毒击。",
+        "zhHant": "會從自己臉頰上的毒囊發出聲音來威嚇對手，趁對手畏懼的時候使出毒擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "毒素在稀释后能制成药品。它是制药公司的吉祥物，广受众人的欢迎。",
+        "zhHant": "毒素在稀釋後能製成藥品。牠是製藥公司的吉祥物，廣受眾人的歡迎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "脸颊上带有毒囊。会抓住对手的空当，用渗透了剧毒的手指猛戳。",
+        "zhHant": "臉頰上有著毒囊。會趁對手不注意時，以浸透著劇毒的手指猛戳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "会将毒囊鼓得非常大，发出咕嘟咕嘟的诡异声音，起到威吓对手的作用。",
+        "zhHant": "會將毒囊大大地鼓起，發出咕嘟咕嘟的詭異聲音，這麼做是為了要威嚇對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "身上带毒且性情卑劣。但由于奇妙的叫声与滑稽的长相，使它颇受人们欢迎。",
+        "zhHant": "身上帶毒且性情卑劣。但由於奇妙的叫聲與滑稽的長相，使得牠頗受人們歡迎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "鼓起毒囊鸣叫，让周围响起诡异的声音，如果对手畏缩了，便施以毒击。",
+        "zhHant": "會鼓起毒囊鳴叫。讓四周響起詭異的聲音，等對手畏縮，便施以毒擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "很少会堂堂正正地战斗，但那都是为了生存。作为吉祥物非常受欢迎。",
+        "zhHant": "很少會堂堂正正地戰鬥，但那都是為了要生存下去。作為吉祥物非常受歡迎。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "不良蛙",
+        "sprite": "453Croagunk",
+        "types": [
+          "poison",
+          "fighting"
+        ],
+        "typeNames": [
+          "毒",
+          "格斗"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "毒骷蛙",
+        "sprite": "454Toxicroak",
+        "types": [
+          "poison",
+          "fighting"
+        ],
+        "typeNames": [
+          "毒",
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 37,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "croagunk-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "龙漫的不良蛙",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "日版",
+      "period": "2010年10月20日~2010年11月19日",
+      "details": "雄性，毒手，连入之森捕捉",
+      "contextLabels": [
+        "毒",
+        "格斗"
+      ],
+      "fields": [
+        "龙漫的不良蛙",
+        "10",
+        "主角",
+        "BW",
+        "日版",
+        "2010年10月20日~2010年11月19日",
+        "雄性，毒手，连入之森捕捉"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "croagunk-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "IGN的不良蛙",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "美欧版",
+      "period": "2011年11月10日~2012年1月9日",
+      "details": "雄性",
+      "contextLabels": [
+        "毒",
+        "格斗"
+      ],
+      "fields": [
+        "IGN的不良蛙",
+        "10",
+        "主角",
+        "BW",
+        "美欧版",
+        "2011年11月10日~2012年1月9日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "croagunk-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "任天堂杂志的不良蛙",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "欧版",
+      "period": "2011年11月16日~2012年1月9日",
+      "details": "雄性",
+      "contextLabels": [
+        "毒",
+        "格斗"
+      ],
+      "fields": [
+        "任天堂杂志的不良蛙",
+        "10",
+        "主角",
+        "BW",
+        "欧版",
+        "2011年11月16日~2012年1月9日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "453Croagunk Dream.png",
+    "453Croagunk Dream 1.png",
+    "453Croagunk Dream 2.png",
+    "453Croagunk Dream 3.png",
+    "453Croagunk Dream 4.png",
+    "453Croagunk Dream 5.png",
+    "453Croagunk Dream 6.png",
+    "453Croagunk Dream 7.png",
+    "453Croagunk Dream 8.png",
+    "453Croagunk Dream 9.png",
+    "453Croagunk Dream 10.png",
+    "453Croagunk Dream 11.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 48,
+      "attack": 61,
+      "defense": 40,
+      "specialAttack": 61,
+      "specialDefense": 40,
+      "speed": 50
+    },
+    "baseStatTotal": 300,
+    "abilityPool": [
+      "危险预知",
+      "干燥皮肤",
+      "毒手"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "不良蛙",
+    "sourceName": "0453-croagunk.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

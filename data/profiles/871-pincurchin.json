@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "pincurchin",
+  "nationalDex": 871,
+  "pageTitle": "啪嚓海胆",
+  "names": {
+    "zh": "啪嚓海膽",
+    "ja": "バチンウニ",
+    "en": "Pincurchin"
+  },
+  "category": "海胆宝可梦",
+  "types": [
+    "electric"
+  ],
+  "typeNames": [
+    "电"
+  ],
+  "heightM": 0.3,
+  "weightKg": 1,
+  "abilities": [
+    {
+      "name": "避雷针",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "电气制造者",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "不定形"
+  ],
+  "catchRate": 75,
+  "baseExperience": 152,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "啪嚓海胆有紫色的身体和许多根刺，刺的尖端是灰色的。它有黄色的眼睛，紫色倒三角形的瞳孔，它的面部两个黄色的嘴唇不会导电。",
+  "baseStats": {
+    "values": {
+      "hp": 48,
+      "attack": 101,
+      "defense": 95,
+      "specialAttack": 91,
+      "specialDefense": 85,
+      "speed": 15
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 435
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "能从刺的尖端放电。会用锐利的牙齿刮取附在岩石上的海藻吃。",
+        "zhHant": "能從刺的尖端放電。會用銳利的牙齒刮取附在岩石上的海藻來吃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "每根刺里都储存着电力。即使是折断的刺也至少能连续放电３小时。",
+        "zhHant": "每根刺裡都儲存著電力。即使是折斷的刺也至少能持續放電３小時。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "消化食物时会制造电力。５颗坚硬的牙齿能把海藻连根拔起来吃。",
+        "zhHant": "消化食物時會製造出電力。５顆堅硬的牙齒能用來把海藻連根拔起來吃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "性情胆小，光是碰到碎藻就能让它吓到放电。嘴唇不会导电。",
+        "zhHant": "生性膽小，光是碰到海藻屑就足以讓牠嚇得放電。嘴唇不會導電。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "啪嚓海胆",
+        "sprite": "871Pincurchin",
+        "types": [
+          "unknown-includeonly-subst-includeonly-if-5-includeonly-subst-includeonly-type2-1-5"
+        ],
+        "typeNames": [
+          "电\n\n<!--\n{{<includeonly>subst:</includeonly>#if:{{{5|}}}|{{<includeonly>subst:</includeonly>!}}type2-1={{{5}}}}}\n-->"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "pincurchin-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年3月19日~2020年3月25日",
+      "details": null,
+      "contextLabels": [
+        "电",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年3月19日~2020年3月25日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "871Pincurchin Dream.png",
+    "871Pincurchin Dream 1.png",
+    "871Pincurchin Dream 2.png",
+    "871Pincurchin Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 48,
+      "attack": 101,
+      "defense": 95,
+      "specialAttack": 91,
+      "specialDefense": 85,
+      "speed": 15
+    },
+    "baseStatTotal": 435,
+    "abilityPool": [
+      "避雷针",
+      "电气制造者"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "啪嚓海胆",
+    "sourceName": "0871-pincurchin.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

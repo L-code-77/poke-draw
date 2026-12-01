@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "patrat",
+  "nationalDex": 504,
+  "pageTitle": "探探鼠",
+  "names": {
+    "zh": "探探鼠",
+    "ja": "ミネズミ",
+    "en": "Patrat"
+  },
+  "category": "放哨宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 0.5,
+  "weightKg": 11.6,
+  "abilities": [
+    {
+      "name": "逃跑",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "锐利目光",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "分析",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 255,
+  "baseExperience": 51,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "探探鼠是一種褐色皮肤的娇小宝可梦。牠那红黄相间的大眼睛十分有特点，会用这双大眼睛来侦测并警戒、守卫自己巢穴的四周。牠常常豎起身後的白色长条尾巴，有着酷似山猴张望的动作习惯。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 55,
+      "defense": 39,
+      "specialAttack": 35,
+      "specialDefense": 39,
+      "speed": 42
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 255
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "会在颊囊里藏食物，连续放哨好几天。用尾巴给伙伴发出暗号。",
+        "zhHant": "會在頰囊裡藏食物，連續站崗好幾天。會用尾巴向夥伴發出信號。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "警戒心很强，会轮流巡视窝的四周。不巡视便会不安。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "戒备心很强，必定有１只在负责放哨，但不会注意到后方来的敌人。",
+        "zhHant": "警戒心強烈，雖然一定有１隻負責站崗，但不會注意到來自後方的敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会在颊囊里藏食物，连续放哨好几天。用尾巴给伙伴发出暗号。",
+        "zhHant": "會在頰囊裡藏食物，連續站崗好幾天。會用尾巴向夥伴發出信號。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "戒备心很强，必定有１只在负责放哨，但不会注意到后方来的敌人。",
+        "zhHant": "警戒心強烈，雖然一定有１隻負責站崗，但不會注意到來自後方的敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会在颊囊里藏食物，连续放哨好几天。用尾巴给伙伴发出暗号。",
+        "zhHant": "會在頰囊裡藏食物，連續站崗好幾天。會用尾巴向夥伴發出信號。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "戒备心很强，必定有１只在负责放哨，但不会注意到后方来的敌人。",
+        "zhHant": "警戒心強烈，雖然一定有１隻負責站崗，但不會注意到來自後方的敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会在颊囊里藏食物，连续放哨好几天。用尾巴给伙伴发出暗号。",
+        "zhHant": "會在頰囊裡藏食物，連續站崗好幾天。會用尾巴向夥伴發出信號。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "探探鼠",
+        "sprite": "504Patrat",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "步哨鼠",
+        "sprite": "505Watchog",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "504Patrat Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 55,
+      "defense": 39,
+      "specialAttack": 35,
+      "specialDefense": 39,
+      "speed": 42
+    },
+    "baseStatTotal": 255,
+    "abilityPool": [
+      "逃跑",
+      "锐利目光",
+      "分析"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "探探鼠",
+    "sourceName": "0504-patrat.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,437 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "swablu",
+  "nationalDex": 333,
+  "pageTitle": "青绵鸟",
+  "names": {
+    "zh": "青绵鸟",
+    "ja": "チルット",
+    "en": "Swablu"
+  },
+  "category": "绵鸟宝可梦",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "typeNames": [
+    "一般",
+    "飞行"
+  ],
+  "heightM": 0.4,
+  "weightKg": 1.2,
+  "abilities": [
+    {
+      "name": "自然回复",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "无关天气",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行",
+    "龙"
+  ],
+  "catchRate": 255,
+  "baseExperience": 74,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "青绵鸟身体呈天蓝色。它像丝绵一样的翅膀中含有空气，触感蓬松。它的头顶有两条长长的蓝色羽毛，尾巴的颜色也是蓝色的。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 40,
+      "defense": 60,
+      "specialAttack": 40,
+      "specialDefense": 75,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 310
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "此宝可梦有着像棉花云一样蓬松的翅膀。不怕人，会像棉帽一样轻轻地站在人头上。",
+        "zhHant": "有著積雲般的蓬鬆翅膀。不怕人，會像棉帽般輕輕地站在人類頭上的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "看到脏东西就会用棉花一样的翅膀不停地擦拭，是爱干净的宝可梦。翅膀脏了的话就会去河里冲洗干净。",
+        "zhHant": "愛乾淨的寶可夢，一看到髒東西就會用棉花般的翅膀努力擦拭。如果翅膀髒了就會到河裡洗乾淨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "拥有如同棉花云般翅膀的宝可梦。它们在度过食物稀少的冬天后，一到了春天就会飞到城市的附近。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "绝不会忽视对丝绵一样的翅膀进行保养。如果脏了就会去水里冲洗干净。",
+        "zhHant": "從不疏於打理絲綿般的翅膀。一弄髒就會到水裡洗乾淨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "有着棉花一样的翅膀。当它轻轻站在人的头上时，看上去就像一顶棉帽子。",
+        "zhHant": "有著如同棉花般的翅膀。如果輕輕地站在人類頭上，牠看起來就像是一頂棉帽。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "如果自己和周围不干净，就无法静下心来的性格。见到脏东西就会用羽毛擦掉。",
+        "zhHant": "如果自己和周圍不乾淨，就靜不下心來的性格。見到髒污會用羽毛擦掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "用清澈的泉水荡涤如绵云般的翅膀，喜欢待在人类的头上。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "如果自己和周围不干净，就无法静下心来的性格。见到脏东西就会用羽毛擦掉。",
+        "zhHant": "如果自己和周圍不乾淨，就靜不下心來的性格。見到髒污會用羽毛擦掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "不知道为什么，它非常喜欢轻轻地站在人头上并伪装成帽子的模样。",
+        "zhHant": "不知道為什麼，牠最喜歡輕輕地站在人類頭上並裝成帽子的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "不知道为什么，它非常喜欢轻轻地站在人头上并伪装成帽子的模样。",
+        "zhHant": "不知道為什麼，牠最喜歡輕輕地站在人類頭上並裝成帽子的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "绝不会忽视对丝绵一样的翅膀进行保养。如果脏了就会去水里冲洗干净。",
+        "zhHant": "從不疏於打理絲綿般的翅膀。一弄髒就會到水裡洗乾淨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "此宝可梦有着像棉花云一样蓬松的翅膀。不怕人，会像棉帽一样轻轻地站在人头上。",
+        "zhHant": "有著積雲般的蓬鬆翅膀。不怕人，會像棉帽般輕輕地站在人類頭上的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "看到脏东西就会用棉花一样的翅膀不停地擦拭，是爱干净的宝可梦。翅膀脏了的话就会去河里冲洗干净。",
+        "zhHant": "愛乾淨的寶可夢，一看到髒東西就會用棉花般的翅膀努力擦拭。如果翅膀髒了就會到河裡洗乾淨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "像丝绵一样的翅膀中含有空气，触感蓬松。绝不会忽视对翅膀精细地保养。",
+        "zhHant": "絲綿般的翅膀會鎖住空氣，呈現蓬蓬鬆鬆的觸感。牠總是會細心地打理翅膀。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "看起来像是一团棉花云，因此不易被敌人发现。据说翅膀是随着世代演进逐渐变白的。",
+        "zhHant": "看起來就像是團綿雲，因此不易被敵人發現。據說牠的翅膀是在一代代的演變下成為白色的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "有着棉花一样的翅膀。当它轻轻站在人的头上时，看上去就像一顶棉帽子。",
+        "zhHant": "有著如同棉花般的翅膀。如果輕輕地站在人類頭上，牠看起來就像是一頂棉帽。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "绝不会忽视对丝绵一样的翅膀进行保养。如果脏了就会去水里冲洗干净。",
+        "zhHant": "從不疏於打理絲綿般的翅膀。一弄髒就會到水裡洗乾淨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "如果自己和周围不干净，就无法静下心来的性格。见到脏东西就会用羽毛擦掉。",
+        "zhHant": "如果自己和周圍不乾淨，就靜不下心來的性格。見到髒污會用羽毛擦掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "不知道为什么，它非常喜欢轻轻地站在人头上并伪装成帽子的模样。",
+        "zhHant": "不知道為什麼，牠最喜歡輕輕地站在人類頭上並裝成帽子的樣子。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "青绵鸟",
+        "sprite": "333Swablu",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "七夕青鸟",
+        "sprite": "334Altaria",
+        "types": [
+          "dragon",
+          "flying"
+        ],
+        "typeNames": [
+          "龙",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "swablu-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦盒子的青绵鸟",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2003年5月30日~至今",
+      "details": "蛋活动赠送，点到为止",
+      "contextLabels": [
+        "一般",
+        "飞行"
+      ],
+      "fields": [
+        "宝可梦盒子的青绵鸟",
+        "5",
+        "主角",
+        "RSEFRLG",
+        "日版",
+        "2003年5月30日~至今",
+        "蛋活动赠送，点到为止"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "swablu-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦盒子的青绵鸟",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "RSEFRLG",
+      "region": "美欧澳版",
+      "period": "2004年5月14日~至今\n2004年7月12日~至今\n2004年7月16日~至今",
+      "details": "蛋活动赠送，点到为止",
+      "contextLabels": [
+        "一般",
+        "飞行"
+      ],
+      "fields": [
+        "宝可梦盒子的青绵鸟",
+        "5",
+        "主角",
+        "RSEFRLG",
+        "美欧澳版",
+        "2004年5月14日~至今\n2004年7月12日~至今\n2004年7月16日~至今",
+        "蛋活动赠送，点到为止"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "swablu-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2012年龙年！蛋礼物和龙属性宝可梦 完全征服任务的宝可梦#青绵鸟|2012年龙年的青绵鸟",
+      "levelText": "1",
+      "originalTrainer": "主角",
+      "games": "BWB2W2",
+      "region": "日韩版",
+      "period": "2012年1月6日~2012年2月5日\n2012年8月23日~2012年10月4日",
+      "details": "蛋活动赠送，异色",
+      "contextLabels": [
+        "一般",
+        "飞行"
+      ],
+      "fields": [
+        "2012年龙年！蛋礼物和龙属性宝可梦 完全征服任务的宝可梦#青绵鸟|2012年龙年的青绵鸟",
+        "1",
+        "主角",
+        "BWB2W2",
+        "日韩版",
+        "2012年1月6日~2012年2月5日\n2012年8月23日~2012年10月4日",
+        "蛋活动赠送，异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "swablu-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "超级东京宝可梦中心的青绵鸟",
+      "levelText": "1",
+      "originalTrainer": "主角",
+      "games": "ORAS",
+      "region": "所有版本",
+      "period": "2015年1月17日~2015年3月1日",
+      "details": "蛋活动赠送，无关天气",
+      "contextLabels": [
+        "一般",
+        "飞行"
+      ],
+      "fields": [
+        "超级东京宝可梦中心的青绵鸟",
+        "1",
+        "主角",
+        "ORAS",
+        "所有版本",
+        "2015年1月17日~2015年3月1日",
+        "蛋活动赠送，无关天气"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "swablu-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "广岛ＰＣ的青绵鸟",
+      "levelText": "1",
+      "originalTrainer": "主角",
+      "games": "ORAS",
+      "region": "所有版本",
+      "period": "2016年4月1日~2016年4月30日",
+      "details": "蛋活动赠送，无关天气",
+      "contextLabels": [
+        "一般",
+        "飞行"
+      ],
+      "fields": [
+        "广岛ＰＣ的青绵鸟",
+        "1",
+        "主角",
+        "ORAS",
+        "所有版本",
+        "2016年4月1日~2016年4月30日",
+        "蛋活动赠送，无关天气"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "333Swablu Dream.png",
+    "333Swablu Dream 1.png",
+    "333Swablu Dream 2.png",
+    "333Swablu Dream 3.png",
+    "333Swablu Dream 4.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 40,
+      "defense": 60,
+      "specialAttack": 40,
+      "specialDefense": 75,
+      "speed": 50
+    },
+    "baseStatTotal": 310,
+    "abilityPool": [
+      "自然回复",
+      "无关天气"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "青绵鸟",
+    "sourceName": "0333-swablu.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "dolliv",
+  "nationalDex": 929,
+  "pageTitle": "奥利纽",
+  "names": {
+    "zh": "奧利紐",
+    "ja": "オリーニョ",
+    "en": "Dolliv"
+  },
+  "category": "橄榄宝可梦",
+  "types": [
+    "grass",
+    "normal"
+  ],
+  "typeNames": [
+    "草",
+    "一般"
+  ],
+  "heightM": 0.6,
+  "weightKg": 11.9,
+  "abilities": [
+    {
+      "name": "早起",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "收获",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物"
+  ],
+  "catchRate": 120,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "奥利纽乐于分享自己香气新鲜又美味可口的油，自古以来都与人类共存。当头上的果实沐浴了充足的阳光而开始成熟时，它就会远离人烟，踏上旅途。\n{|class=\"bd-一般 bgl-草 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-草 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-草 bw-2\"|64px||class=\"bgwhite roundy bl-草 bw-2\"|64px||class=\"bgwhite roundy bl-草 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 52,
+      "attack": 53,
+      "defense": 60,
+      "specialAttack": 78,
+      "specialDefense": 78,
+      "speed": 33
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 354
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "乐于分享自己香气新鲜又美味可口的油。自古以来直至今日都与人类共存。",
+        "zhHant": "會分享自己香氣新鮮、美味可口的油。自古以來就與人類共存，直到現在。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "当头上的果实沐浴了充足的阳光而开始成熟时，它就会远离人烟，踏上旅途。",
+        "zhHant": "當頭上的果實沐浴了充分的陽光而開始成熟時，就會遠離人煙，踏上旅途。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "迷你芙",
+        "sprite": "928Smoliv",
+        "types": [
+          "grass",
+          "normal"
+        ],
+        "typeNames": [
+          "草",
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "奥利纽",
+        "sprite": "929Dolliv",
+        "types": [
+          "grass",
+          "normal"
+        ],
+        "typeNames": [
+          "草",
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 25,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "奥利瓦",
+        "sprite": "930Arboliva",
+        "types": [
+          "grass",
+          "normal"
+        ],
+        "typeNames": [
+          "草",
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "929Dolliv Dream.png",
+    "929Dolliv Dream 1.png",
+    "929Dolliv Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 52,
+      "attack": 53,
+      "defense": 60,
+      "specialAttack": 78,
+      "specialDefense": 78,
+      "speed": 33
+    },
+    "baseStatTotal": 354,
+    "abilityPool": [
+      "早起",
+      "收获"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "奥利纽",
+    "sourceName": "0929-dolliv.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

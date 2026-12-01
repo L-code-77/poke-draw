@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "runerigus",
+  "nationalDex": 867,
+  "pageTitle": "死神板",
+  "names": {
+    "zh": "死神板",
+    "ja": "デスバーン",
+    "en": "Runerigus"
+  },
+  "category": "怨念宝可梦",
+  "types": [
+    "ground",
+    "ghost"
+  ],
+  "typeNames": [
+    "地面",
+    "幽灵"
+  ],
+  "heightM": 1.6,
+  "weightKg": 66.6,
+  "abilities": [
+    {
+      "name": "游魂",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物",
+    "不定形"
+  ],
+  "catchRate": 90,
+  "baseExperience": 169,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "迭失板与死神棺同样属于与古代遗迹有关的宝可梦，不同的是它的外壳并不是金棺，而是破碎的石板。迭失板用灵体将石板碎片贯穿并牵引着，其眼睛与石板上蛇形符文的眼相重合，尾巴上的石板则与伽勒尔哭哭面具的石板相同。",
+  "baseStats": {
+    "values": {
+      "hp": 58,
+      "attack": 95,
+      "defense": 145,
+      "specialAttack": 50,
+      "specialDefense": 105,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 483
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "被注入了强烈诅咒的古代绘画在吸进哭哭面具的灵魂后就开始动起来了。",
+        "zhHant": "被注入了強烈詛咒的古代繪畫在吸進哭哭面具的靈魂後就開始動起來了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "绝对不能触摸它影子般的身体，否则它会让你看到印刻在它画中的恐怖记忆。",
+        "zhHant": "絕對不能觸摸牠影子般的身體，否則牠會讓你看到印刻在牠畫中的恐怖記憶。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "由于曾支离破碎的黏土板完全复原了，封印其中的怨念的能量随之全面释放。",
+        "zhHant": "曾經七零八落的黏土板全數歸位如初，導致封印在內的怨念能量全部解放了出來。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "哭哭面具",
+        "sprite": "562Yamask-Galar",
+        "types": [
+          "ground",
+          "ghost"
+        ],
+        "typeNames": [
+          "地面",
+          "幽灵"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "迭失板",
+        "sprite": "867Runerigus",
+        "types": [
+          "ground",
+          "ghost"
+        ],
+        "typeNames": [
+          "地面",
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Damage",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "867Runerigus Dream.png",
+    "867Runerigus Dream 1.png",
+    "867Runerigus Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 58,
+      "attack": 95,
+      "defense": 145,
+      "specialAttack": 50,
+      "specialDefense": 105,
+      "speed": 30
+    },
+    "baseStatTotal": 483,
+    "abilityPool": [
+      "游魂"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "死神板",
+    "sourceName": "0867-runerigus.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

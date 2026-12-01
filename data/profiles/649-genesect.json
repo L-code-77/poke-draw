@@ -1,0 +1,356 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "genesect",
+  "nationalDex": 649,
+  "pageTitle": "盖诺赛克特",
+  "names": {
+    "zh": "蓋諾賽克特",
+    "ja": "ゲノセクト",
+    "en": "Genesect"
+  },
+  "category": "古生代宝可梦",
+  "types": [
+    "bug",
+    "steel"
+  ],
+  "typeNames": [
+    "虫",
+    "钢"
+  ],
+  "heightM": 1.5,
+  "weightKg": 82.5,
+  "abilities": [
+    {
+      "name": "下载",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": 270,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "紫",
+  "summary": "盖诺赛克特为巨型虫类，紫色的铠甲包裹着牠的身体。牠可以将身体收拢變為高速飛行形態。它的背上装有威力惊人的巨炮，可以在上面插上不同属性的卡带。",
+  "baseStats": {
+    "values": {
+      "hp": 71,
+      "attack": 120,
+      "defense": 95,
+      "specialAttack": 120,
+      "specialDefense": 95,
+      "speed": 99
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 600
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "３億年前作為最強的狩獵者而深受畏懼。被等離子隊改造過。"
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "被等离子队改造过的古代的虫宝可梦。背上的大炮力量得到了提升。",
+        "zhHant": "被等離子隊改造過的古代的蟲寶可夢。背上的大砲力量得到了提升。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "３亿年前就存在的宝可梦。被等离子队改造，背上安装了炮台。",
+        "zhHant": "存在於３億年前的寶可夢。被等離子隊改造，在背部裝了砲台。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "被等离子队改造过的古代的虫宝可梦。背上的大炮力量得到了提升。",
+        "zhHant": "被等離子隊改造過的古代的蟲寶可夢。背上的大砲力量得到了提升。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "３亿年前就存在的宝可梦。被等离子队改造，背上安装了炮台。",
+        "zhHant": "存在於３億年前的寶可夢。被等離子隊改造，在背部裝了砲台。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "被等离子队改造过的古代的虫宝可梦。背上的大炮力量得到了提升。",
+        "zhHant": "被等離子隊改造過的古代的蟲寶可夢。背上的大砲力量得到了提升。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "３亿年前就存在的宝可梦。被等离子队改造，背上安装了炮台。",
+        "zhHant": "存在於３億年前的寶可夢。被等離子隊改造，在背部裝了砲台。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "被某个组织复活的古生代的虫宝可梦。背上的大炮被改造了。",
+        "zhHant": "此古生代的蟲寶可夢被某個組織重新賦予生命，並且改造了背上的大砲。",
+        "plain": "（水流卡带）（闪电卡带）（火焰卡带）（冰冻卡带）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "盖诺赛克特",
+        "sprite": "649Genesect",
+        "types": [
+          "bug",
+          "steel"
+        ],
+        "typeNames": [
+          "虫",
+          "钢"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "genesect-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "等离子的盖诺赛克特",
+      "levelText": "50",
+      "originalTrainer": "プラスマ\nPlasma",
+      "games": "B2W2",
+      "region": "所有版本",
+      "period": "2012年8月11日~2012年9月14日\n2012年10月7日~2012年11月12日\n2012年10月11日~2012年11月12日",
+      "details": null,
+      "contextLabels": [
+        "蟲",
+        "钢"
+      ],
+      "fields": [
+        "等离子的盖诺赛克特",
+        "50",
+        "プラスマ\nPlasma",
+        "B2W2",
+        "所有版本",
+        "2012年8月11日~2012年9月14日\n2012年10月7日~2012年11月12日\n2012年10月11日~2012年11月12日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "genesect-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ＰＣ的盖诺赛克特",
+      "levelText": "50",
+      "originalTrainer": "Ｐ２ラボ",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2013年1月11日~2013年2月10日",
+      "details": null,
+      "contextLabels": [
+        "蟲",
+        "钢"
+      ],
+      "fields": [
+        "ＰＣ的盖诺赛克特",
+        "50",
+        "Ｐ２ラボ",
+        "BWB2W2",
+        "日版",
+        "2013年1月11日~2013年2月10日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "genesect-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "盖诺赛克特军团#活动赠送宝可梦|电影院的盖诺赛克特",
+      "levelText": "100",
+      "originalTrainer": "えいがかん",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2013年7月13日~2013年9月30日",
+      "details": "异色，神速、火焰踢、换档，携带讲究围巾",
+      "contextLabels": [
+        "蟲",
+        "钢"
+      ],
+      "fields": [
+        "盖诺赛克特军团#活动赠送宝可梦|电影院的盖诺赛克特",
+        "100",
+        "えいがかん",
+        "BWB2W2",
+        "日版",
+        "2013年7月13日~2013年9月30日",
+        "异色，神速、火焰踢、换档，携带讲究围巾"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "genesect-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "20周年的盖诺赛克特",
+      "levelText": "100",
+      "originalTrainer": "GF",
+      "games": "XYORAS",
+      "region": "美欧版",
+      "period": "2016年11月1日~2017年2月28日",
+      "details": "第二弹序列码：GENESECT2016",
+      "contextLabels": [
+        "蟲",
+        "钢"
+      ],
+      "fields": [
+        "20周年的盖诺赛克特",
+        "100",
+        "GF",
+        "XYORAS",
+        "美欧版",
+        "2016年11月1日~2017年2月28日",
+        "第二弹序列码：GENESECT2016"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "genesect-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收服挑战活动#收服挑战的盖诺赛克特|收服挑战的盖诺赛克特",
+      "levelText": "60",
+      "originalTrainer": "ゲッチャレ\n어드벤처",
+      "games": "SWSH",
+      "region": "日韩版",
+      "period": "2020年11月20日~2021年4月30日\n2021年4月26日~2021年9月30日",
+      "details": null,
+      "contextLabels": [
+        "蟲",
+        "钢"
+      ],
+      "fields": [
+        "收服挑战活动#收服挑战的盖诺赛克特|收服挑战的盖诺赛克特",
+        "60",
+        "ゲッチャレ\n어드벤처",
+        "SWSH",
+        "日韩版",
+        "2020年11月20日~2021年4月30日\n2021年4月26日~2021年9月30日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "genesect-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "幻之宝可梦配送活动#幻之宝可梦配送的盖诺赛克特|幻之宝可梦配送的盖诺赛克特",
+      "levelText": "60",
+      "originalTrainer": "Mythical22",
+      "games": "SWSH",
+      "region": "美欧澳版",
+      "period": "2022年9月8日~2022年9月30日\n2022年10月16日~2022年10月29日\n2022年10月21日~2022年11月18日",
+      "details": null,
+      "contextLabels": [
+        "蟲",
+        "钢"
+      ],
+      "fields": [
+        "幻之宝可梦配送活动#幻之宝可梦配送的盖诺赛克特|幻之宝可梦配送的盖诺赛克特",
+        "60",
+        "Mythical22",
+        "SWSH",
+        "美欧澳版",
+        "2022年9月8日~2022年9月30日\n2022年10月16日~2022年10月29日\n2022年10月21日~2022年11月18日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "649Genesect Dream.png",
+    "649Genesect Dream 1.png",
+    "649Genesect Dream 2.png",
+    "649Genesect Dream 3.png",
+    "649Genesect Dream 4.png",
+    "649Genesect-Fast-Flight Configuration Dream.png",
+    "649Genesect -BurnDrive Dream.png",
+    "649Genesect-BurnDrive Dream.png",
+    "649Genesect-ChillDrive Dream.png",
+    "649Genesect-ChillDrive Dream 1.png",
+    "649Genesect-DouseDrive Dream.png",
+    "649Genesect-DouseDrive Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 71,
+      "attack": 120,
+      "defense": 95,
+      "specialAttack": 120,
+      "specialDefense": 95,
+      "speed": 99
+    },
+    "baseStatTotal": 600,
+    "abilityPool": [
+      "下载"
+    ],
+    "speciesTags": [
+      "mythical",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "盖诺赛克特",
+    "sourceName": "0649-genesect.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

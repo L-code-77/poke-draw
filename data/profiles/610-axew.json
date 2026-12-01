@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "axew",
+  "nationalDex": 610,
+  "pageTitle": "牙牙",
+  "names": {
+    "zh": "牙牙",
+    "ja": "キバゴ",
+    "en": "Axew"
+  },
+  "category": "牙宝可梦",
+  "types": [
+    "dragon"
+  ],
+  "typeNames": [
+    "龙"
+  ],
+  "heightM": 0.6,
+  "weightKg": 18,
+  "abilities": [
+    {
+      "name": "斗争心",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "破格",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "紧张感",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "龙"
+  ],
+  "catchRate": 75,
+  "baseExperience": 64,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "牙牙的全身大部分是为镉绿色的，从角到两眼中间处和眼睛旁边为墨绿色的，脖子到胸为草绿色的。有一个比较长的白色门牙。眼睛为红色。它的头部有一个非常高的角，脖子到身体之间的颜色像是裹着一条围巾，牙牙的尾巴很短，其手指和脚趾也较少。",
+  "baseStats": {
+    "values": {
+      "hp": 46,
+      "attack": 87,
+      "defense": 60,
+      "specialAttack": 30,
+      "specialDefense": 40,
+      "speed": 57
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 320
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "用牙齿粉碎树果后食用。牙齿会通过多次再生，变得无比强劲锐利。",
+        "zhHant": "用牙齒咬碎樹果後吃下。經由多次再生，讓牙齒變得強勁銳利。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "用牙齿在树木上留下伤痕，作为领地的标记。牙齿即使折断也会马上长出来。",
+        "zhHant": "用牙齒在樹木上留下痕跡，作為自己地盤的標記。牙齒即使折斷也會很快長出。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "长长的门牙还很脆弱，折断之后还会长出新的，逐渐变得更硬更牢固。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "用牙齿粉碎树果后食用。牙齿会通过多次再生，变得无比强劲锐利。",
+        "zhHant": "用牙齒咬碎樹果後吃下。經由多次再生，讓牙齒變得強勁銳利。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "用牙齿在树木上留下伤痕，作为领地的标记。牙齿即使折断也会马上长出来。",
+        "zhHant": "用牙齒在樹木上留下痕跡，作為自己地盤的標記。牙齒即使折斷也會很快長出。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "用牙齿粉碎树果后食用。牙齿会通过多次再生，变得无比强劲锐利。",
+        "zhHant": "用牙齒咬碎樹果後吃下。經由多次再生，讓牙齒變得強勁銳利。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "用牙齿在树木上留下伤痕，作为领地的标记。牙齿即使折断也会马上长出来。",
+        "zhHant": "用牙齒在樹木上留下痕跡，作為自己地盤的標記。牙齒即使折斷也會很快長出。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "在地面上筑巢居住。用牙齿粉碎坚硬的树果，和伙伴比拼力气。",
+        "zhHant": "在地面上築巢居住。用牙齒粉碎堅硬的樹果，和夥伴比拼力氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会和伙伴们一起互撞牙齿来玩。折断的牙齿会马上长出来，所以丝毫都不会去在意。",
+        "zhHant": "會和夥伴們一起互撞牙齒來玩。折斷的牙齒會馬上長出來，所以絲毫都不會在意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "居住在建造于地面的巢穴。很久以前的人们曾用它的牙齿来代替菜刀。",
+        "zhHant": "居住在建造於地面的巢穴。古時候的人曾經拿牠的牙齒來代替菜刀。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "如果在岩石或树木上发现了独特的齿痕，牙牙一定就栖息在那附近。",
+        "zhHant": "如果在岩石或樹木上發現了獨特的齒痕，附近一定棲息著牙牙。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "牙牙",
+        "sprite": "610Axew",
+        "types": [
+          "dragon"
+        ],
+        "typeNames": [
+          "龙"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "斧牙龙",
+        "sprite": "611Fraxure",
+        "types": [
+          "dragon"
+        ],
+        "typeNames": [
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 38,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "双斧战龙",
+        "sprite": "612Haxorus",
+        "types": [
+          "dragon"
+        ],
+        "typeNames": [
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 48,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "axew-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "艾莉絲的牙牙",
+      "levelText": "1",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "日美版",
+      "period": "2010年12月17日~2011年1月11日\n2011年4月27日~2011年5月31日",
+      "details": "雄性，天真，蛋活动赠送",
+      "contextLabels": [
+        "龙"
+      ],
+      "fields": [
+        "艾莉絲的牙牙",
+        "1",
+        "主角",
+        "BW",
+        "日美版",
+        "2010年12月17日~2011年1月11日\n2011年4月27日~2011年5月31日",
+        "雄性，天真，蛋活动赠送"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "axew-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "搜寻器训练中心活动的牙牙",
+      "levelText": "10",
+      "originalTrainer": "サーチャー",
+      "games": "BW",
+      "region": "日版",
+      "period": "2011年3月19日~2011年5月8日",
+      "details": "雌性，携带安抚之铃",
+      "contextLabels": [
+        "龙"
+      ],
+      "fields": [
+        "搜寻器训练中心活动的牙牙",
+        "10",
+        "サーチャー",
+        "BW",
+        "日版",
+        "2011年3月19日~2011年5月8日",
+        "雌性，携带安抚之铃"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "axew-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦中心艾莉絲的牙牙",
+      "levelText": "30",
+      "originalTrainer": "アイリス",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2011年3月19日~2011年5月8日",
+      "details": "雄性，天真",
+      "contextLabels": [
+        "龙"
+      ],
+      "fields": [
+        "宝可梦中心艾莉絲的牙牙",
+        "30",
+        "アイリス",
+        "BWB2W2",
+        "日版",
+        "2011年3月19日~2011年5月8日",
+        "雄性，天真"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "610Axew Dream.png",
+    "610Axew Dream 1.png",
+    "610Axew Dream 2.png",
+    "610Axew Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 46,
+      "attack": 87,
+      "defense": 60,
+      "specialAttack": 30,
+      "specialDefense": 40,
+      "speed": 57
+    },
+    "baseStatTotal": 320,
+    "abilityPool": [
+      "斗争心",
+      "破格",
+      "紧张感"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "牙牙",
+    "sourceName": "0610-axew.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

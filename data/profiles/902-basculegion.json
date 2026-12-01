@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "basculegion",
+  "nationalDex": 902,
+  "pageTitle": "幽尾玄鱼",
+  "names": {
+    "zh": "幽尾玄鱼",
+    "ja": "イダイトウ",
+    "en": "Basculegion"
+  },
+  "category": "大鱼宝可梦",
+  "types": [
+    "water",
+    "ghost"
+  ],
+  "typeNames": [
+    "水",
+    "幽灵"
+  ],
+  "heightM": 3,
+  "weightKg": 110,
+  "abilities": [
+    {
+      "name": "悠游自如",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "適應力",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "破格",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中2"
+  ],
+  "catchRate": 45,
+  "baseExperience": null,
+  "eggCycles": 40,
+  "genderCode": 0,
+  "color": "绿",
+  "summary": "与野蛮鲈鱼相比，幽尾玄鱼身体呈长条形，面部生有胡须，尾部被灵魂包裹。幽尾玄鱼有性别差异。雄性的幽尾玄鱼条纹、斑点、胡须、眉毛和包裹的灵魂为红色，雌性的则为白色。雌性的目光柔和，胡须要更短，但是覆盖嘴唇，眉毛也更厚。而雄性目光锐利，下巴上多出两撇胡子。",
+  "baseStats": {
+    "values": {
+      "hp": 120,
+      "attack": 112,
+      "defense": 65,
+      "specialAttack": 80,
+      "specialDefense": 75,
+      "speed": 78
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 530
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "在溯河而上的旅程中半途丧命的伙伴的灵魂缠绕其身。在流经洗翠地区的河川里可谓所向无敌。",
+        "zhHant": "在溯河而上的旅程中半途喪命者的靈魂纏繞其身。在流經洗翠地區的河川裡可謂所向無敵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "在前往出生的河川的艰苦旅程中丧命的伙伴的灵魂时刻缠绕在它的身上。",
+        "zhHant": "身上時刻纏繞著在回到出生河川的艱辛旅途中半途喪命的夥伴的靈魂。",
+        "plain": "（雄性的样子）（雌性的样子）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "拥有惊人的弹跳力。死去的伙伴的怒火染红了它的身体。",
+        "zhHant": "擁有驚人的跳躍力。死去的夥伴們的怒火染紅了牠的身體。",
+        "plain": "（雄性的样子）（雌性的样子）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "野蛮鲈鱼",
+        "sprite": "550Basculin-White Dream",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "幽尾玄鱼",
+        "sprite": "902Basculegion-Male",
+        "types": [
+          "water",
+          "ghost"
+        ],
+        "typeNames": [
+          "水",
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Other",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "902Basculegion-Male.png",
+    "902Basculegion-Female.png",
+    "902Basculegion-Female Dream.png",
+    "902Basculegion-Female Dream 1.png",
+    "902Basculegion-Male Dream.png",
+    "902Basculegion-Male Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 120,
+      "attack": 112,
+      "defense": 65,
+      "specialAttack": 80,
+      "specialDefense": 75,
+      "speed": 78
+    },
+    "baseStatTotal": 530,
+    "abilityPool": [
+      "悠游自如",
+      "適應力",
+      "破格"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "幽尾玄鱼",
+    "sourceName": "0902-basculegion.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

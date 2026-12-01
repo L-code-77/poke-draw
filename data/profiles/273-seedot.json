@@ -1,0 +1,321 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "seedot",
+  "nationalDex": 273,
+  "pageTitle": "橡实果",
+  "names": {
+    "zh": "橡实果",
+    "ja": "タネボー",
+    "en": "Seedot"
+  },
+  "category": "橡实宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 0.5,
+  "weightKg": 4,
+  "abilities": [
+    {
+      "name": "叶绿素",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "早起",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "顺手牵羊",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "植物"
+  ],
+  "catchRate": 255,
+  "baseExperience": 74,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "橡实果看起来很像一枚橡子，有两个米色的脚。牠有一个灰色的帽子盖住了头顶，脸上有米色的面具一样的图案。牠的眼睛又大又黑，有米色的瞳孔。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 40,
+      "defense": 50,
+      "specialAttack": 30,
+      "specialDefense": 30,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 220
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "会把头顶粘在树枝上悬挂着吸收水分。水喝得越多，身体就会越滑越光亮。",
+        "zhHant": "會把頭頂黏在樹枝上懸掛著吸收水分。水喝得越多，身體就會越有光澤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "悬挂在树枝上的样子和树果一模一样。会突然动起来吓唬其他宝可梦。还会每天用叶子擦亮身体１次哦。",
+        "zhHant": "懸掛在樹枝上的樣子和樹果一模一樣。會突然動起來嚇唬其他寶可夢。每天會用葉子擦亮身體１次哦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "垂挂在树枝上吸取营养，结束用餐后身体变重的橡实果，就会一颗颗掉落在地面上。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "经常一动不动，看上去和树果没有区别。以吓唬过来啄食的波波为乐。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "悬挂在树枝上时，看起来就和树果一模一样。会以吓唬想要啄食它的宝可梦为乐。",
+        "zhHant": "懸掛在樹枝上時，看起來就和樹果一模一樣。會以嚇唬想要啄食牠的寶可夢為樂。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "会将头顶粘在树枝上悬挂着。也有被大风吹落的时候。",
+        "zhHant": "會將頭頂黏在樹枝上懸掛著。也有被大風吹落的時候。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "悬挂在树枝上时，看起来就和树果一模一样。会以吓唬想要啄食它的宝可梦为乐。",
+        "zhHant": "懸掛在樹枝上時，看起來就和樹果一模一樣。會以嚇唬想要啄食牠的寶可夢為樂。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "悬挂在树枝上时，看起来就和树果一模一样。会以吓唬想要啄食它的宝可梦为乐。",
+        "zhHant": "懸掛在樹枝上時，看起來就和樹果一模一樣。會以嚇唬想要啄食牠的寶可夢為樂。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会将头顶粘在树枝上悬挂着。也有被大风吹落的时候。",
+        "zhHant": "會將頭頂黏在樹枝上懸掛著。也有被大風吹落的時候。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "悬挂在树枝上时，看起来就和树果一模一样。会以吓唬想要啄食它的宝可梦为乐。",
+        "zhHant": "懸掛在樹枝上時，看起來就和樹果一模一樣。會以嚇唬想要啄食牠的寶可夢為樂。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会把头顶粘在树枝上悬挂着吸收水分。水喝得越多，身体就会越滑越光亮。",
+        "zhHant": "會把頭頂黏在樹枝上懸掛著吸收水分。水喝得越多，身體就會越有光澤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "悬挂在树枝上的样子和树果一模一样。会突然动起来吓唬其他宝可梦。还会每天用叶子擦亮身体１次哦。",
+        "zhHant": "懸掛在樹枝上的樣子和樹果一模一樣。會突然動起來嚇唬其他寶可夢。每天會用葉子擦亮身體１次哦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "在它一动不动的时候，看上去和树果没有分别。以吓唬来啄食自己的宝可梦为乐。",
+        "zhHant": "在牠一動也不動的時候，看起來和樹果一模一樣，以嚇唬來啄食自己的寶可夢為樂。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会将头顶粘在树枝上悬挂着。也有被大风吹落的时候。",
+        "zhHant": "會將頭頂黏在樹枝上懸掛著。也有被大風吹落的時候。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "悬挂在树枝上时，看起来就和树果一模一样。会以吓唬想要啄食它的宝可梦为乐。",
+        "zhHant": "懸掛在樹枝上時，看起來就和樹果一模一樣。會以嚇唬想要啄食牠的寶可夢為樂。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "为了扩大栖息地，会假装成树果，让鸟宝可梦把自己抓到远方去。",
+        "zhHant": "會假裝成樹果，讓鳥寶可夢將牠抓住並運到遙遠的地方，藉此拓展棲息地。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "悬挂在树枝下吸收水分生活。在年轻且巨大的树木上，会有成排的橡实果。",
+        "zhHant": "懸掛在樹枝上吸收水分生活。在年輕又巨大的樹木上，會有成排的橡實果。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "橡实果",
+        "sprite": "273Seedot",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "长鼻叶",
+        "sprite": "274Nuzleaf",
+        "types": [
+          "grass",
+          "dark"
+        ],
+        "typeNames": [
+          "草",
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 14,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "狡猾天狗",
+        "sprite": "275Shiftry",
+        "types": [
+          "grass",
+          "dark"
+        ],
+        "typeNames": [
+          "草",
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "seedot-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Gotta Catch 'Em All第五期的橡实果",
+      "levelText": "10",
+      "originalTrainer": "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年3月21日~2006年4月9日",
+      "details": "雄性",
+      "contextLabels": [
+        "草"
+      ],
+      "fields": [
+        "Gotta Catch 'Em All第五期的橡实果",
+        "10",
+        "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年3月21日~2006年4月9日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "273Seedot Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 40,
+      "defense": 50,
+      "specialAttack": 30,
+      "specialDefense": 30,
+      "speed": 30
+    },
+    "baseStatTotal": 220,
+    "abilityPool": [
+      "叶绿素",
+      "早起",
+      "顺手牵羊"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "橡实果",
+    "sourceName": "0273-seedot.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

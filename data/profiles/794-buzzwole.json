@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "buzzwole",
+  "nationalDex": 794,
+  "pageTitle": "爆肌蚊",
+  "names": {
+    "zh": "爆肌蚊",
+    "ja": "マッシブーン",
+    "en": "Buzzwole"
+  },
+  "category": "膨胀宝可梦",
+  "types": [
+    "bug",
+    "fighting"
+  ],
+  "typeNames": [
+    "蟲",
+    "格鬥"
+  ],
+  "heightM": 2.4,
+  "weightKg": 333.6,
+  "abilities": [
+    {
+      "name": "异兽提升",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 45,
+  "baseExperience": 114,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "红",
+  "summary": "爆肌蚊是究极异兽的一种，代号为“ＵＢ０２：膨胀”。它是一种类似于大型人造蚊子的红色宝可梦，全身被膨胀的骇人肌肉覆盖着。它看起來一身鼓胀的肌肉，似乎是充满红色液体，有白色的小气泡上升的囊泡。爆肌蚊的身体也有黑色的尖刺，特别是肩膀，手肘和膝盖。牠的头小而扁平，那两个黑色的球形底关节之间有红色和黑色的触角，在这些关节中突出的是一个长长的嘴巴，据说比钻石更加坚硬。牠有两对橙色的腿，半透明的翅膀。",
+  "baseStats": {
+    "values": {
+      "hp": 107,
+      "attack": 139,
+      "defense": 139,
+      "specialAttack": 53,
+      "specialDefense": 53,
+      "speed": 79
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 570
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "从其他世界出现的究极异兽。会向人展现自己的身体，但不知道是出于自豪还是威吓。",
+        "zhHant": "來自另一個世界的ＵＢ。會主動向人展示自己的身體，但不知道是想要自豪還是威嚇。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "谜一般的生物究极异兽。被目击到了一拳把翻斗车打得粉碎的光景。",
+        "zhHant": "謎一般的生物──ＵＢ。被目擊到了一拳把大卡車打得粉碎的情景。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "在这个世界是异类，很危险，但在它原本栖息的世界，好像只是寻常能见的生物。",
+        "zhHant": "在這個世界是危險的異類，但在原本棲息的世界裡，牠似乎是常見的普通生物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "会炫耀膨胀到异常程度的肌肉。是究极异兽中的一种。",
+        "zhHant": "會向對手炫耀自己膨脹到異常程度的肌肉。是究極異獸的一種。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "爆肌蚊",
+        "sprite": "794Buzzwole",
+        "types": [
+          "bug",
+          "fighting"
+        ],
+        "typeNames": [
+          "蟲",
+          "格鬥"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "794Buzzwole Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 107,
+      "attack": 139,
+      "defense": 139,
+      "specialAttack": 53,
+      "specialDefense": 53,
+      "speed": 79
+    },
+    "baseStatTotal": 570,
+    "abilityPool": [
+      "异兽提升"
+    ],
+    "speciesTags": [
+      "ultra-beast"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "爆肌蚊",
+    "sourceName": "0794-buzzwole.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

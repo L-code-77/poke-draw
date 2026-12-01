@@ -1,0 +1,416 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "golbat",
+  "nationalDex": 42,
+  "pageTitle": "大嘴蝠",
+  "names": {
+    "zh": "大嘴蝠",
+    "ja": "ゴルバット",
+    "en": "Golbat"
+  },
+  "category": "蝙蝠宝可梦",
+  "types": [
+    "poison",
+    "flying"
+  ],
+  "typeNames": [
+    "毒",
+    "飞行"
+  ],
+  "heightM": 1.6,
+  "weightKg": 55,
+  "abilities": [
+    {
+      "name": "精神力",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "穿透",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 90,
+  "baseExperience": 171,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "大嘴蝠身体大部分为蓝色，翅膀的隔膜为紫色。它有白色的眼睛，耳朵变小了。它的嘴巴异常得大，几乎占了牠整个身子。四颗尖锐的牙齿分立上下颚，雌性大嘴蝠的牙齿较小。它粗粗的牙齿像吸管一样，中间是空的，因而意想不到的脆弱，是为了吸血而特别进化的。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 80,
+      "defense": 70,
+      "specialAttack": 65,
+      "specialDefense": 75,
+      "speed": 90
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 455
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "用尖锐的牙齿咬住猎物，一次可以吸掉300毫升的血液。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "咬住就不会松口。因为会拼命地不停吸血，所以有时会重得无法靠自己飞行。",
+        "zhHant": "一旦咬住就不會鬆口。因為會拼命不停吸血，有時會變重到無法靠自己飛行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "难以察觉它会从哪里悄悄接近。它会用尖锐的牙咬住对手，同时使劲地吸血。",
+        "zhHant": "會無聲無息地靠近過來，用銳利的獠牙咬住對手，盡情吸食對手的血液。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "无论多硬的皮肤都能用尖牙刺穿，并大口将血吸饱。",
+        "zhHant": "再堅硬的皮膚都能用銳利的獠牙刺穿，盡情地吸血吸個夠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "虽然能吸300毫升的血，但一次吸太多的话，身体就因变重而摇摇晃晃。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "当牠用牠的尖牙刺入猎物之后，可以一瞬间狂吸300毫升血液。"
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "非常喜欢活物的血液。特别是在深夜活动的较多，会在夜空中飞来飞去寻找鲜血。",
+        "zhHant": "非常喜歡生物的血液。大多是在深夜時間活動，會在夜空中飛來飛去尋找鮮血。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "会用４颗尖牙咬住对手吸食血液。在没有月亮的漆黑夜晚，会频繁地飞来飞去袭击人和宝可梦。",
+        "zhHant": "會用４顆獠牙咬住對手吸食血液。在沒有月亮的漆黑夜晚，會不斷飛來飛去襲擊人和寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "有着即使是坚硬的皮肤也能轻易咬穿的牙。人与宝可梦的血液是牠的最爱。会在黑暗中来回飞翔并从背后袭击。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "用尖锐的牙齿咬住猎物，一次可以吸掉300毫升的血液。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "咬住就不会松口。因为会拼命地不停吸血，所以有时会重得无法靠自己飞行。",
+        "zhHant": "一旦咬住就不會鬆口。因為會拼命不停吸血，有時會變重到無法靠自己飛行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "非常喜欢人和宝可梦的血液。会以猎物脖子处的血管为目标，在夜空中飞来飞去。",
+        "zhHant": "人和寶可夢的血液是牠的最愛。會以後頸處的血管為目標，在夜空中飛來飛去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "一旦开始吸血，在吸饱之前是不会停下来的。会在黑暗中飞着寻找猎物。",
+        "zhHant": "一旦開始吸血，在吸飽之前絕不會停下來。會在黑暗中飛著尋找獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "尖锐的牙无论多么坚硬的皮肤都能咬穿，从牙上的小洞使劲地吸血。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "无论多硬的皮肤都能用尖牙刺穿，并大口将血吸饱。",
+        "zhHant": "再堅硬的皮膚都能用銳利的獠牙刺穿，盡情地吸血吸個夠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "虽然能吸300毫升的血，但一次吸太多的话，身体就因变重而摇摇晃晃。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "尖锐的牙不论是多硬的皮肤都能贯穿，只要有小小的洞，就能从中贪婪地吸血。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在深夜里频繁地飞来飞去，用尖牙刺中顶上的猎物拼命地不停吸血。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "咬住就不会松口。因为会拼命地不停吸血，所以有时会重得无法靠自己飞行。",
+        "zhHant": "一旦咬住就不會鬆口。因為會拼命不停吸血，有時會變重到無法靠自己飛行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "一旦开始吸血，在吸饱之前是不会停下来的。会在黑暗中飞着寻找猎物。",
+        "zhHant": "一旦開始吸血，在吸飽之前絕不會停下來。會在黑暗中飛著尋找獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "非常喜欢活物的血液。特别是在深夜活动的较多，会在夜空中飞来飞去寻找鲜血。",
+        "zhHant": "非常喜歡生物的血液。大多是在深夜時間活動，會在夜空中飛來飛去尋找鮮血。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会用４颗尖牙咬住对手吸食血液。在没有月亮的漆黑夜晚，会频繁地飞来飞去袭击人和宝可梦。",
+        "zhHant": "會用４顆獠牙咬住對手吸食血液。在沒有月亮的漆黑夜晚，會不斷飛來飛去襲擊人和寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "粗粗的牙齿像吸管一样，中间是空的，因而意想不到的脆弱。是为了吸血而特别进化的。",
+        "zhHant": "粗粗的牙齒像吸管一樣是中空的，所以意想不到地脆弱。這牙齒是專為吸血而演變而成的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "因吸血过多无法飞行而落到地面成为其他宝可梦的食物，这样的事也有过。",
+        "zhHant": "也有發生過因吸血過多無法飛行而落到地面成為其他寶可夢的食物的事情。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "因为它肚子太饿而去咬了钢属性宝可梦，所以偶尔会看见缺了牙的大嘴蝠。",
+        "zhHant": "有時可以看見因為肚子太餓而去咬鋼屬性寶可夢，結果因此缺了牙齒的大嘴蝠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "一次能吸３００毫升的血液。有时会因吸血过多而无法飞行。",
+        "zhHant": "一次能吸３００毫升的血液。有時會因為吸了太多的血，連飛都飛不起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "难以察觉它会从哪里悄悄接近。它会用尖锐的牙咬住对手，同时使劲地吸血。",
+        "zhHant": "會無聲無息地靠近過來，用銳利的獠牙咬住對手，盡情吸食對手的血液。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "喜欢吸食生物的血液。据说也会把自己吸到的血分给肚子饿扁了的伙伴。",
+        "zhHant": "喜歡吸食生物的血液。據說還會將吸來的血分給空腹的夥伴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "用小而灵活的脚走路。会悄悄接近正在睡觉的猎物，用尖牙咬住对方吸取血液。",
+        "zhHant": "能以小小的腳靈巧地步行。會無聲無息地靠近沉睡中的獵物，用獠牙咬住對方並且吸食血液。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "非常喜欢人和宝可梦的血液。会以猎物脖子处的血管为目标，在夜空中飞来飞去。",
+        "zhHant": "人和寶可夢的血液是牠的最愛。會以後頸處的血管為目標，在夜空中飛來飛去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "一旦开始吸血，在吸饱之前是不会停下来的。会在黑暗中飞着寻找猎物。",
+        "zhHant": "一旦開始吸血，在吸飽之前絕不會停下來。會在黑暗中飛著尋找獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "会用口中利齿吸吮生物的血液，经过研究，其牙齿内有空洞，构造就如同吸管一般。",
+        "zhHant": "會用口中利齒吸吮生物的血液，經過研究，其牙齒內有空洞，構造就如同吸管一般。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "无论多硬的皮肤都能用尖牙刺穿，并大口将血吸饱。",
+        "zhHant": "再堅硬的皮膚都能用銳利的獠牙刺穿，盡情地吸血吸個夠。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "超音蝠",
+        "sprite": "041Zubat",
+        "types": [
+          "poison",
+          "flying"
+        ],
+        "typeNames": [
+          "毒",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "大嘴蝠",
+        "sprite": "042Golbat",
+        "types": [
+          "poison",
+          "flying"
+        ],
+        "typeNames": [
+          "毒",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 22,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "叉字蝠",
+        "sprite": "169Crobat",
+        "types": [
+          "poison",
+          "flying"
+        ],
+        "typeNames": [
+          "毒",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "042Golbat Dream.png",
+    "042Golbat Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 80,
+      "defense": 70,
+      "specialAttack": 65,
+      "specialDefense": 75,
+      "speed": 90
+    },
+    "baseStatTotal": 455,
+    "abilityPool": [
+      "精神力",
+      "穿透"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "大嘴蝠",
+    "sourceName": "0042-golbat.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

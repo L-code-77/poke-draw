@@ -1,0 +1,362 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "doduo",
+  "nationalDex": 84,
+  "pageTitle": "嘟嘟",
+  "names": {
+    "zh": "嘟嘟",
+    "ja": "ドードー",
+    "en": "Doduo"
+  },
+  "category": "两头鸟宝可梦",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "typeNames": [
+    "一般",
+    "飞行"
+  ],
+  "heightM": 1.4,
+  "weightKg": 39.2,
+  "abilities": [
+    {
+      "name": "逃跑",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "早起",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "蹒跚",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 190,
+  "baseExperience": 96,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "嘟嘟有两个头，头上长着长而尖锐的鸟喙和小黑豆一样的眼睛。雄性的脖子是黑色的，雌性的是米色的。它的肚子是球形的，没有翅膀，身上和脑袋也只有一层绒毛。",
+  "baseStats": {
+    "values": {
+      "hp": 35,
+      "attack": 85,
+      "defense": 45,
+      "specialAttack": 35,
+      "specialDefense": 35,
+      "speed": 75
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 310
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "因为突变而被发现的，有着２个脑袋的宝可梦。能以１００公里的时速奔跑。",
+        "zhHant": "因為突變而被人發現，有著２顆頭的寶可夢。能以１００公里的時速奔跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "它迅捷的双足弥补了差劲的飞行，顺便留下了硕大的足印。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "羽毛较短所以不擅长飞行，但是拥有发达的双脚，能够以很快的速度奔跑。",
+        "zhHant": "翅膀短小不擅長飛行，但是擁有發達的雙腳，能以很快的速度奔跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "由于使两个头顺序上下摆动，在跑步时可以提高安定感。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "用力踩踏地面跑过草原，脚印深度可达１０厘米。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "住在视野良好的草原里。发现敌人的话马上用时速100千米的速度飞奔跑开。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "因为突变而被发现的，有着２个脑袋的宝可梦。能以１００公里的时速奔跑。",
+        "zhHant": "因為突變而被人發現，有著２顆頭的寶可夢。能以１００公里的時速奔跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "它迅捷的双足弥补了差劲的飞行，顺便留下了硕大的足印。"
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "２个脑袋从来不会同时睡着。为了防止在睡着时受到敌人袭击，所以它们会轮流望风。",
+        "zhHant": "２顆頭從來不會同時睡著。為了防止在睡著時受到敵人襲擊，牠們會輪流負責放哨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "２个脑袋有着相同的大脑。但研究表明有极少数的嘟嘟会生来拥有不同的大脑。",
+        "zhHant": "２顆頭共用同一個大腦。但研究報告指出有極少數的嘟嘟生來就分別擁有不同的大腦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "不管是吃东西还是在午睡时，其中一颗头总是随时在警戒着周围。一有危险就会以时速100千米逃掉。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "２个脑袋好像能用类似心灵感应的力量来互通想法。",
+        "zhHant": "２個腦袋好像會用類似心靈感應的力量，來傳遞彼此的想法。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "由于使两个头顺序上下摆动，在跑步时可以提高安定感。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "用力踩踏地面跑过草原，脚印深度可达１０厘米。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "２个脑袋好像能用类似心灵感应的力量来互通想法。",
+        "zhHant": "２個腦袋好像會用類似心靈感應的力量，來傳遞彼此的想法。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "２个脑袋好像能用类似心灵感应的力量来互通想法。",
+        "zhHant": "２個腦袋好像會用類似心靈感應的力量，來傳遞彼此的想法。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "因为突变而被发现的，有着２个脑袋的宝可梦。能以１００公里的时速奔跑。",
+        "zhHant": "因為突變而被人發現，有著２顆頭的寶可夢。能以１００公里的時速奔跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "２个脑袋好像能用类似心灵感应的力量来互通想法。",
+        "zhHant": "２個腦袋好像會用類似心靈感應的力量，來傳遞彼此的想法。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "２个脑袋从来不会同时睡着。为了防止在睡着时受到敌人袭击，所以它们会轮流望风。",
+        "zhHant": "２顆頭從來不會同時睡著。為了防止在睡著時受到敵人襲擊，牠們會輪流負責放哨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "２个脑袋有着相同的大脑。但研究表明有极少数的嘟嘟会生来拥有不同的大脑。",
+        "zhHant": "２顆頭共用同一個大腦。但研究報告指出有極少數的嘟嘟生來就分別擁有不同的大腦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "羽毛较短所以不擅长飞行，但是拥有发达的双脚，能够以很快的速度奔跑。",
+        "zhHant": "翅膀短小不擅長飛行，但是擁有發達的雙腳，能以很快的速度奔跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "２个脑袋好像能用类似心灵感应的力量来互通想法。",
+        "zhHant": "２個腦袋好像會用類似心靈感應的力量，來傳遞彼此的想法。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "拥有完全相同基因的两个脑袋会通过默契的合作进行战斗。",
+        "zhHant": "基因完全一致的兩顆頭在戰鬥時會展現出完美無缺的團隊默契。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "２个脑袋不会同时睡着。每隔约１小时就会交替醒来，轮流负责望风。",
+        "zhHant": "２顆頭不會同時睡著。會每隔約１個小時就醒來，互相輪流放哨。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "嘟嘟",
+        "sprite": "084Doduo",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "嘟嘟利",
+        "sprite": "085Dodrio",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 31,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "doduo-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的嘟嘟",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "GSC",
+      "region": "美版",
+      "period": "2002年8月30日~2002年9月26日\n2002年11月1日~2002年11月7日",
+      "details": "蛋，下盘踢",
+      "contextLabels": [
+        "一般",
+        "飞行"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的嘟嘟",
+        "5",
+        "主角",
+        "GSC",
+        "美版",
+        "2002年8月30日~2002年9月26日\n2002年11月1日~2002年11月7日",
+        "蛋，下盘踢"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "084Doduo Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 35,
+      "attack": 85,
+      "defense": 45,
+      "specialAttack": 35,
+      "specialDefense": 35,
+      "speed": 75
+    },
+    "baseStatTotal": 310,
+    "abilityPool": [
+      "逃跑",
+      "早起",
+      "蹒跚"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "嘟嘟",
+    "sourceName": "0084-doduo.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

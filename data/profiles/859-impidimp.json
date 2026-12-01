@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "impidimp",
+  "nationalDex": 859,
+  "pageTitle": "捣蛋小妖",
+  "names": {
+    "zh": "捣蛋小妖",
+    "ja": "ベロバー",
+    "en": "Impidimp"
+  },
+  "category": "捉弄宝可梦",
+  "types": [
+    "dark",
+    "fairy"
+  ],
+  "typeNames": [
+    "惡",
+    "妖精"
+  ],
+  "heightM": 0.4,
+  "weightKg": 5.5,
+  "abilities": [
+    {
+      "name": "恶作剧之心",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "察觉",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "顺手牵羊",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "妖精",
+    "人型"
+  ],
+  "catchRate": 255,
+  "baseExperience": 53,
+  "eggCycles": 20,
+  "genderCode": 0,
+  "color": "粉红",
+  "summary": "捣蛋小妖外表上看起来就像是传统印象中喜欢捣蛋的小妖精，它的身體小，四肢很瘦。牠的皮膚是粉紅色。它的眼睛眼白较大但瞳孔很小。他的嘴裡出現了紫色的舌頭和兩個尖牙。它的手只有三個手指。它的头部很大，大概等同于自己的身体，它的头部后面有一片不同颜色的翘起的部位，像单片的翅膀。捣蛋小妖只有雄性，对应的雌性宝可梦为迷布莉姆。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 45,
+      "defense": 30,
+      "specialAttack": 55,
+      "specialDefense": 40,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 265
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会用鼻子吸收人类或宝可梦情绪糟糕时产生的负能量，来为自己补充活力。",
+        "zhHant": "會用鼻子吸收人類或寶可夢情緒糟糕時產生的負能量，來為自己補充活力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "不但会溜进民宅偷盗，还会吸收人们悔恨时的负面能量。",
+        "zhHant": "不但會溜進民宅偷盜，還會吸收人們悔恨時的負面能量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "它之所以会欺负与自己亲密的对象，是因为如果不吸收负面情绪，就会很烦躁。",
+        "zhHant": "之所以會欺負與自己親密的對象，是因為如果不攝取負面情緒，就會變得很煩躁。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "成群结队地生活。彼此之间会恶作剧和找不痛快，以此来磨炼制造麻烦的技能。",
+        "zhHant": "會成群住在一起，並透過惡搞對方和彼此找碴來磨練製造麻煩的身手。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "捣蛋小妖",
+        "sprite": "859Impidimp",
+        "types": [
+          "dark",
+          "fairy"
+        ],
+        "typeNames": [
+          "恶",
+          "妖精"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "诈唬魔",
+        "sprite": "860Morgrem",
+        "types": [
+          "dark",
+          "fairy"
+        ],
+        "typeNames": [
+          "恶",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "长毛巨魔",
+        "sprite": "861Grimmsnarl",
+        "types": [
+          "dark",
+          "fairy"
+        ],
+        "typeNames": [
+          "恶",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 42,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "impidimp-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年10月1日~2020年10月31日",
+      "details": null,
+      "contextLabels": [
+        "恶",
+        "妖精",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年10月1日~2020年10月31日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "impidimp-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SH",
+      "region": null,
+      "period": "2020年2月16日~2020年3月8日",
+      "details": null,
+      "contextLabels": [
+        "恶",
+        "妖精",
+        "超极巨化"
+      ],
+      "fields": [
+        "SH",
+        "旷野地带新闻",
+        "否",
+        "2020年2月16日~2020年3月8日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "859Impidimp Dream.png",
+    "859Impidimp Dream 1.png",
+    "859Impidimp Dream 2.png",
+    "859Impidimp Dream 3.png",
+    "859Impidimp Dream 4.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 45,
+      "defense": 30,
+      "specialAttack": 55,
+      "specialDefense": 40,
+      "speed": 50
+    },
+    "baseStatTotal": 265,
+    "abilityPool": [
+      "恶作剧之心",
+      "察觉",
+      "顺手牵羊"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "捣蛋小妖",
+    "sourceName": "0859-impidimp.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

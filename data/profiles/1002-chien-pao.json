@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "chien-pao",
+  "nationalDex": 1002,
+  "pageTitle": "古剑豹",
+  "names": {
+    "zh": "古劍豹",
+    "ja": "パオジアン",
+    "en": "Chien-Pao"
+  },
+  "category": "灾厄宝可梦",
+  "types": [
+    "dark",
+    "ice"
+  ],
+  "typeNames": [
+    "恶",
+    "冰"
+  ],
+  "heightM": 1.9,
+  "weightKg": 152.2,
+  "abilities": [
+    {
+      "name": "灾祸之剑",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 6,
+  "baseExperience": null,
+  "eggCycles": 50,
+  "genderCode": 255,
+  "color": "白",
+  "summary": "古剑豹看起来就像是一只雪豹，它的身体主要是白色的，身上各处有着淡蓝色的菱形物体。它的牙齿由折断的剑构成，且剑的底部穿过了它的吻部。",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 120,
+      "defense": 80,
+      "specialAttack": 90,
+      "specialDefense": 65,
+      "speed": 135
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 570
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会操控１００吨的积雪。在自己引起的雪崩中自由进出，天真无邪地玩耍。",
+        "zhHant": "能操控１００噸的積雪。會自由進出在自己引起的雪崩裡，天真無邪地玩耍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "很久以前，丧命于剑下者的憎恨之情缠绕在雪上，变成了宝可梦。",
+        "zhHant": "遙遠過去喪命於劍下者的憎恨之情纏繞在雪上，變成了寶可夢。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "古剑豹",
+        "sprite": "1002Chien-Pao",
+        "types": [
+          "dark",
+          "ice"
+        ],
+        "typeNames": [
+          "恶",
+          "冰"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "chien-pao-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "异色的灾祸之宝#异色的古剑豹|异色的古剑豹",
+      "levelText": "75",
+      "originalTrainer": "帕底亚",
+      "games": "SV",
+      "region": "所有版本",
+      "period": "2025年8月22日~2025年9月30日",
+      "details": "异色",
+      "contextLabels": [
+        "恶",
+        "冰"
+      ],
+      "fields": [
+        "异色的灾祸之宝#异色的古剑豹|异色的古剑豹",
+        "75",
+        "帕底亚",
+        "SV",
+        "所有版本",
+        "2025年8月22日~2025年9月30日",
+        "异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "1002Chien-Pao Dream.png",
+    "1002Chien-Pao Dream 2.png",
+    "1002Chien-Pao Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 120,
+      "defense": 80,
+      "specialAttack": 90,
+      "specialDefense": 65,
+      "speed": 135
+    },
+    "baseStatTotal": 570,
+    "abilityPool": [
+      "灾祸之剑"
+    ],
+    "speciesTags": [
+      "legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "古剑豹",
+    "sourceName": "1002-chien-pao.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

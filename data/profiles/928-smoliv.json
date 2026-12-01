@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "smoliv",
+  "nationalDex": 928,
+  "pageTitle": "迷你芙",
+  "names": {
+    "zh": "迷你芙",
+    "ja": "ミニーブ",
+    "en": "Smoliv"
+  },
+  "category": "橄榄宝可梦",
+  "types": [
+    "grass",
+    "normal"
+  ],
+  "typeNames": [
+    "草",
+    "一般"
+  ],
+  "heightM": 0.3,
+  "weightKg": 6.5,
+  "abilities": [
+    {
+      "name": "早起",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "收获",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物"
+  ],
+  "catchRate": 255,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "迷你芙的身体是嫩绿色的，头上有着绿色的叶子，在脸部的上面有着一个叶柄。在迷你芙叶子的中间有着一个黄色的果实。",
+  "baseStats": {
+    "values": {
+      "hp": 41,
+      "attack": 35,
+      "defense": 45,
+      "specialAttack": 58,
+      "specialDefense": 51,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 260
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "从头上的果实喷出油，以此保护自己不受敌人攻击。那种油苦涩到能让人跳起来。",
+        "zhHant": "會從頭上的果實噴出油來保護自己不受敵人攻擊。油的味道苦澀到會讓人跳起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会把营养转换成油，并储存在头部的果实里。１个星期不吃不喝也无所谓。",
+        "zhHant": "會把營養轉換成油，儲存在頭部的果實裡。１個星期不吃不喝也無所謂。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "迷你芙",
+        "sprite": "928Smoliv",
+        "types": [
+          "grass",
+          "normal"
+        ],
+        "typeNames": [
+          "草",
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "奥利纽",
+        "sprite": "929Dolliv",
+        "types": [
+          "grass",
+          "normal"
+        ],
+        "typeNames": [
+          "草",
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 25,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "奥利瓦",
+        "sprite": "930Arboliva",
+        "types": [
+          "grass",
+          "normal"
+        ],
+        "typeNames": [
+          "草",
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "928Smoliv Dream.png",
+    "928Smoliv Dream 1.png",
+    "928Smoliv Dream 2.png",
+    "928Smoliv Dream 3.png",
+    "928Smoliv Dream 4.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 41,
+      "attack": 35,
+      "defense": 45,
+      "specialAttack": 58,
+      "specialDefense": 51,
+      "speed": 30
+    },
+    "baseStatTotal": 260,
+    "abilityPool": [
+      "早起",
+      "收获"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "迷你芙",
+    "sourceName": "0928-smoliv.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

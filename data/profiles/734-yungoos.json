@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "yungoos",
+  "nationalDex": 734,
+  "pageTitle": "猫鼬少",
+  "names": {
+    "zh": "貓鼬少",
+    "ja": "ヤングース",
+    "en": "Yungoos"
+  },
+  "category": "巡回宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 0.4,
+  "weightKg": 6,
+  "abilities": [
+    {
+      "name": "蹲守",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "强壮之颚",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "适应力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 255,
+  "baseExperience": 51,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "猫鼬少有着长长的身体，其外表看起来就像是现实世界的猫鼬，不过配色和现实的猫鼬有很大的不同，其毛色主要分为两种，从头部延伸到尾部的中间有着一条黄色的条纹，大部分的猫鼬少经常会露出牙齿，它们的尾部很长，方便自己调节奔跑方向。",
+  "baseStats": {
+    "values": {
+      "hp": 48,
+      "attack": 70,
+      "defense": 30,
+      "specialAttack": 30,
+      "specialDefense": 30,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 253
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "无论什么都能用锐利的牙齿咬住。原本并不住在阿罗拉，是从其他地区被带过来的。",
+        "zhHant": "銳利的牙齒可咬住任何東西。原本並不住在阿羅拉，是從其他地區被帶過來的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "不断巡回着寻找食物。到了太阳落山的时候，因为精疲力尽而一头栽倒就这么睡着。",
+        "zhHant": "不斷徘徊著尋找食物。到了太陽下山的時候，會因為精疲力盡而一頭倒下睡著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "长长的躯体里面基本都是胃。因为食量很大，伙食费不可小觑。",
+        "zhHant": "長長的身體內部幾乎全被胃佔滿。因為食量很大，飼養牠的伙食費相當驚人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "什么都吃，但喜欢吃新鲜的活物。所以会为了寻找猎物在路上四处游走。",
+        "zhHant": "雖然什麼都吃，但特別偏好活生生的新鮮食物，會為了尋找獵物而四處遊走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "整个躯体几乎都是胃。每天都在固定的路线上四处寻找新鲜的食物。",
+        "zhHant": "整個身體幾乎都是胃。每天都徘徊在固定的路線上，四處尋找新鮮的食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "醒着的时候总是在持续觅食。一旦肚子饿了就会变得更加地凶暴。",
+        "zhHant": "醒著的時候總是不停地在覓食。一旦肚子餓了就會變得更加地凶暴。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "猫鼬少",
+        "sprite": "734Yungoos",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "猫鼬探长",
+        "sprite": "735Gumshoos",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "734Yungoos Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 48,
+      "attack": 70,
+      "defense": 30,
+      "specialAttack": 30,
+      "specialDefense": 30,
+      "speed": 45
+    },
+    "baseStatTotal": 253,
+    "abilityPool": [
+      "蹲守",
+      "强壮之颚",
+      "适应力"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "猫鼬少",
+    "sourceName": "0734-yungoos.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

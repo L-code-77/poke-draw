@@ -1,0 +1,350 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "tangela",
+  "nationalDex": 114,
+  "pageTitle": "蔓藤怪",
+  "names": {
+    "zh": "蔓藤怪",
+    "ja": "モンジャラ",
+    "en": "Tangela"
+  },
+  "category": "藤蔓状宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 1,
+  "weightKg": 35,
+  "abilities": [
+    {
+      "name": "叶绿素",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "叶子防守",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "再生力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物"
+  ],
+  "catchRate": 45,
+  "baseExperience": 166,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "蔓藤怪全身都覆盖着蓝色的藤蔓，至今没人见过它藏在藤蔓下的脸，只能看到牠的眼睛。覆盖全身的蓝色藤蔓上还长着更加纤细的毛。牠有一双红色的像穿了靴子的脚，但看不到牠的手臂。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 55,
+      "defense": 115,
+      "specialAttack": 100,
+      "specialDefense": 40,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 435
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "蓝色藤状植物缠在一起，看不到本来面目。会缠住接近的物体。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "全身包裹在像海藻一样的藤蔓之中。在行走时这些藤蔓会晃动不停。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "全身被蓝色的蔓藤覆盖，真面目不为人知。据说，它的蔓藤会持续不断地生长。",
+        "zhHant": "身體被藍色的藤蔓裹著，沒有人知道牠的真面目。據說藤蔓會持續不斷生長。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "全身覆盖的蔓藤时刻都细微地持续动着，扰乱对手的精神。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "能用藤蔓缠住会动的东西。因为藤蔓会微妙地晃动，所以被缠住后会感觉很痒。",
+        "zhHant": "會用藤蔓纏住會動的東西。因為藤蔓會微妙地晃動，所以被纏住時會被搔得很癢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "毫无空隙地覆盖住全身的蔓藤在战斗时不停地动，让看到的人感到焦躁。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "被敌人抓住后藤蔓会一下断开。因为完全不疼，所以它会趁那个空当逃走。第二天就能长出新的藤蔓。",
+        "zhHant": "被敵人抓住時藤蔓會斷開。因為完全不會痛，所以牠會趁那個空檔逃走。藤蔓在第二天就會重新長好。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "蓝色藤状植物缠在一起，看不到本来面目。会缠住接近的物体。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "全身包裹在像海藻一样的藤蔓之中。在行走时这些藤蔓会晃动不停。"
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "全身都覆盖着蓝色的藤蔓。至今没人见过它藏在藤蔓下的脸。",
+        "zhHant": "身體被藍色的藤蔓裹著。至今為止還沒有人看過牠藏在藤蔓下的臉孔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "覆盖全身的蓝色藤蔓上还长着更加纤细的毛。摸上去会感觉很痒。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "全身覆盖的蔓藤时刻都细微地持续动着，扰乱对手的精神。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "能用藤蔓缠住会动的东西。因为藤蔓会微妙地晃动，所以被缠住后会感觉很痒。",
+        "zhHant": "會用藤蔓纏住會動的東西。因為藤蔓會微妙地晃動，所以被纏住時會被搔得很癢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "覆盖全身的蓝色藤蔓上还长着更加纤细的毛。摸上去会感觉很痒。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "覆盖有很多蠕动着的藤蔓，因此无法看清它的真面目。蓝色的藤蔓一生都会生长。",
+        "zhHant": "被許多蠕動著的藤蔓覆蓋，因此無法看清牠的真面目。藍色的藤蔓一生都在不斷生長。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "覆盖有很多蠕动着的藤蔓，因此无法看清它的真面目。蓝色的藤蔓一生都会生长。",
+        "zhHant": "被許多蠕動著的藤蔓覆蓋，因此無法看清牠的真面目。藍色的藤蔓一生都在不斷生長。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "能用藤蔓缠住会动的东西。因为藤蔓会微妙地晃动，所以被缠住后会感觉很痒。",
+        "zhHant": "會用藤蔓纏住會動的東西。因為藤蔓會微妙地晃動，所以被纏住時會被搔得很癢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "被敌人抓住后藤蔓会一下断开。因为完全不疼，所以它会趁那个空当逃走。第二天就能长出新的藤蔓。",
+        "zhHant": "被敵人抓住時藤蔓會斷開。因為完全不會痛，所以牠會趁那個空檔逃走。藤蔓在第二天就會重新長好。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "全身被蓝色的蔓藤覆盖，真面目不为人知。据说，它的蔓藤会持续不断地生长。",
+        "zhHant": "身體被藍色的藤蔓裹著，沒有人知道牠的真面目。據說藤蔓會持續不斷生長。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "藤蔓即使断了也能无限生长，里面的真面目是什么样子，直到今天也未被查明。",
+        "zhHant": "藤蔓即使斷了也會繼續無限地生長。藤蔓下的真面目至今仍是個謎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "藤蔓有着独特的香气。在伽勒尔的部分地区被当做香草使用。",
+        "zhHant": "藤蔓散發著獨特的香氣。在伽勒爾的部分地區會被當作香草使用。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "全身都覆盖着蓝色的藤蔓。至今没人见过它藏在藤蔓下的脸。",
+        "zhHant": "身體被藍色的藤蔓裹著。至今為止還沒有人看過牠藏在藤蔓下的臉孔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "全身覆盖着蓝色藤蔓，难以窥见其真身。此藤蔓入口清凉，可作为辛香料使用。",
+        "zhHant": "全身覆蓋著藍色藤蔓，難以窺見其真身。此藤蔓入口清涼，可作為辛香料使用。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "蔓藤怪",
+        "sprite": "114Tangela",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "巨蔓藤",
+        "sprite": "465Tangrowth",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Move",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "tangela-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的蔓藤怪",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "GSC",
+      "region": "美版",
+      "period": "2002年11月1日~2002年11月7日\n2003年1月3日~2003年1月9日",
+      "details": "蛋，光合作用",
+      "contextLabels": [
+        "草"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的蔓藤怪",
+        "5",
+        "主角",
+        "GSC",
+        "美版",
+        "2002年11月1日~2002年11月7日\n2003年1月3日~2003年1月9日",
+        "蛋，光合作用"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "114Tangela Dream.png",
+    "114Tangela Dream 1.png",
+    "114Tangela Dream 2.png",
+    "114Tangela Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 55,
+      "defense": 115,
+      "specialAttack": 100,
+      "specialDefense": 40,
+      "speed": 60
+    },
+    "baseStatTotal": 435,
+    "abilityPool": [
+      "叶绿素",
+      "叶子防守",
+      "再生力"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "蔓藤怪",
+    "sourceName": "0114-tangela.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

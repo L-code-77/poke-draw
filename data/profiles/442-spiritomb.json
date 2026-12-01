@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "spiritomb",
+  "nationalDex": 442,
+  "pageTitle": "花岩怪",
+  "names": {
+    "zh": "花岩怪",
+    "ja": "ミカルゲ",
+    "en": "Spiritomb"
+  },
+  "category": "封印宝可梦",
+  "types": [
+    "ghost",
+    "dark"
+  ],
+  "typeNames": [
+    "幽灵",
+    "恶"
+  ],
+  "heightM": 1,
+  "weightKg": 108,
+  "abilities": [
+    {
+      "name": "压迫感",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "穿透",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "不定形"
+  ],
+  "catchRate": 100,
+  "baseExperience": 168,
+  "eggCycles": 30,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "花岩怪平常的样子就是一块有着图案的{{i|楔石}}，上面有着一团气体状的神秘物质，物质内有着类似嘴巴和眼睛之类的部位。在气状物质的周边还有许多或大或小的圆形图案，平常的时候，这团神秘物质并不会出现，但是当花岩怪要行动时，这团物质就会显现出来。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 92,
+      "defense": 108,
+      "specialAttack": 92,
+      "specialDefense": 108,
+      "speed": 35
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 485
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "１０８个魂魄聚集在一起生成的宝可梦。被绑缚在楔石的裂缝里。",
+        "zhHant": "１０８個靈魂聚集在一起誕生出的寶可夢。被鎖在楔石的裂縫裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "因为５００年前作恶多端，而导致身体被绑缚在楔石的裂缝里。",
+        "zhHant": "因為５００年前作惡多端，導致身體被綁縛在楔石的裂縫裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "总是作恶多端，不料有一天本体被神奇的法术绑缚在了楔石上。",
+        "zhHant": "總是作惡多端，不料有一天本體被神奇法術綁縛到了楔石上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "由１０８个魂魄构成。为了防止再度作恶，而被绑缚在了楔石上。",
+        "zhHant": "由１０８個靈魂構成。為了防止自己再度作惡，而被綁縛到了楔石上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "总是作恶多端，不料有一天本体被神奇的法术绑缚在了楔石上。",
+        "zhHant": "總是作惡多端，不料有一天本體被神奇法術綁縛到了楔石上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "总是作恶多端，不料有一天本体被神奇的法术绑缚在了楔石上。",
+        "zhHant": "總是作惡多端，不料有一天本體被神奇法術綁縛到了楔石上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "１０８个魂魄聚集在一起生成的宝可梦。被绑缚在楔石的裂缝里。",
+        "zhHant": "１０８個靈魂聚集在一起誕生出的寶可夢。被鎖在楔石的裂縫裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "因为５００年前作恶多端，而导致身体被绑缚在楔石的裂缝里。",
+        "zhHant": "因為５００年前作惡多端，導致身體被綁縛在楔石的裂縫裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "１０８个魂魄聚集在一起生成的宝可梦。被绑缚在楔石的裂缝里。",
+        "zhHant": "１０８個靈魂聚集在一起誕生出的寶可夢。被鎖在楔石的裂縫裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "因为５００年前作恶多端，而导致身体被绑缚在楔石的裂缝里。",
+        "zhHant": "因為５００年前作惡多端，導致身體被綁縛在楔石的裂縫裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "由１０８个灵魂聚在一起变成了宝可梦，但似乎有性格恶劣的灵魂混在里面。",
+        "zhHant": "１０８個靈魂聚集在一起成為了寶可夢，但其中似乎混進了壞心眼的靈魂。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "总是作恶多端，于是被使用神奇法术的旅人绑缚在楔石里。",
+        "zhHant": "總是作惡多端，不料有一天被使用神奇法術的旅人綁縛到了楔石上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "１０８个魂魄聚集在一起生成的宝可梦。被绑缚在楔石的裂缝里。",
+        "zhHant": "１０８個靈魂聚集在一起誕生出的寶可夢。被鎖在楔石的裂縫裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "因为５００年前作恶多端，而导致身体被绑缚在楔石的裂缝里。",
+        "zhHant": "因為５００年前作惡多端，導致身體被綁縛在楔石的裂縫裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "由邪恶的念想带来的邪崇之物。据文献记载，此种宝可梦是由一百零八个邪恶灵魂聚集所生。",
+        "zhHant": "由邪惡的念想帶來的邪祟之物。據文獻記載，此種寶可夢是由一百零八個邪惡靈魂聚集所生。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "总是作恶多端，不料有一天本体被神奇的法术绑缚在了楔石上。",
+        "zhHant": "總是作惡多端，不料有一天本體被神奇法術綁縛到了楔石上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "由１０８个魂魄构成。为了防止再度作恶，而被绑缚在了楔石上。",
+        "zhHant": "由１０８個靈魂構成。為了防止自己再度作惡，而被綁縛到了楔石上。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "花岩怪",
+        "sprite": "442Spiritomb",
+        "types": [
+          "ghost",
+          "dark"
+        ],
+        "typeNames": [
+          "幽灵",
+          "恶"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "spiritomb-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "竹兰的花岩怪",
+      "levelText": "61",
+      "originalTrainer": "シロナ",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2013年8月17日~2013年8月18日",
+      "details": "雌性，冷静",
+      "contextLabels": [
+        "幽灵",
+        "恶"
+      ],
+      "fields": [
+        "竹兰的花岩怪",
+        "61",
+        "シロナ",
+        "BWB2W2",
+        "日版",
+        "2013年8月17日~2013年8月18日",
+        "雌性，冷静"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "442Spiritomb Dream.png",
+    "442Spiritomb Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 92,
+      "defense": 108,
+      "specialAttack": 92,
+      "specialDefense": 108,
+      "speed": 35
+    },
+    "baseStatTotal": 485,
+    "abilityPool": [
+      "压迫感",
+      "穿透"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "花岩怪",
+    "sourceName": "0442-spiritomb.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

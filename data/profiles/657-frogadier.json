@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "frogadier",
+  "nationalDex": 657,
+  "pageTitle": "呱头蛙",
+  "names": {
+    "zh": "呱頭蛙",
+    "ja": "ゲコガシラ",
+    "en": "Frogadier"
+  },
+  "category": "泡蛙宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 0.6,
+  "weightKg": 10.9,
+  "abilities": [
+    {
+      "name": "激流",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "变幻自如",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1"
+  ],
+  "catchRate": 45,
+  "baseExperience": 142,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "呱头蛙背部的颜色变深，身形也变得高大纤细起来，它有两条长长的手臂，头部有凸起的部位，而鼻子的部位有两个白点，呱头蛙脖子的部位依然被泡沫所包裹着，看起来就像是套着白色的围巾一般。",
+  "baseStats": {
+    "values": {
+      "hp": 54,
+      "attack": 63,
+      "defense": 52,
+      "specialAttack": 83,
+      "specialDefense": 56,
+      "speed": 97
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 405
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "使用投掷被泡泡包着的小石头的招式。控制力很强，可以击中３０米外的空罐子。",
+        "zhHant": "會使出用泡泡包著小石頭擲出的招式。有著能擊中３０公尺外空罐子的精準度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "灵巧的身体不输给任何人。只需１分钟就能登上超过６００米高的塔顶。",
+        "zhHant": "靈巧的動作不會輸給任何人。只需１分鐘就能登上超過６００公尺高的塔頂。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "使用投掷被泡泡包着的小石头的招式。控制力很强，可以击中３０米外的空罐子。",
+        "zhHant": "會使出用泡泡包著小石頭擲出的招式。有著能擊中３０公尺外空罐子的精準度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "灵巧的身体不输给任何人。只需１分钟就能登上超过６００米高的塔顶。",
+        "zhHant": "靈巧的動作不會輸給任何人。只需１分鐘就能登上超過６００公尺高的塔頂。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "擅长活用地形的战术。投掷被泡泡包着的小石头时百发百中。",
+        "zhHant": "擅長活用地形的戰術。投擲用泡泡包著的小石頭時是百發百中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "指尖能紧贴垂直的墙壁，即使是高楼大厦，它也能轻松登顶。",
+        "zhHant": "指尖能完美貼在垂直的壁面上，即使是高樓大廈也能輕鬆地爬到最頂端。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "灵巧的身体不输给任何人。只需１分钟就能登上超过６００米高的塔顶。",
+        "zhHant": "靈巧的動作不會輸給任何人。只需１分鐘就能登上超過６００公尺高的塔頂。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "呱呱泡蛙",
+        "sprite": "656Froakie",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "呱头蛙",
+        "sprite": "657Frogadier",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "甲贺忍蛙",
+        "sprite": "658Greninja",
+        "types": [
+          "water",
+          "dark"
+        ],
+        "typeNames": [
+          "水",
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "657Frogadier Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 54,
+      "attack": 63,
+      "defense": 52,
+      "specialAttack": 83,
+      "specialDefense": 56,
+      "speed": 97
+    },
+    "baseStatTotal": 405,
+    "abilityPool": [
+      "激流",
+      "变幻自如"
+    ],
+    "speciesTags": [
+      "starter"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "呱头蛙",
+    "sourceName": "0657-frogadier.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "scovillain",
+  "nationalDex": 952,
+  "pageTitle": "狠辣椒",
+  "names": {
+    "zh": "狠辣椒",
+    "ja": "スコヴィラン",
+    "en": "Scovillain"
+  },
+  "category": "热辣宝可梦",
+  "types": [
+    "grass",
+    "fire"
+  ],
+  "typeNames": [
+    "草",
+    "火"
+  ],
+  "heightM": 0.9,
+  "weightKg": 15,
+  "abilities": [
+    {
+      "name": "叶绿素",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "不眠",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "心情不定",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物"
+  ],
+  "catchRate": 75,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "狠辣椒虽然２颗头的性格迥异，擅长的战斗方式也不同，但战斗时却能默契配合。绿色的头会变得凶暴，是因为脑部受到了辣味成分的刺激，一旦暴怒起来就会一发不可收拾。它会把辣味成分转换成火之能量，然后从红色的头朝四周发射出辣到爆炸的火焰。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 108,
+      "defense": 65,
+      "specialAttack": 108,
+      "specialDefense": 65,
+      "speed": 75
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 486
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "把辣味成分转换成火之能量，然后从红色的头朝四周发射出辣到爆炸的火焰。",
+        "zhHant": "會把辣味成分轉換成火之能量，然後從紅色的頭朝著四周噴灑出辣到爆炸的火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "绿色的头会变得凶暴，是因为脑部受到了辣味成分的刺激。一旦暴怒起来就会一发不可收拾。",
+        "zhHant": "綠色的頭因為腦部受到了辣味成分的刺激而變得凶暴。一旦暴怒起來就會一發不可收拾。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "虽然２颗头的性格迥异，擅长的战斗方式也不同，但战斗时却能默契配合。",
+        "zhHant": "２顆頭雖然性格迥異，擅長的戰鬥方式也不同，但戰鬥時配合得天衣無縫。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "热辣娃",
+        "sprite": "951Capsakid",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "狠辣椒",
+        "sprite": "952Scovillain",
+        "types": [
+          "grass",
+          "fire"
+        ],
+        "typeNames": [
+          "草",
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Item",
+          "level": null,
+          "item": "火之石",
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "952Scovillain.png",
+    "952Scovillain-Mega.png",
+    "952Scovillain Dream.png",
+    "952Scovillain Dream 1.png",
+    "952Scovillain-Mega Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 108,
+      "defense": 65,
+      "specialAttack": 108,
+      "specialDefense": 65,
+      "speed": 75
+    },
+    "baseStatTotal": 486,
+    "abilityPool": [
+      "叶绿素",
+      "不眠",
+      "心情不定"
+    ],
+    "speciesTags": [
+      "mega-evolution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "狠辣椒",
+    "sourceName": "0952-scovillain.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

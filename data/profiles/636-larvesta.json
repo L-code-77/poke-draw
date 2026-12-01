@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "larvesta",
+  "nationalDex": 636,
+  "pageTitle": "燃烧虫",
+  "names": {
+    "zh": "燃燒蟲",
+    "ja": "メラルバ",
+    "en": "Larvesta"
+  },
+  "category": "火炬宝可梦",
+  "types": [
+    "bug",
+    "fire"
+  ],
+  "typeNames": [
+    "虫",
+    "火"
+  ],
+  "heightM": 1.1,
+  "weightKg": 28.8,
+  "abilities": [
+    {
+      "name": "火焰之躯",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "蟲之預感",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 45,
+  "baseExperience": 72,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "燃烧虫形似蛾幼虫，双眼呈蓝色，头部环绕着五根略带弯曲的红色触角。牠长有三对黑色足，头部和上半身被白色绒毛包裹，下半身呈棕色。",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 85,
+      "defense": 55,
+      "specialAttack": 50,
+      "specialDefense": 55,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 360
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "一直以来人们都相信它是从太阳中诞生出来的宝可梦。进化时会被火焰包裹住全身。",
+        "zhHant": "長久以來被相信是從太陽裡誕生的寶可夢。進化時全身會被火焰包覆。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "栖息在火山脚下。从５只角喷出火焰，击退来袭的敌人。",
+        "zhHant": "棲息在火山的山腳下。會從５隻角噴出火焰，擊退襲來的敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "据说是从太阳中诞生出来的。进化时，会用从角喷出的火焰包裹住全身。",
+        "zhHant": "據說是從太陽裡誕生的。進化時會用角上噴出的火焰包裹全身。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "据说是从太阳中诞生出来的。进化时，会用从角喷出的火焰包裹住全身。",
+        "zhHant": "據說是從太陽裡誕生的。進化時會用角上噴出的火焰包裹全身。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "栖息在火山脚下。从５只角喷出火焰，击退来袭的敌人。",
+        "zhHant": "棲息在火山的山腳下。會從５隻角噴出火焰，擊退襲來的敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "据说是从太阳中诞生出来的。进化时，会用从角喷出的火焰包裹住全身。",
+        "zhHant": "據說是從太陽裡誕生的。進化時會用角上噴出的火焰包裹全身。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "栖息在火山脚下。从５只角喷出火焰，击退来袭的敌人。",
+        "zhHant": "棲息在火山的山腳下。會從５隻角噴出火焰，擊退襲來的敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "从５只角中喷出火焰与对手战斗。那温度最高可达３０００度。",
+        "zhHant": "從５根角中噴出火焰與對手戰鬥。火焰的溫度最高可達３０００度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "使用火焰保护身体。过去的人们相信它的巢穴在太阳上。",
+        "zhHant": "會用火焰保護自己。過去的人們相信牠的巢在太陽上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "很久很久以前，人们相信燃烧虫是从太阳上落下来的。",
+        "zhHant": "遠古時代的人們相信燃燒蟲是從太陽上摔下來的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "全身都相当温暖。会从角的尖端喷出火焰，借此威吓天敌或猎物。",
+        "zhHant": "全身都相當溫暖。會從角的尖端噴出火來威嚇天敵或獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "过去被称为盗日幼虫。从角喷出来的火焰就连铁板都能烧断。",
+        "zhHant": "過去被稱為盜日幼蟲。從角噴出來的火焰，就連鐵板都能燒斷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "在遥远的过去曾被信奉成太阳的使者，但却因为常常引发森林大火而被人们疏远。",
+        "zhHant": "在遙遠的過去曾被信奉成太陽的使者，但卻因為常常引發森林大火而遭人們疏遠。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "燃烧虫",
+        "sprite": "636Larvesta",
+        "types": [
+          "bug",
+          "fire"
+        ],
+        "typeNames": [
+          "虫",
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "火神蛾",
+        "sprite": "637Volcarona",
+        "types": [
+          "bug",
+          "fire"
+        ],
+        "typeNames": [
+          "虫",
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 59,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "636Larvesta Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 85,
+      "defense": 55,
+      "specialAttack": 50,
+      "specialDefense": 55,
+      "speed": 60
+    },
+    "baseStatTotal": 360,
+    "abilityPool": [
+      "火焰之躯",
+      "蟲之預感"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "燃烧虫",
+    "sourceName": "0636-larvesta.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

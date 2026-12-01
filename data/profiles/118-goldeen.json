@@ -1,0 +1,411 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "goldeen",
+  "nationalDex": 118,
+  "pageTitle": "角金鱼",
+  "names": {
+    "zh": "角金鱼",
+    "ja": "トサキント",
+    "en": "Goldeen"
+  },
+  "category": "金鱼宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 0.6,
+  "weightKg": 15,
+  "abilities": [
+    {
+      "name": "悠游自如",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "水幕",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "避雷针",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中2"
+  ],
+  "catchRate": 225,
+  "baseExperience": 111,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "角金鱼身体大部分为白色，肢体连接处为红色。它的头顶上有着尖利的角，雄性的角更长。牠有着粉色的嘴唇，身体两侧有鳍，尾巴呈波浪状。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 67,
+      "defense": 60,
+      "specialAttack": 35,
+      "specialDefense": 50,
+      "speed": 63
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 320
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "背鳍和尾鳍像肌肉那样发达。能够以５节的速度在水中游泳。",
+        "zhHant": "背鰭和尾鰭像肌肉那樣發達。能夠以５節的速度在水中游泳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "游泳时，尾鳍会像裙摆一样优雅地摇曳，因此被称为水中的女王。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "到了产卵期你就可以看到成群的角金鱼逆流而行或是攀登瀑布。",
+        "zhHant": "每到角金魚產卵的時期，就能看見牠們成群結隊從河川和瀑布逆流而上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "会优雅地摇摆背鳍、胸鳍和尾鳍，所以被称之为水中的舞者。",
+        "zhHant": "會優雅地搖擺背鰭、胸鰭和尾鰭，所以被稱為水中的舞者。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在水流湍急的河里也能以5节的速度迅猛地逆流而上。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "到了产卵期，就会为了结成对而在水中轻快地来回游动。"
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "它是会在水中优雅地摇摆绚丽鱼鳍的宝可梦。但要是疏忽大意，就会受到它角的猛烈刺击。",
+        "zhHant": "在水中優雅地搖擺美麗魚鰭的寶可夢。但如果因此對牠掉以輕心，就會被牠的角猛烈刺擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "非常喜欢在河流或池塘里游动，要是把它放入水槽之类的话，就算是厚厚的玻璃，它也能用角一击撞碎后逃走。",
+        "zhHant": "最喜歡在河流或池塘中游動。要是把牠放進水槽之類的地方，就算是厚厚的玻璃牠也能用角一擊撞破然後逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "到了春天，角金鱼群会登上瀑布朝着上游游去。独角的攻击很强烈。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "背鳍和尾鳍像肌肉那样发达。能够以５节的速度在水中游泳。",
+        "zhHant": "背鰭和尾鰭像肌肉那樣發達。能夠以５節的速度在水中游泳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "游泳时，尾鳍会像裙摆一样优雅地摇曳，因此被称为水中的女王。"
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "像裙子一样摇摆着尾鳍优雅游动的样子，简直就像水中的女王。",
+        "zhHant": "搖擺著如同裙子般的尾鰭優雅游動的樣子，看起來簡直就是水中的女王。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "能以５节的速度游动。感到自身有危险的话，就会用尖锐的角反击。",
+        "zhHant": "能以５節的速度游動。感到自身有危險的時候，會用尖銳的角來反擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "虽然飘曳着美丽的鳍的泳姿非常华丽，但也可以用角使出强有力的刺击。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "会优雅地摇摆背鳍、胸鳍和尾鳍，所以被称之为水中的舞者。",
+        "zhHant": "會優雅地搖擺背鰭、胸鰭和尾鰭，所以被稱為水中的舞者。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在水流湍急的河里也能以5节的速度迅猛地逆流而上。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "虽然飘曳着美丽的鳍的泳姿非常华丽，但也可以用角使出强有力的刺击。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "虽然飘曳着美丽的鳍的泳姿非常华丽，但也可以用角使出强有力的刺击。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "能以５节的速度游动。感到自身有危险的话，就会用尖锐的角反击。",
+        "zhHant": "能以５節的速度游動。感到自身有危險的時候，會用尖銳的角來反擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会优雅地摇摆背鳍、胸鳍和尾鳍，所以被称之为水中的舞者。",
+        "zhHant": "會優雅地搖擺背鰭、胸鰭和尾鰭，所以被稱為水中的舞者。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "它是会在水中优雅地摇摆绚丽鱼鳍的宝可梦。但要是疏忽大意，就会受到它的角的猛烈刺击。",
+        "zhHant": "在水中優雅地搖擺美麗魚鰭的寶可夢。但如果因此對牠掉以輕心，就會被牠的角猛烈刺擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "非常喜欢在河流或池塘里游动，要是把它放入水槽之类的话，就算是厚厚的玻璃，它也能用角一击撞碎后逃走。",
+        "zhHant": "最喜歡在河流或池塘中游動。要是把牠放進水槽之類的地方，就算是厚厚的玻璃牠也能用角一擊撞破然後逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "天气变得暖和之后，就会成群结队溯流而上。那画面正如告知春天的风景诗。",
+        "zhHant": "天氣變得暖和之後，就會成群結隊溯流而上。那畫面正如宣告春天來臨的風景詩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "被角的长度和鱼鳍的美丽而迷住，只培育角金鱼的风雅训练家也是很多的。",
+        "zhHant": "被角的長度和魚鰭的美麗所迷住，因而只培育角金魚的風雅訓練家也是很多的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "虽然漂亮的尾鳍是其特征，但角金鱼之间好像会比谁的角更粗更尖锐。",
+        "zhHant": "特徵是美麗的尾鰭，但角金魚們之間競爭的似乎是角的粗細和尖銳度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "会飘飘然地摇摆着像裙子一样的鱼鳍游动，所以它被称为水中公主。",
+        "zhHant": "會輕飄飄地搖擺著像裙子一樣的鰭來游動，所以牠被稱為水中公主。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "到了产卵期你就可以看到成群的角金鱼逆流而行或是攀登瀑布。",
+        "zhHant": "每到角金魚產卵的時期，就能看見牠們成群結隊從河川和瀑布逆流而上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会优雅地摇摆背鳍、胸鳍和尾鳍，所以被称之为水中的舞者。",
+        "zhHant": "會優雅地搖擺背鰭、胸鰭和尾鰭，所以被稱為水中的舞者。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "背鳍和尾鳍像肌肉那样发达。能够以５节的速度在水中游泳。",
+        "zhHant": "背鰭和尾鰭像肌肉那樣發達。能夠以５節的速度在水中游泳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "像裙子一样摇摆着尾鳍优雅游动的样子，简直就像水中的女王。",
+        "zhHant": "搖擺著如同裙子般的尾鰭優雅游動的樣子，看起來簡直就是水中的女王。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "能以５节的速度游动。感到自身有危险的话，就会用尖锐的角反击。",
+        "zhHant": "能以５節的速度游動。感到自身有危險的時候，會用尖銳的角來反擊。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "角金鱼",
+        "sprite": "118Goldeen",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "金鱼王",
+        "sprite": "119Seaking",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 33,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "goldeen-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的角金鱼",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "GSC",
+      "region": "美版",
+      "period": "2002年6月8日~2002年6月21日\n2002年11月8日~2002年11月14日\n2003年1月24日~2003年1月30日",
+      "details": "蛋，剑舞",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的角金鱼",
+        "5",
+        "主角",
+        "GSC",
+        "美版",
+        "2002年6月8日~2002年6月21日\n2002年11月8日~2002年11月14日\n2003年1月24日~2003年1月30日",
+        "蛋，剑舞"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "118Goldeen Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 67,
+      "defense": 60,
+      "specialAttack": 35,
+      "specialDefense": 50,
+      "speed": 63
+    },
+    "baseStatTotal": 320,
+    "abilityPool": [
+      "悠游自如",
+      "水幕",
+      "避雷针"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "角金鱼",
+    "sourceName": "0118-goldeen.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

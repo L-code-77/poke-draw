@@ -1,0 +1,354 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "aipom",
+  "nationalDex": 190,
+  "pageTitle": "长尾怪手",
+  "names": {
+    "zh": "长尾怪手",
+    "ja": "エイパム",
+    "en": "Aipom"
+  },
+  "category": "长尾宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 0.8,
+  "weightKg": 11.5,
+  "abilities": [
+    {
+      "name": "逃跑",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "捡拾",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "连续攻击",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 94,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "长尾怪手的身体大部分是紫色的，耳朵内部、脸部、腹部、脚底与尾巴末端则是米色的。它的头上长着一根毛，雌性长尾怪手头顶的毛更長。",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 70,
+      "defense": 55,
+      "specialAttack": 40,
+      "specialDefense": 55,
+      "speed": 85
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 360
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "会仅靠有力的尾巴倒挂在树枝上来支撑身体。",
+        "zhHant": "能夠只靠有力的尾巴倒掛在樹枝上來支撐身體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "生活在高高的树上。在树枝间跳跃移动时，会用尾巴巧妙地保持平衡。",
+        "zhHant": "生活在高高的樹上。在樹枝間跳躍移動時，會用尾巴巧妙地保持平衡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "用尾巴悬吊在树枝上。要跳跃到下一个树枝去的时候会利用身体的反作用力。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "在用灵活的尾巴前端代替手掌后，双手反而变得不怎么灵活了。",
+        "zhHant": "一直用動作靈活的尾巴前端來代替手掌，結果雙手反而變得不太靈活的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "生活在高高的树上。在树枝间跳跃移动时，会用尾巴巧妙地保持平衡。",
+        "zhHant": "生活在高高的樹上。在樹枝間跳躍移動時，會用尾巴巧妙地保持平衡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "会仅靠有力的尾巴倒挂在树枝上来支撑身体。",
+        "zhHant": "能夠只靠有力的尾巴倒掛在樹枝上來支撐身體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "会用尾巴摘取伸长了手也够不着的树枝上的水果。它的尾巴比手还要灵活。",
+        "zhHant": "尾巴能用來摘取伸長了手也搆不著的樹枝上的水果，比真正的手臂還要靈活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "栖息在大树上。在睡觉时为了不从树上掉下来，会用尾巴卷住树干。",
+        "zhHant": "生活在巨大的樹上。為了避免自己在睡覺時從樹上掉下來，睡前會先用尾巴捲住樹幹。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "会巧妙地控制比手活动得还随心所欲的尾巴，并在高高的树上生活。",
+        "zhHant": "會巧妙地操縱比雙手還靈活的尾巴，生活在高高的樹上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "会仅靠有力的尾巴倒挂在树枝上来支撑身体。",
+        "zhHant": "能夠只靠有力的尾巴倒掛在樹枝上來支撐身體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "生活在高高的树上。在树枝间跳跃移动时，会用尾巴巧妙地保持平衡。",
+        "zhHant": "生活在高高的樹上。在樹枝間跳躍移動時，會用尾巴巧妙地保持平衡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会巧妙地控制比手活动得还随心所欲的尾巴，并在高高的树上生活。",
+        "zhHant": "會巧妙地操縱比雙手還靈活的尾巴，生活在高高的樹上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会巧妙地控制比手活动得还随心所欲的尾巴，并在高高的树上生活。",
+        "zhHant": "會巧妙地操縱比雙手還靈活的尾巴，生活在高高的樹上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "生活在高高的树上。在树枝间跳跃移动时，会用尾巴巧妙地保持平衡。",
+        "zhHant": "生活在高高的樹上。在樹枝間跳躍移動時，會用尾巴巧妙地保持平衡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会仅靠有力的尾巴倒挂在树枝上来支撑身体。",
+        "zhHant": "能夠只靠有力的尾巴倒掛在樹枝上來支撐身體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "在用灵活的尾巴前端代替手掌后，双手反而变得不怎么灵活了。",
+        "zhHant": "一直用動作靈活的尾巴前端來代替手掌，結果雙手反而變得不太靈活的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "习惯用尾巴做各种事情后，手就变得不怎么灵活了。会在很高的树上筑巢。",
+        "zhHant": "習慣了用尾巴做各種事之後，雙手就變得不怎麼靈活了。會在很高的樹上築巢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "会从树上寻找猎物。发现喜食的甜竹竹后，就会兴奋地飞扑过去。",
+        "zhHant": "會從樹上尋找獵物。只要發現自己愛吃的甜竹竹，就會興奮地飛撲過去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "会用尾巴摘取伸长了手也够不着的树枝上的水果。它的尾巴比手还要灵活。",
+        "zhHant": "尾巴能用來摘取伸長了手也搆不著的樹枝上的水果，比真正的手臂還要靈活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "栖息在大树上。在睡觉时为了不从树上掉下来，会用尾巴卷住树干。",
+        "zhHant": "生活在巨大的樹上。為了避免自己在睡覺時從樹上掉下來，睡前會先用尾巴捲住樹幹。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "拥有如同手掌般灵活的尾巴。栖息在树上，有古书将其叙述为只有一只手的奇妙宝可梦。",
+        "zhHant": "擁有如同手掌般靈活的尾巴。棲息在樹上，有古書將其敘述為只有一隻手的奇妙寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "生活在高高的树上。在树枝间跳跃移动时，会用尾巴巧妙地保持平衡。",
+        "zhHant": "生活在高高的樹上。在樹枝間跳躍移動時，會用尾巴巧妙地保持平衡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会巧妙地控制比手活动得还随心所欲的尾巴，并在高高的树上生活。",
+        "zhHant": "會巧妙地操縱比雙手還靈活的尾巴，生活在高高的樹上。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "长尾怪手",
+        "sprite": "190Aipom",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "双尾怪手",
+        "sprite": "424Ambipom",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Move",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "aipom-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Gotta Catch 'Em All第六期的长尾怪手",
+      "levelText": "10",
+      "originalTrainer": "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年4月22日~2006年5月7日",
+      "details": "雄性",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "Gotta Catch 'Em All第六期的长尾怪手",
+        "10",
+        "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年4月22日~2006年5月7日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "190Aipom Dream.png",
+    "190Aipom Dream 1.png",
+    "190Aipom Dream 2.png",
+    "190Aipom Dream 3.png",
+    "190Aipom Dream 4.png",
+    "190Aipom Dream 5.png",
+    "190Aipom Dream 6.png",
+    "190Aipom Dream 7.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 70,
+      "defense": 55,
+      "specialAttack": 40,
+      "specialDefense": 55,
+      "speed": 85
+    },
+    "baseStatTotal": 360,
+    "abilityPool": [
+      "逃跑",
+      "捡拾",
+      "连续攻击"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "长尾怪手",
+    "sourceName": "0190-aipom.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

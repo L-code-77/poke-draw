@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "squawkabilly",
+  "nationalDex": 931,
+  "pageTitle": "怒鹦哥",
+  "names": {
+    "zh": "怒鸚哥",
+    "ja": "イキリンコ",
+    "en": "Squawkabilly"
+  },
+  "category": "鹦鹉宝可梦",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "typeNames": [
+    "一般",
+    "飞行"
+  ],
+  "heightM": 0.6,
+  "weightKg": 2.4,
+  "abilities": [
+    {
+      "name": "威吓",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "活力",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "毅力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 190,
+  "baseExperience": null,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "怒鹦哥喜欢栖息在街道上，会以羽毛的颜色来组队，然后展开领地之争。它还会与小箭雀争地盘，而在街上展开大混战。它不擅长单独行动，庞大的队里成员能超过50只，觅食时会在街上或森林里吵吵闹闹地四处盘旋。它的凝聚力很强，靠着与伙伴互相合作而生存了下来。它的性情和战斗方式都很粗暴，会冲进对手的怀里，用自己的肉身发动攻击。",
+  "baseStats": {
+    "values": {
+      "hp": 82,
+      "attack": 96,
+      "defense": 51,
+      "specialAttack": 45,
+      "specialDefense": 51,
+      "speed": 92
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 417
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "喜欢栖息在街道上。会以羽毛的颜色来组队，然后展开领地之争。",
+        "zhHant": "喜歡棲息在街上。會以羽毛的顏色組隊，展開爭奪地盤之戰。",
+        "plain": "（绿羽毛）（蓝羽毛）（黄羽毛）（白羽毛）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "拥有绿色羽毛的怒鹦哥势力最为庞大。在觅食时段的早晨和夜晚会非常吵。",
+        "zhHant": "綠色羽毛的怒鸚哥勢力最為龐大。在覓食時段的早晨和夜晚會非常吵鬧。",
+        "plain": "（绿羽毛）（蓝羽毛）（黄羽毛）（白羽毛）"
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会根据羽毛的颜色来组队。绿色比其他颜色更易遗传，因此个体数很多。",
+        "zhHant": "會根據羽毛的顏色組成群體。綠色比其他顏色容易遺傳，因此個體數多。",
+        "plain": "（绿羽毛）（蓝羽毛）（黄羽毛）（白羽毛）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "怒鹦哥",
+        "sprite": "931Squawkabilly-Green",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "931Squawkabilly-Green.png",
+    "931Squawkabilly-Blue Dream.png",
+    "931Squawkabilly-Yellow Dream.png",
+    "931Squawkabilly-White Dream.png",
+    "931Squawkabilly-Blue Dream 1.png",
+    "931Squawkabilly-Blue Dream 2.png",
+    "931Squawkabilly-Blue Dream 3.png",
+    "931Squawkabilly-Blue Dream 4.png",
+    "931Squawkabilly-Blue Dream 5.png",
+    "931Squawkabilly-Green Dream.png",
+    "931Squawkabilly-Green Dream 1.png",
+    "931Squawkabilly-Green Dream 2.png",
+    "931Squawkabilly-Green Dream 3.png",
+    "931Squawkabilly-Green Dream 4.png",
+    "931Squawkabilly-Green Dream 5.png",
+    "931Squawkabilly-White Dream 1.png",
+    "931Squawkabilly-White Dream 2.png",
+    "931Squawkabilly-White Dream 3.png",
+    "931Squawkabilly-White Dream 4.png",
+    "931Squawkabilly-White Dream 5.png",
+    "931Squawkabilly-Yerllow Dream.png",
+    "931Squawkabilly-Yerllow Dream 1.png",
+    "931Squawkabilly-Yerllow Dream 2.png",
+    "931Squawkabilly-Yerllow Dream 3.png",
+    "931Squawkabilly-Yerllow Dream 4.png",
+    "931Squawkabilly-Yerllow Dream 5.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 82,
+      "attack": 96,
+      "defense": 51,
+      "specialAttack": 45,
+      "specialDefense": 51,
+      "speed": 92
+    },
+    "baseStatTotal": 417,
+    "abilityPool": [
+      "威吓",
+      "活力",
+      "毅力"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "怒鹦哥",
+    "sourceName": "0931-squawkabilly.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

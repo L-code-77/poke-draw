@@ -1,0 +1,244 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "munna",
+  "nationalDex": 517,
+  "pageTitle": "食梦梦",
+  "names": {
+    "zh": "食梦梦",
+    "ja": "ムンナ",
+    "en": "Munna"
+  },
+  "category": "食梦宝可梦",
+  "types": [
+    "psychic"
+  ],
+  "typeNames": [
+    "超能力"
+  ],
+  "heightM": 0.6,
+  "weightKg": 23.3,
+  "abilities": [
+    {
+      "name": "预知梦",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "同步",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "心灵感应",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 190,
+  "baseExperience": 58,
+  "eggCycles": 10,
+  "genderCode": 127,
+  "color": "粉红",
+  "summary": "食梦梦是一種形態近似椭圆球状的宝可梦，全身上下呈淡雅的浅粉色。食梦梦有一双红色的闪亮大眼睛，两根黑色的短短的睫毛轻轻翘起。眼睛下方是{{wp|貘}}一般的嘴，腹部有四隻短短的小脚。食梦梦身上有三朵花形的团纹，最大的那朵在其後背的最高点，其余两朵分别在尾部和后腹右侧；这种花朵图案呈五瓣，花瓣为淡紫色，而花蕊处的正中心为比它肤色更深一点的粉红色。",
+  "baseStats": {
+    "values": {
+      "hp": 76,
+      "attack": 25,
+      "defense": 45,
+      "specialAttack": 67,
+      "specialDefense": 55,
+      "speed": 24
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 292
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "总是飘浮在空中。如果被食梦梦吃掉了梦，就会忘记梦的内容。",
+        "zhHant": "總是飄浮在空中。要是被食夢夢吃掉了夢，就會忘記夢的內容。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "会吃掉人和宝可梦做的梦。如果吃了快乐的梦，就会吐出粉红色的烟雾来。",
+        "zhHant": "會吃掉人類或寶可夢作的夢。吃下快樂的夢時，就會吐出粉紅色的煙霧。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会出现在为恶梦所苦的宝可梦和人的面前，吃掉那个恶梦。",
+        "zhHant": "會出現在受惡夢所困的寶可夢或人類面前，把那個惡夢吃掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会出现在为恶梦所苦的宝可梦和人的面前，吃掉那个恶梦。",
+        "zhHant": "會出現在受惡夢所困的寶可夢或人類面前，把那個惡夢吃掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会吃掉人和宝可梦做的梦。如果吃了快乐的梦，就会吐出粉红色的烟雾来。",
+        "zhHant": "會吃掉人類或寶可夢作的夢。吃下快樂的夢時，就會吐出粉紅色的煙霧。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会出现在为恶梦所苦的宝可梦和人的面前，吃掉那个恶梦。",
+        "zhHant": "會出現在受惡夢所困的寶可夢或人類面前，把那個惡夢吃掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会吃掉人和宝可梦做的梦。如果吃了快乐的梦，就会吐出粉红色的烟雾来。",
+        "zhHant": "會吃掉人類或寶可夢作的夢。吃下快樂的夢時，就會吐出粉紅色的煙霧。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会在深夜出现在枕头边。在吃梦的时候，身上的花纹会微微发亮。",
+        "zhHant": "會在深夜出現在枕頭邊。在吃夢的時候，身上的花紋會微微發亮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "在吃掉梦之后会吐出烟雾。吃了快乐的梦时，烟雾是粉红色的；如果是噩梦，烟雾则是黑灰色的。",
+        "zhHant": "在吃掉夢之後會吐出煙霧。吃了快樂的夢時，煙霧是粉紅色的；如果是惡夢，煙霧則是黑灰色的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会吃掉人和宝可梦做的梦。如果吃了快乐的梦，就会吐出粉红色的烟雾来。",
+        "zhHant": "會吃掉人類或寶可夢作的夢。吃下快樂的夢時，就會吐出粉紅色的煙霧。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "食梦梦",
+        "sprite": "517Munna",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "梦梦蚀",
+        "sprite": "518Musharna",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "munna-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "PGL的食梦梦",
+      "levelText": "39",
+      "originalTrainer": "マコモ\nFennel\nOryse\nProf. Oryza\nVivian\nZania\n주리",
+      "games": "MUM",
+      "region": "所有版本",
+      "period": "2019年11月26日~2020年2月24日",
+      "details": "雌性，心灵感应",
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "PGL的食梦梦",
+        "39",
+        "マコモ\nFennel\nOryse\nProf. Oryza\nVivian\nZania\n주리",
+        "MUM",
+        "所有版本",
+        "2019年11月26日~2020年2月24日",
+        "雌性，心灵感应"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "517Munna Dream.png",
+    "517Munna Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 76,
+      "attack": 25,
+      "defense": 45,
+      "specialAttack": 67,
+      "specialDefense": 55,
+      "speed": 24
+    },
+    "baseStatTotal": 292,
+    "abilityPool": [
+      "预知梦",
+      "同步",
+      "心灵感应"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "食梦梦",
+    "sourceName": "0517-munna.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

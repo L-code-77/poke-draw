@@ -1,0 +1,337 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "slowking",
+  "nationalDex": 199,
+  "pageTitle": "呆呆王",
+  "names": {
+    "zh": "呆呆王",
+    "ja": "ヤドキング",
+    "en": "Slowking"
+  },
+  "category": "王者宝可梦",
+  "types": [
+    "water",
+    "psychic"
+  ],
+  "typeNames": [
+    "水",
+    "超能力"
+  ],
+  "heightM": 2,
+  "weightKg": 79.5,
+  "abilities": [
+    {
+      "name": "迟钝",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "我行我素",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "再生力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "水中1"
+  ],
+  "catchRate": 70,
+  "baseExperience": 164,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "粉红",
+  "summary": "呆呆王進化後改由雙足站立，脖子上圍有橘白相間類似雨傘的構造。头上的大舌贝的眼睛在背后，大舌贝的反面有一個紅色類似寶石的構造。伽勒尔的呆呆王脖子上圍有紫灰相間類似雨傘的構造。头上的大舌贝身上散布着若干紫色斑点，它的体积比原来的要更大一点，覆盖了呆呆王本来的眼睛，大舌贝原来在背后的眼睛转移到前面，在眼睛的上面有一个绿色的类似宝石的构造，大舌贝左右两侧各伸出一个类似角的构造。伽勒尔呆呆王的双手和尾巴的末端变成紫色。",
+  "baseStats": {
+    "values": {
+      "hp": 95,
+      "attack": 75,
+      "defense": 80,
+      "specialAttack": 100,
+      "specialDefense": 110,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 490
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "虽然每天都在为解开世界上的谜团进行着研究，但把头上的大舌贝摘掉后，好像就会把研究成果忘得一干二净。",
+        "zhHant": "雖然每天都為了解開世界上的謎團進行著研究，但把頭上的大舌貝摘掉後，好像就會把研究成果忘得一乾二淨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "因被咬时渗入大脑的毒素而令非凡能力觉醒的呆呆兽。",
+        "zhHant": "受到被咬時滲入大腦的毒素影響，使得非凡能力覺醒的呆呆獸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "有着非凡的智慧和灵感。不论何时都会不慌不忙，一副悠然自得的样子。",
+        "zhHant": "有著非凡的智慧和靈感。不論何時都不慌不忙，一副悠然自得的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "有着非凡的智慧和灵感。不论何时都会不慌不忙，一副悠然自得的样子。",
+        "zhHant": "有著非凡的智慧和靈感。不論何時都不慌不忙，一副悠然自得的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "因被咬时渗入大脑的毒素而令非凡能力觉醒的呆呆兽。",
+        "zhHant": "受到被咬時滲入大腦的毒素影響，使得非凡能力覺醒的呆呆獸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "打哈欠的时候，咬在脑袋上的大舌贝就会注入毒素，令智慧提升。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "被大舌贝咬到脑袋之后得到了能和获诺贝尔奖的科学家相提并论的智慧。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "有着非凡的智慧和灵感。不论何时都会不慌不忙，一副悠然自得的样子。",
+        "zhHant": "有著非凡的智慧和靈感。不論何時都不慌不忙，一副悠然自得的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "因被咬时渗入大脑的毒素而令非凡能力觉醒的呆呆兽。",
+        "zhHant": "受到被咬時滲入大腦的毒素影響，使得非凡能力覺醒的呆呆獸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "被大舌贝咬到脑袋之后得到了能和获诺贝尔奖的科学家相提并论的智慧。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "被大舌贝咬到脑袋之后得到了能和获诺贝尔奖的科学家相提并论的智慧。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "有着非凡的智慧和灵感。不论何时都会不慌不忙，一副悠然自得的样子。",
+        "zhHant": "有著非凡的智慧和靈感。不論何時都不慌不忙，一副悠然自得的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "因被咬时渗入大脑的毒素而令非凡能力觉醒的呆呆兽。",
+        "zhHant": "受到被咬時滲入大腦的毒素影響，使得非凡能力覺醒的呆呆獸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "虽然每天都在为解开世界上的谜团进行着研究，但把头上的大舌贝摘掉后，好像就会把研究成果忘得一干二净。",
+        "zhHant": "雖然每天都為了解開世界上的謎團進行著研究，但把頭上的大舌貝摘掉後，好像就會把研究成果忘得一乾二淨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "受被咬到的毒素影响，拥有天才的头脑。能自由自在地操纵精神力量。",
+        "zhHant": "受被咬到時的毒素影響，擁有天才的頭腦。能自由自在地操縱精神力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "迷路就问呆呆王，也有地区流传着这样的俗语，可见它因聪明而广为人知。",
+        "zhHant": "迷路就問呆呆王，也有地區流傳著這樣的俗語，可見牠因聰明而廣為人知。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "脑海中经常会涌现出一些像是改变世界的想法，但不久后会依次忘记。",
+        "zhHant": "腦海中不停湧現各種足以改變世界的點子，但牠馬上就會忘了那些點子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "被称为大海的贤者。虽然会去和智挥猩比拼智力，但结果多是不分上下。",
+        "zhHant": "被稱為大海的賢者。會與智揮猩比拼智力，但結果大多是不分上下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "大舌贝的毒素流遍了呆呆兽的脑子，奇迹般地唤醒了它潜在的智慧。",
+        "zhHant": "大舌貝的毒素竄遍了呆呆獸的大腦，奇蹟似地使牠潛藏的智能覺醒了。",
+        "plain": "（伽勒爾的樣子）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "虽然无论向呆呆王提出什么难题它都会帮忙解决，但是谁都无法理解它的语言。",
+        "zhHant": "只要開口提問，任何難題牠都會幫忙解開，但是無人能夠理解呆呆王的語言。",
+        "plain": "（伽勒爾的樣子）"
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "被大舌贝咬到后，它的智力上升到了与世界顶级科学家相媲美的水准。",
+        "zhHant": "因為被大舌貝咬到，使牠獲得了媲美世界頂尖科學家的智能。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "因被咬时渗入大脑的毒素而令非凡能力觉醒的呆呆兽。",
+        "zhHant": "受到被咬時滲入大腦的毒素影響，使得非凡能力覺醒的呆呆獸。",
+        "plain": "（伽勒爾的样子）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "有着非凡的智慧和灵感。不论何时都会不慌不忙，一副悠然自得的样子。",
+        "zhHant": "有著非凡的智慧和靈感。不論何時都不慌不忙，一副悠然自得的樣子。",
+        "plain": "（伽勒爾的样子）"
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "有着非凡的智慧和灵感。不论何时都会不慌不忙，一副悠然自得的样子。",
+        "zhHant": "有著非凡的智慧和靈感。不論何時都不慌不忙，一副悠然自得的樣子。",
+        "plain": "（伽勒尔的样子）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "呆呆兽",
+        "sprite": "079Slowpoke",
+        "types": [
+          "water",
+          "psychic"
+        ],
+        "typeNames": [
+          "水",
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "呆呆王",
+        "sprite": "199Slowking",
+        "types": [
+          "water",
+          "psychic"
+        ],
+        "typeNames": [
+          "水",
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "199Slowking.png",
+    "199Slowking-Galar.png",
+    "199Slowking Dream.png",
+    "199Slowking-Galar Dream.png",
+    "199Slowking-Galar Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 95,
+      "attack": 75,
+      "defense": 80,
+      "specialAttack": 100,
+      "specialDefense": 110,
+      "speed": 30
+    },
+    "baseStatTotal": 490,
+    "abilityPool": [
+      "迟钝",
+      "我行我素",
+      "再生力"
+    ],
+    "speciesTags": [
+      "regional-form"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "呆呆王",
+    "sourceName": "0199-slowking.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

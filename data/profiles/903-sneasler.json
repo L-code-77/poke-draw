@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "sneasler",
+  "nationalDex": 903,
+  "pageTitle": "大狃拉",
+  "names": {
+    "zh": "大狃拉",
+    "ja": "オオニューラ",
+    "en": "Sneasler"
+  },
+  "category": "攀崖宝可梦",
+  "types": [
+    "fighting",
+    "poison"
+  ],
+  "typeNames": [
+    "格斗",
+    "毒"
+  ],
+  "heightM": 1.3,
+  "weightKg": 43,
+  "abilities": [
+    {
+      "name": "压迫感",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "轻装",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "毒手",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 20,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "大狃拉身体覆盖银灰色的体毛，面部和脚部露出为紫色，额上和胸口似乎是黄色的宝石。其头上的飘带长及腰部，正面黑色背面红色。大狃拉黑红色的爪子修长且十分锋利，用带毒的爪子刺中猎物的要害使其身亡后，会将猎物尸体拖到隐蔽处吃掉。",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 130,
+      "defense": 60,
+      "specialAttack": 40,
+      "specialDefense": 80,
+      "speed": 120
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 510
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "拥有凌驾其他物种之上的身体能力以及剧毒。在寒冷的高地上所向无敌。偏好独自行动，而不会集结成群。",
+        "zhHant": "擁有凌駕其他物種之上的身體能力以及劇毒。在寒冷的高地上所向無敵。偏好獨自行動，而不會集結成群。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "狃拉",
+        "sprite": "215Sneasel-Hisui",
+        "types": [
+          "fighting",
+          "poison"
+        ],
+        "typeNames": [
+          "格斗",
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "大狃拉",
+        "sprite": "903Sneasler",
+        "types": [
+          "fighting",
+          "poison"
+        ],
+        "typeNames": [
+          "格斗",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Held",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "903Sneasler Dream.png",
+    "903Sneasler Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 130,
+      "defense": 60,
+      "specialAttack": 40,
+      "specialDefense": 80,
+      "speed": 120
+    },
+    "baseStatTotal": 510,
+    "abilityPool": [
+      "压迫感",
+      "轻装",
+      "毒手"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "大狃拉",
+    "sourceName": "0903-sneasler.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

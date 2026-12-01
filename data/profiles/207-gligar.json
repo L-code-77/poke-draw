@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "gligar",
+  "nationalDex": 207,
+  "pageTitle": "天蝎",
+  "names": {
+    "zh": "天蝎",
+    "ja": "グライガー",
+    "en": "Gligar"
+  },
+  "category": "飞蝎宝可梦",
+  "types": [
+    "ground",
+    "flying"
+  ],
+  "typeNames": [
+    "地面",
+    "飞行"
+  ],
+  "heightM": 1.1,
+  "weightKg": 64.8,
+  "abilities": [
+    {
+      "name": "怪力钳",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "沙隐",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "免疫",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 60,
+  "baseExperience": 108,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "天蝎的身体是紫色的，翅膀内侧是蓝色的，有两个尖尖的牙齿露在嘴巴外面。它的翅膀末端有大大的钳子，尾部尖端长有恐怖的巨针。雌性天蝎尾巴的刺更小。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 75,
+      "defense": 105,
+      "specialAttack": 35,
+      "specialDefense": 65,
+      "speed": 85
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 430
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "会迎面飞来，然后趁着被缠上的猎物惊慌失措时刺入毒针。",
+        "zhHant": "會朝著獵物迎面飛來，然後趁著被纏上的獵物驚慌失措時刺入毒針。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "平时会贴在峭壁上。发现猎物后，就会张开翅膀乘风猛扑过去。",
+        "zhHant": "平時會貼在峭壁上。發現獵物時，會張開翅膀乘著風猛撲過去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "在陡峭的岩壁上筑巢。每次滑翔之后，就要跳着回到巢里。",
+        "zhHant": "會在陡峭的崖壁上築巢。每次滑翔之後，都會跳著回到巢裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "它会像在地上滑行时一样悄无声息地滑过天空。能用双臂上的大爪子和脚上的爪子抓住猎物的脸，然后再刺入毒针。",
+        "zhHant": "會悄無聲息地用滑翔的方式滑過空中。能用雙臂上的大爪子和腳上的爪子抓住獵物的臉，然後刺入毒刺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "平时会贴在峭壁上。发现猎物后，就会张开翅膀乘风猛扑过去。",
+        "zhHant": "平時會貼在峭壁上。發現獵物時，會張開翅膀乘著風猛撲過去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "会迎面飞来，然后趁着被缠上的猎物惊慌失措时刺入毒针。",
+        "zhHant": "會朝著獵物迎面飛來，然後趁著被纏上的獵物驚慌失措時刺入毒針。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "擅长利用手脚上的膜乘风移动，然后从空中发起猛扑的战法。会瞄准猎物的脸发动攻击。",
+        "zhHant": "擅長的戰術是利用手腳上的翼膜，乘著風從空中向下猛撲。會瞄準獵物的臉發動攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "像在空中滑行一样飞向对手，贴到对手脸上让其大吃一惊后再用毒针进行攻击。",
+        "zhHant": "會用滑翔的方式撲到對手的臉上嚇唬對方，再用毒針進行攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "会迎面飞来，然后趁着被缠上的猎物惊慌失措时刺入毒针。",
+        "zhHant": "會朝著獵物迎面飛來，然後趁著被纏上的獵物驚慌失措時刺入毒針。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "平时会贴在峭壁上。发现猎物后，就会张开翅膀乘风猛扑过去。",
+        "zhHant": "平時會貼在峭壁上。發現獵物時，會張開翅膀乘著風猛撲過去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "像在空中滑行一样飞向对手，贴到对手脸上让其大吃一惊后再用毒针进行攻击。",
+        "zhHant": "會用滑翔的方式撲到對手的臉上嚇唬對方，再用毒針進行攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "贴着被盯上的猎物，在其受惊而不知所措的时候将尾部的针刺入猎物的身体。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "平时会贴在峭壁上。发现猎物后，就会张开翅膀乘风猛扑过去。",
+        "zhHant": "平時會貼在峭壁上。發現獵物時，會張開翅膀乘著風猛撲過去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会迎面飞来，然后趁着被缠上的猎物惊慌失措时刺入毒针。",
+        "zhHant": "會朝著獵物迎面飛來，然後趁著被纏上的獵物驚慌失措時刺入毒針。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "它会像在地上滑行时一样悄无声息地滑过天空。能用双臂上的大爪子和脚上的爪子抓住猎物的脸，然后再刺入毒针。",
+        "zhHant": "會悄無聲息地用滑翔的方式滑過空中。能用雙臂上的大爪子和腳上的爪子抓住獵物的臉，然後刺入毒刺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "擅长利用手脚上的膜乘风移动，然后从空中发起猛扑的战法。会瞄准猎物的脸发动攻击。",
+        "zhHant": "擅長的戰術是利用手腳上的翼膜，乘著風從空中向下猛撲。會瞄準獵物的臉發動攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "尾部尖端长有恐怖的巨针。会扑上猎物的脸，遮蔽其视线，再以尾针注入毒素取其性命。",
+        "zhHant": "尾部尖端長有恐怖的巨針。會撲上獵物的臉，遮蔽其視線，再以尾針注入毒素取其性命。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "在陡峭的岩壁上筑巢。每次滑翔之后，就要跳着回到巢里。",
+        "zhHant": "會在陡峭的崖壁上築巢。每次滑翔之後，都會跳著回到巢裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "像在空中滑行一样飞向对手，贴到对手脸上让其大吃一惊后再用毒针进行攻击。",
+        "zhHant": "會用滑翔的方式撲到對手的臉上嚇唬對方，再用毒針進行攻擊。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "天蝎",
+        "sprite": "207Gligar",
+        "types": [
+          "ground",
+          "flying"
+        ],
+        "typeNames": [
+          "地面",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "天蝎王",
+        "sprite": "472Gliscor",
+        "types": [
+          "ground",
+          "flying"
+        ],
+        "typeNames": [
+          "地面",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Held",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "gligar-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Gotta Catch 'Em All第六期的天蝎",
+      "levelText": "10",
+      "originalTrainer": "トウキョー，オーサカ<，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年4月22日~2006年5月7日",
+      "details": "雄性",
+      "contextLabels": [
+        "地面",
+        "飞行"
+      ],
+      "fields": [
+        "Gotta Catch 'Em All第六期的天蝎",
+        "10",
+        "トウキョー，オーサカ<，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年4月22日~2006年5月7日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "207Gligar Dream.png",
+    "207Gligar Dream 1.png",
+    "207Gligar Dream 2.png",
+    "207Gligar Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 75,
+      "defense": 105,
+      "specialAttack": 35,
+      "specialDefense": 65,
+      "speed": 85
+    },
+    "baseStatTotal": 430,
+    "abilityPool": [
+      "怪力钳",
+      "沙隐",
+      "免疫"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "天蝎",
+    "sourceName": "0207-gligar.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

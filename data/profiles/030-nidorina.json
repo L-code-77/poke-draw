@@ -1,0 +1,321 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "nidorina",
+  "nationalDex": 30,
+  "pageTitle": "尼多娜",
+  "names": {
+    "zh": "尼多娜",
+    "ja": "ニドリーナ",
+    "en": "Nidorina"
+  },
+  "category": "毒针宝可梦",
+  "types": [
+    "poison"
+  ],
+  "typeNames": [
+    "毒"
+  ],
+  "heightM": 0.8,
+  "weightKg": 20,
+  "abilities": [
+    {
+      "name": "毒刺",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "斗争心",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "活力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 120,
+  "baseExperience": 117,
+  "eggCycles": 20,
+  "genderCode": 254,
+  "color": "蓝",
+  "summary": "尼多娜的外表是淡蓝色的，附有深蓝色的斑块，长有大耳朵，嘴里有小尖牙，背上有毒刺。它的眼睛是三角形的、红色的。它的前后肢长有三趾，后肢较强壮，用两足行走。尼多娜只有雌性。与牠对应的雄性宝可梦是尼多力诺。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 62,
+      "defense": 67,
+      "specialAttack": 55,
+      "specialDefense": 55,
+      "speed": 56
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 365
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "由于是雌性，所以性情温和。嘴里发出的超音波有迷惑对手的力量。",
+        "zhHant": "由於是雌性，所以性情溫和。口中發出的超音波有著迷惑對手的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "由于是雌性，所以角长得慢。倾向于用抓、咬的方式进行肉搏战。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "待在巢穴深处的时候，它一定会把身上的刺收起来。这表明它正处于放松状态。",
+        "zhHant": "待在巢穴深處的時候，牠一定會把身上的刺收起來。這代表牠正處於放鬆狀態。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "在给幼崽喂食时，母亲会将食物嚼碎软化后，再吐出来喂给它们吃。",
+        "zhHant": "在給孩子餵食時，母親會將食物嚼碎軟化後，再吐出來餵給孩子吃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "具有溫柔和善的個性，犄角的生長也因為太慢，对战斗毫无兴趣。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "性格温和，被敌人袭击的时候全身的刺会倒立。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "和伙伴以及家人在一起的时候，为了避免伤及彼此会把刺收起来。离开伙伴后，好像就会变得不安起来。",
+        "zhHant": "和夥伴及家人在一起的時候，會收起尖刺以避免傷到彼此。一旦離開夥伴似乎就會變得不安。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "由于是雌性，所以性情温和。嘴里发出的超音波有迷惑对手的力量。",
+        "zhHant": "由於是雌性，所以性情溫和。口中發出的超音波有著迷惑對手的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "由于是雌性，所以角长得慢。倾向于用抓、咬的方式进行肉搏战。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "察觉到危险时全身的刺会倒竖起来。身上的刺比尼多力诺成长得慢。",
+        "zhHant": "察覺到危險時會倒豎起全身的尖刺。身上的刺比尼多力諾成長得慢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "在给幼崽喂食时，母亲会将食物嚼碎软化后，再吐出来喂给它们吃。",
+        "zhHant": "在給孩子餵食時，母親會將食物嚼碎軟化後，再吐出來餵給孩子吃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "具有溫柔和善的個性，犄角的生長也因為太慢，对战斗毫无兴趣。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "察觉到危险时全身的刺会倒竖起来。身上的刺比尼多力诺成长得慢。",
+        "zhHant": "察覺到危險時會倒豎起全身的尖刺。身上的刺比尼多力諾成長得慢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "察觉到危险时全身的刺会倒竖起来。身上的刺比尼多力诺成长得慢。",
+        "zhHant": "察覺到危險時會倒豎起全身的尖刺。身上的刺比尼多力諾成長得慢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "由于是雌性，所以性情温和。嘴里发出的超音波有迷惑对手的力量。",
+        "zhHant": "由於是雌性，所以性情溫和。口中發出的超音波有著迷惑對手的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "在给幼崽喂食时，母亲会将食物嚼碎软化后，再吐出来喂给它们吃。",
+        "zhHant": "在給孩子餵食時，母親會將食物嚼碎軟化後，再吐出來餵給孩子吃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "和伙伴以及家人在一起的时候，为了避免伤及彼此会把刺收起来。离开伙伴后，好像就会变得不安起来。",
+        "zhHant": "和夥伴及家人在一起的時候，會收起尖刺以避免傷到彼此。一旦離開夥伴似乎就會變得不安。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "待在巢穴深处的时候，它一定会把身上的刺收起来。这表明它正处于放松状态。",
+        "zhHant": "待在巢穴深處的時候，牠一定會把身上的刺收起來。這代表牠正處於放鬆狀態。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "人们认为它额头上的角是为了防止给孩子喂食时刺到它们而退化的。",
+        "zhHant": "人們認為牠額頭上的角是為了避免在給孩子餵食時刺到孩子而退化的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "如果族群遇到了危险，会和伙伴们团结起来，施展出超音波大合唱。",
+        "zhHant": "有危險逼近群體時，會與夥伴們團結一致地用超音波的大合唱來攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "察觉到危险时全身的刺会倒竖起来。身上的刺比尼多力诺成长得慢。",
+        "zhHant": "察覺到危險時會倒豎起全身的尖刺。身上的刺比尼多力諾成長得慢。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "尼多兰",
+        "sprite": "029Nidoran♀",
+        "types": [
+          "poison"
+        ],
+        "typeNames": [
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "尼多娜",
+        "sprite": "030Nidorina",
+        "types": [
+          "poison"
+        ],
+        "typeNames": [
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "尼多后",
+        "sprite": "031Nidoqueen",
+        "types": [
+          "poison",
+          "ground"
+        ],
+        "typeNames": [
+          "毒",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "030Nidorina Dream.png",
+    "030Nidorina Dream 1.png",
+    "030Nidorina Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 62,
+      "defense": 67,
+      "specialAttack": 55,
+      "specialDefense": 55,
+      "speed": 56
+    },
+    "baseStatTotal": 365,
+    "abilityPool": [
+      "毒刺",
+      "斗争心",
+      "活力"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "尼多娜",
+    "sourceName": "0030-nidorina.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

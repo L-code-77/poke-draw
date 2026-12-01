@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "walking-wake",
+  "nationalDex": 1009,
+  "pageTitle": "波荡水",
+  "names": {
+    "zh": "波盪水",
+    "ja": "ウネルミナモ",
+    "en": "Walking Wake"
+  },
+  "category": "悖谬宝可梦",
+  "types": [
+    "water",
+    "dragon"
+  ],
+  "typeNames": [
+    "水",
+    "龙"
+  ],
+  "heightM": 3.5,
+  "weightKg": 280,
+  "abilities": [
+    {
+      "name": "古代活性",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 5,
+  "baseExperience": 295,
+  "eggCycles": 50,
+  "genderCode": 255,
+  "color": "蓝",
+  "summary": "波荡水和刊登在《{{i|朱之书}}》上的、由当时的第零区观测队所描绘的素描有相似之处，样子与超自然杂志所刊登的插图中的超古代水君很相似。它的额头上长着形状颇有特征的角，仅靠后脚支撑体重，呈现出以双脚行走的姿态。它长着两条修长的尾巴，颈部长有浓密的长毛。",
+  "baseStats": {
+    "values": {
+      "hp": 99,
+      "attack": 83,
+      "defense": 91,
+      "specialAttack": 125,
+      "specialDefense": 83,
+      "speed": 109
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 590
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "充满谜团的残暴生物。名字来源于古老探险记中所记载的水之怪物。",
+        "zhHant": "充滿謎團的凶暴生物。名字來自古老的探險記裡記載的水之怪物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "样子与超自然杂志所刊登的插图中的超古代水君很相似。",
+        "zhHant": "樣子與超自然雜誌所刊登的插圖中的超古代水君很相似。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "None",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "波荡水",
+        "sprite": "1009Walking Wake",
+        "types": [
+          "water",
+          "dragon"
+        ],
+        "typeNames": [
+          "水",
+          "龙"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "walking-wake-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "精选特辑！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "S",
+      "region": null,
+      "period": "2023年2月27日~2023年3月13日\n2023年5月1日~2023年5月15日\n2023年12月25日~2024年1月8日\n2024年4月26日~2024年5月7日\n2025年2月21日~2025年2月28日\n2025年12月19日~2026年1月5日\n2026年12月4日~2027年1月8日",
+      "details": "只能捕捉1只",
+      "contextLabels": [
+        "水",
+        "龙"
+      ],
+      "fields": [
+        "S",
+        "精选特辑！",
+        "水",
+        "2023年2月27日~2023年3月13日\n2023年5月1日~2023年5月15日\n2023年12月25日~2024年1月8日\n2024年4月26日~2024年5月7日\n2025年2月21日~2025年2月28日\n2025年12月19日~2026年1月5日\n2026年12月4日~2027年1月8日",
+        "只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "1009Walking Wake Dream.png",
+    "1009Walking Wake Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 99,
+      "attack": 83,
+      "defense": 91,
+      "specialAttack": 125,
+      "specialDefense": 83,
+      "speed": 109
+    },
+    "baseStatTotal": 590,
+    "abilityPool": [
+      "古代活性"
+    ],
+    "speciesTags": [
+      "paradox",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "波荡水",
+    "sourceName": "1009-walking-wake.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

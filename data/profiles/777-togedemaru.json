@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "togedemaru",
+  "nationalDex": 777,
+  "pageTitle": "托戈德玛尔",
+  "names": {
+    "zh": "托戈德瑪爾",
+    "ja": "トゲデマル",
+    "en": "Togedemaru"
+  },
+  "category": "蜷缩宝可梦",
+  "types": [
+    "electric",
+    "steel"
+  ],
+  "typeNames": [
+    "电",
+    "钢"
+  ],
+  "heightM": 0.3,
+  "weightKg": 3.3,
+  "abilities": [
+    {
+      "name": "铁刺",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "避雷针",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "结实",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "妖精"
+  ],
+  "catchRate": 180,
+  "baseExperience": 152,
+  "eggCycles": 10,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "托戈德玛尔身体表面的花纹，是由体毛产生变化而变得像刺般，蜷缩起身体时会变得有如尖尖的球一样。它背上的14根针毛平时是倒伏的，一旦受惊或是兴奋就会倒立起来，刺向前来袭击的敌人，不分青红皂白地发出电击。从后头部分长出来的长刺可以像避雷针一样吸引电力，沐浴雷电后就会将之储存在电力袋中。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 98,
+      "defense": 63,
+      "specialAttack": 40,
+      "specialDefense": 73,
+      "speed": 96
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 435
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "背上的针毛平时是倒伏的。一旦兴奋就会倒立起来，刺向前来袭击的敌人。",
+        "zhHant": "背上的針毛平時是倒伏的。一旦興奮就會倒立起來，刺向前來襲擊的敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "背上的长毛是引雷针。引来打下的雷，沐浴雷电后，就会将之储存在电力袋中。",
+        "zhHant": "背上的長毛是引雷針。引來落雷，吸收雷電後，就會將之儲存在電力袋中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "背上的１４根针毛在受惊或是兴奋的时候会随意竖起来。",
+        "zhHant": "背上的１４根針狀毛在牠受驚嚇或是興奮的時候會不受控制地豎起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "制造电的力量不太强，因此会沐浴着雷进行充电。",
+        "zhHant": "製造電的力量並不強，所以會藉著讓雷電落在身上來幫自己充電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "用背上的长毛来接收闪电和电气宝可梦释放的电击，然后将之储存在电囊中。",
+        "zhHant": "用背上的長毛來接收閃電和電氣寶可夢釋放的電擊，然後將之儲存在電囊中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "在危急时刻会把身体卷成一团，倒竖起背上的尖刺，不分青红皂白地发出电击。",
+        "zhHant": "在危急時刻會把身體捲成一團、倒豎起背上的尖刺，不分青紅皂白地發出電擊。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "托戈德玛尔",
+        "sprite": "777Togedemaru",
+        "types": [
+          "electric",
+          "steel"
+        ],
+        "typeNames": [
+          "電",
+          "鋼"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "777Togedemaru Dream.png",
+    "777Togedemaru Dream 1.png",
+    "777Togedemaru Dream 2.png",
+    "777Togedemaru Dream 3.png",
+    "777Togedemaru Dream 4.png",
+    "777Togedemaru Dream 5.png",
+    "777Togedemaru Dream 6.png",
+    "777Togedemaru Dream 7.png",
+    "777Togedemaru Dream 8.png",
+    "777Togedemaru Dream 9.png",
+    "777Togedemaru Dream 10.png",
+    "777Togedemaru Dream 11.png",
+    "777Togedemaru Dream 12.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 98,
+      "defense": 63,
+      "specialAttack": 40,
+      "specialDefense": 73,
+      "speed": 96
+    },
+    "baseStatTotal": 435,
+    "abilityPool": [
+      "铁刺",
+      "避雷针",
+      "结实"
+    ],
+    "speciesTags": [
+      "electric-cheek-pouch"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "托戈德玛尔",
+    "sourceName": "0777-togedemaru.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

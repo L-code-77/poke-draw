@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "iron-thorns",
+  "nationalDex": 995,
+  "pageTitle": "铁荆棘",
+  "names": {
+    "zh": "铁荆棘",
+    "ja": "テツノイバラ",
+    "en": "Iron Thorns"
+  },
+  "category": "悖谬宝可梦",
+  "types": [
+    "rock",
+    "electric"
+  ],
+  "typeNames": [
+    "岩石",
+    "电"
+  ],
+  "heightM": 1.6,
+  "weightKg": 303,
+  "abilities": [
+    {
+      "name": "夸克充能",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 30,
+  "baseExperience": null,
+  "eggCycles": 50,
+  "genderCode": 255,
+  "color": "绿",
+  "summary": "神秘物体铁荆棘在帕底亚某处的洞窟被人目击到。据说它酷似班基拉斯，但性情极度冷静，并且不喜欢无谓的争斗。因其金属质地的装甲和高度智能，传闻铁荆棘就是十亿年后的班基拉斯。奇书《紫之书》中记载了名为铁之荆棘的神秘物体，它的名字正是来自于此。<!--",
+  "baseStats": {
+    "values": {
+      "hp": 100,
+      "attack": 134,
+      "defense": 110,
+      "specialAttack": 70,
+      "specialDefense": 84,
+      "speed": 72
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 570
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "它与可疑杂志所报道的１０亿年后的班基拉斯有部分特征相似。",
+        "zhHant": "有部分特徵與可疑雜誌當成１０億年後的班基拉斯來報導的寶可夢很相似。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "它有一部分特征与某本探险记中介绍的名为铁荆棘的物体一致。",
+        "zhHant": "有一部分的特徵與某本探險記裡以鐵荊棘來介紹的物體一致。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "铁荆棘",
+        "sprite": "995Iron Thorns",
+        "types": [
+          "rock",
+          "electric"
+        ],
+        "typeNames": [
+          "岩石",
+          "电"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "iron-thorns-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "COROCORO的铁荆棘",
+      "levelText": "75",
+      "originalTrainer": "コロコロ",
+      "games": "SV",
+      "region": "日本",
+      "period": "2024年1月15日~2024年3月14日",
+      "details": null,
+      "contextLabels": [
+        "岩石",
+        "电"
+      ],
+      "fields": [
+        "COROCORO的铁荆棘",
+        "75",
+        "コロコロ",
+        "SV",
+        "日本",
+        "2024年1月15日~2024年3月14日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "iron-thorns-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "精选特辑！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "S",
+      "region": null,
+      "period": "2024年5月24日~2024年5月27日",
+      "details": null,
+      "contextLabels": [
+        "岩石",
+        "电"
+      ],
+      "fields": [
+        "S",
+        "精选特辑！",
+        "随机",
+        "2024年5月24日~2024年5月27日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "995Iron Thorns Dream.png",
+    "995Iron Thorns Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 100,
+      "attack": 134,
+      "defense": 110,
+      "specialAttack": 70,
+      "specialDefense": 84,
+      "speed": 72
+    },
+    "baseStatTotal": 570,
+    "abilityPool": [
+      "夸克充能"
+    ],
+    "speciesTags": [
+      "paradox",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "铁荆棘",
+    "sourceName": "0995-iron-thorns.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

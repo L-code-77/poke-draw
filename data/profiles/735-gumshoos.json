@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "gumshoos",
+  "nationalDex": 735,
+  "pageTitle": "猫鼬探长",
+  "names": {
+    "zh": "貓鼬探长",
+    "ja": "デカグース",
+    "en": "Gumshoos"
+  },
+  "category": "蹲守宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 0.7,
+  "weightKg": 14.2,
+  "abilities": [
+    {
+      "name": "蹲守",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "强壮之颚",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "适应力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 127,
+  "baseExperience": 146,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "貓鼬探長的外形與進化前十分相似。除了頭頂與頸腹部為黃色，牠的身體大部分皮毛都是褐色的。貓鼬探長的雙足各有三根尖銳的黑色腳趾。與貓鼬少不同的是，貓鼬探長雙足站立，並且普遍體型較大。",
+  "baseStats": {
+    "values": {
+      "hp": 88,
+      "attack": 110,
+      "defense": 60,
+      "specialAttack": 55,
+      "specialDefense": 60,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 418
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "找到猎物的踪迹后，就会坚持蹲守在那个地方，但到了傍晚就会昏昏欲睡。",
+        "zhHant": "找到獵物的蹤跡後，就會堅持蹲守在那個地方，但到了傍晚就會昏昏欲睡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "喜欢吃小拉达和拉达，但因为昼行性而无法遇到。是以忍耐力强而自豪的宝可梦。",
+        "zhHant": "喜歡吃小拉達和拉達，但因為是晝行性而沒機會遇到。是以忍耐力強而自豪的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "原本在阿罗拉是没有的，但过去小拉达大量出现的时候被带了过来。",
+        "zhHant": "原本沒有棲息在阿羅拉，是在過去小拉達大量繁殖的時候被人們帶過來的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "忍耐力非常强，但如果见到它爱吃的小拉达，就会忘乎所以地扑过去。",
+        "zhHant": "忍耐力非常強，然而只要看見自己愛吃的小拉達，就會立刻忘我地撲上去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "只要发现猎物的踪迹，就会充满耐心地蹲守在该地点直到日落。",
+        "zhHant": "一旦發現獵物的蹤跡，就會發揮十足的耐心蹲守在該處直到日落。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "擅长专心致志地追寻猎物的足迹。然而它似乎觉得个性单纯的贪心栗鼠追起来不够过瘾。",
+        "zhHant": "擅長追著獵物的足跡不放。然而牠似乎覺得個性單純的貪心栗鼠追起來不夠過癮。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "猫鼬少",
+        "sprite": "734Yungoos",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "猫鼬探长",
+        "sprite": "735Gumshoos",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "735Gumshoos Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 88,
+      "attack": 110,
+      "defense": 60,
+      "specialAttack": 55,
+      "specialDefense": 60,
+      "speed": 45
+    },
+    "baseStatTotal": 418,
+    "abilityPool": [
+      "蹲守",
+      "强壮之颚",
+      "适应力"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "猫鼬探长",
+    "sourceName": "0735-gumshoos.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "krokorok",
+  "nationalDex": 552,
+  "pageTitle": "混混鳄",
+  "names": {
+    "zh": "混混鳄",
+    "ja": "ワルビル",
+    "en": "Krokorok"
+  },
+  "category": "沙漠鳄鱼宝可梦",
+  "types": [
+    "ground",
+    "dark"
+  ],
+  "typeNames": [
+    "地面",
+    "恶"
+  ],
+  "heightM": 1,
+  "weightKg": 33.4,
+  "abilities": [
+    {
+      "name": "威吓",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "自信过度",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "愤怒穴位",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 90,
+  "baseExperience": 123,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "混混鱷用兩腳站立。它除了腹部是粉紅色之外，全身大多是褐色。身上黑色條紋比進化前更多，背部也多了兩排凸起物，並有一大片的黑色塊。四隻腳上依然有三個爪子，前腳則變得像手一樣。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 82,
+      "defense": 45,
+      "specialAttack": 45,
+      "specialDefense": 45,
+      "speed": 74
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 351
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "数只集结成群。覆盖住眼球的膜可以保护眼睛不受沙暴伤害。",
+        "zhHant": "會以數隻結合成群體。覆蓋眼球的膜可以保護眼睛不受沙暴傷害。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "覆盖着眼球的特殊膜可以感知物体的热度，因此即便在黑暗中也能看见周围。",
+        "zhHant": "覆蓋眼球的特殊膜可以感測到物體的熱，因此即使在黑暗中也能看到四周。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "由于双眼覆盖着薄膜，因此在深夜也能看清周围。会和多只同类组成群体生活。",
+        "zhHant": "由於雙眼覆蓋著薄膜，在半夜中也能看見四周。會和多隻同類組成群體生活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "数只集结成群。覆盖住眼球的膜可以保护眼睛不受沙暴伤害。",
+        "zhHant": "會以數隻結合成群體。覆蓋眼球的膜可以保護眼睛不受沙暴傷害。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "覆盖着眼球的特殊膜可以感知物体的热度，因此即便在黑暗中也能看见周围。",
+        "zhHant": "覆蓋眼球的特殊膜可以感測到物體的熱，因此即使在黑暗中也能看到四周。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "数只集结成群。覆盖住眼球的膜可以保护眼睛不受沙暴伤害。",
+        "zhHant": "會以數隻結合成群體。覆蓋眼球的膜可以保護眼睛不受沙暴傷害。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "覆盖着眼球的特殊膜可以感知物体的热度，因此即便在黑暗中也能看见周围。",
+        "zhHant": "覆蓋眼球的特殊膜可以感測到物體的熱，因此即使在黑暗中也能看到四周。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "数只成群后行动。群体的中心大多都是♀，♂们会收集食物。",
+        "zhHant": "通常以數隻為單位成群行動。群體的中心大多都是♀，♂們負責收集食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "多亏了盖住眼睛的特殊膜，即使在深夜也能把周围看得一清二楚。",
+        "zhHant": "多虧蓋住眼睛的特殊膜，即使在深夜也能把周圍看得一清二楚。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "非常害怕身体变冷。在气温下降的夜晚会潜藏在沙漠的沙子深处。",
+        "zhHant": "非常害怕身體變冷。在氣溫下降的夜晚，會潛藏在沙漠的沙底深處。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "把猎物的一部分埋在沙子里，作为狩猎失败时的储备粮。",
+        "zhHant": "會把獵物的一部份埋在沙子裡，當成狩獵失敗時的儲備糧食。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "多亏了那双能在黑暗中看清四周的特殊眼睛，即使在深夜里它也能精准地进行捕猎。",
+        "zhHant": "有一雙在漆黑環境也能看見四周的特殊眼睛，讓牠即使在半夜也能不受影響地去打獵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "虽然拥有能在黑暗中看清事物的特殊双眼，但由于沙漠的夜晚寒冷，所以一般不怎么活动。",
+        "zhHant": "雖然有一雙在漆黑環境也能看見四周的特殊眼睛，但因為沙漠的夜晚較寒冷，所以牠不太會活動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "由于双眼覆盖着薄膜，因此在深夜也能看清周围。会和多只同类组成群体生活。",
+        "zhHant": "由於雙眼覆蓋著薄膜，在半夜中也能看見四周。會和多隻同類組成群體生活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "多亏了盖住眼睛的特殊膜，即使在深夜也能把周围看得一清二楚。",
+        "zhHant": "多虧蓋住眼睛的特殊膜，即使在深夜也能把周圍看得一清二楚。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "覆盖着眼球的特殊膜可以感知物体的热度，因此即便在黑暗中也能看见周围。",
+        "zhHant": "覆蓋眼球的特殊膜可以感測到物體的熱，因此即使在黑暗中也能看到四周。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "黑眼鳄",
+        "sprite": "551Sandile",
+        "types": [
+          "ground",
+          "dark"
+        ],
+        "typeNames": [
+          "地面",
+          "恶"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "混混鳄",
+        "sprite": "552Krokorok",
+        "types": [
+          "ground",
+          "dark"
+        ],
+        "typeNames": [
+          "地面",
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 29,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "流氓鳄",
+        "sprite": "553Krookodile",
+        "types": [
+          "ground",
+          "dark"
+        ],
+        "typeNames": [
+          "地面",
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 40,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "552Krokorok Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 82,
+      "defense": 45,
+      "specialAttack": 45,
+      "specialDefense": 45,
+      "speed": 74
+    },
+    "baseStatTotal": 351,
+    "abilityPool": [
+      "威吓",
+      "自信过度",
+      "愤怒穴位"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "混混鳄",
+    "sourceName": "0552-krokorok.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

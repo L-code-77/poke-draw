@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "arboliva",
+  "nationalDex": 930,
+  "pageTitle": "奥利瓦",
+  "names": {
+    "zh": "奧利瓦",
+    "ja": "オリーヴァ",
+    "en": "Arboliva"
+  },
+  "category": "橄榄宝可梦",
+  "types": [
+    "grass",
+    "normal"
+  ],
+  "typeNames": [
+    "草",
+    "一般"
+  ],
+  "heightM": 1.4,
+  "weightKg": 48.2,
+  "abilities": [
+    {
+      "name": "掉出种子",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "收获",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物"
+  ],
+  "catchRate": 45,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "奥利瓦性情温和，慈悲为怀。它会把营养丰富且美味可口的油分享给虚弱的宝可梦。它还会以连岩石都能粉碎的力道把香醇浓郁的油发射出去，击退敌人。\n{|class=\"bd-一般 bgl-草 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-草 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-草 bw-2\"|64px||class=\"bgwhite roundy bl-草 bw-2\"|64px||class=\"bgwhite roundy bl-草 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 78,
+      "attack": 69,
+      "defense": 90,
+      "specialAttack": 125,
+      "specialDefense": 109,
+      "speed": 39
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 510
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "性情温和，慈悲为怀。会把营养丰富且美味可口的油分享给虚弱的宝可梦。",
+        "zhHant": "性情溫和，慈悲為懷。會把營養豐富且美味可口的油分給虛弱的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会以连岩石都能粉碎的力道把香醇浓郁的油发射出去，击退敌人。",
+        "zhHant": "會把香醇濃郁的油以連岩石都能粉碎的力道發射出去，擊退敵人。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "迷你芙",
+        "sprite": "928Smoliv",
+        "types": [
+          "grass",
+          "normal"
+        ],
+        "typeNames": [
+          "草",
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "奥利纽",
+        "sprite": "929Dolliv",
+        "types": [
+          "grass",
+          "normal"
+        ],
+        "typeNames": [
+          "草",
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 25,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "奥利瓦",
+        "sprite": "930Arboliva",
+        "types": [
+          "grass",
+          "normal"
+        ],
+        "typeNames": [
+          "草",
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "930Arboliva Dream.png",
+    "930Arboliva Dream 1.png",
+    "930Arboliva Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 78,
+      "attack": 69,
+      "defense": 90,
+      "specialAttack": 125,
+      "specialDefense": 109,
+      "speed": 39
+    },
+    "baseStatTotal": 510,
+    "abilityPool": [
+      "掉出种子",
+      "收获"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "奥利瓦",
+    "sourceName": "0930-arboliva.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

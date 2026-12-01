@@ -1,0 +1,357 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "electivire",
+  "nationalDex": 466,
+  "pageTitle": "电击魔兽",
+  "names": {
+    "zh": "电击魔兽",
+    "ja": "エレキブル",
+    "en": "Electivire"
+  },
+  "category": "雷电宝可梦",
+  "types": [
+    "electric"
+  ],
+  "typeNames": [
+    "电"
+  ],
+  "heightM": 1.8,
+  "weightKg": 138.6,
+  "abilities": [
+    {
+      "name": "电气引擎",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "干劲",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "人型"
+  ],
+  "catchRate": 30,
+  "baseExperience": 199,
+  "eggCycles": 25,
+  "genderCode": 63,
+  "color": "黄",
+  "summary": "电击魔兽体型更大，有着粗壮的手臂，两条像电线一样的尾巴。其背部有看似双线插座的图案。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 123,
+      "defense": 67,
+      "specialAttack": 95,
+      "specialDefense": 85,
+      "speed": 95
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 540
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "用２根尾巴的尖端按住对手，并放出超过２万伏特的电来进行攻击。",
+        "zhHant": "用２根尾巴的前端抵住對手，並放出超過２萬伏特的電流進行攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "全然不顾对手的攻击接近对手，把两根尾巴摁在对手身上，释放出高压电击。"
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "储存满电后，２只角之间就会激烈地迸发出蓝白色的火花。",
+        "zhHant": "存滿電力後，２隻角間就會激烈地迸出藍白色火花。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "全然不顾对手的攻击接近对手，把两根尾巴摁在对手身上，释放出高压电击。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会用尾巴的尖端按住对手，然后在一瞬间输入２万伏特以上的高压电流。",
+        "zhHant": "會用尾巴前端抵住對手，然後在一瞬間注入超過２萬伏特的電流。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "储存满电后，２只角之间就会激烈地迸发出蓝白色的火花。",
+        "zhHant": "存滿電力後，２隻角間就會激烈地迸出藍白色火花。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "用２根尾巴的尖端按住对手，并放出超过２万伏特的电来进行攻击。",
+        "zhHant": "用２根尾巴的前端抵住對手，並放出超過２萬伏特的電流進行攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "储存满电后，２只角之间就会激烈地迸发出蓝白色的火花。",
+        "zhHant": "存滿電力後，２隻角間就會激烈地迸出藍白色火花。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "用２根尾巴的尖端按住对手，并放出超过２万伏特的电来进行攻击。",
+        "zhHant": "用２根尾巴的前端抵住對手，並放出超過２萬伏特的電流進行攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "用尾巴尖尖按住敌人，输入高压电流。敌人瞬间就成黑炭了。",
+        "zhHant": "用尾巴尖端按住敵人，灌注高壓電流。敵人瞬間就變成黑炭了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "兴奋的时候会捶胸鸣叫。每到那时，电火花会飞溅，雷声会在四周回响。",
+        "zhHant": "興奮的時候會捶胸發出聲響。每次捶胸都會飛濺出電火花，雷聲會在四周回響。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "握住冒着电火花的尾巴做成带电的拳头后，就会用尽全力猛殴。",
+        "zhHant": "會握住帶著強烈電流的尾巴，形成帶電的拳頭，然後使盡力氣痛毆對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "只要１只电击魔兽就能提供一座大城市的建筑物１年所需的全部电力。",
+        "zhHant": "只要１隻電擊魔獸就能提供整座大都市所有建築物一整年所需的電力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "发电量和心率成比例。一到战斗的时候，电压就会急速上升。",
+        "zhHant": "發電量與心跳數成正比。當牠面臨戰鬥的時候，電壓就會急速飆升。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "发电量在电气宝可梦当中属于最高级别。可以从尾巴尖端释放高压电流。",
+        "zhHant": "發電量在電氣寶可夢中是屬於最頂級的。會從尾巴的前端放出高壓電流。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "用２根尾巴的尖端按住对手，并放出超过２万伏特的电来进行攻击。",
+        "zhHant": "用２根尾巴的前端抵住對手，並放出超過２萬伏特的電流進行攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "凭借奇异的道具进化而成。心跳增快时，发电量将会增加。会从尾巴发出两万伏特的电流。",
+        "zhHant": "憑藉奇異的道具進化而成。心跳增快時，發電量將會增加。會從尾巴發出兩萬伏特的電流。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "兴奋的时候会捶胸鸣叫。每到那时，电火花会飞溅，雷声会在四周回响。",
+        "zhHant": "興奮的時候會捶胸發出聲響。每次捶胸都會飛濺出電火花，雷聲會在四周回響。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会用尾巴的尖端按住对手，然后在一瞬间输入２万伏特以上的高压电流。",
+        "zhHant": "會用尾巴前端抵住對手，然後在一瞬間注入超過２萬伏特的電流。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Baby",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "电击怪",
+        "sprite": "239Elekid",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "电击兽",
+        "sprite": "125Electabuzz",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "电击魔兽",
+        "sprite": "466Electivire",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "electivire-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦对战变革#电击魔兽|对战变革的电击魔兽",
+      "levelText": "50",
+      "originalTrainer": "PKTOPIA",
+      "games": "DPPtHGSS",
+      "region": "美欧版",
+      "period": "2007年6月25日~至今\n2007年12月7日~至今",
+      "details": "雄性，固执，携带磁铁",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "宝可梦对战变革#电击魔兽|对战变革的电击魔兽",
+        "50",
+        "PKTOPIA",
+        "DPPtHGSS",
+        "美欧版",
+        "2007年6月25日~至今\n2007年12月7日~至今",
+        "雄性，固执，携带磁铁"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "electivire-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "最强宝可梦第一名的电击魔兽",
+      "levelText": "50",
+      "originalTrainer": "さいきょう",
+      "games": "DP",
+      "region": "日版",
+      "period": "2007年11月15日~2007年11月30日",
+      "details": "雄性，携带磁铁",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "最强宝可梦第一名的电击魔兽",
+        "50",
+        "さいきょう",
+        "DP",
+        "日版",
+        "2007年11月15日~2007年11月30日",
+        "雄性，携带磁铁"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "466Electivire Dream.png",
+    "466Electivire Dream 1.png",
+    "466Electivire Dream 2.png",
+    "466Electivire Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 123,
+      "defense": 67,
+      "specialAttack": 95,
+      "specialDefense": 85,
+      "speed": 95
+    },
+    "baseStatTotal": 540,
+    "abilityPool": [
+      "电气引擎",
+      "干劲"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "电击魔兽",
+    "sourceName": "0466-electivire.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

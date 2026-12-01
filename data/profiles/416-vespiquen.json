@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "vespiquen",
+  "nationalDex": 416,
+  "pageTitle": "蜂女王",
+  "names": {
+    "zh": "蜂女王",
+    "ja": "ビークイン",
+    "en": "Vespiquen"
+  },
+  "category": "蜂巢宝可梦",
+  "types": [
+    "bug",
+    "flying"
+  ],
+  "typeNames": [
+    "虫",
+    "飞行"
+  ],
+  "heightM": 1.2,
+  "weightKg": 38.5,
+  "abilities": [
+    {
+      "name": "压迫感",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "紧张感",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 45,
+  "baseExperience": 188,
+  "eggCycles": 15,
+  "genderCode": 254,
+  "color": "黄",
+  "summary": "蜂女王像一只蜜蜂，牠的眼睛为赤红色，瞳孔为白色，眼珠上方有类似于红宝石的结构。牠的脸边上橙色的地方各有一对很小的翅膀。牠的手和身躯是黑色的。身躯下端膨大并在末端向内凹陷，这个结构有着黄黑相间的条纹。从下面看像蜂巢。下端暗藏了淡黄色，类似于昆虫躯体的尖状物。牠还有两根黑色的触爪。蜂女王只有雌性，也没有与它对应的雄性宝可梦。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 80,
+      "defense": 102,
+      "specialAttack": 80,
+      "specialDefense": 102,
+      "speed": 40
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 474
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "躯体成为了孩子们的巢穴。用三蜜蜂采集到的花蜜养育孩子们。",
+        "zhHant": "身體是孩子們的巢穴。用三蜜蜂採集來的花蜜養育孩子們。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "遇到危机时孩子们会从６个巢穴里飞出并进行反击。一个蜂群里只有一只蜂女王。",
+        "zhHant": "遇上危機時，孩子們會從牠身體的６個巢穴中飛出來反擊。一個群體中只會有一隻蜂女王。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "能释放各种信息素，自由自在地操纵体内的幼虫与敌人作战。"
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "平常总是在身体的洞里养育孩子。会分泌出用来操控三蜜蜂的费洛蒙。",
+        "zhHant": "平時都在身體的洞裡養育孩子。會分泌出控制三蜜蜂的費洛蒙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "能释放各种信息素，自由自在地操纵体内的幼虫与敌人作战。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "躯体是孩子们的巢穴。释放出各种各样的费洛蒙，自由地控制孩子们。",
+        "zhHant": "身體是孩子們的巢穴。會釋放出各式各樣的費洛蒙，自由自在地控制孩子們。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "躯体是孩子们的巢穴。释放出各种各样的费洛蒙，自由地控制孩子们。",
+        "zhHant": "身體是孩子們的巢穴。會釋放出各式各樣的費洛蒙，自由自在地控制孩子們。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "躯体成为了孩子们的巢穴。用三蜜蜂采集到的花蜜养育孩子们。",
+        "zhHant": "身體是孩子們的巢穴。用三蜜蜂採集來的花蜜養育孩子們。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "躯体是孩子们的巢穴。释放出各种各样的费洛蒙，自由地控制孩子们。",
+        "zhHant": "身體是孩子們的巢穴。會釋放出各式各樣的費洛蒙，自由自在地控制孩子們。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "躯体成为了孩子们的巢穴。用三蜜蜂采集到的花蜜养育孩子们。",
+        "zhHant": "身體是孩子們的巢穴。用三蜜蜂採集來的花蜜養育孩子們。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "自由自在地指挥孩子们与敌人战斗。孩子们会为了蜂女王而拼上性命。",
+        "zhHant": "自由自在地指揮孩子們與敵人戰鬥。孩子們會為了蜂女王而拼上性命。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "能释放越多费洛蒙的蜂女王，就能让越多的三蜜蜂听从自己的指挥。",
+        "zhHant": "能釋放越多費洛蒙的蜂女王，就能讓越多的三蜜蜂聽從自己的指揮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "躯体成为了孩子们的巢穴。用三蜜蜂采集到的花蜜养育孩子们。",
+        "zhHant": "身體是孩子們的巢穴。用三蜜蜂採集來的花蜜養育孩子們。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "遇到危机时孩子们会从６个巢穴里飞出并进行反击。一个蜂群里只有一只蜂女王。",
+        "zhHant": "遇上危機時，孩子們會從牠身體的６個巢穴中飛出來反擊。一個群體中只會有一隻蜂女王。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "命令手下筑起巢穴后，一旦有谁不识好歹潜入巢穴，蜂女王将会解决入侵者并将其化为自身粮食。",
+        "zhHant": "命令手下築起巢穴後，一旦有誰不識好歹潛入巢穴，蜂女王將會解決入侵者並將其化為自身糧食。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "躯体是孩子们的巢穴。释放出各种各样的费洛蒙，自由地控制孩子们。",
+        "zhHant": "身體是孩子們的巢穴。會釋放出各式各樣的費洛蒙，自由自在地控制孩子們。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "平常总是在身体的洞里养育孩子。会分泌出用来操控三蜜蜂的费洛蒙。",
+        "zhHant": "平時都在身體的洞裡養育孩子。會分泌出控制三蜜蜂的費洛蒙。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "三蜜蜂",
+        "sprite": "415Combee",
+        "types": [
+          "bug",
+          "flying"
+        ],
+        "typeNames": [
+          "虫",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "蜂女王",
+        "sprite": "416Vespiquen",
+        "types": [
+          "bug",
+          "flying"
+        ],
+        "typeNames": [
+          "虫",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 21,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "416Vespiquen Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 80,
+      "defense": 102,
+      "specialAttack": 80,
+      "specialDefense": 102,
+      "speed": 40
+    },
+    "baseStatTotal": 474,
+    "abilityPool": [
+      "压迫感",
+      "紧张感"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "蜂女王",
+    "sourceName": "0416-vespiquen.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

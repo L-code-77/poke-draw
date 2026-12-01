@@ -1,0 +1,517 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "jolteon",
+  "nationalDex": 135,
+  "pageTitle": "雷伊布",
+  "names": {
+    "zh": "雷伊布",
+    "ja": "サンダース",
+    "en": "Jolteon"
+  },
+  "category": "雷宝可梦",
+  "types": [
+    "electric"
+  ],
+  "typeNames": [
+    "电"
+  ],
+  "heightM": 0.8,
+  "weightKg": 24.5,
+  "abilities": [
+    {
+      "name": "蓄电",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "飞毛腿",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 197,
+  "eggCycles": 35,
+  "genderCode": 31,
+  "color": "黄",
+  "summary": "雷伊布的身体是黄色的，颈部和身体布满了白色和黄色的尖刺。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 65,
+      "defense": 60,
+      "specialAttack": 110,
+      "specialDefense": 95,
+      "speed": 130
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 525
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "当雷伊布生气或是吃惊时，它全身的体毛会像针一样竖起来刺穿对手。",
+        "zhHant": "當雷伊布生氣或是吃驚時，牠全身的體毛會像針一樣豎起來刺穿對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "能够吸入空气中的负离子，有时会吐出大约有１００００伏特的高压电。",
+        "zhHant": "有時會吸入空氣中的負離子，吐出大約１００００伏特的高壓電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "稍微受点刺激就会大叫或生气，每当心情变化时都会蓄电。",
+        "zhHant": "稍微受點刺激就會哭叫或生氣。每當牠的情緒發生變化時，體內就會累積一些電力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "细胞放出的微弱电流聚集到一起，便能释放强力的电击。",
+        "zhHant": "會把細胞發出的微弱電流都集中起來釋放強力的電擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "如果往体内蓄积电力，全身的所有体毛就会开始变得尖锐起来。",
+        "zhHant": "如果在體內蓄積電力，全身上下的體毛就會開始變得尖銳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "因为体毛之间的空隙里会产生大量的负离子，经常会发出噼里啪啦的声音。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "会通过体毛间的静电来增强细胞发出的微电流，从而产生落雷。竖起来的体毛会成为一根根带电的针。",
+        "zhHant": "會利用體毛上的靜電增強細胞發出的微弱電流來製造落雷。豎起的體毛就像是一根根帶電的針。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "当雷伊布生气或是吃惊时，它全身的体毛会像针一样竖起来刺穿对手。",
+        "zhHant": "當雷伊布生氣或是吃驚時，牠全身的體毛會像針一樣豎起來刺穿對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "能够吸入空气中的负离子，有时会吐出大约有１００００伏特的高压电。",
+        "zhHant": "有時會吸入空氣中的負離子，吐出大約１００００伏特的高壓電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "能够操纵１万伏特的电力。全身的体毛倒竖起来后会变得像针一样尖锐。",
+        "zhHant": "能操控１萬伏特的高壓電。全身的體毛只要一豎起，就會變得和針一樣尖銳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "只要情绪激昂起来，就会发射出多根带电且竖立的体毛。",
+        "zhHant": "情緒只要激昂了起來，就會發射出無數根因帶電而豎立的體毛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "细胞放出的微弱电流聚集到一起，便能释放强力的电击。",
+        "zhHant": "會把細胞發出的微弱電流都集中起來釋放強力的電擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "如果往体内蓄积电力，全身的所有体毛就会开始变得尖锐起来。",
+        "zhHant": "如果在體內蓄積電力，全身上下的體毛就會開始變得尖銳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "只要情绪激昂起来，就会发射出多根带电且竖立的体毛。",
+        "zhHant": "情緒只要激昂了起來，就會發射出無數根因帶電而豎立的體毛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "当电力在体内蓄积时，浑身上下竖立的毛发就会像导弹一样一根根发射出去。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "如果往体内蓄积电力，全身的所有体毛就会开始变得尖锐起来。",
+        "zhHant": "如果在體內蓄積電力，全身上下的體毛就會開始變得尖銳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "能够吸入空气中的负离子，有时会吐出大约有１００００伏特的高压电。",
+        "zhHant": "有時會吸入空氣中的負離子，吐出大約１００００伏特的高壓電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "会通过体毛间的静电来增强细胞发出的微电流，从而产生落雷。竖起来的体毛会成为一根根带电的针。",
+        "zhHant": "會利用體毛上的靜電增強細胞發出的微弱電流來製造落雷。豎起的體毛就像是一根根帶電的針。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "喷出大约１００００伏特的电力。因为相当神经质，所以要与它变得亲密是非常困难的。",
+        "zhHant": "能噴出大約１００００伏特的電力。因為相當神經質，所以要與牠變得親密是非常困難的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "体毛竖起来的话，是要喷出电的信号。因为旁边也可能会有雷落下，所以要注意。",
+        "zhHant": "體毛豎立就是要噴出電流的信號。旁邊可能會有落雷，所以要多加注意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "肺中有能产生电力的器官。从它的吐息中，能听到里面混杂着噼里啪啦的电流声。",
+        "zhHant": "肺中有著能產生電力的器官，可以聽見牠吐氣的聲音裡混雜著劈哩啪啦的電流聲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "能将竖起来的毛发像针一样射出去。会趁着敌人虚弱的时候，用１万伏特的电击解决它。",
+        "zhHant": "能將豎起來的毛像針一樣發射出去。會趁敵人衰弱的時候用１萬伏特的電擊解決對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "稍微受点刺激就会大叫或生气，每当心情变化时都会蓄电。",
+        "zhHant": "稍微受點刺激就會哭叫或生氣。每當牠的情緒發生變化時，體內就會累積一些電力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "当雷伊布生气或是吃惊时，它全身的体毛会像针一样竖起来刺穿对手。",
+        "zhHant": "當雷伊布生氣或是吃驚時，牠全身的體毛會像針一樣豎起來刺穿對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "能够吸入空气中的负离子，有时会吐出大约有１００００伏特的高压电。",
+        "zhHant": "有時會吸入空氣中的負離子，吐出大約１００００伏特的高壓電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "能够操纵１万伏特的电力。全身的体毛倒竖起来后会变得像针一样尖锐。",
+        "zhHant": "能操控１萬伏特的高壓電。全身的體毛只要一豎起，就會變得和針一樣尖銳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "发怒时体毛会像锐利的针般倒竖。气息吞吐之间可以听见啪啪作响的电流声。",
+        "zhHant": "發怒時體毛會像銳利的針般倒豎。氣息吞吐之間可以聽見啪啪作響的電流聲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "细胞放出的微弱电流聚集到一起，便能释放强力的电击。",
+        "zhHant": "會把細胞發出的微弱電流都集中起來釋放強力的電擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "只要情绪激昂起来，就会发射出多根带电且竖立的体毛。",
+        "zhHant": "情緒只要激昂了起來，就會發射出無數根因帶電而豎立的體毛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "能够吸入空气中的负离子，吐出大约有１００００伏特的高压电。",
+        "zhHant": "能夠吸入空氣中的負離子，吐出大約１００００伏特的高壓電。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "伊布",
+        "sprite": "133Eevee",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "雷伊布",
+        "sprite": "135Jolteon",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "jolteon-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦迷宫的雷伊布",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "日版",
+      "period": "2010年10月20日~2011年1月31日",
+      "details": "雄性，飛毛腿，连入之森捕捉",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "宝可梦迷宫的雷伊布",
+        "10",
+        "主角",
+        "BW",
+        "日版",
+        "2010年10月20日~2011年1月31日",
+        "雄性，飛毛腿，连入之森捕捉"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "jolteon-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "交朋友活动的雷伊布",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "欧美版",
+      "period": "2011年5月19日~2011年6月19日",
+      "details": "雄性，飛毛腿，连入之森捕捉",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "交朋友活动的雷伊布",
+        "10",
+        "主角",
+        "BW",
+        "欧美版",
+        "2011年5月19日~2011年6月19日",
+        "雄性，飛毛腿，连入之森捕捉"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "jolteon-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦中心生日的雷伊布",
+      "levelText": "10",
+      "originalTrainer": "ポケセン♪",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2013年10月12日~2014年9月30日XY\n2014年10月1日~2015年9月30日XYORAS\n2015年10月1日~2016年9月30日XYORAS\n2016年10月1日~2016年12月31日XYORAS",
+      "details": "庆祝",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "宝可梦中心生日的雷伊布",
+        "10",
+        "ポケセン♪",
+        "XYORAS",
+        "日版",
+        "2013年10月12日~2014年9月30日XY\n2014年10月1日~2015年9月30日XYORAS\n2015年10月1日~2016年9月30日XYORAS\n2016年10月1日~2016年12月31日XYORAS",
+        "庆祝"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "jolteon-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦中心的雷伊布",
+      "levelText": "50",
+      "originalTrainer": "ポケセン",
+      "games": "SM",
+      "region": "所有版本",
+      "period": "2017年5月13日~2017年6月23日",
+      "details": "雌性",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "宝可梦中心的雷伊布",
+        "50",
+        "ポケセン",
+        "SM",
+        "所有版本",
+        "2017年5月13日~2017年6月23日",
+        "雌性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "jolteon-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦商店的雷伊布",
+      "levelText": "50",
+      "originalTrainer": "포켓몬스토어",
+      "games": "SM",
+      "region": "所有版本",
+      "period": "2017年7月15日~2017年7月23日",
+      "details": "雌性",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "宝可梦商店的雷伊布",
+        "50",
+        "포켓몬스토어",
+        "SM",
+        "所有版本",
+        "2017年7月15日~2017年7月23日",
+        "雌性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "135Jolteon Dream.png",
+    "135Jolteon Dream 1.png",
+    "135Jolteon Dream 2.png",
+    "135Jolteon Dream 3.png",
+    "135Jolteon Dream 4.png",
+    "135Jolteon Dream 5.png",
+    "135Jolteon Dream 6.png",
+    "135Jolteon Dream 7.png",
+    "135Jolteon Dream 8.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 65,
+      "defense": 60,
+      "specialAttack": 110,
+      "specialDefense": 95,
+      "speed": 130
+    },
+    "baseStatTotal": 525,
+    "abilityPool": [
+      "蓄电",
+      "飞毛腿"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "雷伊布",
+    "sourceName": "0135-jolteon.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "hydrapple",
+  "nationalDex": 1019,
+  "pageTitle": "蜜集大蛇",
+  "names": {
+    "zh": "蜜集大蛇",
+    "ja": "カミツオロチ",
+    "en": "Hydrapple"
+  },
+  "category": "苹果大蛇宝可梦",
+  "types": [
+    "grass",
+    "dragon"
+  ],
+  "typeNames": [
+    "草",
+    "龙"
+  ],
+  "heightM": 1.8,
+  "weightKg": 93,
+  "abilities": [
+    {
+      "name": "甘露之蜜",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "再生力",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "黏着",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物",
+    "龙"
+  ],
+  "catchRate": 10,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "蜜集大蛇是裹蜜虫的进化形，住在苹果中的青虫從兩隻增加到了７隻，它们被稱為「蛇虫虫」。",
+  "baseStats": {
+    "values": {
+      "hp": 106,
+      "attack": 80,
+      "defense": 110,
+      "specialAttack": 120,
+      "specialDefense": 80,
+      "speed": 44
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 540
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "７只蛇虫虫生活在由蜜糖制成的苹果中。由正中间的蛇虫虫负责发号施令。",
+        "zhHant": "７隻蛇蟲蟲住在蜜糖製成的蘋果裡。由正中央的蛇蟲蟲發號施令。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "由善变的蛇虫虫们聚集而成。当它们偶尔心意相通时，就会发挥出真正的力量。",
+        "zhHant": "由善變的蛇蟲蟲們聚集同住在一起。偶爾心靈相通時，就會發揮出真正的力量。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "啃果虫",
+        "sprite": "840Applin",
+        "types": [
+          "grass",
+          "dragon"
+        ],
+        "typeNames": [
+          "草",
+          "龙"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "裹蜜虫",
+        "sprite": "1011Dipplin",
+        "types": [
+          "grass",
+          "dragon"
+        ],
+        "typeNames": [
+          "草",
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "蜜集大蛇",
+        "sprite": "1019Hydrapple",
+        "types": [
+          "grass",
+          "dragon"
+        ],
+        "typeNames": [
+          "草",
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Move",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "1019Hydrapple Dream.png",
+    "1019Hydrapple Dream 1.png",
+    "1019Hydrapple Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 106,
+      "attack": 80,
+      "defense": 110,
+      "specialAttack": 120,
+      "specialDefense": 80,
+      "speed": 44
+    },
+    "baseStatTotal": 540,
+    "abilityPool": [
+      "甘露之蜜",
+      "再生力",
+      "黏着"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "蜜集大蛇",
+    "sourceName": "1019-hydrapple.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

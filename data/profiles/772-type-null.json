@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "type-null",
+  "nationalDex": 772,
+  "pageTitle": "属性：空",
+  "names": {
+    "zh": "屬性：空",
+    "ja": "タイプ：ヌル",
+    "en": "Type: Null"
+  },
+  "category": "人工宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 1.9,
+  "weightKg": 120.5,
+  "abilities": [
+    {
+      "name": "战斗盔甲",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 3,
+  "baseExperience": 107,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "灰",
+  "summary": "屬性：空擁有形狀上明顯各異的前腳和後腳，身体的部分则看起来像是兽类，尾巴则看起来是鱼类的尾巴，让其看起来就像是几种生物分别组合在一起一样。这是因为为了让属性：空能够应对任何情况，通过合成了各种不同的宝可梦力量而创造出了它。属性：空的头部上装嵌的面具是用来控制那股神秘力量的装置，非常沉重。因此也是限制属性：空敏捷度的枷锁。属性：空没有性别。",
+  "baseStats": {
+    "values": {
+      "hp": 95,
+      "attack": 95,
+      "defense": 95,
+      "specialAttack": 95,
+      "specialDefense": 95,
+      "speed": 59
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 534
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "带着沉重的控制面罩，不能释放出原来的能力。蕴藏着特别的力量。",
+        "zhHant": "帶著沉重的控制面罩，無法釋放出原有的能力。蘊藏著特別的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "人工的宝可梦。因为有暴走的危险，所以被控制面罩封印住了力量。",
+        "zhHant": "人工創造出的寶可夢。因為有暴走的危險，所以其力量被控制面罩封印住了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "是为了某个任务而被开发出来的宝可梦武器。因为在试验中暴走而被冻结了。",
+        "zhHant": "為了某個任務而被開發出來的寶可夢兵器。因為在實驗中失控而遭到了凍結。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "因为有暴走的危险，所以被控制面罩封印住了真正的力量。",
+        "zhHant": "因為有失控的危險，所以被控制面罩封住了真正的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "传言说有人偷走了绝密研究资料，在伽勒尔地区创造出了新的“属性：空”。",
+        "zhHant": "傳言說有人偷走了機密研究資料，在伽勒爾地區創造出了新的「屬性：空」。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "以神话中的宝可梦为原型所创造出的宝可梦，被戴上了抑制力量失控的面罩。",
+        "zhHant": "以神話中的寶可夢為原型所創造出的寶可夢，被戴上了抑制力量失控的面罩。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "属性：空",
+        "sprite": "772Type Null",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "银伴战兽",
+        "sprite": "773Silvally",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "772Type Null Dream.png",
+    "772Type Null Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 95,
+      "attack": 95,
+      "defense": 95,
+      "specialAttack": 95,
+      "specialDefense": 95,
+      "speed": 59
+    },
+    "baseStatTotal": 534,
+    "abilityPool": [
+      "战斗盔甲"
+    ],
+    "speciesTags": [
+      "legendary"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "属性：空",
+    "sourceName": "0772-type-null.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

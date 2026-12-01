@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "furfrou",
+  "nationalDex": 676,
+  "pageTitle": "多丽米亚",
+  "names": {
+    "zh": "多麗米亞",
+    "ja": "トリミアン",
+    "en": "Furfrou"
+  },
+  "category": "贵宾犬宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 1.2,
+  "weightKg": 28,
+  "abilities": [
+    {
+      "name": "毛皮大衣",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 160,
+  "baseExperience": 165,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "多丽米亚看起来像一只有着厚厚的皮毛的狗，他们的发型可通過修剪做改變。利用修剪改變的发型有許多種類；在修剪多次後，可選擇的发型也會增加。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 80,
+      "defense": 60,
+      "specialAttack": 65,
+      "specialDefense": 90,
+      "speed": 102
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 472
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "如果修剪好乱蓬蓬的体毛，不只是样子变美，身体也会变得更敏捷。",
+        "zhHant": "修整好蓬亂的體毛後，不只是模樣變得美麗，就連身體也會變得更敏捷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "在遥远过去的卡洛斯地区，被授予了护卫国王职责的宝可梦。",
+        "zhHant": "在遙遠過去的卡洛斯地區，被授予護衛國王職責的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "如果修剪好乱蓬蓬的体毛，不只是样子变美，身体也会变得更敏捷。",
+        "zhHant": "修整好蓬亂的體毛後，不只是模樣變得美麗，就連身體也會變得更敏捷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "在遥远过去的卡洛斯地区，被授予了护卫国王职责的宝可梦。",
+        "zhHant": "在遙遠過去的卡洛斯地區，被授予護衛國王職責的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "曾有过一个时代，贵族之间会比赛如何把它的体毛修剪得美丽。",
+        "zhHant": "曾經有過一個時代，貴族之間會互相比較誰能把牠的體毛修剪得更美麗。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "如果置之不理，体毛会不断地长长，但只允许信赖的人修剪。",
+        "zhHant": "如果放著不管，體毛就會不斷變長，但牠只允許信賴的人幫自己修剪。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "在遥远过去的卡洛斯地区，被授予了护卫国王职责的宝可梦。",
+        "zhHant": "在遙遠過去的卡洛斯地區，被授予護衛國王職責的寶可夢。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "多丽米亚",
+        "sprite": "676Furfrou",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "676Furfrou Dream.png",
+    "676Furfrou Dream Heart.png",
+    "676Furfrou Dream Star.png",
+    "676Furfrou Dream Diamond.png",
+    "676Furfrou Dream Deputante.png",
+    "676Furfrou Dream Matron.png",
+    "676Furfrou Dream Dandy.png",
+    "676Furfrou Dream LaReine.png",
+    "676Furfrou Dream Kabuki.png",
+    "676Furfrou Dream Pharaoh.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 80,
+      "defense": 60,
+      "specialAttack": 65,
+      "specialDefense": 90,
+      "speed": 102
+    },
+    "baseStatTotal": 472,
+    "abilityPool": [
+      "毛皮大衣"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "多丽米亚",
+    "sourceName": "0676-furfrou.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

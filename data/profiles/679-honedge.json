@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "honedge",
+  "nationalDex": 679,
+  "pageTitle": "独剑鞘",
+  "names": {
+    "zh": "独剑鞘",
+    "ja": "ヒトツキ",
+    "en": "Honedge"
+  },
+  "category": "刀剑宝可梦",
+  "types": [
+    "steel",
+    "ghost"
+  ],
+  "typeNames": [
+    "钢",
+    "幽灵"
+  ],
+  "heightM": 0.8,
+  "weightKg": 2,
+  "abilities": [
+    {
+      "name": "无防守",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 180,
+  "baseExperience": 65,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "独剑鞘的外形是一把剑，剑身外面套着一副剑鞘，剑鞘呈棕色，上有纹路——鬼脸似的图案。独剑鞘剑格上的蓝色眼珠是它的本体。剑柄末端拴有一根长长的蓝色缎带，末端为浅蓝色，有手指一样的分岔，能像手腕般自由活動。战斗时会把剑身露出来，平时则把身体藏在剑鞘内。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 80,
+      "defense": 100,
+      "specialAttack": 35,
+      "specialDefense": 37,
+      "speed": 28
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 325
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "好像是死者的灵魂寄宿在古剑上转生而成。会附在人类身上吸食生命。",
+        "zhHant": "似乎是死者的靈魂寄宿在古代的劍上而誕生。會附在人類身上吸取生命。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "用蓝布卷住握剑柄之人的手臂，吸取生命直至其倒下。",
+        "zhHant": "將藍布纏在握住劍柄之人的手臂，吸取生命直到此人倒下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "好像是死者的灵魂寄宿在古剑上转生而成。会附在人类身上吸食生命。",
+        "zhHant": "似乎是死者的靈魂寄宿在古代的劍上而誕生。會附在人類身上吸取生命。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "用蓝布卷住握剑柄之人的手臂，吸取生命直至其倒下。",
+        "zhHant": "將藍布纏在握住劍柄之人的手臂，吸取生命直到此人倒下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "很久以前因这把剑而丧命之人的灵魂成为了独剑鞘的灵魂。",
+        "zhHant": "很久以前因這把劍而喪命之人的靈魂成為了獨劍鞘的靈魂。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "独剑鞘剑格上的蓝色眼珠是它的本体。会用陈旧的布吸取人类的精气。",
+        "zhHant": "獨劍鞘護手上的藍色眼珠是牠的本體。會用陳舊的布吸取人類的精氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "好像是死者的灵魂寄宿在古剑上转生而成。会附在人类身上吸食生命。",
+        "zhHant": "似乎是死者的靈魂寄宿在古代的劍上而誕生。會附在人類身上吸取生命。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "独剑鞘",
+        "sprite": "679Honedge",
+        "types": [
+          "steel",
+          "ghost"
+        ],
+        "typeNames": [
+          "鋼",
+          "幽靈"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "双剑鞘",
+        "sprite": "680Doublade",
+        "types": [
+          "steel",
+          "ghost"
+        ],
+        "typeNames": [
+          "钢",
+          "幽靈"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "坚盾剑怪",
+        "sprite": "681Aegislash",
+        "types": [
+          "steel",
+          "ghost"
+        ],
+        "typeNames": [
+          "钢",
+          "幽靈"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "679Honedge Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 80,
+      "defense": 100,
+      "specialAttack": 35,
+      "specialDefense": 37,
+      "speed": 28
+    },
+    "baseStatTotal": 325,
+    "abilityPool": [
+      "无防守"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "独剑鞘",
+    "sourceName": "0679-honedge.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

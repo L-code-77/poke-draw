@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "tyrantrum",
+  "nationalDex": 697,
+  "pageTitle": "怪颚龙",
+  "names": {
+    "zh": "怪颚龙",
+    "ja": "ガチゴラス",
+    "en": "Tyrantrum"
+  },
+  "category": "暴君宝可梦",
+  "types": [
+    "rock",
+    "dragon"
+  ],
+  "typeNames": [
+    "岩石",
+    "龍"
+  ],
+  "heightM": 2.5,
+  "weightKg": 270,
+  "abilities": [
+    {
+      "name": "强壮之颚",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "坚硬脑袋",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "龙"
+  ],
+  "catchRate": 45,
+  "baseExperience": 182,
+  "eggCycles": 30,
+  "genderCode": 31,
+  "color": "红",
+  "summary": "怪颚龙是一只巨大的暗红色暴龙。它的眼睛周围和尾巴上都有橙色的岩石突起，身体的各个地方也有少量橙色分布。怪颚龙的肚子是灰色的，两边有两条白色花纹，身上有六边形的鳞片。它的下巴一半是白色的毛发，一半是灰色的，脖子和身体的交界处有一圈白色的毛发让它看起来像威严的老国王。怪颚龙的前肢异常短小，后肢则十分粗壮。",
+  "baseStats": {
+    "values": {
+      "hp": 82,
+      "attack": 121,
+      "defense": 119,
+      "specialAttack": 69,
+      "specialDefense": 59,
+      "speed": 71
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 521
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "大颚能把厚实的铁板像纸那样咬碎，因此在古代的世界里以无敌自豪。",
+        "zhHant": "有著能將厚厚的鐵板如紙片般咬碎的強壯下顎，因此在古代的世界裡所向無敵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "在１亿年前的世界里，以无敌而自豪，像国王一样行动的宝可梦。",
+        "zhHant": "在１億年前的世界裡所向無敵。如王者般君臨大地的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "大颚能把厚实的铁板像纸那样咬碎，因此在古代的世界里以无敌自豪。",
+        "zhHant": "有著能將厚厚的鐵板如紙片般咬碎的強壯下顎，因此在古代的世界裡所向無敵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "在１亿年前的世界里，以无敌而自豪，像国王一样行动的宝可梦。",
+        "zhHant": "在１億年前的世界裡所向無敵。如王者般君臨大地的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "有说法，要完全复原是不可能的，实际上它全身都是羽毛一样的毛发。",
+        "zhHant": "要完全復原牠是不可能的。有人說牠全身上下其實覆滿了羽毛般的體毛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "是古代的王者。大颚的力量很惊人，连汽车也能轻易咬碎。",
+        "zhHant": "古代的王者。大顎的力量非常驚人，連汽車也能輕易咬碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "大约１亿年前的宝可梦。虽然凶暴，堂堂正正的举止却略显王者之风。",
+        "zhHant": "大約１億年前的寶可夢。雖然凶暴，但威風堂堂，有王者的風範。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "如果被它的大颚咬到，连汽车都会变得粉碎。是古代世界的王者。",
+        "zhHant": "只要牠的大顎一咬，就連汽車也會被粉碎。是古代世界的王者。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "在１亿年前的世界里，以无敌而自豪，像国王一样行动的宝可梦。",
+        "zhHant": "在１億年前的世界裡所向無敵。如王者般君臨大地的寶可夢。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "宝宝暴龙",
+        "sprite": "696Tyrunt",
+        "types": [
+          "rock",
+          "dragon"
+        ],
+        "typeNames": [
+          "岩石",
+          "龍"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "怪颚龙",
+        "sprite": "697Tyrantrum",
+        "types": [
+          "rock",
+          "dragon"
+        ],
+        "typeNames": [
+          "岩石",
+          "龍"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 39,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "697Tyrantrum Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 82,
+      "attack": 121,
+      "defense": 119,
+      "specialAttack": 69,
+      "specialDefense": 59,
+      "speed": 71
+    },
+    "baseStatTotal": 521,
+    "abilityPool": [
+      "强壮之颚",
+      "坚硬脑袋"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "怪颚龙",
+    "sourceName": "0697-tyrantrum.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

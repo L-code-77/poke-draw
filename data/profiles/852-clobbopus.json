@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "clobbopus",
+  "nationalDex": 852,
+  "pageTitle": "拳拳蛸",
+  "names": {
+    "zh": "拳拳蛸",
+    "ja": "タタッコ",
+    "en": "Clobbopus"
+  },
+  "category": "缠人宝可梦",
+  "types": [
+    "fighting"
+  ],
+  "typeNames": [
+    "格斗"
+  ],
+  "heightM": 0.6,
+  "weightKg": 4,
+  "abilities": [
+    {
+      "name": "柔软",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "技术高手",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "人型"
+  ],
+  "catchRate": 180,
+  "baseExperience": 62,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "拳拳蛸的外形是一只奶油色的小章鱼，拥有圆圆的脑袋，蓝色的眼睛里是线状的瞳孔，面部的橙色花纹形似眼罩，头领排列着两道圆形斑点，触手中最发达的一对端部如同拳击手套。虽然触手经常断掉，但因为能再生，所以它并不在意。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 68,
+      "defense": 60,
+      "specialAttack": 50,
+      "specialDefense": 50,
+      "speed": 32
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 310
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会为了寻找食物而登上陆地。拥有旺盛的好奇心，不管看到什么，都会先用触手打一打再说。",
+        "zhHant": "會為了尋找食物而登上陸地。擁有旺盛的好奇心，不管看到什麼，都會先用觸手打一打再說。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "智商大致相当于３岁的儿童。虽然触手经常断掉，但因为能再生，所以它并不在意。",
+        "zhHant": "智商大致相當於３歲的兒童。雖然觸手經常斷掉，但因為能再生，所以牠並不在意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "触手前端鼓鼓的，很擅长一个劲地敲打，但极不擅长抓取东西。",
+        "zhHant": "很擅長用前端圓膨膨的觸手盡情地大敲特敲一番，但最不拿手的就是用它抓東西。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "拳拳蛸",
+        "sprite": "852Clobbopus",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "八爪武师",
+        "sprite": "853Grapploct",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Move",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "852Clobbopus Dream.png",
+    "852Clobbopus Dream 1.png",
+    "852Clobbopus Dream 2.png",
+    "852Clobbopus Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 68,
+      "defense": 60,
+      "specialAttack": 50,
+      "specialDefense": 50,
+      "speed": 32
+    },
+    "baseStatTotal": 310,
+    "abilityPool": [
+      "柔软",
+      "技术高手"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "拳拳蛸",
+    "sourceName": "0852-clobbopus.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

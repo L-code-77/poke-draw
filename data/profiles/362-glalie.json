@@ -1,0 +1,361 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "glalie",
+  "nationalDex": 362,
+  "pageTitle": "冰鬼护",
+  "names": {
+    "zh": "冰鬼護",
+    "ja": "オニゴーリ",
+    "en": "Glalie"
+  },
+  "category": "脸面宝可梦",
+  "types": [
+    "ice"
+  ],
+  "typeNames": [
+    "冰"
+  ],
+  "heightM": 1.5,
+  "weightKg": 256.5,
+  "abilities": [
+    {
+      "name": "精神力",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "冰冻之躯",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "心情不定",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "妖精",
+    "礦物"
+  ],
+  "catchRate": 75,
+  "baseExperience": 187,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "冰鬼护是由一个黑色石头核心构成的圆形宝可梦。在牠的头两边有两个大的黑色锥形的角，牠的皮肤被冰覆盖。这些冰在边上退去，露出后面黑色的石头皮肤。牠有有冰一样的蓝色眼睛，和大而平坦的牙齿。超级冰鬼护拥有了巨大的嘴巴，将头部一分为二。同时，嘴巴外面还长了一圈黑色的胡子。它的额头上长出了一只冰凌般的蓝色角，而原有的两只角也会发出蓝色的光泽。",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 80,
+      "defense": 80,
+      "specialAttack": 80,
+      "specialDefense": 80,
+      "speed": 80
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 480
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "用冰之铠甲加固自己的岩石身体。该宝可梦拥有令空气中的水分冻结成任何形状的能力。",
+        "zhHant": "會用冰之鎧甲加固岩石的身體。擁有令空氣中的水分凍結，自在變化成各種形狀的能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "拥有能自如操控冰的力量。能令猎物瞬间冻结动弹不得，然后美美地品尝。",
+        "zhHant": "擁有自在運用冰的能力。會讓獵物瞬間凍結動彈不得，然後大快朵頤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "由于牠拥有能瞬间冻结空气里水分的力量，因此在冰鬼护的周围都会产生钻石般的粉尘。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "拥有火焰也无法融化的冰之躯体。能让空气中的水分在一瞬间冻结。",
+        "zhHant": "擁有火焰也無法融化的冰之軀體。能讓空氣中的水分在一瞬間凍結。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "能令空气中的水分冻结起来，用冰之装甲包裹住身体，保护自己的身躯。",
+        "zhHant": "會讓空氣中的水分凍結起來，用冰之裝甲包裹住身體，藉此保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "通过一瞬间冻住空气中的水分，让猎物无处可逃。",
+        "zhHant": "會透過瞬間凍結空氣中的水分，使獵物無法逃脫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "用令空气中的水分瞬间冻结的力量，将猎物冰冻起来。",
+        "zhHant": "會用可讓空氣中的水分瞬間凍結的力量，將獵物冰凍起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "通过一瞬间冻住空气中的水分，让猎物无处可逃。",
+        "zhHant": "會透過瞬間凍結空氣中的水分，使獵物無法逃脫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "通过一瞬间冻住空气中的水分，让猎物无处可逃。",
+        "zhHant": "會透過瞬間凍結空氣中的水分，使獵物無法逃脫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "能令空气中的水分冻结起来，用冰之装甲包裹住身体，保护自己的身躯。",
+        "zhHant": "會讓空氣中的水分凍結起來，用冰之裝甲包裹住身體，藉此保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "用令空气中的水分瞬间冻结的力量，将猎物冰冻起来。",
+        "zhHant": "會用可讓空氣中的水分瞬間凍結的力量，將獵物冰凍起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "用冰之铠甲加固自己的岩石身体。该宝可梦拥有令空气中的水分冻结成任何形状的能力。",
+        "zhHant": "會用冰之鎧甲加固岩石的身體。擁有令空氣中的水分凍結，自在變化成各種形狀的能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "拥有能自如操控冰的力量。能令猎物瞬间冻结动弹不得，然后美美地品尝。",
+        "zhHant": "擁有自在運用冰的能力。會讓獵物瞬間凍結動彈不得，然後大快朵頤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "据说是即将登顶雪山，却罹难的登山家的遗憾，附在岩石上诞生而成。",
+        "zhHant": "據說是在即將登頂時在雪山上罹難的登山家心中的遺憾附在岩石上而形成的。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "从大大的嘴巴里喷出冷气，把猎物瞬间冻得硬邦邦的。就这么嘎嘣嘎嘣地享用食物。",
+        "zhHant": "從大大的嘴巴裡噴出寒氣，把獵物瞬間凍得硬梆梆的，然後大口咬碎享用。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "将猎物冻住，整个咬住。但喜欢吃的是迷你冰等原本就冻着的宝可梦。",
+        "zhHant": "會把獵物凍住後整個拿來啃，但最愛吃的還是迷你冰之類原本就已經結凍的寶可夢。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "不那么坚硬的岩石是它的本体。能够冻住空气中的水分，将冰之装甲裹在身上。",
+        "zhHant": "本體是不怎麼堅硬的岩石。會讓空氣中的水分凍結，為自己裹上一層冰之裝甲。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "拥有火焰也无法融化的冰之躯体。能让空气中的水分在一瞬间冻结。",
+        "zhHant": "擁有火焰也無法融化的冰之軀體。能讓空氣中的水分在一瞬間凍結。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "用令空气中的水分瞬间冻结的力量，将猎物冰冻起来。",
+        "zhHant": "會用可讓空氣中的水分瞬間凍結的力量，將獵物冰凍起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "能令空气中的水分冻结起来，用冰之装甲包裹住身体，保护自己的身躯。",
+        "zhHant": "會讓空氣中的水分凍結起來，用冰之裝甲包裹住身體，藉此保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "身着硬度更胜钢铁的冰甲。会吐出气息冰冻猎物，然后像吃冰般地把猎物吞进胃里。",
+        "zhHant": "身著硬度更勝鋼鐵的冰甲。會吐出氣息冰凍獵物，然後像吃冰般地把獵物吞進胃裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "从大大的嘴巴里喷出冷气，把猎物瞬间冻得硬邦邦的。就这么嘎嘣嘎嘣地享用食物。",
+        "zhHant": "從大大的嘴巴裡噴出寒氣，把獵物瞬間凍得硬梆梆的，然後大口咬碎享用。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "通过一瞬间冻住空气中的水分，让猎物无处可逃。",
+        "zhHant": "會透過瞬間凍結空氣中的水分，使獵物無法逃脫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "能令空气中的水分冻结起来，用冰之装甲包裹住身体，保护自己的身躯。",
+        "zhHant": "會讓空氣中的水分凍結起來，用冰之裝甲包裹住身體，藉此保護自己。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "雪童子",
+        "sprite": "361Snorunt",
+        "types": [
+          "ice"
+        ],
+        "typeNames": [
+          "冰"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "冰鬼护",
+        "sprite": "362Glalie",
+        "types": [
+          "ice"
+        ],
+        "typeNames": [
+          "冰"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 42,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "glalie-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦虚拟银行的冰鬼护",
+      "levelText": "40",
+      "originalTrainer": "オメガ\nOrlando\n오메가",
+      "games": "ORAS",
+      "region": "美欧澳\n韩台版",
+      "period": "2014年10月15日至今",
+      "details": "携带冰鬼护进化石",
+      "contextLabels": [
+        "冰",
+        "冰"
+      ],
+      "fields": [
+        "宝可梦虚拟银行的冰鬼护",
+        "40",
+        "オメガ\nOrlando\n오메가",
+        "ORAS",
+        "美欧澳\n韩台版",
+        "2014年10月15日至今",
+        "携带冰鬼护进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "362Glalie.png",
+    "362Glalie-Mega.png",
+    "362Glalie Dream.png",
+    "362Glalie-Mega Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 80,
+      "defense": 80,
+      "specialAttack": 80,
+      "specialDefense": 80,
+      "speed": 80
+    },
+    "baseStatTotal": 480,
+    "abilityPool": [
+      "精神力",
+      "冰冻之躯",
+      "心情不定"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "冰鬼护",
+    "sourceName": "0362-glalie.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

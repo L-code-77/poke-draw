@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "iron-treads",
+  "nationalDex": 990,
+  "pageTitle": "铁辙迹",
+  "names": {
+    "zh": "鐵轍跡",
+    "ja": "テツノワダチ",
+    "en": "Iron Treads"
+  },
+  "category": "悖谬宝可梦",
+  "types": [
+    "ground",
+    "steel"
+  ],
+  "typeNames": [
+    "地面",
+    "钢"
+  ],
+  "heightM": 0.9,
+  "weightKg": 240,
+  "abilities": [
+    {
+      "name": "夸克充能",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 30,
+  "baseExperience": null,
+  "eggCycles": 50,
+  "genderCode": 255,
+  "color": "灰",
+  "summary": "铁辙迹一眼看上去很像顿甲。",
+  "baseStats": {
+    "values": {
+      "hp": 90,
+      "attack": 112,
+      "defense": 120,
+      "specialAttack": 72,
+      "specialDefense": 70,
+      "speed": 106
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 570
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "它与超自然杂志中所介绍的外星人送来的科学兵器十分相似。",
+        "zhHant": "與超自然雜誌裡介紹的外星人送來的科學兵器長得極為相似。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "近年有人目击到它。是与古老的探险记中记载的不明物体长得很像的宝可梦。",
+        "zhHant": "近年曾經有人目擊到牠。是與古老的探險記裡記載的不明物體長得很像的寶可夢。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "铁辙迹",
+        "sprite": "990Iron Treads",
+        "types": [
+          "ground",
+          "steel"
+        ],
+        "typeNames": [
+          "地面",
+          "钢"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "iron-treads-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "精选特辑！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "V",
+      "region": null,
+      "period": "2023年6月16日~2023年6月18日",
+      "details": null,
+      "contextLabels": [
+        "地面",
+        "钢"
+      ],
+      "fields": [
+        "V",
+        "精选特辑！",
+        "随机，火*",
+        "2023年6月16日~2023年6月18日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "990Iron Treads Dream.png",
+    "990Iron Treads Dream 1.png",
+    "990Iron Treads Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 90,
+      "attack": 112,
+      "defense": 120,
+      "specialAttack": 72,
+      "specialDefense": 70,
+      "speed": 106
+    },
+    "baseStatTotal": 570,
+    "abilityPool": [
+      "夸克充能"
+    ],
+    "speciesTags": [
+      "paradox",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "铁辙迹",
+    "sourceName": "0990-iron-treads.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

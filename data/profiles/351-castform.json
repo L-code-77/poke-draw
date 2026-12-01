@@ -1,0 +1,247 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "castform",
+  "nationalDex": 351,
+  "pageTitle": "飘浮泡泡",
+  "names": {
+    "zh": "飘浮泡泡",
+    "ja": "ポワルン",
+    "en": "Castform"
+  },
+  "category": "天气宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 0.3,
+  "weightKg": 0.8,
+  "abilities": [
+    {
+      "name": "阴晴不定",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "妖精",
+    "不定形"
+  ],
+  "catchRate": 45,
+  "baseExperience": 145,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "飘浮泡泡是受到自然之力，就会把样子变成太阳、雨水或雪云的宝可梦。太阳的样子头部形状像是太阳，雨水的样子头部形状则是水滴，雪云的样子则像是头部被云朵包裹住。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 70,
+      "defense": 70,
+      "specialAttack": 70,
+      "specialDefense": 70,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 420
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "宝可梦的样子会随天气而改变。为了保护自己小小的身体而获得了使用大自然巨大力量的能力。",
+        "zhHant": "樣子會隨天氣而改變的寶可夢。為了保護小小的身體而變得能使用大自然的巨大力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "受到自然之力，就会把样子变成太阳、雨水或雪云的宝可梦。天气变化的话，脾气也会变化。",
+        "zhHant": "能夠接受自然之力，把自己的樣子變成太陽、雨水或雪雲的寶可夢。天氣變化時，脾氣也會跟著變化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "外形会随着天气而改变。例如气温与湿度等天候的变化似乎都会其细胞造成影响。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "拥有受到自然之力，就会把样子变成太阳、雨水或雪云的能力。",
+        "zhHant": "擁有接收自然之力，把自己的樣子變成太陽、雨水或雪雲的能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "样子会随天气而改变。最近的研究发现它与水分子极其相似。",
+        "zhHant": "樣子會隨著天氣而改變。最近才被發現牠與水分子其實極其相似。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "气温和湿度的变化会对该宝可梦的身体细胞产生影响，从而改变它的样子。",
+        "zhHant": "氣溫及濕度的變化會對身體細胞產生影響，進而改變牠的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "样子会随天气而改变。最近的研究发现它与水分子极其相似。",
+        "zhHant": "樣子會隨著天氣而改變。最近才被發現牠與水分子其實極其相似。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "由于气温和湿度会影响细胞的结构，所以样子随天气而改变。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "气温和湿度的变化会对该宝可梦的身体细胞产生影响，从而改变它的样子。",
+        "zhHant": "氣溫及濕度的變化會對身體細胞產生影響，進而改變牠的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "拥有受到自然之力，就会把样子变成太阳、雨水或雪云的能力。",
+        "zhHant": "擁有接收自然之力，把自己的樣子變成太陽、雨水或雪雲的能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "宝可梦的样子会随天气而改变。为了保护自己小小的身体而获得了使用大自然巨大力量的能力。",
+        "zhHant": "樣子會隨天氣而改變的寶可夢。為了保護小小的身體而變得能使用大自然的巨大力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "受到自然之力，就会把样子变成太阳、雨水或雪云的宝可梦。天气变化的话，脾气也会变化。",
+        "zhHant": "能夠接受自然之力，把自己的樣子變成太陽、雨水或雪雲的寶可夢。天氣變化時，脾氣也會跟著變化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "根据天气而改变样子。听说气温和湿度的变化对细胞有影响。",
+        "zhHant": "會隨著天氣而改變樣子。氣溫和濕度的變化似乎會對牠的細胞產生影響。",
+        "plain": "（太陽的樣子）（雨水的樣子）（雪雲的樣子）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "细胞对气温和湿度的反应很敏感，导致样子会随意地变化。",
+        "zhHant": "細胞會靈敏地反應氣溫和濕度，導致樣子不由自主地變化。",
+        "plain": "（太陽的樣子）（雨水的樣子）（雪雲的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "样子会根据天气发生变化。但这是根据化学反应的结果，似乎并不是出于它的本意。",
+        "zhHant": "樣子會隨著天氣而改變。這似乎是化學反應產生的結果，不受牠自身的意志控制。",
+        "plain": "（太陽的樣子）（雨水的樣子）（雪雲的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "样子会根据天气发生变化。天气越恶劣，性格也会变得越暴躁。",
+        "zhHant": "樣子會隨著天氣而變化。天氣越是惡劣，性情就會變得越粗暴。",
+        "plain": "（太陽的樣子）（雨水的樣子）（雪雲的樣子）"
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "样子会随天气而改变。最近的研究发现它与水分子极其相似。",
+        "zhHant": "樣子會隨著天氣而改變。最近才被發現牠與水分子其實極其相似。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "飘浮泡泡",
+        "sprite": "351Castform",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "351Castform.png",
+    "351Castform-Sunny Form.png",
+    "351Castform-Rainy Form.png",
+    "351Castform-Snowy Form.png",
+    "351Castform Dream.png",
+    "351Castform Rainy Form Dream.png",
+    "351Castform Snowy Form Dream.png",
+    "351Castform Sunny Form Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 70,
+      "defense": 70,
+      "specialAttack": 70,
+      "specialDefense": 70,
+      "speed": 70
+    },
+    "baseStatTotal": 420,
+    "abilityPool": [
+      "阴晴不定"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "飘浮泡泡",
+    "sourceName": "0351-castform.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

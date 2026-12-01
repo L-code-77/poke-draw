@@ -1,0 +1,539 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "squirtle",
+  "nationalDex": 7,
+  "pageTitle": "杰尼龟",
+  "names": {
+    "zh": "杰尼龟",
+    "ja": "ゼニガメ",
+    "en": "Squirtle"
+  },
+  "category": "小龟宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 0.5,
+  "weightKg": 9,
+  "abilities": [
+    {
+      "name": "激流",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "雨盘",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "水中1"
+  ],
+  "catchRate": 45,
+  "baseExperience": 66,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "杰尼龟有一双紫紅色的大眼睛，四肢均为三趾，尾巴呈小型波浪状。杰尼龟的身体呈浅蓝色，被坚硬的龟壳包裹，龟壳背部为褐色，腹部为浅黄色，两者之间有着白色的波浪型边缘。",
+  "baseStats": {
+    "values": {
+      "hp": 44,
+      "attack": 48,
+      "defense": 65,
+      "specialAttack": 50,
+      "specialDefense": 64,
+      "speed": 43
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 314
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "当它把长长的脖子缩回壳里时，会顺势发射出力道强劲的水枪。",
+        "zhHant": "當牠把長長的脖子縮回殼裡時，會順勢發射力道強勁的水槍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "出生后背部会隆起成为坚硬的甲壳。能从口中吐出强力的泡沫。",
+        "zhHant": "出生後背部會鼓起形成堅硬的甲殼。能從口中吐出強而有力的泡沫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "通过从水面喷水来捕食。在危急时刻会将四肢缩入龟壳里保护自己。",
+        "zhHant": "會從水面噴水來擊落獵物。當遇到危險時，會把手腳縮進甲殼裡保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "刚出生时柔软的甲壳会马上变得有弹性，足以弹开戳下来的手指。",
+        "zhHant": "剛出生時柔軟的甲殼會隨即變得極富彈性，足以彈開戳它的手指。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "甲殼在出生不久後便會硬化，並具有良好的彈性，即使用指頭按壓，松開後也能馬上恢復原狀。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "当它遇到危险的时候，会将四肢收回龟壳里保护自己，同时从嘴里喷出水来。",
+        "zhHant": "當牠遇到危險的時候，會將四肢收回甲殼裡保護自己，同時從嘴裡噴出水來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "当它把长长的脖子缩回壳里时，会顺势发射出力道强劲的水枪。",
+        "zhHant": "當牠把長長的脖子縮回殼裡時，會順勢發射力道強勁的水槍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "出生后背部会隆起成为坚硬的甲壳。能从口中吐出强力的泡沫。",
+        "zhHant": "出生後背部會鼓起形成堅硬的甲殼。能從口中吐出強而有力的泡沫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "甲壳的作用不仅仅是用来保护自己。它圆润的外形和表面的沟槽会减小水的阻力，使它能快速地游动。",
+        "zhHant": "甲殼的作用不僅是用來保護自己，圓潤的外形和表面的溝槽會減少水的阻力，使牠能夠快速地游泳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "它会躲进甲壳里保护自己。会抓住对手的破绽，用喷水来反击。",
+        "zhHant": "會躲進甲殼裡保護自己。從不放過對手的破綻，會抓準時機用噴水來反擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "刚出生时柔软的甲壳会马上变得有弹性，足以弹开戳下来的手指。",
+        "zhHant": "剛出生時柔軟的甲殼會隨即變得極富彈性，足以彈開戳它的手指。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "甲殼在出生不久後便會硬化，並具有良好的彈性，即使用指頭按壓，松開後也能馬上恢復原狀。"
+      }
+    },
+    {
+      "sourceCode": "bwb2w2dex",
+      "text": {
+        "zhHans": "它会躲进甲壳里保护自己。会抓住对手的破绽，用喷水来反击。",
+        "zhHant": "會躲進甲殼裡保護自己。從不放過對手的破綻，會抓準時機用噴水來反擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "它会躲进甲壳里保护自己。会抓住对手的破绽，用喷水来反击。",
+        "zhHant": "會躲進甲殼裡保護自己。從不放過對手的破綻，會抓準時機用噴水來反擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "通过从水面喷水来捕食。在危急时刻会将四肢缩入龟壳里保护自己。",
+        "zhHant": "會從水面噴水來擊落獵物。當遇到危險時，會把手腳縮進甲殼裡保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "甲壳的作用不仅仅是用来保护自己。它圆润的外形和表面的沟槽会减小水的阻力，使它能快速地游动。",
+        "zhHant": "甲殼的作用不僅是用來保護自己，圓潤的外形和表面的溝槽會減少水的阻力，使牠能夠快速地游泳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "通过从水面喷水来捕食。在危急时刻会将四肢缩入龟壳里保护自己。",
+        "zhHant": "會從水面噴水來擊落獵物。當遇到危險時，會把手腳縮進甲殼裡保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "当它把长长的脖子缩回壳里时，会顺势发射出力道强劲的水枪。",
+        "zhHant": "當牠把長長的脖子縮回殼裡時，會順勢發射力道強勁的水槍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "当它遇到危险的时候，会将四肢收回龟壳里保护自己，同时从嘴里喷出水来。",
+        "zhHant": "當牠遇到危險的時候，會將四肢收回甲殼裡保護自己，同時從嘴裡噴出水來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "它会躲进甲壳里保护自己。会抓住对手的破绽，用喷水来反击。",
+        "zhHant": "會躲進甲殼裡保護自己。從不放過對手的破綻，會抓準時機用噴水來反擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "出生后背部会隆起成为坚硬的甲壳。能从口中吐出强力的泡沫。",
+        "zhHant": "出生後背部會鼓起形成堅硬的甲殼。能從口中吐出強而有力的泡沫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "刚出生时柔软的甲壳会马上变得有弹性，足以弹开戳下来的手指。",
+        "zhHant": "剛出生時柔軟的甲殼會隨即變得極富彈性，足以彈開戳它的手指。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "它会躲进甲壳里保护自己。会抓住对手的破绽，用喷水来反击。",
+        "zhHant": "會躲進甲殼裡保護自己。從不放過對手的破綻，會抓準時機用噴水來反擊。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "杰尼龟",
+        "sprite": "007Squirtle",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "卡咪龟",
+        "sprite": "008Wartortle",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "水箭龟",
+        "sprite": "009Blastoise",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "squirtle-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的杰尼龟",
+      "levelText": "5\n10",
+      "originalTrainer": "主角\nトウキョー\nオーサカ\nナゴヤ\nフクオカ\nヨコハマ\nサッポロ",
+      "games": "GSC\nRSEFRLG",
+      "region": "美日版",
+      "period": "2001年12月28日~2002年1月31日GSC\n2003年1月17日~2003年1月23日GSC\n2006年2月11日~2006年2月28日RSEFRLG",
+      "details": "雄性RSEFRLG，電磁炮GSC",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的杰尼龟",
+        "5\n10",
+        "主角\nトウキョー\nオーサカ\nナゴヤ\nフクオカ\nヨコハマ\nサッポロ",
+        "GSC\nRSEFRLG",
+        "美日版",
+        "2001年12月28日~2002年1月31日GSC\n2003年1月17日~2003年1月23日GSC\n2006年2月11日~2006年2月28日RSEFRLG",
+        "雄性RSEFRLG，電磁炮GSC"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "squirtle-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "全球连接的杰尼龟",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "日韩版",
+      "period": "2010年10月14日~2011年3月31日\n2011年5月11日",
+      "details": "雄性，连入之森捕捉，雨盘",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "全球连接的杰尼龟",
+        "10",
+        "主角",
+        "BW",
+        "日韩版",
+        "2010年10月14日~2011年3月31日\n2011年5月11日",
+        "雄性，连入之森捕捉，雨盘"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "squirtle-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "关都最初的宝可梦的杰尼龟",
+      "levelText": "1",
+      "originalTrainer": "主角",
+      "games": "BWB2W2",
+      "region": "日韩版",
+      "period": "2012年9月1日~2012年9月30日B2W2\n2012年11月8日~2012年11月11日BWB2W2\n2013年2月14日~2013年3月31日",
+      "details": "蛋活动赠送\n点到为止，挡路，加农水炮，看我嘛",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "关都最初的宝可梦的杰尼龟",
+        "1",
+        "主角",
+        "BWB2W2",
+        "日韩版",
+        "2012年9月1日~2012年9月30日B2W2\n2012年11月8日~2012年11月11日BWB2W2\n2013年2月14日~2013年3月31日",
+        "蛋活动赠送\n点到为止，挡路，加农水炮，看我嘛"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "squirtle-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦研究所的杰尼龟",
+      "levelText": "5",
+      "originalTrainer": "ポケモンラボ",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2015年7月8日~2015年11月31日",
+      "details": "雄性，携带水箭龟进化石",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "宝可梦研究所的杰尼龟",
+        "5",
+        "ポケモンラボ",
+        "XYORAS",
+        "日版",
+        "2015年7月8日~2015年11月31日",
+        "雄性，携带水箭龟进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "squirtle-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "世锦赛的杰尼龟",
+      "levelText": "5",
+      "originalTrainer": "WORLDS16",
+      "games": "XYORAS",
+      "region": "所有版本",
+      "period": "2016年8月19日~2016年8月21日",
+      "details": "雄性，雨盘，庆祝，携带水箭龟进化石",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "世锦赛的杰尼龟",
+        "5",
+        "WORLDS16",
+        "XYORAS",
+        "所有版本",
+        "2016年8月19日~2016年8月21日",
+        "雄性，雨盘，庆祝，携带水箭龟进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "squirtle-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Pokémon HOME智能手机版Ver.1.4.0上线纪念的杰尼龟",
+      "levelText": "14",
+      "originalTrainer": "HOME",
+      "games": "SWSHHOME",
+      "region": "所有版本",
+      "period": "2021年6月17日~2021年6月30日",
+      "details": "雄性，内敛，可超极巨化",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "Pokémon HOME智能手机版Ver.1.4.0上线纪念的杰尼龟",
+        "14",
+        "HOME",
+        "SWSHHOME",
+        "所有版本",
+        "2021年6月17日~2021年6月30日",
+        "雄性，内敛，可超极巨化"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "squirtle-event-encounter-007",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年2月27日~2020年3月1日",
+      "details": null,
+      "contextLabels": [
+        "水",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年2月27日~2020年3月1日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "007Squirtle Dream.png",
+    "007Squirtle Dream 1.png",
+    "007Squirtle Dream 2.png",
+    "007Squirtle Dream 3.png",
+    "007Squirtle Dream 4.png",
+    "007Squirtle Dream 5.png",
+    "007Squirtle Dream 6.png",
+    "007Squirtle Dream 7.png",
+    "007Squirtle Dream 8.png",
+    "007Squirtle Dream 9.png",
+    "007Squirtle Dream 10.png",
+    "007Squirtle Dream 11.png",
+    "007Squirtle Dream 12.png",
+    "007Squirtle Dream 14.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 44,
+      "attack": 48,
+      "defense": 65,
+      "specialAttack": 50,
+      "specialDefense": 64,
+      "speed": 43
+    },
+    "baseStatTotal": 314,
+    "abilityPool": [
+      "激流",
+      "雨盘"
+    ],
+    "speciesTags": [
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "杰尼龟",
+    "sourceName": "0007-squirtle.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

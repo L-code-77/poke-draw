@@ -1,0 +1,372 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "sandslash",
+  "nationalDex": 28,
+  "pageTitle": "穿山王",
+  "names": {
+    "zh": "穿山王",
+    "ja": "サンドパン",
+    "en": "Sandslash"
+  },
+  "category": "鼠宝可梦",
+  "types": [
+    "ground"
+  ],
+  "typeNames": [
+    "地面"
+  ],
+  "heightM": 1,
+  "weightKg": 29.5,
+  "abilities": [
+    {
+      "name": "沙隐",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "拨沙",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 90,
+  "baseExperience": 163,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "穿山王是外表类似鳞甲目动物的两足宝可梦，在奔跑时牠也会使用四足着地行走。牠的皮肤大部分是淡黄色，腹部和嘴部为白色。牠身上的刺是皮肤硬化后变成的，这给了牠很强的防御和攻击能力。牠有两个很大的爪子，爪子和脚均为两趾，这是牠的主要进攻武器。每年身上的老刺都会脱落一次，然后从下面长出新刺。越是在湿度低的地方生活的穿山王，背上的尖刺摸起来就越是坚硬光滑。牠的眼睛比穿山鼠要长且窄；牠的头顶长有一根淡黄色的刚毛，两侧有刚毛形状类似的耳朵。阿罗拉穿山王由栖息在雪山上的穿山鼠进化而成，背部的针被冰覆盖，生长得锐利而巨大。它覆盖在身上的冰的重量令体重比一般的穿山王重，动作亦较迟鈍。它除了腹部和嘴巴周围是白色的以外其他地方全是淺蓝色的。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 100,
+      "defense": 110,
+      "specialAttack": 45,
+      "specialDefense": 55,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 450
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "会敏捷地跑来跑去，擅长用背上的针和尖锐的爪进行攻击。",
+        "zhHant": "擅長敏捷地跑來跑去，並且用背部的尖針和銳利的爪子進行攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "如果将背部蜷起，就会像个刺球。可以这样滚动着撞击对手或逃走。",
+        "zhHant": "將背部蜷起時看起來就像個刺球。可以就這樣滾動撞擊對手或逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "它很擅长用爪子抓伤敌人。虽然在战斗中偶尔会折断爪子，但到第二天就会长出新的来。",
+        "zhHant": "擅長用爪子來抓敵人。爪子有時會在戰鬥中折斷，但到了隔天就會長回來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "全速向前飛奔時，會揚起漫天風沙，來隱藏自己的身體。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "如果以惊人的气势挖掘地面，尖刺和爪子就会折断，不过第二天就会长好。",
+        "zhHant": "當以驚人的氣勢挖掘地面時，尖刺和爪子會折斷，但到了隔天就會重新長回來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "善于爬树，也经常卷成一团变成一个带刺的球，从正上方攻击敌人。"
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "身上的刺是由于皮肤变硬而形成的。每年身上的老刺都会脱落１次，然后从下面长出新刺。",
+        "zhHant": "身上的刺是皮膚硬化後形成的。身上的老刺每年會脫落１次，然後從下面長出新刺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "将背部蜷起时，看上去就像个刺球。它会扑向因被刺到而畏缩的对手，然后用锋利的爪子不停地抓挠对手。",
+        "zhHant": "將背部蜷起時看起來就像個刺球。牠會撲向因被刺到而畏縮的對手，然後用銳利的爪子把對手撕碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "会敏捷地跑来跑去，擅长用背上的针和尖锐的爪进行攻击。",
+        "zhHant": "擅長敏捷地跑來跑去，並且用背部的尖針和銳利的爪子進行攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "如果将背部蜷起，就会像个刺球。可以这样滚动着撞击对手或逃走。",
+        "zhHant": "將背部蜷起時看起來就像個刺球。可以就這樣滾動撞擊對手或逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "不只是为了防止敌人的攻击时使用，在气温急速上升的大白天，为了防止中暑也会卷曲身体。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "将身体蜷起来，用背部撞击对手。锐利的刺能够造成很大的伤害。",
+        "zhHant": "會將身體蜷起，用背部撞擊對手。銳利的刺能夠造成很大的傷害。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "全速向前飛奔時，會揚起漫天風沙，來隱藏自己的身體。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "如果以惊人的气势挖掘地面，尖刺和爪子就会折断，不过第二天就会长好。",
+        "zhHant": "當以驚人的氣勢挖掘地面時，尖刺和爪子會折斷，但到了隔天就會重新長回來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "将身体蜷起来，用背部撞击对手。锐利的刺能够造成很大的伤害。",
+        "zhHant": "會將身體蜷起，用背部撞擊對手。銳利的刺能夠造成很大的傷害。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "身上的刺是皮肤硬化后变成的。会将身体蜷成一团，用刺刺向对手进行攻击。",
+        "zhHant": "身上的刺是皮膚硬化後形成的。會將身體蜷成一團，用尖刺刺向對手進行攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "如果以惊人的气势挖掘地面，尖刺和爪子就会折断，不过第二天就会长好。",
+        "zhHant": "當以驚人的氣勢挖掘地面時，尖刺和爪子會折斷，但到了隔天就會重新長回來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "如果将背部蜷起，就会像个刺球。可以这样滚动着撞击对手或逃走。",
+        "zhHant": "將背部蜷起時看起來就像個刺球。可以就這樣滾動撞擊對手或逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "身上的刺是由于皮肤变硬而形成的。每年身上的老刺都会脱落１次，然后从下面长出新刺。",
+        "zhHant": "身上的刺是皮膚硬化後形成的。身上的老刺每年會脫落１次，然後從下面長出新刺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "将背部蜷起时，看上去就像个刺球。它会扑向因被刺到而畏缩的对手，然后用锋利的爪子不停地抓挠对手。",
+        "zhHant": "將背部蜷起時看起來就像個刺球。牠會撲向因被刺到而畏縮的對手，然後用銳利的爪子把對手撕碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "虽然锐利却有点儿脆弱的爪子和刺经常会折断。因为第二天就会长好，所以不必在意。",
+        "zhHant": "銳利卻有點脆弱的爪子和尖刺經常折斷。但因為第二天就會長回來，所以不必在意。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "用爪子爬上树，当猎物出现时，身体就蜷缩成尖刺球从高处落下。",
+        "zhHant": "用爪子爬上樹，當獵物出現時，身體就蜷縮成尖刺球從高處落下。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "爪子和角经常会折断。折断的爪子和角会被制作成用来耕作土地的用具。",
+        "zhHant": "爪子和尖刺經常折斷。折斷的爪子和尖刺被人們用來製作成耕作土地的工具。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "得益于粗粗的爪子，所以它很擅长爬树。也有很多穿山王会直接把树上当成睡觉的地方。",
+        "zhHant": "擅長用厚實的爪子來爬樹。也有許多穿山王會直接把樹上當成睡覺的地方。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "它很擅长用爪子抓伤敌人。虽然在战斗中偶尔会折断爪子，但到第二天就会长出新的来。",
+        "zhHant": "擅長用爪子來抓敵人。爪子有時會在戰鬥中折斷，但到了隔天就會長回來。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "越是在湿度低的地方生活的穿山王，背上的尖刺摸起来就越是坚硬光滑。",
+        "zhHant": "越是在濕度低的地方生活的穿山王，背上尖刺的觸感就會越堅硬光滑。",
+        "plain": "（阿罗拉的样子）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会将锐利的爪子钩在树上爬树。这是为了设法使树果掉落，分给等在树下的穿山鼠们。",
+        "zhHant": "會用銳利的爪子當作鉤子來爬樹。這是為了將樹果擊落，分給在樹下等待的穿山鼠們。",
+        "plain": "（阿罗拉的样子）"
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "将身体蜷起来，用背部撞击对手。锐利的刺能够造成很大的伤害。",
+        "zhHant": "會將身體蜷起，用背部撞擊對手。銳利的刺能夠造成很大的傷害。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会敏捷地跑来跑去，擅长用背上的针和尖锐的爪进行攻击。",
+        "zhHant": "擅長敏捷地跑來跑去，並且用背部的尖針和銳利的爪子進行攻擊。",
+        "plain": "（阿罗拉的样子）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "身上的刺是皮肤硬化后变成的。会将身体蜷成一团，用刺刺向对手进行攻击。",
+        "zhHant": "身上的刺是皮膚硬化後形成的。會將身體蜷成一團，用尖刺刺向對手進行攻擊。",
+        "plain": "（阿罗拉的样子）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "穿山鼠",
+        "sprite": "027Sandshrew",
+        "types": [
+          "ground"
+        ],
+        "typeNames": [
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "穿山王",
+        "sprite": "028Sandslash",
+        "types": [
+          "ground"
+        ],
+        "typeNames": [
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 22,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "028Sandslash.png",
+    "028Sandslash-Alola.png",
+    "028Sandslash Dream.png",
+    "028Sandslash Dream 1.png",
+    "028Sandslash-Alola Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 100,
+      "defense": 110,
+      "specialAttack": 45,
+      "specialDefense": 55,
+      "speed": 65
+    },
+    "baseStatTotal": 450,
+    "abilityPool": [
+      "沙隐",
+      "拨沙"
+    ],
+    "speciesTags": [
+      "regional-form"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "穿山王",
+    "sourceName": "0028-sandslash.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

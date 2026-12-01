@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "roselia",
+  "nationalDex": 315,
+  "pageTitle": "毒蔷薇",
+  "names": {
+    "zh": "毒蔷薇",
+    "ja": "ロゼリア",
+    "en": "Roselia"
+  },
+  "category": "荆棘宝可梦",
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "typeNames": [
+    "草",
+    "毒"
+  ],
+  "heightM": 0.3,
+  "weightKg": 2,
+  "abilities": [
+    {
+      "name": "自然回复",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "毒刺",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "叶子防守",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "妖精",
+    "植物"
+  ],
+  "catchRate": 150,
+  "baseExperience": 152,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "毒蔷薇个子娇小，头上有三朵刺，身体是浅绿色，绿色的叶子像连衣裙一样覆盖在身上，胸前的叶子还有黄色的部分。它通常闭着眼睛，有着长长的睫毛，左手为蓝蔷薇，右手则是红蔷薇。雄性毒蔷薇身上的叶子裙更短。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 60,
+      "defense": 45,
+      "specialAttack": 100,
+      "specialDefense": 80,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 400
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "会射出尖刺去攻击那些盯上自己手上花朵的对手。花的香味能抚平情绪。",
+        "zhHant": "會射出尖刺去攻擊那些盯上自己手上花朵的對手。花的香氣能撫平情緒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "据说有极个别的毒蔷薇会开出色彩罕见的花朵。头上的刺带有剧毒。",
+        "zhHant": "據說有極少數的毒薔薇會開出有著罕見色彩的花朵。頭上的刺帶有劇毒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "喝下了充满营养的涌泉的毒蔷薇，会开出非常美丽的花朵。花朵的香味具有让敌人大意的效果。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "只要闻到它的花香，就能放松心情。浓郁的香味是毒蔷薇有活力的证明。",
+        "zhHant": "只要聞到牠的花香，就能放鬆心情。濃郁的香味是毒薔薇有活力的證明。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "喝着清净的水长大的毒蔷薇因开出色彩鲜艳的花朵而闻名。",
+        "zhHant": "喝下乾淨的水長大的毒薔薇，以會綻放色彩鮮豔的花朵而聞名。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "双臂上美丽的花朵带有剧毒的尖刺。千万别想要摘下它的花朵。",
+        "zhHant": "兩條手臂上的美麗花朵中藏著帶有劇毒的尖刺。千萬別想要摘下牠的花朵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "精力旺盛的毒蔷薇从花里散发出香气，让闻到香气的人心情放松。"
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "喝了充满营养的泉水后，毒蔷薇好像就会绽放出色彩罕见的花朵。",
+        "zhHant": "喝了充滿營養的泉水後，毒薔薇好像就會綻放出有著罕見色彩的花朵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "精力旺盛的毒蔷薇从花里散发出香气，让闻到香气的人心情放松。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会用右手和左手分别放出２种不同的毒来进行攻击。香气越浓越有精神。",
+        "zhHant": "會用右手和左手分別施放２種不同的毒來進行攻擊。香氣越濃越有活力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会用右手和左手分别放出２种不同的毒来进行攻击。香气越浓越有精神。",
+        "zhHant": "會用右手和左手分別施放２種不同的毒來進行攻擊。香氣越濃越有活力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "喝了充满营养的泉水后，毒蔷薇好像就会绽放出色彩罕见的花朵。",
+        "zhHant": "喝了充滿營養的泉水後，毒薔薇好像就會綻放出有著罕見色彩的花朵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会射出尖刺去攻击那些盯上自己手上花朵的对手。花的香味能抚平情绪。",
+        "zhHant": "會射出尖刺去攻擊那些盯上自己手上花朵的對手。花的香氣能撫平情緒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "据说有极个别的毒蔷薇会开出色彩罕见的花朵。头上的刺带有剧毒。",
+        "zhHant": "據說有極少數的毒薔薇會開出有著罕見色彩的花朵。頭上的刺帶有劇毒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "只要闻到它的花香，就能放松心情。浓郁的香味是毒蔷薇有活力的证明。",
+        "zhHant": "只要聞到牠的花香，就能放鬆心情。濃郁的香味是毒薔薇有活力的證明。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会用右手和左手分别放出２种不同的毒来进行攻击。香气越浓越有精神。",
+        "zhHant": "會用右手和左手分別施放２種不同的毒來進行攻擊。香氣越濃越有活力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "喝着清净的水长大的毒蔷薇因开出色彩鲜艳的花朵而闻名。",
+        "zhHant": "喝下乾淨的水長大的毒薔薇，以會綻放色彩鮮豔的花朵而聞名。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "双臂上美丽的花朵带有剧毒的尖刺。千万别想要摘下它的花朵。",
+        "zhHant": "兩條手臂上的美麗花朵中藏著帶有劇毒的尖刺。千萬別想要摘下牠的花朵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "长着美丽但带有剧毒的棘刺。本人的故乡自古流传着以此为信物向对手提出决斗要求的习俗。",
+        "zhHant": "長著美麗但帶有劇毒的棘刺。吾人的故鄉自古流傳著以此為信物向對手提出決鬥要求的習俗。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会用右手和左手分别放出２种不同的毒来进行攻击。香气越浓越有精神。",
+        "zhHant": "會用右手和左手分別施放２種不同的毒來進行攻擊。香氣越濃越有活力。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Incense",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "含羞苞",
+        "sprite": "406Budew",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "毒蔷薇",
+        "sprite": "315Roselia",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "罗丝雷朵",
+        "sprite": "407Roserade",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "roselia-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的毒蔷薇",
+      "levelText": "10",
+      "originalTrainer": "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年3月21日~2006年4月9日",
+      "details": "雄性",
+      "contextLabels": [
+        "草",
+        "毒"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的毒蔷薇",
+        "10",
+        "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年3月21日~2006年4月9日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "315Roselia Dream.png",
+    "315Roselia Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 60,
+      "defense": 45,
+      "specialAttack": 100,
+      "specialDefense": 80,
+      "speed": 65
+    },
+    "baseStatTotal": 400,
+    "abilityPool": [
+      "自然回复",
+      "毒刺",
+      "叶子防守"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "毒蔷薇",
+    "sourceName": "0315-roselia.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "glimmora",
+  "nationalDex": 970,
+  "pageTitle": "晶光花",
+  "names": {
+    "zh": "晶光花",
+    "ja": "キラフロル",
+    "en": "Glimmora"
+  },
+  "category": "矿石宝可梦",
+  "types": [
+    "rock",
+    "poison"
+  ],
+  "typeNames": [
+    "岩石",
+    "毒"
+  ],
+  "heightM": 1.5,
+  "weightKg": 45,
+  "abilities": [
+    {
+      "name": "毒满地",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "腐蚀",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 25,
+  "baseExperience": null,
+  "eggCycles": 30,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "只要感应到危险，晶光花就会张开结晶的花瓣，与晶光芽们互相配合一起击退敌人。它会绽放出大朵由毒成分构成的花，从圆锥形的身体发射光束。最近发现它的毒之能量结晶化之后所形成的花瓣与太晶的宝石类似。",
+  "baseStats": {
+    "values": {
+      "hp": 83,
+      "attack": 55,
+      "defense": 90,
+      "specialAttack": 130,
+      "specialDefense": 81,
+      "speed": 86
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 525
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "只要感应到危险，就会张开结晶的花瓣，从圆锥形的身体发射光束。",
+        "zhHant": "只要察覺到危險，就會張開結晶的花瓣，從圓錐形的身體發射光束。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "最近发现它的毒之能量结晶化之后所形成的花瓣与太晶的宝石类似。",
+        "zhHant": "最近發現牠的毒能量結晶化後所形成的花瓣與太晶的寶石類似。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "绽放出大朵由毒成分构成的花。会与晶光芽们互相配合一起击退敌人。",
+        "zhHant": "綻放出以毒素構成的一大朵花。會與晶光芽們合作擊退敵人。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "晶光芽",
+        "sprite": "969Glimmet",
+        "types": [
+          "rock",
+          "poison"
+        ],
+        "typeNames": [
+          "岩石",
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "晶光花",
+        "sprite": "970Glimmora",
+        "types": [
+          "rock",
+          "poison"
+        ],
+        "typeNames": [
+          "岩石",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "glimmora-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的晶光花",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2025年2月28日～2025年3月6日",
+      "details": "雄性，内敛，毒满地\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "岩石",
+        "毒"
+      ],
+      "fields": [
+        "SV",
+        "最强的晶光花",
+        "毒",
+        "2025年2月28日～2025年3月6日",
+        "雄性，内敛，毒满地\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "970Glimmora.png",
+    "970Glimmora-Mega.png",
+    "970Glimmora Dream.png",
+    "970Glimmora Dream 1.png",
+    "970Glimmora Dream 2.png",
+    "970Glimmora Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 83,
+      "attack": 55,
+      "defense": 90,
+      "specialAttack": 130,
+      "specialDefense": 81,
+      "speed": 86
+    },
+    "baseStatTotal": 525,
+    "abilityPool": [
+      "毒满地",
+      "腐蚀"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "晶光花",
+    "sourceName": "0970-glimmora.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

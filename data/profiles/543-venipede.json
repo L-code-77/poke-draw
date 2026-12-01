@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "venipede",
+  "nationalDex": 543,
+  "pageTitle": "百足蜈蚣",
+  "names": {
+    "zh": "百足蜈蚣",
+    "ja": "フシデ",
+    "en": "Venipede"
+  },
+  "category": "蜈蚣宝可梦",
+  "types": [
+    "bug",
+    "poison"
+  ],
+  "typeNames": [
+    "虫",
+    "毒"
+  ],
+  "heightM": 0.4,
+  "weightKg": 5.3,
+  "abilities": [
+    {
+      "name": "毒刺",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "蟲之預感",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "加速",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 255,
+  "baseExperience": 52,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "百足蜈蚣的身体主要是深红色，牠的触角上的颜色是红黑相间的，瞳仁则呈黄色。牠有四对黑色的腿，胸部上有黑色的圆圈图案，腹部上有深绿色的三节条状斑纹。",
+  "baseStats": {
+    "values": {
+      "hp": 30,
+      "attack": 45,
+      "defense": 59,
+      "specialAttack": 30,
+      "specialDefense": 39,
+      "speed": 57
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 260
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "会咬住对手施以剧毒。就连它的天敌大型鸟宝可梦也会身体麻痹，动弹不得。",
+        "zhHant": "會咬住對手後注入劇毒。即使是天敵的大型鳥寶可夢，也會身體麻痺，動彈不得。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "用头和尾巴上的触角探查周围的情形。性格非常粗暴。",
+        "zhHant": "用頭與尾巴上的觸角探索周遭的狀況。性情非常凶暴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "用头部和尾部的触觉感知空气的流动，学会猎物的位置和动向。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "用头和尾巴上的触角探查周围的情形。性格非常粗暴。",
+        "zhHant": "用頭與尾巴上的觸角探索周遭的狀況。性情非常凶暴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会咬住对手施以剧毒。就连它的天敌大型鸟宝可梦也会身体麻痹，动弹不得。",
+        "zhHant": "會咬住對手後注入劇毒。即使是天敵的大型鳥寶可夢，也會身體麻痺，動彈不得。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "用头和尾巴上的触角探查周围的情形。性格非常粗暴。",
+        "zhHant": "用頭與尾巴上的觸角探索周遭的狀況。性情非常凶暴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会咬住对手施以剧毒。就连它的天敌大型鸟宝可梦也会身体麻痹，动弹不得。",
+        "zhHant": "會咬住對手後注入劇毒。即使是天敵的大型鳥寶可夢，也會身體麻痺，動彈不得。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "虽然与烧火蚣是种类相近的伙伴，但是一见面就会大打一番。",
+        "zhHant": "雖然和燒火蚣屬於種類相近的夥伴，但是彼此撞見時就會大打一架喔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "牙齿上有剧毒。一旦发现看上去能吃的猎物，就会不假思索地扑上去。",
+        "zhHant": "牙齒有劇毒。一旦發現了看似能吃下肚的獵物，就會不加思索地撲上去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会咬住对手施以剧毒。就连它的天敌大型鸟宝可梦也会身体麻痹，动弹不得。",
+        "zhHant": "會咬住對手後注入劇毒。即使是天敵的大型鳥寶可夢，也會身體麻痺，動彈不得。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "百足蜈蚣",
+        "sprite": "543Venipede",
+        "types": [
+          "bug",
+          "poison"
+        ],
+        "typeNames": [
+          "虫",
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "车轮球",
+        "sprite": "544Whirlipede",
+        "types": [
+          "bug",
+          "poison"
+        ],
+        "typeNames": [
+          "虫",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 22,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "蜈蚣王",
+        "sprite": "545Scolipede",
+        "types": [
+          "bug",
+          "poison"
+        ],
+        "typeNames": [
+          "虫",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "543Venipede Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 30,
+      "attack": 45,
+      "defense": 59,
+      "specialAttack": 30,
+      "specialDefense": 39,
+      "speed": 57
+    },
+    "baseStatTotal": 260,
+    "abilityPool": [
+      "毒刺",
+      "蟲之預感",
+      "加速"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "百足蜈蚣",
+    "sourceName": "0543-venipede.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

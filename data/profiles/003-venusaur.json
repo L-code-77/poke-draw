@@ -1,0 +1,435 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "venusaur",
+  "nationalDex": 3,
+  "pageTitle": "妙蛙花",
+  "names": {
+    "zh": "妙蛙花",
+    "ja": "フシギバナ",
+    "en": "Venusaur"
+  },
+  "category": "种子宝可梦",
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "typeNames": [
+    "草",
+    "毒"
+  ],
+  "heightM": 2,
+  "weightKg": 100,
+  "abilities": [
+    {
+      "name": "茂盛",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "叶绿素",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "植物"
+  ],
+  "catchRate": 45,
+  "baseExperience": 208,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "绿",
+  "summary": "妙蛙花是四足的爬行動物類寶可夢，體型比進化前要大的多。其皮膚呈藍綠色，並且沒有了進化前的深色斑塊紋，取而代之的是類似蟾蜍背部疣粒的疙瘩。妙蛙花的頭頂有一對耳朵，耳朵內部為紅色，眼睛仍然呈橘紅色，口腔里除进化前就有的上排两颗尖牙外，下排两侧又各长出两颗小尖牙。牠背上的花蕾現在盛開成一朵巨大的花朵，由一根類似棕榈樹的浅褐色樹幹狀物支撐。花朵由六片红色梯形花瓣和黄色王冠形花蕊组成，花瓣前端有两个三角缺刻。每瓣花瓣上布有三个不规则形状的白色斑点，花蕊有11个尖角。与进化前类似，“树干”基部长出四片类似芭蕉叶的大叶子，呈十字分布，分别向头顶、身后和身体两侧伸展。爪分三趾，长有白色趾甲，腿也變得比妙蛙草更粗。雌性的花朵上有一颗种子。",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 82,
+      "defense": 83,
+      "specialAttack": 100,
+      "specialDefense": 100,
+      "speed": 80
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 525
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "花朵散发出的迷人香味能安抚激动的心情，甚至消弭斗争。",
+        "zhHant": "花朵散發出的迷人香味，能安撫激動的心情，甚至消弭鬥爭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "把太阳的能源当成养分，开出硕大的花朵。总是朝着有阳光的地方移动。",
+        "zhHant": "把太陽的能源當成養分，開出碩大的花朵。總是朝著有陽光的地方移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "它背上开出的大花能够吸收太阳光并将其转换为能量。",
+        "zhHant": "長在背上的大花能夠吸收太陽光，並轉換成能量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "展开大片的花瓣沐浴阳光时，身体就会变得充满活力。",
+        "zhHant": "每當張開大大的花瓣沐浴在陽光之下時，身體就會變得充滿活力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "因为能将沐浴到的太阳光转换成能量，所以在夏天会变得更强。",
+        "zhHant": "由於能將沐浴的陽光轉換成能量，夏天會變得更強。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "如果经常晒太阳，牠的花瓣就能够释放一种令人愉快的香味。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "据说充足的营养和阳光会让花儿的颜色变得更加鲜艳。花香会治愈人心。",
+        "zhHant": "據說充足的營養和陽光會讓花朵的顏色變得更加鮮豔。花朵散發的香氣能夠療癒人心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "花朵散发出的迷人香味能安抚激动的心情，甚至消弭斗争。",
+        "zhHant": "花朵散發出的迷人香味，能安撫激動的心情，甚至消弭鬥爭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "把太阳的能源当成养分，开出硕大的花朵。总是朝着有阳光的地方移动。",
+        "zhHant": "把太陽的能源當成養分，開出碩大的花朵。總是朝著有陽光的地方移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "雨后第二天，它背上花朵的香味会愈加浓郁。宝可梦会被香味引诱而聚拢过来。",
+        "zhHant": "下雨過後的第二天，背上花朵散發的香味會變得濃郁。香味會吸引寶可夢聚集而來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "展开大片的花瓣沐浴阳光时，身体就会变得充满活力。",
+        "zhHant": "每當張開大大的花瓣沐浴在陽光之下時，身體就會變得充滿活力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "因为能将沐浴到的太阳光转换成能量，所以在夏天会变得更强。",
+        "zhHant": "由於能將沐浴的陽光轉換成能量，夏天會變得更強。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwb2w2dex",
+      "text": {
+        "zhHans": "雨后第二天，它背上花朵的香味会愈加浓郁。宝可梦会被香味引诱而聚拢过来。",
+        "zhHant": "下雨過後的第二天，背上花朵散發的香味會變得濃郁。香味會吸引寶可夢聚集而來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "展开大片的花瓣沐浴阳光时，身体就会变得充满活力。",
+        "zhHant": "每當張開大大的花瓣沐浴在陽光之下時，身體就會變得充滿活力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "雨后第二天，它背上花朵的香味会愈加浓郁。宝可梦会被香味引诱而聚拢过来。",
+        "zhHant": "下雨過後的第二天，背上花朵散發的香味會變得濃郁。香味會吸引寶可夢聚集而來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "据说充足的营养和阳光会让花儿的颜色变得更加鲜艳。花香会治愈人心。",
+        "zhHant": "據說充足的營養和陽光會讓花朵的顏色變得更加鮮豔。花朵散發的香氣能夠療癒人心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "它背上开出的大花能够吸收太阳光并将其转换为能量。",
+        "zhHant": "長在背上的大花能夠吸收太陽光，並轉換成能量。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "把太阳的能源当成养分，开出硕大的花朵。总是朝着有阳光的地方移动。",
+        "zhHant": "把太陽的能源當成養分，開出碩大的花朵。總是朝著有陽光的地方移動。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "花朵散发出的迷人香味能安抚激动的心情，甚至消弭斗争。",
+        "zhHant": "花朵散發出的迷人香味，能安撫激動的心情，甚至消弭鬥爭。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "雨后第二天，它背上花朵的香味会愈加浓郁。宝可梦会被香味引诱而聚拢过来。",
+        "zhHant": "下雨過後的第二天，背上花朵散發的香味會變得濃郁。香味會吸引寶可夢聚集而來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "因为能将沐浴到的太阳光转换成能量，所以在夏天会变得更强。",
+        "zhHant": "由於能將沐浴的陽光轉換成能量，夏天會變得更強。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "展开大片的花瓣沐浴阳光时，身体就会变得充满活力。",
+        "zhHant": "每當張開大大的花瓣沐浴在陽光之下時，身體就會變得充滿活力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "雨后第二天，它背上花朵的香味会愈加浓郁。宝可梦会被香味引诱而聚拢过来。",
+        "zhHant": "下雨過後的第二天，背上花朵散發的香味會變得濃郁。香味會吸引寶可夢聚集而來。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "妙蛙种子",
+        "sprite": "001Bulbasaur",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "妙蛙草",
+        "sprite": "002Ivysaur",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "妙蛙花",
+        "sprite": "003Venusaur",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "venusaur-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的妙蛙花",
+      "levelText": "40",
+      "originalTrainer": "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+      "games": "GSC",
+      "region": "美版",
+      "period": "2002年3月15日~2002年3月21日\n2002年9月27日~2002年10月3日\n2003年2月14日~2003年2月20日",
+      "details": "雄性，异色",
+      "contextLabels": [
+        "草",
+        "毒"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的妙蛙花",
+        "40",
+        "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+        "GSC",
+        "美版",
+        "2002年3月15日~2002年3月21日\n2002年9月27日~2002年10月3日\n2003年2月14日~2003年2月20日",
+        "雄性，异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "venusaur-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦纸片的妙蛙花",
+      "levelText": "100",
+      "originalTrainer": "Ｐスクラップ",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2016年4月28日~2016年8月31日",
+      "details": "携带妙蛙花进化石",
+      "contextLabels": [
+        "草",
+        "毒"
+      ],
+      "fields": [
+        "宝可梦纸片的妙蛙花",
+        "100",
+        "Ｐスクラップ",
+        "XYORAS",
+        "日版",
+        "2016年4月28日~2016年8月31日",
+        "携带妙蛙花进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "venusaur-event-encounter-003",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的妙蛙花",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年2月28日~2024年3月5日\n2026年1月9日～2026年1月16日",
+      "details": "雄性，内敛，叶绿素\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "草",
+        "毒"
+      ],
+      "fields": [
+        "SV",
+        "最强的妙蛙花",
+        "地面",
+        "2024年2月28日~2024年3月5日\n2026年1月9日～2026年1月16日",
+        "雄性，内敛，叶绿素\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "003Venusaur.png",
+    "003Venusaur-Mega.png",
+    "003Venusaur-Gigantamax.png",
+    "003Venusaur Dream.png",
+    "003Venusaur Dream 1.png",
+    "003Venusaur Dream 2.png",
+    "003Venusaur Dream 3.png",
+    "003Venusaur-Mega Dream.png",
+    "003Venusaur-Gigantamax Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 82,
+      "defense": 83,
+      "specialAttack": 100,
+      "specialDefense": 100,
+      "speed": 80
+    },
+    "baseStatTotal": 525,
+    "abilityPool": [
+      "茂盛",
+      "叶绿素"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "gigantamax",
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "妙蛙花",
+    "sourceName": "0003-venusaur.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

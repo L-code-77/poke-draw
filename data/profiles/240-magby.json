@@ -1,0 +1,344 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "magby",
+  "nationalDex": 240,
+  "pageTitle": "鸭嘴宝宝",
+  "names": {
+    "zh": "鸭嘴宝宝",
+    "ja": "ブビィ",
+    "en": "Magby"
+  },
+  "category": "火种宝可梦",
+  "types": [
+    "fire"
+  ],
+  "typeNames": [
+    "火"
+  ],
+  "heightM": 0.7,
+  "weightKg": 21.4,
+  "abilities": [
+    {
+      "name": "火焰之躯",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "干劲",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 45,
+  "baseExperience": 117,
+  "eggCycles": 25,
+  "genderCode": 63,
+  "color": "红",
+  "summary": "鸭嘴宝宝的身体是红色的，腹部及嘴部為黃色。鸭嘴宝宝有着像圆台形的嘴巴，头上有许多球状突起，背上有一个小刺。它的脖子处还有一圈黑褐色花纹。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 75,
+      "defense": 37,
+      "specialAttack": 70,
+      "specialDefense": 55,
+      "speed": 83
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 365
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "每次吸气和呼气的时候，都会从嘴巴和鼻子里冒出火花。",
+        "zhHant": "每次吸氣和呼氣的時候，都會從嘴巴和鼻子裡冒出火花。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在火山口发现的，体温高达600度，因此就算个子小也不能轻视。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "生来就可以喷出600度的火焰。鸭嘴宝宝的身姿变大是喷火的前兆。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "从嘴里喷出黄色火焰是健康的证明，但疲劳的时候就会混杂着黑烟。",
+        "zhHant": "從嘴裡噴出黃色火焰是健康的證明，但疲勞的時候就會混雜著黑煙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在火山口发现的，体温高达600度，因此就算个子小也不能轻视。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "每次吸气和呼气的时候，都会从嘴巴和鼻子里冒出火花。",
+        "zhHant": "每次吸氣和呼氣的時候，都會從嘴巴和鼻子裡冒出火花。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "体温约有６００度。如果嘴里喷出黄色的火焰，就证明它很健康。",
+        "zhHant": "體溫約有６００度。如果牠從嘴裡噴出了黃色火焰，就代表牠充滿了活力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "由于体内流淌着熔岩一样的血液，因此体温可达６００度。",
+        "zhHant": "由於體內流著熔岩般的血液，因此體溫高達６００度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "每次吸气和呼气的时候，都会从嘴巴和鼻子里冒出火花。",
+        "zhHant": "每次吸氣和呼氣的時候，都會從嘴巴和鼻子裡冒出火花。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在火山口发现的，体温高达600度，因此就算个子小也不能轻视。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "由于体内流淌着熔岩一样的血液，因此体温可达６００度。",
+        "zhHant": "由於體內流著熔岩般的血液，因此體溫高達６００度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "身材虽小，体温却有６００度。每次吸气和呼气的时候，都会从嘴巴和鼻子里冒出火花。",
+        "zhHant": "體型雖小，體溫卻高達６００度。每次吸氣和呼氣的時候，都會從嘴巴和鼻子裡冒出火花。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "身材虽小，体温却有６００度。每次吸气和呼气的时候，都会从嘴巴和鼻子里冒出火花。",
+        "zhHant": "體型雖小，體溫卻高達６００度。每次吸氣和呼氣的時候，都會從嘴巴和鼻子裡冒出火花。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "由于体内流淌着熔岩一样的血液，因此体温可达６００度。",
+        "zhHant": "由於體內流著熔岩般的血液，因此體溫高達６００度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "从嘴里喷出黄色火焰是健康的证明，但疲劳的时候就会混杂着黑烟。",
+        "zhHant": "從嘴裡噴出黃色火焰是健康的證明，但疲勞的時候就會混雜著黑煙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "在火山地带经常能见到。如果冒失地给了它食物的话会很高兴，激动地喷出６００度的火。",
+        "zhHant": "經常能在火山地帶發現牠的蹤影。如果隨意餵牠東西吃的話，牠會很高興並激動得噴出６００度的火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "有和鸭嘴宝宝一起生活的著名的陶艺家。听说会用柔和的火创作出很棒的作品。",
+        "zhHant": "有位著名的陶藝家和鴨嘴寶寶一起生活。用牠柔和的火似乎能創作出很棒的作品。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "当火焰哧溜哧溜地从鼻子里漏出来时，就表示它感冒了。这时就让它去熔岩里休息会吧。",
+        "zhHant": "當火焰像打開水龍頭似地不停從鼻子冒出來時，就代表牠感冒了。這時就讓牠待在熔岩裡休息吧。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "体温经常在６００度左右。如果鸭嘴宝宝掉到池塘里，池塘里的水就会被蒸发干净。",
+        "zhHant": "體溫隨時保持在６００度左右。如果鴨嘴寶寶掉進小池塘裡，整池水馬上就會蒸發殆盡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "不但身材很小，而且还很胆小。每次感到兴奋或是吃惊的时候，都会从嘴巴和鼻子里冒出火花。",
+        "zhHant": "體型還很小，且性情膽小。興奮或吃驚的時候，就會從鼻子和嘴巴裡冒出火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "栖息在火山地带。会浸泡在岩浆中，疗愈一整天的疲劳。",
+        "zhHant": "棲息在火山的周圍。在一天結束時，會泡進熔岩中讓身體舒緩疲勞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "体温约有６００度。如果嘴里喷出黄色的火焰，就证明它很健康。",
+        "zhHant": "體溫約有６００度。如果牠從嘴裡噴出了黃色火焰，就代表牠充滿了活力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "栖息在火山地带。呼吸时会从口鼻冒出火星。火的颜色在身体健康时呈现黄色。",
+        "zhHant": "棲息在火山地帶。呼吸時會從口鼻冒出火星。火的顏色在身體健康時呈現黃色。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "每次吸气和呼气的时候，都会从嘴巴和鼻子里冒出火花。",
+        "zhHant": "每次吸氣和呼氣的時候，都會從嘴巴和鼻子裡冒出火花。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "由于体内流淌着熔岩一样的血液，因此体温可达６００度。",
+        "zhHant": "由於體內流著熔岩般的血液，因此體溫高達６００度。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Baby",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "鸭嘴宝宝",
+        "sprite": "240Magby",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "鸭嘴火兽",
+        "sprite": "126Magmar",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "鸭嘴炎兽",
+        "sprite": "467Magmortar",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "240Magby Dream.png",
+    "240Magby Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 75,
+      "defense": 37,
+      "specialAttack": 70,
+      "specialDefense": 55,
+      "speed": 83
+    },
+    "baseStatTotal": 365,
+    "abilityPool": [
+      "火焰之躯",
+      "干劲"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "鸭嘴宝宝",
+    "sourceName": "0240-magby.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,463 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "latios",
+  "nationalDex": 381,
+  "pageTitle": "拉帝欧斯",
+  "names": {
+    "zh": "拉帝欧斯",
+    "ja": "ラティオス",
+    "en": "Latios"
+  },
+  "category": "无限宝可梦",
+  "types": [
+    "dragon",
+    "psychic"
+  ],
+  "typeNames": [
+    "龙",
+    "超能力"
+  ],
+  "heightM": 2,
+  "weightKg": 60,
+  "abilities": [
+    {
+      "name": "飘浮",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": 211,
+  "eggCycles": 120,
+  "genderCode": 0,
+  "color": "蓝",
+  "summary": "拉帝欧斯拥有流线型的身体，身体的后半部为蓝色，长有喷气机机翼般的翅膀、鱼鳍般的足，在它胸部有红色的三角形花纹。身体的上半部为白色，头上长有三角形的耳朵，面部为白色，在正中有白色的五边形图案。拉帝欧斯只有雄性，与它对应的雌性宝可梦是拉帝亚斯。超级拉帝欧斯的身体是紫色的，體積大。它的瞳孔小，眼睛是紅色。它手臂的部分变大了，头部也多了一些鬃毛，腹部的花纹也转移到了手臂上面。",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 90,
+      "defense": 80,
+      "specialAttack": 130,
+      "specialDefense": 110,
+      "speed": 110
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 600
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "拥有将所见所思用影像展现给对方的能力。能理解人类的语言。",
+        "zhHant": "擁有將所見所思用影像展現給對方的能力。能理解人類的語言。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "只对心地善良的人亲密。收起前肢的话，能减少空气阻力，在空中能飞得比喷气式飞机还快。",
+        "zhHant": "只對心地善良的人友善。折起前肢能減少空氣阻力，在空中能飛得比噴射機還快。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "即使消失无踪也还具有精神感应，因此可以得知伙伴所在的地方与心情。拥有能理解人类语言的智能。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "不喜欢争斗的温柔的性格。把双翼折叠起来时比喷射机飞得还快。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "拥有很高智商的宝可梦。收起前肢飞行的话，速度能超越喷气式飞机。",
+        "zhHant": "擁有很高智慧的寶可夢。折疊起前肢飛行的話，速度足以超越噴射機。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "拥有很高智商的宝可梦。收起前肢飞行的话，速度能超越喷气式飞机。",
+        "zhHant": "擁有很高智慧的寶可夢。折疊起前肢飛行的話，速度足以超越噴射機。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "拥有很高的智商，能理解人类的语言。是讨厌争斗且温柔的宝可梦。",
+        "zhHant": "擁有很高的智慧，能理解人類的語言。是厭惡爭鬥的溫柔寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "拥有很高智商的宝可梦。收起前肢飞行的话，速度能超越喷气式飞机。",
+        "zhHant": "擁有很高智慧的寶可夢。折疊起前肢飛行的話，速度足以超越噴射機。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "拥有很高智商的宝可梦。收起前肢飞行的话，速度能超越喷气式飞机。",
+        "zhHant": "擁有很高智慧的寶可夢。折疊起前肢飛行的話，速度足以超越噴射機。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "拥有很高的智商，能理解人类的语言。是讨厌争斗且温柔的宝可梦。",
+        "zhHant": "擁有很高的智慧，能理解人類的語言。是厭惡爭鬥的溫柔寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "拥有将所见所思用影像展现给对方的能力。能理解人类的语言。",
+        "zhHant": "擁有將所見所思用影像展現給對方的能力。能理解人類的語言。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "只对心地善良的人亲密。收起前肢的话，能减少空气阻力，在空中能飞得比喷气式飞机还快。",
+        "zhHant": "只對心地善良的人友善。折起前肢能減少空氣阻力，在空中能飛得比噴射機還快。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "拥有很高智商的宝可梦。收起前肢飞行的话，速度能超越喷气式飞机。",
+        "zhHant": "擁有很高智慧的寶可夢。折疊起前肢飛行的話，速度足以超越噴射機。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "拥有很高的智商，能理解人类的语言。是讨厌争斗且温柔的宝可梦。",
+        "zhHant": "擁有很高的智慧，能理解人類的語言。是厭惡爭鬥的溫柔寶可夢。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "拉帝欧斯",
+        "sprite": "381Latios",
+        "types": [
+          "dragon",
+          "psychic"
+        ],
+        "typeNames": [
+          "龙",
+          "超能力"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "latios-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "10周年的拉帝欧斯",
+      "levelText": "70",
+      "originalTrainer": "美国\n英国\n意大利\n西班牙\n德国\n法国",
+      "games": "RSEFRLG",
+      "region": "美欧版",
+      "period": "美国\n英国\n意大利\n西班牙\n德国\n法国\n英国、荷兰",
+      "details": "携带心之水滴",
+      "contextLabels": [
+        "龙",
+        "超能力"
+      ],
+      "fields": [
+        "10周年的拉帝欧斯",
+        "70",
+        "美国\n英国\n意大利\n西班牙\n德国\n法国",
+        "RSEFRLG",
+        "美欧版",
+        "美国\n英国\n意大利\n西班牙\n德国\n法国\n英国、荷兰",
+        "携带心之水滴"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "latios-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "布莱恩特公园的10周年拉帝欧斯",
+      "levelText": "70",
+      "originalTrainer": "10ANNIV",
+      "games": "RSEFRLG",
+      "region": "美版",
+      "period": "2006年8月8日",
+      "details": "携带心之水滴",
+      "contextLabels": [
+        "龙",
+        "超能力"
+      ],
+      "fields": [
+        "布莱恩特公园的10周年拉帝欧斯",
+        "70",
+        "10ANNIV",
+        "RSEFRLG",
+        "美版",
+        "2006年8月8日",
+        "携带心之水滴"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "latios-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Wi-Fi神秘礼物",
+      "levelText": "40",
+      "originalTrainer": "主角",
+      "games": "HG",
+      "region": "所有版本",
+      "period": "2009年11月27日~2010年1月11日\n2010年7月31日~2010年8月27日",
+      "details": null,
+      "contextLabels": [
+        "龙",
+        "超能力"
+      ],
+      "fields": [
+        "Wi-Fi神秘礼物",
+        "40",
+        "主角",
+        "HG",
+        "所有版本",
+        "2009年11月27日~2010年1月11日\n2010年7月31日~2010年8月27日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "latios-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ＰＣ的拉帝欧斯",
+      "levelText": "50",
+      "originalTrainer": "ポケセン",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2015年9月7日~2015年9月13日",
+      "details": "携带拉帝欧斯进化石",
+      "contextLabels": [
+        "龙",
+        "超能力"
+      ],
+      "fields": [
+        "ＰＣ的拉帝欧斯",
+        "50",
+        "ポケセン",
+        "XYORAS",
+        "日版",
+        "2015年9月7日~2015年9月13日",
+        "携带拉帝欧斯进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "latios-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2018年传说的拉帝欧斯",
+      "levelText": "60M\n100UM",
+      "originalTrainer": "2018 Legends",
+      "games": "MUM",
+      "region": "台湾·香港版",
+      "period": "2018年9月1日~2018年9月23日",
+      "details": "携带金色王冠UM",
+      "contextLabels": [
+        "龙",
+        "超能力"
+      ],
+      "fields": [
+        "2018年传说的拉帝欧斯",
+        "60M\n100UM",
+        "2018 Legends",
+        "MUM",
+        "台湾·香港版",
+        "2018年9月1日~2018年9月23日",
+        "携带金色王冠UM"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "latios-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2018年传说的拉帝欧斯",
+      "levelText": "60M\n100UM",
+      "originalTrainer": "2018 Legends\nLégendes2018\nLegenden2018\nLeggende2018\nLeyendas2018",
+      "games": "MUM",
+      "region": "歐澳版",
+      "period": "2018年9月1日~2018年9月23日",
+      "details": "携带金色王冠UM",
+      "contextLabels": [
+        "龙",
+        "超能力"
+      ],
+      "fields": [
+        "2018年传说的拉帝欧斯",
+        "60M\n100UM",
+        "2018 Legends\nLégendes2018\nLegenden2018\nLeggende2018\nLeyendas2018",
+        "MUM",
+        "歐澳版",
+        "2018年9月1日~2018年9月23日",
+        "携带金色王冠UM"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "latios-gift-007",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2018年传说的拉帝欧斯",
+      "levelText": "60M\n100UM",
+      "originalTrainer": "2018 Legends\nLégendes2018\nLeyendas2018",
+      "games": "MUM",
+      "region": "美版",
+      "period": "2018年9月2日~2018年12月21日",
+      "details": "携带金色王冠UM",
+      "contextLabels": [
+        "龙",
+        "超能力"
+      ],
+      "fields": [
+        "2018年传说的拉帝欧斯",
+        "60M\n100UM",
+        "2018 Legends\nLégendes2018\nLeyendas2018",
+        "MUM",
+        "美版",
+        "2018年9月2日~2018年12月21日",
+        "携带金色王冠UM"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "latios-gift-008",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦联盟的拉帝欧斯",
+      "levelText": "100",
+      "originalTrainer": "코리안리그",
+      "games": "UM",
+      "region": "所有版本",
+      "period": "2019年5月4日~2019年5月5日",
+      "details": "携带金色王冠",
+      "contextLabels": [
+        "龙",
+        "超能力"
+      ],
+      "fields": [
+        "宝可梦联盟的拉帝欧斯",
+        "100",
+        "코리안리그",
+        "UM",
+        "所有版本",
+        "2019年5月4日~2019年5月5日",
+        "携带金色王冠"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "381Latios.png",
+    "381Latios-Mega.png",
+    "381Latios Dream.png",
+    "381Latios Dream 1.png",
+    "381Latios Dream 2.png",
+    "381Latios Dream 3.png",
+    "381Latios Dream 4.png",
+    "381Latios-Mega Dream.png",
+    "381Latios-Mega Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 90,
+      "defense": 80,
+      "specialAttack": 130,
+      "specialDefense": 110,
+      "speed": 110
+    },
+    "baseStatTotal": 600,
+    "abilityPool": [
+      "飘浮"
+    ],
+    "speciesTags": [
+      "legendary",
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "拉帝欧斯",
+    "sourceName": "0381-latios.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

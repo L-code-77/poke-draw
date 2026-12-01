@@ -1,0 +1,514 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "umbreon",
+  "nationalDex": 197,
+  "pageTitle": "月亮伊布",
+  "names": {
+    "zh": "月亮伊布",
+    "ja": "ブラッキー",
+    "en": "Umbreon"
+  },
+  "category": "月光宝可梦",
+  "types": [
+    "dark"
+  ],
+  "typeNames": [
+    "恶"
+  ],
+  "heightM": 1,
+  "weightKg": 27,
+  "abilities": [
+    {
+      "name": "同步",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "精神力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 197,
+  "eggCycles": 35,
+  "genderCode": 31,
+  "color": "黑",
+  "summary": "月亮伊布的毛是黑色的，眼睛是红色的，身上的环状花纹是耀眼的金色。当身体沐浴了月亮波动后，圈圈一样的花纹就会微微发光，继而使神奇的力量觉醒。",
+  "baseStats": {
+    "values": {
+      "hp": 95,
+      "attack": 65,
+      "defense": 110,
+      "specialAttack": 60,
+      "specialDefense": 130,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 525
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "兴奋的时候会从身上的毛孔中散发出混有毒素的汗液保护自己。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "为了使靠近它的家伙感到害怕，它身上圆圈形的花纹会在天色变暗时自然地发出光芒。",
+        "zhHant": "為了讓靠近牠的傢伙感到害怕，每當天色一暗，身上圈圈一樣的花紋就會自然發光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "在满月之夜或是兴奋的时候，它身上圈圈一样的花纹就会发出金黄色的光。",
+        "zhHant": "在滿月之夜或是興奮的時候，牠身上圈圈一樣的花紋就會發出金黃色的光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "受到月亮波动影响而进化的宝可梦。会一直潜伏在黑暗中观察对手。发动袭击时身上的圈圈就会发光。",
+        "zhHant": "受到月亮波動影響而進化的寶可夢。會一直潛伏在黑暗中觀察對手。發動襲擊時身上的圈圈會發光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "为了使靠近它的家伙感到害怕，它身上圆圈形的花纹会在天色变暗时自然地发出光芒。",
+        "zhHant": "為了讓靠近牠的傢伙感到害怕，每當天色一暗，身上圈圈一樣的花紋就會自然發光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "兴奋的时候会从身上的毛孔中散发出混有毒素的汗液保护自己。"
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "月光改变了伊布的遗传基因。会潜伏在黑暗中等待猎物。",
+        "zhHant": "月光改變了伊布的基因。會潛伏在黑暗中等待獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "当身体沐浴了月亮波动后，圈圈一样的花纹就会微微发光，继而使神奇的力量觉醒。",
+        "zhHant": "當身體沐浴了月亮波動後，圓形花紋就會微微發光，使神秘的力量因而覺醒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "兴奋的时候会从身上的毛孔中散发出混有毒素的汗液保护自己。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "为了使靠近它的家伙感到害怕，它身上圆圈形的花纹会在天色变暗时自然地发出光芒。",
+        "zhHant": "為了讓靠近牠的傢伙感到害怕，每當天色一暗，身上圈圈一樣的花紋就會自然發光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "当身体沐浴了月亮波动后，圈圈一样的花纹就会微微发光，继而使神奇的力量觉醒。",
+        "zhHant": "當身體沐浴了月亮波動後，圓形花紋就會微微發光，使神秘的力量因而覺醒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "沐浴月亮波动后，身上圈圈一样的花纹就会发光，体内会充满神奇的力量。",
+        "zhHant": "沐浴月亮波動後，身上的圓形花紋就會發光，讓全身充滿奇異的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "月光改变了伊布的遗传基因。会潜伏在黑暗中等待猎物。",
+        "zhHant": "月光改變了伊布的基因。會潛伏在黑暗中等待獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "沐浴月亮波动后，身上圈圈一样的花纹就会发光，体内会充满神奇的力量。",
+        "zhHant": "沐浴月亮波動後，身上的圓形花紋就會發光，讓全身充滿奇異的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "受到月亮波动影响而进化的宝可梦。会一直潜伏在黑暗中观察对手。发动袭击时身上的圈圈就会发光。",
+        "zhHant": "受到月亮波動影響而進化的寶可夢。會一直潛伏在黑暗中觀察對手。發動襲擊時身上的圈圈會發光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "发怒的时候会从全身的毛孔喷出混合了毒素的汗液，袭击对手的眼睛。",
+        "zhHant": "發怒的時候會從全身的毛孔裡噴出混合了毒素的汗液，瞄準對手的眼睛發動攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "黑色体毛与黑暗融为一体。一动不动地等着猎物出现疏漏，然后一口咬住它的喉咙。",
+        "zhHant": "黑色的體毛與黑暗融為一體。一動不動地等待著獵物鬆懈，對準咽喉一口咬住。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "夜行性宝可梦。大大的瞳孔即便在一片漆黑中也能看清猎物的样子。",
+        "zhHant": "夜行性寶可夢。大大的眼睛即使在一片漆黑中也能看清獵物的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "会潜伏在暗处袭击猎物。在发动袭击的瞬间，它身上的圈圈会发出黯淡的诡异之光。",
+        "zhHant": "會潛伏在黑暗裡準備襲擊獵物。在發動襲擊的瞬間，牠身上的圈圈會發出黯淡的詭異亮光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "发怒的时候会从全身的毛孔喷出混合了毒素的汗液，袭击对手的眼睛。",
+        "zhHant": "發怒的時候會從全身的毛孔裡噴出混合了毒素的汗液，瞄準對手的眼睛發動攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "在满月之夜或是兴奋的时候，它身上圈圈一样的花纹就会发出金黄色的光。",
+        "zhHant": "在滿月之夜或是興奮的時候，牠身上圈圈一樣的花紋就會發出金黃色的光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "月光改变了伊布的遗传基因。会潜伏在黑暗中等待猎物。",
+        "zhHant": "月光改變了伊布的基因。會潛伏在黑暗中等待獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "活跃于月光洒落大地的夜半时分。大大的眼睛即使是在黑暗之中也能牢牢捕捉猎物的身影。",
+        "zhHant": "活躍於月光灑落大地的夜半時分。大大的眼睛即使是在黑暗之中也能牢牢捕捉獵物的身影。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "当身体沐浴了月亮波动后，圈圈一样的花纹就会微微发光，继而使神奇的力量觉醒。",
+        "zhHant": "當身體沐浴了月亮波動後，圓形花紋就會微微發光，使神秘的力量因而覺醒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "为了使靠近它的家伙感到害怕，它身上圆圈形的花纹会在天色变暗时自然地发出光芒。",
+        "zhHant": "為了讓靠近牠的傢伙感到害怕，每當天色一暗，身上圈圈一樣的花紋就會自然發光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "月光改变了伊布的遗传基因。会潜伏在黑暗中等待猎物。",
+        "zhHant": "月光改變了伊布的基因。會潛伏在黑暗中等待獵物。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "伊布",
+        "sprite": "133Eevee",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "月亮伊布",
+        "sprite": "197Umbreon",
+        "types": [
+          "dark"
+        ],
+        "typeNames": [
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "umbreon-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "10周年的月亮伊布",
+      "levelText": "70",
+      "originalTrainer": "10 ANIV",
+      "games": "RSEFRLG",
+      "region": "美版",
+      "period": "2006年3月25日~2006年7月23日\n2006年8月8日",
+      "details": null,
+      "contextLabels": [
+        "恶"
+      ],
+      "fields": [
+        "10周年的月亮伊布",
+        "70",
+        "10 ANIV",
+        "RSEFRLG",
+        "美版",
+        "2006年3月25日~2006年7月23日\n2006年8月8日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "umbreon-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦迷宫的月亮伊布",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "日版",
+      "period": "2010年10月20日~2011年1月31日",
+      "details": "雄性，精神力，连入之森捕捉",
+      "contextLabels": [
+        "恶"
+      ],
+      "fields": [
+        "宝可梦迷宫的月亮伊布",
+        "10",
+        "主角",
+        "BW",
+        "日版",
+        "2010年10月20日~2011年1月31日",
+        "雄性，精神力，连入之森捕捉"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "umbreon-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "交朋友的月亮伊布",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "欧美版",
+      "period": "2011年5月19日~2011年6月19日",
+      "details": "雄性，精神力，连入之森捕捉",
+      "contextLabels": [
+        "恶"
+      ],
+      "fields": [
+        "交朋友的月亮伊布",
+        "10",
+        "主角",
+        "BW",
+        "欧美版",
+        "2011年5月19日~2011年6月19日",
+        "雄性，精神力，连入之森捕捉"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "umbreon-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "生日的月亮伊布",
+      "levelText": "10",
+      "originalTrainer": "ポケセン♪",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2013年10月12日~2014年9月30日XY\n2014年10月1日~2015年9月30日XYORAS\n2015年10月1日~2016年9月30日XYORAS\n2016年10月1日~2016年12月31日XYORAS",
+      "details": "雄性，庆祝",
+      "contextLabels": [
+        "恶"
+      ],
+      "fields": [
+        "生日的月亮伊布",
+        "10",
+        "ポケセン♪",
+        "XYORAS",
+        "日版",
+        "2013年10月12日~2014年9月30日XY\n2014年10月1日~2015年9月30日XYORAS\n2015年10月1日~2016年9月30日XYORAS\n2016年10月1日~2016年12月31日XYORAS",
+        "雄性，庆祝"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "umbreon-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ＰＣ的月亮伊布",
+      "levelText": "50",
+      "originalTrainer": "ポケセン",
+      "games": "SM",
+      "region": "所有版本",
+      "period": "2017年5月13日~2017年6月23日",
+      "details": "雌性",
+      "contextLabels": [
+        "恶"
+      ],
+      "fields": [
+        "ＰＣ的月亮伊布",
+        "50",
+        "ポケセン",
+        "SM",
+        "所有版本",
+        "2017年5月13日~2017年6月23日",
+        "雌性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "umbreon-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ＰＣ的月亮伊布|宝可梦商店的月亮伊布",
+      "levelText": "50",
+      "originalTrainer": "포켓몬스토어",
+      "games": "SM",
+      "region": "所有版本",
+      "period": "2017年7月15日~2017年7月23日",
+      "details": "雌性",
+      "contextLabels": [
+        "恶"
+      ],
+      "fields": [
+        "ＰＣ的月亮伊布|宝可梦商店的月亮伊布",
+        "50",
+        "포켓몬스토어",
+        "SM",
+        "所有版本",
+        "2017年7月15日~2017年7月23日",
+        "雌性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "197Umbreon Dream.png",
+    "197Umbreon Dream 1.png",
+    "197Umbreon Dream 2.png",
+    "197Umbreon Dream 3.png",
+    "197Umbreon Dream 4.png",
+    "197Umbreon Dream 5.png",
+    "197Umbreon Dream 6.png",
+    "197Umbreon Dream 7.png",
+    "197Umbreon Dream 8.png",
+    "197Umbreon Dream 9.png",
+    "197Umbreon Dream 10.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 95,
+      "attack": 65,
+      "defense": 110,
+      "specialAttack": 60,
+      "specialDefense": 130,
+      "speed": 65
+    },
+    "baseStatTotal": 525,
+    "abilityPool": [
+      "同步",
+      "精神力"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "月亮伊布",
+    "sourceName": "0197-umbreon.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

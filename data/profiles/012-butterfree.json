@@ -1,0 +1,437 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "butterfree",
+  "nationalDex": 12,
+  "pageTitle": "巴大蝶",
+  "names": {
+    "zh": "巴大蝶",
+    "ja": "バタフリー",
+    "en": "Butterfree"
+  },
+  "category": "蝴蝶宝可梦",
+  "types": [
+    "bug",
+    "flying"
+  ],
+  "typeNames": [
+    "虫",
+    "飞行"
+  ],
+  "heightM": 1.1,
+  "weightKg": 32,
+  "abilities": [
+    {
+      "name": "复眼",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "有色眼镜",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 45,
+  "baseExperience": 160,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "巴大蝶在蝴蝶的外型基础上加上了拟人化的外貌特征。巴大蝶的身体呈深蓝紫色，身后长着有黑色脉纹的巨大白色翅膀，雌性的下部翅膀中间有{{tt|黑色|第五世代中为紫色}}斑点。与真实存在的昆虫不同，巴大蝶只有四条腿，而且还是粉青色的。另外牠的头部还有一个同样是粉青色的，类似于鼻子的器官。巴大蝶有一对复眼，眼睛是淡红色的，仔细观察那对大眼睛的话，会发现其实是许许多多小眼睛聚集在一起形成的。翅膀上的磷粉可防水，无论下多大的雨，它仍旧为采花蜜而到处奔忙。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 45,
+      "defense": 50,
+      "specialAttack": 90,
+      "specialDefense": 80,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 395
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "能弹开水滴的鳞粉保护着翅膀。即使是在雨天也可以在空中飞行。",
+        "zhHant": "能彈開水滴的鱗粉保護著翅膀。即使是在雨天也可以在空中飛行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "当它飞快地扑打翅膀，带有剧毒的鳞粉就会随着风向这里飘过来。",
+        "zhHant": "當牠飛快地拍動翅膀，帶有劇毒的鱗粉就會隨著風向這裡飄過來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "它翅膀上的剧毒鳞粉能够防水，因此即使是雨天也可以飞来飞去。",
+        "zhHant": "翅膀上的劇毒鱗粉有著能夠防水的特性，即使在雨天也能自在飛翔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "每天都忙着采集花蜜。习惯往腿部的细毛上涂满花蜜，然后带回巢穴里。",
+        "zhHant": "每天都忙著採集花蜜。習慣在腿部的細毛上塗滿花蜜，然後帶回巢穴裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "翅膀上的磷粉可防水，無論下多大的雨，仍舊為採花蜜而到處奔忙。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "为了寻找蜂蜜从一朵花飞到另一朵花到处奔忙。不论多远只要开花就要去探索。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "能弹开水滴的鳞粉保护着翅膀。即使是在雨天也可以在空中飞行。",
+        "zhHant": "能彈開水滴的鱗粉保護著翅膀。即使是在雨天也可以在空中飛行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "当它飞快地扑打翅膀，带有剧毒的鳞粉就会随着风向这里飘过来。",
+        "zhHant": "當牠飛快地拍動翅膀，帶有劇毒的鱗粉就會隨著風向這裡飄過來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "寻找美味花蜜的能力非常优秀，会从离家１０公里外盛开的花朵上采回花蜜。",
+        "zhHant": "尋找美味花蜜的能力非常優秀，會從開在離家１０公里遠之處的花朵上採集花蜜回來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "最喜欢吃花蜜。只靠一点花粉就能找出花圃的位置。",
+        "zhHant": "最喜歡吃花蜜。只靠微量的花粉就能夠找出花圃所在的位置。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "每天都忙着采集花蜜。习惯往腿部的细毛上涂满花蜜，然后带回巢穴里。",
+        "zhHant": "每天都忙著採集花蜜。習慣在腿部的細毛上塗滿花蜜，然後帶回巢穴裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "翅膀上的磷粉可防水，無論下多大的雨，仍舊為採花蜜而到處奔忙。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "最喜欢吃花蜜。只靠一点花粉就能找出花圃的位置。",
+        "zhHant": "最喜歡吃花蜜。只靠微量的花粉就能夠找出花圃所在的位置。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "最喜欢吃花蜜。只靠一点花粉就能找出花圃的位置。",
+        "zhHant": "最喜歡吃花蜜。只靠微量的花粉就能夠找出花圃所在的位置。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "能弹开水滴的鳞粉保护着翅膀。即使是在雨天也可以在空中飞行。",
+        "zhHant": "能彈開水滴的鱗粉保護著翅膀。即使是在雨天也可以在空中飛行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "最喜欢吃花蜜。只靠一点花粉就能找出花圃的位置。",
+        "zhHant": "最喜歡吃花蜜。只靠微量的花粉就能夠找出花圃所在的位置。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "寻找美味花蜜的能力非常优秀，会从离家１０公里外盛开的花朵上采回花蜜。",
+        "zhHant": "尋找美味花蜜的能力非常優秀，會從開在離家１０公里遠之處的花朵上採集花蜜回來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "仔细观察那对大眼睛的话，会发现其实是许许多多小眼睛聚集在一起形成的。",
+        "zhHant": "仔細觀察那雙大眼睛的話，會發現那其實是由無數小眼睛聚集在一起而形成的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "如果被其他宝可梦袭击，就会一边挥洒有毒的鳞粉，一边拍动翅膀抵抗。",
+        "zhHant": "如果被其他寶可夢襲擊，就會一邊散布有毒的鱗粉，一邊拍動翅膀抵抗。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "翅膀上覆盖着的鳞粉有剧毒。如果发现有鸟宝可梦要袭击绿毛虫，就会撒出鳞粉将它赶跑。",
+        "zhHant": "附著在翅膀上的鱗粉帶有劇毒，一旦發現有鳥寶可夢要襲擊綠毛蟲，就會撒出鱗粉來趕跑對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "喜食美丽花儿的花蜜。会在花圃里和萌虻展开激烈的领地之争。",
+        "zhHant": "愛吃美麗花朵的花蜜，總是在花圃和萌虻展開激烈的地盤爭奪戰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "它翅膀上的剧毒鳞粉能够防水，因此即使是雨天也可以飞来飞去。",
+        "zhHant": "翅膀上的劇毒鱗粉有著能夠防水的特性，即使在雨天也能自在飛翔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "当它飞快地扑打翅膀，带有剧毒的鳞粉就会随着风向这里飘过来。",
+        "zhHant": "當牠飛快地拍動翅膀，帶有劇毒的鱗粉就會隨著風向這裡飄過來。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "每天都忙着采集花蜜。习惯往腿部的细毛上涂满花蜜，然后带回巢穴里。",
+        "zhHant": "每天都忙著採集花蜜。習慣在腿部的細毛上塗滿花蜜，然後帶回巢穴裡。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "最喜欢吃花蜜。只靠一点花粉就能找出花圃的位置。",
+        "zhHant": "最喜歡吃花蜜。只靠微量的花粉就能夠找出花圃所在的位置。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "绿毛虫",
+        "sprite": "010Caterpie",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "虫"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "铁甲蛹",
+        "sprite": "011Metapod",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "虫"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 7,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "巴大蝶",
+        "sprite": "012Butterfree",
+        "types": [
+          "bug",
+          "flying"
+        ],
+        "typeNames": [
+          "虫",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 10,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "butterfree-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2019年11月15日~2019年12月4日\n2019年12月4日~2020年1月9日\n2019年12月20日~2019年12月25日\n2019年12月31日~2020年1月3日\n2020年11月2日~2020年11月30日\n2022年11月1日至今",
+      "details": null,
+      "contextLabels": [
+        "虫",
+        "飞行",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "是",
+        "2019年11月15日~2019年12月4日\n2019年12月4日~2020年1月9日\n2019年12月20日~2019年12月25日\n2019年12月31日~2020年1月3日\n2020年11月2日~2020年11月30日\n2022年11月1日至今"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "butterfree-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2019年11月15日~2019年12月4日\n2019年12月4日~2020年1月9日\n2019年12月20日~2019年12月25日",
+      "details": null,
+      "contextLabels": [
+        "虫",
+        "飞行",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2019年11月15日~2019年12月4日\n2019年12月4日~2020年1月9日\n2019年12月20日~2019年12月25日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "butterfree-event-encounter-003",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SH",
+      "region": null,
+      "period": "2020年6月1日~2020年6月29日\n2020年6月17日~2020年6月28日",
+      "details": null,
+      "contextLabels": [
+        "虫",
+        "飞行",
+        "超极巨化"
+      ],
+      "fields": [
+        "SH",
+        "旷野地带新闻",
+        "是",
+        "2020年6月1日~2020年6月29日\n2020年6月17日~2020年6月28日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "012Butterfree.png",
+    "012Butterfree-Gigantamax.png",
+    "012Butterfree Dream.png",
+    "012Butterfree Dream 1.png",
+    "012Butterfree-Gigantamax Dream.png",
+    "012Butterfree-Gigantamax Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 45,
+      "defense": 50,
+      "specialAttack": 90,
+      "specialDefense": 80,
+      "speed": 70
+    },
+    "baseStatTotal": 395,
+    "abilityPool": [
+      "复眼",
+      "有色眼镜"
+    ],
+    "speciesTags": [
+      "gigantamax",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "巴大蝶",
+    "sourceName": "0012-butterfree.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

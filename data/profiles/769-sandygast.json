@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "sandygast",
+  "nationalDex": 769,
+  "pageTitle": "沙丘娃",
+  "names": {
+    "zh": "沙丘娃",
+    "ja": "スナバァ",
+    "en": "Sandygast"
+  },
+  "category": "沙丘宝可梦",
+  "types": [
+    "ghost",
+    "ground"
+  ],
+  "typeNames": [
+    "幽灵",
+    "地面"
+  ],
+  "heightM": 0.5,
+  "weightKg": 70,
+  "abilities": [
+    {
+      "name": "遇水凝固",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "沙隐",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "不定形"
+  ],
+  "catchRate": 140,
+  "baseExperience": 64,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "沙丘娃看上去是一堆土黄色的沙子，它眼睛的周围是黑色的，嘴巴是通到背后的一个大洞。它的两边各有堆小沙丘，頭頂上插着一把红色的铲子。",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 55,
+      "defense": 80,
+      "specialAttack": 70,
+      "specialDefense": 45,
+      "speed": 15
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 320
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "倒毙路边者的怨念附在孩子们堆砌的沙丘上，诞生而成的。",
+        "zhHant": "倒斃路邊者的怨念附在孩子們堆砌的沙山上誕生而成。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "将手伸入其口中就会被其操纵。它这样做是为了让沙丘的身体变大。",
+        "zhHant": "為了讓沙山的身體變大，會操縱把手伸進自己嘴巴者。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "很喜欢头上的小铲子,会和回来拿的孩子打架。互相打着打着就当真了。",
+        "zhHant": "很喜歡頭上的鏟子。會和來拿回鏟子的孩子打架，打著打著往往會真的互毆起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "玩沙子时堆成的沙山，如果没有在回家时破坏掉，就有可能会被魂魄附着，成为沙丘娃。",
+        "zhHant": "玩沙時堆成的沙山如果沒有在回家時破壞掉，就有可能被靈魂附上而變成沙丘娃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "死者的怨念附着在沙丘上，变成了宝可梦。很喜欢头上的小铲子。",
+        "zhHant": "死者的怨念附在沙丘上，從而變成的寶可夢。很喜歡頭上的鏟子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "主要栖息在沙滩上。操纵把手伸进自己嘴里的对手，从而让自己变得更大。",
+        "zhHant": "主要棲息在沙灘上。會操縱把手伸進自己嘴巴裡的對手，藉此讓自己的身體變得更大。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "如果小铲子弄丢了，就会插上树枝之类的来作为代替，好让它在找到新铲子前分散注意力。",
+        "zhHant": "萬一鏟子弄丟了，就會用樹枝等東西插著代替，好讓牠在找到新鏟子前能分散注意力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会用沙子攻击猎物的眼睛后趁机接近，但却总是因为行动缓慢而让猎物逃走。",
+        "zhHant": "會用沙子攻擊獵物的眼睛後趁機接近，但卻總是因為行動緩慢而讓獵物逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "死者的怨念附着在沙丘上，变成了宝可梦。很喜欢头上的小铲子。",
+        "zhHant": "死者的怨念附在沙丘上，從而變成的寶可夢。很喜歡頭上的鏟子。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "沙丘娃",
+        "sprite": "769Sandygast",
+        "types": [
+          "ghost",
+          "ground"
+        ],
+        "typeNames": [
+          "幽靈",
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "噬沙堡爷",
+        "sprite": "770Palossand",
+        "types": [
+          "ghost",
+          "ground"
+        ],
+        "typeNames": [
+          "幽靈",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 42,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "769Sandygast Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 55,
+      "defense": 80,
+      "specialAttack": 70,
+      "specialDefense": 45,
+      "speed": 15
+    },
+    "baseStatTotal": 320,
+    "abilityPool": [
+      "遇水凝固",
+      "沙隐"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "沙丘娃",
+    "sourceName": "0769-sandygast.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

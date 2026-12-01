@@ -1,0 +1,395 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "mimikyu",
+  "nationalDex": 778,
+  "pageTitle": "谜拟Ｑ",
+  "names": {
+    "zh": "谜拟Ｑ",
+    "ja": "ミミッキュ",
+    "en": "Mimikyu"
+  },
+  "category": "画皮宝可梦",
+  "types": [
+    "ghost",
+    "fairy"
+  ],
+  "typeNames": [
+    "幽灵",
+    "妖精"
+  ],
+  "heightM": 0.2,
+  "weightKg": 0.7,
+  "abilities": [
+    {
+      "name": "画皮",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "不定形"
+  ],
+  "catchRate": 45,
+  "baseExperience": 167,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "谜拟Ｑ常常披着布过生活，它的样子之所以和皮卡丘相似，是因为它利用了自己的能力让普通的布块浮现出眼睛和口的轮廓，变成和皮卡丘相似的样子。谜拟Ｑ让自己的样子和皮卡丘相似的原因是约20年前当皮卡丘的商品广受欢迎时，容易感到寂寞的谜拟Ｑ认为变成那个样子的话便可和人类和睦相处。在受到攻击后，谜拟Ｑ本体上方的假头会垂下來。由于谜拟Ｑ的本体在布偶下方，因此在布偶“肚子”上的两个点其实是它的眼睛，而它的嘴则是在布偶底部。",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 90,
+      "defense": 80,
+      "specialAttack": 50,
+      "specialDefense": 105,
+      "speed": 96
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 476
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "正身不明。某位学者看过破布里面后，因为太过恐惧而被惊吓致死。",
+        "zhHant": "真面目是個謎。某個看過破布裡面的學者因為太可怕而被活活嚇死了。",
+        "plain": "（化形的樣子）（現形的樣子）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "这个怕寂寞的家伙，会用破布隐藏自己可怕的样子来接近人和其他宝可梦。",
+        "zhHant": "用破破爛爛的布隱藏起可怕的模樣，接近人類和其他寶可夢的寂寞傢伙。",
+        "plain": "（化形的樣子）（現形的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "稳重又怕寂寞，但如果想要看它的破布里面，就会非常厌恶，激烈反抗。",
+        "zhHant": "性情溫和且害怕寂寞，但如果有人試圖窺看破布裡面的樣子，牠就會非常厭惡地激烈反抗。",
+        "plain": "（化形的樣子）（現形的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "因为风吹起而偶然见到它里面的训练家，会在当天晚上痛苦地挣扎着死去。",
+        "zhHant": "因為風把布吹起來而偶然見到牠裡面模樣的訓練家，當天晚上會在痛苦掙扎中死去。",
+        "plain": "（化形的樣子）（現形的樣子）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "为了让别人不要害怕自己，特意穿上了看似皮卡丘的破布，结果却变得更加令人毛骨悚然。",
+        "zhHant": "為了讓別人不要害怕自己，特意穿上了看似皮卡丘的破布，結果卻變得更加令人毛骨悚然。",
+        "plain": "（化形的樣子）（現形的樣子）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "有一位学者为了研究而看了它的破布里面，结果患上怪病而离开人世。",
+        "zhHant": "有一位學者為了研究而看了牠的破布裡面，結果患上怪病而離開人世。",
+        "plain": "（化形的樣子）（現形的樣子）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "栖息在阳光照射不到的阴暗处。在人们面前现身时会用酷似皮卡丘的布来盖住全身。",
+        "zhHant": "棲息在陽光照射不到的陰暗處。在人們面前現身時會用看似皮卡丘的布來隱藏全身。",
+        "plain": "（化形的樣子）（現形的樣子）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "最近才被认定为宝可梦。在这之前，大家一直以为它是穿着布的幽灵。",
+        "zhHant": "最近才被認定成寶可夢。在那之前，牠一直被大家認為是穿著布的幽靈。",
+        "plain": "（化形的樣子）（現形的樣子）"
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "这个怕寂寞的家伙，会用破布隐藏自己可怕的样子来接近人和其他宝可梦。",
+        "zhHant": "用破破爛爛的布隱藏起可怕的模樣，接近人類和其他寶可夢的寂寞傢伙。",
+        "plain": "（化形的样子）（现形的样子）"
+      }
+    }
+  ],
+  "evolution": null,
+  "eventDistributions": [
+    {
+      "eventId": "mimikyu-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "皮卡丘嘉年华游行的谜拟Ｑ",
+      "levelText": "10",
+      "originalTrainer": "カーニバル",
+      "games": "SM",
+      "region": "日版",
+      "period": "2017年8月14日",
+      "details": null,
+      "contextLabels": [
+        "幽灵",
+        "妖精"
+      ],
+      "fields": [
+        "皮卡丘嘉年华游行的谜拟Ｑ",
+        "10",
+        "カーニバル",
+        "SM",
+        "日版",
+        "2017年8月14日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "mimikyu-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "异色的谜拟Ｑ",
+      "levelText": "10",
+      "originalTrainer": "ポケセン\n포켓몬스토어",
+      "games": "SM",
+      "region": "日韩版",
+      "period": "2017年9月22日~2017年11月16日\n2017年10月7日~2017年10月8日",
+      "details": "异色，携带神奇糖果",
+      "contextLabels": [
+        "幽灵",
+        "妖精"
+      ],
+      "fields": [
+        "异色的谜拟Ｑ",
+        "10",
+        "ポケセン\n포켓몬스토어",
+        "SM",
+        "日韩版",
+        "2017年9月22日~2017年11月16日\n2017年10月7日~2017年10月8日",
+        "异色，携带神奇糖果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "mimikyu-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ＰＧＬ的谜拟Ｑ",
+      "levelText": "50",
+      "originalTrainer": "ＰＧＬ",
+      "games": "USUM",
+      "region": "日美欧版",
+      "period": "2018年11月13日~2018年12月30日",
+      "details": "异色，携带神奇糖果",
+      "contextLabels": [
+        "幽灵",
+        "妖精"
+      ],
+      "fields": [
+        "ＰＧＬ的谜拟Ｑ",
+        "50",
+        "ＰＧＬ",
+        "USUM",
+        "日美欧版",
+        "2018年11月13日~2018年12月30日",
+        "异色，携带神奇糖果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "mimikyu-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "电太晶属性的谜拟Ｑ",
+      "levelText": "25",
+      "originalTrainer": "Trixie",
+      "games": "SV",
+      "region": "美版",
+      "period": "2023年10月11日~2023年10月13日\n2023年10月13日~2023年10月29日",
+      "details": "携带生命宝珠",
+      "contextLabels": [
+        "幽灵",
+        "妖精"
+      ],
+      "fields": [
+        "电太晶属性的谜拟Ｑ",
+        "25",
+        "Trixie",
+        "SV",
+        "美版",
+        "2023年10月11日~2023年10月13日\n2023年10月13日~2023年10月29日",
+        "携带生命宝珠"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "mimikyu-event-encounter-005",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年8月6日~2020年8月9日",
+      "details": null,
+      "contextLabels": [
+        "幽灵",
+        "妖精",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年8月6日~2020年8月9日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "mimikyu-event-encounter-006",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的喷火龙",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2022年12月2日~2022年12月4日\n2022年12月16日~2022年12月18日",
+      "details": null,
+      "contextLabels": [
+        "幽灵",
+        "妖精"
+      ],
+      "fields": [
+        "SV",
+        "最强的喷火龙",
+        "随机",
+        "2022年12月2日~2022年12月4日\n2022年12月16日~2022年12月18日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "mimikyu-event-encounter-007",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "幽灵属性的宝可梦大量出现！来欢度万圣节吧！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年10月27日～2023年11月1日",
+      "details": null,
+      "contextLabels": [
+        "幽灵",
+        "妖精",
+        "活动地点"
+      ],
+      "fields": [
+        "SV",
+        "幽灵属性的宝可梦大量出现！来欢度万圣节吧！",
+        "帕底亚地区\n北上乡",
+        "2023年10月27日～2023年11月1日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "mimikyu-event-encounter-008",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "夏日活动第1弹！寻找皮卡丘与伙伴们吧！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年7月12日~2024年7月26日",
+      "details": null,
+      "contextLabels": [
+        "幽灵",
+        "妖精",
+        "活动地点"
+      ],
+      "fields": [
+        "SV",
+        "夏日活动第1弹！寻找皮卡丘与伙伴们吧！",
+        "北上乡",
+        "2024年7月12日~2024年7月26日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "778Mimikyu.png",
+    "778Mimikyu Busted Dream.png",
+    "778Mimikyu Dream.png",
+    "778Mimikyu Dream 1.png",
+    "778Mimikyu Dream 2.png",
+    "778Mimikyu Dream 3.png",
+    "778Mimikyu Dream 4.png",
+    "778Mimikyu Dream 5.png",
+    "778Mimikyu Dream 6.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 90,
+      "defense": 80,
+      "specialAttack": 50,
+      "specialDefense": 105,
+      "speed": 96
+    },
+    "baseStatTotal": 476,
+    "abilityPool": [
+      "画皮"
+    ],
+    "speciesTags": [
+      "exclusive-z-move",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "谜拟Ｑ",
+    "sourceName": "0778-mimikyu.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

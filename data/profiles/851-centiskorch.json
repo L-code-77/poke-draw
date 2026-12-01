@@ -1,0 +1,267 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "centiskorch",
+  "nationalDex": 851,
+  "pageTitle": "焚焰蚣",
+  "names": {
+    "zh": "焚焰蚣",
+    "ja": "マルヤクデ",
+    "en": "Centiskorch"
+  },
+  "category": "发热宝可梦",
+  "types": [
+    "fire",
+    "bug"
+  ],
+  "typeNames": [
+    "火",
+    "虫"
+  ],
+  "heightM": 3,
+  "weightKg": 120,
+  "abilities": [
+    {
+      "name": "引火",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "白色煙霧",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "火焰之躯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 75,
+  "baseExperience": 184,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "焚焰蚣的身体由七节增长到十二节，通体鲜红，有著暗褐色的背部。焚焰蚣在头尾都有四条燃烧的火苗，腹部有黄色的发热器。它共有十对步足，嘴巴旁的附肢变得更加尖锐。第一节的上方有黄色的三角形花纹以及一个小菱形。受超极巨化之力的影响，超极巨化焚焰蚣身体的体节增加，超过了二十节，脚也达到了100只之多，头尾的火焰更加长了，背上出现了黄色的微小菱形斑点。",
+  "baseStats": {
+    "values": {
+      "hp": 100,
+      "attack": 115,
+      "defense": 65,
+      "specialAttack": 90,
+      "specialDefense": 90,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 525
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "发热时的体温大约有８００度。会像鞭子那样弯曲身体朝着敌人弹跳过去。",
+        "zhHant": "發熱時的體溫大約有８００度。會像鞭子那樣彎曲身體，朝著敵人彈跳過去。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "性格极具攻击性。危险的不只是它烧烫的身体，大大的獠牙也锐利无比。",
+        "zhHant": "性情極具攻擊性。危險的不只是牠燒燙的身體，大大的獠牙也銳利無比。",
+        "plain": "（超极巨化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "烧火蚣",
+        "sprite": "850Sizzlipede",
+        "types": [
+          "fire",
+          "bug"
+        ],
+        "typeNames": [
+          "火",
+          "虫"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "焚焰蚣",
+        "sprite": "851Centiskorch",
+        "types": [
+          "fire",
+          "bug"
+        ],
+        "typeNames": [
+          "火",
+          "虫"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 28,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "centiskorch-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年12月1日~2020年12月31日\n2022年11月1日至今",
+      "details": null,
+      "contextLabels": [
+        "地面",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "是",
+        "2020年12月1日~2020年12月31日\n2022年11月1日至今"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "centiskorch-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SW",
+      "region": null,
+      "period": "2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日",
+      "details": null,
+      "contextLabels": [
+        "地面",
+        "超极巨化"
+      ],
+      "fields": [
+        "SW",
+        "旷野地带新闻",
+        "是",
+        "2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "centiskorch-event-encounter-003",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SH",
+      "region": null,
+      "period": "2019年11月15日~2020年1月9日\n2019年12月20日~2019年12月25日\n2019年12月31日~2020年1月3日",
+      "details": null,
+      "contextLabels": [
+        "地面",
+        "超极巨化"
+      ],
+      "fields": [
+        "SH",
+        "旷野地带新闻",
+        "是",
+        "2019年11月15日~2020年1月9日\n2019年12月20日~2019年12月25日\n2019年12月31日~2020年1月3日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "centiskorch-event-encounter-004",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SH",
+      "region": null,
+      "period": "2019年11月15日~2020年1月9日\n2019年12月20日~2019年12月25日\n2019年12月31日~2020年1月3日",
+      "details": null,
+      "contextLabels": [
+        "地面",
+        "超极巨化"
+      ],
+      "fields": [
+        "SH",
+        "旷野地带新闻",
+        "否",
+        "2019年11月15日~2020年1月9日\n2019年12月20日~2019年12月25日\n2019年12月31日~2020年1月3日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "851Centiskorch.png",
+    "851Centiskorch-Gigantamax.png",
+    "851Centiskorch Dream.png",
+    "851Centiskorch Dream 1.png",
+    "851Centiskorch Dream 2.png",
+    "851Centiskorch-Gigantamax Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 100,
+      "attack": 115,
+      "defense": 65,
+      "specialAttack": 90,
+      "specialDefense": 90,
+      "speed": 65
+    },
+    "baseStatTotal": 525,
+    "abilityPool": [
+      "引火",
+      "白色煙霧",
+      "火焰之躯"
+    ],
+    "speciesTags": [
+      "gigantamax",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "焚焰蚣",
+    "sourceName": "0851-centiskorch.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

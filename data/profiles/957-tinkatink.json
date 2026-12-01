@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "tinkatink",
+  "nationalDex": 957,
+  "pageTitle": "小锻匠",
+  "names": {
+    "zh": "小鍛匠",
+    "ja": "カヌチャン",
+    "en": "Tinkatink"
+  },
+  "category": "锤炼宝可梦",
+  "types": [
+    "fairy",
+    "steel"
+  ],
+  "typeNames": [
+    "妖精",
+    "钢"
+  ],
+  "heightM": 0.4,
+  "weightKg": 8.9,
+  "abilities": [
+    {
+      "name": "破格",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "我行我素",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "顺手牵羊",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "妖精"
+  ],
+  "catchRate": 190,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 254,
+  "color": "粉红",
+  "summary": "小锻匠只有雌性，也没有与它对应的雄性宝可梦。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 45,
+      "defense": 45,
+      "specialAttack": 35,
+      "specialDefense": 64,
+      "speed": 58
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 297
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "挥动手工制造的锤子来保护自己，但却经常被会吃金属的宝可梦抢走锤子。",
+        "zhHant": "雖然會揮舞著手工打造的錘子來保護自己，但卻常被以金屬為食的寶可夢搶走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "敲打铁屑来制作锤子。直到做出满意的作品前，会一遍又一遍地重做。",
+        "zhHant": "敲打鐵屑來製作錘子。直到做出自己滿意的作品前，會一次又一次地重做。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会把在矿山找到的金属碎片和道具组合起来，为自己打造称手的锤子。",
+        "zhHant": "會把在礦山找到的金屬碎片和道具組合起來，為自己打造合用的錘子。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小锻匠",
+        "sprite": "957Tinkatink",
+        "types": [
+          "fairy",
+          "steel"
+        ],
+        "typeNames": [
+          "妖精",
+          "钢"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "巧锻匠",
+        "sprite": "958Tinkatuff",
+        "types": [
+          "fairy",
+          "steel"
+        ],
+        "typeNames": [
+          "妖精",
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 24,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "巨锻匠",
+        "sprite": "959Tinkaton",
+        "types": [
+          "fairy",
+          "steel"
+        ],
+        "typeNames": [
+          "妖精",
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 38,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "957Tinkatink Dream.png",
+    "957Tinkatink Dream 1.png",
+    "957Tinkatink Dream 2.png",
+    "957Tinkatink Dream 3.png",
+    "957Tinkatink Dream 4.png",
+    "957Tinkatink Dream 5.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 45,
+      "defense": 45,
+      "specialAttack": 35,
+      "specialDefense": 64,
+      "speed": 58
+    },
+    "baseStatTotal": 297,
+    "abilityPool": [
+      "破格",
+      "我行我素",
+      "顺手牵羊"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "小锻匠",
+    "sourceName": "0957-tinkatink.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

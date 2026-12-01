@@ -1,0 +1,517 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "flareon",
+  "nationalDex": 136,
+  "pageTitle": "火伊布",
+  "names": {
+    "zh": "火伊布",
+    "ja": "ブースター",
+    "en": "Flareon"
+  },
+  "category": "火宝可梦",
+  "types": [
+    "fire"
+  ],
+  "typeNames": [
+    "火"
+  ],
+  "heightM": 0.9,
+  "weightKg": 25,
+  "abilities": [
+    {
+      "name": "引火",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "毅力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 198,
+  "eggCycles": 35,
+  "genderCode": 31,
+  "color": "红",
+  "summary": "火伊布的皮肤是火红色的。牠有一条大而毛绒绒的尾巴，脖上也有绒毛，额头上也有一撮小毛，这些毛全部都是奶黄色的。它有着粉红色的肉垫。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 130,
+      "defense": 60,
+      "specialAttack": 95,
+      "specialDefense": 110,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 525
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "体内有着火袋，深吸气后会吐出１７００度的火焰。",
+        "zhHant": "體內有著火袋，會在深深吸氣後吐出１７００度的火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "体内积蓄火焰的时候，体温会升高到９００度以上，因此非常危险。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "体内的火袋能让它将吸入的气体转化为１７００度的火焰，接着从口中喷出。",
+        "zhHant": "體內有著火囊，能將吸入的空氣轉化成1700度的火焰，再從口中吐出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "会将吸入的空气的一部分传送到自己体内的火囊里，制造出１７００度的火焰。",
+        "zhHant": "會將吸入的空氣的一部分傳送到自己體內的火囊裡，製造出１７００度的火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "展开颈部蓬松的体毛，使上升到９００度的体温冷却下来。",
+        "zhHant": "會展開頸部膨鬆的體毛，使上升到了９００度的體溫能夠冷卻下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "当火焰在体内积蓄时，火伊布的体温也会随之上升到最高９００度。",
+        "zhHant": "當火焰在體內積蓄時，火伊布的體溫也會隨之上升到最高９００度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "蓬松的体毛有着向空气中散热，让过热的体温下降的功能。体温最高能上升至９００度。",
+        "zhHant": "蓬鬆的體毛有著向空氣中散熱，讓過度上升的體溫下降的功能。體溫最高能達到９００度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "体内有着火袋，深吸气后会吐出１７００度的火焰。",
+        "zhHant": "體內有著火袋，會在深深吸氣後吐出１７００度的火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "体内积蓄火焰的时候，体温会升高到９００度以上，因此非常危险。"
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "体内有着火袋。在战斗即将开始前，体温会上升至９００度。",
+        "zhHant": "體內有著火袋。在戰鬥即將開始前，體溫會上升到９００度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "吸入的空气会在体内的火炎袋中加热到1700度，变成火焰。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "会将吸入的空气的一部分传送到自己体内的火囊里，制造出１７００度的火焰。",
+        "zhHant": "會將吸入的空氣的一部分傳送到自己體內的火囊裡，製造出１７００度的火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "展开颈部蓬松的体毛，使上升到９００度的体温冷却下来。",
+        "zhHant": "會展開頸部膨鬆的體毛，使上升到了９００度的體溫能夠冷卻下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "吸入的空气会在体内的火炎袋中加热到1700度，变成火焰。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会将吸入的空气传送到自己体内的火囊里，制造成１７００度的火焰再吐出。",
+        "zhHant": "會將吸入的空氣送進體內的火囊轉化成１７００度的火焰後再吐出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "体内有着火袋。在战斗即将开始前，体温会上升至９００度。",
+        "zhHant": "體內有著火袋。在戰鬥即將開始前，體溫會上升到９００度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "体内有着火袋，深吸气后会吐出１７００度的火焰。",
+        "zhHant": "體內有著火袋，會在深深吸氣後吐出１７００度的火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "蓬松的体毛有着向空气中散热，让过热的体温下降的功能。体温最高能上升至９００度。",
+        "zhHant": "蓬鬆的體毛有著向空氣中散熱，讓過度上升的體溫下降的功能。體溫最高能達到９００度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "如果寻获树果或是捉到猎物，就会喷出火焰将其烤至完全熟透，之后大口大口吃掉。",
+        "zhHant": "如果尋獲樹果或捕捉到獵物，就會噴出火焰將其烤至熟透，然後大口吃掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "平均体温７００～８００度。在体内的火袋里熊熊燃烧着１７００度的火焰。",
+        "zhHant": "平均體溫７００～８００度。在體內的火袋裡熊熊燃燒著１７００度的火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "大口吸入空气就是要攻击的前兆。这意味着１７００度的火焰即将来袭。",
+        "zhHant": "當牠大口吸入空氣時，就是即將發動攻擊的信號，１７００度的火焰即將來襲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "兴奋时，它体内的火袋就会着火，体温会上升到９００度。",
+        "zhHant": "當牠興奮時，體內的火囊就會著火，體溫會上升到９００度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "体内的火袋能让它将吸入的气体转化为１７００度的火焰，接着从口中喷出。",
+        "zhHant": "體內有著火囊，能將吸入的空氣轉化成1700度的火焰，再從口中吐出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "当火焰在体内积蓄时，火伊布的体温也会随之上升到最高９００度。",
+        "zhHant": "當火焰在體內積蓄時，火伊布的體溫也會隨之上升到最高９００度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会将吸入的空气的一部分传送到自己体内的火囊里，制造出１７００度的火焰。",
+        "zhHant": "會將吸入的空氣的一部分傳送到自己體內的火囊裡，製造出１７００度的火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "体内有着火袋。在战斗即将开始前，体温会上升至９００度。",
+        "zhHant": "體內有著火袋。在戰鬥即將開始前，體溫會上升到９００度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "囊状的内脏中燃烧着火焰。能借吸入空气强化其火力，温度甚至可达１７００度之高。",
+        "zhHant": "囊狀的內臟中燃燒著火焰。能藉吸入空氣強化其火力，溫度甚至可達１７００度之高。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会将吸入的空气传送到自己体内的火囊里，制造成１７００度的火焰再吐出。",
+        "zhHant": "會將吸入的空氣送進體內的火囊轉化成１７００度的火焰後再吐出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "展开颈部蓬松的体毛，使上升到９００度的体温冷却下来。",
+        "zhHant": "會展開頸部膨鬆的體毛，使上升到了９００度的體溫能夠冷卻下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "体内有着火袋，深吸气后会吐出１７００度的火焰。",
+        "zhHant": "體內有著火袋，會在深深吸氣後吐出１７００度的火焰。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "伊布",
+        "sprite": "133Eevee",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "火伊布",
+        "sprite": "136Flareon",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "flareon-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦迷宫的火伊布",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "日版",
+      "period": "2010年10月20日~2011年1月31日",
+      "details": "雄性，毅力，连入之森捕捉",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "宝可梦迷宫的火伊布",
+        "10",
+        "主角",
+        "BW",
+        "日版",
+        "2010年10月20日~2011年1月31日",
+        "雄性，毅力，连入之森捕捉"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "flareon-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "交朋友活动的火伊布",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "欧美版",
+      "period": "2011年5月19日~2011年6月19日",
+      "details": "雄性，毅力，连入之森捕捉",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "交朋友活动的火伊布",
+        "10",
+        "主角",
+        "BW",
+        "欧美版",
+        "2011年5月19日~2011年6月19日",
+        "雄性，毅力，连入之森捕捉"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "flareon-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦中心生日的火伊布",
+      "levelText": "10",
+      "originalTrainer": "ポケセン♪",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2013年10月12日~2014年9月30日XY\n2014年10月1日~2015年9月30日XYORAS\n2015年10月1日~2016年9月30日XYORAS\n2016年10月1日~2016年12月31日XYORAS",
+      "details": "庆祝",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "宝可梦中心生日的火伊布",
+        "10",
+        "ポケセン♪",
+        "XYORAS",
+        "日版",
+        "2013年10月12日~2014年9月30日XY\n2014年10月1日~2015年9月30日XYORAS\n2015年10月1日~2016年9月30日XYORAS\n2016年10月1日~2016年12月31日XYORAS",
+        "庆祝"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "flareon-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦中心的火伊布",
+      "levelText": "50",
+      "originalTrainer": "ポケセン",
+      "games": "SM",
+      "region": "所有版本",
+      "period": "2017年5月13日~2017年6月23日",
+      "details": "雌性，毅力",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "宝可梦中心的火伊布",
+        "50",
+        "ポケセン",
+        "SM",
+        "所有版本",
+        "2017年5月13日~2017年6月23日",
+        "雌性，毅力"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "flareon-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦商店的火伊布",
+      "levelText": "50",
+      "originalTrainer": "포켓몬스토어",
+      "games": "SM",
+      "region": "所有版本",
+      "period": "2017年7月15日~2017年7月23日",
+      "details": "雌性，毅力",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "宝可梦商店的火伊布",
+        "50",
+        "포켓몬스토어",
+        "SM",
+        "所有版本",
+        "2017年7月15日~2017年7月23日",
+        "雌性，毅力"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "136Flareon Dream.png",
+    "136Flareon Dream 1.png",
+    "136Flareon Dream 2.png",
+    "136Flareon Dream 3.png",
+    "136Flareon Dream 4.png",
+    "136Flareon Dream 5.png",
+    "136Flareon Dream 6.png",
+    "136Flareon Dream 7.png",
+    "136Flareon Dream 8.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 130,
+      "defense": 60,
+      "specialAttack": 95,
+      "specialDefense": 110,
+      "speed": 65
+    },
+    "baseStatTotal": 525,
+    "abilityPool": [
+      "引火",
+      "毅力"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "火伊布",
+    "sourceName": "0136-flareon.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

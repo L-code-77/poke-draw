@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "dhelmise",
+  "nationalDex": 781,
+  "pageTitle": "破破舵轮",
+  "names": {
+    "zh": "破破舵輪",
+    "ja": "ダダリン",
+    "en": "Dhelmise"
+  },
+  "category": "碎藻宝可梦",
+  "types": [
+    "ghost",
+    "grass"
+  ],
+  "typeNames": [
+    "幽灵",
+    "草"
+  ],
+  "heightM": 3.9,
+  "weightKg": 210,
+  "abilities": [
+    {
+      "name": "钢能力者",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 25,
+  "baseExperience": 181,
+  "eggCycles": 25,
+  "genderCode": 255,
+  "color": "绿",
+  "summary": "破破舵轮由船舵和船锚构成，其中船锚部分被水草所缠绕；船舵部分有两个仪表盘，其中左边已经破碎，右边有红色的指针，看起来像眼睛。船舵的右上角和左下角各缺少一个把手。绿色的海藻是它的本体。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 131,
+      "defense": 100,
+      "specialAttack": 86,
+      "specialDefense": 90,
+      "speed": 40
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 517
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "咣咣地来回摆动巨大的船锚，连吼鲸王也能一击击倒。绿色的海藻是它的本体。",
+        "zhHant": "來回揮舞巨大的船錨，連吼鯨王也能一擊打倒。綠色的海藻是牠的本體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "在海上飘荡的海藻的魂魄转生而成。用海藻网罗海里的垃圾，维持身体。",
+        "zhHant": "由海上飄蕩的海藻的魂魄轉生而成。利用海藻網羅海裡的垃圾，鞏固身體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "缠绕着绿色的海藻，抢夺并吸取生命气息。光喜欢吃吼鲸王那样的大型生物，会攻击它们。",
+        "zhHant": "會用綠色的海藻纏住獵物並奪取精氣。總是喜歡找上吼鯨王之類的大型對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "像锁链一样的绿色碎藻能绵延数百米。不知为何与垃垃藻关系很好。",
+        "zhHant": "像鎖鏈一樣的綠色海藻能夠綿延數百公尺長。不知為何與垃垃藻關係很好。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "在海底飘荡的海藻吸收了沉船的零件后转生而成的幽灵宝可梦。",
+        "zhHant": "在海底飄蕩的海藻吸收了沉船的零件後轉生而成的幽靈寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "把锚抛到海里，伏击猎物。会去捕捉巨大的吼鲸王，吸取它们的精气。",
+        "zhHant": "把錨拋到海裡，伏擊獵物。會去捕捉巨大的吼鯨王，吸取牠們的精氣。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "破破舵轮",
+        "sprite": "781Dhelmise",
+        "types": [
+          "ghost",
+          "grass"
+        ],
+        "typeNames": [
+          "幽靈",
+          "草"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "781Dhelmise Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 131,
+      "defense": 100,
+      "specialAttack": 86,
+      "specialDefense": 90,
+      "speed": 40
+    },
+    "baseStatTotal": 517,
+    "abilityPool": [
+      "钢能力者"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "破破舵轮",
+    "sourceName": "0781-dhelmise.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

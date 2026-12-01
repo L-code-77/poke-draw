@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "snivy",
+  "nationalDex": 495,
+  "pageTitle": "藤藤蛇",
+  "names": {
+    "zh": "藤藤蛇",
+    "ja": "ツタージャ",
+    "en": "Snivy"
+  },
+  "category": "草蛇宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 0.6,
+  "weightKg": 8.1,
+  "abilities": [
+    {
+      "name": "茂盛",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "唱反调",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "植物"
+  ],
+  "catchRate": 45,
+  "baseExperience": 28,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "绿",
+  "summary": "藤藤蛇是蛇形的宝可梦。牠身体的大部分都是绿色的，腹部和脚却是奶油色。牠的背上直到尾巴有一条黄色的条纹，眼睛周围也有黄色的像是眼影的結構。脖子旁的黄色部分就像小翅膀，从身后看则像一个{{wp|百合花饰}}。尽管牠是蛇形寶可夢，但它有四肢且用双足站立。牠的手臂和身体一样是绿色的，有三个手指。牠的尾巴末端是一片大叶子，有三个分叉。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 45,
+      "defense": 55,
+      "specialAttack": 45,
+      "specialDefense": 55,
+      "speed": 63
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 308
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "智商很高且非常冷静。充分地沐浴阳光后，动作会变得敏捷。",
+        "zhHant": "智商很高且非常冷靜。沐浴了充足的陽光後，動作會變得俐落。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "用尾巴沐浴着阳光进行光合作用。如果没有精神，尾巴就会垂下来。",
+        "zhHant": "用尾巴吸收太陽光，進行光合作用。沒精神的時候尾巴會垂下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "如果沐浴在阳光下，就能比平时动作迅速。比起手，藤蔓用得更灵活。",
+        "zhHant": "只要沐浴在陽光下，動作就會變得比平常更加迅速。用起藤蔓時比用手更加靈活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "如果沐浴在阳光下，就能比平时动作迅速。比起手，藤蔓用得更灵活。",
+        "zhHant": "只要沐浴在陽光下，動作就會變得比平常更加迅速。用起藤蔓時比用手更加靈活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "用尾巴沐浴着阳光进行光合作用。如果没有精神，尾巴就会垂下来。",
+        "zhHant": "用尾巴吸收太陽光，進行光合作用。沒精神的時候尾巴會垂下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "如果沐浴在阳光下，就能比平时动作迅速。比起手，藤蔓用得更灵活。",
+        "zhHant": "只要沐浴在陽光下，動作就會變得比平常更加迅速。用起藤蔓時比用手更加靈活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "用尾巴沐浴着阳光进行光合作用。如果没有精神，尾巴就会垂下来。",
+        "zhHant": "用尾巴吸收太陽光，進行光合作用。沒精神的時候尾巴會垂下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "当尾巴的叶子受到日照制造出能量后，动作就会变得敏捷，招式也会更加强劲。",
+        "zhHant": "當尾巴的葉子沐浴日光而製造出能量後，動作就會變得敏捷，招式也會更帶勁。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "性情上不喜欢聚在一起。在生活中能灵活运用藤蔓来代替短短的手臂。",
+        "zhHant": "生性不愛群體行動。在生活中會靈巧操縱藤蔓來代替短短的手臂。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "藤藤蛇",
+        "sprite": "495Snivy",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "青藤蛇",
+        "sprite": "496Servine",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 17,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "君主蛇",
+        "sprite": "497Serperior",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "snivy-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "东北ＰＣ开业的藤藤蛇",
+      "levelText": "5",
+      "originalTrainer": "トウホク",
+      "games": "BW",
+      "region": "日版",
+      "period": "2011年12月4日~2011年12月18日",
+      "details": "雄性，勤奋，芳香治疗、光合作用，携带力量头带",
+      "contextLabels": [
+        "草"
+      ],
+      "fields": [
+        "东北ＰＣ开业的藤藤蛇",
+        "5",
+        "トウホク",
+        "BW",
+        "日版",
+        "2011年12月4日~2011年12月18日",
+        "雄性，勤奋，芳香治疗、光合作用，携带力量头带"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "495Snivy Dream.png",
+    "495Snivy Dream 1.png",
+    "495Snivy Dream 2.png",
+    "495Snivy Dream 3.png",
+    "495Snivy Dream 4.png",
+    "495Snivy Dream 5.png",
+    "495Snivy Dream 6.png",
+    "495Snivy Dream 7.png",
+    "495Snivy Dream 8.png",
+    "495Snivy Dream 9.png",
+    "495Snivy Dream 10.png",
+    "495Snivy Dream 11.png",
+    "495Snivy Dream 12.png",
+    "495Snivy Dream 13.png",
+    "495Snivy Dream 14.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 45,
+      "defense": 55,
+      "specialAttack": 45,
+      "specialDefense": 55,
+      "speed": 63
+    },
+    "baseStatTotal": 308,
+    "abilityPool": [
+      "茂盛",
+      "唱反调"
+    ],
+    "speciesTags": [
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "藤藤蛇",
+    "sourceName": "0495-snivy.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

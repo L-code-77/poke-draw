@@ -1,0 +1,316 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "linoone",
+  "nationalDex": 264,
+  "pageTitle": "直冲熊",
+  "names": {
+    "zh": "直冲熊",
+    "ja": "マッスグマ",
+    "en": "Linoone"
+  },
+  "category": "猛冲宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 0.5,
+  "weightKg": 32.5,
+  "abilities": [
+    {
+      "name": "捡拾",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "贪吃鬼",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "飞毛腿",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 90,
+  "baseExperience": 128,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "直冲熊的身体呈流线型，有助于在奔跑时减少阻力。目为水蓝色，主色为浅褐色，身上有深褐色的条纹，头部的纹理如同一个箭头。它的体毛拥有良好的韧度与质感。用它身上掉下来的毛制成的剃须刷是最上等的高级货。伽勒爾樣子的直冲熊主色由淺褐色變成白色,條紋由深褐色變成黑色,眼由水蓝色變成深紅色，周围有黑色五角星。它的舌头一直露在外面。",
+  "baseStats": {
+    "values": {
+      "hp": 78,
+      "attack": 70,
+      "defense": 61,
+      "specialAttack": 50,
+      "specialDefense": 61,
+      "speed": 100
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 420
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "会笔直地猛跑，发现障碍物时就会通过直角转弯来躲避。非常不擅长慢慢转弯的道路。",
+        "zhHant": "會筆直地向前猛衝，遇到障礙物時會直角轉彎來躲避。非常不擅長應付平緩的彎道。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "看到猎物就会笔直地猛跑过去。虽然速度能超越１００公里的时速，但不急停的话，就无法转弯。",
+        "zhHant": "看到獵物就會筆直地猛衝過去。雖然能跑出超越時速１００公里的速度，但不緊急煞車的話就無法轉彎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "只是笔直奔跑的话就很快。从水面上发现住在水里的猎物之后，就会飞快地扑进去，用锐利的爪子捕捉。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "笔直奔跑时时速超过100公里，但是非常不擅长在弯道道路上奔跑。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "能以１００公里的时速扑向猎物，但因为只能沿直线奔跑，所以扑空次数比较多。",
+        "zhHant": "能以１００公里的時速撲向獵物，但因為只能直線奔跑，所以也常常撲空。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "笔直奔跑的速度可以轻松超越１００公里的时速，但非常不擅长弯道。",
+        "zhHant": "直線奔跑的速度可以輕鬆超越時速１００公里，但非常不擅長應付彎道。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "能以１００公里的时速扑向猎物，但因为只能沿直线奔跑，所以扑空次数比较多。",
+        "zhHant": "能以１００公里的時速撲向獵物，但因為只能直線奔跑，所以也常常撲空。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "能以１００公里的时速扑向猎物，但因为只能沿直线奔跑，所以扑空次数比较多。",
+        "zhHant": "能以１００公里的時速撲向獵物，但因為只能直線奔跑，所以也常常撲空。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "笔直奔跑的速度可以轻松超越１００公里的时速，但非常不擅长弯道。",
+        "zhHant": "直線奔跑的速度可以輕鬆超越時速１００公里，但非常不擅長應付彎道。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "能以１００公里的时速扑向猎物，但因为只能沿直线奔跑，所以扑空次数比较多。",
+        "zhHant": "能以１００公里的時速撲向獵物，但因為只能直線奔跑，所以也常常撲空。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会笔直地猛跑，发现障碍物时就会通过直角转弯来躲避。非常不擅长慢慢转弯的道路。",
+        "zhHant": "會筆直地向前猛衝，遇到障礙物時會直角轉彎來躲避。非常不擅長應付平緩的彎道。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "看到猎物就会笔直地猛跑过去。虽然速度能超越１００公里的时速，但不急停的话，就无法转弯。",
+        "zhHant": "看到獵物就會筆直地猛衝過去。雖然能跑出超越時速１００公里的速度，但不緊急煞車的話就無法轉彎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "体毛拥有良好的韧度与质感。用它身上掉下来的毛制成的剃须刷是最上等的高级货。",
+        "zhHant": "體毛有著良好的韌度與質感。用牠身上掉下的毛製成的刮鬍刷是最上等的高級貨。",
+        "plain": "（伽勒尔的样子）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "用自己超群的爆发力和锐利的爪子来制服猎物。不擅长在弯曲的道路上奔跑。",
+        "zhHant": "用自己超群的爆發力和銳利的爪子來制服獵物。不擅長在彎曲的道路上奔跑。",
+        "plain": "（伽勒尔的样子）"
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "能以１００公里的时速扑向猎物，但因为只能沿直线奔跑，所以扑空次数比较多。",
+        "zhHant": "能以１００公里的時速撲向獵物，但因為只能直線奔跑，所以也常常撲空。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "蛇纹熊",
+        "sprite": "263Zigzagoon",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "直冲熊",
+        "sprite": "264Linoone",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "linoone-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Jump祭典的直冲熊",
+      "levelText": "50",
+      "originalTrainer": "ジャンフェス",
+      "games": "ORAS",
+      "region": "日版",
+      "period": "2014年12月20日~2014年12月21日",
+      "details": "携带气势披带",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "Jump祭典的直冲熊",
+        "50",
+        "ジャンフェス",
+        "ORAS",
+        "日版",
+        "2014年12月20日~2014年12月21日",
+        "携带气势披带"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "linoone-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2015韩国世锦赛的直冲熊",
+      "levelText": "50",
+      "originalTrainer": "WCSK15",
+      "games": "ORAS",
+      "region": "韩版",
+      "period": "2015年3月12日~2015年5月31日",
+      "details": "携带气势披带",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "2015韩国世锦赛的直冲熊",
+        "50",
+        "WCSK15",
+        "ORAS",
+        "韩版",
+        "2015年3月12日~2015年5月31日",
+        "携带气势披带"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "264Linoone.png",
+    "264Linoone-Galar.png",
+    "264Linoone Dream.png",
+    "264Linoone-Galar Dream.png",
+    "264Linoone-Galar Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 78,
+      "attack": 70,
+      "defense": 61,
+      "specialAttack": 50,
+      "specialDefense": 61,
+      "speed": 100
+    },
+    "baseStatTotal": 420,
+    "abilityPool": [
+      "捡拾",
+      "贪吃鬼",
+      "飞毛腿"
+    ],
+    "speciesTags": [
+      "regional-form",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "直冲熊",
+    "sourceName": "0264-linoone.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

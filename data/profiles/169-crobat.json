@@ -1,0 +1,444 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "crobat",
+  "nationalDex": 169,
+  "pageTitle": "叉字蝠",
+  "names": {
+    "zh": "叉字蝠",
+    "ja": "クロバット",
+    "en": "Crobat"
+  },
+  "category": "蝙蝠宝可梦",
+  "types": [
+    "poison",
+    "flying"
+  ],
+  "typeNames": [
+    "毒",
+    "飞行"
+  ],
+  "heightM": 1.8,
+  "weightKg": 75,
+  "abilities": [
+    {
+      "name": "精神力",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "穿透",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 90,
+  "baseExperience": 204,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "叉字蝠全身都是紫色，而翼的内侧却是青色的。在牠的翼上可以见到三个爪子。牠的头与腹部都结合在一起。它有两对翅膀，形成一个“X”形。下面的翅膀比上面的要小一些。牠的眼睛是黄色的，瞳孔是红色的，嘴巴则是一个三角形。头上有两个向后的耳朵。",
+  "baseStats": {
+    "values": {
+      "hp": 85,
+      "attack": 90,
+      "defense": 80,
+      "specialAttack": 70,
+      "specialDefense": 80,
+      "speed": 130
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 535
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "会用增加到２对的翅膀在黑暗中静静飞行。就算它从身旁飞过也不会察觉。",
+        "zhHant": "會用增加到４根的翅膀在黑暗中靜靜飛行。就算牠從身邊飛過也難以察覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "脚也发展成翅膀，虽然因此可以高速飞行，但想停下来休息就很难了。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "为了追求更快更安静地飞行，结果后肢也长成了翅膀。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "脚也发展成翅膀，虽然因此可以高速飞行，但想停下来休息就很难了。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "会用增加到２对的翅膀在黑暗中静静飞行。就算它从身旁飞过也不会察觉。",
+        "zhHant": "會用增加到４根的翅膀在黑暗中靜靜飛行。就算牠從身邊飛過也難以察覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "只使用前肢或后肢挥动翅膀时，就表示它已经飞行了很长距离。疲劳时会交替挥动翅膀飞行。",
+        "zhHant": "當牠只用前肢或後肢拍動翅膀時，就表示牠已經飛行了很長的距離。感到疲勞時會換另一對翅膀來拍動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "能用小到不仔细听就无法听到的振翅声悄悄接近它盯上的猎物。能用相当于后肢的翅膀抓住树枝休息。",
+        "zhHant": "用小到不仔細聽就無法聽到的振翅聲悄悄接近自己盯上的獵物。會用後方的翅膀抓住樹枝休息。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "后肢发展变成了翅膀。四肢的翅膀交替休息扇动的话，就可以一整天不休息地飞行。"
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "４只翅膀能让它飞得更快更静。夜幕降临后就会开始活动。",
+        "zhHant": "４隻翅膀使牠能夠飛得更快且更安靜。天黑後就會開始活動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "因为双脚也变成了翅膀，所以飞行能力有了飞跃性的提升。",
+        "zhHant": "因為雙腳也變成了翅膀，飛翔的能力因此有了飛躍式的提升。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "双脚也变成了翅膀，可以更加灵巧地飞翔，但是走路却变得很笨拙。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "会用增加到２对的翅膀在黑暗中静静飞行。就算它从身旁飞过也不会察觉。",
+        "zhHant": "會用增加到４根的翅膀在黑暗中靜靜飛行。就算牠從身邊飛過也難以察覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "脚也发展成翅膀，虽然因此可以高速飞行，但想停下来休息就很难了。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "双脚也变成了翅膀，可以更加灵巧地飞翔，但是走路却变得很笨拙。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会用增加到２对的翅膀，以更快的速度静静飞行。能不被发现悄悄接近猎物。",
+        "zhHant": "會用增加到４根的翅膀，以更快的速度靜靜飛行。能不被發現悄悄接近獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会用增加到２对的翅膀在黑暗中静静飞行。就算它从身旁飞过也不会察觉。",
+        "zhHant": "會用增加到４根的翅膀在黑暗中靜靜飛行。就算牠從身邊飛過也難以察覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会用增加到２对的翅膀，以更快的速度静静飞行。能不被发现悄悄接近猎物。",
+        "zhHant": "會用增加到４根的翅膀，以更快的速度靜靜飛行。能不被發現悄悄接近獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "只使用前肢或后肢挥动翅膀时，就表示它已经飞行了很长距离。疲劳时会交替挥动翅膀飞行。",
+        "zhHant": "當牠只用前肢或後肢拍動翅膀時，就表示牠已經飛行了很長的距離。感到疲勞時會換另一對翅膀來拍動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "能用小到不仔细听就无法听到的振翅声悄悄接近它盯上的猎物。能用相当于后肢的翅膀抓住树枝休息。",
+        "zhHant": "用小到不仔細聽就無法聽到的振翅聲悄悄接近自己盯上的獵物。會用後方的翅膀抓住樹枝休息。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "连双脚也变成翅膀的结果就是不擅长在地上行动。只能爬着到处活动。",
+        "zhHant": "因為連雙腳也變成翅膀，所以不擅長在地上行動，只能到處爬行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "用４根翅膀又快又静地飞行。在被发现之前一口咬住猎物。一瞬间就把血都吸掉。",
+        "zhHant": "用４隻翅膀快速而安靜地飛行。在被發現之前一口咬住獵物，一瞬間把血吸得乾乾淨淨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "牙齿锋利，就算在黑暗中被它咬住吸血也不会感到疼痛，所以无法立刻发觉。",
+        "zhHant": "牙齒很銳利，就算在黑暗中被牠咬住吸血，也會因感覺不到疼痛而無法立刻發現。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "人和宝可梦的鲜血是其食物。只要不吸上一口，就会衰弱得无法飞行。",
+        "zhHant": "主食是人和寶可夢的鮮血。只要一小段時間沒吸血，就會衰弱到無法飛行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "双脚变成了翅膀。可以悄无声息地高速飞行，亮出牙齿咬向猎物的后颈。",
+        "zhHant": "雙腳變成了翅膀。能夠無聲無息地高速飛行，用獠牙咬住獵物的後頸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "可以自由地控制４根翅膀振翅而飞。即使在狭窄的洞窟内也能保持速度飞来飞去。",
+        "zhHant": "能夠自在地控制４隻翅膀振翅飛翔。即使是在狹窄的洞窟裡也能毫不減速地飛舞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "４只翅膀能让它飞得更快更静。夜幕降临后就会开始活动。",
+        "zhHant": "４隻翅膀使牠能夠飛得更快且更安靜。天黑後就會開始活動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "因为双脚也变成了翅膀，所以飞行能力有了飞跃性的提升。",
+        "zhHant": "因為雙腳也變成了翅膀，飛翔的能力因此有了飛躍式的提升。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "后肢变形成为翅膀。善于巧妙操纵四根翅膀，在洞窟内的狭缝中也能速度不减地一飞而过。",
+        "zhHant": "後肢變形成為翅膀。善於巧妙操縱四張翅膀，在洞窟內的狹縫中也能速度不減地一飛而過。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "牙齿锋利，就算在黑暗中被它咬住吸血也不会感到疼痛，所以无法立刻发觉。",
+        "zhHant": "牙齒很銳利，就算在黑暗中被牠咬住吸血，也會因感覺不到疼痛而無法立刻發現。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "超音蝠",
+        "sprite": "041Zubat",
+        "types": [
+          "poison",
+          "flying"
+        ],
+        "typeNames": [
+          "毒",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "大嘴蝠",
+        "sprite": "042Golbat",
+        "types": [
+          "poison",
+          "flying"
+        ],
+        "typeNames": [
+          "毒",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 22,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "叉字蝠",
+        "sprite": "169Crobat",
+        "types": [
+          "poison",
+          "flying"
+        ],
+        "typeNames": [
+          "毒",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "crobat-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2010美国世锦赛的叉字蝠",
+      "levelText": "30",
+      "originalTrainer": "WORLD10",
+      "games": "DPPtHGSS",
+      "region": "美版",
+      "period": "2010年8月15日",
+      "details": "雄性，携带生命宝珠",
+      "contextLabels": [
+        "毒",
+        "飞行"
+      ],
+      "fields": [
+        "2010美国世锦赛的叉字蝠",
+        "30",
+        "WORLD10",
+        "DPPtHGSS",
+        "美版",
+        "2010年8月15日",
+        "雄性，携带生命宝珠"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "crobat-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "赤焰松的叉字蝠#活动赠送宝可梦|赤焰松的叉字蝠",
+      "levelText": "64",
+      "originalTrainer": "マツブサ",
+      "games": "USUM",
+      "region": "所有版本",
+      "period": "2018年1月20日~2018年3月11日",
+      "details": "雄性",
+      "contextLabels": [
+        "毒",
+        "飞行"
+      ],
+      "fields": [
+        "赤焰松的叉字蝠#活动赠送宝可梦|赤焰松的叉字蝠",
+        "64",
+        "マツブサ",
+        "USUM",
+        "所有版本",
+        "2018年1月20日~2018年3月11日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "169Crobat Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 85,
+      "attack": 90,
+      "defense": 80,
+      "specialAttack": 70,
+      "specialDefense": 80,
+      "speed": 130
+    },
+    "baseStatTotal": 535,
+    "abilityPool": [
+      "精神力",
+      "穿透"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "叉字蝠",
+    "sourceName": "0169-crobat.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

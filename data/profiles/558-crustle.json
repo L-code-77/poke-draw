@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "crustle",
+  "nationalDex": 558,
+  "pageTitle": "岩殿居蟹",
+  "names": {
+    "zh": "岩殿居蟹",
+    "ja": "イワパレス",
+    "en": "Crustle"
+  },
+  "category": "岩居宝可梦",
+  "types": [
+    "bug",
+    "rock"
+  ],
+  "typeNames": [
+    "虫",
+    "岩石"
+  ],
+  "heightM": 1.4,
+  "weightKg": 200,
+  "abilities": [
+    {
+      "name": "结实",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "硬壳盔甲",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "碎裂铠甲",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫",
+    "矿物"
+  ],
+  "catchRate": 75,
+  "baseExperience": 166,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "岩殿居蟹身体是褐红色的，牠的瞳孔呈金黄色，背上背着一个巨大的、长方体岩石，岩石上还有一些黄色的斑纹。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 105,
+      "defense": 125,
+      "specialAttack": 65,
+      "specialDefense": 75,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 485
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "为了争夺领地，岩殿居蟹之间会展开激烈的战斗。岩石被破坏的一方就算输。",
+        "zhHant": "為了爭奪地盤，岩殿居蟹之間會展開激烈的爭鬥。岩石被破壞的一方成為輸家。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "脚力非常的好，身上背负着很重的岩石，还能在干燥的土地上移动多日。",
+        "zhHant": "擁有即使背著沉重的岩石，也能在乾燥的土地上連續移動多日的腳力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "如果在争夺领地的时候背上的岩石受到破坏，就会感到不安而力量减弱。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "脚力非常的好，身上背负着很重的岩石，还能在干燥的土地上移动多日。",
+        "zhHant": "擁有即使背著沉重的岩石，也能在乾燥的土地上連續移動多日的腳力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "为了争夺领地，岩殿居蟹之间会展开激烈的战斗。岩石被破坏的一方就算输。",
+        "zhHant": "為了爭奪地盤，岩殿居蟹之間會展開激烈的爭鬥。岩石被破壞的一方成為輸家。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "脚力非常的好，身上背负着很重的岩石，还能在干燥的土地上移动多日。",
+        "zhHant": "擁有即使背著沉重的岩石，也能在乾燥的土地上連續移動多日的腳力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "为了争夺领地，岩殿居蟹之间会展开激烈的战斗。岩石被破坏的一方就算输。",
+        "zhHant": "為了爭奪地盤，岩殿居蟹之間會展開激烈的爭鬥。岩石被破壞的一方成為輸家。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "喜欢干燥的地方，下雨时不会从岩石里出来。有着很强的地盘意识。",
+        "zhHant": "喜歡乾燥的地方，下雨時不會從岩石裡出來。有著很強的地盤意識。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "厚实的钳子是它最大的武器。硬度高到甚至能让超甲狂犀的护具裂开。",
+        "zhHant": "厚實的鉗子是牠最大的武器。硬度高到甚至能讓超甲狂犀的護具裂開。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "石居蟹",
+        "sprite": "557Dwebble",
+        "types": [
+          "bug",
+          "rock"
+        ],
+        "typeNames": [
+          "虫",
+          "岩石"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "岩殿居蟹",
+        "sprite": "558Crustle",
+        "types": [
+          "bug",
+          "rock"
+        ],
+        "typeNames": [
+          "虫",
+          "岩石"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 34,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "558Crustle Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 105,
+      "defense": 125,
+      "specialAttack": 65,
+      "specialDefense": 75,
+      "speed": 45
+    },
+    "baseStatTotal": 485,
+    "abilityPool": [
+      "结实",
+      "硬壳盔甲",
+      "碎裂铠甲"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "岩殿居蟹",
+    "sourceName": "0558-crustle.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

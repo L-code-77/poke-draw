@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "tyrunt",
+  "nationalDex": 696,
+  "pageTitle": "宝宝暴龙",
+  "names": {
+    "zh": "寶寶暴龍",
+    "ja": "チゴラス",
+    "en": "Tyrunt"
+  },
+  "category": "幼君宝可梦",
+  "types": [
+    "rock",
+    "dragon"
+  ],
+  "typeNames": [
+    "岩石",
+    "龍"
+  ],
+  "heightM": 0.8,
+  "weightKg": 26,
+  "abilities": [
+    {
+      "name": "强壮之颚",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "结实",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "龙"
+  ],
+  "catchRate": 45,
+  "baseExperience": 72,
+  "eggCycles": 30,
+  "genderCode": 31,
+  "color": "褐",
+  "summary": "宝宝暴龙总体是棕色的，脑袋上有两片橙色三角肉鳍，尾巴上也有一片。宝宝暴龙的下颚和肚皮是浅灰色的，脖子周围有一圈白色的毛发。它的前肢非常短小，后肢却十分粗壮，脚掌也比较宽大，腿上各有两片鳞状突起。",
+  "baseStats": {
+    "values": {
+      "hp": 58,
+      "attack": 89,
+      "defense": 77,
+      "specialAttack": 45,
+      "specialDefense": 45,
+      "speed": 48
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 362
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "从化石复活而来的宝可梦。如果有不喜欢的事情，就会大动肝火大闹一场。",
+        "zhHant": "從化石裡復活的寶可夢。遇到不高興的事就會神經過敏地大鬧一番。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "大颚的破坏力可以嘎嘣嘎嘣地嚼坏汽车。栖息在１亿年前。",
+        "zhHant": "大顎的破壞力可以卡滋卡滋地咬壞汽車。棲息在１億年前的世界。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "从化石复活而来的宝可梦。如果有不喜欢的事情，就会大动肝火大闹一场。",
+        "zhHant": "從化石裡復活的寶可夢。遇到不高興的事就會神經過敏地大鬧一番。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "大颚的破坏力可以嘎嘣嘎嘣地嚼坏汽车。栖息在１亿年前。",
+        "zhHant": "大顎的破壞力可以卡滋卡滋地咬壞汽車。棲息在１億年前的世界。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "大颚有着非常惊人的破坏力。有说法，即使复原，也没法恢复到原本的样子。",
+        "zhHant": "大顎有著非常驚人的破壞力。也有一種說法是，即使將牠復原，也無法重現牠原本的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "爱撒娇又任性。有时候，即使宝宝暴龙只打算逗着玩，对方也会严重受伤。",
+        "zhHant": "愛撒嬌又任性。有時候即使寶寶暴龍只是想鬧著玩，對手也會受到重創。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "复活而来的古代宝可梦。性格既粗野又任性，能用大颚咬碎任何东西。",
+        "zhHant": "復活的古代寶可夢。性情粗暴又任性。能用大顎咬碎任何東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "又任性又爱撒娇。即使它只是闹着玩，也会让训练家受重伤。",
+        "zhHant": "任性且愛撒嬌。即使牠只是鬧著玩，也會讓訓練家受到重傷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "从化石复活而来的宝可梦。如果有不喜欢的事情，就会大动肝火大闹一场。",
+        "zhHant": "從化石裡復活的寶可夢。遇到不高興的事就會神經過敏地大鬧一番。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "宝宝暴龙",
+        "sprite": "696Tyrunt",
+        "types": [
+          "rock",
+          "dragon"
+        ],
+        "typeNames": [
+          "岩石",
+          "龍"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "怪颚龙",
+        "sprite": "697Tyrantrum",
+        "types": [
+          "rock",
+          "dragon"
+        ],
+        "typeNames": [
+          "岩石",
+          "龍"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 39,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "tyrunt-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ＰＧＬ的宝宝暴龙",
+      "levelText": "10",
+      "originalTrainer": "ＰＧＬ",
+      "games": "ORAS",
+      "region": "所有版本",
+      "period": "2015年2月17日~2015年4月30日\n2015年2月17日~2015年5月1日",
+      "details": "结实",
+      "contextLabels": [
+        "岩石",
+        "龙"
+      ],
+      "fields": [
+        "ＰＧＬ的宝宝暴龙",
+        "10",
+        "ＰＧＬ",
+        "ORAS",
+        "所有版本",
+        "2015年2月17日~2015年4月30日\n2015年2月17日~2015年5月1日",
+        "结实"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "696Tyrunt Dream.png",
+    "696Tyrunt Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 58,
+      "attack": 89,
+      "defense": 77,
+      "specialAttack": 45,
+      "specialDefense": 45,
+      "speed": 48
+    },
+    "baseStatTotal": 362,
+    "abilityPool": [
+      "强壮之颚",
+      "结实"
+    ],
+    "speciesTags": [
+      "fossil",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "宝宝暴龙",
+    "sourceName": "0696-tyrunt.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "sewaddle",
+  "nationalDex": 540,
+  "pageTitle": "虫宝包",
+  "names": {
+    "zh": "蟲寶包",
+    "ja": "クルミル",
+    "en": "Sewaddle"
+  },
+  "category": "裁缝宝可梦",
+  "types": [
+    "bug",
+    "grass"
+  ],
+  "typeNames": [
+    "虫",
+    "草"
+  ],
+  "heightM": 0.3,
+  "weightKg": 2.5,
+  "abilities": [
+    {
+      "name": "蟲之預感",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "叶绿素",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "防尘",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 255,
+  "baseExperience": 62,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "虫宝包的外形与毛毛虫相似。拥有黄色的头部、白色的下颚与颈部、绿色的下半身及橙色的足部。頭的頂部呈雙球狀，嘴部呈扇形，有一对尖利的牙齿。后脑勺及身体被叶子制成的衣物包裹着。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 53,
+      "defense": 70,
+      "specialAttack": 40,
+      "specialDefense": 60,
+      "speed": 42
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 310
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "从蛋中孵化后，保姆虫就会为它制作衣服并给它穿上。睡觉时会用兜帽遮住脑袋。",
+        "zhHant": "從蛋裡孵出來後，保母蟲就會做衣服給牠穿上。會用葉帽藏住頭部睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "咬断叶子，用嘴里吐出的粘丝进行缝合。是会自己做衣服的宝可梦。",
+        "zhHant": "咬斷葉子，用口中吐出的黏絲來縫合。是會自己做衣服的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "因为会用叶子做衣服，所以作为吉祥物而受到时尚设计师的喜爱。",
+        "zhHant": "會用葉子做衣服，因此在服裝設計師之間作為吉祥物而廣受歡迎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "咬断叶子，用嘴里吐出的粘丝进行缝合。是会自己做衣服的宝可梦。",
+        "zhHant": "咬斷葉子，用口中吐出的黏絲來縫合。是會自己做衣服的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "因为会用叶子做衣服，所以作为吉祥物而受到时尚设计师的喜爱。",
+        "zhHant": "會用葉子做衣服，因此在服裝設計師之間作為吉祥物而廣受歡迎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "咬断叶子，用嘴里吐出的粘丝进行缝合。是会自己做衣服的宝可梦。",
+        "zhHant": "咬斷葉子，用口中吐出的黏絲來縫合。是會自己做衣服的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "因为会用叶子做衣服，所以作为吉祥物而受到时尚设计师的喜爱。",
+        "zhHant": "會用葉子做衣服，因此在服裝設計師之間作為吉祥物而廣受歡迎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会仿照保姆虫为它穿上的叶子衣服，有样学样地啃咬树叶制作衣服。",
+        "zhHant": "會仿照保母蟲給牠穿上的葉子衣服，有樣學樣地去啃樹葉來做衣服。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "头上的包包是感觉器官，两只虫宝包相遇时，会通过相互摩擦包包来打招呼哦。",
+        "zhHant": "頭部的小包包是感覺器官。當蟲寶包彼此相遇時，會互相磨蹭包包來打招呼。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "虫宝包",
+        "sprite": "540Sewaddle",
+        "types": [
+          "bug",
+          "grass"
+        ],
+        "typeNames": [
+          "虫",
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "宝包茧",
+        "sprite": "541Swadloon",
+        "types": [
+          "bug",
+          "grass"
+        ],
+        "typeNames": [
+          "虫",
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "保姆虫",
+        "sprite": "542Leavanny",
+        "types": [
+          "bug",
+          "grass"
+        ],
+        "typeNames": [
+          "虫",
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "540Sewaddle Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 53,
+      "defense": 70,
+      "specialAttack": 40,
+      "specialDefense": 60,
+      "speed": 42
+    },
+    "baseStatTotal": 310,
+    "abilityPool": [
+      "蟲之預感",
+      "叶绿素",
+      "防尘"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "虫宝包",
+    "sourceName": "0540-sewaddle.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

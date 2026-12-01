@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "vikavolt",
+  "nationalDex": 738,
+  "pageTitle": "锹农炮虫",
+  "names": {
+    "zh": "鍬農炮蟲",
+    "ja": "クワガノン",
+    "en": "Vikavolt"
+  },
+  "category": "锹形虫宝可梦",
+  "types": [
+    "bug",
+    "electric"
+  ],
+  "typeNames": [
+    "虫",
+    "电"
+  ],
+  "heightM": 1.5,
+  "weightKg": 45,
+  "abilities": [
+    {
+      "name": "飘浮",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 45,
+  "baseExperience": 225,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "锹农炮虫有一对几乎与身体一样长的，可以控制发射电力的大颚，大颚上有四个齿。大颚后方有一个橘黄色的嘴，嘴的上方有一双黄色的眼。上翅为三角形，飞行时几乎不动，下翅为扇形，飞行时会振动。腹部为黑色，三角形，分成三节，连接处为黄色，前两节侧面各有一个黄斑，发电器官在腹部。有四条腿，为黑色，爪部为白色，前腿各有两个爪子，后腿只有一个爪。前腿长在胸部，后腿长在腹部第一节。",
+  "baseStats": {
+    "values": {
+      "hp": 77,
+      "attack": 70,
+      "defense": 90,
+      "specialAttack": 145,
+      "specialDefense": 75,
+      "speed": 43
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 500
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "来回盘旋寻找机会。用巨大的颚部收集电能向敌人发射。",
+        "zhHant": "來回盤旋尋找機會。用巨大的顎部積蓄電能，向敵人發射。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "用位于腹部的发电器官发出电力。即便是鸟宝可梦也能被它用电击光束压制。",
+        "zhHant": "利用位於腹部的發電器官製造電力。靠著電擊光束，即使面對鳥寶可夢也能佔據優勢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "腹部拥有发电器官。在大颚里收集能量，释放出惊人的电击。",
+        "zhHant": "腹部有著發電器官，會將能量集中在大顎上，發出驚人的電擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "以杂技般的飞行搅乱敌人。抓住对方胆怯的那一瞬，施展出电击光束。",
+        "zhHant": "會以雜技般的飛行擾亂敵人，趁著對手退縮的那一瞬間施展出電擊光束。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "用腹部发电，并把电力集中至大大的颚部，释放出能量惊人的光束。",
+        "zhHant": "用腹部發電，並把電力集中在大大的顎部，釋放出能量驚人的光束。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "如果它在飞翔时把虫电宝抱住当作备用电池，就能连续发射电力超高的电磁光束。",
+        "zhHant": "如果牠在飛行時把蟲電寶抱住當作備用電池，就能連續發射電力超高的電磁光束。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会以卓越的机动性来回盘旋于树木之间，并用电磁光束击落鸟宝可梦。",
+        "zhHant": "會以極高的機動性在樹木間來回盤旋，用電磁光束擊落鳥寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会抱住虫电宝吸收电能，并从巨大的颚部连续发射强力的电磁光束。",
+        "zhHant": "會抱住蟲電寶獲取電能，然後從自己的大顎連續發射強力的電磁光束。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "强颚鸡母虫",
+        "sprite": "736Grubbin",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "虫"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "虫电宝",
+        "sprite": "737Charjabug",
+        "types": [
+          "bug",
+          "electric"
+        ],
+        "typeNames": [
+          "虫",
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "锹农炮虫",
+        "sprite": "738Vikavolt",
+        "types": [
+          "bug",
+          "electric"
+        ],
+        "typeNames": [
+          "虫",
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Location",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "738Vikavolt Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 77,
+      "attack": 70,
+      "defense": 90,
+      "specialAttack": 145,
+      "specialDefense": 75,
+      "speed": 43
+    },
+    "baseStatTotal": 500,
+    "abilityPool": [
+      "飘浮"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "锹农炮虫",
+    "sourceName": "0738-vikavolt.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

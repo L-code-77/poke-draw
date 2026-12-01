@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "sinistea",
+  "nationalDex": 854,
+  "pageTitle": "来悲茶",
+  "names": {
+    "zh": "來悲茶",
+    "ja": "ヤバチャ",
+    "en": "Sinistea"
+  },
+  "category": "红茶宝可梦",
+  "types": [
+    "ghost"
+  ],
+  "typeNames": [
+    "幽灵"
+  ],
+  "heightM": 0.1,
+  "weightKg": 0.2,
+  "abilities": [
+    {
+      "name": "碎裂铠甲",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "诅咒之躯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物",
+    "不定形"
+  ],
+  "catchRate": 120,
+  "baseExperience": 62,
+  "eggCycles": 20,
+  "genderCode": 255,
+  "color": "紫",
+  "summary": "被来悲茶当成住处的茶杯是有名的古董餐具，市面上有很多赝品。相比赝品形態，通过极巨化可以发现真品形態的底部有底款。有些爱好者会准备好极为讲究的茶杯和红茶，然后一直等待来悲茶来附身。据说它是因为害怕寂寞的死于孤独的死者之魂住进了凉透的喝剩红茶而诞生的，会在旅馆或民宅出现。它的弱点是身上的漩涡，如果把漩涡搅乱了，它就会头晕目眩。斯魔茶所拥有的漩涡和被认为是来悲茶弱点的漩涡很像，但不同的一点是这个漩涡似乎并非斯魔茶的弱点。来悲茶会吸走饮用者的精气，趁着自己被喝掉时进入对方身体里，从内部夺走对方的生物能量。虽然它十分贵重，会等待着别人来喝自己，但大家都会因为它太难喝而马上把它吐出来。\n{|class=\"bd-幽靈 bgl-幽靈 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-幽靈 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-幽靈 bw-2\"|64px||class=\"bgwhite roundy bl-幽靈 bw-2\"|64px||class=\"bgwhite roundy bl-幽靈 bw-2\"|64px\n|-\n|colspan=10|\n|-\n|class=\"bgwhite roundy bl-幽靈 bw-2\"|64px\n|-\n|colspan=10|\n|-\n|class=\"bgwhite roundy bl-幽靈 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 45,
+      "specialAttack": 74,
+      "specialDefense": 54,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 308
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "据说这只宝可梦是因为害怕寂寞的灵魂住进了凉透的喝剩红茶而诞生的。",
+        "zhHant": "據說這隻寶可夢是因為害怕寂寞的靈魂住進了涼透的喝剩紅茶而誕生的。",
+        "plain": "（贗品形態）（真品形態）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "被它当成住处的茶杯是有名的古董餐具。市面上有很多赝品。",
+        "zhHant": "被牠當成住處的茶杯是有名的古董餐具。市面上有很多贗品。",
+        "plain": "（贗品形態）（真品形態）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "死于孤独的死者之魂附在了喝剩的红茶上。会在旅馆或民宅出现。",
+        "zhHant": "死於孤獨的死者之魂附在了喝剩的紅茶上。會在旅館或民宅出現。",
+        "plain": "（赝品形态）（真品形态）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "趁着自己被喝掉时进入对方身体里，从内部夺走对方的生物能量。味道很糟糕。",
+        "zhHant": "會趁著自己被喝掉時進到對方身體裡，從內部奪走其生物能量。喝起來很難喝。",
+        "plain": "（赝品形态）（真品形态）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "来悲茶",
+        "sprite": "854Sinistea",
+        "types": [
+          "ghost"
+        ],
+        "typeNames": [
+          "幽灵"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "怖思壶",
+        "sprite": "855Polteageist",
+        "types": [
+          "ghost"
+        ],
+        "typeNames": [
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Item",
+          "level": null,
+          "item": "破裂的茶壶",
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "sinistea-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦世界锦标赛2022活动赠送#宝可梦世界锦标赛的来悲茶|宝可梦世界锦标赛的来悲茶",
+      "levelText": "50",
+      "originalTrainer": "ＷＣＳ２２",
+      "games": "SWSH",
+      "region": "所有版本",
+      "period": "2022年8月18日~2022年8月21日",
+      "details": "真品形态，诅咒之躯，庆祝，携带哞哞鲜奶",
+      "contextLabels": [
+        "幽灵"
+      ],
+      "fields": [
+        "宝可梦世界锦标赛2022活动赠送#宝可梦世界锦标赛的来悲茶|宝可梦世界锦标赛的来悲茶",
+        "50",
+        "ＷＣＳ２２",
+        "SWSH",
+        "所有版本",
+        "2022年8月18日~2022年8月21日",
+        "真品形态，诅咒之躯，庆祝，携带哞哞鲜奶"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "854Sinistea Dream.png",
+    "854Sinistea Dream 1.png",
+    "854Sinistea Dream 2.png",
+    "854Sinistea-Antique Form Dream.png",
+    "854Sinistea-Phony Form Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 45,
+      "specialAttack": 74,
+      "specialDefense": 54,
+      "speed": 50
+    },
+    "baseStatTotal": 308,
+    "abilityPool": [
+      "碎裂铠甲",
+      "诅咒之躯"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "来悲茶",
+    "sourceName": "0854-sinistea.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

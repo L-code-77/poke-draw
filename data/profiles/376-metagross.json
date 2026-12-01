@@ -1,0 +1,568 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "metagross",
+  "nationalDex": 376,
+  "pageTitle": "巨金怪",
+  "names": {
+    "zh": "巨金怪",
+    "ja": "メタグロス",
+    "en": "Metagross"
+  },
+  "category": "铁足宝可梦",
+  "types": [
+    "steel",
+    "psychic"
+  ],
+  "typeNames": [
+    "钢",
+    "超能力"
+  ],
+  "heightM": 1.6,
+  "weightKg": 550,
+  "abilities": [
+    {
+      "name": "恒净之躯",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "轻金属",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 3,
+  "baseExperience": 210,
+  "eggCycles": 40,
+  "genderCode": 255,
+  "color": "蓝",
+  "summary": "巨金怪由2只金属怪组合而成。牠全身青蓝色，身体呈铁饼状，从身体的四个方向伸出粗壮的腿。牠的两眼为红色，脸上有一个“X”型的银色金属交叉，它的眼睛分别长在了“X”形交叉的右下角和左下角。牠的腹部长着一张大嘴，嘴内有牙齿。超级巨金怪是1只巨金怪、1只金属怪和2只铁哑铃组合在一起的样子，原本的四条腿变四根粗壮的手臂并向前伸出，背后也伸有四根较小的手臂，上面一对比下面略大。牠脸上的金属交叉变成了金色，下颚长出了一根尖刺。",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 135,
+      "defense": 130,
+      "specialAttack": 95,
+      "specialDefense": 90,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 600
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "４个大脑能比超级计算机更快运算出复杂计算的答案。可以收起４只脚浮在空中。",
+        "zhHant": "４個大腦能比超級電腦更快速地運算出複雜計算的答案。可以收起４隻腳浮在空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "２只金属怪组合起来的样子。一边用巨大的身体按住猎物，一边用腹部的大嘴来吃。",
+        "zhHant": "２隻金屬怪組合起來的樣子。一邊用巨大的身體壓住獵物，一邊用腹部的大嘴來吃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "巨金怪的四个大脑构成了复杂的神经网络，是比超級计算机还要聪明的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "两只金属怪合体在一起。据说四个大脑能够战胜超级计算机。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "由金属怪组合生成。拥有４个大脑的巨金怪有着堪比超级计算机的智商。",
+        "zhHant": "由金屬怪組合而成。擁有４個大腦的巨金怪有著堪比超級電腦的智能。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "能收起４条腿飞行。它的４个头脑据说比超级计算机还优秀。",
+        "zhHant": "會收起４隻腳飛行。據說４個大腦比超級電腦更優秀。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "由金属怪组合生成。拥有４个大脑的巨金怪有着堪比超级计算机的智商。",
+        "zhHant": "由金屬怪組合而成。擁有４個大腦的巨金怪有著堪比超級電腦的智能。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "４个大脑连接在一起，用比超级计算机更厉害的运算能力分析对手。",
+        "zhHant": "４個大腦連接在一起，會用比超級電腦更厲害的運算能力分析對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "４个大脑连接在一起，用比超级计算机更厉害的运算能力分析对手。",
+        "zhHant": "４個大腦連接在一起，會用比超級電腦更厲害的運算能力分析對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "由金属怪组合生成。拥有４个大脑的巨金怪有着堪比超级计算机的智商。",
+        "zhHant": "由金屬怪組合而成。擁有４個大腦的巨金怪有著堪比超級電腦的智能。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "４个大脑能比超级计算机更快运算出复杂计算的答案。可以收起４只脚浮在空中。",
+        "zhHant": "４個大腦能比超級電腦更快速地運算出複雜計算的答案。可以收起４隻腳浮在空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "２只金属怪组合起来的样子。一边用巨大的身体按住猎物，一边用腹部的大嘴来吃。",
+        "zhHant": "２隻金屬怪組合起來的樣子。一邊用巨大的身體壓住獵物，一邊用腹部的大嘴來吃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "用４只爪子和庞大的身体牢牢地按住猎物后，用腹部的牙齿嘎嘣嘎嘣地啃咬。",
+        "zhHant": "用４隻爪子和龐大的身體牢牢地按住獵物後，用腹部的牙齒嚼食。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "２只金属怪组合起来。通过４个大脑的并行处理，什么样的计算都只要一瞬间。",
+        "zhHant": "２隻金屬怪連結起來。透過４個腦袋的同步處理，只要一瞬間就可完成任何的計算。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "不只是精神力量，还以怪力而自豪。能用４只脚抓住猎物，用爪子封住对方的行动。",
+        "zhHant": "除了精神力量，也以怪力為傲。會用４隻腳捕捉獵物，再用鋼鐵爪子封鎖對方的行動。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "以超越超级计算机的判断力分析对手，冷静地将对手逼入绝境。",
+        "zhHant": "會以超越超級電腦的判斷力分析對手，冷靜地將對手逼入絕境。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "由于当气温下降至０度以下时磁力会增强，栖息在雪山上的巨金怪特别有活力。",
+        "zhHant": "當氣溫下降到低於冰點時，磁力就會變強。因此棲息在雪山裡的巨金怪非常有活力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "２只金属怪组合起来的样子。运用堪比超级计算机的头脑打败敌人。",
+        "zhHant": "２隻金屬怪組合起來的樣子。會發揮堪比超級電腦的智能去打倒敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "由金属怪组合生成。拥有４个大脑的巨金怪有着堪比超级计算机的智商。",
+        "zhHant": "由金屬怪組合而成。擁有４個大腦的巨金怪有著堪比超級電腦的智能。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "能收起４条腿飞行。它的４个头脑据说比超级计算机还优秀。",
+        "zhHant": "會收起４隻腳飛行。據說４個大腦比超級電腦更優秀。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "用４只爪子和庞大的身体牢牢地按住猎物后，用腹部的牙齿嘎嘣嘎嘣地啃咬。",
+        "zhHant": "用４隻爪子和龐大的身體牢牢地按住獵物後，用腹部的牙齒嚼食。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "由金属怪组合生成。拥有４个大脑的巨金怪有着堪比超级计算机的智商。",
+        "zhHant": "由金屬怪組合而成。擁有４個大腦的巨金怪有著堪比超級電腦的智能。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "铁哑铃",
+        "sprite": "374Beldum",
+        "types": [
+          "steel",
+          "psychic"
+        ],
+        "typeNames": [
+          "钢",
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "金属怪",
+        "sprite": "375Metang",
+        "types": [
+          "steel",
+          "psychic"
+        ],
+        "typeNames": [
+          "钢",
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "巨金怪",
+        "sprite": "376Metagross",
+        "types": [
+          "steel",
+          "psychic"
+        ],
+        "typeNames": [
+          "钢",
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 45,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "metagross-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦牧场的巨金怪",
+      "levelText": "62",
+      "originalTrainer": "レッド",
+      "games": "DPPt",
+      "region": "日版",
+      "period": "2009年2月9日~2009年2月23日",
+      "details": "携带巧可果",
+      "contextLabels": [
+        "钢",
+        "超能力"
+      ],
+      "fields": [
+        "宝可梦牧场的巨金怪",
+        "62",
+        "レッド",
+        "DPPt",
+        "日版",
+        "2009年2月9日~2009年2月23日",
+        "携带巧可果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "metagross-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "九州列车活动的巨金怪",
+      "levelText": "50",
+      "originalTrainer": "さが，こくら，ながさき\nくまもと，させぼ，べっぷ\nみやざき，かごしま",
+      "games": "BW",
+      "region": "日版",
+      "period": "2012年4月23日~2012年5月6日",
+      "details": "有可能异色",
+      "contextLabels": [
+        "钢",
+        "超能力"
+      ],
+      "fields": [
+        "九州列车活动的巨金怪",
+        "50",
+        "さが，こくら，ながさき\nくまもと，させぼ，べっぷ\nみやざき，かごしま",
+        "BW",
+        "日版",
+        "2012年4月23日~2012年5月6日",
+        "有可能异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "metagross-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "最强宝可梦单打活动的巨金怪",
+      "levelText": "100",
+      "originalTrainer": "PC",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2012年9月15日~2012年10月27日",
+      "details": "携带讲究头带",
+      "contextLabels": [
+        "钢",
+        "超能力"
+      ],
+      "fields": [
+        "最强宝可梦单打活动的巨金怪",
+        "100",
+        "PC",
+        "BWB2W2",
+        "日版",
+        "2012年9月15日~2012年10月27日",
+        "携带讲究头带"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "metagross-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "VGC春季地区赛Ray的巨金怪",
+      "levelText": "45",
+      "originalTrainer": "Ray",
+      "games": "BWB2W2",
+      "region": "美欧版",
+      "period": "2013年5月11日~2013年6月2日\n2013年7月5日~2013年7月7日",
+      "details": "异色，携带文柚果",
+      "contextLabels": [
+        "钢",
+        "超能力"
+      ],
+      "fields": [
+        "VGC春季地区赛Ray的巨金怪",
+        "45",
+        "Ray",
+        "BWB2W2",
+        "美欧版",
+        "2013年5月11日~2013年6月2日\n2013年7月5日~2013年7月7日",
+        "异色，携带文柚果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "metagross-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦联盟帆巴道馆赛季的巨金怪",
+      "levelText": "45",
+      "originalTrainer": "主角",
+      "games": "BWB2W2",
+      "region": "美欧版",
+      "period": "2013年5月30日~2013年7月24日",
+      "details": null,
+      "contextLabels": [
+        "钢",
+        "超能力"
+      ],
+      "fields": [
+        "宝可梦联盟帆巴道馆赛季的巨金怪",
+        "45",
+        "主角",
+        "BWB2W2",
+        "美欧版",
+        "2013年5月30日~2013年7月24日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "metagross-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "大吾的巨金怪",
+      "levelText": "58",
+      "originalTrainer": "ダイゴ",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2013年8月17日~2013年8月18日",
+      "details": "携带文柚果",
+      "contextLabels": [
+        "钢",
+        "超能力"
+      ],
+      "fields": [
+        "大吾的巨金怪",
+        "58",
+        "ダイゴ",
+        "BWB2W2",
+        "日版",
+        "2013年8月17日~2013年8月18日",
+        "携带文柚果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "metagross-gift-007",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2018年世锦赛的巨金怪",
+      "levelText": "50",
+      "originalTrainer": "정수웅",
+      "games": "SMUSUM",
+      "region": "所有版本",
+      "period": "2018年9月15日~2018年9月26日",
+      "details": null,
+      "contextLabels": [
+        "钢",
+        "超能力"
+      ],
+      "fields": [
+        "2018年世锦赛的巨金怪",
+        "50",
+        "정수웅",
+        "SMUSUM",
+        "所有版本",
+        "2018年9月15日~2018年9月26日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "metagross-event-encounter-008",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的巨金怪",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2025年5月9日~2025年5月11日\n2025年5月16日~2025年5月18日\n2026年10月16日～2026年10月23日",
+      "details": "固执，恒净之躯\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "钢",
+        "超能力"
+      ],
+      "fields": [
+        "SV",
+        "最强的巨金怪",
+        "钢",
+        "2025年5月9日~2025年5月11日\n2025年5月16日~2025年5月18日\n2026年10月16日～2026年10月23日",
+        "固执，恒净之躯\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "376Metagross.png",
+    "376Metagross-Mega.png",
+    "376Metagross Dream.png",
+    "376Metagross Dream 1.png",
+    "376Metagross Dream 2.png",
+    "376Metagross Dream 3.png",
+    "376Metagross Dream 4.png",
+    "376Metagross Dream 5.png",
+    "376Metagross-Mega Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 135,
+      "defense": 130,
+      "specialAttack": 95,
+      "specialDefense": 90,
+      "speed": 70
+    },
+    "baseStatTotal": 600,
+    "abilityPool": [
+      "恒净之躯",
+      "轻金属"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "pseudo-legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "巨金怪",
+    "sourceName": "0376-metagross.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

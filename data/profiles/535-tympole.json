@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "tympole",
+  "nationalDex": 535,
+  "pageTitle": "圆蝌蚪",
+  "names": {
+    "zh": "圓蝌蚪",
+    "ja": "オタマロ",
+    "en": "Tympole"
+  },
+  "category": "蝌蚪宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 0.5,
+  "weightKg": 4.5,
+  "abilities": [
+    {
+      "name": "悠游自如",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "湿润之躯",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "储水",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1"
+  ],
+  "catchRate": 255,
+  "baseExperience": 59,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "圆蝌蚪是有着黑色身躯和米黄色脸庞的宝可梦。牠的面部除了嘴巴与两只大眼睛外，另有两条音符般的眉毛翘起。圆蝌蚪的身體两侧有着蓝色的瘤状物，狹長的蓝色尾巴拖在身後。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 50,
+      "defense": 40,
+      "specialAttack": 50,
+      "specialDefense": 40,
+      "speed": 64
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 294
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "通过振动脸颊发出高亢的警告声，以此来告知伙伴有危险。",
+        "zhHant": "藉著讓臉頰振動發出高昂的警告聲，通知夥伴危險逼近。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "振动脸颊发出人类无法听见的音波。通过音波的节奏对话。",
+        "zhHant": "讓臉頰振動，發出人類無法聽見的音波。透過音波的節奏交談。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "振动脸颊上的振动膜，发出人类无法听见的音波向伙伴们传递危险警告。",
+        "zhHant": "讓臉頰上的振動膜振動，發出人類無法聽見的音波，向夥伴傳遞危險信號。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "振动脸颊上的振动膜，发出人类无法听见的音波向伙伴们传递危险警告。",
+        "zhHant": "讓臉頰上的振動膜振動，發出人類無法聽見的音波，向夥伴傳遞危險信號。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "振动脸颊发出人类无法听见的音波。通过音波的节奏对话。",
+        "zhHant": "讓臉頰振動，發出人類無法聽見的音波。透過音波的節奏交談。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "振动脸颊上的振动膜，发出人类无法听见的音波向伙伴们传递危险警告。",
+        "zhHant": "讓臉頰上的振動膜振動，發出人類無法聽見的音波，向夥伴傳遞危險信號。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "振动脸颊发出人类无法听见的音波。通过音波的节奏对话。",
+        "zhHant": "讓臉頰振動，發出人類無法聽見的音波。透過音波的節奏交談。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "如果水面上扩散开美丽的波纹，就代表有圆蝌蚪正在水下面用高昂的声音鸣叫。",
+        "zhHant": "如果水面上擴散開美麗的波紋，就代表有圓蝌蚪正在水面下用高昂的聲音鳴叫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "通过音波来联系伙伴。人类和其他宝可梦都听不见它发出的警告声。",
+        "zhHant": "透過音波來聯繫夥伴。人類和其他寶可夢都聽不見牠發出的警告聲。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "圆蝌蚪",
+        "sprite": "535Tympole",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "蓝蟾蜍",
+        "sprite": "536Palpitoad",
+        "types": [
+          "water",
+          "ground"
+        ],
+        "typeNames": [
+          "水",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 25,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "蟾蜍王",
+        "sprite": "537Seismitoad",
+        "types": [
+          "water",
+          "ground"
+        ],
+        "typeNames": [
+          "水",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "535Tympole Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 50,
+      "defense": 40,
+      "specialAttack": 50,
+      "specialDefense": 40,
+      "speed": 64
+    },
+    "baseStatTotal": 294,
+    "abilityPool": [
+      "悠游自如",
+      "湿润之躯",
+      "储水"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "圆蝌蚪",
+    "sourceName": "0535-tympole.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

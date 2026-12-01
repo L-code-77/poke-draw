@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "furret",
+  "nationalDex": 162,
+  "pageTitle": "大尾立",
+  "names": {
+    "zh": "大尾立",
+    "ja": "オオタチ",
+    "en": "Furret"
+  },
+  "category": "长躯干宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 1.8,
+  "weightKg": 32.5,
+  "abilities": [
+    {
+      "name": "逃跑",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "锐利目光",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "察觉",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 90,
+  "baseExperience": 116,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "大尾立的身体是褐色和米白色相间的，尾巴与身体也合为一身,不太清楚从哪开始是尾巴。它有一双前半段褐色后半段米白色的小手，嘴巴旁有两个褐色的长方形标记。牠有两个尖耳朵，耳朵下半段是褐色的，上半段是米白色的，头上的褐色延续一直到牠背部。",
+  "baseStats": {
+    "values": {
+      "hp": 85,
+      "attack": 76,
+      "defense": 64,
+      "specialAttack": 45,
+      "specialDefense": 55,
+      "speed": 90
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 415
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "会制造出适合细长身形的巢穴，并以此来阻止其他宝可梦进入。",
+        "zhHant": "會配合自己細長的體型製造巢穴，讓其他的寶可夢無法進入。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "不太清楚从哪开始是尾巴，虽然手脚短小却能袭击到行动敏捷的小拉达。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "配合身体形状做出的细长的洞穴，往深处走就会变成复杂的迷宫。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "就算受到敌人的袭击，也能一溜烟地钻进细小的缝隙里逃走。手脚虽短却十分灵活。",
+        "zhHant": "就算受到敵人的襲擊，也能一溜煙鑽進細小的縫隙裡逃走。手腳雖短卻十分靈活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "不太清楚从哪开始是尾巴，虽然手脚短小却能袭击到行动敏捷的小拉达。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "会制造出适合细长身形的巢穴，并以此来阻止其他宝可梦进入。",
+        "zhHant": "會配合自己細長的體型製造巢穴，讓其他的寶可夢無法進入。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "母亲会用细长的身体裹住孩子使其入睡。能用快速的动作追赶敌人。",
+        "zhHant": "母親會用細長的身體裹住孩子使其入睡。能用快速的動作追趕敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "会制造出适合细长身形的巢穴，并以此来阻止其他宝可梦进入。",
+        "zhHant": "會配合自己細長的體型製造巢穴，讓其他的寶可夢無法進入。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "不太清楚从哪开始是尾巴，虽然手脚短小却能袭击到行动敏捷的小拉达。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "母亲会用细长的身体裹住孩子使其入睡。能用快速的动作追赶敌人。",
+        "zhHant": "母親會用細長的身體裹住孩子使其入睡。能用快速的動作追趕敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "母亲会用细长的身体裹住孩子使其入睡。能用快速的动作追赶敌人。",
+        "zhHant": "母親會用細長的身體裹住孩子使其入睡。能用快速的動作追趕敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "母亲会用细长的身体裹住孩子使其入睡。能用快速的动作追赶敌人。",
+        "zhHant": "母親會用細長的身體裹住孩子使其入睡。能用快速的動作追趕敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会制造出适合细长身形的巢穴，并以此来阻止其他宝可梦进入。",
+        "zhHant": "會配合自己細長的體型製造巢穴，讓其他的寶可夢無法進入。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "就算受到敌人的袭击，也能一溜烟地钻进细小的缝隙里逃走。手脚虽短却十分灵活。",
+        "zhHant": "就算受到敵人的襲擊，也能一溜煙鑽進細小的縫隙裡逃走。手腳雖短卻十分靈活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "母亲会用细长的身体裹住孩子使其入睡。能用快速的动作追赶敌人。",
+        "zhHant": "母親會用細長的身體裹住孩子使其入睡。能用快速的動作追趕敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "在细长的巢穴中养育孩子。等孩子长大后，就会让孩子到巢穴外做独立生活的准备。",
+        "zhHant": "在細長的巢穴中養育孩子。孩子長大後，就會到巢穴外讓孩子準備獨立生活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "身手敏捷且身体十分柔软，即使被捉住也能一溜烟地从对方手中逃脱哦。",
+        "zhHant": "動作靈活且身體極為柔軟，因此就算被捉住也能一溜煙地從對方手中逃脫。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "尾立",
+        "sprite": "161Sentret",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "大尾立",
+        "sprite": "162Furret",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 15,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "162Furret Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 85,
+      "attack": 76,
+      "defense": 64,
+      "specialAttack": 45,
+      "specialDefense": 55,
+      "speed": 90
+    },
+    "baseStatTotal": 415,
+    "abilityPool": [
+      "逃跑",
+      "锐利目光",
+      "察觉"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "大尾立",
+    "sourceName": "0162-furret.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

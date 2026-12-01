@@ -1,0 +1,580 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "rayquaza",
+  "nationalDex": 384,
+  "pageTitle": "烈空坐",
+  "names": {
+    "zh": "烈空坐",
+    "ja": "レックウザ",
+    "en": "Rayquaza"
+  },
+  "category": "天空宝可梦",
+  "types": [
+    "dragon",
+    "flying"
+  ],
+  "typeNames": [
+    "龙",
+    "飞行"
+  ],
+  "heightM": 7,
+  "weightKg": 206.5,
+  "abilities": [
+    {
+      "name": "气闸",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": 220,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "绿",
+  "summary": "烈空坐是一條飛龍，全身大部分是绿色的，在肩和身体下方处有着红色边缘、像舵一样的侧翼，牠的尾巴末梢上还有相似样子的鳍。烈空坐的身体上围绕着黄色环状的图案，最终延伸至头顶上的黄色圆环。牠有两肢，上面带着三只爪的腕子。牠的头上有两个长而扁平的角一样的结构，其下面还有两个小些的角。烈空坐有突出的牙龈，在上吻部的尖端有两颗清晰可辨的獠牙，而其他的牙齿似乎完全被牠的牙龈组织包裹住了。牠有小的黄色眼睛，其中有黑色的瞳孔。超级烈空坐綠色的皮膚像綠寶石般閃閃生輝。它额头新增类似“Δ”的纹样，牙龈组织变成了金色，下面的一对角延伸至嘴部前方呈拱卫状，并且上角、下角和尾端有着类似绸带的金色长状物，连在下角上的触须有类似“∞”的图样，原本环状图案的位置镶嵌着发光的金色宝玉。",
+  "baseStats": {
+    "values": {
+      "hp": 105,
+      "attack": 150,
+      "defense": 90,
+      "specialAttack": 150,
+      "specialDefense": 90,
+      "speed": 95
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 680
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "烈空坐在地球的臭氧层中生活了数亿年，从未降落到地面过。这只宝可梦似乎以大气层中的水和颗粒为食。"
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "据说烈空坐在云层之上的臭氧层中生活了数亿年。由于牠居住在极高的高空，牠的存在一直都不为人所知。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在臭氧层中生活了数亿年的宝可梦。半夜时飞翔的姿态就像流星一样。"
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "一直在臭氧层里飞行的宝可梦。据说当盖欧卡与固拉多互相战斗时，牠就会降临地面。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "因为栖息在高高的云层之上的臭氧层，所以从地面无法看见它的样子。",
+        "zhHant": "因為棲息在遠比雲層更高的臭氧層，從地面無法看見牠的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "因为飞行在高空的臭氧层中，迄今为止没人见过它的样子。",
+        "zhHant": "因為飛行在遙遠高空的臭氧層中，直到最近為止都沒有人見過牠的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "因为栖息在高高的云层之上的臭氧层，所以从地面无法看见它的样子。",
+        "zhHant": "因為棲息在遠比雲層更高的臭氧層，從地面無法看見牠的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "因为栖息在高高的云层之上的臭氧层，所以从地面无法看见它的样子。",
+        "zhHant": "因為棲息在遠比雲層更高的臭氧層，從地面無法看見牠的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "因为栖息在高高的云层之上的臭氧层，所以从地面无法看见它的样子。",
+        "zhHant": "因為棲息在遠比雲層更高的臭氧層，從地面無法看見牠的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "因为飞行在高空的臭氧层中，迄今为止没人见过它的样子。",
+        "zhHant": "因為飛行在遙遠高空的臭氧層中，直到最近為止都沒有人見過牠的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "据说已经生存了数亿年。世间流传着其调解固拉多与盖欧卡之间争斗的传说。",
+        "zhHant": "據說已經生存了數億年。世上留存著牠調解了固拉多與蓋歐卡之間爭鬥的傳說。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "不断在臭氧层飞行，吞食陨石作为食物。用储存在体内的陨石能量来超级进化。",
+        "zhHant": "不斷在臭氧層飛行，吞食隕石作為食物。用儲存在體內的隕石能量來超級進化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "因为栖息在高高的云层之上的臭氧层，所以从地面无法看见它的样子。",
+        "zhHant": "因為棲息在遠比雲層更高的臭氧層，從地面無法看見牠的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "因为栖息在高高的云层之上的臭氧层，所以从地面无法看见它的样子。",
+        "zhHant": "因為棲息在遠比雲層更高的臭氧層，從地面無法看見牠的樣子。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "烈空坐",
+        "sprite": "384Rayquaza",
+        "types": [
+          "dragon",
+          "flying"
+        ],
+        "typeNames": [
+          "龙",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "rayquaza-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "韩国任天堂的烈空坐",
+      "levelText": "70",
+      "originalTrainer": "한국닌텐도",
+      "games": "DP",
+      "region": "韩版",
+      "period": "2008年5月3日~2008年7月17日",
+      "details": "携带龙之鳞片",
+      "contextLabels": [
+        "龙",
+        "飞行"
+      ],
+      "fields": [
+        "韩国任天堂的烈空坐",
+        "70",
+        "한국닌텐도",
+        "DP",
+        "韩版",
+        "2008年5月3日~2008年7月17日",
+        "携带龙之鳞片"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "rayquaza-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "选举的烈空坐",
+      "levelText": "100",
+      "originalTrainer": "せんきょ",
+      "games": "BW",
+      "region": "日版",
+      "period": "2012年2月10日~2012年2月27日",
+      "details": "Ｖ热焰，携带生命宝珠",
+      "contextLabels": [
+        "龙",
+        "飞行"
+      ],
+      "fields": [
+        "选举的烈空坐",
+        "100",
+        "せんきょ",
+        "BW",
+        "日版",
+        "2012年2月10日~2012年2月27日",
+        "Ｖ热焰，携带生命宝珠"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "rayquaza-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "信长的黑色烈空坐",
+      "levelText": "70",
+      "originalTrainer": "ノブナガ",
+      "games": "BW",
+      "region": "日版",
+      "period": "2012年3月17日~2012年4月16日",
+      "details": "异色",
+      "contextLabels": [
+        "龙",
+        "飞行"
+      ],
+      "fields": [
+        "信长的黑色烈空坐",
+        "70",
+        "ノブナガ",
+        "BW",
+        "日版",
+        "2012年3月17日~2012年4月16日",
+        "异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "rayquaza-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "次世代ＷＨＦ2015冬季展的烈空坐",
+      "levelText": "70",
+      "originalTrainer": "ＷＨＦ１５",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2015年1月18日\n2015年1月24日~2015年1月25日\n2015年2月1日\n2015年2月8日",
+      "details": "异色\n龙之波动XYLv. 70\n神速XYLv. 70",
+      "contextLabels": [
+        "龙",
+        "飞行"
+      ],
+      "fields": [
+        "次世代ＷＨＦ2015冬季展的烈空坐",
+        "70",
+        "ＷＨＦ１５",
+        "XYORAS",
+        "日版",
+        "2015年1月18日\n2015年1月24日~2015年1月25日\n2015年2月1日\n2015年2月8日",
+        "异色\n龙之波动XYLv. 70\n神速XYLv. 70"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "rayquaza-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "COROCORO的烈空坐",
+      "levelText": "70",
+      "originalTrainer": "コロコロ",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2015年3月14日~2015年5月15日",
+      "details": "异色\n龙之波动XYLv. 70\n神速XYLv. 70",
+      "contextLabels": [
+        "龙",
+        "飞行"
+      ],
+      "fields": [
+        "COROCORO的烈空坐",
+        "70",
+        "コロコロ",
+        "XYORAS",
+        "日版",
+        "2015年3月14日~2015年5月15日",
+        "异色\n龙之波动XYLv. 70\n神速XYLv. 70"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "rayquaza-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2015宝可梦春季嘉年华的烈空坐",
+      "levelText": "70",
+      "originalTrainer": "포켓몬타운15",
+      "games": "ORAS",
+      "region": "韩版",
+      "period": "2015年5月2日~2015年5月5日",
+      "details": "异色",
+      "contextLabels": [
+        "龙",
+        "飞行"
+      ],
+      "fields": [
+        "2015宝可梦春季嘉年华的烈空坐",
+        "70",
+        "포켓몬타운15",
+        "ORAS",
+        "韩版",
+        "2015年5月2日~2015年5月5日",
+        "异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "rayquaza-gift-007",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "新加坡2015年夏季的烈空坐",
+      "levelText": "70",
+      "originalTrainer": "SG Summer'15",
+      "games": "XYORAS",
+      "region": "美日版",
+      "period": "2015年5月6日~2015年7月31日",
+      "details": "异色\n龙之波动XYLv. 70\n神速XYLv. 70",
+      "contextLabels": [
+        "龙",
+        "飞行"
+      ],
+      "fields": [
+        "新加坡2015年夏季的烈空坐",
+        "70",
+        "SG Summer'15",
+        "XYORAS",
+        "美日版",
+        "2015年5月6日~2015年7月31日",
+        "异色\n龙之波动XYLv. 70\n神速XYLv. 70"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "rayquaza-gift-008",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "伽利略的烈空坐",
+      "levelText": "70",
+      "originalTrainer": "Galileo\nGalilée",
+      "games": "ORAS",
+      "region": "美欧澳版",
+      "period": "2015年8月12日~2015年9月14日\n2015年8月24日~2015年9月28日",
+      "details": "异色，携带龙之牙",
+      "contextLabels": [
+        "龙",
+        "飞行"
+      ],
+      "fields": [
+        "伽利略的烈空坐",
+        "70",
+        "Galileo\nGalilée",
+        "ORAS",
+        "美欧澳版",
+        "2015年8月12日~2015年9月14日\n2015年8月24日~2015年9月28日",
+        "异色，携带龙之牙"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "rayquaza-gift-009",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "中秋的烈空坐",
+      "levelText": "70",
+      "originalTrainer": "Nintendo HK",
+      "games": "XYORAS",
+      "region": "港台日版",
+      "period": "2015年9月11日~2015年10月31日",
+      "details": "异色\n龙之波动XYLv. 70\n神速XYLv. 70",
+      "contextLabels": [
+        "龙",
+        "飞行"
+      ],
+      "fields": [
+        "中秋的烈空坐",
+        "70",
+        "Nintendo HK",
+        "XYORAS",
+        "港台日版",
+        "2015年9月11日~2015年10月31日",
+        "异色\n龙之波动XYLv. 70\n神速XYLv. 70"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "rayquaza-gift-010",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "广岛ＰＣ的烈空坐",
+      "levelText": "70",
+      "originalTrainer": "コロコロ",
+      "games": "ORAS",
+      "region": "日版",
+      "period": "2016年2月1日~2016年2月29日",
+      "details": "异色",
+      "contextLabels": [
+        "龙",
+        "飞行"
+      ],
+      "fields": [
+        "广岛ＰＣ的烈空坐",
+        "70",
+        "コロコロ",
+        "ORAS",
+        "日版",
+        "2016年2月1日~2016年2月29日",
+        "异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "rayquaza-gift-011",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "东京晴空塔城ＰＣ的烈空坐",
+      "levelText": "100",
+      "originalTrainer": "ポケセン",
+      "games": "ORAS",
+      "region": "日版",
+      "period": "2016年7月6日~2016年9月4日",
+      "details": "异色\n庆祝，携带彗星碎片",
+      "contextLabels": [
+        "龙",
+        "飞行"
+      ],
+      "fields": [
+        "东京晴空塔城ＰＣ的烈空坐",
+        "100",
+        "ポケセン",
+        "ORAS",
+        "日版",
+        "2016年7月6日~2016年9月4日",
+        "异色\n庆祝，携带彗星碎片"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "rayquaza-event-encounter-012",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "黑色烈空坐驾临！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年12月20日～2025年1月6日",
+      "details": "顽皮，只能捕捉1只",
+      "contextLabels": [
+        "龙",
+        "飞"
+      ],
+      "fields": [
+        "SV",
+        "黑色烈空坐驾临！",
+        "龙",
+        "2024年12月20日～2025年1月6日",
+        "顽皮，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "384Rayquaza.png",
+    "384Rayquaza-Mega.png",
+    "384Rayquaza Dream.png",
+    "384Rayquaza Dream 1.png",
+    "384Rayquaza Dream 2.png",
+    "384Rayquaza Dream 3.png",
+    "384Rayquaza Dream 4.png",
+    "384Rayquaza Dream 5.png",
+    "384Rayquaza Dream 6.png",
+    "384Rayquaza Dream 7.png",
+    "384Rayquaza-Mega Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 105,
+      "attack": 150,
+      "defense": 90,
+      "specialAttack": 150,
+      "specialDefense": 90,
+      "speed": 95
+    },
+    "baseStatTotal": 680,
+    "abilityPool": [
+      "气闸"
+    ],
+    "speciesTags": [
+      "legendary",
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "烈空坐",
+    "sourceName": "0384-rayquaza.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

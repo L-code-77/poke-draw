@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "leavanny",
+  "nationalDex": 542,
+  "pageTitle": "保姆虫",
+  "names": {
+    "zh": "保母蟲",
+    "ja": "ハハコモリ",
+    "en": "Leavanny"
+  },
+  "category": "育儿宝可梦",
+  "types": [
+    "bug",
+    "grass"
+  ],
+  "typeNames": [
+    "虫",
+    "草"
+  ],
+  "heightM": 1.2,
+  "weightKg": 20.5,
+  "abilities": [
+    {
+      "name": "蟲之預感",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "叶绿素",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "防尘",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 45,
+  "baseExperience": 221,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "保姆虫有一雙亮红色的眼睛，头上的兩根触角的頂部呈半月状。米黄色的身體被叶子裁缝而成的衣裳包裹着，手部葉子的末端如同利刃，带有半圆形的缺口，躯干修长。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 103,
+      "defense": 80,
+      "specialAttack": 70,
+      "specialDefense": 80,
+      "speed": 92
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 500
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "有着一旦发现小小的宝可梦，就会用手臂的利刃和粘丝为它缝制叶子衣服的习性。",
+        "zhHant": "有著一旦發現小型的寶可夢，就會用手臂的利刃與黏絲為牠縫製葉子衣服的習性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "利用落叶发酵的热量温暖蛋。用叶子给虫宝包制作襁褓。",
+        "zhHant": "用落葉發酵時產生的熱來幫蛋保溫。會以葉子為蟲寶包做襁褓。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "如果发现幼小的宝可梦，就会用嘴里吐出的粘丝为它缝制叶子衣服。",
+        "zhHant": "一旦發現幼小的寶可夢，就會用口中吐出的黏絲為牠縫製葉子衣服。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "如果发现幼小的宝可梦，就会用嘴里吐出的粘丝为它缝制叶子衣服。",
+        "zhHant": "一旦發現幼小的寶可夢，就會用口中吐出的黏絲為牠縫製葉子衣服。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "利用落叶发酵的热量温暖蛋。用叶子给虫宝包制作襁褓。",
+        "zhHant": "用落葉發酵時產生的熱來幫蛋保溫。會以葉子為蟲寶包做襁褓。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "如果发现幼小的宝可梦，就会用嘴里吐出的粘丝为它缝制叶子衣服。",
+        "zhHant": "一旦發現幼小的寶可夢，就會用口中吐出的黏絲為牠縫製葉子衣服。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "利用落叶发酵的热量温暖蛋。用叶子给虫宝包制作襁褓。",
+        "zhHant": "用落葉發酵時產生的熱來幫蛋保溫。會以葉子為蟲寶包做襁褓。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "性格温厚且保护欲强。叶子般的手臂锋利得能将大树一刀两断。",
+        "zhHant": "性情溫厚，保護慾強。葉子狀的手臂十分鋒利，足以將大樹一刀兩斷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会将叶子缝制成衣服。虽然性格温驯，但对盯上了幼小的宝可梦的敌人绝不手软。",
+        "zhHant": "會拿葉子來縫製成衣服。雖然性情溫和，但絕不輕饒盯上幼小的寶可夢的傢伙。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "虫宝包",
+        "sprite": "540Sewaddle",
+        "types": [
+          "bug",
+          "grass"
+        ],
+        "typeNames": [
+          "虫",
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "宝包茧",
+        "sprite": "541Swadloon",
+        "types": [
+          "bug",
+          "grass"
+        ],
+        "typeNames": [
+          "虫",
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "保姆虫",
+        "sprite": "542Leavanny",
+        "types": [
+          "bug",
+          "grass"
+        ],
+        "typeNames": [
+          "虫",
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 103,
+      "defense": 80,
+      "specialAttack": 70,
+      "specialDefense": 80,
+      "speed": 92
+    },
+    "baseStatTotal": 500,
+    "abilityPool": [
+      "蟲之預感",
+      "叶绿素",
+      "防尘"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "保姆虫",
+    "sourceName": "0542-leavanny.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

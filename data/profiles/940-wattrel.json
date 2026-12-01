@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "wattrel",
+  "nationalDex": 940,
+  "pageTitle": "电海燕",
+  "names": {
+    "zh": "電海燕",
+    "ja": "カイデン",
+    "en": "Wattrel"
+  },
+  "category": "海燕宝可梦",
+  "types": [
+    "electric",
+    "flying"
+  ],
+  "typeNames": [
+    "电",
+    "飞行"
+  ],
+  "heightM": 0.4,
+  "weightKg": 3.6,
+  "abilities": [
+    {
+      "name": "风力发电",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "蓄电",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "好胜",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "飞行"
+  ],
+  "catchRate": 180,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黑",
+  "summary": "电海燕会在海岸的悬崖上筑巢。它的巢具有在嘴里蹦跳的神奇口感，因此是受欢迎的珍味佳肴。当它翅膀的骨头受到风吹时，就能制造电力，会冲进海里让猎物触电后将其捕获。因吃太饱而动作变得迟缓的刺梭鱼会先遭到电海燕的群体袭击。\n{|class=\"bd-飛行 bgl-電 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-電 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-電 bw-2\"|64px||class=\"bgwhite roundy bl-電 bw-2\"|64px||class=\"bgwhite roundy bl-電 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 40,
+      "defense": 35,
+      "specialAttack": 55,
+      "specialDefense": 40,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 280
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "当翅膀的骨头受到风吹时，就能制造电力。会冲进海里让猎物触电后将其捕获。",
+        "zhHant": "當翅膀的骨頭受到風吹時，就能製造出電力。會衝進海裡讓獵物觸電後將其捕獲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "在海岸的悬崖上筑巢。它的巢具有在嘴里蹦跳的神奇口感，因此是受欢迎的珍味佳肴。",
+        "zhHant": "會在海岸的懸崖上築巢。吃起來劈哩啪啦跳的神奇口感，讓牠的巢成了受歡迎的珍奇美食。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "电海燕",
+        "sprite": "940Wattrel",
+        "types": [
+          "electric",
+          "flying"
+        ],
+        "typeNames": [
+          "电",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "大电海燕",
+        "sprite": "941Kilowattrel",
+        "types": [
+          "electric",
+          "flying"
+        ],
+        "typeNames": [
+          "电",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 25,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "940Wattrel Dream.png",
+    "940Wattrel Dream 1.png",
+    "940Wattrel Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 40,
+      "defense": 35,
+      "specialAttack": 55,
+      "specialDefense": 40,
+      "speed": 70
+    },
+    "baseStatTotal": 280,
+    "abilityPool": [
+      "风力发电",
+      "蓄电",
+      "好胜"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "电海燕",
+    "sourceName": "0940-wattrel.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

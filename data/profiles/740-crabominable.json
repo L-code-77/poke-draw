@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "crabominable",
+  "nationalDex": 740,
+  "pageTitle": "好胜毛蟹",
+  "names": {
+    "zh": "好勝毛蟹",
+    "ja": "ケケンカニ",
+    "en": "Crabominable"
+  },
+  "category": "毛蟹宝可梦",
+  "types": [
+    "fighting",
+    "ice"
+  ],
+  "typeNames": [
+    "格鬥",
+    "冰"
+  ],
+  "heightM": 1.7,
+  "weightKg": 180,
+  "abilities": [
+    {
+      "name": "怪力钳",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "铁拳",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "愤怒穴位",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中3"
+  ],
+  "catchRate": 60,
+  "baseExperience": 167,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "好胜毛蟹是一只被白色毛发覆盖的螃蟹宝可梦，应该是以登顶为目标却阴差阳错地登上了雪山。它在忍耐寒冷的过程中，由于毛发不断生长而进化成这样。它的胸口、背部、腹部和前肢上都有紫色的斑块。和好胜蟹相比钳子已经变成了拳头的样子，有蓝色配紫色的类似脚印的花纹。好胜毛蟹有一头米黄色的“头发”，向两边分叉，它的腹部有蓝色横纹，眼睛周围和脚的末端也是蓝色的。",
+  "baseStats": {
+    "values": {
+      "hp": 97,
+      "attack": 132,
+      "defense": 77,
+      "specialAttack": 62,
+      "specialDefense": 67,
+      "speed": 43
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 478
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "应该是以登顶为目标的，却阴差阳错地登上了雪山，在忍耐寒冷的过程中，由于毛发不断生长而进化成这样。",
+        "zhHant": "原本是為了超越顛峰而深入山中修行，卻走錯路登上雪山，在忍受寒冷的同時，毛髮不斷生長而產生了進化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "不管不顾地打架。遇到危机时刻，就会自断钳子，像发射火箭一样砸出去。",
+        "zhHant": "不顧一切地打架。遇到突發危機便會自斷鉗子，像發射火箭一樣砸出去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "在钳子中积蓄冷气，然后猛殴。即使是很厚的冰壁也能打得粉碎。",
+        "zhHant": "會將寒氣聚集在鉗子中然後用力痛毆。就算是厚厚的冰壁也能打得粉碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "比起思考，会先试着打打看。曾经有过用拳头猛攻打退雪崩的记录。",
+        "zhHant": "習慣不經過大腦先動手打了再說。以前曾有過用連續不斷的拳擊把雪崩推回去的紀錄。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "掉落的钳子十分美味。还有训练家会特意带着爱吃豚到山里找它。",
+        "zhHant": "脫落的鉗子十分美味。還有些訓練家會特地帶著愛吃豚到山裡找牠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "拳击虽强，动作却慢。会从口里喷出结冰的泡沫来封住对手的行动。",
+        "zhHant": "拳擊雖強，動作卻慢。會從口裡噴出結冰的泡沫來封住對手的行動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "比起思考，会先试着打打看。曾经有过用拳头猛攻打退雪崩的记录。",
+        "zhHant": "習慣不經過大腦先動手打了再說。以前曾有過用連續不斷的拳擊把雪崩推回去的紀錄。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "好胜蟹",
+        "sprite": "739Crabrawler",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格鬥"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "好胜毛蟹",
+        "sprite": "740Crabominable",
+        "types": [
+          "fighting",
+          "ice"
+        ],
+        "typeNames": [
+          "格鬥",
+          "冰"
+        ],
+        "evolutionMethod": {
+          "type": "Location",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "740Crabominable.png",
+    "740Crabominable-Mega.png",
+    "740Crabominable Dream.png",
+    "740Crabominable-Mega Dream.png",
+    "740Crabominable-Mega Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 97,
+      "attack": 132,
+      "defense": 77,
+      "specialAttack": 62,
+      "specialDefense": 67,
+      "speed": 43
+    },
+    "baseStatTotal": 478,
+    "abilityPool": [
+      "怪力钳",
+      "铁拳",
+      "愤怒穴位"
+    ],
+    "speciesTags": [
+      "mega-evolution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "好胜毛蟹",
+    "sourceName": "0740-crabominable.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

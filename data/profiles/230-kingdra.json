@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "kingdra",
+  "nationalDex": 230,
+  "pageTitle": "刺龙王",
+  "names": {
+    "zh": "刺龙王",
+    "ja": "キングドラ",
+    "en": "Kingdra"
+  },
+  "category": "龙宝可梦",
+  "types": [
+    "water",
+    "dragon"
+  ],
+  "typeNames": [
+    "水",
+    "龙"
+  ],
+  "heightM": 1.8,
+  "weightKg": 152,
+  "abilities": [
+    {
+      "name": "悠游自如",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "狙击手",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "湿气",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "龙"
+  ],
+  "catchRate": 45,
+  "baseExperience": 207,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "刺龙王外型酷似海馬，頭上有類似中國龍的角，長有一對鰭。身上掉下的鳞片闪耀着高雅而有深度的光泽，甚至会被拿去进献给王族。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 95,
+      "defense": 95,
+      "specialAttack": 95,
+      "specialDefense": 95,
+      "speed": 85
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 540
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "平时好像会隐藏在海底洞穴中。打个哈欠就会引发潮旋。",
+        "zhHant": "平時似乎是躲在海底洞穴中。打個哈欠就會引發漩渦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "似乎会为了积蓄力量而在深深的海底沉睡。据说醒来时会刮起龙卷风。",
+        "zhHant": "似乎會在深海的海底沉睡，藉此積蓄自身的力量。據說，當牠醒來就會刮起龍捲風。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "据说它会沉睡在任何生物都无法潜到的深海底部积蓄力量。",
+        "zhHant": "據說牠會沉睡在任何生物都無法潛到的深海底部積蓄力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "似乎会为了积蓄力量而在深深的海底沉睡。据说醒来时会刮起龙卷风。",
+        "zhHant": "似乎會在深海的海底沉睡，藉此積蓄自身的力量。據說，當牠醒來就會刮起龍捲風。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "平时好像会隐藏在海底洞穴中。打个哈欠就会引发潮旋。",
+        "zhHant": "平時似乎是躲在海底洞穴中。打個哈欠就會引發漩渦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "栖息在没有生物居住的深海。在很长一段时间内，人们相信刺龙王的哈欠能引发汹涌的海流。",
+        "zhHant": "棲息在沒有生物居住的深海。在很長一段時間裡，人們相信刺龍王的哈欠能引發洶湧捲動的海流。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "沉睡在没有生物居住的海底。据说台风来到时就会醒来，四处徘徊寻找猎物。",
+        "zhHant": "沉睡在沒有生物居住的海底。據說颱風來到時就會醒來，四處徘徊尋找獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在深沉的海底里静静地沉睡着。当牠浮出水面的时候，会产生足以将船只吞没的巨大海浪。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "住在海底的洞穴里。刺龙王只要动动身体就能引发巨大的潮旋。",
+        "zhHant": "住在海底洞穴中。刺龍王只要活動身體，就會有巨大的潮旋產生。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "平时好像会隐藏在海底洞穴中。打个哈欠就会引发潮旋。",
+        "zhHant": "平時似乎是躲在海底洞穴中。打個哈欠就會引發漩渦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "似乎会为了积蓄力量而在深深的海底沉睡。据说醒来时会刮起龙卷风。",
+        "zhHant": "似乎會在深海的海底沉睡，藉此積蓄自身的力量。據說，當牠醒來就會刮起龍捲風。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "住在海底的洞穴里。刺龙王只要动动身体就能引发巨大的潮旋。",
+        "zhHant": "住在海底洞穴中。刺龍王只要活動身體，就會有巨大的潮旋產生。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "住在海底的洞穴里。刺龙王只要动动身体就能引发巨大的潮旋。",
+        "zhHant": "住在海底洞穴中。刺龍王只要活動身體，就會有巨大的潮旋產生。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "平时好像会隐藏在海底洞穴中。打个哈欠就会引发潮旋。",
+        "zhHant": "平時似乎是躲在海底洞穴中。打個哈欠就會引發漩渦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "据说它会沉睡在任何生物都无法潜到的深海底部积蓄力量。",
+        "zhHant": "據說牠會沉睡在任何生物都無法潛到的深海底部積蓄力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "栖息在没有生物居住的深海。在很长一段时间内，人们相信刺龙王的哈欠能引发汹涌的海流。",
+        "zhHant": "棲息在沒有生物居住的深海。在很長一段時間裡，人們相信刺龍王的哈欠能引發洶湧捲動的海流。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "沉睡在没有生物居住的海底。据说台风来到时就会醒来，四处徘徊寻找猎物。",
+        "zhHant": "沉睡在沒有生物居住的海底。據說颱風來到時就會醒來，四處徘徊尋找獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会在暴风雨袭来时出现在海面上。如果遇到快龙，便会开始激烈的争斗。",
+        "zhHant": "暴風雨來襲時會在海面上現身。如果撞見了快龍，就會展開激烈的爭鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "身上掉下的鳞片闪耀着优质而有深度的光泽，甚至会被拿去进献给王族。",
+        "zhHant": "脫落的鱗片優質且光澤有深度，甚至被拿去獻給王族作為貢品。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "住在海底的洞穴里。刺龙王只要动动身体就能引发巨大的潮旋。",
+        "zhHant": "住在海底洞穴中。刺龍王只要活動身體，就會有巨大的潮旋產生。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "似乎会为了积蓄力量而在深深的海底沉睡。据说醒来时会刮起龙卷风。",
+        "zhHant": "似乎會在深海的海底沉睡，藉此積蓄自身的力量。據說，當牠醒來就會刮起龍捲風。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "据说它会沉睡在任何生物都无法潜到的深海底部积蓄力量。",
+        "zhHant": "據說牠會沉睡在任何生物都無法潛到的深海底部積蓄力量。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "墨海马",
+        "sprite": "116Horsea",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "海刺龙",
+        "sprite": "117Seadra",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "刺龙王",
+        "sprite": "230Kingdra",
+        "types": [
+          "water",
+          "dragon"
+        ],
+        "typeNames": [
+          "水",
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "kingdra-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "纽约ＰＣ的刺龙王",
+      "levelText": "35",
+      "originalTrainer": "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+      "games": "RS",
+      "region": "美版",
+      "period": "2003年12月25日",
+      "details": null,
+      "contextLabels": [
+        "水",
+        "龙"
+      ],
+      "fields": [
+        "纽约ＰＣ的刺龙王",
+        "35",
+        "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+        "RS",
+        "美版",
+        "2003年12月25日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "kingdra-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦大乱斗山本智的刺龙王",
+      "levelText": "50",
+      "originalTrainer": "ヤマモト",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2013年9月29日~2013年10月6日",
+      "details": "雄性，膽小，悠游自如，携带生命宝珠",
+      "contextLabels": [
+        "水",
+        "龙"
+      ],
+      "fields": [
+        "宝可梦大乱斗山本智的刺龙王",
+        "50",
+        "ヤマモト",
+        "BWB2W2",
+        "日版",
+        "2013年9月29日~2013年10月6日",
+        "雄性，膽小，悠游自如，携带生命宝珠"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "230Kingdra Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 95,
+      "defense": 95,
+      "specialAttack": 95,
+      "specialDefense": 95,
+      "speed": 85
+    },
+    "baseStatTotal": 540,
+    "abilityPool": [
+      "悠游自如",
+      "狙击手",
+      "湿气"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "刺龙王",
+    "sourceName": "0230-kingdra.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

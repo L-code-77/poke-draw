@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "pikipek",
+  "nationalDex": 731,
+  "pageTitle": "小笃儿",
+  "names": {
+    "zh": "小篤兒",
+    "ja": "ツツケラ",
+    "en": "Pikipek"
+  },
+  "category": "啄木鸟宝可梦",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "typeNames": [
+    "一般",
+    "飛行"
+  ],
+  "heightM": 0.3,
+  "weightKg": 1.2,
+  "abilities": [
+    {
+      "name": "銳利目光",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "連續攻擊",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "捡拾",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 255,
+  "baseExperience": 53,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "黑",
+  "summary": "小篤兒是類似啄木鳥外形的寶可夢。牠全身呈黑色，頭部有著白色的羽毛和藍色的眼睛，頭頂前端有一條帶狀的羽毛，後端則主要為黑色。小篤兒的喙黑灰相間，并有一對灰色的鳥爪。它拥有看着很细，却很强韧的颈部肌肉。",
+  "baseStats": {
+    "values": {
+      "hp": 35,
+      "attack": 75,
+      "defense": 30,
+      "specialAttack": 30,
+      "specialDefense": 30,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 265
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "以每秒１６连击在树干上啄出洞来。啄开的洞穴用作收藏食物的仓库和巢穴。",
+        "zhHant": "以每秒１６下連擊在樹幹上啄出洞來。啄開的洞穴用作收藏食物的倉庫和巢穴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "树果是它的食物。将吃剩下的种子作为子弹从嘴里发射出，用来攻击。",
+        "zhHant": "主要的食物是樹果。會把吃完後剩下的種子當成子彈，從嘴裡發射用來攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "会用坚硬的鸟嘴啄树木。通过啄击的节奏，大致就能知道它当时的心情和身体状况。",
+        "zhHant": "會用堅硬的鳥嘴啄樹木。從牠啄擊的節奏可以大致看出牠當時的心情和身體狀況。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "拥有看着很细，却很强韧的颈部肌肉。能以每秒１６连击的速度猛啄树木。",
+        "zhHant": "看起來很細的脖子其實有著強韌的肌肉，能以每秒１６連擊的速度猛啄樹木。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "无论多么坚硬的树木都会被它每秒１６连击的鸟嘴攻击啄出洞。",
+        "zhHant": "無論多麼堅硬的樹木都會被牠每秒１６連擊的鳥嘴攻擊啄出洞來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "颈部的肌肉很强壮，因此即使激烈摇晃头部，也完全不会有损伤。",
+        "zhHant": "幸虧頸部的肌肉強韌，因此即使激烈地搖晃頭部，也不會造成任何傷害。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小笃儿",
+        "sprite": "731Pikipek",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飛行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "喇叭啄鸟",
+        "sprite": "732Trumbeak",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飛行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 14,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "铳嘴大鸟",
+        "sprite": "733Toucannon",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飛行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 28,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "731Pikipek Dream.png",
+    "731Pikipek Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 35,
+      "attack": 75,
+      "defense": 30,
+      "specialAttack": 30,
+      "specialDefense": 30,
+      "speed": 65
+    },
+    "baseStatTotal": 265,
+    "abilityPool": [
+      "銳利目光",
+      "連續攻擊",
+      "捡拾"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "小笃儿",
+    "sourceName": "0731-pikipek.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

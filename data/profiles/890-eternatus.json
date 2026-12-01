@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "eternatus",
+  "nationalDex": 890,
+  "pageTitle": "无极汰那",
+  "names": {
+    "zh": "無極汰那",
+    "ja": "ムゲンダイナ",
+    "en": "Eternatus"
+  },
+  "category": "超极巨宝可梦",
+  "types": [
+    "poison",
+    "dragon"
+  ],
+  "typeNames": [
+    "毒",
+    "龙"
+  ],
+  "heightM": 20,
+  "weightKg": 950,
+  "abilities": [
+    {
+      "name": "压迫感",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 255,
+  "baseExperience": 345,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "紫",
+  "summary": "无极汰那是一只巨大的龙形宝可梦。它由散发红光的物质以及附着其上的、类似外骨骼或盔甲的深紫色物质构成，外表类似一具龙骨。它的头呈三角形，是一片半透明的红色薄膜状物，其上附着着五根向后延伸的长刺；前侧有一对以三个白色圆形构成的眼睛状斑点，以及一个由深紫色物质构成的细长带齿下颚。它的身体和尾巴又细又长，附着着脊椎骨形状、带尖刺的深紫色物质，整体形似一条脊椎。它的四肢和爪子由深紫色物质构成，细长且尖锐，每只爪子有三对指尖。在它身体中段有一个形似胸腔骨骼的部位，其中包裹着粉红色发光核心，那是无极汰那的能量来源，无极汰那通过吸收能量来维持它。它的背部有一对细长且弯曲的触手，由许多三角形的深紫色物质构成。巨大的无极汰那是所有记录中最高的宝可梦。如果无极汰那同时吸收大量的能量，它就会变为更加巨大的无极巨化的样子。",
+  "baseStats": {
+    "values": {
+      "hp": 140,
+      "attack": 85,
+      "defense": 95,
+      "specialAttack": 145,
+      "specialDefense": 95,
+      "speed": 130
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 690
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会用胸部的核心吸收伽勒尔地区涌出的能量，借以保持自己的活力。",
+        "zhHant": "會用胸部的核心吸收伽勒爾的大地湧出的能量，藉以保持自己的活力。",
+        "plain": "（无极巨化）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "来自于２万年前坠落到地上的陨石之中。似乎与极巨化之谜有所关联。",
+        "zhHant": "來自於２萬年前墜落到地上的隕石之中。似乎與極巨化之謎有所關聯。",
+        "plain": "（无极巨化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "无极汰那",
+        "sprite": "890Eternatus",
+        "types": [
+          "poison",
+          "dragon"
+        ],
+        "typeNames": [
+          "毒",
+          "龙"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "eternatus-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "异色的无极汰那",
+      "levelText": "100",
+      "originalTrainer": "对应游戏语言",
+      "games": "SWSH",
+      "region": "所有版本",
+      "period": "2022年9月16日~2022年11月17日\n2022年9月18日~2022年10月1日",
+      "details": "异色，胆小",
+      "contextLabels": [
+        "毒",
+        "龙"
+      ],
+      "fields": [
+        "异色的无极汰那",
+        "100",
+        "对应游戏语言",
+        "SWSH",
+        "所有版本",
+        "2022年9月16日~2022年11月17日\n2022年9月18日~2022年10月1日",
+        "异色，胆小"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "890Eternatus.png",
+    "890Eternatus-Eternamax Dream.png",
+    "890Eternatus Dream.png",
+    "890Eternatus Dream 1.png",
+    "890Eternatus Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 140,
+      "attack": 85,
+      "defense": 95,
+      "specialAttack": 145,
+      "specialDefense": 95,
+      "speed": 130
+    },
+    "baseStatTotal": 690,
+    "abilityPool": [
+      "压迫感"
+    ],
+    "speciesTags": [
+      "legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "无极汰那",
+    "sourceName": "0890-eternatus.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "pawmi",
+  "nationalDex": 921,
+  "pageTitle": "布拨",
+  "names": {
+    "zh": "布撥",
+    "ja": "パモ",
+    "en": "Pawmi"
+  },
+  "category": "鼠宝可梦",
+  "types": [
+    "electric"
+  ],
+  "typeNames": [
+    "电"
+  ],
+  "heightM": 0.3,
+  "weightKg": 2.5,
+  "abilities": [
+    {
+      "name": "静电",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "自然回复",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "铁拳",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 190,
+  "baseExperience": null,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "布拨通体是橙色的，双手和尾巴是米色的。在它的脑袋上有着一团毛，两边的耳朵里面是墨绿色的。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 50,
+      "defense": 20,
+      "specialAttack": 40,
+      "specialDefense": 25,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 240
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "脸颊上的电囊尚未发达。必须拼命摩擦前脚的肉球才得以制造出电力。",
+        "zhHant": "臉頰上的電囊尚未發達。必須拼命摩擦前腳的肉球，才終於能製造出電力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "手部的肉球是放电器官。努力用后脚站立起来，然后从手掌释放出电击。",
+        "zhHant": "手的肉球是放電的器官。會費勁地用後腳站起來，然後從手掌釋放出電擊。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "布拨",
+        "sprite": "921Pawmi",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "布土拨",
+        "sprite": "922Pawmo",
+        "types": [
+          "electric",
+          "fighting"
+        ],
+        "typeNames": [
+          "电",
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 18,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "巴布土拨",
+        "sprite": "923Pawmot",
+        "types": [
+          "electric",
+          "fighting"
+        ],
+        "typeNames": [
+          "电",
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Letsgo",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "pawmi-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "生日的宝可梦（第九世代）#生日的布拨|生日的布拨",
+      "levelText": "5",
+      "originalTrainer": "ポケセン\nPokéCenter\n寶可夢中心",
+      "games": "SV",
+      "region": "所有版本",
+      "period": "2023年11月1日~2024年10月31日",
+      "details": null,
+      "contextLabels": [
+        "电",
+        "电"
+      ],
+      "fields": [
+        "生日的宝可梦（第九世代）#生日的布拨|生日的布拨",
+        "5",
+        "ポケセン\nPokéCenter\n寶可夢中心",
+        "SV",
+        "所有版本",
+        "2023年11月1日~2024年10月31日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "921Pawmi Dream.png",
+    "921Pawmi Dream 1.png",
+    "921Pawmi Dream 2.png",
+    "921Pawmi Dream 3.png",
+    "921Pawmi Dream 4.png",
+    "921Pawmi Dream 5.png",
+    "921Pawmi Dream 6.png",
+    "921Pawmi Dream 7.png",
+    "921Pawmi Dream 8.png",
+    "921Pawmi Dream 9.png",
+    "921Pawmi Dream 10.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 50,
+      "defense": 20,
+      "specialAttack": 40,
+      "specialDefense": 25,
+      "speed": 60
+    },
+    "baseStatTotal": 240,
+    "abilityPool": [
+      "静电",
+      "自然回复",
+      "铁拳"
+    ],
+    "speciesTags": [
+      "electric-cheek-pouch",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "布拨",
+    "sourceName": "0921-pawmi.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

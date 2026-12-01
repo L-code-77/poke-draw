@@ -1,0 +1,378 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "onix",
+  "nationalDex": 95,
+  "pageTitle": "大岩蛇",
+  "names": {
+    "zh": "大岩蛇",
+    "ja": "イワーク",
+    "en": "Onix"
+  },
+  "category": "岩蛇宝可梦",
+  "types": [
+    "rock",
+    "ground"
+  ],
+  "typeNames": [
+    "岩石",
+    "地面"
+  ],
+  "heightM": 8.8,
+  "weightKg": 210,
+  "abilities": [
+    {
+      "name": "坚硬脑袋",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "结实",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "碎裂铠甲",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 45,
+  "baseExperience": 108,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "大岩蛇的身体由多块巨大的灰色岩石构成，巨石连缀而成的身姿宛如大蛇。牠的头顶有一根岩石长角，下方则是一双黑眼睛，从中段到尾部的岩石越变越小。",
+  "baseStats": {
+    "values": {
+      "hp": 35,
+      "attack": 45,
+      "defense": 160,
+      "specialAttack": 30,
+      "specialDefense": 45,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 385
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "平时住在地里。会以８０公里的时速在地下一边挖掘一边寻找食物。",
+        "zhHant": "平時住在地底。會以８０公里的時速在地下一邊挖掘一邊尋找食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "随着年岁渐长，它身体中的石头部分变得像钻石般坚硬，只不过是黑色的。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "以惊人之势钻地觅食。在它通过之后形成的洞穴会被地鼠们当作自己的住处。",
+        "zhHant": "會以驚人的氣勢在地底下鑽洞尋找獵物。經過後留下的隧道會成為地鼠的巢穴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "扭转着身体在地下挖掘前进的声音能响彻很远的地方。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "弯曲扭动巨大结实的身体，以时速８０公里的猛烈劲头向前挖进。",
+        "zhHant": "彎曲扭動巨大結實的身體，以時速８０公里的猛烈勢頭挖掘前進。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "会一边在地里挖掘前进，一边吸收各种坚硬的物体，以此让身体变得更加结实。",
+        "zhHant": "會一邊在地底挖掘前進，一邊吸收各種堅硬的物體，藉此讓身體變得更加結實。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "因为脑内有磁铁，所以即使在地里挖洞前进也不会弄错方向。年纪越大身体就越圆润。",
+        "zhHant": "因為腦內有磁石，所以即使在地裡挖洞前進也不會弄錯方向。年紀越大身體就越圓潤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "平时住在地里。会以８０公里的时速在地下一边挖掘一边寻找食物。",
+        "zhHant": "平時住在地底。會以８０公里的時速在地下一邊挖掘一邊尋找食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "随着年岁渐长，它身体中的石头部分变得像钻石般坚硬，只不过是黑色的。"
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "大岩蛇在地下挖洞前进时，大地会不停晃动并能听到轰鸣声。其移动速度高达时速８０公里。",
+        "zhHant": "當大岩蛇在地底挖掘前進時，就會聽見地鳴聲，並感受到地面在搖晃。移動速度為時速８０公里。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "扭动又长又结实的身体在地下前进。会一边挖掘一边进食。",
+        "zhHant": "扭動長而結實的身體在地底挖掘前進。會一邊挖掘一邊進食。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "一边以巨大的岩石为食，一边在地下掘进。速度能达到每小时80公里。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "扭转着身体在地下挖掘前进的声音能响彻很远的地方。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "弯曲扭动巨大结实的身体，以时速８０公里的猛烈劲头向前挖进。",
+        "zhHant": "彎曲扭動巨大結實的身體，以時速８０公里的猛烈勢頭挖掘前進。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "一边以巨大的岩石为食，一边在地下掘进。速度能达到每小时80公里。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "一边张开大嘴吞下大量的泥土，一边挖出长长的隧道前行。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "以惊人之势钻地觅食。在它通过之后形成的洞穴会被地鼠们当作自己的住处。",
+        "zhHant": "會以驚人的氣勢在地底下鑽洞尋找獵物。經過後留下的隧道會成為地鼠的巢穴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "平时住在地里。会以８０公里的时速在地下一边挖掘一边寻找食物。",
+        "zhHant": "平時住在地底。會以８０公里的時速在地下一邊挖掘一邊尋找食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "因为脑内有磁铁，所以即使在地里挖洞前进也不会弄错方向。年纪越大身体就越圆润。",
+        "zhHant": "因為腦內有磁石，所以即使在地裡挖洞前進也不會弄錯方向。年紀越大身體就越圓潤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "以惊人之势钻地觅食。在它通过之后形成的洞穴会被地鼠们当作自己的住处。",
+        "zhHant": "會以驚人的氣勢在地底下鑽洞尋找獵物。經過後留下的隧道會成為地鼠的巢穴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会一边在地里挖掘前进，一边吸收各种坚硬的物体，以此让身体变得更加结实。",
+        "zhHant": "會一邊在地底挖掘前進，一邊吸收各種堅硬的物體，藉此讓身體變得更加結實。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "弯曲扭动巨大结实的身体，以时速８０公里的猛烈劲头向前挖进。",
+        "zhHant": "彎曲扭動巨大結實的身體，以時速８０公里的猛烈勢頭挖掘前進。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "大岩蛇在地下挖洞前进时，大地会不停晃动并能听到轰鸣声。其移动速度高达时速８０公里。",
+        "zhHant": "當大岩蛇在地底挖掘前進時，就會聽見地鳴聲，並感受到地面在搖晃。移動速度為時速８０公里。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "扭动又长又结实的身体在地下前进。会一边挖掘一边进食。",
+        "zhHant": "扭動長而結實的身體在地底挖掘前進。會一邊挖掘一邊進食。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "巨石连缀而成的身姿宛如大蛇。会引发天摇地动潜入地下深处，吞噬岩石形成隧道供自己前进。",
+        "zhHant": "巨石連綴而成的身姿宛如大蛇。會引發天搖地動潛入地下深處，吞噬岩石形成隧道供自己前進。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "平时住在地里。会以８０公里的时速在地下一边挖掘一边寻找食物。",
+        "zhHant": "平時住在地底。會以８０公里的時速在地下一邊挖掘一邊尋找食物。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "大岩蛇",
+        "sprite": "095Onix",
+        "types": [
+          "rock",
+          "ground"
+        ],
+        "typeNames": [
+          "岩石",
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "大钢蛇",
+        "sprite": "208Steelix",
+        "types": [
+          "steel",
+          "ground"
+        ],
+        "typeNames": [
+          "钢",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "onix-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的大岩蛇",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "GSC",
+      "region": "美版",
+      "period": "2002年11月8日~2002年11月14日\n2002年12月13日~2002年12月19日",
+      "details": "蛋，棱角化",
+      "contextLabels": [
+        "岩石",
+        "地面"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的大岩蛇",
+        "5",
+        "主角",
+        "GSC",
+        "美版",
+        "2002年11月8日~2002年11月14日\n2002年12月13日~2002年12月19日",
+        "蛋，棱角化"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "095Onix Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 35,
+      "attack": 45,
+      "defense": 160,
+      "specialAttack": 30,
+      "specialDefense": 45,
+      "speed": 70
+    },
+    "baseStatTotal": 385,
+    "abilityPool": [
+      "坚硬脑袋",
+      "结实",
+      "碎裂铠甲"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "大岩蛇",
+    "sourceName": "0095-onix.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

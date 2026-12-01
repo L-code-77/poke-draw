@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "cutiefly",
+  "nationalDex": 742,
+  "pageTitle": "萌虻",
+  "names": {
+    "zh": "萌虻",
+    "ja": "アブリー",
+    "en": "Cutiefly"
+  },
+  "category": "蜂虻宝可梦",
+  "types": [
+    "bug",
+    "fairy"
+  ],
+  "typeNames": [
+    "虫",
+    "妖精"
+  ],
+  "heightM": 0.1,
+  "weightKg": 0.2,
+  "abilities": [
+    {
+      "name": "采蜜",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "鳞粉",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "甜幕",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫",
+    "妖精"
+  ],
+  "catchRate": 190,
+  "baseExperience": 61,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "萌虻是一个拥有较大翅膀，身体却非常微小的宝可梦。牠的身体主要呈黄色，而脸和尾巴则呈白色。一双大眼睛上长着像方块的斑点，还有长褐色的鼻子。在非常像天线的头上有两片透明的羽毛。背上的翅膀宽而平坦，白色的翅膀上画着褐色的圈圈。四个腿则非常的细长。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 40,
+      "specialAttack": 55,
+      "specialDefense": 40,
+      "speed": 84
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 304
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "花蜜和花粉是它的食物。拥有感知气场的力量，能分辨出要开放的花。",
+        "zhHant": "花蜜和花粉是牠的食物。擁有感知氣場的力量，能分辨出要綻放的花。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "拥有像花一样的气场的人，头上会有许多萌虻聚集过来哦。",
+        "zhHant": "擁有像花一般氣場的人，頭上會有許多萌虻聚集過來哦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "喜欢吃花蜜和花粉。会在花圃里寻找食物，和巴大蝶展开小冲突。",
+        "zhHant": "喜歡吃花蜜和花粉。經常在花圃裡為了爭奪食物而和巴大蝶發生小衝突。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "能够感知生物的气场。很擅长从气场中预先读取敌人的行动，玩弄对方。",
+        "zhHant": "能夠感知生物的氣場。擅長透過氣場預先判斷敵人的行動並玩弄對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "花粉和花蜜是萌虻的最爱。为了采集幼棉棉的花粉，萌虻会在它们附近飞来飞去。",
+        "zhHant": "花粉和花蜜是萌虻的最愛。為了採集幼棉棉的花粉，萌虻會在牠們附近飛來飛去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "从敌人散发出的气场来判断对方下一步的行动。能轻盈地躲开攻击并进行反击。",
+        "zhHant": "從敵人散發出的氣場來判斷對方下一步的行動。能輕盈地躲開攻擊並進行反擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "感受到人和宝可梦身上有似乎很快乐的气场，便会用长长的嘴巴刺过来，十分痛。",
+        "zhHant": "只要感覺到人類或寶可夢發出的快樂氣場，就會靠過去用長長的嘴戳對方。被戳會很痛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会用长长的嘴吸取花粉和蜜。吃不完的花粉则会被它储蓄在体毛的缝隙间。",
+        "zhHant": "會用長長的嘴吸取花粉與花蜜。吃不完的花粉會被儲存在體毛間的縫裡。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "萌虻",
+        "sprite": "742Cutiefly",
+        "types": [
+          "bug",
+          "fairy"
+        ],
+        "typeNames": [
+          "虫",
+          "妖精"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "蝶结萌虻",
+        "sprite": "743Ribombee",
+        "types": [
+          "bug",
+          "fairy"
+        ],
+        "typeNames": [
+          "虫",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 25,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "742Cutiefly Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 40,
+      "specialAttack": 55,
+      "specialDefense": 40,
+      "speed": 84
+    },
+    "baseStatTotal": 304,
+    "abilityPool": [
+      "采蜜",
+      "鳞粉",
+      "甜幕"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "萌虻",
+    "sourceName": "0742-cutiefly.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

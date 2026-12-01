@@ -1,0 +1,350 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "seel",
+  "nationalDex": 86,
+  "pageTitle": "小海狮",
+  "names": {
+    "zh": "小海狮",
+    "ja": "パウワウ",
+    "en": "Seel"
+  },
+  "category": "海狮宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 1.1,
+  "weightKg": 90,
+  "abilities": [
+    {
+      "name": "厚脂肪",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "湿润之躯",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "冰冻之躯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "陆上"
+  ],
+  "catchRate": 190,
+  "baseExperience": 100,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "小海狮的头顶有一个凸起，嘴巴两边有向上翘起的牙，吐着舌头。尾巴一分为二。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 45,
+      "defense": 55,
+      "specialAttack": 45,
+      "specialDefense": 70,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 325
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "覆盖有淡蓝色体毛的皮肤十分厚实。在零下４０度也能活动。",
+        "zhHant": "被水藍色體毛覆蓋的皮膚十分厚實。在零下４０度也能活動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "头上有非常坚硬的突起部分。会用头锤撞破冰山来开路前进。",
+        "zhHant": "頭上有著非常堅硬的突起部分。能夠用頭錘撞破冰山來開路前進。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "喜欢天寒地冻的地方，就算零下10度也能愉快地游泳。",
+        "zhHant": "喜歡滴水成冰的寒冷地方。在零下10度的溫度裡也能舒服自在地游泳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "最喜欢冰凉的海水，虽然在地上不能很好地行走，但在水中能自由地游动。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "白天经常在浅海海底睡觉，游泳的时候会闭上鼻孔。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "被水色的体毛覆盖的身体很抗寒，喜欢飘着浮冰的海。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "会在上面被冰覆盖的海中捕食。换气时会用头上的突起部分破开冰层从海里露出脸来。",
+        "zhHant": "會在冰封的海中捕食。換氣時會用頭上的突起部分破開冰層從海裡露出臉來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "覆盖有淡蓝色体毛的皮肤十分厚实。在零下４０度也能活动。",
+        "zhHant": "被水藍色體毛覆蓋的皮膚十分厚實。在零下４０度也能活動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "头上有非常坚硬的突起部分。会用头锤撞破冰山来开路前进。",
+        "zhHant": "頭上有著非常堅硬的突起部分。能夠用頭錘撞破冰山來開路前進。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "生活在冰山上的宝可梦。会用头上尖锐的突起部分破开冰层在海里游泳。",
+        "zhHant": "生活在冰山上的寶可夢。會用頭上尖銳的突起部分破開冰層到海裡游泳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "最喜欢冰凉的海水，虽然在地上不能很好地行走，但在水中能自由地游动。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "白天经常在浅海海底睡觉，游泳的时候会闭上鼻孔。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "生活在冰山上的宝可梦。会用头上尖锐的突起部分破开冰层在海里游泳。",
+        "zhHant": "生活在冰山上的寶可夢。會用頭上尖銳的突起部分破開冰層到海裡游泳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "温度越低它就会越有精神，并会在浮着冰块的寒冷大海看起来很快乐地游来游去。",
+        "zhHant": "天氣越冷就會越有精神，並且會開心地在有浮冰的寒冷大海游來游去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "生活在冰山上的宝可梦。会用头上尖锐的突起部分破开冰层在海里游泳。",
+        "zhHant": "生活在冰山上的寶可夢。會用頭上尖銳的突起部分破開冰層到海裡游泳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "覆盖有淡蓝色体毛的皮肤十分厚实。在零下４０度也能活动。",
+        "zhHant": "被水藍色體毛覆蓋的皮膚十分厚實。在零下４０度也能活動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "会在上面被冰覆盖的海中捕食。换气时会用头上的突起部分破开冰层从海里露出脸来。",
+        "zhHant": "會在冰封的海中捕食。換氣時會用頭上的突起部分破開冰層從海裡露出臉來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "人们一直以为它只生活在寒冷的海域。它出现在阿罗拉的原因是个谜。",
+        "zhHant": "人們一向認為牠只棲息在寒冷的海域，沒人知道牠出現在阿羅拉的原因。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "因为有着厚厚的脂肪，所以在寒冷的海里它也毫不在意，但在温暖的海里却有点容易疲劳。",
+        "zhHant": "因為有著厚厚的脂肪，所以完全不怕寒冷的海域，但在溫暖的海裡就有點容易中暑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "喜欢天寒地冻的地方，就算零下１０度也能愉快地游泳。",
+        "zhHant": "喜歡滴水成冰的寒冷地方。在零下10度的溫度裡也能舒服自在地游泳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "生活在冰山上的宝可梦。会用头上尖锐的突起部分破开冰层在海里游泳。",
+        "zhHant": "生活在冰山上的寶可夢。會用頭上尖銳的突起部分破開冰層到海裡游泳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "头上有非常坚硬的突起部分。会用头锤撞破冰山来开路前进。",
+        "zhHant": "頭上有著非常堅硬的突起部分。能夠用頭錘撞破冰山來開路前進。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "温度越低它就会越有精神，并会在浮着冰块的寒冷大海看起来很快乐地游来游去。",
+        "zhHant": "天氣越冷就會越有精神，並且會開心地在有浮冰的寒冷大海游來游去。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小海狮",
+        "sprite": "086Seel",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "白海狮",
+        "sprite": "087Dewgong",
+        "types": [
+          "water",
+          "ice"
+        ],
+        "typeNames": [
+          "水",
+          "冰"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 34,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "seel-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的小海狮",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "GSC",
+      "region": "美版",
+      "period": "2002年12月20日~2002年12月26日",
+      "details": "蛋，抓狂",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的小海狮",
+        "5",
+        "主角",
+        "GSC",
+        "美版",
+        "2002年12月20日~2002年12月26日",
+        "蛋，抓狂"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "086Seel Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 45,
+      "defense": 55,
+      "specialAttack": 45,
+      "specialDefense": 70,
+      "speed": 45
+    },
+    "baseStatTotal": 325,
+    "abilityPool": [
+      "厚脂肪",
+      "湿润之躯",
+      "冰冻之躯"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "小海狮",
+    "sourceName": "0086-seel.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

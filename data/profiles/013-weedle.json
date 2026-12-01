@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "weedle",
+  "nationalDex": 13,
+  "pageTitle": "独角虫",
+  "names": {
+    "zh": "独角虫",
+    "ja": "ビードル",
+    "en": "Weedle"
+  },
+  "category": "毛毛虫宝可梦",
+  "types": [
+    "bug",
+    "poison"
+  ],
+  "typeNames": [
+    "虫",
+    "毒"
+  ],
+  "heightM": 0.3,
+  "weightKg": 3.2,
+  "abilities": [
+    {
+      "name": "鳞粉",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "逃跑",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 255,
+  "baseExperience": 52,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "独角虫整体呈土黄色，身体分节。有七对粉色腹足，头部也有粉色的类似鼻子的部分。它头上有约5厘米的尖锐小毒针，尾巴上也长有尖刺。它的眼睛是黑色的，很小。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 35,
+      "defense": 30,
+      "specialAttack": 20,
+      "specialDefense": 20,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 195
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "大量栖息在森林或草地里。头顶上长着约５厘米的尖锐小毒针。",
+        "zhHant": "大量棲息在森林或草地裡。頭頂長著約５公分長的尖銳小毒針。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在森林中以树叶为食，头上有支尖锐的毒针。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "头上长有尖锐的针。它喜欢藏在森林或草丛里大量吞食树叶。",
+        "zhHant": "頭上長著尖銳的針。總是躲在森林或是草叢裡，不停地吃著葉子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "毒针十分的厉害。醒目的体色是用来警告对手的。",
+        "zhHant": "毒針非常厲害。鮮豔的體色是用來警告對手的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "頭頂五公分的毒針是用來攻擊敵人的，会躲在被当成食物的叶片下面。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "头顶的尖刺有剧毒，借此保护自己。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "大量栖息在森林或草地里。头顶上长着约５厘米的尖锐小毒针。",
+        "zhHant": "大量棲息在森林或草地裡。頭頂長著約５公分長的尖銳小毒針。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在森林中以树叶为食，头上有支尖锐的毒针。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "有着非常灵敏的嗅觉。能用大大的红鼻子闻出自己喜欢吃和不喜欢吃的叶子。",
+        "zhHant": "有著非常靈敏的嗅覺。能用大大的紅鼻子聞出自己喜歡吃和不喜歡吃的葉子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "每天都要吃下与自己体重相当的叶子。用头上的尖针击退来袭的敌人。",
+        "zhHant": "每天都要吃下與自己體重相當的葉子。會用頭上的針擊退來襲的敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "毒针十分的厉害。醒目的体色是用来警告对手的。",
+        "zhHant": "毒針非常厲害。鮮豔的體色是用來警告對手的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "頭頂五公分的毒針是用來攻擊敵人的，会躲在被当成食物的叶片下面。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "每天都要吃下与自己体重相当的叶子。用头上的尖针击退来袭的敌人。",
+        "zhHant": "每天都要吃下與自己體重相當的葉子。會用頭上的針擊退來襲的敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "每天都要吃下与自己体重相当的叶子。用头上的尖针击退来袭的敌人。",
+        "zhHant": "每天都要吃下與自己體重相當的葉子。會用頭上的針擊退來襲的敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "大量栖息在森林或草地里。头顶上长着约５厘米的尖锐小毒针。",
+        "zhHant": "大量棲息在森林或草地裡。頭頂長著約５公分長的尖銳小毒針。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "毒针十分的厉害。醒目的体色是用来警告对手的。",
+        "zhHant": "毒針非常厲害。鮮豔的體色是用來警告對手的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "有着非常灵敏的嗅觉。能用大大的红鼻子闻出自己喜欢吃和不喜欢吃的叶子。",
+        "zhHant": "有著非常靈敏的嗅覺。能用大大的紅鼻子聞出自己喜歡吃和不喜歡吃的葉子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "头上长有尖锐的针。它喜欢藏在森林或草丛里大量吞食树叶。",
+        "zhHant": "頭上長著尖銳的針。總是躲在森林或是草叢裡，不停地吃著葉子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "每天都要吃下与自己体重相当的叶子。用头上的尖针击退来袭的敌人。",
+        "zhHant": "每天都要吃下與自己體重相當的葉子。會用頭上的針擊退來襲的敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "大量栖息在森林或草地里。头顶上长着约５厘米的尖锐小毒针。",
+        "zhHant": "大量棲息在森林或草地裡。頭頂長著約５公分長的尖銳小毒針。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "独角虫",
+        "sprite": "013Weedle",
+        "types": [
+          "bug",
+          "poison"
+        ],
+        "typeNames": [
+          "虫",
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "铁壳蛹",
+        "sprite": "014Kakuna",
+        "types": [
+          "bug",
+          "poison"
+        ],
+        "typeNames": [
+          "虫",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 7,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "大针蜂",
+        "sprite": "015Beedrill",
+        "types": [
+          "bug",
+          "poison"
+        ],
+        "typeNames": [
+          "虫",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 10,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "013Weedle Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 35,
+      "defense": 30,
+      "specialAttack": 20,
+      "specialDefense": 20,
+      "speed": 50
+    },
+    "baseStatTotal": 195,
+    "abilityPool": [
+      "鳞粉",
+      "逃跑"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "独角虫",
+    "sourceName": "0013-weedle.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

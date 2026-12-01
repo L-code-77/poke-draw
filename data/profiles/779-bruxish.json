@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "bruxish",
+  "nationalDex": 779,
+  "pageTitle": "磨牙彩皮鱼",
+  "names": {
+    "zh": "磨牙彩皮魚",
+    "ja": "ハギギシリ",
+    "en": "Bruxish"
+  },
+  "category": "磨牙宝可梦",
+  "types": [
+    "water",
+    "psychic"
+  ],
+  "typeNames": [
+    "水",
+    "超能力"
+  ],
+  "heightM": 0.9,
+  "weightKg": 19,
+  "abilities": [
+    {
+      "name": "鮮艷之軀",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "强壮之颚",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "奇迹皮肤",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中2"
+  ],
+  "catchRate": 80,
+  "baseExperience": 166,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "粉红",
+  "summary": "磨牙彩皮鱼会在海中挖掘洞穴，潜藏在沙子里，只露出头顶突起的部分，在此状态下释放微弱的精神力量代替雷达。它会边探查周围的情形边等待猎物，一旦发现猎物就发动袭击。它通过用力磨牙来刺激大脑，以此产生的精神力量会从头部的突起物中放射而出。周围的宝可梦一旦听到刺耳的磨牙声，便会察觉有危险，一起逃走。当它磨牙时会泛起波纹，当阳光反射在上面，周围的水会闪起令人目眩的亮光。它用念力让猎物麻痹，遭受精神力量的对手会被强烈的头痛侵袭，然后晕倒。它的牙齿十分结实，即使是大舌贝的壳也不在话下。它厚实的皮肤连好坏星的针也穿不透，会用结实的牙齿嘎嘣嘎嘣地咬碎针吃下去。有时超坏星会为了争夺暖流的流向之处而跟磨牙彩皮鱼展开激战，但超坏星的胜算不高。救生员会在阿罗拉地区的沙滩上放出磨牙彩皮鱼，这是为了防止有危险的水属性的宝可梦聚集。\n{|class=\"bd-超能力 bgl-水 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-水 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-水 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 68,
+      "attack": 105,
+      "defense": 70,
+      "specialAttack": 70,
+      "specialDefense": 70,
+      "speed": 92
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 475
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "从头部的突起物放出精神力量的时候，周围会响起非常刺耳的磨牙声。",
+        "zhHant": "從頭部的突起物發出精神力量的時候，周圍會響起非常刺耳的磨牙聲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "用念力让猎物麻痹，用结实的牙齿将其咬碎。即使是大舌贝的壳也不在话下。",
+        "zhHant": "用念力令獵物麻痺後，再用結實的牙齒將其咬碎。即使是大舌貝的殼也毫不費力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "潜藏在沙子里，从头部的突起物里放射出精神力量。会边探查周围的情形边等待猎物。",
+        "zhHant": "會潛藏在沙子裡，從頭部的突起物發射精神力量，在探查周圍狀況的同時等待獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "厚实的皮肤连好坏星的针也穿不透。会用结实的牙齿嘎嘣嘎嘣地咬碎针吃下去。",
+        "zhHant": "厚實的皮膚連好壞星的針也無法穿透。會用結實的牙齒把針咬碎之後吃下去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "通过用力磨牙来刺激大脑。以此产生的精神力量会从头部的突起物中放射而出。",
+        "zhHant": "會用力磨牙刺激大腦，然後從頭部的突起物發射藉其產生的精神力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "磨牙时会泛起波纹。当阳光反射在上面，周围的水会闪起令人目眩的亮光。",
+        "zhHant": "磨牙時會泛起波紋。當陽光反射在上面時，周圍的水會閃起令人目眩神迷的亮光。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "磨牙彩皮鱼",
+        "sprite": "779Bruxish",
+        "types": [
+          "water",
+          "psychic"
+        ],
+        "typeNames": [
+          "水",
+          "超能力"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "779 设计图 USUM.jpg",
+    "779Bruxish Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 68,
+      "attack": 105,
+      "defense": 70,
+      "specialAttack": 70,
+      "specialDefense": 70,
+      "speed": 92
+    },
+    "baseStatTotal": 475,
+    "abilityPool": [
+      "鮮艷之軀",
+      "强壮之颚",
+      "奇迹皮肤"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "磨牙彩皮鱼",
+    "sourceName": "0779-bruxish.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

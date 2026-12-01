@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "baxcalibur",
+  "nationalDex": 998,
+  "pageTitle": "戟脊龙",
+  "names": {
+    "zh": "戟脊龍",
+    "ja": "セグレイブ",
+    "en": "Baxcalibur"
+  },
+  "category": "冰龙宝可梦",
+  "types": [
+    "dragon",
+    "ice"
+  ],
+  "typeNames": [
+    "龙",
+    "冰"
+  ],
+  "heightM": 2.1,
+  "weightKg": 210,
+  "abilities": [
+    {
+      "name": "热交换",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "冰冻之躯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "龙",
+    "矿物"
+  ],
+  "catchRate": 10,
+  "baseExperience": null,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "戟脊龙会倒转身体并从口中吐出冷气，然后靠吐气的作用力猛冲，用尾巴一击粉碎冻住的敌人，用背鳍的剑给予敌人致命一击。从嘴里喷射出的极低温的冷气，即使是灼热的熔岩，也能使其在一瞬间变成冰块。",
+  "baseStats": {
+    "values": {
+      "hp": 115,
+      "attack": 145,
+      "defense": 92,
+      "specialAttack": 75,
+      "specialDefense": 86,
+      "speed": 87
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 600
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "从嘴里喷射极低温的冷气。即使是灼热的熔岩，也能使其在一瞬间变成冰块。",
+        "zhHant": "會從嘴裡噴射極低溫的冷氣。即使是灼熱的熔岩也能使其在一瞬間變成冰塊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会倒转身体并从口中吐出冷气，然后靠吐气的作用力猛冲，用背鳍的剑给予敌人致命一击。",
+        "zhHant": "會倒轉身體並從口中吐出冷氣，然後利用其推力朝敵人猛衝，以背鰭的劍給予致命一擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "从嘴里吐出连熔岩都能冻结的冷气，再用尾巴一击粉碎冻住的敌人。",
+        "zhHant": "會從嘴吐出連熔岩也會結凍的冷氣使敵人結成冰塊，再用尾巴一擊粉碎對方。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "凉脊龙",
+        "sprite": "996Frigibax",
+        "types": [
+          "dragon",
+          "ice"
+        ],
+        "typeNames": [
+          "龙",
+          "冰"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "冻脊龙",
+        "sprite": "997Arctibax",
+        "types": [
+          "dragon",
+          "ice"
+        ],
+        "typeNames": [
+          "龙",
+          "冰"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "戟脊龙",
+        "sprite": "998Baxcalibur",
+        "types": [
+          "dragon",
+          "ice"
+        ],
+        "typeNames": [
+          "龙",
+          "冰"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 54,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "baxcalibur-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦冬季庆典的戟脊龙",
+      "levelText": "54",
+      "originalTrainer": "윈터페스타",
+      "games": "SV",
+      "region": "韩国",
+      "period": "2023年12月30日~2023年12月31日",
+      "details": null,
+      "contextLabels": [
+        "龙",
+        "冰"
+      ],
+      "fields": [
+        "宝可梦冬季庆典的戟脊龙",
+        "54",
+        "윈터페스타",
+        "SV",
+        "韩国",
+        "2023年12月30日~2023年12月31日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "baxcalibur-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的戟脊龙",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2025年6月20日~2025年6月23日\n2025年6月27日~2025年6月30日\n2026年11月27日～2026年12月4日",
+      "details": "雄性，固执，热交换\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "龙",
+        "冰"
+      ],
+      "fields": [
+        "SV",
+        "最强的戟脊龙",
+        "冰",
+        "2025年6月20日~2025年6月23日\n2025年6月27日~2025年6月30日\n2026年11月27日～2026年12月4日",
+        "雄性，固执，热交换\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "998Baxcalibur.png",
+    "998Baxcalibur-Mega.png",
+    "998Baxcalibur Dream.png",
+    "998Baxcalibur Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 115,
+      "attack": 145,
+      "defense": 92,
+      "specialAttack": 75,
+      "specialDefense": 86,
+      "speed": 87
+    },
+    "baseStatTotal": 600,
+    "abilityPool": [
+      "热交换",
+      "冰冻之躯"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "pseudo-legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "戟脊龙",
+    "sourceName": "0998-baxcalibur.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

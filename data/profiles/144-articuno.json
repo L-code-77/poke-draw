@@ -1,0 +1,466 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "articuno",
+  "nationalDex": 144,
+  "pageTitle": "急冻鸟",
+  "names": {
+    "zh": "急冻鸟",
+    "ja": "フリーザー",
+    "en": "Articuno"
+  },
+  "category": "冰冻宝可梦",
+  "types": [
+    "ice",
+    "flying"
+  ],
+  "typeNames": [
+    "冰",
+    "飞行"
+  ],
+  "heightM": 1.7,
+  "weightKg": 55.4,
+  "abilities": [
+    {
+      "name": "压迫感",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "雪隐",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": 215,
+  "eggCycles": 80,
+  "genderCode": 255,
+  "color": "蓝",
+  "summary": "急冻鸟是一种大型鸟类宝可梦，拥有美丽的蓝色羽毛，据说它那蓝色透明的美丽羽毛是由冰而构成的。急冻鸟头上有由三根深蓝色棱形羽毛组成的头冠，眼睛为红色。其喙短小呈灰色，与又长又细的双腿同色。急冻鸟拥有长的、彩旗状的尾巴，其长度长于急冻鸟的身体，与头冠同色，飘曳着长尾巴飞行的姿态非常好看。 伽勒尔的样子的急冻鸟有着淡紫色的羽毛，翅膀下端呈白色。急冻鸟头上有由三根紫色波浪形羽毛组成的头冠，眼睛小呈缝状，两侧有如同面具一般的黑色羽毛。其喙短小弯曲，为紫色。胸前及纤细的腿部呈黑色。其尾羽呈带状，极长，与胸前羽毛同色。",
+  "baseStats": {
+    "values": {
+      "hp": 90,
+      "attack": 85,
+      "defense": 100,
+      "specialAttack": 95,
+      "specialDefense": 125,
+      "speed": 85
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 580
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "传说的鸟宝可梦，飘曳着长尾巴飞行的姿态非常好看。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "据说，在雪山上冻得快要死的时候，传说的冰冻宝可梦会出现在眼前。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "传说的鸟宝可梦。它能将冬日空中的空气中含有的水分冻结，降下雪花。",
+        "zhHant": "傳說的鳥寶可夢。會讓冬天空中的空氣所含的水分凍結，降下雪花。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "透明般的漂亮羽毛据说是由冰而构成的，传说的鸟宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "冻结空气中的水分一边降雪一边飞行，传说的鸟宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "冷却附近的空气，边降雪边飞行，传说的鸟宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "传说的鸟宝可梦，飘曳着长尾巴飞行的姿态非常好看。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "据说，在雪山上冻得快要死的时候，传说的冰冻宝可梦会出现在眼前。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "操控冰的传说的鸟宝可梦。因为拍动翅膀就能冷却空气，所以据说急冻鸟飞过就会下雪。",
+        "zhHant": "操縱冰的傳說的鳥寶可夢。因為拍動翅膀就能冷卻空氣，所以據說急凍鳥飛過的地方就會下雪。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "传说的鸟宝可梦。能冻结空气中的水分，制造出暴风雪。",
+        "zhHant": "傳說的鳥寶可夢。能凍結空氣中的水分，製造出暴風雪。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "透明般的漂亮羽毛据说是由冰而构成的，传说的鸟宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "冻结空气中的水分一边降雪一边飞行，传说的鸟宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "传说的鸟宝可梦。能冻结空气中的水分，制造出暴风雪。",
+        "zhHant": "傳說的鳥寶可夢。能凍結空氣中的水分，製造出暴風雪。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "传说的鸟宝可梦。能冻结空气中的水分，制造出暴风雪。",
+        "zhHant": "傳說的鳥寶可夢。能凍結空氣中的水分，製造出暴風雪。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "传说的鸟宝可梦。能冻结空气中的水分，制造出暴风雪。",
+        "zhHant": "傳說的鳥寶可夢。能凍結空氣中的水分，製造出暴風雪。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "据说在雪山中冷得快要冻死时，就会出现在眼前的传说的宝可梦。",
+        "zhHant": "據說在雪山中冷得快要凍死時，就會出現在眼前的傳說的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "操控冰的传说的鸟宝可梦。因为拍动翅膀就能冷却空气，所以据说急冻鸟飞过就会下雪。",
+        "zhHant": "操縱冰的傳說的鳥寶可夢。因為拍動翅膀就能冷卻空氣，所以據說急凍鳥飛過的地方就會下雪。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "传说的鸟宝可梦。它能将冬日空中的空气中含有的水分冻结，降下雪花。",
+        "zhHant": "傳說的鳥寶可夢。會讓冬天空中的空氣所含的水分凍結，降下雪花。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "据说它那蓝色的美丽羽毛是由冰构成的。会飘曳着长尾巴飞过茫茫雪山。",
+        "zhHant": "藍色的美麗羽毛據說是由冰構成的。會搖曳著長長的尾巴飛過雪山。",
+        "plain": "（伽勒爾的樣子）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "拥有能够自由操纵冰的能力。据说它栖息在永久冻土的雪山。",
+        "zhHant": "擁有能自在操縱冰的能力。據說是棲息在永凍之地的雪山中。",
+        "plain": "（伽勒爾的樣子）"
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "传说的鸟宝可梦。能冻结空气中的水分，制造出暴风雪。",
+        "zhHant": "傳說的鳥寶可夢。能凍結空氣中的水分，製造出暴風雪。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "急冻鸟",
+        "sprite": "144Articuno",
+        "types": [
+          "ice",
+          "flying"
+        ],
+        "typeNames": [
+          "冰",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "articuno-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "10周年的急冻鸟",
+      "levelText": "70",
+      "originalTrainer": "美国\n英国，法国，荷兰\n意大利\n西班牙\n德国",
+      "games": "RSEFRLG",
+      "region": "欧美版",
+      "period": "美国\n美国布莱恩特公园\n欧版",
+      "details": null,
+      "contextLabels": [
+        "冰",
+        "飞行"
+      ],
+      "fields": [
+        "10周年的急冻鸟",
+        "70",
+        "美国\n英国，法国，荷兰\n意大利\n西班牙\n德国",
+        "RSEFRLG",
+        "欧美版",
+        "美国\n美国布莱恩特公园\n欧版"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "articuno-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Ｐスクラップ的急冻鸟",
+      "levelText": "70",
+      "originalTrainer": "Ｐスクラップ",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2016年3月1日至2016年8月31日",
+      "details": "雪隐",
+      "contextLabels": [
+        "冰",
+        "飞行"
+      ],
+      "fields": [
+        "Ｐスクラップ的急冻鸟",
+        "70",
+        "Ｐスクラップ",
+        "XYORAS",
+        "日版",
+        "2016年3月1日至2016年8月31日",
+        "雪隐"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "articuno-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "天赐的急冻鸟",
+      "levelText": "70",
+      "originalTrainer": "Aldora",
+      "games": "XYORAS",
+      "region": "欧美版",
+      "period": "2016年3月12日~2016年9月30日",
+      "details": "雪隐",
+      "contextLabels": [
+        "冰",
+        "飞行"
+      ],
+      "fields": [
+        "天赐的急冻鸟",
+        "70",
+        "Aldora",
+        "XYORAS",
+        "欧美版",
+        "2016年3月12日~2016年9月30日",
+        "雪隐"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "articuno-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "传说的急冻鸟",
+      "levelText": "70",
+      "originalTrainer": "포켓몬영화",
+      "games": "XYORAS",
+      "region": "韩版",
+      "period": "2016年5月2日~2016年6月31日",
+      "details": "雪隐，密语：POKEMON144",
+      "contextLabels": [
+        "冰",
+        "飞行"
+      ],
+      "fields": [
+        "传说的急冻鸟",
+        "70",
+        "포켓몬영화",
+        "XYORAS",
+        "韩版",
+        "2016年5月2日~2016年6月31日",
+        "雪隐，密语：POKEMON144"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "articuno-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦训练家俱乐部的传说的鸟宝可梦#宝可梦训练家俱乐部的急冻鸟|宝可梦训练家俱乐部的急冻鸟",
+      "levelText": "70",
+      "originalTrainer": "Aldora",
+      "games": "XYORAS",
+      "region": "美版",
+      "period": "2016年5月3日~2016年6月31日",
+      "details": "雪隐\n需要先订阅宝可梦训练家俱乐部网站的邮件获得",
+      "contextLabels": [
+        "冰",
+        "飞行"
+      ],
+      "fields": [
+        "宝可梦训练家俱乐部的传说的鸟宝可梦#宝可梦训练家俱乐部的急冻鸟|宝可梦训练家俱乐部的急冻鸟",
+        "70",
+        "Aldora",
+        "XYORAS",
+        "美版",
+        "2016年5月3日~2016年6月31日",
+        "雪隐\n需要先订阅宝可梦训练家俱乐部网站的邮件获得"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "articuno-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "异色的传说的鸟宝可梦活动#异色的急冻鸟|异色的急冻鸟",
+      "levelText": "70",
+      "originalTrainer": "王冠",
+      "games": "SWSH",
+      "region": "所有版本",
+      "period": "2022年2月21日~",
+      "details": "异色，伽勒尔的样子",
+      "contextLabels": [
+        "冰",
+        "飞行"
+      ],
+      "fields": [
+        "异色的传说的鸟宝可梦活动#异色的急冻鸟|异色的急冻鸟",
+        "70",
+        "王冠",
+        "SWSH",
+        "所有版本",
+        "2022年2月21日~",
+        "异色，伽勒尔的样子"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "144Articuno.png",
+    "144Articuno-Galar.png",
+    "144Articuno Dream.png",
+    "144Articuno Dream 1.png",
+    "144Articuno Dream 2.png",
+    "144Articuno-Galar Dream.png",
+    "144Articuno-Galar Dream 1.png",
+    "144Articuno-Galar Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 90,
+      "attack": 85,
+      "defense": 100,
+      "specialAttack": 95,
+      "specialDefense": 125,
+      "speed": 85
+    },
+    "baseStatTotal": 580,
+    "abilityPool": [
+      "压迫感",
+      "雪隐"
+    ],
+    "speciesTags": [
+      "legendary",
+      "regional-form",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "急冻鸟",
+    "sourceName": "0144-articuno.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

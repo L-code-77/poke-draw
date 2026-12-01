@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "carbink",
+  "nationalDex": 703,
+  "pageTitle": "小碎钻",
+  "names": {
+    "zh": "小碎鑽",
+    "ja": "メレシー",
+    "en": "Carbink"
+  },
+  "category": "宝石宝可梦",
+  "types": [
+    "rock",
+    "fairy"
+  ],
+  "typeNames": [
+    "岩石",
+    "妖精"
+  ],
+  "heightM": 0.3,
+  "weightKg": 5.7,
+  "abilities": [
+    {
+      "name": "恆淨之軀",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "结实",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "妖精",
+    "矿物"
+  ],
+  "catchRate": 60,
+  "baseExperience": 100,
+  "eggCycles": 25,
+  "genderCode": 255,
+  "color": "灰",
+  "summary": "小碎钻的整体轮廓呈现出锥形的样子，在它的底部有含有钻石的石头，中间有一圈绒毛，头部有蓝色的眼睛和菱形的耳朵，它的头部也有钻石一样的部位凸出来，其耳朵的形状让其看起来就像是钻在土地里的兔子，根据小碎钻的个体不同，小碎钻身上钻石的数量也会不一样，有多的也有少的。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 50,
+      "defense": 150,
+      "specialAttack": 50,
+      "specialDefense": 150,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 500
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "在地下深处高温高压的环境中出生。从头部的石头里放出能量。",
+        "zhHant": "在地底深處的高溫高壓環境下出生。從頭上的石頭放出能量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "从出生开始，数亿年间一直都沉睡在地底。挖掘洞窟的话，偶尔会挖出它。",
+        "zhHant": "出生後的幾億年之間一直在地底下沉睡。挖掘洞窟時偶爾會挖到。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "在地下深处高温高压的环境中出生。从头部的石头里放出能量。",
+        "zhHant": "在地底深處的高溫高壓環境下出生。從頭上的石頭放出能量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "从出生开始，数亿年间一直都沉睡在地底。挖掘洞窟的话，偶尔会挖出它。",
+        "zhHant": "出生後的幾億年之間一直在地底下沉睡。挖掘洞窟時偶爾會挖到。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "出生在高温高压的地下深处。从宝石的部分放出光束保护身体。",
+        "zhHant": "出生在高溫高壓的地底深處。從寶石的部分釋放光束保護身體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "虽然并不是那么的稀有，但闪闪发光的宝石身体在女性中很受欢迎。",
+        "zhHant": "雖然並不是很稀有，但閃閃發光的寶石身體很受女性歡迎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "据说，在地底的深处，有着小碎钻群体和它们的女王共同生活的宝石王国。",
+        "zhHant": "據說在地底的深處，有著小碎鑽族群和牠們的女王所居住的寶石王國。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "为了不让身体上的宝石黯淡，小碎钻群体间会用蓬松的胡子互相打磨对方。",
+        "zhHant": "為了不讓身上的寶石失去光芒，小碎鑽的群體會用蓬鬆的鬍子互相打磨彼此的身體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "从体内埋藏的宝石中发射出高能量的光线，将所有来袭的敌人都一扫而尽。",
+        "zhHant": "會從嵌在身體的寶石發射出高能量的光線，將來襲的敵人一掃而盡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "据说在世界上的某处，有个沉睡着许多小碎钻的矿脉，它们的女王也在那里。",
+        "zhHant": "據說在世界的某處，有個沉睡著許多小碎鑽的礦床，群體的女王也在那裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "从出生开始，数亿年间一直都沉睡在地底。挖掘洞窟的话，偶尔会挖出它。",
+        "zhHant": "出生後的幾億年之間一直在地底下沉睡。挖掘洞窟時偶爾會挖到。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "诞生于高温高压的地下深处。会从宝石的部分发射光线保护自身。",
+        "zhHant": "出生在高溫高壓的地底深處。從寶石的部分釋放光束保護身體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "在地下深处高温高压的环境中出生。从头部的石头里放出能量。",
+        "zhHant": "在地底深處的高溫高壓環境下出生。從頭上的石頭放出能量。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小碎钻",
+        "sprite": "703Carbink",
+        "types": [
+          "rock",
+          "fairy"
+        ],
+        "typeNames": [
+          "岩石",
+          "妖精"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "703Carbink Dream.png",
+    "703Carbink Dream 1.png",
+    "703Carbink Dream 2.png",
+    "703Carbink Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 50,
+      "defense": 150,
+      "specialAttack": 50,
+      "specialDefense": 150,
+      "speed": 50
+    },
+    "baseStatTotal": 500,
+    "abilityPool": [
+      "恆淨之軀",
+      "结实"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "小碎钻",
+    "sourceName": "0703-carbink.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

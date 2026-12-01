@@ -1,0 +1,235 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "ferrothorn",
+  "nationalDex": 598,
+  "pageTitle": "坚果哑铃",
+  "names": {
+    "zh": "堅果啞鈴",
+    "ja": "ナットレイ",
+    "en": "Ferrothorn"
+  },
+  "category": "刺球宝可梦",
+  "types": [
+    "grass",
+    "steel"
+  ],
+  "typeNames": [
+    "草",
+    "钢"
+  ],
+  "heightM": 1,
+  "weightKg": 110,
+  "abilities": [
+    {
+      "name": "铁刺",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "危險預知",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物",
+    "矿物"
+  ],
+  "catchRate": 90,
+  "baseExperience": 171,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "坚果哑铃是一种外表和扁平的榴莲相似的宝可梦。牠金属般的身体上布满着棘刺，有三条黑色的条纹围绕，还有黑色的斑点遍布全身，眼睛下方有着三角形的花纹。牠的眼睛有着绿色的轮廓、黄色的眼珠以及黑色的瞳孔。在牠的身体顶部有一根绿色的尖刺，围绕着牠，有着3根藤蔓一样的长长的绿色附属物，上面倾斜着有尖刺的金属圆盘。",
+  "baseStats": {
+    "values": {
+      "hp": 74,
+      "attack": 94,
+      "defense": 131,
+      "specialAttack": 54,
+      "specialDefense": 116,
+      "speed": 20
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 489
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "会挥舞３根带刺的触手来战斗。摔打钢刺时的破坏力能够粉碎巨岩。",
+        "zhHant": "會揮舞３根帶刺的觸手來戰鬥。摔打鋼刺時，其破壞力足以粉碎巨岩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "贴在洞顶上，朝下方经过的猎物射出铁刺进行袭击。",
+        "zhHant": "緊貼在洞穴的天花板上，射出鐵刺襲擊經過下方的獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "挥打３根触手，然后射出尖刺，将对手粉碎，不留痕迹。",
+        "zhHant": "揮舞３根觸手痛打並射出尖刺，使對手灰飛煙滅。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "挥打３根触手，然后射出尖刺，将对手粉碎，不留痕迹。",
+        "zhHant": "揮舞３根觸手痛打並射出尖刺，使對手灰飛煙滅。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "贴在洞顶上，朝下方经过的猎物射出铁刺进行袭击。",
+        "zhHant": "緊貼在洞穴的頂部，射出鐵刺襲擊經過下方的獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "挥打３根触手，然后射出尖刺，将对手粉碎，不留痕迹。",
+        "zhHant": "揮舞３根觸手痛打並射出尖刺，使對手灰飛煙滅。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "贴在洞顶上，朝下方经过的猎物射出铁刺进行袭击。",
+        "zhHant": "緊貼在洞穴的頂部，射出鐵刺襲擊經過下方的獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "用尖刺刺裂岩壁之后，它会用触手的尖端接触裂缝吸收营养。",
+        "zhHant": "用尖刺刺裂岩壁之後，牠會用觸手的尖端接觸裂縫吸收營養。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "拥有比钢铁还坚硬的尖刺。会利用触手上的尖刺攀附在岩壁上移动。",
+        "zhHant": "擁有比鋼鐵還堅硬的尖刺。會利用觸手上的尖刺攀附在岩壁上移動。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "种子铁球",
+        "sprite": "597Ferroseed",
+        "types": [
+          "grass",
+          "steel"
+        ],
+        "typeNames": [
+          "草",
+          "钢"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "坚果哑铃",
+        "sprite": "598Ferrothorn",
+        "types": [
+          "grass",
+          "steel"
+        ],
+        "typeNames": [
+          "草",
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 40,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "ferrothorn-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年9月1日~2020年9月30日",
+      "details": null,
+      "contextLabels": [
+        "草",
+        "钢",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年9月1日~2020年9月30日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "598Ferrothorn Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 74,
+      "attack": 94,
+      "defense": 131,
+      "specialAttack": 54,
+      "specialDefense": 116,
+      "speed": 20
+    },
+    "baseStatTotal": 489,
+    "abilityPool": [
+      "铁刺",
+      "危險預知"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "坚果哑铃",
+    "sourceName": "0598-ferrothorn.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

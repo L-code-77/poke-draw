@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "arctozolt",
+  "nationalDex": 881,
+  "pageTitle": "雷鸟海兽",
+  "names": {
+    "zh": "雷鳥海獸",
+    "ja": "パッチルドン",
+    "en": "Arctozolt"
+  },
+  "category": "化石宝可梦",
+  "types": [
+    "electric",
+    "ice"
+  ],
+  "typeNames": [
+    "电",
+    "冰"
+  ],
+  "heightM": 2.3,
+  "weightKg": 150,
+  "abilities": [
+    {
+      "name": "蓄电",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "静电",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "拨雪",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 45,
+  "baseExperience": 177,
+  "eggCycles": 35,
+  "genderCode": 255,
+  "color": "蓝",
+  "summary": "雷鸟海兽的下半身主要为浅蓝色，覆盖着冰晶，温度极低，因此上半身被冻的直流鼻涕。它的上半身组成部分和雷鸟龙的上半身组成部分是一样的，下半身则相对来说比较大，像是生活在水里的宝可梦一般有着尾部的鱼鳍，以及类似鱼类的腹鳍的脚，身体中间看起来就像是正在融化的冰块。",
+  "baseStats": {
+    "values": {
+      "hp": 90,
+      "attack": 100,
+      "defense": 90,
+      "specialAttack": 90,
+      "specialDefense": 80,
+      "speed": 55
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 505
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "它冻成冰的上半身在颤抖后可以产生电能。非常不擅长走路。",
+        "zhHant": "牠凍成冰的上半身在顫抖時可以產生電能。非常不擅長走路。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "曾经生活在古代的海边，能用身体的冰来保存食物，但由于动作太迟缓而灭绝了。",
+        "zhHant": "曾經生活在古代的海邊，能用身體的冰來保存食物，但由於動作太遲緩而滅絕了。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "雷鸟海兽",
+        "sprite": "881Arctozolt",
+        "types": [
+          "electric",
+          "ice"
+        ],
+        "typeNames": [
+          "电",
+          "冰"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "881Arctozolt Dream.png",
+    "881Arctozolt Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 90,
+      "attack": 100,
+      "defense": 90,
+      "specialAttack": 90,
+      "specialDefense": 80,
+      "speed": 55
+    },
+    "baseStatTotal": 505,
+    "abilityPool": [
+      "蓄电",
+      "静电",
+      "拨雪"
+    ],
+    "speciesTags": [
+      "fossil"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "雷鸟海兽",
+    "sourceName": "0881-arctozolt.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

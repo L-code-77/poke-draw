@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "lurantis",
+  "nationalDex": 754,
+  "pageTitle": "兰螳花",
+  "names": {
+    "zh": "蘭螳花",
+    "ja": "ラランテス",
+    "en": "Lurantis"
+  },
+  "category": "花镰宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 0.9,
+  "weightKg": 18.5,
+  "abilities": [
+    {
+      "name": "叶子防守",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "唱反调",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物"
+  ],
+  "catchRate": 75,
+  "baseExperience": 168,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "粉红",
+  "summary": "兰螳花是又像是植物又类似昆虫的宝可梦，牠的头部的上半部分是浅粉色的，而下半部分则是白色。牠有着浅红色的眼睛，两只绿色的触角，还有一块绿色的凸起呆在他们中间。上方一对类似于耳朵的红色尖端与分布于两边就像是发型一样的白色部分是牠头部的额外组件。牠有着浅红色的身体，波浪形的花纹像裙子一样围绕在牠的腰部、腹部和脖子上，牠又白又细的手臂末端有一个巨大的红色镰刀，一抹白色沿着镰刀的底部边缘处，并且尖端处是一个单独的绿色爪子。笔直而红白相间的条纹沿着腿部向下，直到小而尖的绿色的脚处。兰螳花身体和手臂的颜色与形态给了牠一种穿着长袖连衣裙的外貌，而牠的腿部也像是裤子一般。牠的背部还长着四个像翅膀一样的红色附属物，它们的尖端是白色的。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 105,
+      "defense": 90,
+      "specialAttack": 80,
+      "specialDefense": 90,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 480
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "要保持鲜艳的身体颜色，得花很多功夫。但把这个当做兴趣的爱好者也是有的。",
+        "zhHant": "要維持這鮮豔的體色，可是要花很多功夫的。但也有特殊嗜好的人把這當興趣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "从镰刀状的花瓣中放射出光束。威力大到连很厚的铁板也会一切两半。",
+        "zhHant": "從鐮刀狀的花瓣中放射光束。具有連厚厚的鐵板也能一切兩半的威力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "为了保护自己而伪装成虫宝可梦。双臂的花瓣非常锋利。",
+        "zhHant": "之所以偽裝成蟲寶可夢是為了要保護自己。雙手的花瓣非常鋒利。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "像跳舞一样将敌人劈开。因优雅的姿态理所当然地被称为最艳丽的草属性宝可梦。",
+        "zhHant": "斬斷敵人的動作就像是跳舞一般。優雅的姿態使得牠被稱為最豔麗的草屬性寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "美丽的花之宝可梦。茁壮成长的兰螳花会变得极为鲜艳。",
+        "zhHant": "美麗的花之寶可夢。長得很好的蘭螳花會鮮豔得令人瞠目。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "双臂的花瓣既薄又锋利。还能够积蓄阳光发射光束。",
+        "zhHant": "雙臂上的花瓣既輕薄又鋒利。而且還能夠收集光線來射出光束。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会用甜甜花香吸引虫宝可梦靠近，趁它们把自己当做同伴而大意时，利用镰刀夺取对方的性命。",
+        "zhHant": "會用甜甜花香吸引蟲寶可夢接近，然後趁著牠們誤以為自己是夥伴而掉以輕心時用鐮刀奪取性命。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "为保存它鲜艳的花色，需要下很多工夫。是很考验训练家细心程度的宝可梦。",
+        "zhHant": "要維持牠鮮豔的花色，需下很多工夫，是很考驗訓練家細膩程度的寶可夢。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "伪螳草",
+        "sprite": "753Fomantis",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "兰螳花",
+        "sprite": "754Lurantis",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 34,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "754Lurantis Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 105,
+      "defense": 90,
+      "specialAttack": 80,
+      "specialDefense": 90,
+      "speed": 45
+    },
+    "baseStatTotal": 480,
+    "abilityPool": [
+      "叶子防守",
+      "唱反调"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "兰螳花",
+    "sourceName": "0754-lurantis.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

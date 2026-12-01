@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "wo-chien",
+  "nationalDex": 1001,
+  "pageTitle": "古简蜗",
+  "names": {
+    "zh": "古簡蝸",
+    "ja": "チオンジェン",
+    "en": "Wo-Chien"
+  },
+  "category": "灾厄宝可梦",
+  "types": [
+    "dark",
+    "grass"
+  ],
+  "typeNames": [
+    "恶",
+    "草"
+  ],
+  "heightM": 1.5,
+  "weightKg": 74.2,
+  "abilities": [
+    {
+      "name": "灾祸之简",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 6,
+  "baseExperience": null,
+  "eggCycles": 50,
+  "genderCode": 255,
+  "color": "褐",
+  "summary": "古简蜗看起来就是一只巨大的蜗牛，它的头部及其周边覆盖着绿色的叶子，下半部分的叶子则是深绿色的。它头部的两侧各自交互缠绕着2条白色的触手，触手间的部分是它的绿色眼睛。它的背部缠绕着类似于简牍的东西。",
+  "baseStats": {
+    "values": {
+      "hp": 85,
+      "attack": 85,
+      "defense": 100,
+      "specialAttack": 95,
+      "specialDefense": 135,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 570
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "有人曾把王的恶行记于木简而因此遭到了处罚，其恨意裹上了枯叶，变成了宝可梦。",
+        "zhHant": "將王所行之惡事記於木簡而遭懲罰者的恨意裹上了枯落的葉子，變成了寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "吸取草木的能量，使周围的森林瞬间干枯，田地的农作物歉收。",
+        "zhHant": "會吸取草木的能量，使周圍的森林霎時乾枯，田地的農作物歉收。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "古简蜗",
+        "sprite": "1001Wo-Chien",
+        "types": [
+          "dark",
+          "grass"
+        ],
+        "typeNames": [
+          "恶",
+          "草"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "wo-chien-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "异色的灾祸之宝#异色的古简蜗|异色的古简蜗",
+      "levelText": "75",
+      "originalTrainer": "帕底亚",
+      "games": "ScVi",
+      "region": "所有版本",
+      "period": "2025年8月8日~2025年9月30日",
+      "details": "异色",
+      "contextLabels": [
+        "恶",
+        "草"
+      ],
+      "fields": [
+        "异色的灾祸之宝#异色的古简蜗|异色的古简蜗",
+        "75",
+        "帕底亚",
+        "ScVi",
+        "所有版本",
+        "2025年8月8日~2025年9月30日",
+        "异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "1001Wo-Chien Dream.png",
+    "1001Wo-Chien Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 85,
+      "attack": 85,
+      "defense": 100,
+      "specialAttack": 95,
+      "specialDefense": 135,
+      "speed": 70
+    },
+    "baseStatTotal": 570,
+    "abilityPool": [
+      "灾祸之简"
+    ],
+    "speciesTags": [
+      "legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "古简蜗",
+    "sourceName": "1001-wo-chien.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

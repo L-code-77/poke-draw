@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "krabby",
+  "nationalDex": 98,
+  "pageTitle": "大钳蟹",
+  "names": {
+    "zh": "大钳蟹",
+    "ja": "クラブ",
+    "en": "Krabby"
+  },
+  "category": "清水蟹宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 0.4,
+  "weightKg": 6.5,
+  "abilities": [
+    {
+      "name": "怪力钳",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "硬壳盔甲",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "强行",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中3"
+  ],
+  "catchRate": 225,
+  "baseExperience": 115,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "大钳蟹头部的上半部分和两只蟹爪为红色，其余部分为白色。它的头顶有两个突起，下颌部分有着状似牙齿的凸起。六条肢体都分节。",
+  "baseStats": {
+    "values": {
+      "hp": 30,
+      "attack": 105,
+      "defense": 90,
+      "specialAttack": 25,
+      "specialDefense": 25,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 325
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "能在海边上找到它。巨大的钳子即使断掉，今后也会再长出来。",
+        "zhHant": "能在海邊找到牠。巨大的鉗子即使斷掉也會再長出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "钳子是强力的武器，在横着走的时候也起到了保持平衡的作用。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "钳子是它强悍的武器，但在攻击时钳子偶尔会脱落。脱落后很快会长出新的来。",
+        "zhHant": "牠的鉗子是威力強大的武器，但在攻擊時偶爾會脫落。脫落後很快就會長回來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "如果危险逼近，就会从嘴里吐出泡沫包裹全身，让身体看起来更大。",
+        "zhHant": "如果危險逼近，就會從嘴裡吐出泡沫包裹全身，讓身體看起來更大。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "钳子很容易脱落。没有了钳子不知为何就会不能横着走了。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "找不到食物的时候就会吃沙子，吸取里面富含的营养。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "会在沙滩上挖洞并生活在里面。在食物稀少的沙滩上，能够看到为抢地盘而争斗的大钳蟹们。",
+        "zhHant": "會在沙灘上挖洞並生活在裡面。在食物稀少的沙灘上，能夠看到大鉗蟹們為了搶地盤而彼此爭鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "能在海边上找到它。巨大的钳子即使断掉，今后也会再长出来。",
+        "zhHant": "能在海邊找到牠。巨大的鉗子即使斷掉也會再長出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "钳子是强力的武器，在横着走的时候也起到了保持平衡的作用。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "生活在沙滩上挖的洞里面。钳子即使在战斗中脱落，也会再长出一模一样的来。",
+        "zhHant": "會在沙灘上挖洞生活。即使鉗子在戰鬥中脫落，也會再長回原樣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "如果危险逼近，就会从嘴里吐出泡沫包裹全身，让身体看起来更大。",
+        "zhHant": "如果危險逼近，就會從嘴裡吐出泡沫包裹全身，讓身體看起來更大。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "钳子很容易脱落。没有了钳子不知为何就会不能横着走了。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "生活在沙滩上挖的洞里面。钳子即使在战斗中脱落，也会再长出一模一样的来。",
+        "zhHant": "會在沙灘上挖洞生活。即使鉗子在戰鬥中脫落，也會再長回原樣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "生活在沙滩上挖的洞里面。钳子即使在战斗中脱落，也会再长出一模一样的来。",
+        "zhHant": "會在沙灘上挖洞生活。即使鉗子在戰鬥中脫落，也會再長回原樣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "如果危险逼近，就会从嘴里吐出泡沫包裹全身，让身体看起来更大。",
+        "zhHant": "如果危險逼近，就會從嘴裡吐出泡沫包裹全身，讓身體看起來更大。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "能在海边上找到它。巨大的钳子即使断掉，今后也会再长出来。",
+        "zhHant": "能在海邊找到牠。巨大的鉗子即使斷掉也會再長出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "会在沙滩上挖洞并生活在里面。在食物稀少的沙滩上，能够看到为抢地盘而争斗的大钳蟹们。",
+        "zhHant": "會在沙灘上挖洞並生活在裡面。在食物稀少的沙灘上，能夠看到大鉗蟹們為了搶地盤而彼此爭鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "钳子是它强悍的武器，但在攻击时钳子偶尔会脱落。脱落后很快会长出新的来。",
+        "zhHant": "牠的鉗子是威力強大的武器，但在攻擊時偶爾會脫落。脫落後很快就會長回來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "能在海边上找到它。巨大的钳子即使断掉，今后也会再长出来。",
+        "zhHant": "能在海邊找到牠。巨大的鉗子即使斷掉也會再長出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "如果危险逼近，就会从嘴里吐出泡沫包裹全身，让身体看起来更大。",
+        "zhHant": "如果危險逼近，就會從嘴裡吐出泡沫包裹全身，讓身體看起來更大。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "生活在沙滩上挖的洞里面。钳子即使在战斗中脱落，也会再长出一模一样的来。",
+        "zhHant": "會在沙灘上挖洞生活。即使鉗子在戰鬥中脫落，也會再長回原樣。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "大钳蟹",
+        "sprite": "098Krabby",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "巨钳蟹",
+        "sprite": "099Kingler",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 28,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "krabby-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的大钳蟹",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "GSC",
+      "region": "美版",
+      "period": "2002年11月8日~2002年11月14日",
+      "details": "蛋，金属爪",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的大钳蟹",
+        "5",
+        "主角",
+        "GSC",
+        "美版",
+        "2002年11月8日~2002年11月14日",
+        "蛋，金属爪"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "krabby-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "秘密俱乐部的大钳蟹",
+      "levelText": "15",
+      "originalTrainer": "ひみつ",
+      "games": "LPLE",
+      "region": "所有版本",
+      "period": "2019年10月04日~2019年11月14日",
+      "details": "异色",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "秘密俱乐部的大钳蟹",
+        "15",
+        "ひみつ",
+        "LPLE",
+        "所有版本",
+        "2019年10月04日~2019年11月14日",
+        "异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "098Krabby Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 30,
+      "attack": 105,
+      "defense": 90,
+      "specialAttack": 25,
+      "specialDefense": 25,
+      "speed": 50
+    },
+    "baseStatTotal": 325,
+    "abilityPool": [
+      "怪力钳",
+      "硬壳盔甲",
+      "强行"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "大钳蟹",
+    "sourceName": "0098-krabby.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

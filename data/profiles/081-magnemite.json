@@ -1,0 +1,448 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "magnemite",
+  "nationalDex": 81,
+  "pageTitle": "小磁怪",
+  "names": {
+    "zh": "小磁怪",
+    "ja": "コイル",
+    "en": "Magnemite"
+  },
+  "category": "磁铁宝可梦",
+  "types": [
+    "electric",
+    "steel"
+  ],
+  "typeNames": [
+    "电",
+    "钢"
+  ],
+  "heightM": 0.3,
+  "weightKg": 6,
+  "abilities": [
+    {
+      "name": "磁力",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "结实",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "分析",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 190,
+  "baseExperience": 89,
+  "eggCycles": 20,
+  "genderCode": 255,
+  "color": "灰",
+  "summary": "小磁怪的身体是灰色的，只有一只眼睛，位于圆球形身体的中央。它的身体左右各有一个马蹄形磁铁，磁极是相反的。它的头顶有一个大号螺丝，身体前侧有两个小号螺丝。",
+  "baseStats": {
+    "values": {
+      "hp": 25,
+      "attack": 35,
+      "defense": 70,
+      "specialAttack": 95,
+      "specialDefense": 55,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 325
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "会浮在空中移动，并从左右的组件里发射电磁波什么的。",
+        "zhHant": "會浮在空中移動，從左右兩邊的組件發射電磁波之類的東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "利用反重力悬浮在空中，会突然出现并发出电磁波一类的攻击。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "天生就拥有遮断重力的能力，可以一边发出电磁波一边在空中移动。",
+        "zhHant": "天生擁有阻斷重力的能力。會一邊發出電磁波，一邊在空中移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "有着会被电波所吸引的特性，使用宝可装置时，似乎是会被吸引到使用者身边。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "会从左右的组件里放出能够屏蔽重力的力量，所以可以浮在空中。",
+        "zhHant": "會從左右兩邊的組件放出能夠屏蔽重力的力量，所以能夠浮在空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "如果从左右的零件放出很强的电后，小磁怪的身体就可以变成很强力的磁铁。"
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "会吸附在电线上以电力为食。如果停电了就调查一下电闸吧。可能是因为上面吸附着密密麻麻的小磁怪。",
+        "zhHant": "會吸附在電線上進食電力。如果停電了就調查一下配電箱吧。也許上面正附著密密麻麻的小磁怪呢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "会从左右的组件里放出电磁波屏蔽重力浮在空中。体内的电力消失了就飞不起来了。",
+        "zhHant": "會從左右兩邊的組件放出電磁波，藉此屏蔽重力浮在空中。體內電力耗盡的話就飛不起來了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "左右两边的零件是强力的磁铁。能发出足以将半径100米以内的铁都吸引过来的强大磁力。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "会浮在空中移动，并从左右的组件里发射电磁波什么的。",
+        "zhHant": "會浮在空中移動，從左右兩邊的組件發射電磁波之類的東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "利用反重力悬浮在空中，会突然出现并发出电磁波一类的攻击。"
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "会从左右的组件里放出电磁波，从而在空中移动。是种以电力为食的宝可梦。",
+        "zhHant": "會從左右兩邊的組件發出電磁波，在空中移動。是以電力為食的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "让左右的零件越高速旋转，能放出的磁力就越强。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "有着会被电波所吸引的特性，使用宝可装置时，似乎是会被吸引到使用者身边。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "会从左右的组件里放出能够屏蔽重力的力量，所以可以浮在空中。",
+        "zhHant": "會從左右兩邊的組件放出能夠屏蔽重力的力量，所以能夠浮在空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "让左右的零件越高速旋转，能放出的磁力就越强。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "用左右的组件放出的电磁波来屏蔽重力，使自己浮在空中。",
+        "zhHant": "從左右兩邊的組件發出的電磁波能阻礙重力，使牠浮在空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会从左右的组件里放出能够屏蔽重力的力量，所以可以浮在空中。",
+        "zhHant": "會從左右兩邊的組件放出能夠屏蔽重力的力量，所以能夠浮在空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会浮在空中移动，并从左右的组件里发射电磁波什么的。",
+        "zhHant": "會浮在空中移動，從左右兩邊的組件發射電磁波之類的東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会吸附在电线上以电力为食。如果停电了就调查一下电闸吧。可能是因为上面吸附着密密麻麻的小磁怪。",
+        "zhHant": "會吸附在電線上進食電力。如果停電了就調查一下配電箱吧。也許上面正附著密密麻麻的小磁怪呢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会从左右的组件里放出电磁波屏蔽重力浮在空中。体内的电力消失了就飞不起来了。",
+        "zhHant": "會從左右兩邊的組件放出電磁波，藉此屏蔽重力浮在空中。體內電力耗盡的話就飛不起來了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "聚集在有电的地方。也会密密麻麻地贴在输送电力的铁塔等地方。",
+        "zhHant": "會群集在有電力的地方。有時還會成群緊貼在輸送電力的鐵塔等地方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "释放出电磁波，在空中飘浮。如果在吞食电力的时候触碰它，就会全身被电得噼里啪啦的。",
+        "zhHant": "釋放出電磁波，在空中飄浮。如果在牠吞食電力的時候碰牠，全身就會被電得劈哩啪啦的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "因为它时常会引发停电，所以有些发电厂会发出小磁怪讨厌的电波。",
+        "zhHant": "由於小磁怪經常引發停電，有的發電廠甚至會特地發射小磁怪討厭的電波。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "可能是因为最近的电线都被埋在了地下，所以袭击发电厂的小磁怪变多了。",
+        "zhHant": "可能是因為最近電線都埋在地下的關係，襲擊發電廠的小磁怪變得越來越多了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "天生就拥有遮断重力的能力，可以一边发出电磁波一边在空中移动。",
+        "zhHant": "天生擁有阻斷重力的能力。會一邊發出電磁波，一邊在空中移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "有时也会因为体内的电力消耗完了而掉到地面上。给它电池它就会动起来。",
+        "zhHant": "有時也會因為耗盡了體內的電力而掉落在地面上。給牠電池，牠就會再次動起來喔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "靠吃电来维持生命。会一边从左右两边的组件放射电磁波一边在空中飞行。",
+        "zhHant": "靠吞食電力維持生命。會一邊從左右的組件放射出電磁波，一邊在空中飛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会从左右的组件里放出电磁波，从而在空中移动。是种以电力为食的宝可梦。",
+        "zhHant": "會從左右兩邊的組件發出電磁波，在空中移動。是以電力為食的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "铁球上长着一只眼睛的相貌可谓惊世骇俗。据推测，它是靠着马蹄形磁铁般的双臂发出的磁力让自己保持悬浮。",
+        "zhHant": "鐵球上長著一隻眼睛的相貌可謂奇異。據推測，牠是靠著馬蹄形磁鐵般的雙臂發出的磁力讓自己保持懸浮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "用左右的组件放出的电磁波来屏蔽重力，使自己浮在空中。",
+        "zhHant": "從左右兩邊的組件發出的電磁波能阻礙重力，使牠浮在空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会浮在空中移动，并从左右的组件里发射电磁波什么的。",
+        "zhHant": "會浮在空中移動，從左右兩邊的組件發射電磁波之類的東西。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小磁怪",
+        "sprite": "081Magnemite",
+        "types": [
+          "electric",
+          "steel"
+        ],
+        "typeNames": [
+          "电",
+          "钢"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "三合一磁怪",
+        "sprite": "082Magneton",
+        "types": [
+          "electric",
+          "steel"
+        ],
+        "typeNames": [
+          "电",
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "自爆磁怪",
+        "sprite": "462Magnezone",
+        "types": [
+          "electric",
+          "steel"
+        ],
+        "typeNames": [
+          "电",
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Location",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "magnemite-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的小磁怪",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "GSC",
+      "region": "美版",
+      "period": "2002年10月4日~2002年10月10日",
+      "details": "蛋，高速移动",
+      "contextLabels": [
+        "电",
+        "钢"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的小磁怪",
+        "5",
+        "主角",
+        "GSC",
+        "美版",
+        "2002年10月4日~2002年10月10日",
+        "蛋，高速移动"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "081Magnemite Dream.png",
+    "081Magnemite Dream 2.png",
+    "081Magnemite Dream 3.png",
+    "081Magnemite Dream 4.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 25,
+      "attack": 35,
+      "defense": 70,
+      "specialAttack": 95,
+      "specialDefense": 55,
+      "speed": 45
+    },
+    "baseStatTotal": 325,
+    "abilityPool": [
+      "磁力",
+      "结实",
+      "分析"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "小磁怪",
+    "sourceName": "0081-magnemite.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "flutter-mane",
+  "nationalDex": 987,
+  "pageTitle": "振翼发",
+  "names": {
+    "zh": "振翼髮",
+    "ja": "ハバタクカミ",
+    "en": "Flutter Mane"
+  },
+  "category": "悖谬宝可梦",
+  "types": [
+    "ghost",
+    "fairy"
+  ],
+  "typeNames": [
+    "幽灵",
+    "妖精"
+  ],
+  "heightM": 1.4,
+  "weightKg": 4,
+  "abilities": [
+    {
+      "name": "古代活性",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 30,
+  "baseExperience": null,
+  "eggCycles": 50,
+  "genderCode": 255,
+  "color": "灰",
+  "summary": "振翼发乍看好似巨大的梦妖。",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 55,
+      "defense": 55,
+      "specialAttack": 135,
+      "specialDefense": 135,
+      "speed": 135
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 570
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "这只宝可梦与某本书中出现的一种叫振翼发的生物有着相似的特征。",
+        "zhHant": "與某本書裡記載的一種叫做振翼髮的生物有著相似特徵的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "它只有特征的部分与超自然杂志曾报道的翼龙的幽灵相似。",
+        "zhHant": "只有特徵長得像是超自然雜誌所報導的翼龍的幽靈。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "振翼发",
+        "sprite": "987Flutter Mane",
+        "types": [
+          "ghost",
+          "fairy"
+        ],
+        "typeNames": [
+          "幽灵",
+          "妖精"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "flutter-mane-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "COROCORO的振翼发",
+      "levelText": "75",
+      "originalTrainer": "コロコロ",
+      "games": "SV",
+      "region": "日本",
+      "period": "2024年1月15日~2024年3月14日",
+      "details": null,
+      "contextLabels": [
+        "幽灵",
+        "妖精"
+      ],
+      "fields": [
+        "COROCORO的振翼发",
+        "75",
+        "コロコロ",
+        "SV",
+        "日本",
+        "2024年1月15日~2024年3月14日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "flutter-mane-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "신여명的振翼发",
+      "levelText": "50",
+      "originalTrainer": "신여명",
+      "games": "SV",
+      "region": "世界",
+      "period": "2024年5月5日~2024年5月7日",
+      "details": "胆小，携带讲究眼镜",
+      "contextLabels": [
+        "幽灵",
+        "妖精"
+      ],
+      "fields": [
+        "신여명的振翼发",
+        "50",
+        "신여명",
+        "SV",
+        "世界",
+        "2024年5月5日~2024年5月7日",
+        "胆小，携带讲究眼镜"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "flutter-mane-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ヒュウマ的振翼发",
+      "levelText": "50",
+      "originalTrainer": "ヒュウマ",
+      "games": "SV",
+      "region": "世界",
+      "period": "2025年6月20日~2025年6月23日",
+      "details": "胆小，携带驱劲能量",
+      "contextLabels": [
+        "幽灵",
+        "妖精"
+      ],
+      "fields": [
+        "ヒュウマ的振翼发",
+        "50",
+        "ヒュウマ",
+        "SV",
+        "世界",
+        "2025年6月20日~2025年6月23日",
+        "胆小，携带驱劲能量"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "flutter-mane-event-encounter-004",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "精选特辑！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "S",
+      "region": null,
+      "period": "2024年1月26日~2024年1月29日",
+      "details": null,
+      "contextLabels": [
+        "幽灵",
+        "妖精"
+      ],
+      "fields": [
+        "S",
+        "精选特辑！",
+        "随机",
+        "2024年1月26日~2024年1月29日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "987Flutter Mane Dream.png",
+    "987Flutter Mane Dream 1.png",
+    "987Flutter Mane Dream 2.png",
+    "987Flutter Mane Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 55,
+      "defense": 55,
+      "specialAttack": 135,
+      "specialDefense": 135,
+      "speed": 135
+    },
+    "baseStatTotal": 570,
+    "abilityPool": [
+      "古代活性"
+    ],
+    "speciesTags": [
+      "paradox",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "振翼发",
+    "sourceName": "0987-flutter-mane.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "pawmot",
+  "nationalDex": 923,
+  "pageTitle": "巴布土拨",
+  "names": {
+    "zh": "巴布土撥",
+    "ja": "パーモット",
+    "en": "Pawmot"
+  },
+  "category": "押掌宝可梦",
+  "types": [
+    "electric",
+    "fighting"
+  ],
+  "typeNames": [
+    "电",
+    "格斗"
+  ],
+  "heightM": 0.9,
+  "weightKg": 41,
+  "abilities": [
+    {
+      "name": "蓄电",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "自然回复",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "铁拳",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": null,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "虽然巴布土拨平时动作慢吞吞的，但在不得不面对战斗时，会以迅雷不及掩耳的身手击溃敌人。它蓬松的体毛是蓄电池，可以储存与电动汽车等量的电力。\n{|class=\"bd-格鬥 bgl-電 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-電 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-電 bw-2\"|64px||class=\"bgwhite roundy bl-電 bw-2\"|64px||class=\"bgwhite roundy bl-電 bw-2\"|64px||class=\"bgwhite roundy bl-電 bw-2\"|64px||class=\"bgwhite roundy bl-電 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 115,
+      "defense": 70,
+      "specialAttack": 70,
+      "specialDefense": 60,
+      "speed": 105
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 490
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "虽然平时动作慢吞吞的，但在不得不面对战斗时，会以迅雷不及掩耳的身手击溃敌人。",
+        "zhHant": "雖然平時動作慢吞吞的，但在逼不得已要面對戰鬥時，會用迅雷不及掩耳的身手擊潰敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "蓬松的体毛是蓄电池。可以储存与电动汽车等量的电力。",
+        "zhHant": "膨鬆的體毛是蓄電池，可以積蓄與電動汽車等量的電力。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "布拨",
+        "sprite": "921Pawmi",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "布土拨",
+        "sprite": "922Pawmo",
+        "types": [
+          "electric",
+          "fighting"
+        ],
+        "typeNames": [
+          "电",
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 18,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "巴布土拨",
+        "sprite": "923Pawmot",
+        "types": [
+          "electric",
+          "fighting"
+        ],
+        "typeNames": [
+          "电",
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Letsgo",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "pawmot-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "夜游的巴布土拨",
+      "levelText": "20",
+      "originalTrainer": "夜游\nヨアソビ\nYOASOBI",
+      "games": "SV",
+      "region": "世界",
+      "period": "2024年3月13日~2025年2月28日",
+      "details": "雌性",
+      "contextLabels": [
+        "电",
+        "格斗"
+      ],
+      "fields": [
+        "夜游的巴布土拨",
+        "20",
+        "夜游\nヨアソビ\nYOASOBI",
+        "SV",
+        "世界",
+        "2024年3月13日~2025年2月28日",
+        "雌性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "923Pawmot Dream.png",
+    "923Pawmot Dream 1.png",
+    "923Pawmot Dream 2.png",
+    "923Pawmot Dream 3.png",
+    "923Pawmot Dream 4.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 115,
+      "defense": 70,
+      "specialAttack": 70,
+      "specialDefense": 60,
+      "speed": 105
+    },
+    "baseStatTotal": 490,
+    "abilityPool": [
+      "蓄电",
+      "自然回复",
+      "铁拳"
+    ],
+    "speciesTags": [
+      "electric-cheek-pouch",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "巴布土拨",
+    "sourceName": "0923-pawmot.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

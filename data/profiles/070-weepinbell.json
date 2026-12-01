@@ -1,0 +1,327 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "weepinbell",
+  "nationalDex": 70,
+  "pageTitle": "口呆花",
+  "names": {
+    "zh": "口呆花",
+    "ja": "ウツドン",
+    "en": "Weepinbell"
+  },
+  "category": "捕蝇宝可梦",
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "typeNames": [
+    "草",
+    "毒"
+  ],
+  "heightM": 1,
+  "weightKg": 6.4,
+  "abilities": [
+    {
+      "name": "叶绿素",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "贪吃鬼",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物"
+  ],
+  "catchRate": 120,
+  "baseExperience": 151,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "口呆花是看上去和植物毫无分别的宝可梦。它黄色的喇叭头部十分大，嘴巴也随之增大。它有一个褐色的尾钩，两片叶子长在黄色的花的两侧。它长着圆圆的黑色大眼珠，额头上增多了3个深黄色斑点。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 90,
+      "defense": 50,
+      "specialAttack": 85,
+      "specialDefense": 45,
+      "speed": 55
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 390
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "叶子部分会变成刀刃切割对手。嘴里会吐出可溶化万物的液体。",
+        "zhHant": "葉子部分會變成刀刃斬斷對手。還會從口中吐出可融化萬物的液體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "首先会吐出有毒的粉末，让对手停止行动后，会用溶解液解决对手。",
+        "zhHant": "會先吐出有毒的粉末，讓對手停止行動後，再用溶解液解決對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "它在肚子饿的时候会吞掉周围会动的东西，分泌溶解液让其致命。",
+        "zhHant": "肚子餓的時候會把周圍會動的東西全都吞下去，然後用溶解液致其於死地。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "因为它也能分泌出让溶解液无效的液体，所以自身不会被溶解。",
+        "zhHant": "由於牠同時也會分泌消除溶解液效果的液體，因此自己不會被溶化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "用锋利的叶子将比嘴还大的猎物切碎，然后一点不留地全部吃掉。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "肚子饿的时候就会发射锋利的叶子。运气不好被切断的话则会当作诱饵。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "到了晚上就会用尾钩挂在树枝上睡觉。如果睡相不好，早上就会掉到地上哦。",
+        "zhHant": "到了晚上就會用臀部的鉤子掛在樹枝上睡覺。如果睡相不好，早上就會掉到地上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "叶子部分会变成刀刃切割对手。嘴里会吐出可溶化万物的液体。",
+        "zhHant": "葉子部分會變成刀刃斬斷對手。還會從口中吐出可融化萬物的液體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "首先会吐出有毒的粉末，让对手停止行动后，会用溶解液解决对手。",
+        "zhHant": "會先吐出有毒的粉末，讓對手停止行動後，再用溶解液解決對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "看上去和植物毫无分别的宝可梦。会向疏忽靠近的猎物喷出有毒的粉末来捕捉对方。",
+        "zhHant": "酷似植物的寶可夢。會向不經意靠近自己的獵物撒出毒粉來捕捉對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "因为它也能分泌出让溶解液无效的液体，所以自身不会被溶解。",
+        "zhHant": "由於牠同時也會分泌消除溶解液效果的液體，因此自己不會被溶化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "用锋利的叶子将比嘴还大的猎物切碎，然后一点不留地全部吃掉。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "看上去和植物毫无分别的宝可梦。会向疏忽靠近的猎物喷出有毒的粉末来捕捉对方。",
+        "zhHant": "酷似植物的寶可夢。會向不經意靠近自己的獵物撒出毒粉來捕捉對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "看上去和植物毫无分别的宝可梦。会向疏忽靠近的猎物喷出有毒的粉末来捕捉对方。",
+        "zhHant": "酷似植物的寶可夢。會向不經意靠近自己的獵物撒出毒粉來捕捉對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "叶子部分会变成刀刃切割对手。嘴里会吐出可溶化万物的液体。",
+        "zhHant": "葉子部分會變成刀刃斬斷對手。還會從口中吐出可融化萬物的液體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "首先会吐出有毒的粉末，让对手停止行动后，会用溶解液解决对手。",
+        "zhHant": "會先吐出有毒的粉末，讓對手停止行動後，再用溶解液解決對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "到了晚上就会用尾钩挂在树枝上睡觉。如果睡相不好，早上就会掉到地上哦。",
+        "zhHant": "到了晚上就會用臀部的鉤子掛在樹枝上睡覺。如果睡相不好，早上就會掉到地上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "它在肚子饿的时候会吞掉周围会动的东西，分泌溶解液让其致命。",
+        "zhHant": "肚子餓的時候會把周圍會動的東西全都吞下去，然後用溶解液致其於死地。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "看上去和植物毫无分别的宝可梦。会向疏忽靠近的猎物喷出有毒的粉末来捕捉对方。",
+        "zhHant": "酷似植物的寶可夢。會向不經意靠近自己的獵物撒出毒粉來捕捉對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "因为它也能分泌出让溶解液无效的液体，所以自身不会被溶解。",
+        "zhHant": "由於牠同時也會分泌消除溶解液效果的液體，因此自己不會被溶化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "叶子部分会变成刀刃切割对手。嘴里会吐出可溶化万物的液体。",
+        "zhHant": "葉子部分會變成刀刃斬斷對手。還會從口中吐出可融化萬物的液體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "首先会吐出有毒的粉末，让对手停止行动后，会用溶解液解决对手。",
+        "zhHant": "會先吐出有毒的粉末，讓對手停止行動後，再用溶解液解決對手。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "喇叭芽",
+        "sprite": "069Bellsprout",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "口呆花",
+        "sprite": "070Weepinbell",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 21,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "大食花",
+        "sprite": "071Victreebel",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "070Weepinbell Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 90,
+      "defense": 50,
+      "specialAttack": 85,
+      "specialDefense": 45,
+      "speed": 55
+    },
+    "baseStatTotal": 390,
+    "abilityPool": [
+      "叶绿素",
+      "贪吃鬼"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "口呆花",
+    "sourceName": "0070-weepinbell.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

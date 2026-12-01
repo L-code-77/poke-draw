@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f1ea">
+  <meta name="description" content="宝可梦卡牌：收录全国图鉴、地区卡包、属性卡包、随机能力数据与活动赠送记录的宝可梦卡包抽取应用。">
+  <title>宝可梦卡牌 · 卡包抽取</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css?v=20261202-19">
+  <link rel="stylesheet" href="./theme-100b.css?v=20261202-19">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="主导航">
+      <a class="brand" href="#home" aria-label="回到开包页面">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none">
+            <circle cx="20" cy="20" r="14.5" stroke="currentColor" stroke-width="2.2"/>
+            <path d="M5.8 20h28.4" stroke="currentColor" stroke-width="2.2"/>
+            <circle cx="20" cy="20" r="5.1" fill="#f5e6bc" stroke="currentColor" stroke-width="2.2"/>
+            <circle cx="20" cy="20" r="2" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-copy">
+          <strong>宝可梦卡牌</strong>
+          <small>POKÉMON CARD PACKS</small>
+        </span>
+      </a>
+
+      <nav class="primary-nav">
+        <button class="nav-item is-active" type="button" data-route="home" aria-current="page">
+          <span data-icon="sparkles"></span>
+          <span>开包</span>
+          <kbd>01</kbd>
+        </button>
+        <button class="nav-item" type="button" data-route="binder">
+          <span data-icon="collection"></span>
+          <span>图鉴</span>
+          <kbd>02</kbd>
+        </button>
+        <button class="nav-item" type="button" data-route="trophies">
+          <span data-icon="trophy"></span>
+          <span>勋章</span>
+          <kbd>03</kbd>
+        </button>
+        <button class="nav-item" type="button" data-route="market">
+          <span data-icon="store"></span>
+          <span>补给站</span>
+          <kbd>04</kbd>
+        </button>
+      </nav>
+
+      <div class="sidebar-collection">
+        <div class="sidebar-collection__head">
+          <span>图鉴进度</span>
+          <strong id="sidebarDexCount">0 / 1025</strong>
+        </div>
+        <div class="progress-track" aria-hidden="true"><i id="sidebarDexBar"></i></div>
+          <p id="sidebarRarest">等待第一张卡牌</p>
+      </div>
+
+      <div class="sidebar-foot">
+        <button class="text-button" type="button" id="aboutButton">
+          <span data-icon="info"></span>
+          关于卡包系统
+        </button>
+        <p>非官方同人交互演示</p>
+      </div>
+    </aside>
+
+    <main class="app-main">
+      <header class="topbar">
+        <div class="topbar-title">
+          <span class="eyebrow" id="routeEyebrow">TODAY'S DRAW</span>
+          <h2 id="routeTitle">开包</h2>
+        </div>
+        <div class="topbar-actions">
+          <div class="level-chip" title="探索等级与经验">
+            <span data-icon="sparkles"></span>
+            <strong id="topLevelValue">Lv.1</strong>
+            <small id="topLevelXp">0 / 10 XP</small>
+          </div>
+          <button class="icon-button" type="button" id="oddsButton" aria-label="查看概率" title="查看概率">
+            <span data-icon="info"></span>
+          </button>
+          <button class="icon-button" type="button" id="soundButton" aria-label="关闭音效" title="关闭音效">
+            <span data-icon="sound"></span>
+          </button>
+        </div>
+      </header>
+
+      <section class="page page-home is-active" data-page="home" aria-labelledby="homeTitle">
+        <div class="home-layout">
+          <section class="draw-stage">
+            <div class="draw-heading">
+              <span class="section-kicker">第 <b id="levelNumber">1</b> 章 · 宝可梦卡包</span>
+              <h1 id="homeTitle"><span>今天，</span>会遇见谁？</h1>
+              <p>每一次开封，都会让未知的伙伴留下名字。</p>
+            </div>
+
+            <div class="level-meter" aria-label="收藏等级进度">
+              <div class="level-copy">
+                <span>探索等级 <strong id="levelValue">Lv.1</strong></span>
+                <span id="levelProgressText">0 / 10 XP · 升级发随机卡包</span>
+              </div>
+              <div class="progress-track"><i id="levelProgressBar"></i></div>
+            </div>
+
+            <div class="pack-display">
+              <canvas class="stage-particles" id="stageParticles" aria-hidden="true"></canvas>
+              <span class="pack-orbit pack-orbit--one" aria-hidden="true"></span>
+              <span class="pack-orbit pack-orbit--two" aria-hidden="true"></span>
+              <div class="pack-shadow" aria-hidden="true"></div>
+              <button class="pack-object" id="packObject" type="button" aria-label="打开当前卡包">
+                <span class="pack-plastic pack-plastic--top" aria-hidden="true"></span>
+                <span class="pack-plastic pack-plastic--bottom" aria-hidden="true"></span>
+                <span class="pack-foil" aria-hidden="true"></span>
+                <span class="pack-grid" aria-hidden="true"></span>
+                <span class="pack-header">
+                  <span class="pack-series" id="packSeries">POKÉMON CARD PACKS</span>
+                  <span class="pack-edition" id="packEdition">NO. 01</span>
+                </span>
+                <span class="pack-emblem" aria-hidden="true">
+                  <svg viewBox="0 0 64 64" fill="none">
+                    <circle cx="32" cy="32" r="23" stroke="currentColor" stroke-width="2"/>
+                    <circle cx="32" cy="32" r="11" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2 4"/>
+                    <path d="M32 8v10M32 46v10M8 32h10M46 32h10" stroke="currentColor" stroke-width="1.5"/>
+                    <path d="m32 21 3.1 7.9 8 3.1-8 3.1L32 43l-3.1-7.9-8-3.1 8-3.1L32 21Z" fill="currentColor"/>
+                  </svg>
+                </span>
+                <span class="pack-cover-mount" id="packCoverMount" aria-hidden="true"></span>
+                <span class="pack-title">
+                  <small id="packKicker">POKÉMON CARD PACKS</small>
+                  <strong id="packName">宝可梦卡包</strong>
+                  <em id="packTagline">从关都到帕底亚</em>
+                </span>
+                <span class="pack-tear" id="packTear" aria-hidden="true">
+                  <i></i>
+                  <span>从顶端下拉</span>
+                </span>
+              </button>
+            </div>
+
+            <div class="pack-controls">
+              <div class="pack-action-row">
+                <div class="pack-summary">
+                  <strong id="packPrice">正在读取库存</strong>
+                </div>
+                <button class="primary-action" type="button" id="openPackButton">
+                  <span data-icon="unlock"></span>
+                  <span id="openPackLabel">撕开封条</span>
+                  <span data-icon="arrowRight"></span>
+                </button>
+              </div>
+              <div class="pack-tray">
+                <div class="pack-tray__head">
+                  <span>可开启卡包</span>
+                </div>
+                <div class="pack-selector" id="packSelector" aria-label="选择卡包系列"></div>
+              </div>
+              <p class="pack-hint" id="packHint">从卡包顶端向下拖动，或直接点击开包</p>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="page page-result" data-page="result" aria-labelledby="resultTitle" hidden>
+        <div class="result-shell">
+          <div class="result-toolbar">
+            <button class="back-button" type="button" id="resultBack">
+              <span data-icon="arrowLeft"></span>
+              返回开包
+            </button>
+            <span class="result-counter" id="resultCounter">NEW ENCOUNTER</span>
+            <button class="icon-button favorite-button" type="button" id="favoriteButton" aria-label="收藏这张卡" aria-pressed="false">
+              <span data-icon="heart"></span>
+            </button>
+          </div>
+          <div class="result-progress" id="resultProgress"></div>
+          <div class="result-pack-cards" id="resultPackCards" aria-label="本包获得的卡牌" hidden></div>
+
+          <div class="result-heading">
+            <span class="section-kicker" id="resultRarityLabel">稀有相遇</span>
+            <h1 id="resultTitle">新伙伴出现了</h1>
+            <p id="resultFlavor">在卡包被打开的地方，新的故事开始了。</p>
+          </div>
+
+          <div class="result-content">
+            <div class="result-card-stage" id="resultCardStage">
+              <span class="result-aura" aria-hidden="true"></span>
+              <div class="card-mount" id="resultCardMount"></div>
+              <div class="result-iv-panel" id="resultIvPanel"></div>
+              <div class="result-facts" id="resultFacts"></div>
+            </div>
+            <aside class="result-notes">
+              <button class="primary-action primary-action--wide" type="button" id="againButton">
+                <span data-icon="sparkles"></span>
+                <span id="againLabel">再来一包</span>
+                <span data-icon="arrowRight"></span>
+              </button>
+              <button class="secondary-action result-icon-action" type="button" id="resultDetailButton"
+                aria-label="查看完整卡牌资料" title="查看完整卡牌资料">
+                <span data-icon="collection"></span>
+              </button>
+              <button class="secondary-action result-icon-action" type="button" id="shareButton"
+                aria-label="复制卡牌信息" title="复制卡牌信息">
+                <span data-icon="copy"></span>
+              </button>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="page page-binder" data-page="binder" aria-labelledby="binderTitle" hidden>
+        <div class="page-heading page-heading--split">
+          <div>
+            <span class="section-kicker">PERSONAL COLLECTION</span>
+            <h1 id="binderTitle">卡牌图鉴</h1>
+            <p id="binderSubtitle">每一张卡，都是一次相遇留下的证据。</p>
+          </div>
+          <div class="heading-stat">
+            <strong id="binderCount">0</strong>
+            <span>已发现伙伴</span>
+          </div>
+        </div>
+
+        <div class="binder-toolbar">
+          <label class="search-field">
+            <span data-icon="search"></span>
+            <input id="binderSearch" type="search" placeholder="搜索宝可梦、招式或地区" autocomplete="off">
+          </label>
+          <div class="segmented-control" aria-label="收藏筛选">
+            <button type="button" class="is-active" data-collection-filter="all" aria-pressed="true">全部</button>
+            <button type="button" data-collection-filter="favorites" aria-pressed="false">已收藏</button>
+          </div>
+        </div>
+
+        <div class="filter-row">
+          <div class="filter-chips" id="typeFilters" aria-label="属性筛选"></div>
+          <div class="filter-chips" id="rarityFilters" aria-label="稀有度筛选"></div>
+        </div>
+
+        <div class="binder-grid" id="binderGrid"></div>
+      </section>
+
+      <section class="page page-trophies" data-page="trophies" aria-labelledby="trophyTitle" hidden>
+        <div class="page-heading page-heading--split">
+          <div>
+            <span class="section-kicker">COLLECTION MILESTONES</span>
+            <h1 id="trophyTitle">探索勋章</h1>
+            <p>把偶然的相遇，变成可以回看的旅程。</p>
+          </div>
+          <div class="heading-stat">
+            <strong id="trophyUnlocked">0 / 8</strong>
+            <span>已解锁勋章</span>
+          </div>
+        </div>
+
+        <div class="trophy-overview">
+          <div class="overview-stat">
+            <span>累计开包</span>
+            <strong id="totalPulls">0</strong>
+          </div>
+          <div class="overview-stat">
+            <span>卡牌总数</span>
+            <strong id="totalCards">0</strong>
+          </div>
+          <div class="overview-stat">
+            <span>最高稀有度</span>
+            <strong id="bestRarity">—</strong>
+          </div>
+          <div class="overview-stat">
+            <span>连续相遇</span>
+            <strong id="currentStreak">0</strong>
+          </div>
+        </div>
+
+        <div class="trophy-list" id="trophyList"></div>
+      </section>
+
+      <section class="page page-market" data-page="market" aria-labelledby="marketTitle" hidden>
+        <div class="page-heading page-heading--split">
+          <div>
+            <span class="section-kicker">DAILY SUPPLY</span>
+            <h1 id="marketTitle">卡包补给站</h1>
+            <p>每 10 分钟轮换四份免费卡包，领取后加入开包库存。</p>
+          </div>
+          <div class="heading-stat">
+            <strong id="shopTimer">--:--</strong>
+            <span>距免费刷新</span>
+          </div>
+        </div>
+
+        <section class="daily-supply">
+          <div class="daily-supply__copy">
+            <span class="daily-badge">FREE ROTATION</span>
+            <h2>本期免费补给</h2>
+            <p>补给站每 10 分钟刷新四个卡包。全部免费领取，领取后永久加入开包库存。</p>
+            <div class="daily-timer" id="dailyTimer">正在同步补给站</div>
+          </div>
+          <div class="daily-pack-art" aria-hidden="true">
+            <span>补</span>
+            <i></i>
+          </div>
+          <button class="primary-action" type="button" data-route="home">
+            <span data-icon="unlock"></span>
+            前往开包
+          </button>
+        </section>
+
+        <div class="section-heading section-heading--market">
+          <span>本期轮换</span>
+          <small id="ownedPackSummary">0 / 4 已领取</small>
+        </div>
+        <div class="market-grid" id="marketGrid"></div>
+      </section>
+    </main>
+
+    <nav class="mobile-dock" aria-label="移动端主导航">
+      <button class="dock-item is-active" type="button" data-route="home" aria-current="page">
+        <span data-icon="sparkles"></span>
+        <span>开包</span>
+      </button>
+      <button class="dock-item" type="button" data-route="binder">
+        <span data-icon="collection"></span>
+        <span>图鉴</span>
+      </button>
+      <button class="dock-item" type="button" data-route="trophies">
+        <span data-icon="trophy"></span>
+        <span>勋章</span>
+      </button>
+      <button class="dock-item" type="button" data-route="market">
+        <span data-icon="store"></span>
+        <span>补给</span>
+      </button>
+    </nav>
+  </div>
+
+  <canvas id="fxCanvas" aria-hidden="true"></canvas>
+  <div class="draw-flash" id="drawFlash" aria-hidden="true"></div>
+  <div class="result-ceremony" id="resultCeremony" aria-hidden="true">
+    <span class="result-ceremony__dim"></span>
+    <span class="result-ceremony__rays"></span>
+    <span class="result-ceremony__ring"></span>
+    <span class="result-ceremony__spark result-ceremony__spark--one"></span>
+    <span class="result-ceremony__spark result-ceremony__spark--two"></span>
+    <span class="result-ceremony__spark result-ceremony__spark--three"></span>
+    <div class="result-ceremony__word" id="resultCeremonySplash">
+      <b id="resultCeremonySplashWord">SSR</b>
+      <small id="resultCeremonySplashLabel">超稀有</small>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <dialog id="levelRewardDialog" class="level-reward-dialog">
+    <button class="icon-button level-reward-dialog__close" type="button" data-close-dialog aria-label="关闭升级奖励">
+      <span data-icon="close"></span>
+    </button>
+    <div class="level-reward-dialog__glow" aria-hidden="true"></div>
+    <div class="level-reward-dialog__body">
+      <span class="level-reward-dialog__icon"><span data-icon="gift"></span></span>
+      <span class="section-kicker">LEVEL UP REWARD</span>
+      <h2>探索等级提升</h2>
+      <p id="levelRewardCopy">新的卡包已经加入库存。</p>
+      <div class="level-reward-packs" id="levelRewardPacks"></div>
+      <button class="primary-action primary-action--wide" type="button" data-close-dialog>
+        <span data-icon="sparkles"></span>
+        <span>收下奖励</span>
+        <span data-icon="arrowRight"></span>
+      </button>
+    </div>
+  </dialog>
+
+  <dialog id="infoDialog">
+    <div class="dialog-head">
+      <div>
+        <span class="section-kicker">CARD ODDS</span>
+        <h2 id="infoDialogTitle">抽取概率</h2>
+      </div>
+      <button class="icon-button" type="button" data-close-dialog aria-label="关闭">
+        <span data-icon="close"></span>
+      </button>
+    </div>
+    <div class="dialog-body" id="infoDialogBody"></div>
+  </dialog>
+
+  <dialog id="cardDialog" class="card-dialog">
+    <div class="dialog-head">
+      <div>
+        <span class="section-kicker">CARD RECORD</span>
+        <h2 id="cardDialogTitle">卡牌详情</h2>
+      </div>
+      <button class="icon-button" type="button" data-close-dialog aria-label="关闭">
+        <span data-icon="close"></span>
+      </button>
+    </div>
+    <div class="card-dialog-body" id="cardDialogBody"></div>
+  </dialog>
+
+  <script type="module" src="./app.js?v=20261202-19"></script>
+</body>
+</html>

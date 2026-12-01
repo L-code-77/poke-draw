@@ -1,0 +1,423 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "rapidash",
+  "nationalDex": 78,
+  "pageTitle": "烈焰马",
+  "names": {
+    "zh": "烈焰马",
+    "ja": "ギャロップ",
+    "en": "Rapidash"
+  },
+  "category": "火马宝可梦",
+  "types": [
+    "fire"
+  ],
+  "typeNames": [
+    "火"
+  ],
+  "heightM": 1.7,
+  "weightKg": 95,
+  "abilities": [
+    {
+      "name": "逃跑",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "引火",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "火焰之躯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 60,
+  "baseExperience": 192,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "烈焰马是马外形的宝可梦。它的身材比小火马高大了不少，通体淡黄色，从头顶沿着脊背至马尾长着熊熊燃烧的火焰鬃毛。它的头顶上生出了一根类似于独角的物体，眼睛呈火红色。伽勒尔烈焰马的头顶尾巴和四肢都长着粉紫色和淡蓝色的长鬃毛，身体白色，眼睛为淡蓝色，其身姿更接近于独角兽。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 100,
+      "defense": 70,
+      "specialAttack": 80,
+      "specialDefense": 80,
+      "speed": 105
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 500
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "时速最高可以达到240千米。火焰熊熊燃烧着，用和新干线一样的速度赶超牠。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "如果看到快速移动的物体，它就会想要前去较量一番，并用猛烈的速度开始追赶。",
+        "zhHant": "如果看到快速移動的物體，牠就會想要較量一番，用猛烈的速度開始追趕。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "总之就是喜欢跑步。如果发现有谁跑得比自己更快，就会用尽全力去追赶。",
+        "zhHant": "非常喜愛奔跑，只要看見跑得比自己快的東西，就會立刻全速追上去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "飞奔的时候四足几乎不着地，用这种速度移动。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "加速力非常强劲。只跑出十步就可以达到最高时速240千米。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "总之最喜欢跑步，速度涨上来之后，鬃毛会飘的更长。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "虽然平时会很悠闲地在原野上到处乱跑，但一旦认真起来，鬃毛上的火焰便会燃烧，会以２４０公里的时速开始奔跑。",
+        "zhHant": "雖然平時總是悠閒地在原野上到處跑，但一旦認真起來，鬃毛上的火焰就會燃燒，以２４０公里的時速開始奔馳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "时速最高可以达到240千米。火焰熊熊燃烧着，用和新干线一样的速度赶超牠。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "如果看到快速移动的物体，它就会想要前去较量一番，并用猛烈的速度开始追赶。",
+        "zhHant": "如果看到快速移動的物體，牠就會想要較量一番，用猛烈的速度開始追趕。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "奔跑时速为２４０公里。鬃毛上的火焰会剧烈燃烧，能像箭一样地飞驰而去。",
+        "zhHant": "奔跑時速高達２４０公里。鬃毛上的火焰會劇烈燃燒，能像箭一般地飛馳而去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "拥有非凡的加速能力，一旦开始奔跑，只需１０步就能达到最高速度。",
+        "zhHant": "擁有一旦開始奔跑，只需１０步即可達到最高速度的強烈加速力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "全力奔跑时，燃烧着的鬃毛会闪闪发光，看起来更加漂亮。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "飞奔的时候四足几乎不着地，用这种速度移动。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "加速力非常强劲。只跑出十步就可以达到最高时速240千米。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "全力奔跑时，燃烧着的鬃毛会闪闪发光，看起来更加漂亮。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "全力奔跑时，燃烧着的鬃毛会闪闪发光，看起来更加漂亮。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "如果看到快速移动的物体，它就会想要前去较量一番，并用猛烈的速度开始追赶。",
+        "zhHant": "如果看到快速移動的物體，牠就會想要較量一番，用猛烈的速度開始追趕。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "奔跑时速为２４０公里。鬃毛上的火焰会剧烈燃烧，能像箭一样地飞驰而去。",
+        "zhHant": "奔跑時速高達２４０公里。鬃毛上的火焰會劇烈燃燒，能像箭一般地飛馳而去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "虽然平时会很悠闲地在原野上到处乱跑，但一旦认真起来，鬃毛上的火焰便会燃烧，会以２４０公里的时速开始奔跑。",
+        "zhHant": "雖然平時總是悠閒地在原野上到處跑，但一旦認真起來，鬃毛上的火焰就會燃燒，以２４０公里的時速開始奔馳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "总之就是喜欢跑步。如果发现有谁跑得比自己更快，就会用尽全力去追赶。",
+        "zhHant": "非常喜愛奔跑，只要看見跑得比自己快的東西，就會立刻全速追上去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "任由燃烧的鬃毛随风飘扬，以每小时２４０公里的速度在大草原自由地驰骋。",
+        "zhHant": "任由燃燒的鬃毛隨風飄揚，以每小時２４０公里的速度在大草原上自在奔馳。",
+        "plain": "（伽勒尔的样子）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "奔跑速度最快的烈焰马会成为首领，决定族群前往的地点和奔跑速度。",
+        "zhHant": "奔跑速度最快的烈焰馬會成為首領，決定族群前往的地點和奔跑速度。",
+        "plain": "（伽勒尔的样子）"
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "奔跑时速为２４０公里。鬃毛上的火焰会剧烈燃烧，能像箭一样地飞驰而去。",
+        "zhHant": "奔跑時速高達２４０公里。鬃毛上的火焰會劇烈燃燒，能像箭一般地飛馳而去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "拥有非凡的加速能力，一旦开始奔跑，只需１０步就能达到最高速度。",
+        "zhHant": "擁有一旦開始奔跑，只需１０步即可達到最高速度的強烈加速力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "闪耀着火焰鬃毛向前奔驰的模样如同离弦的飞箭般迅疾。神骏无比的它只需一天半的功夫就能横越整个洗翠大地。",
+        "zhHant": "閃耀著火焰鬃毛向前奔馳的模樣如同離弦的飛箭般迅疾。神駿無比的牠只需一天半的功夫就能橫越整個洗翠大地。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小火马",
+        "sprite": "077Ponyta",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "烈焰马",
+        "sprite": "078Rapidash",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 40,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "rapidash-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦邮票的烈焰马",
+      "levelText": "40",
+      "originalTrainer": "？",
+      "games": "RGB",
+      "region": "日版",
+      "period": "1998年8月",
+      "details": "聚宝功，携带银色叶子*",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "宝可梦邮票的烈焰马",
+        "40",
+        "？",
+        "RGB",
+        "日版",
+        "1998年8月",
+        "聚宝功，携带银色叶子*"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "rapidash-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年12月1日~2020年12月24日\n2020年12月28日~2020年12月31日",
+      "details": null,
+      "contextLabels": [
+        "火",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年12月1日~2020年12月24日\n2020年12月28日~2020年12月31日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "rapidash-event-encounter-003",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SW",
+      "region": null,
+      "period": "2020年3月19日~2020年3月25日",
+      "details": "伽勒尔的样子",
+      "contextLabels": [
+        "火",
+        "超极巨化"
+      ],
+      "fields": [
+        "SW",
+        "旷野地带新闻",
+        "否",
+        "2020年3月19日~2020年3月25日",
+        "伽勒尔的样子"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "078Rapidash.png",
+    "078Rapidash-Galar.png",
+    "078Rapidash Dream.png",
+    "078Rapidash Dream 1.png",
+    "078Rapidash-Galar Dream.png",
+    "078Rapidash-Galar Dream 1.png",
+    "078Rapidash-Galar Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 100,
+      "defense": 70,
+      "specialAttack": 80,
+      "specialDefense": 80,
+      "speed": 105
+    },
+    "baseStatTotal": 500,
+    "abilityPool": [
+      "逃跑",
+      "引火",
+      "火焰之躯"
+    ],
+    "speciesTags": [
+      "regional-form",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "烈焰马",
+    "sourceName": "0078-rapidash.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

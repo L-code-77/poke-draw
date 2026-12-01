@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "kubfu",
+  "nationalDex": 891,
+  "pageTitle": "熊徒弟",
+  "names": {
+    "zh": "熊徒弟",
+    "ja": "ダクマ",
+    "en": "Kubfu"
+  },
+  "category": "拳法宝可梦",
+  "types": [
+    "fighting"
+  ],
+  "typeNames": [
+    "格斗"
+  ],
+  "heightM": 0.6,
+  "weightKg": 12,
+  "abilities": [
+    {
+      "name": "精神力",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": 77,
+  "eggCycles": 120,
+  "genderCode": 31,
+  "color": "灰",
+  "summary": "熊徒弟从外表看起来就像是双足站立的小熊，它的毛发偏向米色，眼神看起来很坚毅，它的身上有着白色的花纹，主要集中在头部的位置以及胸部上方的位置，头部的后面也垂着白色的毛发，这让熊徒弟看起来就像是系着一条白色的头巾。拉紧头上又白又长的体毛，就会变得斗气势高昂，并从丹田涌出力量。它的爪子是黑色的，脚部的爪子向上翘起，且比较锋利。它的下腹部有着能产生“格斗能量”的器官，会通过独特的呼吸法和集中精神来增强自身的能力，迎接对战。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 90,
+      "defense": 60,
+      "specialAttack": 53,
+      "specialDefense": 50,
+      "speed": 72
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 385
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "日积月累地进行艰苦锻炼，认真钻研招式。进化后的样子会根据所习得的招式不同而改变。",
+        "zhHant": "藉由累積嚴苛的鍛鍊來磨練招式。進化後的樣子會根據牠領會的招式而不同。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "拉紧头上又白又长的体毛，就会变得气势高昂，并从丹田涌出力量。",
+        "zhHant": "拉緊頭上又白又長的體毛就會變得氣勢高昂，並且由丹田湧出力量。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "熊徒弟",
+        "sprite": "891Kubfu",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格鬥"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "武道熊師",
+        "sprite": "892Urshifu-Single Strike",
+        "types": [
+          "fighting",
+          "dark"
+        ],
+        "typeNames": [
+          "格鬥",
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Other",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "891Kubfu Dream.png",
+    "891Kubfu Dream 1.png",
+    "891Kubfu Dream 2.png",
+    "891Kubfu Dream 3.png",
+    "891Kubfu Dream 4.png",
+    "891Kubfu Dream 5.png",
+    "891Kubfu Dream 6.png",
+    "891Kubfu Dream 7.png",
+    "891Kubfu Dream 8.png",
+    "891Kubfu Dream 9.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 90,
+      "defense": 60,
+      "specialAttack": 53,
+      "specialDefense": 50,
+      "speed": 72
+    },
+    "baseStatTotal": 385,
+    "abilityPool": [
+      "精神力"
+    ],
+    "speciesTags": [
+      "legendary"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "熊徒弟",
+    "sourceName": "0891-kubfu.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

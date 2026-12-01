@@ -1,0 +1,226 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "dewott",
+  "nationalDex": 502,
+  "pageTitle": "双刃丸",
+  "names": {
+    "zh": "双刃丸",
+    "ja": "フタチマル",
+    "en": "Dewott"
+  },
+  "category": "修行宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 0.8,
+  "weightKg": 24.5,
+  "abilities": [
+    {
+      "name": "激流",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "硬壳盔甲",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 145,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "双刃丸是酷似忍者般的水属性宝可梦。说牠酷似忍者是因为牠有着类似手刃般的扇贝贝。牠有着白色的猫一般的胡须，类似于大尾狸更小一点的梭状尾巴以及如同小丑般小小的椭圆红色鼻子。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 75,
+      "defense": 60,
+      "specialAttack": 83,
+      "specialDefense": 60,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 413
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "通过严格的修炼，将使用２片扇贝贝的刀法运用得行云流水。",
+        "zhHant": "如同行雲流水的刀法般運用兩片扇貝貝的招式是經過嚴格的修練才學會的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "每只双刃丸的扇贝贝招式都有所不同。很注重扇貝貝的保养。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "经过严格的修炼后，每只双刃丸都会学会不同套路的扇贝贝刀法。",
+        "zhHant": "經過嚴格的修練後，每隻雙刃丸都能學會不同套路的扇貝貝刀法。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "通过严格的修炼，将使用２片扇贝贝的刀法运用得行云流水。",
+        "zhHant": "如同行雲流水的刀法般運用兩片扇貝貝的招式是經過嚴格的修練才習得的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "经过严格的修炼后，每只双刃丸都会习得不同套路的扇贝贝刀法。",
+        "zhHant": "經過嚴格的修練後，每隻雙刃丸都能習得不同套路的扇貝貝刀法。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "通过严格的修炼，将使用２片扇贝贝的刀法运用得行云流水。",
+        "zhHant": "如同行雲流水的刀法般運用兩片扇貝貝的招式是經過嚴格的修練才習得的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "经过严格的修炼后，每只双刃丸都会习得不同套路的扇贝贝刀法。",
+        "zhHant": "經過嚴格的修練後，每隻雙刃丸都能習得不同套路的扇貝貝刀法。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "或许是拜平日的锻炼所赐，运用两枚扇贝贝刀的高超技术令剑豪也甘拜下风。",
+        "zhHant": "或許是拜平日的鍛鍊所賜，運用兩枚扇貝貝刀的高超技術能令劍豪也甘拜下風。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "它将２枚扇贝贝运用得行云流水的动作，据说被人们当作了剑术的范本。",
+        "zhHant": "據說那行雲流水般地運用兩枚扇貝貝的動作，被人們做為劍術的範本。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "它性情勤勉，严以律己。会通过踏踏实实地反复练习来掌握运用扇贝贝的技巧。",
+        "zhHant": "性情勤勉，嚴以律己。會透過紮實的反覆練習，學成運用扇貝貝的刀法。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "水水獭",
+        "sprite": "501Oshawott",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "双刃丸",
+        "sprite": "502Dewott",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 17,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "大剑鬼",
+        "sprite": "503Samurott",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "502Dewott Dream.png",
+    "502Dewott Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 75,
+      "defense": 60,
+      "specialAttack": 83,
+      "specialDefense": 60,
+      "speed": 60
+    },
+    "baseStatTotal": 413,
+    "abilityPool": [
+      "激流",
+      "硬壳盔甲"
+    ],
+    "speciesTags": [
+      "starter"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "双刃丸",
+    "sourceName": "0502-dewott.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

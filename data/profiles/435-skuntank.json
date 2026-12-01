@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "skuntank",
+  "nationalDex": 435,
+  "pageTitle": "坦克臭鼬",
+  "names": {
+    "zh": "坦克臭鼬",
+    "ja": "スカタンク",
+    "en": "Skuntank"
+  },
+  "category": "臭鼬宝可梦",
+  "types": [
+    "poison",
+    "dark"
+  ],
+  "typeNames": [
+    "毒",
+    "恶"
+  ],
+  "heightM": 1,
+  "weightKg": 38,
+  "abilities": [
+    {
+      "name": "恶臭",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "引爆",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "锐利目光",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 60,
+  "baseExperience": 209,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "坦克臭鼬通体呈紫色，夹杂有乳白色的花纹。它的獠牙微微露出嘴边，头上多了一缕乳白色的长毛，庞大的身躯使它看上去就像坦克一样。坦克臭鼬下体与爪子呈奶油色，尾巴背在背上。",
+  "baseStats": {
+    "values": {
+      "hp": 103,
+      "attack": 93,
+      "defense": 67,
+      "specialAttack": 71,
+      "specialDefense": 61,
+      "speed": 84
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 479
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "从尾巴尖端喷出带有恶臭的液体进行攻击。喷射距离能达到５０米以上。",
+        "zhHant": "從尾巴尖端噴出帶有惡臭的液體進行攻擊。噴射距離能達到５０公尺以上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "从尾部喷出臭液。液体在肚子里发酵的时间越长，气味就会变得越臭。",
+        "zhHant": "從尾巴噴出臭液。液體在肚子裡發酵的時間越長，氣味就會變得越臭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "会从尾巴尖端喷出奇臭无比的液体进行攻击，然而面对来自上方的攻击时会不知所措。",
+        "zhHant": "會從尾巴尖端噴出惡臭無比的液體進行攻擊，但對來自上方的襲擊卻會不知所措。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "从尾巴尖端喷出散发臭味的液体进行攻击。连发时臭味会减轻。",
+        "zhHant": "會從尾巴尖端噴出充滿臭味的液體進行攻擊。連發時臭味會減輕。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会从尾巴尖端喷出奇臭无比的液体进行攻击，然而面对来自上方的攻击时会不知所措。",
+        "zhHant": "會從尾巴尖端噴出惡臭無比的液體進行攻擊，但對來自上方的襲擊卻會不知所措。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会从尾巴尖端喷出奇臭无比的液体进行攻击，然而面对来自上方的攻击时会不知所措。",
+        "zhHant": "會從尾巴尖端噴出惡臭無比的液體進行攻擊，但對來自上方的襲擊卻會不知所措。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "从尾巴尖端喷出带有恶臭的液体进行攻击。喷射距离能达到５０米以上。",
+        "zhHant": "從尾巴尖端噴出帶有惡臭的液體進行攻擊。噴射距離能達到５０公尺以上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "从尾部喷出臭液。液体在肚子里发酵的时间越长，气味就会变得越臭。",
+        "zhHant": "從尾巴噴出臭液。液體在肚子裡發酵的時間越長，氣味就會變得越臭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "从尾巴尖端喷出带有恶臭的液体进行攻击。喷射距离能达到５０米以上。",
+        "zhHant": "從尾巴尖端噴出帶有惡臭的液體進行攻擊。噴射距離能達到５０公尺以上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "从尾部喷出臭液。液体在肚子里发酵的时间越长，气味就会变得越臭。",
+        "zhHant": "從尾巴噴出臭液。液體在肚子裡發酵的時間越長，氣味就會變得越臭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会在肚子里囤满臭液，从尾巴喷出臭液攻击敌人。臭味会因吃下的东西而不同。",
+        "zhHant": "會在肚子裡囤滿臭液，從尾巴噴出臭液攻擊敵人。臭味會依吃下的東西而不同。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "从尾巴尖端喷出的液体带有强烈的恶臭。会在地面上挖洞建造巢穴。",
+        "zhHant": "從尾巴尖端噴出的液體帶有強烈的惡臭。會在地面上挖洞建造巢穴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "从尾巴尖端喷出带有恶臭的液体进行攻击。喷射距离能达到５０米以上。",
+        "zhHant": "從尾巴尖端噴出帶有惡臭的液體進行攻擊。噴射距離能達到５０公尺以上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "从尾部喷出臭液。液体在肚子里发酵的时间越长，气味就会变得越臭。",
+        "zhHant": "從尾巴噴出臭液。液體在肚子裡發酵的時間越長，氣味就會變得越臭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "与猎物对峙时会喷出毒液。有时会因为自身的毒液过于恶臭难耐，而吃不下到手的猎物。",
+        "zhHant": "與獵物對峙時會噴出毒液。有時會因為己身的毒液過於惡臭難耐，而吃不下到手的獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会从尾巴尖端喷出奇臭无比的液体进行攻击，然而面对来自上方的攻击时会不知所措。",
+        "zhHant": "會從尾巴尖端噴出惡臭無比的液體進行攻擊，但對來自上方的襲擊卻會不知所措。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "从尾巴尖端喷出散发臭味的液体进行攻击。连发时臭味会减轻。",
+        "zhHant": "會從尾巴尖端噴出充滿臭味的液體進行攻擊。連發時臭味會減輕。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "臭鼬噗",
+        "sprite": "434Stunky",
+        "types": [
+          "poison",
+          "dark"
+        ],
+        "typeNames": [
+          "毒",
+          "恶"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "坦克臭鼬",
+        "sprite": "435Skuntank",
+        "types": [
+          "poison",
+          "dark"
+        ],
+        "typeNames": [
+          "毒",
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 34,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "435Skuntank Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 103,
+      "attack": 93,
+      "defense": 67,
+      "specialAttack": 71,
+      "specialDefense": 61,
+      "speed": 84
+    },
+    "baseStatTotal": 479,
+    "abilityPool": [
+      "恶臭",
+      "引爆",
+      "锐利目光"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "坦克臭鼬",
+    "sourceName": "0435-skuntank.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

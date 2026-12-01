@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "magearna",
+  "nationalDex": 801,
+  "pageTitle": "玛机雅娜",
+  "names": {
+    "zh": "瑪機雅娜",
+    "ja": "マギアナ",
+    "en": "Magearna"
+  },
+  "category": "人造宝可梦",
+  "types": [
+    "steel",
+    "fairy"
+  ],
+  "typeNames": [
+    "钢",
+    "妖精"
+  ],
+  "heightM": 1,
+  "weightKg": 80.5,
+  "abilities": [
+    {
+      "name": "魂心",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 3,
+  "baseExperience": 120,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "灰",
+  "summary": "玛机雅娜是在约500多年前由杰出的天才科学家艾利法斯制造出的宝可梦。瑪機雅娜500年前的身體為金色和紅色，後因褪色而變為現在的顏色。玛机雅娜有着主要由球体组成的人形的金属身体。它的头部是一个中等大小的球体，上面固定着七齿的齿轮状的帽子和两只看上去像一个巨大圆盘的两半的大耳朵。它上身的两边是球形肩膀，上臂很薄，前臂呈爪形，手稍尖。它的下半身是一个更大的球体，模样接近于舞会礼服。在这个球体的每一边都纹有一对金色的波浪线。腿部稍尖。它机械结构的身体只是一个容器，被称为魂心的人造魂魄才是它的本体。“魂心”是天才科学家在收集宝可梦的活体能量后，而制造出的人造生命，收在玛机雅娜的胸口內。",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 95,
+      "defense": 115,
+      "specialAttack": 130,
+      "specialDefense": 115,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 600
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "５００多年前被制造出的人造宝可梦。理解人类的语言但不会说。",
+        "zhHant": "５００多年前被製造出的人造寶可夢。可理解人類的語言，但本身無法說話。",
+        "plain": "（現在的顏色）（５００年前的顏色）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "机械结构的身体只是一个容器。被称为魂心的人造魂魄才是它的本体。",
+        "zhHant": "機械結構的身體只是一個容器。被稱為魂心的人造靈魂才是牠的本體。",
+        "plain": "（現在的顏色）（５００年前的顏色）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "能够让意识同步，理解对方的心情。用来照料人的话是很方便的能力。",
+        "zhHant": "能夠讓意識同步，藉此理解對方的心情。在照顧別人時是很方便的能力。",
+        "plain": "（現在的顏色）（５００年前的顏色）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "大约５００年前由科学家制作而成。被称为魂心的部分是它的本体。",
+        "zhHant": "由大約５００年前的科學家所製造。本體是被稱為魂心的零件。",
+        "plain": "（現在的顏色）（５００年前的顏色）"
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "大约５００年前由科学家制作而成。被称为魂心的部分是它的本体。",
+        "zhHant": "由大約５００年前的科學家所製造。本體是被稱為魂心的零件。",
+        "plain": "（現在的顏色）（５００年前的顏色）（超级进化、现在的颜色）（超级进化、５００年前的顏色）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "玛机雅娜",
+        "sprite": "801Magearna",
+        "types": [
+          "steel",
+          "fairy"
+        ],
+        "typeNames": [
+          "钢",
+          "妖精"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "magearna-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "QR扫描的玛机雅娜",
+      "levelText": "50",
+      "originalTrainer": "主角",
+      "games": "SMUSUM",
+      "region": "所有版本",
+      "period": "2016年11月18日~至今\n2016年12月5日~至今\n2016年12月6日~至今\n2016年12月14日~至今",
+      "details": null,
+      "contextLabels": [
+        "钢",
+        "妖精"
+      ],
+      "fields": [
+        "QR扫描的玛机雅娜",
+        "50",
+        "主角",
+        "SMUSUM",
+        "所有版本",
+        "2016年11月18日~至今\n2016年12月5日~至今\n2016年12月6日~至今\n2016年12月14日~至今"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "magearna-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "全国图鉴完成纪念的玛机雅娜",
+      "levelText": "50",
+      "originalTrainer": "主角",
+      "games": "HOME",
+      "region": "所有版本",
+      "period": "2020年2月12日~达成条件后一个月",
+      "details": "慢吞吞，５００年前的颜色",
+      "contextLabels": [
+        "钢",
+        "妖精"
+      ],
+      "fields": [
+        "全国图鉴完成纪念的玛机雅娜",
+        "50",
+        "主角",
+        "HOME",
+        "所有版本",
+        "2020年2月12日~达成条件后一个月",
+        "慢吞吞，５００年前的颜色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "801Magearna.png",
+    "801Magearna-Original Color.png",
+    "801Magearna-Mega.png",
+    "801Magearna-Original Color Mega.png",
+    "801Magearna Dream.png",
+    "801Magearna Dream 1.png",
+    "801Magearna Dream 2.png",
+    "801Magearna Dream 3.png",
+    "801Magearna Dream 4.png",
+    "801Magearna Dream 5.png",
+    "801Magearna Dream 6.png",
+    "801Magearna-Mega Dream.png",
+    "801Magearna-Mega Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 95,
+      "defense": 115,
+      "specialAttack": 130,
+      "specialDefense": 115,
+      "speed": 65
+    },
+    "baseStatTotal": 600,
+    "abilityPool": [
+      "魂心"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "mythical",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "玛机雅娜",
+    "sourceName": "0801-magearna.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

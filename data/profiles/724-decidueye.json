@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "decidueye",
+  "nationalDex": 724,
+  "pageTitle": "狙射树枭",
+  "names": {
+    "zh": "狙射樹梟",
+    "ja": "ジュナイパー",
+    "en": "Decidueye"
+  },
+  "category": "箭羽宝可梦",
+  "types": [
+    "grass",
+    "ghost"
+  ],
+  "typeNames": [
+    "草",
+    "幽灵"
+  ],
+  "heightM": 1.6,
+  "weightKg": 36.6,
+  "abilities": [
+    {
+      "name": "茂盛",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "远隔",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 45,
+  "baseExperience": 239,
+  "eggCycles": 15,
+  "genderCode": 31,
+  "color": "褐",
+  "summary": "为了在严苛的自然环境中生存下去，洗翠地区的投羽枭进化成性情粗暴又坚韧的狙射树枭。它看起来戴着一顶斗笠，实际上却是红色的羽毛，相比起一般的狙射树枭，它的“披风”更短。为抵抗洗翠地区的严寒气候，羽毛的芯中含有空气，因而能够防寒。",
+  "baseStats": {
+    "values": {
+      "hp": 78,
+      "attack": 107,
+      "defense": 75,
+      "specialAttack": 100,
+      "specialDefense": 100,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 530
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "搭弦射出收藏在翅膀里的箭羽。有着连前方１００米的小石头也能穿透的精度。",
+        "zhHant": "托弓拉弦射出藏在翅膀裡的箭羽。精準度高到連前方１００米遠的小石頭也能貫穿。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "基本上是十分谨慎且冷静的，但如果被冷不防地袭击了，就会陷入巨大的恐慌中。",
+        "zhHant": "基本上性格謹慎而冷靜，但如果受到突如其來的襲擊，就會陷入巨大的驚慌中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "会搭上箭羽射向对手。在绝对不想射偏时，会拉紧头上的藤蔓集中精神。",
+        "zhHant": "會搭上箭羽朝對手射出。在絕對必須射中的時候，會拉緊頭上的藤蔓來集中精神。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "仅用０.１秒就能搭上羽毛，向敌人射击。在一瞬之间决出胜负。",
+        "zhHant": "只需要０．１秒就能搭上羽毛向敵人射擊，在一瞬間決定勝負。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会像射箭那样射出藏在自己翅膀里的箭羽。只要瞄准目标就绝不会射偏。",
+        "zhHant": "會像射箭那樣射出藏在自己翅膀裡的箭羽。只要瞄準目標就絕不會射偏。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "只要０.１秒就可以在翅膀的藤蔓上搭好箭羽、射向敌人，并在敌人发现前贯穿其要害。",
+        "zhHant": "只要０.１秒就可以在翅膀的藤蔓上搭好箭羽、射向敵人，並在敵人發現前貫穿其要害。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "为抵抗洗翠的严寒气候，羽毛的芯中含有空气，因而能够防寒。由此可见环境会对进化产生影响。",
+        "zhHant": "為抵抗洗翠的嚴寒氣候，羽毛的芯中含有空氣，因而能夠防寒。由此可見環境會對進化產生影響。",
+        "plain": "（洗翠的样子）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "搭弦射出收藏在翅膀里的箭羽。有着连前方１００米的小石头也能穿透的精度。",
+        "zhHant": "托弓拉弦射出藏在翅膀裡的箭羽。精準度高到連前方１００米遠的小石頭也能貫穿。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会搭上箭羽射向对手。在绝对不想射偏时，会拉紧头上的藤蔓集中精神。",
+        "zhHant": "會搭上箭羽朝對手射出。在絕對必須射中的時候，會拉緊頭上的藤蔓來集中精神。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "木木梟",
+        "sprite": "722Rowlet",
+        "types": [
+          "grass",
+          "flying"
+        ],
+        "typeNames": [
+          "草",
+          "飛行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "投羽枭",
+        "sprite": "723Dartrix",
+        "types": [
+          "grass",
+          "flying"
+        ],
+        "typeNames": [
+          "草",
+          "飛行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 17,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "狙射树枭",
+        "sprite": "724Decidueye",
+        "types": [
+          "grass",
+          "ghost"
+        ],
+        "typeNames": [
+          "草",
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 34,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "decidueye-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦虚拟银行的狙射树枭",
+      "levelText": "50",
+      "originalTrainer": "主角",
+      "games": "SMUSUM",
+      "region": "所有版本",
+      "period": "2018年3月9日~2018年10月31日",
+      "details": "远隔",
+      "contextLabels": [
+        "草",
+        "幽灵"
+      ],
+      "fields": [
+        "宝可梦虚拟银行的狙射树枭",
+        "50",
+        "主角",
+        "SMUSUM",
+        "所有版本",
+        "2018年3月9日~2018年10月31日",
+        "远隔"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "decidueye-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的狙射树枭",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年3月17日～2023年3月20日\n2023年3月24日～2023年3月27日\n2026年5月15日～2026年5月22日",
+      "details": "雄性，勇敢，远隔\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "草",
+        "幽灵"
+      ],
+      "fields": [
+        "SV",
+        "最强的狙射树枭",
+        "飞行",
+        "2023年3月17日～2023年3月20日\n2023年3月24日～2023年3月27日\n2026年5月15日～2026年5月22日",
+        "雄性，勇敢，远隔\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "decidueye-event-encounter-003",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的狙射树枭（洗翠的样子）",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年10月6日～2023年10月9日\n2023年10月13日～2023年10月16日\n2026年6月26日～2026年7月3日",
+      "details": "洗翠的样子，雄性，固执，胆量\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "草",
+        "幽灵"
+      ],
+      "fields": [
+        "SV",
+        "最强的狙射树枭（洗翠的样子）",
+        "草",
+        "2023年10月6日～2023年10月9日\n2023年10月13日～2023年10月16日\n2026年6月26日～2026年7月3日",
+        "洗翠的样子，雄性，固执，胆量\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "724Decidueye.png",
+    "724Decidueye-Hisui.png",
+    "724Decidueye Dream.png",
+    "724Decidueye Dream 1.png",
+    "724Decidueye Dream 2.png",
+    "724Decidueye Dream 3.png",
+    "724Decidueye-Hisui Dream.png",
+    "724Decidueye-Hisui Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 78,
+      "attack": 107,
+      "defense": 75,
+      "specialAttack": 100,
+      "specialDefense": 100,
+      "speed": 70
+    },
+    "baseStatTotal": 530,
+    "abilityPool": [
+      "茂盛",
+      "远隔"
+    ],
+    "speciesTags": [
+      "exclusive-z-move",
+      "starter",
+      "regional-form",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "狙射树枭",
+    "sourceName": "0724-decidueye.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

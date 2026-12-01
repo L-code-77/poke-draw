@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "prinplup",
+  "nationalDex": 394,
+  "pageTitle": "波皇子",
+  "names": {
+    "zh": "波皇子",
+    "ja": "ポッタイシ",
+    "en": "Prinplup"
+  },
+  "category": "企鹅宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 0.8,
+  "weightKg": 23,
+  "abilities": [
+    {
+      "name": "激流",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "好胜",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 143,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "波皇子头上有两个金色的附属物连接着牠的喙，进化后前肢变得非常大，脚爪也有了明显的分开而更利，最明显的是羽色变深了，而且腹部上的像泡沫的白球数量也增加为四个。",
+  "baseStats": {
+    "values": {
+      "hp": 64,
+      "attack": 66,
+      "defense": 68,
+      "specialAttack": 81,
+      "specialDefense": 76,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 405
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "不集结成群，独来独往。似乎所有波皇子都认为自己是最了不起的。",
+        "zhHant": "總是獨來獨往，從不集結成群。所有的波皇子似乎都認為自己是最了不起的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "翅膀的一击非常强烈，连大树也能轻易折断。会在冰海里寻找猎物。",
+        "zhHant": "用翅膀發出的一擊威力強烈，就連大樹都能輕易折斷。會在冰海中找尋獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "每一只波皇子都认为自己是最了不起的，因此它们无法形成群体。",
+        "zhHant": "所有的波皇子都認為自己是最了不起的，所以不可能組成群體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "不结交伙伴，独自生活。翅膀的强烈一击能把大树一劈两半。",
+        "zhHant": "從不結交夥伴，獨自生活。用翅膀發出的強烈一擊能把大樹劈成兩半。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "每一只波皇子都认为自己是最了不起的，因此它们无法形成群体。",
+        "zhHant": "所有的波皇子都認為自己是最了不起的，所以不可能組成群體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "每一只波皇子都认为自己是最了不起的，因此它们无法形成群体。",
+        "zhHant": "所有的波皇子都認為自己是最了不起的，所以不可能組成群體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "不集结成群，独来独往。似乎所有波皇子都认为自己是最了不起的。",
+        "zhHant": "總是獨來獨往，從不集結成群。所有的波皇子似乎都認為自己是最了不起的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "不结交伙伴，独自生活。翅膀的强烈一击能把大树一劈两半。",
+        "zhHant": "從不結交夥伴，獨自生活。用翅膀發出的強烈一擊能把大樹劈成兩半。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "不集结成群，独来独往。似乎所有波皇子都认为自己是最了不起的。",
+        "zhHant": "總是獨來獨往，從不集結成群。所有的波皇子似乎都認為自己是最了不起的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "不结交伙伴，独自生活。翅膀的强烈一击能把大树一劈两半。",
+        "zhHant": "從不結交夥伴，獨自生活。用翅膀發出的強烈一擊能把大樹劈成兩半。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "不集结成群，独来独往。似乎所有波皇子都认为自己是最了不起的。",
+        "zhHant": "總是獨來獨往，從不集結成群。所有的波皇子似乎都認為自己是最了不起的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "翅膀的一击非常强烈，连大树也能轻易折断。会在冰海里寻找猎物。",
+        "zhHant": "用翅膀發出的一擊威力強烈，就連大樹都能輕易折斷。會在冰海中找尋獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "在严寒的大海中昂然畅泳，发出彷如海潮声般的音色。拥有强韧的翅膀与一身的傲气。",
+        "zhHant": "在嚴寒的大海中昂然暢泳，發出彷如海潮聲般的音色。擁有強韌的翅膀與一身的傲氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "不结交伙伴，独自生活。翅膀的强烈一击能把大树一劈两半。",
+        "zhHant": "從不結交夥伴，獨自生活。用翅膀發出的強烈一擊能把大樹劈成兩半。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "每一只波皇子都认为自己是最了不起的，因此它们无法形成群体。",
+        "zhHant": "所有的波皇子都認為自己是最了不起的，所以不可能組成群體。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "波加曼",
+        "sprite": "393Piplup",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "波皇子",
+        "sprite": "394Prinplup",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "帝王拿波",
+        "sprite": "395Empoleon",
+        "types": [
+          "water",
+          "steel"
+        ],
+        "typeNames": [
+          "水",
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "394Prinplup Dream.png",
+    "394Prinplup Dream 1.png",
+    "394Prinplup Dream 2.png",
+    "394Prinplup Dream 3.png",
+    "394Prinplup Dream 4.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 64,
+      "attack": 66,
+      "defense": 68,
+      "specialAttack": 81,
+      "specialDefense": 76,
+      "speed": 50
+    },
+    "baseStatTotal": 405,
+    "abilityPool": [
+      "激流",
+      "好胜"
+    ],
+    "speciesTags": [
+      "starter"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "波皇子",
+    "sourceName": "0394-prinplup.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

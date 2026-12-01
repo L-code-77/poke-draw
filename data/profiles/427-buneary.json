@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "buneary",
+  "nationalDex": 427,
+  "pageTitle": "卷卷耳",
+  "names": {
+    "zh": "卷卷耳",
+    "ja": "ミミロル",
+    "en": "Buneary"
+  },
+  "category": "兔子宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 0.4,
+  "weightKg": 5.5,
+  "abilities": [
+    {
+      "name": "逃跑",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "笨拙",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "柔软",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "人型"
+  ],
+  "catchRate": 190,
+  "baseExperience": 84,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "卷卷耳形似一只兔子，它全身是棕色的，脚和团状毛是奶油色的，一只耳朵折叠起来了。它的毛发主要分布在耳朵的顶部以及身体的下半部分。卷卷耳通常是站立着的，有两个脚。",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 66,
+      "defense": 44,
+      "specialAttack": 44,
+      "specialDefense": 56,
+      "speed": 85
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 350
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "会猛地将卷成团的耳朵伸直来捶打对手。连大人也会痛得跳起来。",
+        "zhHant": "會猛然將捲成團的耳朵伸直來擊打對手。就連成年人都會痛得跳起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "如果感觉到有危险，就会竖起双耳保持警觉。在寒冷的夜里把脸埋在毛皮里睡觉。",
+        "zhHant": "如果感覺到有危險，就會豎起雙耳保持警覺。在寒冷的夜裡會把臉埋在毛皮裡睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "总是蜷成小球的耳朵一旦强行伸展开来，连大石头都能轻松击碎。"
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "靠耳朵卷成的形状来表达情感，害怕的时候便将左右的耳朵都卷起来。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "总是蜷成小球的耳朵一旦强行伸展开来，连大石头都能轻松击碎。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "蜷成球状的耳朵猛地伸长拍打地面弹跳起来时，自己都会吓一跳。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "如果猛地伸直总是卷成团的耳朵，连很大的岩石也能轻易破坏。",
+        "zhHant": "如果猛然伸直總是捲成團的耳朵，就連大岩石也能輕易破壞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "如果感觉到有危险，就会竖起双耳保持警觉。在寒冷的夜里把脸埋在毛皮里睡觉。",
+        "zhHant": "如果感覺到有危險，就會豎起雙耳保持警覺。在寒冷的夜裡會把臉埋在毛皮裡睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "如果猛地伸直总是卷成团的耳朵，连很大的岩石也能轻易破坏。",
+        "zhHant": "如果猛然伸直總是捲成團的耳朵，就連大岩石也能輕易破壞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "如果感觉到有危险，就会竖起双耳保持警觉。在寒冷的夜里把脸埋在毛皮里睡觉。",
+        "zhHant": "如果感覺到有危險，就會豎起雙耳保持警覺。在寒冷的夜裡會把臉埋在毛皮裡睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "手脚的力量很弱，但如果死命伸长紧紧卷起的耳朵，连大岩石也能粉碎。",
+        "zhHant": "手腳的力量很弱，但如果使勁伸長緊緊捲起的耳朵，就連大岩石也能粉碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "一只耳朵一直卷着是为了被敌人袭击的时候能立即反击。",
+        "zhHant": "一隻耳朵之所以總是捲起來，是為了在遭到敵人襲擊的時候能夠立刻做出反擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "若看到它卷起左右两只耳朵，就说明它此时身体和心理状态不佳，需要呵护。",
+        "zhHant": "將左右兩耳都捲起來時，就代表牠的身體或心情狀況不佳，需要照顧。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会利用把卷卷的耳朵伸直时产生的威力进行攻击。越训练，这一招式的威力就越强。",
+        "zhHant": "會利用把捲成團的耳朵伸直時的威力來使出攻擊招式。越訓練，招式威力就會越大。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "会猛地将卷成团的耳朵伸直来捶打对手。连大人也会痛得跳起来。",
+        "zhHant": "會猛然將捲成團的耳朵伸直來擊打對手。就連成年人都會痛得跳起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "如果感觉到有危险，就会竖起双耳保持警觉。在寒冷的夜里把脸埋在毛皮里睡觉。",
+        "zhHant": "如果感覺到有危險，就會豎起雙耳保持警覺。在寒冷的夜裡會把臉埋在毛皮裡睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "关于它卷起耳朵的原因有着多种说法。本人推测是由于其听力过于敏锐，因而需要减少入耳的音量以保护听觉。",
+        "zhHant": "關於牠捲起耳朵的原因有著多種說法。吾人推測是由於其聽力過於敏銳，因而需要減少入耳的音量以保護聽覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "如果猛地伸直总是卷成团的耳朵，连很大的岩石也能轻易破坏。",
+        "zhHant": "如果猛然伸直總是捲成團的耳朵，就連大岩石也能輕易破壞。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "卷卷耳",
+        "sprite": "427Buneary",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "长耳兔",
+        "sprite": "428Lopunny",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "427Buneary Dream.png",
+    "427Buneary Dream 1.png",
+    "427Buneary Dream 2.png",
+    "427Buneary Dream 3.png",
+    "427Buneary Dream 4.png",
+    "427Buneary Dream 5.png",
+    "427Buneary Dream 6.png",
+    "427Buneary Dream 7.png",
+    "427Buneary Dream 8.png",
+    "427Buneary Dream 9.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 66,
+      "defense": 44,
+      "specialAttack": 44,
+      "specialDefense": 56,
+      "speed": 85
+    },
+    "baseStatTotal": 350,
+    "abilityPool": [
+      "逃跑",
+      "笨拙",
+      "柔软"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "卷卷耳",
+    "sourceName": "0427-buneary.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

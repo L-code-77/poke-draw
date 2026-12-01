@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "crocalor",
+  "nationalDex": 910,
+  "pageTitle": "炙烫鳄",
+  "names": {
+    "zh": "炙燙鱷",
+    "ja": "アチゲータ",
+    "en": "Crocalor"
+  },
+  "category": "火鳄宝可梦",
+  "types": [
+    "fire"
+  ],
+  "typeNames": [
+    "火"
+  ],
+  "heightM": 1,
+  "weightKg": 30.7,
+  "abilities": [
+    {
+      "name": "猛火",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "纯朴",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "红",
+  "summary": "炙烫鳄形似鳄鱼，身体大部分是红色的，面部和腹部是白色的，四肢是黑色的。它的背和尾巴上有黄色的矩形鳞片，胸前有黑黄色相间的条纹。它有长长的吻，脸颊上有红色的方形图案，鼻尖则是三角形的。",
+  "baseStats": {
+    "values": {
+      "hp": 81,
+      "attack": 55,
+      "defense": 78,
+      "specialAttack": 90,
+      "specialDefense": 58,
+      "speed": 49
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 411
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "由于火之能量与过剩的生命力相互结合，使它头上出现了蛋状的火球。",
+        "zhHant": "火之能量與過剩的生命力相互結合，使得牠頭上出現了蛋狀的火球。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "声带和火囊的阀紧邻在一起。会一边发出嘶哑的声音，一边喷洒火焰。",
+        "zhHant": "聲帶和火囊的閥緊鄰在一起。會一邊發出嘶啞的聲音，一邊噴灑火焰。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "呆火鳄",
+        "sprite": "909Fuecoco",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "炙烫鳄",
+        "sprite": "910Crocalor",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "骨纹巨声鳄",
+        "sprite": "911Skeledirge",
+        "types": [
+          "fire",
+          "ghost"
+        ],
+        "typeNames": [
+          "火",
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "910Crocalor Dream.png",
+    "910Crocalor Dream 1.png",
+    "910Crocalor Dream 2.png",
+    "910Crocalor Dream 3.png",
+    "910Crocalor Dream 4.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 81,
+      "attack": 55,
+      "defense": 78,
+      "specialAttack": 90,
+      "specialDefense": 58,
+      "speed": 49
+    },
+    "baseStatTotal": 411,
+    "abilityPool": [
+      "猛火",
+      "纯朴"
+    ],
+    "speciesTags": [
+      "starter"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "炙烫鳄",
+    "sourceName": "0910-crocalor.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

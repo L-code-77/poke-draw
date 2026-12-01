@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "crabrawler",
+  "nationalDex": 739,
+  "pageTitle": "好胜蟹",
+  "names": {
+    "zh": "好勝蟹",
+    "ja": "マケンカニ",
+    "en": "Crabrawler"
+  },
+  "category": "拳斗宝可梦",
+  "types": [
+    "fighting"
+  ],
+  "typeNames": [
+    "格鬥"
+  ],
+  "heightM": 0.6,
+  "weightKg": 7,
+  "abilities": [
+    {
+      "name": "怪力钳",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "铁拳",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "愤怒穴位",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中3"
+  ],
+  "catchRate": 225,
+  "baseExperience": 68,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "好胜蟹是一只紫色的螃蟹宝可梦，它头上分叉的角、手臂和腹部等部位是米黄色的。好胜蟹的腹部下端到背部都有蓝色的横纹，巨大的钳子和脚的末端也是蓝色的。它的左眼是瞪大的，右眼却有一半被蓝色的眼睑遮挡，像是被击中眼睛的拳击手。好勝蟹利用鉗子一邊保護臉和胸口，一邊接近對方等候時機出拳，該拳頭的力量甚至會貫穿樹幹。",
+  "baseStats": {
+    "values": {
+      "hp": 47,
+      "attack": 82,
+      "defense": 57,
+      "specialAttack": 42,
+      "specialDefense": 47,
+      "speed": 63
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 338
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "用钳子保护自己的弱点，同时伺机出拳。输了的话会吐泡泡倒下。",
+        "zhHant": "用鉗子保護自己的弱點，同時等候時機出拳。輸了的話會吐著泡泡倒下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "因为打架太频繁，钳子常常掉落，但很快又会长出来。钳子里的肉很少，但味道浓郁非常鲜美。",
+        "zhHant": "因為常常打架，鉗子經常掉落，不過很快又會長出來。鉗子裡的肉很少，但味道濃郁且非常美味。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "坚硬的钳子攻守皆宜。好胜蟹同类之间的战斗就像是拳击一样。",
+        "zhHant": "堅硬的鉗子攻守皆宜。好勝蟹與好勝蟹之間的戰鬥就像是拳擊賽一樣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "有时会把椰蛋树错认为椰子树而爬上去。惹怒椰蛋树后被抖落下来，并遭到踩踏。",
+        "zhHant": "有時會錯把椰蛋樹當成椰子樹而爬上去。惹怒椰蛋樹的牠會被甩下來並遭到踩踏。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会击落树上的树果来吃。同时进行训练和觅食，可谓是一举两得。",
+        "zhHant": "會擊落樹上的樹果來吃。訓練和覓食都能同時達成，簡直可以說是一舉兩得。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "钳子即使脱落也会马上长出来。外壳可以提取出美味的汤头，是很受欢迎的海鲜炖饭食材。",
+        "zhHant": "鉗子就算脫落也會馬上長回來。其外殼可以萃取出美味的高湯，是很有人氣的海鮮燉飯材料。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "坚硬的钳子攻守皆宜。好胜蟹同类之间的战斗就像是拳击一样。",
+        "zhHant": "堅硬的鉗子攻守皆宜。好勝蟹與好勝蟹之間的戰鬥就像是拳擊賽一樣。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "好胜蟹",
+        "sprite": "739Crabrawler",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格鬥"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "好胜毛蟹",
+        "sprite": "740Crabominable",
+        "types": [
+          "fighting",
+          "ice"
+        ],
+        "typeNames": [
+          "格鬥",
+          "冰"
+        ],
+        "evolutionMethod": {
+          "type": "Location",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "739Crabrawler Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 47,
+      "attack": 82,
+      "defense": 57,
+      "specialAttack": 42,
+      "specialDefense": 47,
+      "speed": 63
+    },
+    "baseStatTotal": 338,
+    "abilityPool": [
+      "怪力钳",
+      "铁拳",
+      "愤怒穴位"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "好胜蟹",
+    "sourceName": "0739-crabrawler.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

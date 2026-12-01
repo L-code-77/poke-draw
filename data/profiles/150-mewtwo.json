@@ -1,0 +1,554 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "mewtwo",
+  "nationalDex": 150,
+  "pageTitle": "超梦",
+  "names": {
+    "zh": "超梦",
+    "ja": "ミュウツー",
+    "en": "Mewtwo"
+  },
+  "category": "基因宝可梦",
+  "types": [
+    "psychic"
+  ],
+  "typeNames": [
+    "超能力"
+  ],
+  "heightM": 2,
+  "weightKg": 122,
+  "abilities": [
+    {
+      "name": "压迫感",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "紧张感",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": 220,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "紫",
+  "summary": "超梦形象类似人形跟猫科动物，通体银白色，眼睛、尾巴和腹部呈现紫色，由背部中心伸出的体外神经束直延伸至后脖颈，手指由三个球状体组成。超级进化后的超级超梦Ｘ增加了“兜帽”、“橄榄球装备”等元素。超级超梦Ｙ身体变得娇小、更像是“婴儿”，巨大化的头部上形成了类似“耳机”的突起。",
+  "baseStats": {
+    "values": {
+      "hp": 106,
+      "attack": 110,
+      "defense": 90,
+      "specialAttack": 154,
+      "specialDefense": 90,
+      "speed": 130
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 680
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "出于研究目的不断重组基因，结果变成凶暴的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "它是某位科学家长年累月持续进行可怕的遗传基因研究实验所诞生的成果。",
+        "zhHant": "牠是某位科學家長年累月持續進行可怕的基因研究所誕生的成果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "超梦的基因几乎和梦幻完全一样，但是大小和性格却迥异得让人吃惊。",
+        "zhHant": "身上的基因與夢幻幾乎一樣，但無論是體型大小還是性格都與夢幻有著巨大的差別。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "战斗能力被提升至极限，因此变得除了打倒面前的敌人之外什么都不想。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "为了能在战斗时发挥最大的力量，平时一动不动蓄积能量。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "只为战斗而生，现在据说在某个地方的洞窟深处沉睡。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "通过操作遗传基因而制造出来的宝可梦。人类的科学力量可以造出它的身体，却无法造出一颗温柔的心。",
+        "zhHant": "透過操作基因製造出的寶可夢。人類的科技可以造出牠的身體，卻無法造出一顆溫柔的心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "出于研究目的不断重组基因，结果变成凶暴的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "它是某位科学家长年累月持续进行可怕的遗传基因研究实验所诞生的成果。",
+        "zhHant": "牠是某位科學家長年累月持續進行可怕的基因研究所誕生的成果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "因重组了梦幻的遗传基因而诞生。据说有着所有宝可梦中最残暴的心。",
+        "zhHant": "藉著重組夢幻的基因而誕生。據說有著所有寶可夢中最殘暴的心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "战斗能力被提升至极限，因此变得除了打倒面前的敌人之外什么都不想。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "为了能在战斗时发挥最大的力量，平时一动不动蓄积能量。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "因重组了梦幻的遗传基因而诞生。据说有着所有宝可梦中最残暴的心。",
+        "zhHant": "藉著重組夢幻的基因而誕生。據說有著所有寶可夢中最殘暴的心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "因重组了梦幻的遗传基因而诞生。据说有着所有宝可梦中最残暴的心。",
+        "zhHant": "藉著重組夢幻的基因而誕生。據說有著所有寶可夢中最殘暴的心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "它是某位科学家长年累月持续进行可怕的遗传基因研究实验所诞生的成果。",
+        "zhHant": "牠是某位科學家長年累月持續進行可怕的基因研究所誕生的成果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "因重组了梦幻的遗传基因而诞生。据说有着所有宝可梦中最残暴的心。",
+        "zhHant": "藉著重組夢幻的基因而誕生。據說有著所有寶可夢中最殘暴的心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "通过操作遗传基因而制造出来的宝可梦。人类的科学力量可以造出它的身体，却无法造出一颗温柔的心。",
+        "zhHant": "透過操作基因製造出的寶可夢。人類的科技可以造出牠的身體，卻無法造出一顆溫柔的心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "超梦的基因几乎和梦幻完全一样，但是大小和性格却迥异得让人吃惊。",
+        "zhHant": "身上的基因與夢幻幾乎一樣，但無論是體型大小還是性格都與夢幻有著巨大的差別。",
+        "plain": "（超級超夢Ｘ）（超級超夢Ｙ）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "通过梦幻的基因制造出来的宝可梦。拥有无与伦比的力量和凶暴的心灵。",
+        "zhHant": "透過夢幻的基因製造出來的寶可夢。擁有無與倫比的力量和凶暴的心靈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "某位科学家的研究造就了超梦的诞生。它的力量专为战斗而存在。",
+        "zhHant": "某位科學家的研究造就了超夢的誕生。牠的力量專為戰鬥而存在。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "因重组了梦幻的遗传基因而诞生。据说有着所有宝可梦中最残暴的心。",
+        "zhHant": "藉著重組夢幻的基因而誕生。據說有著所有寶可夢中最殘暴的心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "它是某位科学家长年累月持续进行可怕的遗传基因研究实验所诞生的成果。",
+        "zhHant": "牠是某位科學家長年累月持續進行可怕的基因研究所誕生的成果。",
+        "plain": "（超级超梦Ｘ）（超级超梦Ｙ）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "超夢",
+        "sprite": "150Mewtwo",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "mewtwo-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ポケスマ！的超梦",
+      "levelText": "70",
+      "originalTrainer": "ポケスマ！\nFEB2012\nPRI2012\nSPR2012\n FRü2012",
+      "games": "BW",
+      "region": "所有版本",
+      "period": "2011年9月26日~2011年10月31日\n2012年2月11日~2012年5月31日",
+      "details": "电球，携带王者之证",
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "ポケスマ！的超梦",
+        "70",
+        "ポケスマ！\nFEB2012\nPRI2012\nSPR2012\n FRü2012",
+        "BW",
+        "所有版本",
+        "2011年9月26日~2011年10月31日\n2012年2月11日~2012年5月31日",
+        "电球，携带王者之证"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "mewtwo-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "超梦（电影系列第16作）#游戏中|ヒルズ的超梦",
+      "levelText": "100",
+      "originalTrainer": "Pヒルズ",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2013年6月15日~2013年9月1日（日本）\n2013年7月13日~2013年8月15日（台湾）",
+      "details": "暴风、治愈波动，紧张感，携带释陀果",
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "超梦（电影系列第16作）#游戏中|ヒルズ的超梦",
+        "100",
+        "Pヒルズ",
+        "BWB2W2",
+        "日版",
+        "2013年6月15日~2013年9月1日（日本）\n2013年7月13日~2013年8月15日（台湾）",
+        "暴风、治愈波动，紧张感，携带释陀果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "mewtwo-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦纸片的超梦",
+      "levelText": "100",
+      "originalTrainer": "Ｐスクラップ",
+      "games": "ORAS",
+      "region": "日版",
+      "period": "2016年4月28日~2016年8月31日",
+      "details": "异色，紧张感，携带超梦进化石Ｙ",
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "宝可梦纸片的超梦",
+        "100",
+        "Ｐスクラップ",
+        "ORAS",
+        "日版",
+        "2016年4月28日~2016年8月31日",
+        "异色，紧张感，携带超梦进化石Ｙ"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "mewtwo-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2016韩国国标赛的超梦",
+      "levelText": "100",
+      "originalTrainer": "WCSK16",
+      "games": "ORAS",
+      "region": "韩版",
+      "period": "2016年5月5日~2016年5月8日",
+      "details": "异色，紧张感，携带超梦进化石Ｙ",
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "2016韩国国标赛的超梦",
+        "100",
+        "WCSK16",
+        "ORAS",
+        "韩版",
+        "2016年5月5日~2016年5月8日",
+        "异色，紧张感，携带超梦进化石Ｙ"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "mewtwo-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Nintendo HK的超梦",
+      "levelText": "100",
+      "originalTrainer": "Nintendo HK",
+      "games": "XYORAS*\nORAS*",
+      "region": "港版\n台湾·香港版",
+      "period": "2016年6月9日~2016年7月24日\n2016年6月11日~2016年6月18日",
+      "details": "异色，紧张感，携带超梦进化石Ｙ",
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "Nintendo HK的超梦",
+        "100",
+        "Nintendo HK",
+        "XYORAS*\nORAS*",
+        "港版\n台湾·香港版",
+        "2016年6月9日~2016年7月24日\n2016年6月11日~2016年6月18日",
+        "异色，紧张感，携带超梦进化石Ｙ"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "mewtwo-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Play！的超梦",
+      "levelText": "100",
+      "originalTrainer": "Play！2016",
+      "games": "XYORAS",
+      "region": "欧美版",
+      "period": "2016年6月11日~2016年6月18日",
+      "details": "异色，紧张感，携带超梦进化石Ｙ",
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "Play！的超梦",
+        "100",
+        "Play！2016",
+        "XYORAS",
+        "欧美版",
+        "2016年6月11日~2016年6月18日",
+        "异色，紧张感，携带超梦进化石Ｙ"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "mewtwo-gift-007",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "逆袭的超梦",
+      "levelText": "70",
+      "originalTrainer": "はかせ\n박사",
+      "games": "LPLE",
+      "region": "所有版本",
+      "period": "2019年4月12日~2019年9月30日\n2020年9月30日～2020年11月30日",
+      "details": "GO力量全200点，冷静\n通过22电影票的序列号获得",
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "逆袭的超梦",
+        "70",
+        "はかせ\n박사",
+        "LPLE",
+        "所有版本",
+        "2019年4月12日~2019年9月30日\n2020年9月30日～2020年11月30日",
+        "GO力量全200点，冷静\n通过22电影票的序列号获得"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "mewtwo-gift-008",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "坂木的超梦",
+      "levelText": "70",
+      "originalTrainer": "Giovanni",
+      "games": "LPLE",
+      "region": "所有版本",
+      "period": "2019年8月9日～2020年4月30日\n2019年11月4日～2020年3月5日",
+      "details": "GO力量全200点",
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "坂木的超梦",
+        "70",
+        "Giovanni",
+        "LPLE",
+        "所有版本",
+        "2019年8月9日～2020年4月30日\n2019年11月4日～2020年3月5日",
+        "GO力量全200点"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "mewtwo-event-encounter-009",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "来袭！最强的超梦",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年9月1日～2023年9月18日",
+      "details": "内敛，紧张感，携带零余果\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "SV",
+        "来袭！最强的超梦",
+        "超能力",
+        "2023年9月1日～2023年9月18日",
+        "内敛，紧张感，携带零余果\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "150Mewtwo.png",
+    "150Mewtwo-Mega X.png",
+    "150Mewtwo-Mega Y.png",
+    "150Mewtwo Dream.png",
+    "150Mewtwo Dream 1.png",
+    "150Mewtwo Dream 2.png",
+    "150Mewtwo Dream 3.png",
+    "150Mewtwo Dream 4.png",
+    "150Mewtwo Dream 5.png",
+    "150Mewtwo Dream 6.png",
+    "150Mewtwo Mega X Dream.png",
+    "150Mewtwo Mega X Dream 1.png",
+    "150Mewtwo Mega Y Dream.png",
+    "150Mewtwo Mega Y Dream 1.png",
+    "150Mewtwo Mega Y Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 106,
+      "attack": 110,
+      "defense": 90,
+      "specialAttack": 154,
+      "specialDefense": 90,
+      "speed": 130
+    },
+    "baseStatTotal": 680,
+    "abilityPool": [
+      "压迫感",
+      "紧张感"
+    ],
+    "speciesTags": [
+      "legendary",
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "超梦",
+    "sourceName": "0150-mewtwo.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

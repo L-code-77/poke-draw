@@ -1,0 +1,244 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "fennekin",
+  "nationalDex": 653,
+  "pageTitle": "火狐狸",
+  "names": {
+    "zh": "火狐狸",
+    "ja": "フォッコ",
+    "en": "Fennekin"
+  },
+  "category": "狐狸宝可梦",
+  "types": [
+    "fire"
+  ],
+  "typeNames": [
+    "火"
+  ],
+  "heightM": 0.4,
+  "weightKg": 9.4,
+  "abilities": [
+    {
+      "name": "猛火",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "魔术师",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 61,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "红",
+  "summary": "火狐狸的身材娇小可爱，有一对类似于耳廓狐的大耳朵。毛色以红色、黄色为主。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 40,
+      "specialAttack": 62,
+      "specialDefense": 60,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 307
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "吃小树枝后就会变得充满活力，会从大大的耳朵里喷出超过摄氏２００度的热气。",
+        "zhHant": "吃了小樹枝就會變得有精神，從大大的耳朵中噴出超過攝氏２００度的熱氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "随身带着小树枝，嘎吱嘎吱地当零食吃。从耳朵里喷出热气威吓对手。",
+        "zhHant": "隨身帶著小樹枝，卡滋卡滋地當零食吃。會從耳朵噴出熱氣來威嚇對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "吃小树枝后就会变得充满活力，会从大大的耳朵里喷出超过摄氏２００度的热气。",
+        "zhHant": "吃了小樹枝就會變得有精神，從大大的耳朵中噴出超過攝氏２００度的熱氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "随身带着小树枝，嘎吱嘎吱地当零食吃。从耳朵里喷出热气威吓对手。",
+        "zhHant": "隨身帶著小樹枝，卡滋卡滋地當零食吃。會從耳朵噴出熱氣來威嚇對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "拥有容易亢奋的性格。体温也很容易变得过高，因此会利用耳朵放热冷静下来。",
+        "zhHant": "擁有容易亢奮的性情。由於體溫也容易變得過高，因此會從耳朵散熱來冷靜下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "小树枝是火狐狸的零食。当咬得嘎吱嘎吱响时，就会涌出对抗强敌的勇气。",
+        "zhHant": "小樹枝是火狐狸的零食。卡滋卡滋地啃著啃著就會湧出對抗強敵的勇氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "吃小树枝后就会变得充满活力，会从大大的耳朵里喷出超过摄氏２００度的热气。",
+        "zhHant": "吃了小樹枝就會變得有精神，從大大的耳朵中噴出超過攝氏２００度的熱氣。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "火狐狸",
+        "sprite": "653Fennekin",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "长尾火狐",
+        "sprite": "654Braixen",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "妖火红狐",
+        "sprite": "655Delphox",
+        "types": [
+          "fire",
+          "psychic"
+        ],
+        "typeNames": [
+          "火",
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "fennekin-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "莎莉娜的火狐狸",
+      "levelText": "15",
+      "originalTrainer": "セレナ",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2015年2月26日19时~3月31日",
+      "details": "雌性，认真，携带红线\n序列码：SERENA01",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "莎莉娜的火狐狸",
+        "15",
+        "セレナ",
+        "XYORAS",
+        "日版",
+        "2015年2月26日19时~3月31日",
+        "雌性，认真，携带红线\n序列码：SERENA01"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "653Fennekin Dream.png",
+    "653Fennekin Dream 1.png",
+    "653Fennekin Dream 2.png",
+    "653Fennekin Dream 3.png",
+    "653Fennekin Dream 4.png",
+    "653Fennekin Dream 5.png",
+    "653Fennekin Dream 6.png",
+    "653Fennekin Dream 7.png",
+    "653Fennekin Dream 8.png",
+    "653Fennekin Dream 9.png",
+    "653Fennekin Dream 10.png",
+    "653Fennekin Dream 11.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 40,
+      "specialAttack": 62,
+      "specialDefense": 60,
+      "speed": 60
+    },
+    "baseStatTotal": 307,
+    "abilityPool": [
+      "猛火",
+      "魔术师"
+    ],
+    "speciesTags": [
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "火狐狸",
+    "sourceName": "0653-fennekin.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

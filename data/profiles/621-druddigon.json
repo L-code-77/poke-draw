@@ -1,0 +1,235 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "druddigon",
+  "nationalDex": 621,
+  "pageTitle": "赤面龙",
+  "names": {
+    "zh": "赤面龍",
+    "ja": "クリムガン",
+    "en": "Druddigon"
+  },
+  "category": "洞穴宝可梦",
+  "types": [
+    "dragon"
+  ],
+  "typeNames": [
+    "龙"
+  ],
+  "heightM": 1.6,
+  "weightKg": 139,
+  "abilities": [
+    {
+      "name": "粗糙皮肤",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "强行",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "破格",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "龙",
+    "怪兽"
+  ],
+  "catchRate": 45,
+  "baseExperience": 170,
+  "eggCycles": 30,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "赤面龙在外表上呈现站立型的模样，身体有很多菱形的结构，长了很多尖角，有两个翅膀。它的头部是红色的，红色脸孔上的皮肤比岩石还要硬。它的腹部呈现分节结构，手臂相对也比较长。",
+  "baseStats": {
+    "values": {
+      "hp": 77,
+      "attack": 120,
+      "defense": 90,
+      "specialAttack": 60,
+      "specialDefense": 90,
+      "speed": 48
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 485
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "用翅膀接收阳光，温暖身体。如果体温下降就会变得无法动弹。",
+        "zhHant": "用翅膀接收日光，讓身體變得溫暖。如果體溫下降就會變得無法動彈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "在狭小的洞穴里来回奔走，用锋利的爪子捕获猎物。脸上的皮肤比岩石还硬。",
+        "zhHant": "在狹小的洞穴裡來回奔走，並以銳利的爪子捕獲獵物。臉部的皮膚比岩石還要堅硬。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在龙头地鼠或大岩蛇挖出的狭窄隧道中穿梭，用锋利的爪子捕获猎物。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "在狭小的洞穴里来回奔走，用锋利的爪子捕获猎物。脸上的皮肤比岩石还硬。",
+        "zhHant": "在狹小的洞穴裡來回奔走，並以銳利的爪子捕獲獵物。臉部的皮膚比岩石還要堅硬。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "用翅膀接收阳光，温暖身体。如果体温下降就会变得无法动弹。",
+        "zhHant": "用翅膀接收日光，讓身體變得溫暖。如果體溫下降就會變得無法動彈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "在狭小的洞穴里来回奔走，用锋利的爪子捕获猎物。脸上的皮肤比岩石还硬。",
+        "zhHant": "在狹小的洞穴裡來回奔走，並以銳利的爪子捕獲獵物。臉部的皮膚比岩石還要堅硬。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "用翅膀接收阳光，温暖身体。如果体温下降就会变得无法动弹。",
+        "zhHant": "用翅膀接收日光，讓身體變得溫暖。如果體溫下降就會變得無法動彈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "红色脸孔上的皮肤比岩石还要硬。在狭窄的洞窟中，会用脸朝向敌人发动突击。",
+        "zhHant": "臉上的紅色皮膚比岩石還要堅硬。在狹窄的洞窟中，會用臉朝著敵人發動突襲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "会入侵地鼠或三地鼠挖掘的隧道。静静地等待着猎物的经过。",
+        "zhHant": "會入侵地鼠或三地鼠挖掘的隧道，靜靜地等待著獵物經過。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "生活在地洞里。因为身体受凉就会无法动弹，所以日光浴必不可缺。",
+        "zhHant": "居住在地洞裡。如果身體受涼就會無法動彈，因此一定會做日光浴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "性情凶暴而狡猾。会把其他宝可梦挖出的巢穴抢来当做自己的住处。",
+        "zhHant": "性情凶暴且狡猾。會搶奪其他寶可夢挖好的巢穴，來當作是自己的窩。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "赤面龙",
+        "sprite": "621Druddigon",
+        "types": [
+          "dragon"
+        ],
+        "typeNames": [
+          "龙"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "druddigon-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2012年龙年！蛋礼物和龙属性宝可梦 完全征服任务的宝可梦#赤面龙|2012年龙年的赤面龙",
+      "levelText": "1",
+      "originalTrainer": "主角",
+      "games": "BWB2W2",
+      "region": "日韩版",
+      "period": "2012年1月6日~2012年2月5日",
+      "details": "蛋活动赠送，异色",
+      "contextLabels": [
+        "龙"
+      ],
+      "fields": [
+        "2012年龙年！蛋礼物和龙属性宝可梦 完全征服任务的宝可梦#赤面龙|2012年龙年的赤面龙",
+        "1",
+        "主角",
+        "BWB2W2",
+        "日韩版",
+        "2012年1月6日~2012年2月5日",
+        "蛋活动赠送，异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "621Druddigon Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 77,
+      "attack": 120,
+      "defense": 90,
+      "specialAttack": 60,
+      "specialDefense": 90,
+      "speed": 48
+    },
+    "baseStatTotal": 485,
+    "abilityPool": [
+      "粗糙皮肤",
+      "强行",
+      "破格"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "赤面龙",
+    "sourceName": "0621-druddigon.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

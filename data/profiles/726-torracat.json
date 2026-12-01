@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "torracat",
+  "nationalDex": 726,
+  "pageTitle": "炎热喵",
+  "names": {
+    "zh": "炎热喵",
+    "ja": "ニャヒート",
+    "en": "Torracat"
+  },
+  "category": "火猫宝可梦",
+  "types": [
+    "fire"
+  ],
+  "typeNames": [
+    "火"
+  ],
+  "heightM": 0.7,
+  "weightKg": 25,
+  "abilities": [
+    {
+      "name": "猛火",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "威吓",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 147,
+  "eggCycles": 15,
+  "genderCode": 31,
+  "color": "红",
+  "summary": "炎热喵的鬃毛是优秀的感觉器官，即使在阴暗地方也可洞察四周的环境，并可感应隐藏着的敌人之一举一动。它会利用铃铛所喷出的火焰进行攻击。如果敌人实力强劲，它便会更有战斗的欲望，火焰铃铛的火力也会随之上升。它还以前肢的力量而自豪，由它结实的前脚所发动的猫拳十分强劲，威力足以打弯铁棒，又或是一击将壮汉打昏。炎热喵性格非常好战，会不断发动攻击直到对手失去战斗意欲。相反的，据说有时它也会向建立了信赖关系的训练家及宝可梦撒娇。但是它的力量很强，爪子也很锋利，有时也会被它弄得全身是伤。\n{|class=\"bd-火 bgl-火 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-火 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-火 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 85,
+      "defense": 50,
+      "specialAttack": 80,
+      "specialDefense": 50,
+      "speed": 90
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 420
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "脖子上挂有火焰铃铛。喷出火焰的时候，会叮铃铃地发出很响的声音。",
+        "zhHant": "脖子上掛著火焰鈴鐺。噴出火焰的時候，會叮鈴鈴地發出響亮的聲音。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "以前肢的力量而自豪。一记拳击，连铁棒都能弯折。",
+        "zhHant": "以前腳的力量而自豪。只要一拳就能把鐵棒都打彎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "如果亲近了，也会对训练家撒娇，但是力量很强，爪子也很锋利，所以会被弄得全身是伤。",
+        "zhHant": "變得親近後也會對訓練家撒嬌。但因為力氣很大，爪子又很銳利，訓練家會被弄得全身是傷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "鬃毛竖得直直的时候，证明它状态良好。状态不好时，毛发会向后倒。",
+        "zhHant": "如果牠的鬃毛直直豎立，代表牠的狀態很好。狀態不好時，毛會向後倒下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "脖子根部的火囊在进入战斗状态后火力就会上升，并发出铃铛般的声音。",
+        "zhHant": "脖子根部的火囊在進入戰鬥狀態後火力就會上升，並發出像鈴鐺般的聲音。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "如果敌人实力强劲，它便会更有战斗的欲望，火焰铃铛的火力也会随之上升。",
+        "zhHant": "如果敵人實力強勁，牠便會更有戰鬥的欲望，火焰鈴鐺的火力也會隨之上升。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "脖子上挂有火焰铃铛。喷出火焰的时候，会叮铃铃地发出很响的声音。",
+        "zhHant": "脖子上掛著火焰鈴鐺。噴出火焰的時候，會叮鈴鈴地發出響亮的聲音。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "如果亲近了，也会对训练家撒娇，但是力量很强，爪子也很锋利，所以会被弄得全身是伤。",
+        "zhHant": "變得親近後也會對訓練家撒嬌。但因為力氣很大，爪子又很銳利，訓練家會被弄得全身是傷。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "火斑喵",
+        "sprite": "725Litten",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "炎热喵",
+        "sprite": "726Torracat",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 17,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "熾焰咆哮虎",
+        "sprite": "727Incineroar",
+        "types": [
+          "fire",
+          "dark"
+        ],
+        "typeNames": [
+          "火",
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 34,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "726Torracat Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 85,
+      "defense": 50,
+      "specialAttack": 80,
+      "specialDefense": 50,
+      "speed": 90
+    },
+    "baseStatTotal": 420,
+    "abilityPool": [
+      "猛火",
+      "威吓"
+    ],
+    "speciesTags": [
+      "starter"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "炎热喵",
+    "sourceName": "0726-torracat.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

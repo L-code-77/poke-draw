@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "hoppip",
+  "nationalDex": 187,
+  "pageTitle": "毽子草",
+  "names": {
+    "zh": "毽子草",
+    "ja": "ハネッコ",
+    "en": "Hoppip"
+  },
+  "category": "棉草宝可梦",
+  "types": [
+    "grass",
+    "flying"
+  ],
+  "typeNames": [
+    "草",
+    "飞行"
+  ],
+  "heightM": 0.4,
+  "weightKg": 0.5,
+  "abilities": [
+    {
+      "name": "叶绿素",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "叶子防守",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "穿透",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "妖精",
+    "植物"
+  ],
+  "catchRate": 255,
+  "baseExperience": 74,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "粉红",
+  "summary": "毽子草有小而圆的粉色身体，头上长着长长的绿色嫩叶。牠有大的三角形耳朵，黄色的眼睛，小小的手臂和腿以及一个小尾巴。牠每只脚底部都有一个黄色的环状斑点。",
+  "baseStats": {
+    "values": {
+      "hp": 35,
+      "attack": 35,
+      "defense": 40,
+      "specialAttack": 35,
+      "specialDefense": 55,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 250
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "毽子草同伴们会聚集在一起避免被风吹走，不过喜欢被轻风吹拂。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "身体十分轻盈。为了不被吹走会牢牢地站稳在地面上。",
+        "zhHant": "身體十分輕盈。為了不被吹走，會牢牢地站穩在地面上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "只是被微风吹过就会轻飘飘地浮起来，被运到相邻的镇子去。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "能随风轻轻飘浮的宝可梦。如果感到有强风要来的迹象，伙伴之间就会互相绑紧叶子，做好不被强风吹走的准备。",
+        "zhHant": "能隨風輕輕飄浮的寶可夢。如果感到有強風要來的跡象，夥伴之間就會互相綁緊葉子，做好不被強風吹走的準備。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "身体十分轻盈。为了不被吹走会牢牢地站稳在地面上。",
+        "zhHant": "身體十分輕盈。為了不被吹走，會牢牢地站穩在地面上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "毽子草同伴们会聚集在一起避免被风吹走，不过喜欢被轻风吹拂。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "会随风飘荡。据说如果毽子草集中出现在山野上，就说明春天快要到了。",
+        "zhHant": "會隨風飄送。據說當毽子草開始聚集在山野上，就代表春天快要到了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "毽子草同伴们会聚集在一起避免被风吹走，不过喜欢被轻风吹拂。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "身体十分轻盈。为了不被吹走会牢牢地站稳在地面上。",
+        "zhHant": "身體十分輕盈。為了不被吹走，會牢牢地站穩在地面上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会随风飘荡。据说如果毽子草集中出现在山野上，就说明春天快要到了。",
+        "zhHant": "會隨風飄送。據說當毽子草開始聚集在山野上，就代表春天快要到了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会随风飘荡。据说如果毽子草集中出现在山野上，就说明春天快要到了。",
+        "zhHant": "會隨風飄送。據說當毽子草開始聚集在山野上，就代表春天快要到了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "身体十分轻盈。为了不被吹走会牢牢地站稳在地面上。",
+        "zhHant": "身體十分輕盈。為了不被吹走，會牢牢地站穩在地面上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会随风飘荡。据说如果毽子草集中出现在山野上，就说明春天快要到了。",
+        "zhHant": "會隨風飄送。據說當毽子草開始聚集在山野上，就代表春天快要到了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "能随风轻轻飘浮的宝可梦。如果感到有强风要来的迹象，伙伴之间就会互相绑紧叶子，做好不被强风吹走的准备。",
+        "zhHant": "能隨風輕輕飄浮的寶可夢。如果感到有強風要來的跡象，夥伴之間就會互相綁緊葉子，做好不被強風吹走的準備。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会随风飘荡。据说如果毽子草集中出现在山野上，就说明春天快要到了。",
+        "zhHant": "會隨風飄送。據說當毽子草開始聚集在山野上，就代表春天快要到了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会随着风移动到很远的地方。没有人知道帕底亚的毽子草具体是从哪里来的。",
+        "zhHant": "會隨著風移動到很遠的地方。沒有人能具體指出帕底亞的毽子草是從哪裡來的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "由于会乘着风在各地移动，因此除了寒冷的地方，几乎随处可见它的身影。",
+        "zhHant": "由於會乘著風在各地移動，因此除了寒冷的地區以外，幾乎隨處可見牠們的身影。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "毽子草",
+        "sprite": "187Hoppip",
+        "types": [
+          "grass",
+          "flying"
+        ],
+        "typeNames": [
+          "草",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "毽子花",
+        "sprite": "188Skiploom",
+        "types": [
+          "grass",
+          "flying"
+        ],
+        "typeNames": [
+          "草",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 18,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "毽子棉",
+        "sprite": "189Jumpluff",
+        "types": [
+          "grass",
+          "flying"
+        ],
+        "typeNames": [
+          "草",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 27,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "187Hoppip Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 35,
+      "attack": 35,
+      "defense": 40,
+      "specialAttack": 35,
+      "specialDefense": 55,
+      "speed": 50
+    },
+    "baseStatTotal": 250,
+    "abilityPool": [
+      "叶绿素",
+      "叶子防守",
+      "穿透"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "毽子草",
+    "sourceName": "0187-hoppip.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

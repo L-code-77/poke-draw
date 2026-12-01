@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "scorbunny",
+  "nationalDex": 813,
+  "pageTitle": "炎兔儿",
+  "names": {
+    "zh": "炎兔儿",
+    "ja": "ヒバニー",
+    "en": "Scorbunny"
+  },
+  "category": "兔子宝可梦",
+  "types": [
+    "fire"
+  ],
+  "typeNames": [
+    "火"
+  ],
+  "heightM": 0.3,
+  "weightKg": 4.5,
+  "abilities": [
+    {
+      "name": "猛火",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "自由者",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "人型"
+  ],
+  "catchRate": 45,
+  "baseExperience": 62,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "白",
+  "summary": "炎兔儿拥有洁白的身躯，脸颊有绒毛凸起，以及一双大耳朵和脚掌。其耳朵末端、脚趾皆为橘色，在颈部是颈圈形状的小火囊。在牠鼻子的上方及脚底，都拥有类似-{zh-hans:创可贴;zh-hant:OK繃}-的矩形肉球。它的胸部有着一个“火囊”，里面充满了高粘度的火之能量。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 71,
+      "defense": 40,
+      "specialAttack": 40,
+      "specialDefense": 40,
+      "speed": 69
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 310
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "不断奔跑使体温升高后，火之能量会在它身体循环，促使它发挥出真正的力量。",
+        "zhHant": "不斷奔跑使體溫升高後，火之能量會在牠體內循環，促使牠發揮出真正的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "一旦做好了战斗的准备，它鼻头上和脚底的肉球就会发出极度的高温。",
+        "zhHant": "一旦做好了戰鬥的準備，牠鼻頭上和腳底的肉球就會散發出極度的高溫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "通过提升全身的温度，便能发挥出真正的力量。它会为此而做准备运动。",
+        "zhHant": "當全身的溫度提升後，就會發揮出真正的力量，因此會為此做熱身運動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "能集中火之能量的脚底肉球会升至高温，给予对手巨大的伤害。",
+        "zhHant": "聚集了火之能量的腳底肉球會升至高溫，帶給對手巨大的傷害。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "炎兔儿",
+        "sprite": "813Scorbunny",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "腾蹴小将",
+        "sprite": "814Raboot",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "闪焰王牌",
+        "sprite": "815Cinderace",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "scorbunny-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "《宝可梦 剑／盾》连动纪念的炎兔儿",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "HOME",
+      "region": "所有版本",
+      "period": "2020年6月2日~至今",
+      "details": "雄性，爽朗，自由者",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "《宝可梦 剑／盾》连动纪念的炎兔儿",
+        "5",
+        "主角",
+        "HOME",
+        "所有版本",
+        "2020年6月2日~至今",
+        "雄性，爽朗，自由者"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "813Scorbunny Dream.png",
+    "813Scorbunny Dream 1.png",
+    "813Scorbunny Dream 2.png",
+    "813Scorbunny Dream 3.png",
+    "813Scorbunny Dream 4.png",
+    "813Scorbunny Dream 5.png",
+    "813Scorbunny Dream 6.png",
+    "813Scorbunny Dream 7.png",
+    "813Scorbunny Dream 8.png",
+    "813Scorbunny Dream 9.png",
+    "813Scorbunny Dream 10.png",
+    "813Scorbunny Dream 11.png",
+    "813Scorbunny Dream 12.png",
+    "813Scorbunny Dream 13.png",
+    "813Scorbunny Dream 14.png",
+    "813Scorbunny Dream 15.png",
+    "813Scorbunny Dream 16.png",
+    "813Scorbunny Dream 17.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 71,
+      "defense": 40,
+      "specialAttack": 40,
+      "specialDefense": 40,
+      "speed": 69
+    },
+    "baseStatTotal": 310,
+    "abilityPool": [
+      "猛火",
+      "自由者"
+    ],
+    "speciesTags": [
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "炎兔儿",
+    "sourceName": "0813-scorbunny.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

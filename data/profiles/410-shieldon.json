@@ -1,0 +1,318 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "shieldon",
+  "nationalDex": 410,
+  "pageTitle": "盾甲龙",
+  "names": {
+    "zh": "盾甲龙",
+    "ja": "タテトプス",
+    "en": "Shieldon"
+  },
+  "category": "护盾宝可梦",
+  "types": [
+    "rock",
+    "steel"
+  ],
+  "typeNames": [
+    "岩石",
+    "钢"
+  ],
+  "heightM": 0.5,
+  "weightKg": 57,
+  "abilities": [
+    {
+      "name": "结实",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "隔音",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽"
+  ],
+  "catchRate": 45,
+  "baseExperience": 99,
+  "eggCycles": 30,
+  "genderCode": 31,
+  "color": "灰",
+  "summary": "盾甲龙有着小小的，黄褐色的身体。牠的头类似于褐色的盾牌。不过实际上看起来像是盾牌的钢铁其实是它的皮肤，它的眼睛就位于头部的中间偏下位置，在眼睛的周围有着跟身体颜色一样的皮肤。它四肢行走，有小小的爪子。",
+  "baseStats": {
+    "values": {
+      "hp": 30,
+      "attack": 42,
+      "defense": 118,
+      "specialAttack": 42,
+      "specialDefense": 88,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 350
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "栖息在约１亿年前的密林里的宝可梦。脸上的皮肤异常坚硬。",
+        "zhHant": "曾經棲息在大約１億年前的密林中的寶可夢。臉部的皮膚非常堅硬。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "有着摩擦大树的树干，打磨坚硬脸孔的习性。不擅长对付来自后方的攻击。",
+        "zhHant": "有著摩擦大樹的樹幹，藉此打磨堅硬臉孔的習性。不擅長應付來自後方的攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "拥有超群的防御力，因此不会惹上什么争斗，能够安稳吃草和树果度日。",
+        "zhHant": "擁有超群的防禦力，因此不用爭爭鬥鬥，能平安地吃草和樹果度日。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "诞生自１亿年前的地层中挖掘出来的化石。有着非常结实的脸。",
+        "zhHant": "誕生自１億年前的地層中挖掘出來的化石。有著非常結實的臉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "拥有超群的防御力，因此不会惹上什么争斗，能够安稳吃草和树果度日。",
+        "zhHant": "擁有超群的防禦力，因此不用爭爭鬥鬥，能平安地吃草和樹果度日。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "拥有超群的防御力，因此不会惹上什么争斗，能够安稳吃草和树果度日。",
+        "zhHant": "擁有超群的防禦力，因此不用爭爭鬥鬥，能平安地吃草和樹果度日。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "有着摩擦大树的树干，打磨坚硬脸孔的习性。不擅长对付来自后方的攻击。",
+        "zhHant": "有著摩擦大樹的樹幹，藉此打磨堅硬臉孔的習性。不擅長應付來自後方的攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "诞生自１亿年前的地层中挖掘出来的化石。有着非常结实的脸。",
+        "zhHant": "誕生自１億年前的地層中挖掘出來的化石。有著非常結實的臉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "有着摩擦大树的树干，打磨坚硬脸孔的习性。不擅长对付来自后方的攻击。",
+        "zhHant": "有著摩擦大樹的樹幹，藉此打磨堅硬臉孔的習性。不擅長應付來自後方的攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "诞生自１亿年前的地层中挖掘出来的化石。有着非常结实的脸。",
+        "zhHant": "誕生自１億年前的地層中挖掘出來的化石。有著非常結實的臉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "大量的化石被发现，但是几乎没有脸的部分有损伤或缺失的情况。",
+        "zhHant": "大量的化石被發現，但幾乎所有化石臉的部位都沒有任何損傷或缺失。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "看来多亏了那张结实的脸，敌人也少了。栖息在太古时代的丛林里。",
+        "zhHant": "多虧那張結實的臉，牠的敵人應該不多。棲息在太古時代的叢林裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "食草的温顺宝可梦。用结实的脸部皮肤挖掘地面，连树根之类的也会吃。",
+        "zhHant": "草食性的溫馴寶可夢。會用結實的臉部皮膚挖掘地面，連樹根之類的東西也會吃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "虽然从太古时代的地层中发现了它的化石，但尚未发现除了脸以外的部分。",
+        "zhHant": "雖然在遠古時代的地層中發現了牠的化石，但至今未曾發現臉部以外的部分。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "栖息在约１亿年前的密林里的宝可梦。脸上的皮肤异常坚硬。",
+        "zhHant": "曾經棲息在大約１億年前的密林中的寶可夢。臉部的皮膚非常堅硬。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "有着摩擦大树的树干，打磨坚硬脸孔的习性。不擅长对付来自后方的攻击。",
+        "zhHant": "有著摩擦大樹的樹幹，藉此打磨堅硬臉孔的習性。不擅長應付來自後方的攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "十分少见，充满未解之谜的宝可梦。性情温和不喜斗争，爱用木石来打磨自己的脸。",
+        "zhHant": "十分少見，充滿未解之謎的寶可夢。性情溫和不喜鬥爭，愛用木石來打磨自己的臉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "拥有超群的防御力，因此不会惹上什么争斗，能够安稳吃草和树果度日。",
+        "zhHant": "擁有超群的防禦力，因此不用爭爭鬥鬥，能平安地吃草和樹果度日。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "看来多亏了那张结实的脸，敌人也少了。栖息在太古时代的丛林里。",
+        "zhHant": "多虧那張結實的臉，牠的敵人應該不多。棲息在太古時代的叢林裡。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "盾甲龙",
+        "sprite": "410Shieldon",
+        "types": [
+          "rock",
+          "steel"
+        ],
+        "typeNames": [
+          "岩石",
+          "钢"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "护城龙",
+        "sprite": "411Bastiodon",
+        "types": [
+          "rock",
+          "steel"
+        ],
+        "typeNames": [
+          "岩石",
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "shieldon-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦探险营地的盾甲龙",
+      "levelText": "15",
+      "originalTrainer": "キャンプ",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2012年7月21日",
+      "details": "雄性，携带腰木果",
+      "contextLabels": [
+        "岩石",
+        "钢"
+      ],
+      "fields": [
+        "宝可梦探险营地的盾甲龙",
+        "15",
+        "キャンプ",
+        "BWB2W2",
+        "日版",
+        "2012年7月21日",
+        "雄性，携带腰木果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "410Shieldon Dream.png",
+    "410Shieldon Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 30,
+      "attack": 42,
+      "defense": 118,
+      "specialAttack": 42,
+      "specialDefense": 88,
+      "speed": 30
+    },
+    "baseStatTotal": 350,
+    "abilityPool": [
+      "结实",
+      "隔音"
+    ],
+    "speciesTags": [
+      "fossil",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "盾甲龙",
+    "sourceName": "0410-shieldon.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

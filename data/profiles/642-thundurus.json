@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "thundurus",
+  "nationalDex": 642,
+  "pageTitle": "雷电云",
+  "names": {
+    "zh": "雷電雲",
+    "ja": "ボルトロス",
+    "en": "Thundurus"
+  },
+  "category": "雷击宝可梦",
+  "types": [
+    "electric",
+    "flying"
+  ],
+  "typeNames": [
+    "电",
+    "飞行"
+  ],
+  "heightM": 1.5,
+  "weightKg": 61,
+  "abilities": [
+    {
+      "name": "恶作剧之心",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "不服输",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": 261,
+  "eggCycles": 120,
+  "genderCode": 0,
+  "color": "蓝",
+  "summary": "化身形态的雷电云长有白色、弯曲而突出的头发，尖尖的胡子，头的两侧有蓝色的尖耳朵，头部有长而尖的紫色独角，眼睛为黄色，白色的瞳孔小而圆。以天蓝为底色的上半身随机分布着大小、形状不一的紫色斑点，胸部呈紫色。其肩部、肘部和肚脐均有雨滴状的图案装饰。雷电云的双臂肌肉发达，有分五指的手。牠的下半身被洁白的云完全包裹，粗而长的紫色连环流星锤般的大尾巴从包裹身子的云中摆出，每个球状物的一端有长长的尖刺。这种近似人类的形态才是假象而非真身。灵兽形态的雷电云变得有点像龙，头上的角更加修长。脚下的云转移到了双手上，吻部更加突出胡子也更加细长，肚脐处紫色图案处有一颗蓝色宝石。雷电云只有雄性，没有对应的雌性宝可梦与牠配对。",
+  "baseStats": {
+    "values": {
+      "hp": 79,
+      "attack": 115,
+      "defense": 70,
+      "specialAttack": 125,
+      "specialDefense": 80,
+      "speed": 111
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 580
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "在雷电云经过的土地上，残留着落雷造成的无数焦黑的痕迹。",
+        "zhHant": "在雷電雲經過的土地上，落雷的無數痕跡變成了焦痕殘留著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "用尾巴上的尖刺射电攻击。在合众地区的天空飞来飞去制造雷电。",
+        "zhHant": "從尾部的尖刺發出電擊。在合眾地區的上空來回飛行，製造落雷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "一边在天空飞来飞去，一边到处打雷引发山火，因此被人嫌弃。",
+        "zhHant": "一邊在空中飛來飛去，一邊四處打雷引發森林大火，因此受到厭惡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "用尾巴上的尖刺射电攻击。在合众地区的天空飞来飞去制造雷电。",
+        "zhHant": "從尾部的尖刺發出電擊。在合眾地區的上空來回飛行，製造落雷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "一边在天空飞来飞去，一边到处打雷引发山火，因此被人嫌弃。",
+        "zhHant": "一邊在空中飛來飛去，一邊四處打雷引發森林大火，因此受到厭惡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "用尾巴上的尖刺射电攻击。在合众地区的天空飞来飞去制造雷电。",
+        "zhHant": "從尾部的尖刺發出電擊。在合眾地區的上空來回飛行，製造落雷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "一边在天空飞来飞去，一边到处打雷引发山火，因此被人嫌弃。",
+        "zhHant": "一邊在空中飛來飛去，一邊四處打雷引發森林大火，因此受到厭惡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "传说它凭借自身的雷击，自古便与宿敌龙卷云不断斗争。它那贯穿大地的雷击使得土壤得到了精炼。",
+        "zhHant": "傳說牠憑藉自身的雷擊，自古便與宿敵龍捲雲不斷鬥爭。牠那貫穿大地的雷電使得土壤得到了精鍊。",
+        "plain": "（化身形态）（灵兽形态）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "雷电云",
+        "sprite": "642Thundurus",
+        "types": [
+          "electric",
+          "flying"
+        ],
+        "typeNames": [
+          "电",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "thundurus-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "三云岛的雷电云",
+      "levelText": "70",
+      "originalTrainer": "ミロスとう",
+      "games": "B",
+      "region": "日版",
+      "period": "2011年12月16日~2012年1月10日",
+      "details": "携带复活草",
+      "contextLabels": [
+        "电",
+        "飞行"
+      ],
+      "fields": [
+        "三云岛的雷电云",
+        "70",
+        "ミロスとう",
+        "B",
+        "日版",
+        "2011年12月16日~2012年1月10日",
+        "携带复活草"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "thundurus-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2018年传说的雷电云",
+      "levelText": "60S\n100US",
+      "originalTrainer": "2018 Legends\nLégendes2018\nLegenden2018\nLeggende2018\nLeyendas2018",
+      "games": "SUS",
+      "region": "所有版本",
+      "period": "2018年7月1日~2018年10月29日\n2018年7月6日~2018年7月22日\n2018年7月6日~2018年7月22日",
+      "details": "携带金色王冠US",
+      "contextLabels": [
+        "电",
+        "飞行"
+      ],
+      "fields": [
+        "2018年传说的雷电云",
+        "60S\n100US",
+        "2018 Legends\nLégendes2018\nLegenden2018\nLeggende2018\nLeyendas2018",
+        "SUS",
+        "所有版本",
+        "2018年7月1日~2018年10月29日\n2018年7月6日~2018年7月22日\n2018年7月6日~2018年7月22日",
+        "携带金色王冠US"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "thundurus-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦联盟的雷电云",
+      "levelText": "100",
+      "originalTrainer": "코리안리그",
+      "games": "US",
+      "region": "韩版",
+      "period": "2019年2月16日~2019年2月17日",
+      "details": "携带金色王冠",
+      "contextLabels": [
+        "电",
+        "飞行"
+      ],
+      "fields": [
+        "宝可梦联盟的雷电云",
+        "100",
+        "코리안리그",
+        "US",
+        "韩版",
+        "2019年2月16日~2019年2月17日",
+        "携带金色王冠"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "642Thundurus.png",
+    "642Thundurus-Therian.png",
+    "642Thundurus Dream.png",
+    "642Thundurus Dream 1.png",
+    "642Thundurus-Therian Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 79,
+      "attack": 115,
+      "defense": 70,
+      "specialAttack": 125,
+      "specialDefense": 80,
+      "speed": 111
+    },
+    "baseStatTotal": 580,
+    "abilityPool": [
+      "恶作剧之心",
+      "不服输"
+    ],
+    "speciesTags": [
+      "legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "雷电云",
+    "sourceName": "0642-thundurus.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

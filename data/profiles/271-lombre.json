@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "lombre",
+  "nationalDex": 271,
+  "pageTitle": "莲帽小童",
+  "names": {
+    "zh": "莲帽小童",
+    "ja": "ハスブレロ",
+    "en": "Lombre"
+  },
+  "category": "爽朗宝可梦",
+  "types": [
+    "water",
+    "grass"
+  ],
+  "typeNames": [
+    "水",
+    "草"
+  ],
+  "heightM": 1.2,
+  "weightKg": 32.5,
+  "abilities": [
+    {
+      "name": "悠游自如",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "雨盘",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "我行我素",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "植物"
+  ],
+  "catchRate": 120,
+  "baseExperience": 141,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "莲帽小童是两足宝可梦，有绿色的身体，手指和脚趾是红色的。它有着短又圆的耳朵和鸟喙似的红色嘴巴。头顶着大片莲叶，两边有槽口。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 50,
+      "defense": 50,
+      "specialAttack": 60,
+      "specialDefense": 70,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 340
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "夜行性，太阳下山后就会开始活动。如果看到垂钓者，就会从水中扯线捣乱并引以为乐。",
+        "zhHant": "夜行性，太陽下山後就會開始活動。如果看到釣魚的人，就會從水中拉扯釣線搗亂來取樂。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "全身覆盖着黏糊糊的粘液，如果被它的手摸到，就会感觉很恶心。经常被误认为是人类的孩子。",
+        "zhHant": "全身覆蓋著黏糊糊的黏液，被牠的手摸到時會感覺很噁心。經常被誤認為是人類的孩子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "傍晚时分，会从河里突然地冒出来，以吓人为乐。以附着在河边岩石上的水草为食。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "住在日照良好的水边。白天在水草做的床上睡觉，太阳下山后就会出来活动。",
+        "zhHant": "住在日照充足的水邊。白天在水草做的床上睡覺，太陽下山後就會出來活動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "它是一个如果遇到垂钓者，就会从水中扯线捣乱并引以为乐的捣蛋鬼。",
+        "zhHant": "牠是個如果遇到有人在釣魚，就會在水中亂扯釣線來取樂的搗蛋鬼。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "傍晚时开始活动的夜行性宝可梦。喜欢吃河底的水苔。",
+        "zhHant": "傍晚時開始活動的夜行性寶可夢。喜歡吃河底的水苔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "它是一个如果遇到垂钓者，就会从水中扯线捣乱并引以为乐的捣蛋鬼。",
+        "zhHant": "牠是個如果遇到有人在釣魚，就會在水中亂扯釣線來取樂的搗蛋鬼。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "它是一个如果遇到垂钓者，就会从水中扯线捣乱并引以为乐的捣蛋鬼。",
+        "zhHant": "牠是個如果遇到有人在釣魚，就會在水中亂扯釣線來取樂的搗蛋鬼。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "住在日照良好的水边。白天在水草做的床上睡觉，太阳下山后就会出来活动。",
+        "zhHant": "住在日照充足的水邊。白天在水草做的床上睡覺，太陽下山後就會出來活動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "它是一个如果遇到垂钓者，就会从水中扯线捣乱并引以为乐的捣蛋鬼。",
+        "zhHant": "牠是個如果遇到有人在釣魚，就會在水中亂扯釣線來取樂的搗蛋鬼。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "夜行性，太阳下山后就会开始活动。如果看到垂钓者，就会从水中扯线捣乱并引以为乐。",
+        "zhHant": "夜行性，太陽下山後就會開始活動。如果看到釣魚的人，就會從水中拉扯釣線搗亂來取樂。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "全身覆盖着黏糊糊的粘液，如果被它的手摸到，就会感觉很恶心。经常被误认为是人类的孩子。",
+        "zhHant": "全身覆蓋著黏糊糊的黏液，被牠的手摸到時會感覺很噁心。經常被誤認為是人類的孩子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "傍晚时开始活动的夜行性宝可梦。喜欢吃河底的水苔。",
+        "zhHant": "傍晚時開始活動的夜行性寶可夢。喜歡吃河底的水苔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "住在日照良好的水边。白天在水草做的床上睡觉，太阳下山后就会出来活动。",
+        "zhHant": "住在日照充足的水邊。白天在水草做的床上睡覺，太陽下山後就會出來活動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "它是一个如果遇到垂钓者，就会从水中扯线捣乱并引以为乐的捣蛋鬼。",
+        "zhHant": "牠是個如果遇到有人在釣魚，就會在水中亂扯釣線來取樂的搗蛋鬼。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "根据北上的古老传说记载，这是喜爱恶作剧的小孩转生而来的宝可梦。",
+        "zhHant": "北上的古老傳說記載著牠是喜歡惡作劇的小孩轉生而來的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "喜欢待在食物丰富的水边。为了不和鸟宝可梦争夺食物而变成了夜行性的宝可梦。",
+        "zhHant": "喜歡待在食物豐富的水邊。為了避免和鳥寶可夢互搶食物，於是變成了夜行性的寶可夢。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "莲叶童子",
+        "sprite": "270Lotad",
+        "types": [
+          "water",
+          "grass"
+        ],
+        "typeNames": [
+          "水",
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "莲帽小童",
+        "sprite": "271Lombre",
+        "types": [
+          "water",
+          "grass"
+        ],
+        "typeNames": [
+          "水",
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 14,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "乐天河童",
+        "sprite": "272Ludicolo",
+        "types": [
+          "water",
+          "grass"
+        ],
+        "typeNames": [
+          "水",
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "271Lombre Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 50,
+      "defense": 50,
+      "specialAttack": 60,
+      "specialDefense": 70,
+      "speed": 50
+    },
+    "baseStatTotal": 340,
+    "abilityPool": [
+      "悠游自如",
+      "雨盘",
+      "我行我素"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "莲帽小童",
+    "sourceName": "0271-lombre.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

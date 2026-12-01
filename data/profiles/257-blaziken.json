@@ -1,0 +1,401 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "blaziken",
+  "nationalDex": 257,
+  "pageTitle": "火焰鸡",
+  "names": {
+    "zh": "火焰鸡",
+    "ja": "バシャーモ",
+    "en": "Blaziken"
+  },
+  "category": "猛火宝可梦",
+  "types": [
+    "fire",
+    "fighting"
+  ],
+  "typeNames": [
+    "火",
+    "格斗"
+  ],
+  "heightM": 1.9,
+  "weightKg": 52,
+  "abilities": [
+    {
+      "name": "猛火",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "加速",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 209,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "红",
+  "summary": "火焰鸡拥有一头白色的羽毛和V字形的鸡冠。它的眼睛是蓝色的。它还有着缠着绷带的爪和强健有力的双腿。它每经过几年就会烧掉老化的羽毛，以重新长出全新的鲜艳羽毛。雌性火焰鸡頭部的羽毛更小。超级火焰鸡头上的羽毛向上竖起，头上的角由两根变成了一根。它身上羽毛的形状也发生了改变，原先黄色的花纹变成了黑色并且呈现为火焰状，手臂上有着四条长长的火焰飘带。",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 120,
+      "defense": 70,
+      "specialAttack": 110,
+      "specialDefense": 70,
+      "speed": 80
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 530
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "战斗时会从手腕喷出灼热的火焰，勇敢地迎战对手。对手越强，火焰就会烧得越旺。",
+        "zhHant": "戰鬥時會從手腕噴出灼熱的火焰，勇敢地迎戰對手。對手越強，火焰就會燒得越旺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "有着强韧的腰腿，连３０层大楼都能轻松跃过。会用火焰拳把对手烧焦。",
+        "zhHant": "有著強韌的下盤，連３０層大樓都能輕鬆躍過。會用火焰拳把對手燒焦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "具备了拳击与踢腿的格斗招式，每经过几年就会烧掉老化的羽毛，以重新长出全新的鲜艳羽毛。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "遇到强敌时会从手腕喷出火焰。有着能够跃过大楼的脚力。",
+        "zhHant": "遇到強敵時會從手腕噴出火焰。有著能夠躍過大樓的腳力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "从手腕喷出的火焰包裹住整个拳头后使出的拳击能把对手烧成焦炭。",
+        "zhHant": "用從手腕中噴出的火焰包裹住拳頭後使出的拳擊，能將對手燒成黑炭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "有着能跃过３０层大楼的弹跳力。火焰拳能将对手烧成灰烬。",
+        "zhHant": "有著能躍過３０層大樓的跳躍力。火焰拳能將對手燒成灰燼。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "从手腕喷出的火焰包裹住整个拳头后使出的拳击能把对手烧成焦炭。",
+        "zhHant": "用從手腕中噴出的火焰包裹住拳頭後使出的拳擊，能將對手燒成黑炭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "从手腕喷出的火焰包裹住整个拳头后使出的拳击能把对手烧成焦炭。",
+        "zhHant": "用從手腕中噴出的火焰包裹住拳頭後使出的拳擊，能將對手燒成黑炭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "有着能跃过３０层大楼的弹跳力。火焰拳能将对手烧成灰烬。",
+        "zhHant": "有著能躍過３０層大樓的跳躍力。火焰拳能將對手燒成灰燼。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "遇到强敌时会从手腕喷出火焰。有着能够跃过大楼的脚力。",
+        "zhHant": "遇到強敵時會從手腕噴出火焰。有著能夠躍過大樓的腳力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "战斗时会从手腕喷出灼热的火焰，勇敢地迎战对手。对手越强，火焰就会烧得越旺。",
+        "zhHant": "戰鬥時會從手腕噴出灼熱的火焰，勇敢地迎戰對手。對手越強，火焰就會燒得越旺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "有着强韧的腰腿，连３０层大楼都能轻松跃过。会用火焰拳把对手烧焦。",
+        "zhHant": "有著強韌的下盤，連３０層大樓都能輕鬆躍過。會用火焰拳把對手燒焦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "从手腕喷出的火焰包裹住整个拳头后使出的拳击能把对手烧成焦炭。",
+        "zhHant": "用從手腕中噴出的火焰包裹住拳頭後使出的拳擊，能將對手燒成黑炭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "遇到强敌时会从手腕喷出火焰。有着能够跃过大楼的脚力。",
+        "zhHant": "遇到強敵時會從手腕噴出火焰。有著能夠躍過大樓的腳力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "有着能跃过３０层大楼的弹跳力。会用火焰拳将敌人烧成灰烬。",
+        "zhHant": "有著能躍過３０層大樓的跳躍力。會用火焰拳將對手燒成灰燼。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "有着能跃过３０层大楼的弹跳力。会用火焰拳将敌人烧成灰烬。",
+        "zhHant": "有著能躍過３０層大樓的跳躍力。會用火焰拳將對手燒成灰燼。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "火稚鸡",
+        "sprite": "255Torchic",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "力壮鸡",
+        "sprite": "256Combusken",
+        "types": [
+          "fire",
+          "fighting"
+        ],
+        "typeNames": [
+          "火",
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "火焰鸡",
+        "sprite": "257Blaziken",
+        "types": [
+          "fire",
+          "fighting"
+        ],
+        "typeNames": [
+          "火",
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "blaziken-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "10周年的火焰鸡",
+      "levelText": "50",
+      "originalTrainer": "10 ANIV",
+      "games": "RSEFRLG",
+      "region": "美版",
+      "period": "2006年2月25日~2006年7月23日",
+      "details": null,
+      "contextLabels": [
+        "火",
+        "格斗"
+      ],
+      "fields": [
+        "10周年的火焰鸡",
+        "50",
+        "10 ANIV",
+        "RSEFRLG",
+        "美版",
+        "2006年2月25日~2006年7月23日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "blaziken-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "布莱恩特公园10周年的火焰鸡",
+      "levelText": "50",
+      "originalTrainer": "10 ANIV",
+      "games": "RSEFRLG",
+      "region": "美版",
+      "period": "2006年8月8日",
+      "details": null,
+      "contextLabels": [
+        "火",
+        "格斗"
+      ],
+      "fields": [
+        "布莱恩特公园10周年的火焰鸡",
+        "50",
+        "10 ANIV",
+        "RSEFRLG",
+        "美版",
+        "2006年8月8日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "blaziken-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "九州列车活动的火焰鸡",
+      "levelText": "50",
+      "originalTrainer": "さが，こくら，ながさき，くまもと\nさせぼ，べっぷ，みやざき，かごしま",
+      "games": "BW",
+      "region": "日版",
+      "period": "2012年3月17日~2012年4月1日",
+      "details": "有可能异色，初训家的名字为领取宝可梦所在车站的地名",
+      "contextLabels": [
+        "火",
+        "格斗"
+      ],
+      "fields": [
+        "九州列车活动的火焰鸡",
+        "50",
+        "さが，こくら，ながさき，くまもと\nさせぼ，べっぷ，みやざき，かごしま",
+        "BW",
+        "日版",
+        "2012年3月17日~2012年4月1日",
+        "有可能异色，初训家的名字为领取宝可梦所在车站的地名"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "blaziken-event-encounter-004",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的火焰鸡",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年1月12日~2024年1月15日\n2024年1月19日~2024年1月22日\n2026年2月27日～2026年3月6日",
+      "details": "雄性，固执，加速\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "火",
+        "格斗"
+      ],
+      "fields": [
+        "SV",
+        "最强的火焰鸡",
+        "飞行",
+        "2024年1月12日~2024年1月15日\n2024年1月19日~2024年1月22日\n2026年2月27日～2026年3月6日",
+        "雄性，固执，加速\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "257Blaziken.png",
+    "257Blaziken-Mega.png",
+    "257Blaziken Dream.png",
+    "257Blaziken Dream 1.png",
+    "257Blaziken Dream 2.png",
+    "257Blaziken Dream 3.png",
+    "257Blaziken-Mega Dream.png",
+    "257Blaziken-Mega Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 120,
+      "defense": 70,
+      "specialAttack": 110,
+      "specialDefense": 70,
+      "speed": 80
+    },
+    "baseStatTotal": 530,
+    "abilityPool": [
+      "猛火",
+      "加速"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "火焰鸡",
+    "sourceName": "0257-blaziken.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

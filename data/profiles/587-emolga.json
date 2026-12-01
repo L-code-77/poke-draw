@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "emolga",
+  "nationalDex": 587,
+  "pageTitle": "电飞鼠",
+  "names": {
+    "zh": "電飛鼠",
+    "ja": "エモンガ",
+    "en": "Emolga"
+  },
+  "category": "飞鼠宝可梦",
+  "types": [
+    "electric",
+    "flying"
+  ],
+  "typeNames": [
+    "电",
+    "飞行"
+  ],
+  "heightM": 0.4,
+  "weightKg": 5,
+  "abilities": [
+    {
+      "name": "静电",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "电气引擎",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 200,
+  "baseExperience": 150,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "电飞鼠类似于一只会飞的鼯鼠。牠的身体主要以白色组成，牠拥有黑色的眼睛，小小的鼻子，和两个黄色的电气囊。牠头顶上的圆形大耳朵是黑色的，耳朵内部拥有黄色和白色的部分。电飞鼠的头上至背后的黑色皮肤看起来就像穿着一件风帽，在脸部上方还有锯齿形状的皮肤。电飞鼠拥有翅膀般的黄色的翼膜，连接着牠拥有三个手指的手臂，牠的小小的脚是白色的，黑色的尾巴有锯齿的形状。",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 75,
+      "defense": 60,
+      "specialAttack": 75,
+      "specialDefense": 60,
+      "speed": 103
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 428
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "将脸颊的电力袋制造出的电储藏在膜的内侧，一边滑翔一边放电。",
+        "zhHant": "將臉頰裡的電囊製造出的電儲藏在膜的內側，一邊滑翔一邊放電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "生活在森林的树上。一边让斗篷般的膜的内侧放电，一边滑翔。",
+        "zhHant": "在森林的樹上生活。一邊讓斗篷般的膜的內側放電，一邊滑翔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "一边展开薄膜在空中飞翔，一边用脸颊上的电气囊中储存的电力让对手触电。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "生活在森林的树上。一边让斗篷般的膜的内侧放电，一边滑翔。",
+        "zhHant": "在森林的樹上生活。一邊讓斗篷般的膜的內側放電，一邊滑翔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "将脸颊的电力袋制造出的电储藏在膜的内侧，一边滑翔一边放电。",
+        "zhHant": "將臉頰裡的電囊製造出的電儲藏在膜的內側，一邊滑翔一邊放電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "生活在森林的树上。一边让斗篷般的膜的内侧放电，一边滑翔。",
+        "zhHant": "在森林的樹上生活。一邊讓斗篷般的膜的內側放電，一邊滑翔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "将脸颊的电力袋制造出的电储藏在膜的内侧，一边滑翔一边放电。",
+        "zhHant": "將臉頰裡的電囊製造出的電儲藏在膜的內側，一邊滑翔一邊放電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "用斗篷一样的膜滑翔。到处放电，让敌人和同伴都纷纷触电。",
+        "zhHant": "用斗篷一樣的翼膜滑翔。到處散布電流，讓敵人和同伴都紛紛觸電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "用电击将树果和虫宝可梦烧得刚刚好后再吃掉。以小笃儿啄空的树洞为主要巢穴。",
+        "zhHant": "會用電擊將樹果和蟲寶可夢烤得恰到好處後再吃掉。主要是把小篤兒挖出的樹洞當成巢穴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "蓄着电在空中飞行。有时甚至会在雷鸣的深夜里，密密麻麻布满整个天空。",
+        "zhHant": "蓄著電在空中飛行。在雷電交加的深夜裡，牠們甚至會密密麻麻地佈滿整個天空。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "一边到处放电一边飞翔，因此鸟宝可梦们都不会靠近。得益于此，可以独占食物。",
+        "zhHant": "會一邊到處放電一邊飛行，所以鳥寶可夢們不會靠近牠，這讓牠可以獨佔食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "一边放电一边如舞蹈般在空中飞翔。虽然很可爱，但是很难对付。",
+        "zhHant": "會一邊放電一邊像是在空中跳舞般地飛行。雖然可愛，但很難纏。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "最喜欢甜甜的树果。有时也会因为在脸颊的袋子里囤了太多食物而无法好好飞行。",
+        "zhHant": "最喜歡甜甜的樹果。有時會因為在頰囊裡儲存了太多食物，結果讓自己無法好好飛行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "将脸颊的电力袋制造出的电储藏在膜的内侧，一边滑翔一边放电。",
+        "zhHant": "將臉頰裡的電囊製造出的電儲藏在膜的內側，一邊滑翔一邊放電。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "none",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "电飞鼠",
+        "sprite": "587Emolga",
+        "types": [
+          "electric",
+          "flying"
+        ],
+        "typeNames": [
+          "电",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "587Emolga Dream.png",
+    "587Emolga Dream 1.png",
+    "587Emolga Dream 2.png",
+    "587Emolga Dream 3.png",
+    "587Emolga Dream 4.png",
+    "587Emolga Dream 5.png",
+    "587Emolga Dream 6.png",
+    "587Emolga Dream 7.png",
+    "587Emolga Dream 8.png",
+    "587Emolga Dream 9.png",
+    "587Emolga Dream 10.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 75,
+      "defense": 60,
+      "specialAttack": 75,
+      "specialDefense": 60,
+      "speed": 103
+    },
+    "baseStatTotal": 428,
+    "abilityPool": [
+      "静电",
+      "电气引擎"
+    ],
+    "speciesTags": [
+      "electric-cheek-pouch"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "电飞鼠",
+    "sourceName": "0587-emolga.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

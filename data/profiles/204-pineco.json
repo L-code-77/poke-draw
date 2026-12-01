@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "pineco",
+  "nationalDex": 204,
+  "pageTitle": "榛果球",
+  "names": {
+    "zh": "榛果球",
+    "ja": "クヌギダマ",
+    "en": "Pineco"
+  },
+  "category": "蓑衣虫宝可梦",
+  "types": [
+    "bug"
+  ],
+  "typeNames": [
+    "虫"
+  ],
+  "heightM": 0.6,
+  "weightKg": 7.2,
+  "abilities": [
+    {
+      "name": "结实",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "防尘",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 190,
+  "baseExperience": 60,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "榛果球身体的颜色由偏灰的墨绿色为主。牠的外表由一层层坚硬的鳞片构成，鳞片向上展开，最上的两层鳞片之间有一双红色的眼睛。顶上有一个果柄，像突出的刺。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 65,
+      "defense": 90,
+      "specialAttack": 35,
+      "specialDefense": 35,
+      "speed": 15
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 290
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "非常喜欢把树皮叠在身上加厚外壳。就算变重了也不会在意。",
+        "zhHant": "最喜歡把樹皮疊在身上加厚外殼。就算因此變重也毫不在意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "一边倒吊着一边等待作为食物的虫子飞过，自己本身却很少活动。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "口中吐出的液体是它用来粘树皮的胶水。一接触到空气就会凝固。",
+        "zhHant": "口中吐出的液體是牠用來貼上樹皮的膠水，一接觸到空氣就會凝固。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "会挂在树枝上等待猎物。如果有谁摇树打扰它进食，它就会在落到地上的瞬间突然爆炸。",
+        "zhHant": "會掛在樹枝上等待獵物。如果有誰搖動樹幹打擾牠進食，牠就會落到地上並突然爆炸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "一边倒吊着一边等待作为食物的虫子飞过，自己本身却很少活动。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "非常喜欢把树皮叠在身上加厚外壳。就算变重了也不会在意。",
+        "zhHant": "最喜歡把樹皮疊在身上加厚外殼。就算因此變重也毫不在意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "外形酷似树果。虽然会被鸟宝可梦误啄，但身体有着坚硬外壳的保护。",
+        "zhHant": "外型酷似樹果。雖然會被鳥寶可夢誤啄，但牠有著堅硬的外殼保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "非常喜欢把树皮叠在身上加厚外壳。就算变重了也不会在意。",
+        "zhHant": "最喜歡把樹皮疊在身上加厚外殼。就算因此變重也毫不在意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "一边倒吊着一边等待作为食物的虫子飞过，自己本身却很少活动。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "外形酷似树果。虽然会被鸟宝可梦误啄，但身体有着坚硬外壳的保护。",
+        "zhHant": "外型酷似樹果。雖然會被鳥寶可夢誤啄，但牠有著堅硬的外殼保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "外形酷似树果。虽然会被鸟宝可梦误啄，但身体有着坚硬外壳的保护。",
+        "zhHant": "外型酷似樹果。雖然會被鳥寶可夢誤啄，但牠有著堅硬的外殼保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "非常喜欢把树皮叠在身上加厚外壳。就算变重了也不会在意。",
+        "zhHant": "最喜歡把樹皮疊在身上加厚外殼。就算因此變重也毫不在意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "外形酷似树果。虽然会被鸟宝可梦误啄，但身体有着坚硬外壳的保护。",
+        "zhHant": "外型酷似樹果。雖然會被鳥寶可夢誤啄，但牠有著堅硬的外殼保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "会挂在树枝上等待猎物。如果有谁摇树打扰它进食，它就会在落到地上的瞬间突然爆炸。",
+        "zhHant": "會掛在樹枝上等待獵物。如果有誰搖動樹幹打擾牠進食，牠就會落到地上並突然爆炸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "会挂在树上静静等待作为它猎物的虫宝可梦送上门来。在阿罗拉，它喜欢吃的是萌虻。",
+        "zhHant": "會掛在樹上靜靜等待被牠當成獵物的蟲寶可夢上門。在阿羅拉，牠最愛吃的是萌虻。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "会用唾液将树皮粘在自己身上，从而让自己变得又厚又大。上了年纪的榛果球是无比巨大的。",
+        "zhHant": "會用唾液把樹皮貼在自己身上，讓自己變得更厚更大。上了年紀的榛果球是無比巨大的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "外形酷似树果。虽然会被鸟宝可梦误啄，但身体有着坚硬外壳的保护。",
+        "zhHant": "外型酷似樹果。雖然會被鳥寶可夢誤啄，但牠有著堅硬的外殼保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "非常喜欢把树皮叠在身上加厚外壳。就算变重了也不会在意。",
+        "zhHant": "最喜歡把樹皮疊在身上加厚外殼。就算因此變重也毫不在意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "口中吐出的液体是它用来粘树皮的胶水。一接触到空气就会凝固。",
+        "zhHant": "口中吐出的液體是牠用來貼上樹皮的膠水，一接觸到空氣就會凝固。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "榛果球",
+        "sprite": "204Pineco",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "虫"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "佛烈托斯",
+        "sprite": "205Forretress",
+        "types": [
+          "bug",
+          "steel"
+        ],
+        "typeNames": [
+          "虫",
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 31,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "pineco-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Gotta Catch 'Em All第六期的榛果球",
+      "levelText": "10",
+      "originalTrainer": "トウキョー ， オーサカ ， ナゴヤ\nフクオカ ， ヨコハマ ， サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年4月22日~2006年5月7日",
+      "details": "雄性",
+      "contextLabels": [
+        "虫"
+      ],
+      "fields": [
+        "Gotta Catch 'Em All第六期的榛果球",
+        "10",
+        "トウキョー ， オーサカ ， ナゴヤ\nフクオカ ， ヨコハマ ， サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年4月22日~2006年5月7日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "204Pineco Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 65,
+      "defense": 90,
+      "specialAttack": 35,
+      "specialDefense": 35,
+      "speed": 15
+    },
+    "baseStatTotal": 290,
+    "abilityPool": [
+      "结实",
+      "防尘"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "榛果球",
+    "sourceName": "0204-pineco.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

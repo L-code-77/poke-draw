@@ -1,0 +1,356 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "meloetta",
+  "nationalDex": 648,
+  "pageTitle": "美洛耶塔",
+  "names": {
+    "zh": "美洛耶塔",
+    "ja": "メロエッタ",
+    "en": "Meloetta"
+  },
+  "category": "旋律宝可梦",
+  "types": [
+    "normal",
+    "psychic"
+  ],
+  "typeNames": [
+    "一般",
+    "超能力"
+  ],
+  "heightM": 0.6,
+  "weightKg": 6.5,
+  "abilities": [
+    {
+      "name": "天恩",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": 270,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "白",
+  "summary": "歌声形态的美洛耶塔浅绿色的头发中有音乐小节般的条纹，纤细的手臂与椭圆状的手掌连接，构成四分音符的形状。它看不出有瞳孔的眼睛则像全音符。牠的额头上有一颗宝石，并有高音谱号般的黑色头饰。黑色的腰上环有与牠发色相同的腰环。舞步形态的美洛耶塔头发则是橙色的，盘卷向上。",
+  "baseStats": {
+    "values": {
+      "hp": 100,
+      "attack": 77,
+      "defense": 77,
+      "specialAttack": 128,
+      "specialDefense": 128,
+      "speed": 90
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 600
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "用特殊的发声法唱出的旋律可以自由地操纵听者的情绪。",
+        "zhHant": "以特殊的發聲法唱出的旋律，能自在地操控聽者的情緒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "许多名曲的灵感都来自于美洛耶塔演奏的旋律。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "美洛耶塔演奏的旋律拥有让周围的宝可梦或悲或喜的力量。",
+        "zhHant": "美洛耶塔演奏的旋律有著能讓周圍的寶可夢或悲或喜的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "美洛耶塔演奏的旋律拥有让周围的宝可梦或悲或喜的力量。",
+        "zhHant": "美洛耶塔演奏的旋律有著能讓周圍的寶可夢或悲或喜的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "用特殊的发声法唱出的旋律可以自由地操纵听者的情绪。",
+        "zhHant": "以特殊的發聲法唱出的旋律，能自在地操控聽者的情緒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "美洛耶塔演奏的旋律拥有让周围的宝可梦或悲或喜的力量。",
+        "zhHant": "美洛耶塔演奏的旋律有著能讓周圍的寶可夢或悲或喜的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "用特殊的发声法唱出的旋律可以自由地操纵听者的情绪。",
+        "zhHant": "以特殊的發聲法唱出的旋律，能自在地操控聽者的情緒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "用特殊的发声法唱出的旋律可以自由地操纵听者的情绪。",
+        "zhHant": "以特殊的發聲法唱出的旋律，能自在地操控聽者的情緒。",
+        "plain": "（歌声形态）（舞步形态）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "美洛耶塔",
+        "sprite": "648Meloetta",
+        "types": [
+          "normal",
+          "psychic"
+        ],
+        "typeNames": [
+          "一般",
+          "超能力"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "meloetta-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "电影院的美洛耶塔",
+      "levelText": "15",
+      "originalTrainer": "えいがかん",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2012年7月14日~2012年9月30日",
+      "details": "携带ＰＰ极限提升剂",
+      "contextLabels": [
+        "一般",
+        "超能力"
+      ],
+      "fields": [
+        "电影院的美洛耶塔",
+        "15",
+        "えいがかん",
+        "BWB2W2",
+        "日版",
+        "2012年7月14日~2012年9月30日",
+        "携带ＰＰ极限提升剂"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "meloetta-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2013年的美洛耶塔",
+      "levelText": "50",
+      "originalTrainer": "SPR2013",
+      "games": "BWB2W2",
+      "region": "美欧澳版",
+      "period": "2013年2月23日~2013年2月24日\n2013年3月4日~2013年3月24日\n2013年3月4日~2013年4月12日\n2013年3月22日~2013年4月19日",
+      "details": "携带ＰＰ极限提升剂",
+      "contextLabels": [
+        "一般",
+        "超能力"
+      ],
+      "fields": [
+        "2013年的美洛耶塔",
+        "50",
+        "SPR2013",
+        "BWB2W2",
+        "美欧澳版",
+        "2013年2月23日~2013年2月24日\n2013年3月4日~2013年3月24日\n2013年3月4日~2013年4月12日\n2013年3月22日~2013年4月19日",
+        "携带ＰＰ极限提升剂"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "meloetta-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "20周年的美洛耶塔",
+      "levelText": "100",
+      "originalTrainer": "GF",
+      "games": "XYORAS",
+      "region": "美欧版",
+      "period": "2016年12月1日~2016年12月24日",
+      "details": "携带ＰＰ极限提升剂",
+      "contextLabels": [
+        "一般",
+        "超能力"
+      ],
+      "fields": [
+        "20周年的美洛耶塔",
+        "100",
+        "GF",
+        "XYORAS",
+        "美欧版",
+        "2016年12月1日~2016年12月24日",
+        "携带ＰＰ极限提升剂"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "meloetta-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "究极全力的美洛耶塔",
+      "levelText": "15",
+      "originalTrainer": "ゼンリョク",
+      "games": "SMUSUM",
+      "region": "日版",
+      "period": "2017年12月1日~2018年4月30日",
+      "details": null,
+      "contextLabels": [
+        "一般",
+        "超能力"
+      ],
+      "fields": [
+        "究极全力的美洛耶塔",
+        "15",
+        "ゼンリョク",
+        "SMUSUM",
+        "日版",
+        "2017年12月1日~2018年4月30日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "meloetta-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2018年世锦赛的美洛耶塔",
+      "levelText": "50",
+      "originalTrainer": "Worlds18",
+      "games": "SMUSUM",
+      "region": "所有版本",
+      "period": "2018年8月24日~2018年8月26日",
+      "details": "携带节拍器",
+      "contextLabels": [
+        "一般",
+        "超能力"
+      ],
+      "fields": [
+        "2018年世锦赛的美洛耶塔",
+        "50",
+        "Worlds18",
+        "SMUSUM",
+        "所有版本",
+        "2018年8月24日~2018年8月26日",
+        "携带节拍器"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "meloetta-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "软件图鉴完成纪念的美洛耶塔",
+      "levelText": "50",
+      "originalTrainer": "HOME",
+      "games": "HOME",
+      "region": "所有版本",
+      "period": "2024年10月16日~达成条件后",
+      "details": "异色",
+      "contextLabels": [
+        "一般",
+        "超能力"
+      ],
+      "fields": [
+        "软件图鉴完成纪念的美洛耶塔",
+        "50",
+        "HOME",
+        "HOME",
+        "所有版本",
+        "2024年10月16日~达成条件后",
+        "异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "648Meloetta.png",
+    "648Meloetta-Pirouette.png",
+    "648Meloetta Dream.png",
+    "648Meloetta Dream 1.png",
+    "648Meloetta Dream 2.png",
+    "648Meloetta Dream 3.png",
+    "648Meloetta-Pirouette Dream.png",
+    "648Meloetta-Pirouette Dream 1.png",
+    "648Meloetta-Pirouette Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 100,
+      "attack": 77,
+      "defense": 77,
+      "specialAttack": 128,
+      "specialDefense": 128,
+      "speed": 90
+    },
+    "baseStatTotal": 600,
+    "abilityPool": [
+      "天恩"
+    ],
+    "speciesTags": [
+      "mythical",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "美洛耶塔",
+    "sourceName": "0648-meloetta.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

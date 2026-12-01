@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "donphan",
+  "nationalDex": 232,
+  "pageTitle": "顿甲",
+  "names": {
+    "zh": "顿甲",
+    "ja": "ドンファン",
+    "en": "Donphan"
+  },
+  "category": "铠甲宝可梦",
+  "types": [
+    "ground"
+  ],
+  "typeNames": [
+    "地面"
+  ],
+  "heightM": 1.1,
+  "weightKg": 120,
+  "abilities": [
+    {
+      "name": "结实",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "沙隐",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 60,
+  "baseExperience": 189,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "顿甲的身体是灰色的，全身覆盖着平平淡淡的攻击无法伤其分毫的像岩石一样坚硬的皮肤。它黑色的鼻子一直延伸至尾部，有著一對又尖又硬的牙齿。雌性顿甲的象牙更短。",
+  "baseStats": {
+    "values": {
+      "hp": 90,
+      "attack": 120,
+      "defense": 120,
+      "specialAttack": 60,
+      "specialDefense": 60,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 500
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "牙齿又尖又硬，而且还有着结实的皮肤，所以它的撞击连房子都能撞毁。",
+        "zhHant": "牙齒又尖又硬，而且還有著結實的皮膚，所以牠的衝撞連房子都能撞毀。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "牙齿越长越大，在族群里的地位就越高。牙齿长长需要很多时间。",
+        "zhHant": "牙齒越大越長，在族群裡的地位就越高。牙齒的生長需要很長的時間。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "全身覆盖着平平淡淡的攻击无法伤其分毫的坚硬皮肤。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "牙齿越长越大，在族群里的地位就越高。牙齿长长需要很多时间。",
+        "zhHant": "牙齒越大越長，在族群裡的地位就越高。牙齒的生長需要很長的時間。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "牙齿又尖又硬，而且还有着结实的皮肤，所以它的撞击连房子都能撞毁。",
+        "zhHant": "牙齒又尖又硬，而且還有著結實的皮膚，所以牠的衝撞連房子都能撞毀。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "擅长把身体蜷成一团，边高速滚动边向对手猛撞的攻击。一旦开始滚动就很难停下来。",
+        "zhHant": "最擅長的攻擊是將身體捲成一團，在高速滾動的同時猛撞向對手。一旦開始滾動就很難停下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "就算是房屋都会被它那坚硬的身体撞毁。会用这种力量帮忙把山体滑坡中滚落下来阻塞山路的泥石移开哦。",
+        "zhHant": "堅硬的身體連房屋都能撞毀。會用這種力量幫忙把從山上崩落下來阻塞山路的土石移開哦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "拥有能轻松将翻斗车拉动的力量。像岩石一样坚硬的皮肤，光靠普通的攻击是无法造成损伤的。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "会使出把身体蜷成一团，边滚边猛撞过去的攻击。只要一击就能把房屋撞得散架。",
+        "zhHant": "會使出將身體蜷成一團，在滾動的同時猛撞對手的攻擊。只要一擊就能把民宅撞得稀爛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "牙齿又尖又硬，而且还有着结实的皮肤，所以它的撞击连房子都能撞毁。",
+        "zhHant": "牙齒又尖又硬，而且還有著結實的皮膚，所以牠的衝撞連房子都能撞毀。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "牙齿越长越大，在族群里的地位就越高。牙齿长长需要很多时间。",
+        "zhHant": "牙齒越大越長，在族群裡的地位就越高。牙齒的生長需要很長的時間。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会使出把身体蜷成一团，边滚边猛撞过去的攻击。只要一击就能把房屋撞得散架。",
+        "zhHant": "會使出將身體蜷成一團，在滾動的同時猛撞對手的攻擊。只要一擊就能把民宅撞得稀爛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会使出把身体蜷成一团，边滚边猛撞过去的攻击。只要一击就能把房屋撞得散架。",
+        "zhHant": "會使出將身體蜷成一團，在滾動的同時猛撞對手的攻擊。只要一擊就能把民宅撞得稀爛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "牙齿又尖又硬，而且还有着结实的皮肤，所以它的撞击连房子都能撞毁。",
+        "zhHant": "牙齒又尖又硬，而且還有著結實的皮膚，所以牠的衝撞連房子都能撞毀。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "牙齿越长越大，在族群里的地位就越高。牙齿长长需要很多时间。",
+        "zhHant": "牙齒越大越長，在族群裡的地位就越高。牙齒的生長需要很長的時間。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "擅长把身体蜷成一团，边高速滚动边向对手猛撞的攻击。一旦开始滚动就很难停下来。",
+        "zhHant": "最擅長的攻擊是將身體捲成一團，在高速滾動的同時猛撞向對手。一旦開始滾動就很難停下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "就算是房屋都会被它那坚硬的身体撞毁。会用这种力量帮忙把山体滑坡中滚落下来阻塞山路的泥石移开哦。",
+        "zhHant": "堅硬的身體連房屋都能撞毀。會用這種力量幫忙把從山上崩落下來阻塞山路的土石移開哦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会使出把身体蜷成一团，边滚边猛撞过去的攻击。只要一击就能把房屋撞得散架。",
+        "zhHant": "會使出將身體蜷成一團，在滾動的同時猛撞對手的攻擊。只要一擊就能把民宅撞得稀爛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "全身包覆着坚硬的皮肤，就算被车撞到也安然无恙。但是对雨却毫无招架之力。",
+        "zhHant": "全身包裹著堅硬的皮膚，被車撞到也是毫髮無傷。但是對雨水卻毫無招架之力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "虽然平时性情稳重，但一旦被激怒，就会把身体蜷成一团，滚动着猛冲过来。",
+        "zhHant": "雖然平時性情穩重，但一旦被激怒就會滾著蜷起的身體猛衝過來。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小小象",
+        "sprite": "231Phanpy",
+        "types": [
+          "ground"
+        ],
+        "typeNames": [
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "顿甲",
+        "sprite": "232Donphan",
+        "types": [
+          "ground"
+        ],
+        "typeNames": [
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 25,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "232Donphan Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 90,
+      "attack": 120,
+      "defense": 120,
+      "specialAttack": 60,
+      "specialDefense": 60,
+      "speed": 50
+    },
+    "baseStatTotal": 500,
+    "abilityPool": [
+      "结实",
+      "沙隐"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "顿甲",
+    "sourceName": "0232-donphan.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

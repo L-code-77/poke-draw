@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "duraludon",
+  "nationalDex": 884,
+  "pageTitle": "铝钢龙",
+  "names": {
+    "zh": "铝钢龙",
+    "ja": "ジュラルドン",
+    "en": "Duraludon"
+  },
+  "category": "合金宝可梦",
+  "types": [
+    "steel",
+    "dragon"
+  ],
+  "typeNames": [
+    "钢",
+    "龙"
+  ],
+  "heightM": 1.8,
+  "weightKg": 40,
+  "abilities": [
+    {
+      "name": "轻金属",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "重金属",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "坚毅",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物",
+    "龙"
+  ],
+  "catchRate": 45,
+  "baseExperience": 187,
+  "eggCycles": 30,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "铝钢龙有着类似双足站立怪兽的外表，全身由铝制的金属组成，它的头部和身体有着很明显的连接，全身的结构比较清晰，身体后面类似尾巴的部分是一整块的凸起，它的身上有着曲线的一些条纹，手掌、下腹部以及脚的部位有不同颜色的金属物质组成。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 95,
+      "defense": 115,
+      "specialAttack": 120,
+      "specialDefense": 50,
+      "speed": 85
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 535
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "身体犹如打磨过的金属，虽然轻而坚硬，却有着容易生锈的弱点。",
+        "zhHant": "身體猶如打磨過的金屬，雖然輕而堅硬，卻有著容易生鏽的弱點。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "由特殊金属构成的身体十分轻盈，能够灵活地活动。不喜欢下雨，所以住在洞窟里。",
+        "zhHant": "由特殊金屬構成的身體十分輕盈，能夠靈活地活動。不喜歡下雨，所以住在洞窟裡。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "由特殊金属构成的身体如经过镜面加工般光滑，不易受损且重量轻。",
+        "zhHant": "由特殊金屬構成的身體如經過鏡面加工般光滑，不易受損且重量輕。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "金属的身体虽然坚固，但由于会封闭热量，因此会从尾巴缝隙排热。",
+        "zhHant": "金屬構成的身體雖然堅固但無法散熱，因此牠會從尾巴上的縫隙排出熱氣。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "铝钢龙",
+        "sprite": "884Duraludon",
+        "types": [
+          "steel",
+          "dragon"
+        ],
+        "typeNames": [
+          "钢",
+          "龙"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "铝钢桥龙",
+        "sprite": "1018Archaludon",
+        "types": [
+          "steel",
+          "dragon"
+        ],
+        "typeNames": [
+          "钢",
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Item",
+          "level": null,
+          "item": "复合金属",
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "duraludon-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年3月26日~2020年4月27日\n2022年11月1日至今",
+      "details": null,
+      "contextLabels": [
+        "钢",
+        "龙",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "是",
+        "2020年3月26日~2020年4月27日\n2022年11月1日至今"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "duraludon-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年3月26日~2020年4月27日\n2020年4月10日~2020年4月15日",
+      "details": null,
+      "contextLabels": [
+        "钢",
+        "龙",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年3月26日~2020年4月27日\n2020年4月10日~2020年4月15日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "duraludon-event-encounter-003",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SW",
+      "region": null,
+      "period": "2020年4月10日~2020年4月15日\n2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日",
+      "details": null,
+      "contextLabels": [
+        "钢",
+        "龙",
+        "超极巨化"
+      ],
+      "fields": [
+        "SW",
+        "旷野地带新闻",
+        "是",
+        "2020年4月10日~2020年4月15日\n2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "duraludon-event-encounter-004",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "龙属性大量出现！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年12月25日~2024年1月4日",
+      "details": null,
+      "contextLabels": [
+        "钢",
+        "龙",
+        "活动地点"
+      ],
+      "fields": [
+        "SV",
+        "龙属性大量出现！",
+        "蓝莓学园",
+        "2023年12月25日~2024年1月4日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "884Duraludon.png",
+    "884Duraludon-Gigantamax.png",
+    "884Duraludon Dream.png",
+    "884Duraludon Dream 1.png",
+    "884Duraludon Dream 2.png",
+    "884Duraludon-Gigantamax Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 95,
+      "defense": 115,
+      "specialAttack": 120,
+      "specialDefense": 50,
+      "speed": 85
+    },
+    "baseStatTotal": 535,
+    "abilityPool": [
+      "轻金属",
+      "重金属",
+      "坚毅"
+    ],
+    "speciesTags": [
+      "gigantamax",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "铝钢龙",
+    "sourceName": "0884-duraludon.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

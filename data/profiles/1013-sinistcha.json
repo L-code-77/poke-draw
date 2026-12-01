@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "sinistcha",
+  "nationalDex": 1013,
+  "pageTitle": "来悲粗茶",
+  "names": {
+    "zh": "來悲粗茶",
+    "ja": "ヤバソチャ",
+    "en": "Sinistcha"
+  },
+  "category": "抹茶宝可梦",
+  "types": [
+    "grass",
+    "ghost"
+  ],
+  "typeNames": [
+    "草",
+    "幽灵"
+  ],
+  "heightM": 0.2,
+  "weightKg": 2.2,
+  "abilities": [
+    {
+      "name": "款待",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "耐热",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物",
+    "不定形"
+  ],
+  "catchRate": 60,
+  "baseExperience": 178,
+  "eggCycles": 20,
+  "genderCode": 255,
+  "color": "绿",
+  "summary": "斯魔茶会拿着茶勺，而来悲粗茶则会把茶筅戴在头上。",
+  "baseStats": {
+    "values": {
+      "hp": 71,
+      "attack": 60,
+      "defense": 106,
+      "specialAttack": 121,
+      "specialDefense": 80,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 508
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "虽然会假装成茶企图吸取误饮者的精气，但经常会被识破。",
+        "zhHant": "雖然會假裝成茶企圖吸取誤飲者的精氣，但經常會被識破。",
+        "plain": "（凡作的样子）（杰作的样子）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "喜欢待在民宅的地板下和架子深处等阴凉的地方。日落后会四处徘徊寻找猎物。",
+        "zhHant": "喜歡待在民宅的地板下或架子深處等陰涼的地方。日落後會四處徘徊尋找獵物。",
+        "plain": "（凡作的样子）（杰作的样子）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "斯魔茶",
+        "sprite": "1012Poltchageist",
+        "types": [
+          "grass",
+          "ghost"
+        ],
+        "typeNames": [
+          "草",
+          "幽灵"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "来悲粗茶",
+        "sprite": "1013Sinistcha",
+        "types": [
+          "grass",
+          "ghost"
+        ],
+        "typeNames": [
+          "草",
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Item",
+          "level": null,
+          "item": "凡作茶碗",
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "1013Sinistcha Dream.png",
+    "1013Sinistcha Dream 1.png",
+    "1013Sinistcha Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 71,
+      "attack": 60,
+      "defense": 106,
+      "specialAttack": 121,
+      "specialDefense": 80,
+      "speed": 70
+    },
+    "baseStatTotal": 508,
+    "abilityPool": [
+      "款待",
+      "耐热"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "来悲粗茶",
+    "sourceName": "1013-sinistcha.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

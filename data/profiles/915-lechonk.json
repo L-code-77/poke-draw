@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "lechonk",
+  "nationalDex": 915,
+  "pageTitle": "爱吃豚",
+  "names": {
+    "zh": "愛吃豚",
+    "ja": "グルトン",
+    "en": "Lechonk"
+  },
+  "category": "猪宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 0.5,
+  "weightKg": 10.2,
+  "abilities": [
+    {
+      "name": "芳香幕",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "贪吃鬼",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "厚脂肪",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 255,
+  "baseExperience": null,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "爱吃豚的外形像一只猪，整体是黑色的，但它的面部是棕色的。它有着粉红色的鼻子，黄色的波浪状的下睫毛。它的四只蹄子也都是粉红色的。牠的耳朵内面是黄色的。",
+  "baseStats": {
+    "values": {
+      "hp": 54,
+      "attack": 45,
+      "defense": 40,
+      "specialAttack": 35,
+      "specialDefense": 45,
+      "speed": 35
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 254
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "一整天都在觅食。明明拥有优秀的嗅觉，却只用来寻找食物。",
+        "zhHant": "一整天都在覓食。雖然擁有優秀的嗅覺，但卻只被用在覓食上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "只吃精挑细选过的食物。虫宝可梦很讨厌它身上散发的那种仿佛香草的气味。",
+        "zhHant": "只吃精挑細選過的食物。蟲寶可夢很討厭牠身上散發的那種聞起來像是香草的氣味。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "爱吃豚",
+        "sprite": "915Lechonk",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "飘香豚",
+        "sprite": "916Oinkologne-Male",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 18,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "lechonk-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "飞行太晶属性的爱吃豚",
+      "levelText": "15",
+      "originalTrainer": "主角",
+      "games": "SV",
+      "region": "美欧澳版",
+      "period": "2023年3月31日~2023年4月13日\n2023年3月31日~2023年4月14日\n2023年3月31日~2023年4月15日\n2023年3月31日~2023年4月14日",
+      "details": "雄性",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "飞行太晶属性的爱吃豚",
+        "15",
+        "主角",
+        "SV",
+        "美欧澳版",
+        "2023年3月31日~2023年4月13日\n2023年3月31日~2023年4月14日\n2023年3月31日~2023年4月15日\n2023年3月31日~2023年4月14日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "915Lechonk Dream.png",
+    "915Lechonk Dream 1.png",
+    "915Lechonk Dream 2.png",
+    "915Lechonk Dream 3.png",
+    "915Lechonk Dream 4.png",
+    "915Lechonk Dream 5.png",
+    "915Lechonk Dream 6.png",
+    "915Lechonk Dream 7.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 54,
+      "attack": 45,
+      "defense": 40,
+      "specialAttack": 35,
+      "specialDefense": 45,
+      "speed": 35
+    },
+    "baseStatTotal": 254,
+    "abilityPool": [
+      "芳香幕",
+      "贪吃鬼",
+      "厚脂肪"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "爱吃豚",
+    "sourceName": "0915-lechonk.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

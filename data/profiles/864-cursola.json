@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "cursola",
+  "nationalDex": 864,
+  "pageTitle": "魔灵珊瑚",
+  "names": {
+    "zh": "魔靈珊瑚",
+    "ja": "サニゴーン",
+    "en": "Cursola"
+  },
+  "category": "珊瑚宝可梦",
+  "types": [
+    "ghost"
+  ],
+  "typeNames": [
+    "幽灵"
+  ],
+  "heightM": 1,
+  "weightKg": 0.4,
+  "abilities": [
+    {
+      "name": "碎裂铠甲",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "灭亡之躯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "水中3"
+  ],
+  "catchRate": 30,
+  "baseExperience": 179,
+  "eggCycles": 20,
+  "genderCode": 191,
+  "color": "白",
+  "summary": "伽勒尔地区的太阳珊瑚在积蓄了从其他生物吸取来的能量后，灵力从身体溢出，变成了只有灵魂的样子。灵力增强之后半透明的灵体破壳而出，用灵体保护着内核中的灵魂。一定要小心它那包覆着灵魂的灵体，如果触摸到，就会像石头一样动弹不得。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 95,
+      "defense": 50,
+      "specialAttack": 145,
+      "specialDefense": 130,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 510
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "灵力增强之后从壳里被解放出来。用灵体保护着内核中的灵魂。",
+        "zhHant": "靈力增強之後從殼裡被解放出來。用靈體保護著內核中的靈魂。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "一定要小心它那包覆着灵魂的灵体。如果触摸到，就会像石头一样动弹不得。",
+        "zhHant": "一定要小心牠那包覆著靈魂的靈體。如果觸摸到，就會像石頭一樣動彈不得。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "太阳珊瑚",
+        "sprite": "222Corsola-Galar",
+        "types": [
+          "ghost"
+        ],
+        "typeNames": [
+          "幽靈"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "魔灵珊瑚",
+        "sprite": "864Cursola",
+        "types": [
+          "ghost"
+        ],
+        "typeNames": [
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 38,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "864Cursola Dream.png",
+    "864Cursola Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 95,
+      "defense": 50,
+      "specialAttack": 145,
+      "specialDefense": 130,
+      "speed": 30
+    },
+    "baseStatTotal": 510,
+    "abilityPool": [
+      "碎裂铠甲",
+      "灭亡之躯"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "魔灵珊瑚",
+    "sourceName": "0864-cursola.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

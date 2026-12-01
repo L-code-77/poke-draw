@@ -1,0 +1,444 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "abra",
+  "nationalDex": 63,
+  "pageTitle": "凯西",
+  "names": {
+    "zh": "凯西",
+    "ja": "ケーシィ",
+    "en": "Abra"
+  },
+  "category": "念力宝可梦",
+  "types": [
+    "psychic"
+  ],
+  "typeNames": [
+    "超能力"
+  ],
+  "heightM": 0.9,
+  "weightKg": 19.5,
+  "abilities": [
+    {
+      "name": "同步",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "精神力",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "魔法防守",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "人型"
+  ],
+  "catchRate": 200,
+  "baseExperience": 75,
+  "eggCycles": 20,
+  "genderCode": 63,
+  "color": "褐",
+  "summary": "凯西通体黄色。它的头部外形类似狐狸，有着尖尖的鼻子，眼睛几乎总是闭着，头顶两只内部淡黄色的耳朵。它身上从脖子到胸部有着褐色的类似革甲的皮肤，两肩长着类似护肩的部分。手和脚上都有三个指头。长尾巴的末端带着一个褐色的圆环。",
+  "baseStats": {
+    "values": {
+      "hp": 25,
+      "attack": 20,
+      "defense": 15,
+      "specialAttack": 105,
+      "specialDefense": 55,
+      "speed": 90
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 310
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "１天有１８个小时都在睡觉。就算在睡着的时候，也会使用各种各样的超能力。",
+        "zhHant": "１天有１８個小時都在睡覺。就算在睡著的時候，也會使用各式各樣的超能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "它可以用读心术察觉迫近的危机，并瞬间移动到安全之处。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "它每天要睡１８个小时。遇到危险时，即使在睡梦中也可以用瞬间移动来逃脱。",
+        "zhHant": "每天要睡18個小時。有危險逼近時，就算在睡夢中也能用瞬間移動來逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "能察觉攻击的苗头，在受到袭击前便会迅速地使用瞬间移动离开原地。",
+        "zhHant": "能察覺攻擊的前兆，在遭到襲擊前迅速地使出瞬間移動離開原地。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "随心所欲地重复瞬间移动，看起来就好像在分身一样。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "感受到危险的气息的话，就算睡着也会对自己使出用瞬间移动逃跑的暗示。"
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "１天有１８个小时都在睡觉的宝可梦。就算睡着时，如果察觉到敌人的气息，也能使用瞬间移动逃走。",
+        "zhHant": "１天有１８個小時都在睡覺的寶可夢。就算睡著了，也能察覺到敵人出現並使出瞬間移動來逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "每天不睡够１８个小时的话，就会因睡眠不足而无法使用超能力。受到袭击会睡着使用瞬间移动逃走。",
+        "zhHant": "每天不睡滿１８個小時的話，就會因睡眠不足而無法使用超能力。受到襲擊會邊睡邊使出瞬間移動逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "一天有１８个小时都在睡觉的宝可梦。经过观察得知，牠每过一个小时就会瞬间移动到其他场所。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "１天有１８个小时都在睡觉。就算在睡着的时候，也会使用各种各样的超能力。",
+        "zhHant": "１天有１８個小時都在睡覺。就算在睡著的時候，也會使用各式各樣的超能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "它可以用读心术察觉迫近的危机，并瞬间移动到安全之处。"
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "每天要睡上１８个小时。即使醒着的时候也会保持坐姿，用瞬间移动来移动身体。",
+        "zhHant": "每天要睡１８個小時。即使是醒著的時候也都保持坐姿，用瞬間移動來轉移自己的位置。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "在睡觉时也会用心灵感应侦测周围的情况。遇到危险就会使用瞬间移动。",
+        "zhHant": "就算在睡夢中也會布下心靈感應的雷達。遇到危機時就會使出瞬間移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "使用超能力之后大脑会过度疲劳，因此１天要睡１８个小时。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "能察觉攻击的苗头，在受到袭击前便会迅速地使用瞬间移动离开原地。",
+        "zhHant": "能察覺攻擊的前兆，在遭到襲擊前迅速地使出瞬間移動離開原地。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "随心所欲地重复瞬间移动，看起来就好像在分身一样。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "使用超能力之后大脑会过度疲劳，因此１天要睡１８个小时。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "使用超能力之后大脑会过度疲劳，因此１天要睡１８个小时。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "１天有１８个小时都在睡觉。就算在睡着的时候，也会使用各种各样的超能力。",
+        "zhHant": "１天有１８個小時都在睡覺。就算在睡著的時候，也會使用各式各樣的超能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "能察觉攻击的苗头，在受到袭击前便会迅速地使用瞬间移动离开原地。",
+        "zhHant": "能察覺攻擊的前兆，在遭到襲擊前迅速地使出瞬間移動離開原地。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "１天有１８个小时都在睡觉的宝可梦。就算睡着时，如果察觉到敌人的气息，也能使用瞬间移动逃走。",
+        "zhHant": "１天有１８個小時都在睡覺的寶可夢。就算睡著了，也能察覺到敵人出現並使出瞬間移動來逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "每天不睡够１８个小时的话，就会因睡眠不足而无法使用超能力。受到袭击会睡着使用瞬间移动逃走。",
+        "zhHant": "每天不睡滿１８個小時的話，就會因睡眠不足而無法使用超能力。受到襲擊會邊睡邊使出瞬間移動逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "１天中有１８个小时在睡觉。即使睡着，也能用瞬间移动在树上移动，采树果吃。",
+        "zhHant": "１天中有１８個小時都在睡覺。即使在睡夢中也能用瞬間移動跑到樹上去採樹果吃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "即使是睡着的时候也会用瞬间移动保护身体，但醒来时会因不知自己在何处而慌张。",
+        "zhHant": "即使在睡著的時候也會用瞬間移動保護自己的安全，但醒來時會因不知自己在何處而慌張。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "即使是在睡梦中也会使用各种超能力，所以分辨不出它是不是醒着。",
+        "zhHant": "即使在睡夢中也會使出各式各樣的超能力，所以很難分辨牠是不是醒著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "能读取对方的心声，在危险临近前会通过瞬间移动逃走。要捕捉它的话，你得放空心灵。",
+        "zhHant": "會讀對方的心，在危險來臨前使出瞬間移動逃走。要捕捉牠就必須讓自己的心完全放空。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "它每天要睡１８个小时。遇到危险时，即使在睡梦中也可以用瞬间移动来逃脱。",
+        "zhHant": "每天要睡18個小時。有危險逼近時，就算在睡夢中也能用瞬間移動來逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会一边睡觉一边操纵超能力。梦的内容会影响它使用的能力。",
+        "zhHant": "會一邊睡覺一邊操控超能力。夢的內容會影響牠使用的能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "能够在睡梦中使出瞬间移动。据说它睡得越熟，就能移动到越遥远的地方。",
+        "zhHant": "就算在睡夢中也能使用瞬間移動。據說當牠睡得越熟，瞬間移動的距離就會越遠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "每天要睡上１８个小时。即使醒着的时候也会保持坐姿，用瞬间移动来移动身体。",
+        "zhHant": "每天要睡１８個小時。即使是醒著的時候也都保持坐姿，用瞬間移動來轉移自己的位置。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "在睡觉时也会用心灵感应侦测周围的情况。遇到危险就会使用瞬间移动。",
+        "zhHant": "就算在睡夢中也會布下心靈感應的雷達。遇到危機時就會使出瞬間移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "每日皆有１８小时用于睡眠。睡眠中也可发挥超能力，在遭遇危险时以瞬间移动避开。",
+        "zhHant": "每日皆有１８小時用於睡眠。睡眠中亦可發揮超能力，在遭遇危險時以瞬間移動避開。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "１天有１８个小时都在睡觉。就算在睡着的时候，也会使用各种各样的超能力。",
+        "zhHant": "１天有１８個小時都在睡覺。就算在睡著的時候，也會使用各式各樣的超能力。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "凯西",
+        "sprite": "063Abra",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "勇基拉",
+        "sprite": "064Kadabra",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "胡地",
+        "sprite": "065Alakazam",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "abra-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的凯西",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "GSC",
+      "region": "美版",
+      "period": "2002年11月29日~2002年12月5日",
+      "details": "蛋，识破",
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的凯西",
+        "5",
+        "主角",
+        "GSC",
+        "美版",
+        "2002年11月29日~2002年12月5日",
+        "蛋，识破"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "063Abra Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 25,
+      "attack": 20,
+      "defense": 15,
+      "specialAttack": 105,
+      "specialDefense": 55,
+      "speed": 90
+    },
+    "baseStatTotal": 310,
+    "abilityPool": [
+      "同步",
+      "精神力",
+      "魔法防守"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "凯西",
+    "sourceName": "0063-abra.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

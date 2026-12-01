@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "gigalith",
+  "nationalDex": 526,
+  "pageTitle": "庞岩怪",
+  "names": {
+    "zh": "龐岩怪",
+    "ja": "ギガイアス",
+    "en": "Gigalith"
+  },
+  "category": "高压宝可梦",
+  "types": [
+    "rock"
+  ],
+  "typeNames": [
+    "岩石"
+  ],
+  "heightM": 1.7,
+  "weightKg": 260,
+  "abilities": [
+    {
+      "name": "结实",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "扬沙",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "沙之力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 45,
+  "baseExperience": 227,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "庞岩怪是由一块巨岩的和四塊藏青色的岩石构成的宝可梦。其身上布满许多尖锐棱角的橙色结晶石。庞岩怪身體的主干由一个近似圆锥体的岩石构成，胸前和身后正中心各有一颗橙色的结晶石。牠的头部有一道从正头顶贯冲到眉心直下到下巴的橙色结晶石，而下巴左右也各有一颗结晶石，头兩側也各有一颗橙色的结晶石相衬。庞岩怪岩石構成的双眼是黄色外圈，橙色内心，且有黑色的瞳孔。庞岩怪用于行走的脚由前后各两块一共四块的藏青色近似于三角体的岩石构成，这些岩石的正前末端都有两粒尖锐橙色的结晶石，就像爪子，而脚的四周也有凸起的橙色结晶石。庞岩怪四只脚和身體的连接处是四个灰色的条状結構。",
+  "baseStats": {
+    "values": {
+      "hp": 85,
+      "attack": 135,
+      "defense": 130,
+      "specialAttack": 60,
+      "specialDefense": 80,
+      "speed": 25
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 515
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "用体内的核心将能量压缩后再将其射出进行攻击，威力足以吹飞山岳。",
+        "zhHant": "發射出用體內的核心壓縮的能量進行攻擊。攻擊的威力足以轟飛一座山。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "用生长在身上的橙色结晶吸取太阳能并在体内增幅，最后从嘴中击出。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "让吸收的太阳光线在能量核心中发生反应，作为光球发射出去。",
+        "zhHant": "讓吸收進來的太陽光線在能量核中起反應，形成光球發射出去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "让吸收的太阳光线在能量核心中发生反应，作为光球发射出去。",
+        "zhHant": "讓吸收進來的太陽光線在能量核中起反應，形成光球發射出去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "用体内的核心将能量压缩后再将其射出进行攻击，威力足以吹飞山岳。",
+        "zhHant": "發射出用體內的核心壓縮的能量進行攻擊。攻擊的威力足以轟飛一座山。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "让吸收的太阳光线在能量核心中发生反应，作为光球发射出去。",
+        "zhHant": "讓吸收進來的太陽光線在能量核中起反應，形成光球發射出去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "用体内的核心将能量压缩后再将其射出进行攻击，威力足以吹飞山岳。",
+        "zhHant": "發射出用體內的核心壓縮的能量進行攻擊。攻擊的威力足以轟飛一座山。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "从太阳光线中造出来的能量弹威力巨大。但是晚上和雨天无法射击。",
+        "zhHant": "利用太陽光製造出來的能量彈威力強大。但是晚上和雨天都無法發射。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "因为拥有相当大的马力，所以是深受建设相关人员喜爱，被选作同伴的宝可梦。",
+        "zhHant": "因為擁有相當大的馬力，所以建築相關人員很喜歡選擇這個寶可夢當拍檔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "如果以全力射出能量，那力量能让它自己的身体骤然产生出无数裂缝。",
+        "zhHant": "如果全力射出能量，強大的力量會讓牠自己的身體產生出無數的裂痕。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "吸收太阳的光线，射出能量。平常都把身体藏在地底深处。",
+        "zhHant": "會吸收太陽的光線，然後發射能量。平時都把自己藏在地底深處。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "由于拥有健壮的身体，有时可以在工地或采石场看到它和大王铜象还有人类一起工作。",
+        "zhHant": "由於擁有健壯的身體，有時可以在工地或採石場看到牠和大王銅象還有人類一起工作。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "它射出的能量弹具有可以击飞翻斗车的破坏力。不过只有在晴天才能射击。",
+        "zhHant": "牠射出的能量彈具有能擊飛砂石車的破壞力。不過只有在晴天才能射擊。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "石丸子",
+        "sprite": "524Roggenrola",
+        "types": [
+          "rock"
+        ],
+        "typeNames": [
+          "岩石"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "地幔岩",
+        "sprite": "525Boldore",
+        "types": [
+          "rock"
+        ],
+        "typeNames": [
+          "岩石"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 25,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "庞岩怪",
+        "sprite": "526Gigalith",
+        "types": [
+          "rock"
+        ],
+        "typeNames": [
+          "岩石"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "526Gigalith Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 85,
+      "attack": 135,
+      "defense": 130,
+      "specialAttack": 60,
+      "specialDefense": 80,
+      "speed": 25
+    },
+    "baseStatTotal": 515,
+    "abilityPool": [
+      "结实",
+      "扬沙",
+      "沙之力"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "庞岩怪",
+    "sourceName": "0526-gigalith.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

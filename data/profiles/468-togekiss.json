@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "togekiss",
+  "nationalDex": 468,
+  "pageTitle": "波克基斯",
+  "names": {
+    "zh": "波克基斯",
+    "ja": "トゲキッス",
+    "en": "Togekiss"
+  },
+  "category": "祝福宝可梦",
+  "types": [
+    "fairy",
+    "flying"
+  ],
+  "typeNames": [
+    "妖精",
+    "飞行"
+  ],
+  "heightM": 1.5,
+  "weightKg": 38,
+  "abilities": [
+    {
+      "name": "活力",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "天恩",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "超幸运",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行",
+    "妖精"
+  ],
+  "catchRate": 30,
+  "baseExperience": 220,
+  "eggCycles": 10,
+  "genderCode": 31,
+  "color": "白",
+  "summary": "波克基斯有蛋形的身体，牠被白色毛茸茸的皮毛覆盖，有着宽阔的三角形翅膀。牠的下腹有红色和蓝色的三角形点，还有很小的靠得很近的两只脚。牠头前部的尖刺状物张成了分成三束的羽冠，中间的一束是从底到顶全白色的，但左边和右边的尖端则分别是红色和蓝色。",
+  "baseStats": {
+    "values": {
+      "hp": 85,
+      "attack": 50,
+      "defense": 95,
+      "specialAttack": 120,
+      "specialDefense": 115,
+      "speed": 80
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 545
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "绝对不会出现在发生纷争的地方。近来很难见到它的身影了。",
+        "zhHant": "絕對不會出現在發生爭端的地方。近來很難見到牠的身影。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "会给那些彼此认同对方且不做无端争斗的人们带去各种各样的恩惠。",
+        "zhHant": "會分送各式各樣的恩惠給那些彼此認同對方的存在，且不無端挑起紛爭的人們。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "据说，波克基斯会访问没有争端的和平之地，给那里带去各种恩惠。",
+        "zhHant": "據說波克基斯會到訪沒有爭端的和平之地，並分送各式各樣的恩惠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会给那些彼此认同对方且不做无端争斗的人们带去各种各样的恩惠。",
+        "zhHant": "會分送各式各樣的恩惠給那些彼此認同對方的存在，且不無端挑起紛爭的人們。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会给那些彼此认同对方且不做无端争斗的人们带去各种各样的恩惠。",
+        "zhHant": "會分送各式各樣的恩惠給那些彼此認同對方的存在，且不無端挑起紛爭的人們。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "据说，波克基斯会访问没有争端的和平之地，给那里带去各种恩惠。",
+        "zhHant": "據說波克基斯會到訪沒有爭端的和平之地，並分送各式各樣的恩惠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会给那些彼此认同对方且不做无端争斗的人们带去各种各样的恩惠。",
+        "zhHant": "會分送各式各樣的恩惠給那些彼此認同對方的存在，且不無端挑起紛爭的人們。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "据说，波克基斯会访问没有争端的和平之地，给那里带去各种恩惠。",
+        "zhHant": "據說波克基斯會到訪沒有爭端的和平之地，並分送各式各樣的恩惠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会给那些彼此认同对方且不做无端争斗的人们带去各种各样的恩惠。",
+        "zhHant": "會分送各式各樣的恩惠給那些彼此認同對方的存在，且不無端挑起紛爭的人們。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "不会出现在发生争端和纷乱的地方。近来几乎见不到它的身影。",
+        "zhHant": "不會出現在發生爭端和紛亂的地方。近來幾乎見不到牠的身影。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "被称为会带来恩惠的宝可梦，从很久很久以前开始，人们就视它为吉祥之物。",
+        "zhHant": "被稱為帶來恩惠的寶可夢，從很久很久以前開始，人們就視牠為吉祥之物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "绝对不会出现在发生纷争的地方。近来很难见到它的身影了。",
+        "zhHant": "絕對不會出現在發生爭端的地方。近來很難見到牠的身影。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "目击案例极为稀少。从留存至今的文献记载可知，此宝可梦无疑只会在天下太平之时现身于人前。",
+        "zhHant": "目擊案例極為稀少。從留存至今的文獻記載可知，此寶可夢無疑只會在天下太平之時現身於人前。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Baby",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "波克比",
+        "sprite": "175Togepi",
+        "types": [
+          "fairy"
+        ],
+        "typeNames": [
+          "妖精"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "波克基古",
+        "sprite": "176Togetic",
+        "types": [
+          "fairy",
+          "flying"
+        ],
+        "typeNames": [
+          "妖精",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "波克基斯",
+        "sprite": "468Togekiss",
+        "types": [
+          "fairy",
+          "flying"
+        ],
+        "typeNames": [
+          "妖精",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "togekiss-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "发烧友俱乐部生日的波克基斯",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "所有版本",
+      "period": "2010年12月1日~2011年\n2011年8月25日~2011年9月30日\n2011年9月1日~2012年8月",
+      "details": "雄性，连入之森捕捉，超幸运",
+      "contextLabels": [
+        "妖精",
+        "飞行"
+      ],
+      "fields": [
+        "发烧友俱乐部生日的波克基斯",
+        "10",
+        "主角",
+        "BW",
+        "所有版本",
+        "2010年12月1日~2011年\n2011年8月25日~2011年9月30日\n2011年9月1日~2012年8月",
+        "雄性，连入之森捕捉，超幸运"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "468Togekiss Dream.png",
+    "468Togekiss Dream 1.png",
+    "468Togekiss Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 85,
+      "attack": 50,
+      "defense": 95,
+      "specialAttack": 120,
+      "specialDefense": 115,
+      "speed": 80
+    },
+    "baseStatTotal": 545,
+    "abilityPool": [
+      "活力",
+      "天恩",
+      "超幸运"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "波克基斯",
+    "sourceName": "0468-togekiss.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

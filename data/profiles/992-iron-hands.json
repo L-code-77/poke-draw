@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "iron-hands",
+  "nationalDex": 992,
+  "pageTitle": "铁臂膀",
+  "names": {
+    "zh": "鐵臂膀",
+    "ja": "テツノカイナ",
+    "en": "Iron Hands"
+  },
+  "category": "悖谬宝可梦",
+  "types": [
+    "fighting",
+    "electric"
+  ],
+  "typeNames": [
+    "格斗",
+    "电"
+  ],
+  "heightM": 1.8,
+  "weightKg": 380.7,
+  "abilities": [
+    {
+      "name": "夸克充能",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 50,
+  "baseExperience": null,
+  "eggCycles": 50,
+  "genderCode": 255,
+  "color": "灰",
+  "summary": "铁臂膀的外形与铁掌力士相似。",
+  "baseStats": {
+    "values": {
+      "hp": 154,
+      "attack": 140,
+      "defense": 108,
+      "specialAttack": 50,
+      "specialDefense": 68,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 570
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "与超自然杂志曾独家报道过的某运动员被改造成机械生化人的样子很相似。",
+        "zhHant": "長相近似於超自然雜誌以頭條來報導的某運動選手被改造成生化人後的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "这种宝可梦与某本探险记中记载的一种叫做铁臂膀的物体有许多相似之处。",
+        "zhHant": "與某本探險記裡記載的一種叫做鐵臂膀的物體有許多相似處的寶可夢。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "铁臂膀",
+        "sprite": "992Iron Hands",
+        "types": [
+          "fighting",
+          "electric"
+        ],
+        "typeNames": [
+          "格斗",
+          "电"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "iron-hands-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "COROCORO的铁臂膀",
+      "levelText": "75",
+      "originalTrainer": "コロコロ",
+      "games": "SV",
+      "region": "日本",
+      "period": "2024年1月15日~2024年3月14日",
+      "details": null,
+      "contextLabels": [
+        "格斗",
+        "电"
+      ],
+      "fields": [
+        "COROCORO的铁臂膀",
+        "75",
+        "コロコロ",
+        "SV",
+        "日本",
+        "2024年1月15日~2024年3月14日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "iron-hands-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Marco的铁臂膀",
+      "levelText": "50",
+      "originalTrainer": "Marco",
+      "games": "SV",
+      "region": "日本",
+      "period": "2024年4月5日~2024年4月8日",
+      "details": "固执，携带突击背心",
+      "contextLabels": [
+        "格斗",
+        "电"
+      ],
+      "fields": [
+        "Marco的铁臂膀",
+        "50",
+        "Marco",
+        "SV",
+        "日本",
+        "2024年4月5日~2024年4月8日",
+        "固执，携带突击背心"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "iron-hands-event-encounter-003",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "精选特辑！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "V",
+      "region": null,
+      "period": "2024年3月22日~2024年3月25日",
+      "details": null,
+      "contextLabels": [
+        "格斗",
+        "电"
+      ],
+      "fields": [
+        "V",
+        "精选特辑！",
+        "随机",
+        "2024年3月22日~2024年3月25日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "992Iron Hands Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 154,
+      "attack": 140,
+      "defense": 108,
+      "specialAttack": 50,
+      "specialDefense": 68,
+      "speed": 50
+    },
+    "baseStatTotal": 570,
+    "abilityPool": [
+      "夸克充能"
+    ],
+    "speciesTags": [
+      "paradox",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "铁臂膀",
+    "sourceName": "0992-iron-hands.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

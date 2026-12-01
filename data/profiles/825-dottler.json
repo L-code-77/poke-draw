@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "dottler",
+  "nationalDex": 825,
+  "pageTitle": "天罩虫",
+  "names": {
+    "zh": "天罩蟲",
+    "ja": "レドームシ",
+    "en": "Dottler"
+  },
+  "category": "天线罩宝可梦",
+  "types": [
+    "bug",
+    "psychic"
+  ],
+  "typeNames": [
+    "虫",
+    "超能力"
+  ],
+  "heightM": 0.4,
+  "weightKg": 19.5,
+  "abilities": [
+    {
+      "name": "虫之预感",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "复眼",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "心灵感应",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 120,
+  "baseExperience": 117,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "天罩虫看起来就像是顶着一个巨大的壳，它有着面部以及脚部，从脸部也有突出毛发一般的触角，它的壳通体为黄色的，呈三角形结构分布，每个三角形的点都会有一个圆形的图案。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 35,
+      "defense": 80,
+      "specialAttack": 50,
+      "specialDefense": 90,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 335
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "虽然几乎从来不动但还是活着的。它的超能力似乎是在缩在壳里不吃不喝的过程中觉醒的。",
+        "zhHant": "雖然幾乎從來不動但還是活著的。牠的超能力似乎是在縮在殼裡不吃不喝的過程中覺醒的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "正在壳里成长着。用精神力量掌握外界的状况，做好进化的准备。",
+        "zhHant": "正在殼裡成長著。用精神力量掌握外界的狀況，做好進化的準備。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "索偵蟲",
+        "sprite": "824Blipbug",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "蟲"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "天罩蟲",
+        "sprite": "825Dottler",
+        "types": [
+          "bug",
+          "psychic"
+        ],
+        "typeNames": [
+          "蟲",
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 10,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "以歐路普",
+        "sprite": "826Orbeetle",
+        "types": [
+          "bug",
+          "psychic"
+        ],
+        "typeNames": [
+          "蟲",
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "825Dottler Dream.png",
+    "825Dottler Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 35,
+      "defense": 80,
+      "specialAttack": 50,
+      "specialDefense": 90,
+      "speed": 30
+    },
+    "baseStatTotal": 335,
+    "abilityPool": [
+      "虫之预感",
+      "复眼",
+      "心灵感应"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "天罩虫",
+    "sourceName": "0825-dottler.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

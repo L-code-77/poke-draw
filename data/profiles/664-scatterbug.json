@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "scatterbug",
+  "nationalDex": 664,
+  "pageTitle": "粉蝶虫",
+  "names": {
+    "zh": "粉蝶虫",
+    "ja": "コフキムシ",
+    "en": "Scatterbug"
+  },
+  "category": "喷粉宝可梦",
+  "types": [
+    "bug"
+  ],
+  "typeNames": [
+    "蟲"
+  ],
+  "heightM": 0.3,
+  "weightKg": 2.5,
+  "abilities": [
+    {
+      "name": "鳞粉",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "复眼",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "友情防守",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 255,
+  "baseExperience": 40,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "黑",
+  "summary": "粉蝶虫是一种黑褐色的幼虫，头顶和脖子处分别有三根和一团白色的毛发，脖子周围的毛上还有黑色的毒粉。牠有三对浅褐色的短腿，尾部有一块浅褐色斑块。牠的眼睛向内凹，呈褐色，瞳孔是黑色的方块，嘴里一直露出一颗门牙。",
+  "baseStats": {
+    "values": {
+      "hp": 38,
+      "attack": 35,
+      "defense": 40,
+      "specialAttack": 27,
+      "specialDefense": 25,
+      "speed": 35
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 200
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "如果被鸟宝可梦袭击，就会挥撒黑色的粉。是一旦接触就会麻痹的毒粉。",
+        "zhHant": "受到鳥寶可夢襲擊時，會撒出黑色的粉末。那是一旦接觸就會麻痺的毒粉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "覆盖身体的粉末能调节体温，所以无论在什么地域和气候下都能生活。",
+        "zhHant": "覆蓋身體的粉末能夠調節體溫。無論在任何氣候或水土下都能生活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "如果被鸟宝可梦袭击，就会挥撒黑色的粉。是一旦接触就会麻痹的毒粉。",
+        "zhHant": "受到鳥寶可夢襲擊時，會撒出黑色的粉末。那是一旦接觸就會麻痺的毒粉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "覆盖身体的粉末能调节体温，所以无论在什么地域和气候下都能生活。",
+        "zhHant": "覆蓋身體的粉末能夠調節體溫。無論在任何氣候或水土下都能生活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "吸入体内的毒素会变成黑色的粉末被排出体外，所以它可以吃毒叶和毒树根。",
+        "zhHant": "吸入體內的毒素會變成黑色的粉末後被排出體外，所以能夠吃下毒葉和毒樹根。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会撒出毒粉赶走敌人。依据栖息的土地不同，它吃的植物也会不同。",
+        "zhHant": "會灑出毒粉趕走敵人。棲息的土地不同，作為食糧的植物也就不同。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "覆盖身体的粉末能调节体温，所以无论在什么地域和气候下都能生活。",
+        "zhHant": "覆蓋身體的粉末能夠調節體溫。無論在任何氣候或水土下都能生活。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "粉蝶虫",
+        "sprite": "664Scatterbug",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "虫"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "粉蝶蛹",
+        "sprite": "665Spewpa",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "虫"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 9,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "彩粉蝶",
+        "sprite": "666Vivillon",
+        "types": [
+          "bug",
+          "flying"
+        ],
+        "typeNames": [
+          "虫",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 12,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "664Scatterbug Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 38,
+      "attack": 35,
+      "defense": 40,
+      "specialAttack": 27,
+      "specialDefense": 25,
+      "speed": 35
+    },
+    "baseStatTotal": 200,
+    "abilityPool": [
+      "鳞粉",
+      "复眼",
+      "友情防守"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "粉蝶虫",
+    "sourceName": "0664-scatterbug.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

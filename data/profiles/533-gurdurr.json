@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "gurdurr",
+  "nationalDex": 533,
+  "pageTitle": "铁骨土人",
+  "names": {
+    "zh": "鐵骨土人",
+    "ja": "ドテッコツ",
+    "en": "Gurdurr"
+  },
+  "category": "筋骨宝可梦",
+  "types": [
+    "fighting"
+  ],
+  "typeNames": [
+    "格斗"
+  ],
+  "heightM": 1.2,
+  "weightKg": 40,
+  "abilities": [
+    {
+      "name": "毅力",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "强行",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "铁拳",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "人型"
+  ],
+  "catchRate": 90,
+  "baseExperience": 142,
+  "eggCycles": 20,
+  "genderCode": 63,
+  "color": "灰",
+  "summary": "铁骨土人是浑身皮膚灰黃，總是手持工字钢的宝可梦。牠拥有如蓬松毛髮般凸起的头部、圆而大的红色鼻子及细瘦的腰部。铁骨土人的肩颈双腿侧，皆被粉红色的筋肉包裹着。",
+  "baseStats": {
+    "values": {
+      "hp": 85,
+      "attack": 105,
+      "defense": 85,
+      "specialAttack": 40,
+      "specialDefense": 50,
+      "speed": 40
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 405
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "身体经过锻炼充满了肌肉，即使是职业摔角手一拥而上进行攻击，也是纹丝不动。",
+        "zhHant": "身體的肌肉經過完美鍛鍊。即使是職業摔角手一擁而上進行攻擊，也能毫髮無傷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "扛着工字钢锻炼身体。会和伙伴互相炫耀经过锻炼的肌肉。",
+        "zhHant": "扛著鋼骨鍛鍊身體。會亮出鍛鍊的肌肉與夥伴互相炫耀。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "肌肉锻炼得很棒。能够灵巧地操纵工字钢，将整座屋子拆除。",
+        "zhHant": "有著經過鍛鍊的完美肌肉。可靈巧地操作鋼梁，拆除整座屋子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "肌肉锻炼得很棒。能够灵巧地操纵工字钢，将整座屋子拆除。",
+        "zhHant": "有著經過鍛鍊的完美肌肉。可靈巧地操作鋼梁，拆除整座屋子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "身体经过锻炼充满了肌肉，即使是职业摔角手一拥而上进行攻击，也是纹丝不动。",
+        "zhHant": "身體的肌肉經過完美鍛鍊。即使是職業摔角手一擁而上進行攻擊，也能毫髮無傷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "肌肉锻炼得很棒。能够灵巧地操纵工字钢，将整座屋子拆除。",
+        "zhHant": "有著經過鍛鍊的完美肌肉。可靈巧地操作鋼梁，拆除整座屋子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "身体经过锻炼充满了肌肉，即使是职业摔角手一拥而上进行攻击，也是纹丝不动。",
+        "zhHant": "身體的肌肉經過完美鍛鍊。即使是職業摔角手一擁而上進行攻擊，也能毫髮無傷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "与其他的伙伴还有豪力一起比拼肌肉。输掉的那一方会暂时躲起来。",
+        "zhHant": "與其他的夥伴還有豪力一起比拼肌肉。輸掉的那一方會暫時躲起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "能够灵巧地操纵工字钢。虽然对拆除得心应手，但却不太擅长组装。",
+        "zhHant": "能夠靈巧地操縱鋼骨。雖然對拆除得心應手，但卻不太擅長組裝。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "扛着工字钢锻炼身体。会和伙伴互相炫耀经过锻炼的肌肉。",
+        "zhHant": "扛著鋼骨鍛鍊身體。會亮出鍛鍊的肌肉與夥伴互相炫耀。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "身体经过锻炼充满了肌肉，即使是职业摔角手一拥而上进行攻击，也是纹丝不动。",
+        "zhHant": "身體的肌肉經過完美鍛鍊。即使是職業摔角手一擁而上進行攻擊，也能毫髮無傷。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "搬运小匠",
+        "sprite": "532Timburr",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "铁骨土人",
+        "sprite": "533Gurdurr",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 25,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "修建老匠",
+        "sprite": "534Conkeldurr",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "533Gurdurr Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 85,
+      "attack": 105,
+      "defense": 85,
+      "specialAttack": 40,
+      "specialDefense": 50,
+      "speed": 40
+    },
+    "baseStatTotal": 405,
+    "abilityPool": [
+      "毅力",
+      "强行",
+      "铁拳"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "铁骨土人",
+    "sourceName": "0533-gurdurr.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

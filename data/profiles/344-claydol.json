@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "claydol",
+  "nationalDex": 344,
+  "pageTitle": "念力土偶",
+  "names": {
+    "zh": "念力土偶",
+    "ja": "ネンドール",
+    "en": "Claydol"
+  },
+  "category": "泥偶宝可梦",
+  "types": [
+    "ground",
+    "psychic"
+  ],
+  "typeNames": [
+    "地面",
+    "超能力"
+  ],
+  "heightM": 1.5,
+  "weightKg": 108,
+  "abilities": [
+    {
+      "name": "飘浮",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 90,
+  "baseExperience": 189,
+  "eggCycles": 20,
+  "genderCode": 255,
+  "color": "黑",
+  "summary": "念力土偶的身体是黑色的，身上有很多只眼睛和神秘的纹路。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 70,
+      "defense": 105,
+      "specialAttack": 70,
+      "specialDefense": 120,
+      "speed": 75
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 500
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "据说是古代人的泥偶因受到怪异光线的照射而附有了生命。会飘浮在空中移动。",
+        "zhHant": "據說是古人的泥偶受到怪異的光束照射而得到了生命。會飄浮在空中移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "从２万年前繁华一时的古文明泥偶中诞生的谜之宝可梦。双手会发射出光束。",
+        "zhHant": "從２萬年前繁華一時的古文明的泥偶中誕生的謎之寶可夢。會從兩手發射光束。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "似乎是从古代的泥偶中诞生的宝可梦。能够使用念力飘浮在空中移动。"
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "会持续飘浮在空中睡觉。分离在身体之外的两只手臂，是用超能力操纵使其飞行的。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "因为受到怪异光线的照射，所以古代的泥偶附有了生命，变成了宝可梦。",
+        "zhHant": "古代的泥偶受到怪異光線的照射後，得到了生命而變成寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "据说是２万年前的古代人用泥土做的泥偶附有了生命。",
+        "zhHant": "據說是２萬年前的古人用泥土做出的泥偶得到生命後誕生而來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "因为受到怪异光线的照射，所以古代的泥偶附有了生命，变成了宝可梦。",
+        "zhHant": "古代的泥偶受到怪異光線的照射後，得到了生命而變成寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "似乎是由２万年前的古代人制作的泥偶蜕变而来的谜之宝可梦。",
+        "zhHant": "似乎是由２萬年前的古代人製作的泥偶蛻變而來的謎之寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "因为受到怪异光线的照射，所以古代的泥偶附有了生命，变成了宝可梦。",
+        "zhHant": "古代的泥偶受到怪異光線的照射後，得到了生命而變成寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "据说是２万年前的古代人用泥土做的泥偶附有了生命。",
+        "zhHant": "據說是２萬年前的古人用泥土做出的泥偶得到生命後誕生而來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "据说是古代人的泥偶因受到怪异光线的照射而附有了生命。会飘浮在空中移动。",
+        "zhHant": "據說是古人的泥偶受到怪異的光束照射而得到了生命。會飄浮在空中移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "从２万年前繁华一时的古文明泥偶中诞生的谜之宝可梦。双手会发射出光束。",
+        "zhHant": "從２萬年前繁華一時的古文明的泥偶中誕生的謎之寶可夢。會從兩手發射光束。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "如果淋湿，身体就会溶解掉。所以下雨时会用精神力量包住全身，保护自己。",
+        "zhHant": "一旦被淋濕身體就會溶解，所以下雨時牠會用精神力量包住全身來保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "好像是古代人模仿从天而降的某物制作而成。会从双臂发射出光束。",
+        "zhHant": "似乎是古代人模仿從天而降的某種東西而製造的。會從雙臂發射出光束。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "似乎是由２万年前的古代人制作的泥偶蜕变而来的谜之宝可梦。",
+        "zhHant": "似乎是由２萬年前的古代人製作的泥偶蛻變而來的謎之寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "似乎是从古代人做的泥偶诞生而来的宝可梦。能靠念力浮在空中移动。",
+        "zhHant": "似乎是從古代人做的泥偶誕生而來的寶可夢。能靠念力飄浮在空中移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "因为受到怪异光线的照射，所以古代的泥偶附有了生命，变成了宝可梦。",
+        "zhHant": "古代的泥偶受到怪異光線的照射後，得到了生命而變成寶可夢。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "天秤偶",
+        "sprite": "343Baltoy",
+        "types": [
+          "ground",
+          "psychic"
+        ],
+        "typeNames": [
+          "地面",
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "念力土偶",
+        "sprite": "344Claydol",
+        "types": [
+          "ground",
+          "psychic"
+        ],
+        "typeNames": [
+          "地面",
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "344Claydol Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 70,
+      "defense": 105,
+      "specialAttack": 70,
+      "specialDefense": 120,
+      "speed": 75
+    },
+    "baseStatTotal": 500,
+    "abilityPool": [
+      "飘浮"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "念力土偶",
+    "sourceName": "0344-claydol.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

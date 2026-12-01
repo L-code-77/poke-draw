@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "nidoran-female",
+  "nationalDex": 29,
+  "pageTitle": "尼多兰",
+  "names": {
+    "zh": "尼多兰",
+    "ja": "ニドラン♀",
+    "en": "Nidoran♀"
+  },
+  "category": "毒针宝可梦",
+  "types": [
+    "poison"
+  ],
+  "typeNames": [
+    "毒"
+  ],
+  "heightM": 0.4,
+  "weightKg": 7,
+  "abilities": [
+    {
+      "name": "毒刺",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "斗争心",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "活力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "陆上"
+  ],
+  "catchRate": 235,
+  "baseExperience": 59,
+  "eggCycles": 20,
+  "genderCode": 254,
+  "color": "蓝",
+  "summary": "尼多兰全身大多都是蓝色的，带有少量的深蓝色圆形斑点。它的三角形眼睛是红色的，嘴里有一颗白色的门牙，长有两对胡须和一双大耳朵。它额头上长有一个很小的毒刺，背上也长有一些刺。雌性的角比较小，和雄性相比，角的尖端稍圆一些。尼多兰只有雌性。与牠对应的雄性宝可梦是尼多朗。",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 47,
+      "defense": 52,
+      "specialAttack": 40,
+      "specialDefense": 40,
+      "speed": 41
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 275
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "牠的毒針雖然很小卻十分有威力，母的角都比較小。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "它体型虽小但有毒针，需要多加注意。雌性的角比较小。",
+        "zhHant": "牠的體型雖小，但要小心牠身上的毒針。雌性的角比較小。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "虽然它性格温顺不喜欢战斗，但由于小犄角中含有毒液，请一定要小心提防。",
+        "zhHant": "性情溫馴不喜歡戰鬥。但由於牠的小角中含有毒液，因此還是要小心提防。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "小小犄角內隱藏的毒針威力相當驚人，僅僅一個小傷痕就足以致命。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "不怎么喜欢战斗，遇到緊急時刻，就會用含毒的犄角向對手攻擊。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "体型娇小非常温顺。遭到袭击时会使用小毒针战斗保护自己。",
+        "zhHant": "體型嬌小且非常溫馴。遭到襲擊時會用小小的毒針戰鬥來保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "人们认为它是为了保护自己娇小的身体才长出了越来越强的毒针。生气后就会从角尖放出剧毒。",
+        "zhHant": "人們認為牠是為了保護自己嬌小的身體才演化出了威力強大的毒針。生氣時會從角的尖端噴出劇毒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "牠的毒針雖然很小卻十分有威力，母的角都比較小。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "它体型虽小但有毒针，需要多加注意。雌性的角比较小。",
+        "zhHant": "牠的體型雖小，但要小心牠身上的毒針。雌性的角比較小。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "性格温顺不喜争斗。从毒针里分泌出的毒液只要一滴就能致命。",
+        "zhHant": "有著不愛戰鬥的性格。從毒針裡分泌出的毒液只要一滴就能致命。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "小小犄角內隱藏的毒針威力相當驚人，僅僅一個小傷痕就足以致命。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "不怎么喜欢战斗，遇到緊急時刻，就會用含毒的犄角向對手攻擊。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "性格温顺不喜争斗。从毒针里分泌出的毒液只要一滴就能致命。",
+        "zhHant": "有著不愛戰鬥的性格。從毒針裡分泌出的毒液只要一滴就能致命。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "性格温顺不喜争斗。从毒针里分泌出的毒液只要一滴就能致命。",
+        "zhHant": "有著不愛戰鬥的性格。從毒針裡分泌出的毒液只要一滴就能致命。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "它体型虽小但有毒针，需要多加注意。雌性的角比较小。",
+        "zhHant": "牠的體型雖小，但要小心牠身上的毒針。雌性的角比較小。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "体型娇小非常温顺。遭到袭击时会使用小毒针战斗保护自己。",
+        "zhHant": "體型嬌小且非常溫馴。遭到襲擊時會用小小的毒針戰鬥來保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "人们认为它是为了保护自己娇小的身体才长出了越来越强的毒针。生气后就会从角尖放出剧毒。",
+        "zhHant": "人們認為牠是為了保護自己嬌小的身體才演化出了威力強大的毒針。生氣時會從角的尖端噴出劇毒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "虽然它性格温顺不喜欢战斗，但由于小犄角中含有毒液，请一定要小心提防。",
+        "zhHant": "性情溫馴不喜歡戰鬥。但由於牠的小角中含有毒液，因此還是要小心提防。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "对于气味比雄性更敏感。会一边用胡须确认风向，一边在下风处寻找食物。",
+        "zhHant": "對氣味比雄性還要敏感。會一邊用鬍鬚確認風向，一邊在下風處尋找食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "用坚硬的门牙咬碎树果吃。和雄性相比，角的尖端稍圆一些。",
+        "zhHant": "會用堅硬的門牙咬碎樹果後吃下。角的尖端會比雄性還要圓一些。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "性格温顺不喜争斗。从毒针里分泌出的毒液只要一滴就能致命。",
+        "zhHant": "有著不愛戰鬥的性格。從毒針裡分泌出的毒液只要一滴就能致命。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "尼多兰",
+        "sprite": "029Nidoran♀",
+        "types": [
+          "poison"
+        ],
+        "typeNames": [
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "尼多娜",
+        "sprite": "030Nidorina",
+        "types": [
+          "poison"
+        ],
+        "typeNames": [
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "尼多后",
+        "sprite": "031Nidoqueen",
+        "types": [
+          "poison",
+          "ground"
+        ],
+        "typeNames": [
+          "毒",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "nidoran-female-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的尼多兰",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "GSC",
+      "region": "美版",
+      "period": "2002年2月1日~2002年2月14日\n2002年8月9日~2002年8月29日",
+      "details": "天使之吻/恶魔之吻/月光",
+      "contextLabels": [
+        "毒"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的尼多兰",
+        "5",
+        "主角",
+        "GSC",
+        "美版",
+        "2002年2月1日~2002年2月14日\n2002年8月9日~2002年8月29日",
+        "天使之吻/恶魔之吻/月光"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "029Nidoran♀ Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 47,
+      "defense": 52,
+      "specialAttack": 40,
+      "specialDefense": 40,
+      "speed": 41
+    },
+    "baseStatTotal": 275,
+    "abilityPool": [
+      "毒刺",
+      "斗争心",
+      "活力"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "尼多兰",
+    "sourceName": "0029-nidoran-female.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

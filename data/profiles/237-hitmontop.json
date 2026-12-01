@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "hitmontop",
+  "nationalDex": 237,
+  "pageTitle": "战舞郎",
+  "names": {
+    "zh": "战舞郎",
+    "ja": "カポエラー",
+    "en": "Hitmontop"
+  },
+  "category": "倒立宝可梦",
+  "types": [
+    "fighting"
+  ],
+  "typeNames": [
+    "格斗"
+  ],
+  "heightM": 1.4,
+  "weightKg": 48,
+  "abilities": [
+    {
+      "name": "威吓",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "技术高手",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "不屈之心",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "人型"
+  ],
+  "catchRate": 45,
+  "baseExperience": 138,
+  "eggCycles": 25,
+  "genderCode": 0,
+  "color": "褐",
+  "summary": "战舞郎的身体是褐色的，四肢及尾巴部分有繃帶狀和藍色護具構造。它的头上的角拥有与体毛和指甲相同的成分，角会在一生中不停生长。战舞郎只有雄性，也没有与之配对的雌性宝可梦。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 95,
+      "defense": 95,
+      "specialAttack": 35,
+      "specialDefense": 110,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 455
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "如果陶醉于它那如舞蹈般华丽流畅的脚踢招式，就会受到强力一击的问候。",
+        "zhHant": "如果陶醉於牠那舞蹈般華麗流暢的腳踢招式，就會被猛烈的一擊踢個正著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "会旋转身体使出踢击。当它高速旋转身体时，会直接钻进地底下。",
+        "zhHant": "會旋轉身體使出踢擊。當牠高速旋轉身體時，會直接鑽進地底下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "会通过倒立来扰乱对方的节奏，然后趁隙施展华丽的踢击。",
+        "zhHant": "會透過倒立來擾亂對方的節奏，然後趁隙施展華麗的踢擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "高速旋转时施展出的脚踢是兼具攻击与防御的出色招式。比起走路，旋转着前进会来得更快。",
+        "zhHant": "高速旋轉時施展出的腳踢是兼具攻擊與防禦的出色招式。比起走路，旋轉著前進會來得更快。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "会旋转身体使出踢击。当它高速旋转身体时，会直接钻进地底下。",
+        "zhHant": "會旋轉身體使出踢擊。當牠高速旋轉身體時，會直接鑽進地底下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "如果陶醉于它那如舞蹈般华丽流畅的脚踢招式，就会受到强力一击的问候。",
+        "zhHant": "如果陶醉於牠那舞蹈般華麗流暢的腳踢招式，就會被猛烈的一擊踢個正著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "会像陀螺一样旋转着战斗。由于离心力的作用，破坏力可达到原来的１０倍。",
+        "zhHant": "會像陀螺一樣旋轉著戰鬥。由於離心力的作用，破壞力可達到原來的１０倍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "如果陶醉于它那如舞蹈般华丽流畅的脚踢招式，就会受到强力一击的问候。",
+        "zhHant": "如果陶醉於牠那舞蹈般華麗流暢的腳踢招式，就會被猛烈的一擊踢個正著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "会旋转身体使出踢击。当它高速旋转身体时，会直接钻进地底下。",
+        "zhHant": "會旋轉身體使出踢擊。當牠高速旋轉身體時，會直接鑽進地底下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会像陀螺一样旋转着战斗。由于离心力的作用，破坏力可达到原来的１０倍。",
+        "zhHant": "會像陀螺一樣旋轉著戰鬥。由於離心力的作用，破壞力可達到原來的１０倍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会像陀螺一样旋转着战斗。由于离心力的作用，破坏力可达到原来的１０倍。",
+        "zhHant": "會像陀螺一樣旋轉著戰鬥。由於離心力的作用，破壞力可達到原來的１０倍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会像陀螺一样旋转着战斗。由于离心力的作用，破坏力可达到原来的１０倍。",
+        "zhHant": "會像陀螺一樣旋轉著戰鬥。由於離心力的作用，破壞力可達到原來的１０倍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "如果陶醉于它那如舞蹈般华丽流畅的脚踢招式，就会受到强力一击的问候。",
+        "zhHant": "如果陶醉於牠那舞蹈般華麗流暢的腳踢招式，就會被猛烈的一擊踢個正著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "高速旋转时施展出的脚踢是兼具攻击与防御的出色招式。比起走路，旋转着前进会来得更快。",
+        "zhHant": "高速旋轉時施展出的腳踢是兼具攻擊與防禦的出色招式。比起走路，旋轉著前進會來得更快。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会旋转身体使出踢击。当它高速旋转身体时，会直接钻进地底下。",
+        "zhHant": "會旋轉身體使出踢擊。當牠高速旋轉身體時，會直接鑽進地底下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会通过倒立来扰乱对方的节奏，然后趁隙施展华丽的踢击。",
+        "zhHant": "會透過倒立來擾亂對方的節奏，然後趁隙施展華麗的踢擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会像陀螺一样旋转着战斗。由于离心力的作用，破坏力可达到原来的１０倍。",
+        "zhHant": "會像陀螺一樣旋轉著戰鬥。由於離心力的作用，破壞力可達到原來的１０倍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "擅长如舞蹈般的踢技。头上的角拥有与体毛和指甲相同的成分。",
+        "zhHant": "擅長如跳舞般的踢技。構成頭上的角的成分和體毛與指甲是相同的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会以角为轴旋转并施展华丽的踢击。角会在一生中不停生长。",
+        "zhHant": "會以角為軸心旋轉，並施展華麗的踢擊。角會一輩子不停地生長。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Baby",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "无畏小子",
+        "sprite": "236Tyrogue",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "战舞郎",
+        "sprite": "237Hitmontop",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "237Hitmontop Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 95,
+      "defense": 95,
+      "specialAttack": 35,
+      "specialDefense": 110,
+      "speed": 70
+    },
+    "baseStatTotal": 455,
+    "abilityPool": [
+      "威吓",
+      "技术高手",
+      "不屈之心"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "战舞郎",
+    "sourceName": "0237-hitmontop.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

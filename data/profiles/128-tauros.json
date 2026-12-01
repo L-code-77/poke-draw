@@ -1,0 +1,387 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "tauros",
+  "nationalDex": 128,
+  "pageTitle": "肯泰罗",
+  "names": {
+    "zh": "肯泰罗",
+    "ja": "ケンタロス",
+    "en": "Tauros"
+  },
+  "category": "暴牛宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 1.4,
+  "weightKg": 88.4,
+  "abilities": [
+    {
+      "name": "威吓",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "愤怒穴位",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "强行",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 211,
+  "eggCycles": 20,
+  "genderCode": 0,
+  "color": "褐",
+  "summary": "肯泰罗的外形是牛，颈部有毛发，牠拥有三条尾巴。额头上有三个点。肯泰罗只有雄性，与它对应的雌性宝可梦是大奶罐。斗战种的帕底亚肯泰罗特征是厚实有力的肌肉。火炽种的帕底亚肯泰罗3根尾巴总是拧在一起。水澜种的帕底亚肯泰罗因脂肪含量高而容易浮在水面上。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 100,
+      "defense": 95,
+      "specialAttack": 40,
+      "specialDefense": 70,
+      "speed": 110
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 490
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "准备要撞击过来的时候，会用３条尾巴狠狠地抽打自己的身体。",
+        "zhHant": "準備要衝撞過來的時候，會用３根尾巴狠狠地抽打自己的身體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "锁定猎物之后，就会一边用尾巴抽打身体一边笔直地冲向对手。",
+        "zhHant": "鎖定了獵物之後，就會一邊用尾巴抽打身體，一邊筆直地衝向目標。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "精力充沛且个性火暴。一旦开始奔跑，在撞到东西之前都不会停下脚步。",
+        "zhHant": "精力十足且個性火爆。一旦開始奔跑，在撞到東西之前都不會停下腳步。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "战斗时会用角互相顶撞。保护群体的强大肯泰罗会以伤痕累累的角为傲。",
+        "zhHant": "戰鬥時會用角來互相頂撞。保護群體的強大肯泰羅會以自己傷痕累累的角為傲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "会用３条尾巴抽打自己，提高自己的战意后，就会全速冲撞过来。",
+        "zhHant": "會用３根尾巴抽打自己，提高自己的戰意，然後全速衝撞過來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "性格粗野的宝可梦。总在种群中打架确认自己的强度。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "不经常大闹一番就会觉得心里不痛快。没有交战对手时就会去撞大树，通过把树撞倒来平复心情。",
+        "zhHant": "無論何時只要不大鬧就會覺得不痛快。沒有交戰對手時就會去撞大樹，藉由把樹撞倒來平復心情。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "准备要撞击过来的时候，会用３条尾巴狠狠地抽打自己的身体。",
+        "zhHant": "準備要衝撞過來的時候，會用３根尾巴狠狠地抽打自己的身體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "锁定猎物之后，就会一边用尾巴抽打身体一边笔直地冲向对手。",
+        "zhHant": "鎖定了獵物之後，就會一邊用尾巴抽打身體，一邊筆直地衝向目標。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "瞄准猎物后就会笔直冲撞过去。因其暴躁的性格而闻名。",
+        "zhHant": "只要看準獵物就會筆直地衝撞過去。以其暴躁的性格而聞名。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "战斗时会用角互相顶撞。保护群体的强大肯泰罗会以伤痕累累的角为傲。",
+        "zhHant": "戰鬥時會用角來互相頂撞。保護群體的強大肯泰羅會以自己傷痕累累的角為傲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "会用３条尾巴抽打自己，提高自己的战意后，就会全速冲撞过来。",
+        "zhHant": "會用３根尾巴抽打自己，提高自己的戰意，然後全速衝撞過來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "瞄准猎物后就会笔直冲撞过去。因其暴躁的性格而闻名。",
+        "zhHant": "只要看準獵物就會筆直地衝撞過去。以其暴躁的性格而聞名。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "瞄准猎物后就会笔直冲撞过去。因其暴躁的性格而闻名。",
+        "zhHant": "只要看準獵物就會筆直地衝撞過去。以其暴躁的性格而聞名。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会用３条尾巴抽打自己，提高自己的战意后，就会全速冲撞过来。",
+        "zhHant": "會用３根尾巴抽打自己，提高自己的戰意，然後全速衝撞過來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "准备要撞击过来的时候，会用３条尾巴狠狠地抽打自己的身体。",
+        "zhHant": "準備要衝撞過來的時候，會用３根尾巴狠狠地抽打自己的身體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "不经常大闹一番就会觉得心里不痛快。没有交战对手时就会去撞大树，通过把树撞倒来平复心情。",
+        "zhHant": "無論何時只要不大鬧就會覺得不痛快。沒有交戰對手時就會去撞大樹，藉由把樹撞倒來平復心情。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "在世界各地都有骑着肯泰罗生活的历史，但这一切的开端据说是在阿罗拉。",
+        "zhHant": "在世界各地都有騎著肯泰羅生活的歷史，但這一切的開端據說是在阿羅拉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "是性格暴躁的宝可梦，但是听说阿罗拉地区的肯泰罗会比较稳重。",
+        "zhHant": "性格暴躁的寶可夢，但是聽說阿羅拉地區的肯泰羅會比較穩重。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "会组成一个群体生活。在群体中，谁的角最粗最长，并伤痕累累，谁就是老大。",
+        "zhHant": "會組成群體來生活。群體中角最粗、最長，且傷痕最多的就是老大。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "比起其他地区来，阿罗拉的肯泰罗更温和一点。这好像和当地的气候有关。",
+        "zhHant": "比起其他地區，阿羅拉的肯泰羅性情比較溫和。這似乎與當地的氣候有關。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "精力充沛且个性火暴。一旦开始奔跑，在撞到东西之前都不会停下脚步。",
+        "zhHant": "精力十足且個性火爆。一旦開始奔跑，在撞到東西之前都不會停下腳步。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "如果它开始用尾巴拍打自己的身体，那就危险了。它会以极快的速度猛撞过来。",
+        "zhHant": "如果牠開始用尾巴抽打自己的身體，那就危險了。牠會用驚人的速度猛衝過來喔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "栖息在伽勒尔的肯泰罗性格暴躁，决不允许人类骑在自己的背上。",
+        "zhHant": "棲息在伽勒爾的肯泰羅性格暴躁，絕不會允許人類騎到自己的背上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "瞄准猎物后就会笔直冲撞过去。因其暴躁的性格而闻名。",
+        "zhHant": "只要看準獵物就會筆直地衝撞過去。以其暴躁的性格而聞名。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "锁定猎物之后，就会一边用尾巴抽打身体一边笔直地冲向对手。",
+        "zhHant": "鎖定了獵物之後，就會一邊用尾巴抽打身體，一邊筆直地衝向目標。",
+        "plain": "（帕底亚的样子，斗战种）（帕底亚的样子，火炽种）（帕底亚的样子，水澜种）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "战斗时会用角互相顶撞。保护群体的强大肯泰罗会以伤痕累累的角为傲。",
+        "zhHant": "戰鬥時會用角來互相頂撞。保護群體的強大肯泰羅會以自己傷痕累累的角為傲。",
+        "plain": "（帕底亚的样子，斗战种）（帕底亚的样子，火炽种）（帕底亚的样子，水澜种）"
+      }
+    }
+  ],
+  "evolution": null,
+  "eventDistributions": [
+    {
+      "eventId": "tauros-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "玩具反斗城的肯泰罗",
+      "levelText": "25",
+      "originalTrainer": "JEREMY",
+      "games": "FRLG",
+      "region": "美版",
+      "period": "2004年9月25日",
+      "details": "雄性",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "玩具反斗城的肯泰罗",
+        "25",
+        "JEREMY",
+        "FRLG",
+        "美版",
+        "2004年9月25日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "tauros-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Gotta Catch 'Em All的肯泰罗",
+      "levelText": "10",
+      "originalTrainer": "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年1月14日~2006年1月29日",
+      "details": "雄性",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "Gotta Catch 'Em All的肯泰罗",
+        "10",
+        "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年1月14日~2006年1月29日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "128Tauros.png",
+    "128Tauros-Combat.png",
+    "128Tauros-Blaze.png",
+    "128Tauros-Aqua.png",
+    "128Tauros Dream.png",
+    "128Tauros Dream 1.png",
+    "128Tauros-Aqua Dream.png",
+    "128Tauros-Aqua Dream 1.png",
+    "128Tauros-Aqua Dream 2.png",
+    "128Tauros-Blaze Dream.png",
+    "128Tauros-Blaze Dream 1.png",
+    "128Tauros-Combat Dream.png",
+    "128Tauros-Combat Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 100,
+      "defense": 95,
+      "specialAttack": 40,
+      "specialDefense": 70,
+      "speed": 110
+    },
+    "baseStatTotal": 490,
+    "abilityPool": [
+      "威吓",
+      "愤怒穴位",
+      "强行"
+    ],
+    "speciesTags": [
+      "regional-form",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "肯泰罗",
+    "sourceName": "0128-tauros.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

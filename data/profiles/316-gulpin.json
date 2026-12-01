@@ -1,0 +1,291 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "gulpin",
+  "nationalDex": 316,
+  "pageTitle": "溶食兽",
+  "names": {
+    "zh": "溶食兽",
+    "ja": "ゴクリン",
+    "en": "Gulpin"
+  },
+  "category": "胃袋宝可梦",
+  "types": [
+    "poison"
+  ],
+  "typeNames": [
+    "毒"
+  ],
+  "heightM": 0.4,
+  "weightKg": 10.3,
+  "abilities": [
+    {
+      "name": "污泥浆",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "黏着",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "贪吃鬼",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "不定形"
+  ],
+  "catchRate": 225,
+  "baseExperience": 75,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "溶食兽是绿色的水滴状宝可梦。牠的背上有个黑色的平行四边形，头上有黄色叶状的附着物。溶食兽脸上有皱起的嘴唇，倾斜的眼睛总是闭着的。牠有两个短粗的肢体，其形状和牠的嘴唇一样。雌性溶食兽头顶的毛更短。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 43,
+      "defense": 53,
+      "specialAttack": 43,
+      "specialDefense": 53,
+      "speed": 40
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 302
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "因为整个身体几乎都是胃，所以能吞下和自己一样大的东西。会用特殊的胃液消化任何东西。",
+        "zhHant": "因為整個身體幾乎都是胃，所以能吞下和自己一樣大的東西。能用特殊的胃液消化任何東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "身体的大部分都是胃，心脏和大脑非常小。有着能溶化任何东西的特殊胃液。",
+        "zhHant": "身體的大部分都是胃，心臟和大腦非常小。有著能溶化任何東西的特殊胃液。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "拥有连铁屑也能加以消化掉的胃液。即使连跟自己身体一样大的东西，也能一口吞下去。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "它的胃能消化任何东西。消化时产生的气体带有强烈的恶臭。",
+        "zhHant": "牠的胃能消化任何東西。消化時產生的氣體帶有強烈的惡臭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "整个身体几乎都是胃。吞下的东西会立刻被强力的胃液消化掉。",
+        "zhHant": "整個身體幾乎都是胃。會用強力的胃液瞬間消化吞下的東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "心脏和大脑都很小，身体的大部分是胃。会分泌出什么都能溶解的胃液。",
+        "zhHant": "心臟和大腦都很小，身體的大部分是胃。會分泌出什麼都能溶解的胃液。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "整个身体几乎都是胃。吞下的东西会立刻被强力的胃液消化掉。",
+        "zhHant": "整個身體幾乎都是胃。會用強力的胃液瞬間消化吞下的東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "整个身体几乎都是胃。吞下的东西会立刻被强力的胃液消化掉。",
+        "zhHant": "整個身體幾乎都是胃。會用強力的胃液瞬間消化吞下的東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "心脏和大脑都很小，身体的大部分是胃。会分泌出什么都能溶解的胃液。",
+        "zhHant": "心臟和大腦都很小，身體的大部分是胃。會分泌出什麼都能溶解的胃液。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "它的胃能消化任何东西。消化时产生的气体带有强烈的恶臭。",
+        "zhHant": "牠的胃能消化任何東西。消化時產生的氣體帶有強烈的惡臭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "因为整个身体几乎都是胃，所以能吞下和自己一样大的东西。会用特殊的胃液消化任何东西。",
+        "zhHant": "因為整個身體幾乎都是胃，所以能吞下和自己一樣大的東西。能用特殊的胃液消化任何東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "身体的大部分都是胃，心脏和大脑非常小。有着能溶化任何东西的特殊胃液。",
+        "zhHant": "身體的大部分都是胃，心臟和大腦非常小。有著能溶化任何東西的特殊胃液。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "整个身体几乎都是胃。吞下的东西会立刻被强力的胃液消化掉。",
+        "zhHant": "整個身體幾乎都是胃。會用強力的胃液瞬間消化吞下的東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "它的胃能消化任何东西。消化时产生的气体带有强烈的恶臭。",
+        "zhHant": "牠的胃能消化任何東西。消化時產生的氣體帶有強烈的惡臭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "心脏和大脑都很小，身体的大部分是胃。会分泌出什么都能溶解的胃液。",
+        "zhHant": "心臟和大腦都很小，身體的大部分是胃。會分泌出什麼都能溶解的胃液。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "整个身体几乎都是胃。吞下的东西会立刻被强力的胃液消化掉。",
+        "zhHant": "整個身體幾乎都是胃。會用強力的胃液瞬間消化吞下的東西。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "溶食兽",
+        "sprite": "316Gulpin",
+        "types": [
+          "poison"
+        ],
+        "typeNames": [
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "吞食兽",
+        "sprite": "317Swalot",
+        "types": [
+          "poison"
+        ],
+        "typeNames": [
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 26,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "gulpin-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "平时无法见到的宝可梦大量出现！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年1月26日~2024年1月29日",
+      "details": null,
+      "contextLabels": [
+        "毒",
+        "毒",
+        "活动地点"
+      ],
+      "fields": [
+        "SV",
+        "平时无法见到的宝可梦大量出现！",
+        "帕底亚地区",
+        "2024年1月26日~2024年1月29日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "316Gulpin Dream.png",
+    "316Gulpin Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 43,
+      "defense": 53,
+      "specialAttack": 43,
+      "specialDefense": 53,
+      "speed": 40
+    },
+    "baseStatTotal": 302,
+    "abilityPool": [
+      "污泥浆",
+      "黏着",
+      "贪吃鬼"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "溶食兽",
+    "sourceName": "0316-gulpin.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "thievul",
+  "nationalDex": 828,
+  "pageTitle": "狐大盗",
+  "names": {
+    "zh": "猾大狐",
+    "ja": "フォクスライ",
+    "en": "Thievul"
+  },
+  "category": "狐狸宝可梦",
+  "types": [
+    "dark"
+  ],
+  "typeNames": [
+    "恶"
+  ],
+  "heightM": 1.2,
+  "weightKg": 19.9,
+  "abilities": [
+    {
+      "name": "逃跑",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "轻装",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "蹲守",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 127,
+  "baseExperience": 159,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "就如同名字以及分类一样，狐大盗外表看起来就像是一只狐狸，身上的毛发依然是以火红色为主，但是因为加入了盗贼的元素，所以狐大盗身上也有黑色的毛发，特别是眼镜的部分黑色毛发特别旺盛，看起来就像戴着一个小偷的面具一样，其腿部也看起来像穿着黑色的靴子，它的尾巴依然蓬松而且大，在尾巴的顶部也依然是黑色的。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 58,
+      "defense": 58,
+      "specialAttack": 87,
+      "specialDefense": 92,
+      "speed": 90
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 455
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会偷偷在看中的猎物身上留下标记，追踪目标的气味，在对方放松警戒时偷盗。",
+        "zhHant": "會偷偷在看中的獵物身上留下標記，追蹤目標的氣味，在對方放鬆警戒時偷盜。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "靠着轻盈的身体和锐利的爪子到处去偷食物和蛋。逐电犬是它的天敌。",
+        "zhHant": "靠著輕盈的身體和銳利的爪子到處去偷食物和蛋。逐電犬是牠的天敵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会在猎物身上留下自身的气味作为标记。拥有顺着气味确定巢穴所在的智慧。",
+        "zhHant": "會在獵物身上沾染自己的氣味作為標記。擁有追蹤氣味找出對方巢穴的智慧。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "偷儿狐",
+        "sprite": "827Nickit",
+        "types": [
+          "dark"
+        ],
+        "typeNames": [
+          "恶"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "狐大盗",
+        "sprite": "828Thievul",
+        "types": [
+          "dark"
+        ],
+        "typeNames": [
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 18,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "828Thievul Dream.png",
+    "828Thievul Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 58,
+      "defense": 58,
+      "specialAttack": 87,
+      "specialDefense": 92,
+      "speed": 90
+    },
+    "baseStatTotal": 455,
+    "abilityPool": [
+      "逃跑",
+      "轻装",
+      "蹲守"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "狐大盗",
+    "sourceName": "0828-thievul.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

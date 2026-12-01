@@ -1,0 +1,454 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "geodude",
+  "nationalDex": 74,
+  "pageTitle": "小拳石",
+  "names": {
+    "zh": "小拳石",
+    "ja": "イシツブテ",
+    "en": "Geodude"
+  },
+  "category": "岩石宝可梦",
+  "types": [
+    "rock",
+    "ground"
+  ],
+  "typeNames": [
+    "岩石",
+    "地面"
+  ],
+  "heightM": 0.4,
+  "weightKg": 20,
+  "abilities": [
+    {
+      "name": "坚硬脑袋",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "结实",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "沙隐",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 255,
+  "baseExperience": 86,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "小拳石就像一顆灰色的圓石頭。有隆起的石頭眉毛、梯形的眼睛跟咖啡色的虹膜，還有一雙肌肉發達的手臂，手有五根手指頭。阿罗拉小拳石全身为深灰色，它的特征之一是头部像眉毛的部位，据说那些是因为小拳石的磁力而附着上的铁矿砂。它的手只有三根手指。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 80,
+      "defense": 100,
+      "specialAttack": 30,
+      "specialDefense": 30,
+      "speed": 20
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 300
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "圆圆的很容易拿着，所以可以抓起来玩砸对方的小拳石合战。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "栖息在草原或山里。因为长得像小石头，所以你一不留神就可能踩到它或被它绊倒。",
+        "zhHant": "棲息在草原或山中。因為長得像小石頭，所以容易無意間踩到牠或被牠絆倒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "大多栖息于山路。由于不留神踩到它会使它大发雷霆，得多加小心。",
+        "zhHant": "大量棲息在山路之類的地方。不小心踩到牠會讓牠生氣，所以走路的時候要小心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "很多人都只是没有注意，仔细看看周围的话会看到有很多小拳石。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "两手并用不管多么险峻的山道也能顺利地爬上去，发怒时便会不停地挥舞拳头。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "以坚硬的身体为傲。互相碰撞较量硬度。"
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "越是长寿的小拳石，身上被磨掉的棱角也就越多，也会变得越圆。但脾气却一直都是又臭又硬十分粗暴。",
+        "zhHant": "越是長壽的小拳石，身上被磨掉的棱角也就越多，也會變得越圓。但脾氣卻一直都是又臭又硬十分粗暴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "会把一半的身体埋入地下熟睡。就算被登山者踩到也完全不会醒来哦。早上为了觅食会从坡道上滚下去。",
+        "zhHant": "會把一半的身體埋入地下熟睡。就算被登山客踩到也完全不會醒來。到了早上會為了覓食從坡道上滾下去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "只用两手的力量就可以爬山路。因为和路旁的石头很像，登山的人会不注意踩到。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "圆圆的很容易拿着，所以可以抓起来玩砸对方的小拳石合战。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "栖息在草原或山里。因为长得像小石头，所以你一不留神就可能踩到它或被它绊倒。",
+        "zhHant": "棲息在草原或山中。因為長得像小石頭，所以容易無意間踩到牠或被牠絆倒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "多数栖息在山路上。会把一半身体埋入地下，观察过往登山者的样子。",
+        "zhHant": "大多棲息在山路上。會把一半的身體埋入地下，觀察登山客的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "无法区分它和小石头有什么不同。会用结实的身体和伙伴互撞，以此来比比谁更坚硬。",
+        "zhHant": "看起來和小石頭毫無分別。會用結實的身體和夥伴互撞，比較哪一方更堅硬。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "不动的时候怎么看都是颗小石头。要是因此不小心踩到它，它就会挥舞拳头大发雷霆。",
+        "zhHant": "不動的時候怎麼看都是個小石頭。要是因此不小心一腳踩上去，牠是會猛揮拳頭大發雷霆的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "很多人都只是没有注意，仔细看看周围的话会看到有很多小拳石。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "两手并用不管多么险峻的山道也能顺利地爬上去，发怒时便会不停地挥舞拳头。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "不动的时候怎么看都是颗小石头。要是因此不小心踩到它，它就会挥舞拳头大发雷霆。",
+        "zhHant": "不動的時候怎麼看都是個小石頭。要是因此不小心一腳踩上去，牠是會猛揮拳頭大發雷霆的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "不动的时候怎么看都是颗小石头。要是因此不小心踩到它，它就会挥舞拳头大发雷霆。",
+        "zhHant": "不動的時候怎麼看都是個小石頭。要是因此不小心一腳踩上去，牠是會猛揮拳頭大發雷霆的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "栖息在草原或山里。因为长得像小石头，所以你一不留神就可能踩到它或被它绊倒。",
+        "zhHant": "棲息在草原或山中。因為長得像小石頭，所以容易無意間踩到牠或被牠絆倒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "无法区分它和小石头有什么不同。会用结实的身体和伙伴互撞，以此来比比谁更坚硬。",
+        "zhHant": "看起來和小石頭毫無分別。會用結實的身體和夥伴互撞，比較哪一方更堅硬。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "越是长寿的小拳石，身上被磨掉的棱角也就越多，也会变得越圆。但脾气却一直都是又臭又硬十分粗暴。",
+        "zhHant": "越是長壽的小拳石，身上被磨掉的棱角也就越多，也會變得越圓。但脾氣卻一直都是又臭又硬十分粗暴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会把一半的身体埋入地下熟睡。就算被登山者踩到也完全不会醒来哦。早上为了觅食会从坡道上滚下去。",
+        "zhHant": "會把一半的身體埋入地下熟睡。就算被登山客踩到也完全不會醒來。到了早上會為了覓食從坡道上滾下去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "圆圆的很容易拿，但要互相扔的话，又硬又重。像打雪仗那样扔着玩会很危险。",
+        "zhHant": "圓圓的很容易拿在手裡，但要拿來互相投擲的話就太硬太重了。像打雪仗般互相投擲的話是很危險的。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "那儿的路边要多少有多少。有空的学者试着数了数，１条路上有１００只。",
+        "zhHant": "在路邊隨處可見。有空的學者試著數了一下，光是１條路上就有１００隻。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "活了很久的小拳石在身上的角被磨平后会变得圆滚滚的。性格也非常的冷静平稳。",
+        "zhHant": "活得久的小拳石身上的稜角會被磨平而變得圓滾滾的，性格也會變得穩重而隨和。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "会用双手登上险峻的悬崖。人们好像是在看到它那身姿之后，才开始了抱石攀岩运动。",
+        "zhHant": "會用雙手攀登險峻的山崖。人們似乎是在目睹牠那姿態之後才開始了抱石攀岩運動。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "大多栖息于山路。由于不留神踩到它会使它大发雷霆，得多加小心。",
+        "zhHant": "大量棲息在山路之類的地方。不小心踩到牠會讓牠生氣，所以走路的時候要小心。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "多数栖息在山路上。会把一半身体埋入地下，观察过往登山者的样子。",
+        "zhHant": "大多棲息在山路上。會把一半的身體埋入地下，觀察登山客的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "无法区分它和小石头有什么不同。会用结实的身体和伙伴互撞，以此来比比谁更坚硬。",
+        "zhHant": "看起來和小石頭毫無分別。會用結實的身體和夥伴互撞，比較哪一方更堅硬。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "栖息在山区，用双手攀登险峻的山路。若是不小心踢到小拳石可是会惹上大麻烦，被发怒的它穷追不舍。",
+        "zhHant": "棲息在山區，用雙手攀登險峻的山路。若是不小心踢到小拳石可是會惹上大麻煩，被發怒的牠窮追不捨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "不动的时候怎么看都是颗小石头。要是因此不小心踩到它，它就会挥舞拳头大发雷霆。",
+        "zhHant": "不動的時候怎麼看都是個小石頭。要是因此不小心一腳踩上去，牠是會猛揮拳頭大發雷霆的。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "很多人只是没注意到，其实只要细心观察周围，就能发现有很多小拳石。",
+        "zhHant": "大多數人只是沒注意到，但只要仔細觀察四周，就會發現許多小拳石。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小拳石",
+        "sprite": "074Geodude",
+        "types": [
+          "rock",
+          "ground"
+        ],
+        "typeNames": [
+          "岩石",
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "隆隆石",
+        "sprite": "075Graveler",
+        "types": [
+          "rock",
+          "ground"
+        ],
+        "typeNames": [
+          "岩石",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 25,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "隆隆岩",
+        "sprite": "076Golem",
+        "types": [
+          "rock",
+          "ground"
+        ],
+        "typeNames": [
+          "岩石",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "geodude-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的小拳石",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "GSC",
+      "region": "美版",
+      "period": "2002年12月13日~2002年12月19日\n2003年1月31日~2002年2月6日",
+      "details": "蛋，高速旋转",
+      "contextLabels": [
+        "岩石",
+        "地面"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的小拳石",
+        "5",
+        "主角",
+        "GSC",
+        "美版",
+        "2002年12月13日~2002年12月19日\n2003年1月31日~2002年2月6日",
+        "蛋，高速旋转"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "074Geodude.png",
+    "074Geodude-Alola.png",
+    "074Geodude Dream.png",
+    "074Geodude Dream 1.png",
+    "074Geodude Dream 2.png",
+    "074Geodude Dream 3.png",
+    "074Geodude Dream 4.png",
+    "074Geodude Dream 5.png",
+    "074Geodude-Alola Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 80,
+      "defense": 100,
+      "specialAttack": 30,
+      "specialDefense": 30,
+      "speed": 20
+    },
+    "baseStatTotal": 300,
+    "abilityPool": [
+      "坚硬脑袋",
+      "结实",
+      "沙隐"
+    ],
+    "speciesTags": [
+      "regional-form",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "小拳石",
+    "sourceName": "0074-geodude.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

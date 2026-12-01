@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "glameow",
+  "nationalDex": 431,
+  "pageTitle": "魅力喵",
+  "names": {
+    "zh": "魅力喵",
+    "ja": "ニャルマー",
+    "en": "Glameow"
+  },
+  "category": "装乖宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 0.5,
+  "weightKg": 3.9,
+  "abilities": [
+    {
+      "name": "柔软",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "我行我素",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "锐利目光",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 190,
+  "baseExperience": 71,
+  "eggCycles": 20,
+  "genderCode": 191,
+  "color": "灰",
+  "summary": "魅力喵主色为灰色，爪子前端、耳朵尖端和绕嘴巴一圈是白色，尾巴像弹簧一样，尖端有炸开的白色毛。",
+  "baseStats": {
+    "values": {
+      "hp": 49,
+      "attack": 55,
+      "defense": 42,
+      "specialAttack": 42,
+      "specialDefense": 37,
+      "speed": 85
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 310
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "一不称心，就会竖起爪子。但偶尔会从喉咙里发出声响来撒娇，这样的性格很受部分人喜爱。",
+        "zhHant": "一不高興就會豎起爪子。但有時也會從喉嚨發出聲響來撒嬌。這樣的性格很受部分人的喜愛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "锐利的目光会让对手陷入轻度的催眠状态。是种非常随性的宝可梦。",
+        "zhHant": "會用犀利的眼神讓對手陷入輕度的催眠狀態。是種性情善變的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "如果训练家不给牠食物，牠就会用爪子抓训练家的鼻孔。如此残暴的一面平时深藏不露。"
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "心情好的魅力喵会用尾巴展示如艺术体操中的带操般美丽的动作。",
+        "zhHant": "魅力喵心情好的時候，會用尾巴展現像韻律體操的彩帶般的美麗動作。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "如果训练家不给牠食物，牠就会用爪子抓训练家的鼻孔。如此残暴的一面平时深藏不露。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "如果训练家不给牠食物，牠就会用爪子抓训练家的鼻孔。如此残暴的一面平时深藏不露。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "一不称心，就会竖起爪子。但偶尔会从喉咙里发出声响来撒娇，这样的性格很受部分人喜爱。",
+        "zhHant": "一不高興就會豎起爪子。但有時也會從喉嚨發出聲響來撒嬌。這樣的性格很受部分人的喜愛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "心情好的魅力喵会用尾巴展示如艺术体操中的带操般美丽的动作。",
+        "zhHant": "魅力喵心情好的時候，會用尾巴展現像韻律體操的彩帶般的美麗動作。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "一不称心，就会竖起爪子。但偶尔会从喉咙里发出声响来撒娇，这样的性格很受部分人喜爱。",
+        "zhHant": "一不高興就會豎起爪子。但有時也會從喉嚨發出聲響來撒嬌。這樣的性格很受部分人的喜愛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "心情好的魅力喵会用尾巴展示如艺术体操中的带操般美丽的动作。",
+        "zhHant": "魅力喵心情好的時候，會用尾巴展現像韻律體操的彩帶般的美麗動作。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "一不称心，就会竖起爪子。但偶尔会从喉咙里发出声响来撒娇，这样的性格很受部分人喜爱。",
+        "zhHant": "一不高興就會豎起爪子。但有時也會從喉嚨發出聲響來撒嬌。這樣的性格很受部分人的喜愛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "锐利的目光会让对手陷入轻度的催眠状态。是种非常随性的宝可梦。",
+        "zhHant": "會用犀利的眼神讓對手陷入輕度的催眠狀態。是種性情善變的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "以漩涡状的尾巴及眼力迷惑人心。暗藏的爪子也十分锐利，一旦与之为敌将会非常棘手。",
+        "zhHant": "以漩渦狀的尾巴及眼力迷惑人心。暗藏的爪子也十分銳利，一旦與之為敵將會非常棘手。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "魅力喵",
+        "sprite": "431Glameow",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "东施喵",
+        "sprite": "432Purugly",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 38,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "431Glameow Dream.png",
+    "431Glameow Dream 1.png",
+    "431Glameow Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 49,
+      "attack": 55,
+      "defense": 42,
+      "specialAttack": 42,
+      "specialDefense": 37,
+      "speed": 85
+    },
+    "baseStatTotal": 310,
+    "abilityPool": [
+      "柔软",
+      "我行我素",
+      "锐利目光"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "魅力喵",
+    "sourceName": "0431-glameow.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

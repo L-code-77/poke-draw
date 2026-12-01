@@ -1,0 +1,406 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "vivillon",
+  "nationalDex": 666,
+  "pageTitle": "彩粉蝶",
+  "names": {
+    "zh": "彩粉蝶",
+    "ja": "ビビヨン",
+    "en": "Vivillon"
+  },
+  "category": "鳞粉宝可梦",
+  "types": [
+    "bug",
+    "flying"
+  ],
+  "typeNames": [
+    "蟲",
+    "飛行"
+  ],
+  "heightM": 1.2,
+  "weightKg": 17,
+  "abilities": [
+    {
+      "name": "鳞粉",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "复眼",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "友情防守",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 45,
+  "baseExperience": 185,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "白",
+  "summary": null,
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 52,
+      "defense": 50,
+      "specialAttack": 90,
+      "specialDefense": 50,
+      "speed": 89
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 411
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "世界上有着各种各样翅膀花纹的彩粉蝶。好像是受所居住土地的气候影响。",
+        "zhHant": "世界上有著各式各樣擁有不同翅膀花紋的彩粉蝶。花紋似乎是受到棲息地的氣候影響。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "根据所居住地区的气候和水土，翅膀花纹各不相同的宝可梦。会撒出色彩鲜艳的鳞粉。",
+        "zhHant": "翅膀花紋依棲息地的氣候和水土而有所不同的寶可夢。會散佈色彩鮮艷的鱗粉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "世界上有着各种各样翅膀花纹的彩粉蝶。好像是受所居住土地的气候影响。",
+        "zhHant": "世界上有著各式各樣擁有不同翅膀花紋的彩粉蝶。花紋似乎是受到棲息地的氣候影響。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "根据所居住地区的气候和水土，翅膀花纹各不相同的宝可梦。会撒出色彩鲜艳的鳞粉。",
+        "zhHant": "翅膀花紋依棲息地的氣候和水土而有所不同的寶可夢。會散佈色彩鮮艷的鱗粉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "身上的花纹会受到诞生地的气候和风土影响而改变。这是它在极为寒冷的地方的样子。",
+        "zhHant": "身上的花紋會受到誕生地的氣候和風土影響而改變。在極為寒冷的地方能見到這種樣子。",
+        "plain": "（冰雪花纹）（雪国花纹）（雪原花纹）（大陆花纹）（庭园花纹）（高雅花纹）（花园花纹）（摩登花纹）（大海花纹）（群岛花纹）（荒野花纹）（沙尘花纹）（大河花纹）（骤雨花纹）（热带草原花纹）（太阳花纹）（大洋花纹）（热带雨林花纹）（幻彩花纹）（球球花纹）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "诞生在极为寒冷的地方。会从翅膀撒出色彩艳丽的毒鳞粉来战斗。",
+        "zhHant": "誕生在極為寒冷的地方。會從翅膀灑出色彩鮮豔的毒鱗粉來戰鬥。",
+        "plain": "（冰雪花纹）（雪国花纹）（雪原花纹）（大陆花纹）（庭园花纹）（高雅花纹）（花园花纹）（摩登花纹）（大海花纹）（群岛花纹）（荒野花纹）（沙尘花纹）（大河花纹）（骤雨花纹）（热带草原花纹）（太阳花纹）（大洋花纹）（热带雨林花纹）（幻彩花纹）（球球花纹）"
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "身上的花纹会受到诞生地的气候和风土影响而改变。这是它在极为寒冷的地方的样子。",
+        "zhHant": "身上的花紋會受到誕生地的氣候和風土影響而改變。在極為寒冷的地方能見到這種樣子。",
+        "plain": "（冰雪花纹）（雪国花纹）（雪原花纹）（大陆花纹）（庭园花纹）（高雅花纹）（花园花纹）（摩登花纹）（大海花纹）（群岛花纹）（荒野花纹）（沙尘花纹）（大河花纹）（骤雨花纹）（热带草原花纹）（太阳花纹）（大洋花纹）（热带雨林花纹）（幻彩花纹）（球球花纹）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "粉蝶虫",
+        "sprite": "664Scatterbug",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "虫"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "粉蝶蛹",
+        "sprite": "665Spewpa",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "虫"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 9,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "彩粉蝶",
+        "sprite": "666Vivillon",
+        "types": [
+          "bug",
+          "flying"
+        ],
+        "typeNames": [
+          "虫",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 12,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "vivillon-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "巴黎的彩粉蝶",
+      "levelText": "12",
+      "originalTrainer": "Paris",
+      "games": "XY",
+      "region": "所有版本",
+      "period": "2014年6月4日~2014年6月21日",
+      "details": "雄性，球球花纹",
+      "contextLabels": [
+        "虫",
+        "飞行"
+      ],
+      "fields": [
+        "巴黎的彩粉蝶",
+        "12",
+        "Paris",
+        "XY",
+        "所有版本",
+        "2014年6月4日~2014年6月21日",
+        "雄性，球球花纹"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "vivillon-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "GTS的彩粉蝶",
+      "levelText": "12",
+      "originalTrainer": "GTS",
+      "games": "XY",
+      "region": "所有版本",
+      "period": "2014年7月7日~2014年7月31日",
+      "details": "幻彩花纹，牵手",
+      "contextLabels": [
+        "虫",
+        "飞行"
+      ],
+      "fields": [
+        "GTS的彩粉蝶",
+        "12",
+        "GTS",
+        "XY",
+        "所有版本",
+        "2014年7月7日~2014年7月31日",
+        "幻彩花纹，牵手"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "vivillon-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ＰＣ的彩粉蝶",
+      "levelText": "12",
+      "originalTrainer": "ポケセン",
+      "games": "XY",
+      "region": "所有版本",
+      "period": "2014年8月1日~2014年8月31日",
+      "details": "球球花纹",
+      "contextLabels": [
+        "虫",
+        "飞行"
+      ],
+      "fields": [
+        "ＰＣ的彩粉蝶",
+        "12",
+        "ポケセン",
+        "XY",
+        "所有版本",
+        "2014年8月1日~2014年8月31日",
+        "球球花纹"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "vivillon-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2014夏天的彩粉蝶",
+      "levelText": "12",
+      "originalTrainer": "SUM2014\néTé 2014\nVERANO 2014",
+      "games": "XY",
+      "region": "美欧版",
+      "period": "2014年8月29日~2014年9月8日",
+      "details": "雄性，球球花纹",
+      "contextLabels": [
+        "虫",
+        "飞行"
+      ],
+      "fields": [
+        "2014夏天的彩粉蝶",
+        "12",
+        "SUM2014\néTé 2014\nVERANO 2014",
+        "XY",
+        "美欧版",
+        "2014年8月29日~2014年9月8日",
+        "雄性，球球花纹"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "vivillon-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "广岛ＰＣ的彩粉蝶",
+      "levelText": "12",
+      "originalTrainer": "ポケセン",
+      "games": "ORAS",
+      "region": "所有版本",
+      "period": "2016年5月1日~2016年5月31日",
+      "details": "球球花纹",
+      "contextLabels": [
+        "虫",
+        "飞行"
+      ],
+      "fields": [
+        "广岛ＰＣ的彩粉蝶",
+        "12",
+        "ポケセン",
+        "ORAS",
+        "所有版本",
+        "2016年5月1日~2016年5月31日",
+        "球球花纹"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "vivillon-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "彩粉蝶挑战活动#球球花纹的彩粉蝶|球球花纹的彩粉蝶",
+      "levelText": "66",
+      "originalTrainer": "卡洛斯",
+      "games": "ZA",
+      "region": "所有版本",
+      "period": "2026年11月26日~2027年2月26日",
+      "details": "球球花纹",
+      "contextLabels": [
+        "虫",
+        "飞行"
+      ],
+      "fields": [
+        "彩粉蝶挑战活动#球球花纹的彩粉蝶|球球花纹的彩粉蝶",
+        "66",
+        "卡洛斯",
+        "ZA",
+        "所有版本",
+        "2026年11月26日~2027年2月26日",
+        "球球花纹"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "666Vivillon Dream.png",
+    "666Vivillon Polar Dream.png",
+    "666Vivillon Tundra Dream.png",
+    "666Vivillon Continental Dream.png",
+    "666Vivillon Garden Dream.png",
+    "666Vivillon Elegant Dream.png",
+    "666Vivillon Icy Snow Dream.png",
+    "666Vivillon Modern Dream.png",
+    "666Vivillon Marine Dream.png",
+    "666Vivillon Archipelago Dream.png",
+    "666Vivillon High Plains Dream.png",
+    "666Vivillon Sandstorm Dream.png",
+    "666Vivillon River Dream.png",
+    "666Vivillon Monsoon Dream.png",
+    "666Vivillon Savanna Dream.png",
+    "666Vivillon Sun Dream.png",
+    "666Vivillon Ocean Dream.png",
+    "666Vivillon Jungle Dream.png",
+    "666Vivillon Poké Ball Dream.png",
+    "666Vivillon Fancy Dream.png",
+    "666Vivillon Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 52,
+      "defense": 50,
+      "specialAttack": 90,
+      "specialDefense": 50,
+      "speed": 89
+    },
+    "baseStatTotal": 411,
+    "abilityPool": [
+      "鳞粉",
+      "复眼",
+      "友情防守"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "彩粉蝶",
+    "sourceName": "0666-vivillon.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,407 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "igglybuff",
+  "nationalDex": 174,
+  "pageTitle": "宝宝丁",
+  "names": {
+    "zh": "宝宝丁",
+    "ja": "ププリン",
+    "en": "Igglybuff"
+  },
+  "category": "气球宝可梦",
+  "types": [
+    "normal",
+    "fairy"
+  ],
+  "typeNames": [
+    "一般",
+    "妖精"
+  ],
+  "heightM": 0.3,
+  "weightKg": 1,
+  "abilities": [
+    {
+      "name": "迷人之躯",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "好胜",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "友情防守",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 170,
+  "baseExperience": 39,
+  "eggCycles": 10,
+  "genderCode": 191,
+  "color": "粉红",
+  "summary": "宝宝丁的身体是粉红色的，头上有三个球体状物。牠的手和脚小，但是身体很大。牠的眼瞳是红色的，额头上有一个蚊香的标记。",
+  "baseStats": {
+    "values": {
+      "hp": 90,
+      "attack": 30,
+      "defense": 15,
+      "specialAttack": 40,
+      "specialDefense": 20,
+      "speed": 15
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 210
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "身体非常的柔软。一旦滚起来后就会弹来弹去，完全停不下来。",
+        "zhHant": "身體非常的柔軟。一旦開始滾動就會彈來彈去，完全停不下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "因为拥有充满弹性的身体，不论何时何地都一直在弹来弹去。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "比起用短脚走路，更擅长用柔软的身体弹跳着四处移动。",
+        "zhHant": "比起用短短的腳走路，更擅長用柔軟的身體彈跳著四處移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "因为声带还没有发育成熟，所以持续歌唱的话嗓子会痛。会用清澈小河里的水润嗓子哦。",
+        "zhHant": "因為聲帶還沒有發育成熟，所以持續歌唱的話嗓子會痛。會用清澈小河裡的水漱口。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "摸起来像棉花糖一样的身上会飘出微甜的气味哦。这香味会抚平敌人的情绪。",
+        "zhHant": "有著棉花糖般觸感的身體飄著微甜的氣味。這種香味能夠撫平敵人的情緒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "柔软的身体非常具有弹力。拼命持续唱歌的时候，全身会涨成浓重的粉红色。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "因为拥有充满弹性的身体，不论何时何地都一直在弹来弹去。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "身体非常的柔软。一旦滚起来后就会弹来弹去，完全停不下来。",
+        "zhHant": "身體非常的柔軟。一旦開始滾動就會彈來彈去，完全停不下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "身体非常柔软且弹性十足，一旦弹起来就完全停不下来。",
+        "zhHant": "牠柔軟又有彈性的身體一旦開始彈跳，就完全停不下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "身体非常的柔软。一旦滚起来后就会弹来弹去，完全停不下来。",
+        "zhHant": "身體非常的柔軟。一旦開始滾動就會彈來彈去，完全停不下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "因为拥有充满弹性的身体，不论何时何地都一直在弹来弹去。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "身体非常柔软且弹性十足，一旦弹起来就完全停不下来。",
+        "zhHant": "牠柔軟又有彈性的身體一旦開始彈跳，就完全停不下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "散发着微微的甘甜香气，弹性十足的柔软身体一旦开始弹跳就停不下来。",
+        "zhHant": "散發著微微的甜甜香氣，富有彈性的柔軟身軀一旦開始彈跳，就完全停不下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "比起用短脚走路，更擅长用柔软的身体弹跳着四处移动。",
+        "zhHant": "比起用短短的腳走路，更擅長用柔軟的身體彈跳著四處移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "身体非常的柔软。一旦滚起来后就会弹来弹去，完全停不下来。",
+        "zhHant": "身體非常的柔軟。一旦開始滾動就會彈來彈去，完全停不下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "因为声带还没有发育成熟，所以持续歌唱的话嗓子会痛。会用清澈小河里的水润嗓子哦。",
+        "zhHant": "因為聲帶還沒有發育成熟，所以持續歌唱的話嗓子會痛。會用清澈小河裡的水漱口。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "摸起来像棉花糖一样的身上会飘出微甜的气味哦。这香味会抚平敌人的情绪。",
+        "zhHant": "有著棉花糖般觸感的身體飄著微甜的氣味。這種香味能夠撫平敵人的情緒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "喜欢唱歌，但还不怎么在行。如果能给予恰当的表扬，就会渐渐有所提高哦。",
+        "zhHant": "很喜歡唱歌，但唱得不怎麼樣。如果好好地稱讚牠，就會越唱越好哦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "嘭嘭嘭地弹跳着移动。动得多了出汗的话，会发出微甜的体味。",
+        "zhHant": "蹦蹦蹦地彈跳著移動。因大量運動而流汗時，會發出微甜的體味。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "为了能动听地歌唱，它会一直练习唱歌。就算是睡着了，也会在梦中不停地歌唱哦。",
+        "zhHant": "為了讓歌喉變好，牠一直努力練習唱歌，就連在睡夢中也不斷歌唱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "如果不去管它，它就会一直练习唱歌。所以还是让它休息会，别伤到了嗓子。",
+        "zhHant": "放著不管的話，牠就會一直練習唱歌。要記得讓牠休息，不然是會弄壞嗓子的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "最喜欢唱歌。像棉花糖一样的身体会散发出微甜的香气。",
+        "zhHant": "很喜歡唱歌。像是棉花糖的身體會散發出微甜的氣味喔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "用柔软的身体弹跳著移动。当它的体温上升时，身体会变成深粉红色。",
+        "zhHant": "會用柔軟的身體一彈一跳地四處移動。體溫上升時，身體就會變成深粉紅色。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "身体非常柔软且弹性十足，一旦弹起来就完全停不下来。",
+        "zhHant": "牠柔軟又有彈性的身體一旦開始彈跳，就完全停不下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "散发着微微的甘甜香气，弹性十足的柔软身体一旦开始弹跳就停不下来。",
+        "zhHant": "散發著微微的甜甜香氣，富有彈性的柔軟身軀一旦開始彈跳，就完全停不下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "喜欢唱歌，但还不怎么在行。如果能给予恰当的表扬，就会渐渐有所提高哦。",
+        "zhHant": "很喜歡唱歌，但唱得不怎麼樣。如果好好地稱讚牠，就會越唱越好哦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "为了能动听地歌唱，它会一直练习唱歌。就算是睡着了，也会在梦中不停地歌唱哦。",
+        "zhHant": "為了讓歌喉變好，牠一直努力練習唱歌，就連在睡夢中也不斷歌唱。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Baby",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "宝宝丁",
+        "sprite": "174Igglybuff",
+        "types": [
+          "normal",
+          "fairy"
+        ],
+        "typeNames": [
+          "一般",
+          "妖精"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "胖丁",
+        "sprite": "039Jigglypuff",
+        "types": [
+          "normal",
+          "fairy"
+        ],
+        "typeNames": [
+          "一般",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "胖可丁",
+        "sprite": "040Wigglytuff",
+        "types": [
+          "normal",
+          "fairy"
+        ],
+        "typeNames": [
+          "一般",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "igglybuff-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可公园的宝宝丁",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2005年3月18日~2005年5月8日",
+      "details": "蛋活动赠送，挠痒",
+      "contextLabels": [
+        "一般",
+        "妖精"
+      ],
+      "fields": [
+        "宝可公园的宝宝丁",
+        "5",
+        "主角",
+        "RSEFRLG",
+        "日版",
+        "2005年3月18日~2005年5月8日",
+        "蛋活动赠送，挠痒"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "174Igglybuff Dream.png",
+    "174Igglybuff Dream 1.png",
+    "174Igglybuff Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 90,
+      "attack": 30,
+      "defense": 15,
+      "specialAttack": 40,
+      "specialDefense": 20,
+      "speed": 15
+    },
+    "baseStatTotal": 210,
+    "abilityPool": [
+      "迷人之躯",
+      "好胜",
+      "友情防守"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "宝宝丁",
+    "sourceName": "0174-igglybuff.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "bellibolt",
+  "nationalDex": 939,
+  "pageTitle": "电肚蛙",
+  "names": {
+    "zh": "電肚蛙",
+    "ja": "ハラバリー",
+    "en": "Bellibolt"
+  },
+  "category": "电蛙宝可梦",
+  "types": [
+    "electric"
+  ],
+  "typeNames": [
+    "电"
+  ],
+  "heightM": 1.2,
+  "weightKg": 113,
+  "abilities": [
+    {
+      "name": "电力转换",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "静电",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "湿气",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1"
+  ],
+  "catchRate": 50,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "电肚蛙的头部与背部是青色的，腹部则是灰黑色的，在它的腹部有一个黄色的“发电脐”。它头部两侧的突起不是它的眼球，其实是放电器官。它真正的眼睛是在嘴巴上面的。",
+  "baseStats": {
+    "values": {
+      "hp": 109,
+      "attack": 64,
+      "defense": 91,
+      "specialAttack": 103,
+      "specialDefense": 83,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 495
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "只要伸缩胖嘟嘟的身体，就能让肚子上的发电脐产生大量的电气。",
+        "zhHant": "只要伸縮肥嘟嘟的身體，就能讓肚子上的發電臍產生大量的電氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "看似眼球的部位其实是放电器官，能够用来发射腹部的发电脐所制造的电力。",
+        "zhHant": "看似眼球的部位其實是放電器官，能夠用來發射腹部的發電臍製造的電力。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "光蚪仔",
+        "sprite": "938Tadbulb",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "电肚蛙",
+        "sprite": "939Bellibolt",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Item",
+          "level": null,
+          "item": "雷之石",
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "939Bellibolt Dream.png",
+    "939Bellibolt Dream 1.png",
+    "939Bellibolt Dream 2.png",
+    "939Bellibolt Dream 3.png",
+    "939Bellibolt Dream 4.png",
+    "939Bellibolt Dream 5.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 109,
+      "attack": 64,
+      "defense": 91,
+      "specialAttack": 103,
+      "specialDefense": 83,
+      "speed": 45
+    },
+    "baseStatTotal": 495,
+    "abilityPool": [
+      "电力转换",
+      "静电",
+      "湿气"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "电肚蛙",
+    "sourceName": "0939-bellibolt.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,322 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "girafarig",
+  "nationalDex": 203,
+  "pageTitle": "麒麟奇",
+  "names": {
+    "zh": "麒麟奇",
+    "ja": "キリンリキ",
+    "en": "Girafarig"
+  },
+  "category": "长颈宝可梦",
+  "types": [
+    "normal",
+    "psychic"
+  ],
+  "typeNames": [
+    "一般",
+    "超能力"
+  ],
+  "heightM": 1.5,
+  "weightKg": 41.5,
+  "abilities": [
+    {
+      "name": "精神力",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "早起",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "食草",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 60,
+  "baseExperience": 149,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "麒麟奇类似于长颈鹿。它的前半身主色为黄色，有褐色的斑纹，头上有犄角。后半身颜色则与前半身相反，尾巴上也有着小小的大脑。雌性麒麟奇身上的黃色部分更大。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 80,
+      "defense": 65,
+      "specialAttack": 90,
+      "specialDefense": 65,
+      "speed": 85
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 455
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "尾巴上也有着小小的大脑。如果有谁靠近的话，它就会对其气味产生反应并一口咬过来，需要注意。",
+        "zhHant": "尾巴上也有著小小的大腦。如果有誰靠近就會對氣味產生反應並咬過來，要特別注意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "尾巴上也有小小的脑子，所以尾巴被气味吸引到也会擅自去咬。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "陷入危机的时候尾巴会使用不可思议的力量将敌人赶走。"
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "尾巴上的脑袋里也有着小小的大脑。会对臭味和声音产生反应进行攻击，因此从后面靠近的话会被突然咬住。",
+        "zhHant": "尾巴上的腦袋裡也有小小的大腦。會對氣味和聲音產生反應發動攻擊，因此從後面靠近的話會被突然咬住。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "虽然尾巴上的脑袋小到无法思考，但因为不睡觉也没关系，所以会２４小时持续监视周围的情况。",
+        "zhHant": "雖然尾巴上的腦袋小到無法思考，但因為不睡覺也沒關係，所以會２４小時持續監視周圍的狀況。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "是吃草和树的嫩芽的食草性。当麒麟奇正在吃草的时候，尾巴也会津津有味地作出吃东西的动作。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "尾巴上也有小小的脑子，所以尾巴被气味吸引到也会擅自去咬。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "尾巴上也有着小小的大脑。如果有谁靠近的话，它就会对其气味产生反应并一口咬过来，需要注意。",
+        "zhHant": "尾巴上也有著小小的大腦。如果有誰靠近就會對氣味產生反應並咬過來，要特別注意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "尾巴上也有小小的大脑。如果有谁从身后悄悄接近的话，它会张嘴咬退对手。",
+        "zhHant": "尾巴上也有小小的大腦。會咬住並擊退從背後偷偷靠近自己的對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "睡觉时尾巴上的脑袋会监视周围的情况。尾巴不睡觉也没关系。",
+        "zhHant": "睡覺時尾巴上的腦袋會監視周圍的狀況。尾巴不睡覺也沒關係。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "尾巴上的脑袋里也有小小的脑子，就算背对着敌人也可以通过本能战斗。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "尾巴上也有着小小的大脑。如果有谁靠近的话，它就会对其气味产生反应并一口咬过来，需要注意。",
+        "zhHant": "尾巴上也有著小小的大腦。如果有誰靠近就會對氣味產生反應並咬過來，要特別注意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "尾巴上也有小小的脑子，所以尾巴被气味吸引到也会擅自去咬。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "尾巴上的脑袋里也有小小的脑子，就算背对着敌人也可以通过本能战斗。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "尾巴上的脑袋里也有小小的脑子，就算背对着敌人也可以通过本能战斗。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "睡觉时尾巴上的脑袋会监视周围的情况。尾巴不睡觉也没关系。",
+        "zhHant": "睡覺時尾巴上的腦袋會監視周圍的狀況。尾巴不睡覺也沒關係。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "尾巴上也有着小小的大脑。如果有谁靠近的话，它就会对其气味产生反应并一口咬过来，需要注意。",
+        "zhHant": "尾巴上也有著小小的大腦。如果有誰靠近就會對氣味產生反應並咬過來，要特別注意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "尾巴上的脑袋里也有着小小的大脑。会对臭味和声音产生反应进行攻击，因此从后面靠近的话会被突然咬住。",
+        "zhHant": "尾巴上的腦袋裡也有小小的大腦。會對氣味和聲音產生反應發動攻擊，因此從後面靠近的話會被突然咬住。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "虽然尾巴上的脑袋小到无法思考，但因为不睡觉也没关系，所以会２４小时持续监视周围的情况。",
+        "zhHant": "雖然尾巴上的腦袋小到無法思考，但因為不睡覺也沒關係，所以會２４小時持續監視周圍的狀況。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "尾巴上也有小小的大脑。如果有谁从身后悄悄接近的话，它会张嘴咬退对手。",
+        "zhHant": "尾巴上也有小小的大腦。會咬住並擊退從背後偷偷靠近自己的對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "睡觉时尾巴上的脑袋会监视周围的情况。尾巴不睡觉也没关系。",
+        "zhHant": "睡覺時尾巴上的腦袋會監視周圍的狀況。尾巴不睡覺也沒關係。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "尾巴上的脑袋虽然很小，但却是可以发挥出强大超能力的重要器官。",
+        "zhHant": "尾巴上的腦雖然很小，但卻是可以發揮出強大超能力的重要器官。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "尾巴上有小小的头。如果有敌人从背后靠近，就会受本能驱使地咬过去。",
+        "zhHant": "尾巴上也有小小顆的頭。如果有敵人從背後靠近，就會受本能驅使一咬而上。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "麒麟奇",
+        "sprite": "203Girafarig",
+        "types": [
+          "normal",
+          "psychic"
+        ],
+        "typeNames": [
+          "一般",
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "奇麒麟",
+        "sprite": "981Farigiraf",
+        "types": [
+          "normal",
+          "psychic"
+        ],
+        "typeNames": [
+          "一般",
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Move",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "203Girafarig Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 80,
+      "defense": 65,
+      "specialAttack": 90,
+      "specialDefense": 65,
+      "speed": 85
+    },
+    "baseStatTotal": 455,
+    "abilityPool": [
+      "精神力",
+      "早起",
+      "食草"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "麒麟奇",
+    "sourceName": "0203-girafarig.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

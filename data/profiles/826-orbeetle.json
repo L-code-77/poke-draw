@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "orbeetle",
+  "nationalDex": 826,
+  "pageTitle": "以欧路普",
+  "names": {
+    "zh": "以歐路普",
+    "ja": "イオルブ",
+    "en": "Orbeetle"
+  },
+  "category": "七星宝可梦",
+  "types": [
+    "bug",
+    "psychic"
+  ],
+  "typeNames": [
+    "虫",
+    "超能力"
+  ],
+  "heightM": 0.4,
+  "weightKg": 40.8,
+  "abilities": [
+    {
+      "name": "虫之预感",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "察觉",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "心灵感应",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 45,
+  "baseExperience": 253,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "以欧路普的外观看起来就像是人形的宝可梦，有着手臂、身体以及腿部，但是它头顶部位有着一个巨大的外壳，这个外壳实际上看起来就像是七星瓢虫的身体，颜色为红色，而且有着圆形的图案分布，外壳实际上可以展开，把翅膀露出来。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 45,
+      "defense": 110,
+      "specialAttack": 80,
+      "specialDefense": 120,
+      "speed": 90
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 505
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "以头脑聪慧而闻名。大大的脑子是它拥有出众精神力量的证明。",
+        "zhHant": "以頭腦聰慧而聞名。大大的腦子是牠擁有出眾精神力量的證明。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "释放出精神力量来调查周围的情况。它的侦测范围甚至可以达到方圆１０公里。",
+        "zhHant": "釋放出精神力量來調查周圍的情況。牠的偵測範圍甚至可以達到方圓１０公里。",
+        "plain": "（超极巨化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "索侦虫",
+        "sprite": "824Blipbug",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "虫"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "天罩蟲",
+        "sprite": "825Dottler",
+        "types": [
+          "bug",
+          "psychic"
+        ],
+        "typeNames": [
+          "虫",
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 10,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "以歐路普",
+        "sprite": "826Orbeetle",
+        "types": [
+          "bug",
+          "psychic"
+        ],
+        "typeNames": [
+          "虫",
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "orbeetle-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2022年11月1日至今",
+      "details": null,
+      "contextLabels": [
+        "虫",
+        "超能力",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "是",
+        "2022年11月1日至今"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "orbeetle-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2022年11月1日至今",
+      "details": null,
+      "contextLabels": [
+        "虫",
+        "超能力",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2022年11月1日至今"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "orbeetle-event-encounter-003",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SH",
+      "region": null,
+      "period": "2020年2月7日~2020年2月16日\n2020年2月16日~2020年3月8日\n2020年2月27日~2020年3月1日\n2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日",
+      "details": null,
+      "contextLabels": [
+        "虫",
+        "超能力",
+        "超极巨化"
+      ],
+      "fields": [
+        "SH",
+        "旷野地带新闻",
+        "是",
+        "2020年2月7日~2020年2月16日\n2020年2月16日~2020年3月8日\n2020年2月27日~2020年3月1日\n2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "orbeetle-event-encounter-004",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SH",
+      "region": null,
+      "period": "2020年2月16日~2020年3月8日",
+      "details": null,
+      "contextLabels": [
+        "虫",
+        "超能力",
+        "超极巨化"
+      ],
+      "fields": [
+        "SH",
+        "旷野地带新闻",
+        "否",
+        "2020年2月16日~2020年3月8日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "826Orbeetle.png",
+    "826Orbeetle-Gigantamax.png",
+    "826Orbeetle Dream.png",
+    "826Orbeetle Dream 1.png",
+    "826Orbeetle Dream 2.png",
+    "826Orbeetle-Gigantamax Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 45,
+      "defense": 110,
+      "specialAttack": 80,
+      "specialDefense": 120,
+      "speed": 90
+    },
+    "baseStatTotal": 505,
+    "abilityPool": [
+      "虫之预感",
+      "察觉",
+      "心灵感应"
+    ],
+    "speciesTags": [
+      "gigantamax",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "以欧路普",
+    "sourceName": "0826-orbeetle.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

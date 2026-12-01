@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "eldegoss",
+  "nationalDex": 830,
+  "pageTitle": "白蓬蓬",
+  "names": {
+    "zh": "白蓬蓬",
+    "ja": "ワタシラガ",
+    "en": "Eldegoss"
+  },
+  "category": "棉饰宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 0.5,
+  "weightKg": 2.5,
+  "abilities": [
+    {
+      "name": "棉絮",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "再生力",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "孢子",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物"
+  ],
+  "catchRate": 75,
+  "baseExperience": 161,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "白蓬蓬是从幼棉棉进化而来的宝可梦，头部有着大量的棉絮，背后有着一个黄色的披风。头部的棉絮能够减缓对头部造成的伤害，就像有缓冲垫保护一般。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 50,
+      "defense": 90,
+      "specialAttack": 80,
+      "specialDefense": 120,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 460
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "棉絮的种子营养丰富。它会通过风散播种子，让草木和宝可梦变得活力十足。",
+        "zhHant": "棉絮的種子營養豐富。牠會藉由風散播種子，讓草木和寶可夢變得活力十足。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "用它头上的棉絮制成的线有着十分美丽动人的光泽，是伽勒尔地区的名产。",
+        "zhHant": "用牠頭上的棉絮製成的線有著十分美麗動人的光澤，是伽勒爾地區的名產。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "草",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "幼棉棉",
+        "sprite": "829Gossifleur",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "白蓬蓬",
+        "sprite": "830Eldegoss",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "eldegoss-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年9月1日~2020年9月30日",
+      "details": null,
+      "contextLabels": [
+        "草",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年9月1日~2020年9月30日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "830Eldegoss Dream.png",
+    "830Eldegoss Dream 1.png",
+    "830Eldegoss Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 50,
+      "defense": 90,
+      "specialAttack": 80,
+      "specialDefense": 120,
+      "speed": 60
+    },
+    "baseStatTotal": 460,
+    "abilityPool": [
+      "棉絮",
+      "再生力",
+      "孢子"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "白蓬蓬",
+    "sourceName": "0830-eldegoss.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

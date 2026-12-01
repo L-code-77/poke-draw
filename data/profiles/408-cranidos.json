@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "cranidos",
+  "nationalDex": 408,
+  "pageTitle": "头盖龙",
+  "names": {
+    "zh": "头盖龙",
+    "ja": "ズガイドス",
+    "en": "Cranidos"
+  },
+  "category": "头锤宝可梦",
+  "types": [
+    "rock"
+  ],
+  "typeNames": [
+    "岩石"
+  ],
+  "heightM": 0.9,
+  "weightKg": 31.5,
+  "abilities": [
+    {
+      "name": "破格",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "强行",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽"
+  ],
+  "catchRate": 45,
+  "baseExperience": 99,
+  "eggCycles": 30,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "头盖龙皮肤的颜色为灰色，而头部、背部与臀部的颜色为蓝色，头部的侧边与后边长出了角。它的头盖骨像铁一样坚硬。",
+  "baseStats": {
+    "values": {
+      "hp": 67,
+      "attack": 125,
+      "defense": 40,
+      "specialAttack": 30,
+      "specialDefense": 30,
+      "speed": 58
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 350
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "栖息在大约１亿年前的古代密林中。头盖骨像铁一样坚硬。",
+        "zhHant": "曾經棲息在大約１億年前的古代密林中。頭蓋骨像鐵一般堅硬。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "从铁球一样的化石中复活出来的古代的宝可梦。用头锤来了结猎物。",
+        "zhHant": "從鐵球般的化石中復活的古代寶可夢。會用頭錘來解決獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "大约１亿年前的宝可梦。在丛林中出生长大，会用头锤把阻挡它的树木撞断。",
+        "zhHant": "大約１億年前的寶可夢。在叢林中出生長大，會用頭錘把擋路的樹木撞斷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "头盖龙之间会通过用头对撞来让坚硬的头部得到进一步的锻炼。",
+        "zhHant": "頭蓋龍之間會以頭互撞，堅硬的頭會藉此得到更進一步的鍛鍊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "大约１亿年前的宝可梦。在丛林中出生长大，会用头锤把阻挡它的树木撞断。",
+        "zhHant": "大約１億年前的寶可夢。在叢林中出生長大，會用頭錘把擋路的樹木撞斷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "大约１亿年前的宝可梦。在丛林中出生长大，会用头锤把阻挡它的树木撞断。",
+        "zhHant": "大約１億年前的寶可夢。在叢林中出生長大，會用頭錘把擋路的樹木撞斷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "从铁球一样的化石中复活出来的古代的宝可梦。用头锤来了结猎物。",
+        "zhHant": "從鐵球般的化石中復活的古代寶可夢。會用頭錘來解決獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "大约１亿年前的宝可梦。在丛林中出生长大，会用头锤把阻挡它的树木撞断。",
+        "zhHant": "大約１億年前的寶可夢。在叢林中出生長大，會用頭錘把擋路的樹木撞斷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "从铁球一样的化石中复活出来的古代的宝可梦。用头锤来了结猎物。",
+        "zhHant": "從鐵球般的化石中復活的古代寶可夢。會用頭錘來解決獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "大约１亿年前的宝可梦。在丛林中出生长大，会用头锤把阻挡它的树木撞断。",
+        "zhHant": "大約１億年前的寶可夢。在叢林中出生長大，會用頭錘把擋路的樹木撞斷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "生活在大约１亿年前的密林中。用最拿手的头锤对抗化石翼龙。",
+        "zhHant": "曾經生活在大約１億年前的密林中。用最拿手的頭錘對抗化石翼龍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "在发现头盖龙化石的地层里也一并出土了被锤断了的树木的化石。",
+        "zhHant": "在發現頭蓋龍化石的地層裡也能發現折斷了的樹木的化石。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "太古时代的宝可梦。拥有坚硬而结实的头盖骨，但是脑子相当不好使。",
+        "zhHant": "太古時代的寶可夢。擁有堅硬而結實的頭蓋骨，但是頭腦相當不靈光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "坚硬的头盖骨是其特征。会用头锤撞断树木，吃树上结的树果。",
+        "zhHant": "特徵是堅硬的頭蓋骨。會用頭錘撞斷樹木，吃樹上長的樹果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "栖息在大约１亿年前的古代密林中。头盖骨像铁一样坚硬。",
+        "zhHant": "曾經棲息在大約１億年前的古代密林中。頭蓋骨像鐵一般堅硬。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "从铁球一样的化石中复活出来的古代的宝可梦。用头锤来了结猎物。",
+        "zhHant": "從鐵球般的化石中復活的古代寶可夢。會用頭錘來解決獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "极其少见的宝可梦。同种的两只相争时会以头互撞，发出宛如钟声的轰隆声响。",
+        "zhHant": "極其少見的寶可夢。同種的兩隻相爭時會以頭互撞，發出好似鐘聲的轟隆聲響。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "生活在大约１亿年前的密林中。用最拿手的头锤对抗化石翼龙。",
+        "zhHant": "曾經生活在大約１億年前的密林中。用最拿手的頭錘對抗化石翼龍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "头盖龙之间会通过用头对撞来让坚硬的头部得到进一步的锻炼。",
+        "zhHant": "頭蓋龍之間會以頭互撞，堅硬的頭會藉此得到更進一步的鍛鍊。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "头盖龙",
+        "sprite": "408Cranidos",
+        "types": [
+          "rock"
+        ],
+        "typeNames": [
+          "岩石"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "战槌龙",
+        "sprite": "409Rampardos",
+        "types": [
+          "rock"
+        ],
+        "typeNames": [
+          "岩石"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "cranidos-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦探险营地的头盖龙",
+      "levelText": "15",
+      "originalTrainer": "キャンプ",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2012年7月21日",
+      "details": "雄性，携带千香果",
+      "contextLabels": [
+        "岩石"
+      ],
+      "fields": [
+        "宝可梦探险营地的头盖龙",
+        "15",
+        "キャンプ",
+        "BWB2W2",
+        "日版",
+        "2012年7月21日",
+        "雄性，携带千香果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "408Cranidos Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 67,
+      "attack": 125,
+      "defense": 40,
+      "specialAttack": 30,
+      "specialDefense": 30,
+      "speed": 58
+    },
+    "baseStatTotal": 350,
+    "abilityPool": [
+      "破格",
+      "强行"
+    ],
+    "speciesTags": [
+      "fossil",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "头盖龙",
+    "sourceName": "0408-cranidos.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

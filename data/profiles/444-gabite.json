@@ -1,0 +1,329 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "gabite",
+  "nationalDex": 444,
+  "pageTitle": "尖牙陆鲨",
+  "names": {
+    "zh": "尖牙陆鲨",
+    "ja": "ガバイト",
+    "en": "Gabite"
+  },
+  "category": "洞穴宝可梦",
+  "types": [
+    "dragon",
+    "ground"
+  ],
+  "typeNames": [
+    "龙",
+    "地面"
+  ],
+  "heightM": 1.4,
+  "weightKg": 56,
+  "abilities": [
+    {
+      "name": "沙隐",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "粗糙皮肤",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "龙"
+  ],
+  "catchRate": 45,
+  "baseExperience": 144,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "尖牙陆鲨靠双足行走，外形酷似鲨鱼。牠全身底色深蓝，从下颚到腹部中部为红色，腹部下部为蓝灰色。牠头上长着两个突起物，每个突起物上都有一圈蓝灰色条纹。牠的身上共有四个鳍，前臂各一个，背部一个，尾部一个。牠的双爪为白色单趾，双脚为三趾，大腿上长有相连的锯齿状白色骨刺。雄性尖牙陆鲨的背鳍有缺口。",
+  "baseStats": {
+    "values": {
+      "hp": 68,
+      "attack": 90,
+      "defense": 65,
+      "specialAttack": 50,
+      "specialDefense": 55,
+      "speed": 82
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 410
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "自古以来人们就相信用尖牙陆鲨的鳞片做成的药可以治愈不治之症。",
+        "zhHant": "自古以來人們一直相信用尖牙陸鯊的鱗片做出的藥能夠治癒不治之症。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "有着把挖到的宝石收集到巢穴里的习性。因此觊觎宝石而来的小偷络绎不绝。",
+        "zhHant": "有著會把挖出的寶石帶回自己巢穴收藏的習性。因此而盯上牠的小偷從未少過。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "最喜欢闪闪发光的东西，所以会把在洞窟里找到的宝贝都积存到自己的巢穴中。",
+        "zhHant": "最喜歡閃閃發光的東西，所以會把在洞窟裡找到的寶物積存到自己的巢穴裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "最喜欢闪闪发光的东西，所以会把在洞窟里找到的宝贝都积存到自己的巢穴中。",
+        "zhHant": "最喜歡閃閃發光的東西，所以會把在洞窟裡找到的寶物積存到自己的巢穴裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "有着在扩大巢穴时，把地里挖出的宝石原石积存到自己巢穴的习性。",
+        "zhHant": "有著在擴大巢穴時，把地裡挖出的寶石原石儲存到自己巢穴的習性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "最喜欢闪闪发光的东西，所以会把在洞窟里找到的宝贝都积存到自己的巢穴中。",
+        "zhHant": "最喜歡閃閃發光的東西，所以會把在洞窟裡找到的寶物積存到自己的巢穴裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "最喜欢闪闪发光的东西，所以会把在洞窟里找到的宝贝都积存到自己的巢穴中。",
+        "zhHant": "最喜歡閃閃發光的東西，所以會把在洞窟裡找到的寶物積存到自己的巢穴裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "有着在扩大巢穴时，把地里挖出的宝石原石积存到自己巢穴的习性。",
+        "zhHant": "有著在擴大巢穴時，把地裡挖出的寶石原石儲存到自己巢穴的習性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "最喜欢闪闪发光的东西，所以会把在洞窟里找到的宝贝都积存到自己的巢穴中。",
+        "zhHant": "最喜歡閃閃發光的東西，所以會把在洞窟裡找到的寶物積存到自己的巢穴裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "有着在扩大巢穴时，把地里挖出的宝石原石积存到自己巢穴的习性。",
+        "zhHant": "有著在擴大巢穴時，把地裡挖出的寶石原石儲存到自己巢穴的習性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "偶尔蜕皮，鳞片会脱落。其成分中所含的药物成分可以让疲劳的身体活力四射。",
+        "zhHant": "偶爾脫皮，鱗片會脫落。含有其成分的藥可以讓疲勞的身體活力四射。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "最喜欢闪闪发光的东西。一直呆在巢穴里，盯着宝石和捕捉到的小碎钻。",
+        "zhHant": "最喜歡閃閃發光的東西。會一直呆在巢穴裡盯著寶石和捕捉到的小碎鑽。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "非常喜欢发光的东西。如果发现正在攻击小碎钻的勾魂眼，就会非常生气地发动袭击。",
+        "zhHant": "最喜歡會發亮的東西。只要發現在打小碎鑽主意的勾魂眼，就會非常生氣地發動攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "会反复蜕皮变大。将鳞片磨成粉，可以作为中药的原料。",
+        "zhHant": "會反覆脫皮並長大。將牠的鱗片磨成粉之後，可以當成中藥的原料。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会从头部左右两边的突起物发出超音波，观察漆黑洞窟中的状况。",
+        "zhHant": "會從頭部左右兩側的突起處發出超音波，藉此調查漆黑洞窟裡的狀況。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会把宝石埋藏在栖息的洞窟内。入侵者闯入洞窟后，会立刻被它用爪子和牙齿撕碎。",
+        "zhHant": "會把寶石埋藏在自己棲息的洞窟裡。但只要入侵牠的洞窟，就會立刻被牠的爪子和牙齒撕碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "自古以来人们就相信用尖牙陆鲨的鳞片做成的药可以治愈不治之症。",
+        "zhHant": "自古以來人們一直相信用尖牙陸鯊的鱗片做出的藥能夠治癒不治之症。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "有着把挖到的宝石收集到巢穴里的习性。因此觊觎宝石而来的小偷络绎不绝。",
+        "zhHant": "有著會把挖出的寶石帶回自己巢穴收藏的習性。因此而盯上牠的小偷從未少過。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "虽然是种性情凶暴的宝可梦，但只要将它感兴趣的玻璃珠给它，它就会立刻变得温顺可亲。",
+        "zhHant": "雖然是種性情凶暴的寶可夢，但只要將牠感興趣的玻璃珠給牠，牠就會立刻變得溫順可親。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "偶尔蜕皮，鳞片会脱落。其成分中所含的药物成分可以让疲劳的身体活力四射。",
+        "zhHant": "偶爾脫皮，鱗片會脫落。含有其成分的藥可以讓疲勞的身體活力四射。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "最喜欢闪闪发光的东西，所以会把在洞窟里找到的宝贝都积存到自己的巢穴中。",
+        "zhHant": "最喜歡閃閃發光的東西，所以會把在洞窟裡找到的寶物積存到自己的巢穴裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "有着在扩大巢穴时，把地里挖出的宝石原石积存到自己巢穴的习性。",
+        "zhHant": "有著在擴大巢穴時，把地裡挖出的寶石原石儲存到自己巢穴的習性。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "圆陆鲨",
+        "sprite": "443Gible",
+        "types": [
+          "dragon",
+          "ground"
+        ],
+        "typeNames": [
+          "龙",
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "尖牙陆鲨",
+        "sprite": "444Gabite",
+        "types": [
+          "dragon",
+          "ground"
+        ],
+        "typeNames": [
+          "龙",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 24,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "烈咬陆鲨",
+        "sprite": "445Garchomp",
+        "types": [
+          "dragon",
+          "ground"
+        ],
+        "typeNames": [
+          "龙",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 48,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "444Gabite Dream.png",
+    "444Gabite Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 68,
+      "attack": 90,
+      "defense": 65,
+      "specialAttack": 50,
+      "specialDefense": 55,
+      "speed": 82
+    },
+    "baseStatTotal": 410,
+    "abilityPool": [
+      "沙隐",
+      "粗糙皮肤"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "尖牙陆鲨",
+    "sourceName": "0444-gabite.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

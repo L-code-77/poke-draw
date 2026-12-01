@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "sawsbuck",
+  "nationalDex": 586,
+  "pageTitle": "萌芽鹿",
+  "names": {
+    "zh": "萌芽鹿",
+    "ja": "メブキジカ",
+    "en": "Sawsbuck"
+  },
+  "category": "季节宝可梦",
+  "types": [
+    "normal",
+    "grass"
+  ],
+  "typeNames": [
+    "一般",
+    "草"
+  ],
+  "heightM": 1.9,
+  "weightKg": 92.5,
+  "abilities": [
+    {
+      "name": "叶绿素",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "食草",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "天恩",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 75,
+  "baseExperience": 166,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "萌芽鹿的身体主要以深褐色组成，外形类似于现实的鹿，脸部旁边以及腹部中有一条橙色的条纹。春天的样子的萌芽鹿头上拥有一对深褐色的角，类似于树木的树枝，角上附有一些粉红色的花。牠的颈部中有一些毛发，牠身体上有一些粉红色的小点，腿部下方是米黄色的。夏天的样子的萌芽鹿后颈中有一撮毛发，而牠的尾巴也是翘起的，牠身体上有一些深绿色的小点，头上的角上有一大片的叶子作为装饰。秋天的样子的萌芽鹿头上的角上有一些向下延伸的红色的叶子，牠身体上有一些红色的小点，牠的颈部中也有一些毛发，腿部下方是米黄色的。冬天的样子的萌芽鹿头上有白色的角，类似树木的树枝，牠的眼睛下方的部分都是白色的，牠颈部中有类似围巾的毛发，身体上有一些白色的小点，牠的腿上也有一些毛发，就像穿了靴子一样。",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 100,
+      "defense": 70,
+      "specialAttack": 60,
+      "specialDefense": 70,
+      "speed": 95
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 475
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "会根据季节改变住所。人们会通过萌芽鹿的角来感知季节的变迁。",
+        "zhHant": "會隨著季節改變居所。人類會透過萌芽鹿的角來感受季節的推移。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "角上生长的花草随季节而变化。角最漂亮的那位率领群落。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会随着季节的变迁改变住所，所以也有人说，萌芽鹿会带来春天。",
+        "zhHant": "會隨著季節的推移改變居所。所以也有人說萌芽鹿會運來春天。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会根据季节改变住所。人们会通过萌芽鹿的角来感知季节的变迁。",
+        "zhHant": "會隨著季節改變居所。人類會透過萌芽鹿的角來感受季節的推移。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会随着季节的变迁改变住所，所以也有人说，萌芽鹿会带来春天。",
+        "zhHant": "會隨著季節的推移改變居所。所以也有人說萌芽鹿會運來春天。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会根据季节改变住所。人们会通过萌芽鹿的角来感知季节的变迁。",
+        "zhHant": "會隨著季節改變居所。人類會透過萌芽鹿的角來感受季節的推移。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会随着季节的变迁改变住所，所以也有人说，萌芽鹿会带来春天。",
+        "zhHant": "會隨著季節的推移改變居所。所以也有人說萌芽鹿會運來春天。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "角上的花很多的萌芽鹿由于会被花抢走养分，从而成长速度略显缓慢。",
+        "zhHant": "角上有很多花的萌芽鹿由於會被花搶走養分，而導致成長速度略顯緩慢。",
+        "plain": "（春天的样子）（夏天的样子）（秋天的样子）（冬天的样子）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "拥有许多爱好者的宝可梦。人们认为它角上绽放的淡红色花朵颜色越淡就代表越美丽。",
+        "zhHant": "有許多愛好者的寶可夢。愛好者們認為牠角上綻放的淡紅色花朵顏色越淡越是美麗。",
+        "plain": "（春天的样子）（夏天的样子）（秋天的样子）（冬天的样子）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "四季鹿",
+        "sprite": "585Deerling-Spring",
+        "types": [
+          "normal",
+          "grass"
+        ],
+        "typeNames": [
+          "一般",
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "萌芽鹿",
+        "sprite": "586Sawsbuck",
+        "types": [
+          "normal",
+          "grass"
+        ],
+        "typeNames": [
+          "一般",
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 34,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "586Sawsbuck-Spring.png",
+    "586Sawsbuck-Summer.png",
+    "586Sawsbuck-Autumn.png",
+    "586Sawsbuck-Winter.png",
+    "586Sawsbuck Dream.png",
+    "586Sawsbuck-Autumn Dream.png",
+    "586Sawsbuck-Spring Dream.png",
+    "586Sawsbuck-Summer Dream.png",
+    "586Sawsbuck-Winter Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 100,
+      "defense": 70,
+      "specialAttack": 60,
+      "specialDefense": 70,
+      "speed": 95
+    },
+    "baseStatTotal": 475,
+    "abilityPool": [
+      "叶绿素",
+      "食草",
+      "天恩"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "萌芽鹿",
+    "sourceName": "0586-sawsbuck.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "arctibax",
+  "nationalDex": 997,
+  "pageTitle": "冻脊龙",
+  "names": {
+    "zh": "凍脊龍",
+    "ja": "セゴール",
+    "en": "Arctibax"
+  },
+  "category": "冰鳍宝可梦",
+  "types": [
+    "dragon",
+    "ice"
+  ],
+  "typeNames": [
+    "龙",
+    "冰"
+  ],
+  "heightM": 0.8,
+  "weightKg": 30,
+  "abilities": [
+    {
+      "name": "热交换",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "冰冻之躯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "龙",
+    "矿物"
+  ],
+  "catchRate": 25,
+  "baseExperience": null,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "冻脊龙会冻结周围的空气，以冰之面罩和背鳍的剑来武装自己。它也会冻住背鳍，并使其形成剑，再使出前空翻来攻击对手，以敏捷的动作扑向对手并进行切斩。完成此举需要强健的腰腿。<!--",
+  "baseStats": {
+    "values": {
+      "hp": 90,
+      "attack": 95,
+      "defense": 66,
+      "specialAttack": 45,
+      "specialDefense": 65,
+      "speed": 62
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 423
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会冻结周围的空气，以冰之面罩来保护脸部，并将背鳍变为冰剑。",
+        "zhHant": "凍結周圍的空氣，以冰之面罩保護臉部，並將背鰭變成冰劍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "冻住背鳍，并使其形成剑，再使出前空翻来攻击对手。完成此举需要强健的腰腿。",
+        "zhHant": "會使出前空翻，並利用凍住背鰭形成的劍來攻擊對手。唯有具備強健的下盤才能練就此功夫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "用冰之面罩和背鳍的剑来武装自己。会以敏捷的动作扑向对手并进行切斩。",
+        "zhHant": "用冰之面罩和背鰭的劍武裝自己。會以矯捷的身手撲向對手，並且使出斬擊。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "凉脊龙",
+        "sprite": "996Frigibax",
+        "types": [
+          "dragon",
+          "ice"
+        ],
+        "typeNames": [
+          "龙",
+          "冰"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "冻脊龙",
+        "sprite": "997Arctibax",
+        "types": [
+          "dragon",
+          "ice"
+        ],
+        "typeNames": [
+          "龙",
+          "冰"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "戟脊龙",
+        "sprite": "998Baxcalibur",
+        "types": [
+          "dragon",
+          "ice"
+        ],
+        "typeNames": [
+          "龙",
+          "冰"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 54,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "997Arctibax Dream.png",
+    "997Arctibax Dream 1.png",
+    "997Arctibax Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 90,
+      "attack": 95,
+      "defense": 66,
+      "specialAttack": 45,
+      "specialDefense": 65,
+      "speed": 62
+    },
+    "baseStatTotal": 423,
+    "abilityPool": [
+      "热交换",
+      "冰冻之躯"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "冻脊龙",
+    "sourceName": "0997-arctibax.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

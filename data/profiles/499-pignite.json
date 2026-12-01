@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "pignite",
+  "nationalDex": 499,
+  "pageTitle": "炒炒猪",
+  "names": {
+    "zh": "炒炒豬",
+    "ja": "チャオブー",
+    "en": "Pignite"
+  },
+  "category": "火猪宝可梦",
+  "types": [
+    "fire",
+    "fighting"
+  ],
+  "typeNames": [
+    "火",
+    "格斗"
+  ],
+  "heightM": 1,
+  "weightKg": 55,
+  "abilities": [
+    {
+      "name": "猛火",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "厚脂肪",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 146,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "红",
+  "summary": "炒炒猪用双脚站立，看起来比较肥胖。它的身体以橙色為主，黑色部分就像套在身上的背心，还长着似乎是象征着武斗的花纹。它的前爪有两趾，是黑色的，还有一圈黄色的花纹。它有着黑色的卷卷的尾巴，尾尖还有一团黑色的毛。",
+  "baseStats": {
+    "values": {
+      "hp": 90,
+      "attack": 93,
+      "defense": 55,
+      "specialAttack": 70,
+      "specialDefense": 55,
+      "speed": 55
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 418
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "如果体内的火焰燃起，动作就会变得非常敏捷。危机时刻会喷出烟雾。",
+        "zhHant": "當體內的火焰熊熊燃燒時，行動就會變得更加敏捷俐落。遇到危機時會噴出煙霧。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "将吃下肚的食物作为燃料在胃里燃烧。愤怒时火力上升。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "吃得越多，可供燃烧的东西就越多，胃里的火会增强，力量也会源源不断地溢出。",
+        "zhHant": "吃得越多，可供燃燒的東西就越多。胃裡的火焰會因此變強，力量也會源源不絕地湧出。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "吃得越多，可供燃烧的东西就越多，胃里的火会增强，力量也会源源不断地溢出。",
+        "zhHant": "吃得越多，可供燃燒的東西就越多。胃裡的火焰會因此變強，力量也會源源不絕地湧出。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "如果体内的火焰燃起，动作就会变得非常敏捷。危机时刻会喷出烟雾。",
+        "zhHant": "當體內的火焰熊熊燃燒時，行動就會變得更加敏捷俐落。遇到危機時會噴出煙霧。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "吃得越多，可供燃烧的东西就越多，胃里的火会增强，力量也会源源不断地溢出。",
+        "zhHant": "吃得越多，可供燃燒的東西就越多。胃裡的火焰會因此變強，力量也會源源不絕地湧出。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "如果体内的火焰燃起，动作就会变得非常敏捷。危机时刻会喷出烟雾。",
+        "zhHant": "當體內的火焰熊熊燃燒時，行動就會變得更加敏捷俐落。遇到危機時會噴出煙霧。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "战斗时会热血沸腾。体温会急速上升，然后变成灼热的火球。",
+        "zhHant": "展開戰鬥時會熱血沸騰。急速上升的體溫會使牠變成灼熱的火球。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "虽然它拥有强大的实力，为了保护伙伴能面对任何强敌，但却战胜不了饥饿。",
+        "zhHant": "雖然擁有會為了保護夥伴而面對任何強敵的強大力量，但卻戰勝不了飢餓感。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "吃得越多，可供燃烧的东西就越多，胃里的火会增强，力量也会源源不断地溢出。",
+        "zhHant": "吃得越多，可供燃燒的東西就越多。胃裡的火焰會因此變強，力量也會源源不絕地湧出。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "暖暖猪",
+        "sprite": "498Tepig",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "炒炒猪",
+        "sprite": "499Pignite",
+        "types": [
+          "fire",
+          "fighting"
+        ],
+        "typeNames": [
+          "火",
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 17,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "炎武王",
+        "sprite": "500Emboar",
+        "types": [
+          "fire",
+          "fighting"
+        ],
+        "typeNames": [
+          "火",
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "499Pignite Dream.png",
+    "499Pignite Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 90,
+      "attack": 93,
+      "defense": 55,
+      "specialAttack": 70,
+      "specialDefense": 55,
+      "speed": 55
+    },
+    "baseStatTotal": 418,
+    "abilityPool": [
+      "猛火",
+      "厚脂肪"
+    ],
+    "speciesTags": [
+      "starter"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "炒炒猪",
+    "sourceName": "0499-pignite.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

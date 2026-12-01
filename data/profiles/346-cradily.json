@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "cradily",
+  "nationalDex": 346,
+  "pageTitle": "摇篮百合",
+  "names": {
+    "zh": "摇篮百合",
+    "ja": "ユレイドル",
+    "en": "Cradily"
+  },
+  "category": "藤壶宝可梦",
+  "types": [
+    "rock",
+    "grass"
+  ],
+  "typeNames": [
+    "岩石",
+    "草"
+  ],
+  "heightM": 1.5,
+  "weightKg": 60.4,
+  "abilities": [
+    {
+      "name": "吸盘",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "引水",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中3"
+  ],
+  "catchRate": 45,
+  "baseExperience": 199,
+  "eggCycles": 30,
+  "genderCode": 31,
+  "color": "绿",
+  "summary": "摇篮百合是一种与植物相似的绿色宝可梦。牠的头部、脖子和躯干上有着不同式样的黄色标记。牠的头上有着新月形的开口，开口上还有一对圆形的黄色眼点，有八条粉色的触须环绕在牠的头部根处。牠依靠四条粗短的腿蹲坐在地上，腹部部上还有一个椭圆形的黄色靶状物。",
+  "baseStats": {
+    "values": {
+      "hp": 86,
+      "attack": 81,
+      "defense": 97,
+      "specialAttack": 81,
+      "specialDefense": 107,
+      "speed": 43
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 495
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "会在海底来回走动寻找食物。会随意地伸长如同树枝般的脖子，然后再用８只触手捕捉猎物。",
+        "zhHant": "會在海底來回走動尋找食物。會自在地伸長樹枝般的脖子，並用８隻觸手捕捉獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "身体像秤砣一样，所以就算大海再波涛汹涌也不会被冲走。会从触手分泌出强力的消化液。",
+        "zhHant": "身體像秤錘一樣，就算海裡波濤洶湧也不會被沖走。會從觸手放出強力的消化液。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "拖着沉重的身体在海底移动。以温暖海域里的浅滩作为栖息之地。当潮水退去时就会现身在沙滩上。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "会用８只触手缠住猎物，再用强力的消化液将其溶化，然后大口大口地吃掉。",
+        "zhHant": "會用８隻觸手纏住獵物，再用強力的消化液把獵物溶化，然後大口吃掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "会待在温暖的海洋浅滩上。退潮后就会去把那些藏在沙滩里的猎物挖出来吃掉。",
+        "zhHant": "會待在溫暖的海洋淺灘上。退潮時會把躲在沙灘下的獵物挖出來吃掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "生活在温暖的海中，因为身体变重连海水也无法推动牠了。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会待在温暖的海洋浅滩上。退潮后就会去把那些藏在沙滩里的猎物挖出来吃掉。",
+        "zhHant": "會待在溫暖的海洋淺灘上。退潮時會把躲在沙灘下的獵物挖出來吃掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会待在温暖的海洋浅滩上。退潮后就会去把那些藏在沙滩里的猎物挖出来吃掉。",
+        "zhHant": "會待在溫暖的海洋淺灘上。退潮時會把躲在沙灘下的獵物挖出來吃掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会待在温暖的海洋浅滩上。退潮后就会去把那些藏在沙滩里的猎物挖出来吃掉。",
+        "zhHant": "會待在溫暖的海洋淺灘上。退潮時會把躲在沙灘下的獵物挖出來吃掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会用８只触手缠住猎物，再用强力的消化液将其溶化，然后大口大口地吃掉。",
+        "zhHant": "會用８隻觸手纏住獵物，再用強力的消化液把獵物溶化，然後大口吃掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会在海底来回走动寻找食物。会随意地伸长如同树枝般的脖子，然后再用８只触手捕捉猎物。",
+        "zhHant": "會在海底來回走動尋找食物。會自在地伸長樹枝般的脖子，並用８隻觸手捕捉獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "身体像秤砣一样，所以就算大海再波涛汹涌也不会被冲走。会从触手分泌出强力的消化液。",
+        "zhHant": "身體像秤錘一樣，就算海裡波濤洶湧也不會被沖走。會從觸手放出強力的消化液。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "平常栖息在海的浅滩底部，退潮的时候就爬到陆地上，四处寻找猎物。",
+        "zhHant": "平時棲息在海中淺灘的底部，每當退潮時就會爬到陸地上，四處尋找獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "古代海里的食肉宝可梦。能用８根触手捕捉猎物，一边用消化液溶化一边吃。",
+        "zhHant": "古代海裡的肉食性寶可夢。會用８根觸手捉住獵物，一邊用消化液溶解一邊進食。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "虽然脚很短走得慢，但脖子和触手能伸长３倍，因此能捉到远处的猎物。",
+        "zhHant": "雖然腳短且走得慢，但脖子和觸手能伸長３倍去捕捉在遠處的獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "用触手将猎物缠住后，会用消化液将其溶化，然后吸收其中的养分。",
+        "zhHant": "用觸手捕捉到獵物時，會直接用消化液溶解獵物然後吸收養分。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会待在温暖的海洋浅滩上。退潮后就会去把那些藏在沙滩里的猎物挖出来吃掉。",
+        "zhHant": "會待在溫暖的海洋淺灘上。退潮時會把躲在沙灘下的獵物挖出來吃掉。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "触手百合",
+        "sprite": "345Lileep",
+        "types": [
+          "rock",
+          "grass"
+        ],
+        "typeNames": [
+          "岩石",
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "摇篮百合",
+        "sprite": "346Cradily",
+        "types": [
+          "rock",
+          "grass"
+        ],
+        "typeNames": [
+          "岩石",
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 40,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "346Cradily Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 86,
+      "attack": 81,
+      "defense": 97,
+      "specialAttack": 81,
+      "specialDefense": 107,
+      "speed": 43
+    },
+    "baseStatTotal": 495,
+    "abilityPool": [
+      "吸盘",
+      "引水"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "摇篮百合",
+    "sourceName": "0346-cradily.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,327 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "jynx",
+  "nationalDex": 124,
+  "pageTitle": "迷唇姐",
+  "names": {
+    "zh": "迷唇姐",
+    "ja": "ルージュラ",
+    "en": "Jynx"
+  },
+  "category": "人形宝可梦",
+  "types": [
+    "ice",
+    "psychic"
+  ],
+  "typeNames": [
+    "冰",
+    "超能力"
+  ],
+  "heightM": 1.4,
+  "weightKg": 40.6,
+  "abilities": [
+    {
+      "name": "迟钝",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "预知梦",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "干燥皮肤",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "人型"
+  ],
+  "catchRate": 45,
+  "baseExperience": 137,
+  "eggCycles": 25,
+  "genderCode": 254,
+  "color": "红",
+  "summary": "迷唇姐是人形的宝可梦。它穿着红色的藏住脚的长裙，有白色的手臂和紫色的双手。迷唇姐有紫色的脸、粉色的嘴唇、碟子形状的眼睛和长长的金发。迷唇姐只有雌性，没有与它对应的雄性宝可梦。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 50,
+      "defense": 35,
+      "specialAttack": 115,
+      "specialDefense": 95,
+      "speed": 95
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 455
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "虽然说的话听上去像是人类语言，但具体说的是什么还不清楚，现在正在研究当中。",
+        "zhHant": "說的話聽起來像是人類的語言，但實際說的是什麼還不清楚。目前正在研究之中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "像是扭着腰在走路。据说如果放松了警惕，就会不由自主地跟着跳起舞来。",
+        "zhHant": "像是扭著腰在走路。據說如果放鬆了警惕，就會不自覺地跟著牠跳起舞來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "以独特的节奏悠然移动，仿佛是在跳舞。走路的姿势如同在扭腰一样。",
+        "zhHant": "似乎有著獨特的節奏感。會以跳舞般的輕快動作扭著腰來走路。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "有节奏地摆动身体。摆动的时候似乎会因情绪不同而有不同的节奏。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "不仅能说像人类一样的话，而且似乎能用舞蹈来传达感情。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "叫声有几种固定模式，似乎分别有固定的意思。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "会用跳舞般的腰姿踩着节奏走路。那动作轻快得连看的人都会不由自主地开始扭腰。",
+        "zhHant": "會用跳舞般的腰部動作跟著節奏走路。動作輕快得連看的人都會不由自主地開始扭腰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "虽然说的话听上去像是人类语言，但具体说的是什么还不清楚，现在正在研究当中。",
+        "zhHant": "說的話聽起來像是人類的語言，但實際說的是什麼還不清楚。目前正在研究之中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "像是扭着腰在走路。据说如果放松了警惕，就会不由自主地跟着跳起舞来。",
+        "zhHant": "像是扭著腰在走路。據說如果放鬆了警惕，就會不自覺地跟著牠跳起舞來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "虽然它的叫声听上去很像人类的语言，但完全不知道它在说些什么。",
+        "zhHant": "雖然牠的叫聲聽起來像是人類的語言，但卻完全無法理解牠想表達的意思。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "有节奏地摆动身体。摆动的时候似乎会因情绪不同而有不同的节奏。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "不仅能说像人类一样的话，而且似乎能用舞蹈来传达感情。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "虽然它的叫声听上去很像人类的语言，但完全不知道它在说些什么。",
+        "zhHant": "雖然牠的叫聲聽起來像是人類的語言，但卻完全無法理解牠想表達的意思。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "虽然它的叫声听上去很像人类的语言，但完全不知道它在说些什么。",
+        "zhHant": "雖然牠的叫聲聽起來像是人類的語言，但卻完全無法理解牠想表達的意思。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "像是扭着腰在走路。据说如果放松了警惕，就会不由自主地跟着跳起舞来。",
+        "zhHant": "像是扭著腰在走路。據說如果放鬆了警惕，就會不自覺地跟著牠跳起舞來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "虽然说的话听上去像是人类语言，但具体说的是什么还不清楚，现在正在研究当中。",
+        "zhHant": "說的話聽起來像是人類的語言，但實際說的是什麼還不清楚。目前正在研究之中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "会用跳舞般的腰姿踩着节奏走路。那动作轻快得连看的人都会不由自主地开始扭腰。",
+        "zhHant": "會用跳舞般的腰部動作跟著節奏走路。動作輕快得連看的人都會不由自主地開始扭腰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "会按独特的节奏扭动腰部。栖息在阿罗拉的迷唇姐，那动作更是妙不可言。",
+        "zhHant": "會以獨特的節奏扭動腰部。棲息在阿羅拉的迷唇姐動作更是特別完美無瑕。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "神奇的叫声听起来就像人类的语言一样。也有些音乐家会谱写一些让迷唇姐唱的曲子。",
+        "zhHant": "奇異的叫聲聽起來就像是人類的語言。也有些音樂家會創作讓迷唇姐唱的曲子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "以独特的节奏悠然移动，仿佛是在跳舞。走路的姿势如同在扭腰一样。",
+        "zhHant": "似乎有著獨特的節奏感。會以跳舞般的輕快動作扭著腰來走路。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "在伽勒尔的某些地方，迷唇姐被称作冰之女王，受到人们的畏惧与崇拜。",
+        "zhHant": "在伽勒爾的某個地區，人們稱迷唇姐為冰之女王，並且敬畏崇拜牠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "伽勒尔的迷唇姐外表靓丽，拥有纤细叫声的也不在少数，甚至有为其着迷的粉丝。",
+        "zhHant": "許多伽勒爾的迷唇姐擁有美麗又纖細的聲音，甚至有一批對牠們著迷的粉絲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "虽然它的叫声听上去很像人类的语言，但完全不知道它在说些什么。",
+        "zhHant": "雖然牠的叫聲聽起來像是人類的語言，但卻完全無法理解牠想表達的意思。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Baby",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "迷唇娃",
+        "sprite": "238Smoochum",
+        "types": [
+          "ice",
+          "psychic"
+        ],
+        "typeNames": [
+          "冰",
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "迷唇姐",
+        "sprite": "124Jynx",
+        "types": [
+          "ice",
+          "psychic"
+        ],
+        "typeNames": [
+          "冰",
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "124Jynx Dream.png",
+    "124Jynx Dream 1.png",
+    "124Jynx Dream 2.png",
+    "124Jynx Dream 3.png",
+    "124Jynx Dream 4.png",
+    "124Jynx Dream 5.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 50,
+      "defense": 35,
+      "specialAttack": 115,
+      "specialDefense": 95,
+      "speed": 95
+    },
+    "baseStatTotal": 455,
+    "abilityPool": [
+      "迟钝",
+      "预知梦",
+      "干燥皮肤"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "迷唇姐",
+    "sourceName": "0124-jynx.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

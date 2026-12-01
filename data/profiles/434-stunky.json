@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "stunky",
+  "nationalDex": 434,
+  "pageTitle": "臭鼬噗",
+  "names": {
+    "zh": "臭鼬噗",
+    "ja": "スカンプー",
+    "en": "Stunky"
+  },
+  "category": "臭鼬宝可梦",
+  "types": [
+    "poison",
+    "dark"
+  ],
+  "typeNames": [
+    "毒",
+    "恶"
+  ],
+  "heightM": 0.4,
+  "weightKg": 19.2,
+  "abilities": [
+    {
+      "name": "恶臭",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "引爆",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "锐利目光",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 225,
+  "baseExperience": 79,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "臭鼬噗主色是紫色，胡须、头顶、背部是奶油色。",
+  "baseStats": {
+    "values": {
+      "hp": 63,
+      "attack": 63,
+      "defense": 47,
+      "specialAttack": 41,
+      "specialDefense": 41,
+      "speed": 74
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 329
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "从屁屁喷出具有强烈臭味的液体保护自己。气味２４小时内都不会消散。",
+        "zhHant": "從屁股噴出帶有強烈臭味的液體來保護自己。氣味在２４小時內都不會消散。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "从屁股喷射出恶臭扑鼻的液体，以此击退来袭的敌人。",
+        "zhHant": "會從屁股噴出惡臭撲鼻的液體，趕走來襲的敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "从屁屁喷出的臭液的气味会扩散到半径２公里的范围，周围的宝可梦都会逃得无影无踪。",
+        "zhHant": "從屁股噴出的臭液的氣味會擴散到半徑２公里的範圍，周圍的寶可夢都會逃得無影無蹤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "从屁屁喷出的液体臭到连２公里外的人都会感到不舒服。",
+        "zhHant": "從屁股噴出的液體臭到連２公里外的人都會覺得不舒服。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "从屁屁喷出的臭液的气味会扩散到半径２公里的范围，周围的宝可梦都会逃得无影无踪。",
+        "zhHant": "從屁股噴出的臭液的氣味會擴散到半徑２公里的範圍，周圍的寶可夢都會逃得無影無蹤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "从屁屁喷出的臭液的气味会扩散到半径２公里的范围，周围的宝可梦都会逃得无影无踪。",
+        "zhHant": "從屁股噴出的臭液的氣味會擴散到半徑２公里的範圍，周圍的寶可夢都會逃得無影無蹤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "从屁屁喷出的臭液的气味会扩散到半径２公里的范围，周围的宝可梦都会逃得无影无踪。",
+        "zhHant": "從屁股噴出的臭液的氣味會擴散到半徑２公里的範圍，周圍的寶可夢都會逃得無影無蹤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "从屁屁喷出具有强烈臭味的液体保护自己。气味２４小时内都不会消散。",
+        "zhHant": "從屁股噴出帶有強烈臭味的液體來保護自己。氣味在２４小時內都不會消散。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "从屁屁喷出的臭液的气味会扩散到半径２公里的范围，周围的宝可梦都会逃得无影无踪。",
+        "zhHant": "從屁股噴出的臭液的氣味會擴散到半徑２公里的範圍，周圍的寶可夢都會逃得無影無蹤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "从屁屁喷出具有强烈臭味的液体保护自己。气味２４小时内都不会消散。",
+        "zhHant": "從屁股噴出帶有強烈臭味的液體來保護自己。氣味在２４小時內都不會消散。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "瞄准对手的脸，从屁股喷出奇臭无比的液体。液体能喷到５米开外。",
+        "zhHant": "瞄準對手的臉，從屁股噴出奇臭無比的液體。液體能噴到５公尺外。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "要是它翘起尾巴把屁股对准了你，请一定要小心。因为这表示它将要喷出足以让人窒息的臭液。",
+        "zhHant": "要是牠翹起尾巴把屁股對準了你，請一定要小心。因為這表示牠將要噴出足以讓人窒息的臭液。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "从屁屁喷出具有强烈臭味的液体保护自己。气味２４小时内都不会消散。",
+        "zhHant": "從屁股噴出帶有強烈臭味的液體來保護自己。氣味在２４小時內都不會消散。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "从屁股喷射出恶臭扑鼻的液体，以此击退来袭的敌人。",
+        "zhHant": "會從屁股噴出惡臭撲鼻的液體，趕走來襲的敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "从屁股喷出的毒气带有猛烈的恶臭，威力之大足以让闻到的人丧失记忆。",
+        "zhHant": "從屁股噴出的毒氣帶有猛烈的惡臭，威力之大足以讓聞到的人喪失記憶。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "从屁屁喷出的臭液的气味会扩散到半径２公里的范围，周围的宝可梦都会逃得无影无踪。",
+        "zhHant": "從屁股噴出的臭液的氣味會擴散到半徑２公里的範圍，周圍的寶可夢都會逃得無影無蹤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "从屁屁喷出的液体臭到连２公里外的人都会感到不舒服。",
+        "zhHant": "從屁股噴出的液體臭到連２公里外的人都會覺得不舒服。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "臭鼬噗",
+        "sprite": "434Stunky",
+        "types": [
+          "poison",
+          "dark"
+        ],
+        "typeNames": [
+          "毒",
+          "恶"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "坦克臭鼬",
+        "sprite": "435Skuntank",
+        "types": [
+          "poison",
+          "dark"
+        ],
+        "typeNames": [
+          "毒",
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 34,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "stunky-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "平时无法见到的宝可梦大量出现！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年1月26日~2024年1月29日",
+      "details": null,
+      "contextLabels": [
+        "毒",
+        "恶",
+        "活动地点"
+      ],
+      "fields": [
+        "SV",
+        "平时无法见到的宝可梦大量出现！",
+        "帕底亚地区",
+        "2024年1月26日~2024年1月29日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "434Stunky Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 63,
+      "attack": 63,
+      "defense": 47,
+      "specialAttack": 41,
+      "specialDefense": 41,
+      "speed": 74
+    },
+    "baseStatTotal": 329,
+    "abilityPool": [
+      "恶臭",
+      "引爆",
+      "锐利目光"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "臭鼬噗",
+    "sourceName": "0434-stunky.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

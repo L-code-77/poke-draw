@@ -1,0 +1,330 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "noctowl",
+  "nationalDex": 164,
+  "pageTitle": "猫头夜鹰",
+  "names": {
+    "zh": "猫头夜鹰",
+    "ja": "ヨルノズク",
+    "en": "Noctowl"
+  },
+  "category": "猫头鹰宝可梦",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "typeNames": [
+    "一般",
+    "飞行"
+  ],
+  "heightM": 1.6,
+  "weightKg": 40.8,
+  "abilities": [
+    {
+      "name": "不眠",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "锐利目光",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "有色眼镜",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 90,
+  "baseExperience": 162,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "猫头夜鹰的身体是褐色的，在牠的腹部有六个向下的褐色三角形图案。牠的喙是浅粉红色，有两个米黄色的爪，爪有三个浅粉红色的脚趾。猫头夜鹰的眼睛分为四层，从外起分别是米黄色、黑色、白色、红色。牠褐色的尾巴呈棱角形，牠眼睛上还有一个V形的类似于眉毛的米黄色部位。",
+  "baseStats": {
+    "values": {
+      "hp": 100,
+      "attack": 50,
+      "defense": 50,
+      "specialAttack": 86,
+      "specialDefense": 96,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 452
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "双眼有着特殊的构造。只要接收到一点点光线，即使是在黑暗中也能分辨四周的情况。",
+        "zhHant": "雙眼有著特殊的構造。只要接收到一點點光線，即使在黑暗中也能分辨四周的景物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "开始思考事情时，会将脖子旋转１８０度，以此提高大脑的工作效率。",
+        "zhHant": "開始思考事情時，會將脖子旋轉１８０度，提高大腦的工作效率。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "极为柔软的羽毛让它在飞行时不会发出声音，因此能够悄悄接近猎物。",
+        "zhHant": "極為柔軟的翅膀讓牠在飛行時不發一絲聲響，因此可以悄悄地接近獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "因为有着即使在微光下也能视物的出色双眼，以及不会发出振翅声的柔软羽毛的缘故，所以在黑暗中它绝不会让猎物逃走。",
+        "zhHant": "因為有著在微光下也能視物的銳利雙眼，以及不會發出振翅聲的柔軟翅膀，即使在黑暗中牠也絕不會讓獵物逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "开始思考事情时，会将脖子旋转１８０度，以此提高大脑的工作效率。",
+        "zhHant": "開始思考事情時，會將脖子旋轉１８０度，提高大腦的工作效率。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "双眼有着特殊的构造。只要接收到一点点光线，即使是在黑暗中也能分辨四周的情况。",
+        "zhHant": "雙眼有著特殊的構造。只要接收到一點點光線，即使在黑暗中也能分辨四周的景物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "它的眼睛构造特殊，只要有一丝光线，就能在黑暗中分辨物体。",
+        "zhHant": "擁有一對只需些許光線，就算是在黑暗中也能分辨出物體的特殊眼睛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "头倒转过来时，就表示它在思考非常难懂的事情。",
+        "zhHant": "當牠的頭倒轉過來時，就代表牠正在思考非常難懂的事情。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "双眼有着特殊的构造，只要有些微的光线，即使在黑暗中也能看得像白天一样清楚。",
+        "zhHant": "雙眼有著特殊的構造，只要有些微的光線，即使在黑暗中也能看得像白天一樣清楚。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "双眼有着特殊的构造。只要接收到一点点光线，即使是在黑暗中也能分辨四周的情况。",
+        "zhHant": "雙眼有著特殊的構造。只要接收到一點點光線，即使在黑暗中也能分辨四周的景物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "开始思考事情时，会将脖子旋转１８０度，以此提高大脑的工作效率。",
+        "zhHant": "開始思考事情時，會將脖子旋轉１８０度，提高大腦的工作效率。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "双眼有着特殊的构造，只要有些微的光线，即使在黑暗中也能看得像白天一样清楚。",
+        "zhHant": "雙眼有著特殊的構造，只要有些微的光線，即使在黑暗中也能看得像白天一樣清楚。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "双眼有着特殊的构造，只要有些微的光线，即使在黑暗中也能看得像白天一样清楚。",
+        "zhHant": "雙眼有著特殊的構造，只要有些微的光線，即使在黑暗中也能看得像白天一樣清楚。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "双眼有着特殊的构造。只要接收到一点点光线，即使是在黑暗中也能分辨四周的情况。",
+        "zhHant": "雙眼有著特殊的構造。只要接收到一點點光線，即使在黑暗中也能分辨四周的景物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "开始思考事情时，会将脖子旋转１８０度，以此提高大脑的工作效率。",
+        "zhHant": "開始思考事情時，會將脖子旋轉１８０度，提高大腦的工作效率。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "因为有着即使在微光下也能视物的出色双眼，以及不会发出振翅声的柔软羽毛的缘故，所以在黑暗中它绝不会让猎物逃走。",
+        "zhHant": "因為有著在微光下也能視物的銳利雙眼，以及不會發出振翅聲的柔軟翅膀，即使在黑暗中牠也絕不會讓獵物逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "即便是在黑暗里，它的眼睛也能看得一清二楚，不会放过任何猎物。所以也被称为黑夜帝王。",
+        "zhHant": "擁有在黑暗中也能清楚看見的眼睛，不會放過任何獵物，所以也被稱為黑夜帝王。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "头倒转过来就表示它非常烦恼。如果这时去惊动它，就会被啄。",
+        "zhHant": "如果牠的頭倒轉過來，就代表牠非常煩惱。這時如果去驚動牠就會被啄。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "双眼有着特殊的构造，只要有些微的光线，即使在黑暗中也能看得像白天一样清楚。",
+        "zhHant": "雙眼有著特殊的構造，只要有些微的光線，即使在黑暗中也能看得像白天一樣清楚。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "开始思考事情时，会将脖子旋转１８０度，以此提高大脑的工作效率。",
+        "zhHant": "開始思考事情時，會將脖子旋轉１８０度，提高大腦的工作效率。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "它的眼睛构造特殊，只要有一丝光线，就能在黑暗中分辨物体。",
+        "zhHant": "擁有一對只需些許光線，就算是在黑暗中也能分辨出物體的特殊眼睛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "头倒转过来时，就表示它在思考非常难懂的事情。",
+        "zhHant": "當牠的頭倒轉過來時，就代表牠正在思考非常難懂的事情。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "双眼有着特殊的构造。只要接收到一点点光线，即使是在黑暗中也能分辨四周的情况。",
+        "zhHant": "雙眼有著特殊的構造。只要接收到一點點光線，即使在黑暗中也能分辨四周的景物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "极为柔软的羽毛让它在飞行时不会发出声音，因此能够悄悄接近猎物。",
+        "zhHant": "極為柔軟的翅膀讓牠在飛行時不發一絲聲響，因此可以悄悄地接近獵物。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "咕咕",
+        "sprite": "163Hoothoot",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "猫头夜鹰",
+        "sprite": "164Noctowl",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "164Noctowl Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 100,
+      "attack": 50,
+      "defense": 50,
+      "specialAttack": 86,
+      "specialDefense": 96,
+      "speed": 70
+    },
+    "baseStatTotal": 452,
+    "abilityPool": [
+      "不眠",
+      "锐利目光",
+      "有色眼镜"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "猫头夜鹰",
+    "sourceName": "0164-noctowl.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

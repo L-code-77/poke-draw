@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "tapu-koko",
+  "nationalDex": 785,
+  "pageTitle": "卡璞・鸣鸣",
+  "names": {
+    "zh": "卡璞・鳴鳴",
+    "ja": "カプ・コケコ",
+    "en": "Tapu Koko"
+  },
+  "category": "土地神宝可梦",
+  "types": [
+    "electric",
+    "fairy"
+  ],
+  "typeNames": [
+    "电",
+    "妖精"
+  ],
+  "heightM": 1.8,
+  "weightKg": 20.5,
+  "abilities": [
+    {
+      "name": "电气制造者",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "心灵感应",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 3,
+  "baseExperience": 114,
+  "eggCycles": 15,
+  "genderCode": 255,
+  "color": "黄",
+  "summary": "卡璞・鸣鸣有着黑色的身体；橙色的头发和腿；双手各有半个外壳，外壳上印有花纹。当外壳合起来时，酷似一个金色的鸟头。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 115,
+      "defense": 85,
+      "specialAttack": 95,
+      "specialDefense": 75,
+      "speed": 130
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 570
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "好奇心旺盛的，美乐美乐的守护神。会呼唤雷雨云在体内储存雷。",
+        "zhHant": "擁有旺盛的好奇心，是美樂美樂的守護神。會呼喚雷雨雲，把雷儲存在體內。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "以迅雷不及掩耳的速度扰乱敌人。看起来极度易怒，但却很快就会忘记为何生气。",
+        "zhHant": "以迅雷不及掩耳的速度擾亂敵人。雖然極度易怒，但卻很快就會忘記為何生氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "被称为守护神，但也会袭击破坏自己心情的人类和宝可梦，是性情凶悍的神。",
+        "zhHant": "雖被稱為守護神，但會去襲擊惹自己不開心的人或寶可夢，是個性情凶悍的神。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "操纵雷的美乐美乐的守护神。好奇心旺盛，会时不时在人们面前现身。",
+        "zhHant": "操縱雷電，是美樂美樂的守護神。有著旺盛的好奇心，會不時在人們面前現身。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "卡璞・鸣鸣",
+        "sprite": "785Tapu Koko",
+        "types": [
+          "electric",
+          "fairy"
+        ],
+        "typeNames": [
+          "電",
+          "妖精"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "tapu-koko-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "异色的黑色卡璞・鸣鸣",
+      "levelText": "60",
+      "originalTrainer": "メレメレ\n멜레멜레\nMelemele\nMele-Mele\nMele Mele",
+      "games": "SM\nUSUM",
+      "region": "所有版本",
+      "period": "2017年3月17日~2017年5月31日\n2017年4月8日~2017年4月9日\n2017年4月28日~2017年6月30日\n2017年7月14日~2017年8月14日",
+      "details": "异色，胆小，携带电气种子",
+      "contextLabels": [
+        "电",
+        "妖精"
+      ],
+      "fields": [
+        "异色的黑色卡璞・鸣鸣",
+        "60",
+        "メレメレ\n멜레멜레\nMelemele\nMele-Mele\nMele Mele",
+        "SM\nUSUM",
+        "所有版本",
+        "2017年3月17日~2017年5月31日\n2017年4月8日~2017年4月9日\n2017年4月28日~2017年6月30日\n2017年7月14日~2017年8月14日",
+        "异色，胆小，携带电气种子"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "785Tapu Koko Dream.png",
+    "785Tapu Koko Dream 1.png",
+    "785Tapu Koko Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 115,
+      "defense": 85,
+      "specialAttack": 95,
+      "specialDefense": 75,
+      "speed": 130
+    },
+    "baseStatTotal": 570,
+    "abilityPool": [
+      "电气制造者",
+      "心灵感应"
+    ],
+    "speciesTags": [
+      "exclusive-z-move",
+      "legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "卡璞・鸣鸣",
+    "sourceName": "0785-tapu-koko.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

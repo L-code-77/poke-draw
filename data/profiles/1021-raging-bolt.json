@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "raging-bolt",
+  "nationalDex": 1021,
+  "pageTitle": "猛雷鼓",
+  "names": {
+    "zh": "猛雷鼓",
+    "ja": "タケルライコ",
+    "en": "Raging Bolt"
+  },
+  "category": "悖谬宝可梦",
+  "types": [
+    "electric",
+    "dragon"
+  ],
+  "typeNames": [
+    "电",
+    "龙"
+  ],
+  "heightM": 5.2,
+  "weightKg": 480,
+  "abilities": [
+    {
+      "name": "古代活性",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 10,
+  "baseExperience": null,
+  "eggCycles": null,
+  "genderCode": 255,
+  "color": "黄",
+  "summary": "猛雷鼓最引人注目的是它长长的脖子前端的体毛，与超自然杂志报道的曾短暂引起一阵话题的雷公的祖先长得很像。",
+  "baseStats": {
+    "values": {
+      "hp": 125,
+      "attack": 73,
+      "defense": 91,
+      "specialAttack": 137,
+      "specialDefense": 89,
+      "speed": 75
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 590
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "据说会从体毛释放出雷电将周围烧毁。具体详情不明。",
+        "zhHant": "據說會從體毛釋放出雷電將周圍燒成焦土。具體詳情不明。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "与超自然杂志报道的曾短暂引起一阵话题的雷公的祖先长得很像。",
+        "zhHant": "與超自然雜誌曾報導且掀起了短暫話題的雷公的祖先長得很像。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "猛雷鼓",
+        "sprite": "1021Raging Bolt",
+        "types": [
+          "electric",
+          "dragon"
+        ],
+        "typeNames": [
+          "电",
+          "龙"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "1021Raging Bolt Dream.png",
+    "1021Raging Bolt Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 125,
+      "attack": 73,
+      "defense": 91,
+      "specialAttack": 137,
+      "specialDefense": 89,
+      "speed": 75
+    },
+    "baseStatTotal": 590,
+    "abilityPool": [
+      "古代活性"
+    ],
+    "speciesTags": [
+      "paradox"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "猛雷鼓",
+    "sourceName": "1021-raging-bolt.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

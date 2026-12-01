@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "xurkitree",
+  "nationalDex": 796,
+  "pageTitle": "电束木",
+  "names": {
+    "zh": "電束木",
+    "ja": "デンジュモク",
+    "en": "Xurkitree"
+  },
+  "category": "灯饰宝可梦",
+  "types": [
+    "electric"
+  ],
+  "typeNames": [
+    "电"
+  ],
+  "heightM": 3.8,
+  "weightKg": 100,
+  "abilities": [
+    {
+      "name": "异兽提升",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 45,
+  "baseExperience": 114,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "黑",
+  "summary": "电束木是究极异兽的一种，代号为“ＵＢ０３：雷电”。它是一个非常高的宝可梦，类似于人形的电线。牠的头部像一个白色的明亮发光的“星星”，但没有可见的脸。头下面是一条黑色的电缆，分成四肢和一条尾巴，每根电缆由三根白色的叶子绑在一起，像是拉链或圣诞灯。两条手臂把缆绳分开在最外层的两条线之间，并以类似于手的铜制结构结束，每一根手臂都有六个扁平的“手指”。牠的两条腿都没有松动的缆绳，露出铜制的爪子，脚上的两个脚趾向前，两个脚趾向后。尾巴末端有一个松散的电缆，类似于三线插头。",
+  "baseStats": {
+    "values": {
+      "hp": 83,
+      "attack": 89,
+      "defense": 71,
+      "specialAttack": 173,
+      "specialDefense": 71,
+      "speed": 83
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 570
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "被目击到了从全身喷涌出骇人电击的光景。谜一般的生物究极异兽的一种。",
+        "zhHant": "有人目擊到牠全身噴湧出駭人電流的情景。是神秘生物ＵＢ的一種。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "从究极之洞出现。因为袭击了发电厂，所以被认为电力就是它的能量。",
+        "zhHant": "從究極之洞出現。因為襲擊了發電廠，被認為電力就是牠的能量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "在这个世界是异类，很危险，但在它原本栖息的世界，好像只是寻常能见的生物。",
+        "zhHant": "在這個世界是危險的異類，但在原本棲息的世界裡，牠似乎是常見的普通生物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "被称为究极异兽。也有像树木一样将手脚插入地面后一动不动的。",
+        "zhHant": "被稱為究極異獸。也有一些會像樹木一樣，把手腳刺進地面動也不動。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "电束木",
+        "sprite": "796Xurkitree",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "電"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "796Xurkitree Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 83,
+      "attack": 89,
+      "defense": 71,
+      "specialAttack": 173,
+      "specialDefense": 71,
+      "speed": 83
+    },
+    "baseStatTotal": 570,
+    "abilityPool": [
+      "异兽提升"
+    ],
+    "speciesTags": [
+      "ultra-beast"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "电束木",
+    "sourceName": "0796-xurkitree.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "hydreigon",
+  "nationalDex": 635,
+  "pageTitle": "三首恶龙",
+  "names": {
+    "zh": "三首恶龙",
+    "ja": "サザンドラ",
+    "en": "Hydreigon"
+  },
+  "category": "凶暴宝可梦",
+  "types": [
+    "dark",
+    "dragon"
+  ],
+  "typeNames": [
+    "恶",
+    "龙"
+  ],
+  "heightM": 1.8,
+  "weightKg": 160,
+  "abilities": [
+    {
+      "name": "飘浮",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "龙"
+  ],
+  "catchRate": 45,
+  "baseExperience": 270,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "三首恶龙以蓝色为主色，覆盖有黑色的毛，背部有三对翅膀，肚子上有两排紫色的花纹。它共有三个头，其中只有中间的头才是真正的头，双臂上的头是没有大脑的。牠只有尾部，並沒有腳。",
+  "baseStats": {
+    "values": {
+      "hp": 92,
+      "attack": 105,
+      "defense": 90,
+      "specialAttack": 125,
+      "specialDefense": 90,
+      "speed": 98
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 600
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "用６隻翅膀一直在天空飛。把會動的東西都認作敵人去襲擊，是一種兇暴的寶可夢。"
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "双臂上的头是没有大脑的。用３个头把一切都吃光并破坏掉。",
+        "zhHant": "雙臂的頭沒有大腦。會用３顆頭把一切東西吃光並破壞殆盡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "对活动物体发生反应并展开袭击，用３个头吃光一切的恐怖宝可梦。",
+        "zhHant": "對會動的物體起反應並發動襲擊，用３顆頭將一切吃光的恐怖寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "双臂上的头是没有大脑的。用３个头把一切都吃光并破坏掉。",
+        "zhHant": "雙臂的頭沒有大腦。會用３顆頭把一切東西吃光並破壞殆盡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "对活动物体发生反应并展开袭击，用３个头吃光一切的恐怖宝可梦。",
+        "zhHant": "對會動的物體起反應並發動襲擊，用３顆頭將一切吃光的恐怖寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "双臂上的头是没有大脑的。用３个头把一切都吃光并破坏掉。",
+        "zhHant": "雙臂的頭沒有大腦。會用３顆頭把一切東西吃光並破壞殆盡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "对活动物体发生反应并展开袭击，用３个头吃光一切的恐怖宝可梦。",
+        "zhHant": "對會動的物體起反應並發動襲擊，用３顆頭將一切吃光的恐怖寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会咬住一切会动的物体。有不少传说里都提到了三首恶龙毁灭村庄的故事。",
+        "zhHant": "會咬住一切會動的物體。有不少傳說裡都提到了三首惡龍毀滅村莊的故事。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "３个头会轮流去咬敌人。在对方倒下之前，绝对不会停止攻击。",
+        "zhHant": "３個頭會輪流去咬敵人。在對方倒下之前，絕對不會停止攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "只有本体上的头才有大脑。虽然智力很高，但满脑子都只想着搞破坏。",
+        "zhHant": "只有本體上的頭才有大腦。雖然智力很高，但卻滿腦子只想著要破壞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "据说以前被视为邪恶的化身，不断遭受人们的厌恶与攻击，因此性情才会变得凶暴。",
+        "zhHant": "據說以前被視為邪惡的化身，不斷受到人們的厭惡與攻擊，所以性情才會變得凶暴。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "单首龙",
+        "sprite": "633Deino",
+        "types": [
+          "dark",
+          "dragon"
+        ],
+        "typeNames": [
+          "恶",
+          "龙"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "双首暴龙",
+        "sprite": "634Zweilous",
+        "types": [
+          "dark",
+          "dragon"
+        ],
+        "typeNames": [
+          "恶",
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 50,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "三首恶龙",
+        "sprite": "635Hydreigon",
+        "types": [
+          "dark",
+          "dragon"
+        ],
+        "typeNames": [
+          "恶",
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 64,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "hydreigon-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "麦当劳的三首恶龙",
+      "levelText": "70",
+      "originalTrainer": "カリータ",
+      "games": "B",
+      "region": "日版",
+      "period": "2011年6月17日~2011年7月7日",
+      "details": "雄性，异色",
+      "contextLabels": [
+        "恶",
+        "龙"
+      ],
+      "fields": [
+        "麦当劳的三首恶龙",
+        "70",
+        "カリータ",
+        "B",
+        "日版",
+        "2011年6月17日~2011年7月7日",
+        "雄性，异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "hydreigon-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "电影院的三首恶龙",
+      "levelText": "70",
+      "originalTrainer": "カリータ",
+      "games": "B",
+      "region": "日版",
+      "period": "2011年7月8日~2011年9月8日",
+      "details": "雄性，异色",
+      "contextLabels": [
+        "恶",
+        "龙"
+      ],
+      "fields": [
+        "电影院的三首恶龙",
+        "70",
+        "カリータ",
+        "B",
+        "日版",
+        "2011年7月8日~2011年9月8日",
+        "雄性，异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "hydreigon-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "魁奇思的三首恶龙",
+      "levelText": "52",
+      "originalTrainer": "ゲーチス",
+      "games": "ORAS",
+      "region": "日版",
+      "period": "2016年10月1日~2016年11月11日",
+      "details": "雄性，携带生命宝珠",
+      "contextLabels": [
+        "恶",
+        "龙"
+      ],
+      "fields": [
+        "魁奇思的三首恶龙",
+        "52",
+        "ゲーチス",
+        "ORAS",
+        "日版",
+        "2016年10月1日~2016年11月11日",
+        "雄性，携带生命宝珠"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "hydreigon-event-encounter-004",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年10月1日~2020年10月31日",
+      "details": null,
+      "contextLabels": [
+        "恶",
+        "龙",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年10月1日~2020年10月31日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "hydreigon-event-encounter-005",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "精选特辑！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "S",
+      "region": null,
+      "period": "2023年1月6日~2023年1月9日",
+      "details": null,
+      "contextLabels": [
+        "恶",
+        "龙"
+      ],
+      "fields": [
+        "S",
+        "精选特辑！",
+        "随机，钢*",
+        "2023年1月6日~2023年1月9日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "hydreigon-event-encounter-006",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "目标是成为攻击手！热身备战最强的超梦！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年8月9日~2023年8月18日\n2023年9月1日~2023年9月18日",
+      "details": null,
+      "contextLabels": [
+        "恶",
+        "龙"
+      ],
+      "fields": [
+        "SV",
+        "目标是成为攻击手！热身备战最强的超梦！",
+        "随机",
+        "2023年8月9日~2023年8月18日\n2023年9月1日~2023年9月18日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "hydreigon-event-encounter-007",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的三首恶龙",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2025年11月7日~2025年11月9日\n2025年11月14日~2025年11月16日\n2026年10月30日～2026年11月6日",
+      "details": "雄性，内敛，飘浮\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "恶",
+        "龙"
+      ],
+      "fields": [
+        "SV",
+        "最强的三首恶龙",
+        "毒",
+        "2025年11月7日~2025年11月9日\n2025年11月14日~2025年11月16日\n2026年10月30日～2026年11月6日",
+        "雄性，内敛，飘浮\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "635Hydreigon Dream.png",
+    "635Hydreigon Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 92,
+      "attack": 105,
+      "defense": 90,
+      "specialAttack": 125,
+      "specialDefense": 90,
+      "speed": 98
+    },
+    "baseStatTotal": 600,
+    "abilityPool": [
+      "飘浮"
+    ],
+    "speciesTags": [
+      "pseudo-legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "三首恶龙",
+    "sourceName": "0635-hydreigon.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

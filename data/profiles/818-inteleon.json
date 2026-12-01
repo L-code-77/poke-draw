@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "inteleon",
+  "nationalDex": 818,
+  "pageTitle": "千面避役",
+  "names": {
+    "zh": "千面避役",
+    "ja": "インテレオン",
+    "en": "Inteleon"
+  },
+  "category": "特工宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 1.9,
+  "weightKg": 45.2,
+  "abilities": [
+    {
+      "name": "激流",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "狙击手",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 265,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "千面避役的皮肤是由有淡蓝、深蓝、黑色、白色四种颜色所组成的，細長的四肢，堅定的大眼，靈活的手指及又長又彎的尾巴。頭頂上的構造類似魚鰭，背上的翼膜類似披風，兩者皆為淡黃色。其眼睛的瞳孔為黃色，眼皮為淡黃色。千面避役的手掌為黑色，有著五根手指，三根腳指。它的肚子上有著一大塊似白色菱形的斑紋。超极巨化的千面避役除了有变得特别巨大且长的尾巴之外，身体并没有太大变化，手里拿着一把水压缩制成的狙击枪。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 85,
+      "defense": 65,
+      "specialAttack": 125,
+      "specialDefense": 65,
+      "speed": 120
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 530
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "身上隐藏着多种特殊能力，例如从手指喷射水流，以及用背部的翼膜滑翔等等。",
+        "zhHant": "身上隱藏著多種特殊能力，例如從手指噴射水流，以及用背部的翼膜滑翔等等。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "能从指尖射出速度高达３马赫的水枪。它的瞬膜能帮助它看穿敌人的弱点，准确地击中要害。",
+        "zhHant": "能從指尖射出速度高達３馬赫的水槍。牠的瞬膜能幫助牠看穿敵人的弱點，準確地擊中要害。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "能用眼睛的特殊晶状体感知对手的体温等信息，并在看穿其要害后进行攻击。",
+        "zhHant": "會用眼睛的特殊晶狀體感知對手的體溫等情報，並在看穿要害後進行攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "虽然表现得很有绅士风度，但它的本性仍然很懒惰，没有训练家盯着就会偷懒。",
+        "zhHant": "雖然表現得很有紳士風度，但生性懶惰的部分依舊沒變，因此在訓練家沒看著牠時就會偷懶。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "泪眼蜥",
+        "sprite": "816Sobble",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "变涩蜥",
+        "sprite": "817Drizzile",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "千面避役",
+        "sprite": "818Inteleon",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "inteleon-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的千面避役",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年4月28日～2023年4月30日\n2023年5月5日～2023年5月7日\n2026年6月19日～2026年6月26日",
+      "details": "雄性，冷静，狙击手\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "SV",
+        "最强的千面避役",
+        "冰",
+        "2023年4月28日～2023年4月30日\n2023年5月5日～2023年5月7日\n2026年6月19日～2026年6月26日",
+        "雄性，冷静，狙击手\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "818Inteleon.png",
+    "818Inteleon-Gigantamax.png",
+    "818Inteleon Dream.png",
+    "818Inteleon Dream 1.png",
+    "818Inteleon Dream 2.png",
+    "818Inteleon Dream 3.png",
+    "818Inteleon Dream 4.png",
+    "818Inteleon-Gigantamax Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 85,
+      "defense": 65,
+      "specialAttack": 125,
+      "specialDefense": 65,
+      "speed": 120
+    },
+    "baseStatTotal": 530,
+    "abilityPool": [
+      "激流",
+      "狙击手"
+    ],
+    "speciesTags": [
+      "gigantamax",
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "千面避役",
+    "sourceName": "0818-inteleon.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

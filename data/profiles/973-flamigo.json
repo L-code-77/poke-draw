@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "flamigo",
+  "nationalDex": 973,
+  "pageTitle": "缠红鹤",
+  "names": {
+    "zh": "纏紅鶴",
+    "ja": "カラミンゴ",
+    "en": "Flamigo"
+  },
+  "category": "同步宝可梦",
+  "types": [
+    "flying",
+    "fighting"
+  ],
+  "typeNames": [
+    "飞行",
+    "格斗"
+  ],
+  "heightM": 1.6,
+  "weightKg": 37,
+  "abilities": [
+    {
+      "name": "胆量",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "蹒跚",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "同台共演",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 100,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "粉红",
+  "summary": "缠红鹤的外形看起来像现实中的火烈鸟，身体是粉红色的，脸部、腿部与足部是白色的，喙的末端为黑色，眼睛是黄色的。它有着圆圆的身体和翅膀，脖子细长，在颈根处打了个结。它的腿很细，而且通常用一只脚站立。",
+  "baseStats": {
+    "values": {
+      "hp": 82,
+      "attack": 115,
+      "defense": 74,
+      "specialAttack": 75,
+      "specialDefense": 64,
+      "speed": 90
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 500
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "为了避免积蓄在肚子里的能量流出，它似乎会把自己的脖子系在颈根部上。",
+        "zhHant": "為了避免積蓄在肚子裡的能量外流，似乎會把自己的脖子繫在頸根部上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "拥有被称为同步的习性，因此会整个群体一起有条不紊地发动攻击。",
+        "zhHant": "擁有被稱為同步的習性，因此攻擊時整個群體會有條不紊地一起衝過來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "当规模大时会超过１万只的缠红鹤群体在同步彼此动作时，所呈现出的那幅景象非常壮观。",
+        "zhHant": "當規模大時會超過１萬隻的纏紅鶴群體在同步彼此的動作時，呈現出的那片景象震撼力十足。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "缠红鹤",
+        "sprite": "973Flamigo",
+        "types": [
+          "flying",
+          "fighting"
+        ],
+        "typeNames": [
+          "飞行",
+          "格斗"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "973Flamigo Dream.png",
+    "973Flamigo Dream 1.png",
+    "973Flamigo Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 82,
+      "attack": 115,
+      "defense": 74,
+      "specialAttack": 75,
+      "specialDefense": 64,
+      "speed": 90
+    },
+    "baseStatTotal": 500,
+    "abilityPool": [
+      "胆量",
+      "蹒跚",
+      "同台共演"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "缠红鹤",
+    "sourceName": "0973-flamigo.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

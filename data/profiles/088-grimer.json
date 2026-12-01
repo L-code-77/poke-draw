@@ -1,0 +1,393 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "grimer",
+  "nationalDex": 88,
+  "pageTitle": "臭泥",
+  "names": {
+    "zh": "臭泥",
+    "ja": "ベトベター",
+    "en": "Grimer"
+  },
+  "category": "污泥宝可梦",
+  "types": [
+    "poison"
+  ],
+  "typeNames": [
+    "毒"
+  ],
+  "heightM": 0.9,
+  "weightKg": 30,
+  "abilities": [
+    {
+      "name": "恶臭",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "黏着",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "毒手",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "不定形"
+  ],
+  "catchRate": 190,
+  "baseExperience": 90,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "受到月亮Ｘ射线的照射后，被污染的海底污泥变成了臭泥。牠全身都是由烂泥构成，身上环绕着深紫色的条纹。牠拥有双手但没有脚，通过蠕动方式来行走。阿罗拉臭泥由紫色变为灰绿色，身上环绕的条纹也变为深绿色。看起来像牙齿一样的结晶其实是臭泥进食垃圾后所排出的毒素变硬后形成的东西。如果从臭泥的身体落下，就会泄露出足以致死的毒素。目前人们尚未掌握分解这种结晶的方法，光是接触它就是一件危险的事。但由于阿罗拉地区的臭泥及臭臭泥会在体内制造并储存毒素，跟其他地区的臭泥及臭臭泥不一样，即使靠近也不会闻到令人厌恶的气味。",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 80,
+      "defense": 50,
+      "specialAttack": 40,
+      "specialDefense": 50,
+      "speed": 25
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 325
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "受到月亮Ｘ射线的照射后，污泥变成了臭泥。非常喜欢脏东西。",
+        "zhHant": "在來自月亮的Ｘ射線照射下，污泥變成了臭泥。最喜歡的就是髒東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "会出现在肮脏的地方。靠喝工厂流出的污泥废液为生。",
+        "zhHant": "會出現在骯髒的地方。靠喝工廠流出的污泥廢液為生。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "它由囤积的淤泥而形成。臭到让人无法碰触，凡是它走过的地方都寸草不生。",
+        "zhHant": "由許多污泥凝聚而成。散發著惡臭，讓人無法觸碰。經過的地方寸草不生。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "爬过之后残留下的身体的一部分又生出臭泥，导致周围变得更臭。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "臭泥通过的痕迹全都是细菌，因此什么草也无法生长。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "当臭泥彼此黏在一起，身体就会互相融合，从而产生新的毒素。",
+        "zhHant": "當臭泥彼此黏在一起，身體就會互相融合，進而產生新種毒素。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "不管是多么细小的缝隙，它黏糊糊软塌塌的身体都能钻进去。会潜入下水管喝脏水。",
+        "zhHant": "不管是多麼細小的縫隙，牠黏糊糊軟趴趴的身體都能鑽進去。會潛入下水管喝髒水。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "诞生于被污染的海底污泥。非常喜欢脏东西，会从体内流出全是细菌的液体。",
+        "zhHant": "從被污染的海底污泥中誕生。最喜歡髒東西，會從體內流出滿是細菌的液體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "受到月亮Ｘ射线的照射后，污泥变成了臭泥。非常喜欢脏东西。",
+        "zhHant": "在來自月亮的Ｘ射線照射下，污泥變成了臭泥。最喜歡的就是髒東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "会出现在肮脏的地方。靠喝工厂流出的污泥废液为生。",
+        "zhHant": "會出現在骯髒的地方。靠喝工廠流出的污泥廢液為生。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "从被污染的海里的淤泥出生的臭泥非常喜欢脏的东西。食物是从工厂排出的废水。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "污水河的污泥受到来自月亮的Ｘ射线照射后变成了臭泥。会出现在肮脏的地方。",
+        "zhHant": "臭水溝的污泥受到來自月亮的Ｘ射線照射後誕生的寶可夢。會出現在骯髒的地方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "爬过之后残留下的身体的一部分又生出臭泥，导致周围变得更臭。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "臭泥通过的痕迹全都是细菌，因此什么草也无法生长。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "污水河的污泥受到来自月亮的Ｘ射线照射后变成了臭泥。会出现在肮脏的地方。",
+        "zhHant": "臭水溝的污泥受到來自月亮的Ｘ射線照射後誕生的寶可夢。會出現在骯髒的地方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "由污泥变成的宝可梦。会聚集在肮脏的地方来繁殖身体的细菌。",
+        "zhHant": "污泥變成的寶可夢。會聚集在骯髒的地方來繁殖身體的細菌。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "受到月亮Ｘ射线的照射后，污泥变成了臭泥。非常喜欢脏东西。",
+        "zhHant": "在來自月亮的Ｘ射線照射下，污泥變成了臭泥。最喜歡的就是髒東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会出现在肮脏的地方。靠喝工厂流出的污泥废液为生。",
+        "zhHant": "會出現在骯髒的地方。靠喝工廠流出的污泥廢液為生。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "不管是多么细小的缝隙，它黏糊糊软塌塌的身体都能钻进去。会潜入下水管喝脏水。",
+        "zhHant": "不管是多麼細小的縫隙，牠黏糊糊軟趴趴的身體都能鑽進去。會潛入下水管喝髒水。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "诞生于被污染的海底污泥。非常喜欢脏东西，会从体内流出全是细菌的液体。",
+        "zhHant": "從被污染的海底污泥中誕生。最喜歡髒東西，會從體內流出滿是細菌的液體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "工厂排放的污泥废液是其主要的饵料。最近数量减少了。",
+        "zhHant": "主要的食物是工廠排放的污泥廢液。最近數量減少了。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "污泥沐浴了来自月亮的Ｘ射线后，发生变化而诞生的。身体的细菌如果减少就会死亡。",
+        "zhHant": "照射了來自月亮的Ｘ射線後，污泥發生變化而誕生。身體的細菌如果減少就會死亡。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "诞生于海底的污泥。在干净的地方，它就会因体内的细菌无法增长而死去。",
+        "zhHant": "誕生自海底的污泥。在乾淨的地方，牠會因為體內的細菌無法增長而死去。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "最近工厂流出的废水太干净，它都没东西可吃。据说马上就要灭绝了。",
+        "zhHant": "最近工廠排放的廢水太乾淨，使得牠沒東西可吃。據說就快要絕種了。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "它由囤积的淤泥而形成。臭到让人无法碰触，凡是它走过的地方都寸草不生。",
+        "zhHant": "由許多污泥凝聚而成。散發著惡臭，讓人無法觸碰。經過的地方寸草不生。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "污水河的污泥受到来自月亮的Ｘ射线照射后变成了臭泥。会出现在肮脏的地方。",
+        "zhHant": "臭水溝的污泥受到來自月亮的Ｘ射線照射後誕生的寶可夢。會出現在骯髒的地方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "由污泥变成的宝可梦。会聚集在肮脏的地方来繁殖身体的细菌。",
+        "zhHant": "污泥變成的寶可夢。會聚集在骯髒的地方來繁殖身體的細菌。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "当臭泥彼此黏在一起，身体就会互相融合，从而产生新的毒素。",
+        "zhHant": "當臭泥彼此黏在一起，身體就會互相融合，進而產生新種毒素。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "臭泥",
+        "sprite": "088Grimer",
+        "types": [
+          "poison"
+        ],
+        "typeNames": [
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "臭臭泥",
+        "sprite": "089Muk",
+        "types": [
+          "poison"
+        ],
+        "typeNames": [
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 38,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "grimer-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "电视台的臭泥",
+      "levelText": "10",
+      "originalTrainer": "썬문",
+      "games": "SM",
+      "region": "韓版",
+      "period": "2017年5月2日~2017年6月30日",
+      "details": "阿罗拉的样子",
+      "contextLabels": [
+        "毒",
+        "恶"
+      ],
+      "fields": [
+        "电视台的臭泥",
+        "10",
+        "썬문",
+        "SM",
+        "韓版",
+        "2017年5月2日~2017年6月30日",
+        "阿罗拉的样子"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "088Grimer.png",
+    "088Grimer-Alola.png",
+    "088Grimer Dream.png",
+    "088Grimer Dream 1.png",
+    "088Grimer-Alola Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 80,
+      "defense": 50,
+      "specialAttack": 40,
+      "specialDefense": 50,
+      "speed": 25
+    },
+    "baseStatTotal": 325,
+    "abilityPool": [
+      "恶臭",
+      "黏着",
+      "毒手"
+    ],
+    "speciesTags": [
+      "regional-form",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "臭泥",
+    "sourceName": "0088-grimer.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

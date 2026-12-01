@@ -1,0 +1,281 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "marshtomp",
+  "nationalDex": 259,
+  "pageTitle": "沼跃鱼",
+  "names": {
+    "zh": "沼跃鱼",
+    "ja": "ヌマクロー",
+    "en": "Marshtomp"
+  },
+  "category": "沼鱼宝可梦",
+  "types": [
+    "water",
+    "ground"
+  ],
+  "typeNames": [
+    "水",
+    "地面"
+  ],
+  "heightM": 0.7,
+  "weightKg": 28,
+  "abilities": [
+    {
+      "name": "激流",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "湿气",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "水中1"
+  ],
+  "catchRate": 45,
+  "baseExperience": 143,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "沼跃鱼有着橙色的鳃，眼睛，腹部同为橙色。牠的身体和头部都是天蓝色，头顶和身后的鳍则变为黑色。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 85,
+      "defense": 70,
+      "specialAttack": 60,
+      "specialDefense": 70,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 405
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "为了能在地面上也可以生存，它的身体表面覆盖着一层薄薄的粘膜。会在退潮后的海岸边玩泥巴。",
+        "zhHant": "為了讓自己可以在地面上生活，牠的身體表面包覆著一層薄薄的黏膜。會在退潮後的海岸邊玩泥巴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "能在烂泥中快速移动。这绝对比在水中游动要来的更快。腰腿很发达，可以用２条腿走路。",
+        "zhHant": "在爛泥中移動的速度遠比在水中游動時更快。下盤很發達，可以用２條腿走路。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "锻炼过腰腿，可以用双脚站立。皮肤干燥的话就会变弱，因此会靠玩泥巴来补充水分。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "在泥泞的场地上能发挥出真本领。会一口气把无法动弹的对手逼入绝境。",
+        "zhHant": "在泥濘的地上更能發揮真本事。會把無法動彈的對手一口氣逼入絕境。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "腰腿十分结实，即使是在泥泞的地上也能稳步前进。会把身体埋进泥里睡觉。",
+        "zhHant": "下盤十分結實，即使是在泥濘的地上也能穩步前進。會把身體埋進泥裡睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "生活在粘稠泥泞的地上，久而久之就锻炼出了强韧的腰腿。",
+        "zhHant": "生活在黏稠泥濘的地上，久而久之鍛鍊出了強韌的下盤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "腰腿十分结实，即使是在泥泞的地上也能稳步前进。会把身体埋进泥里睡觉。",
+        "zhHant": "下盤十分結實，即使是在泥濘的地上也能穩步前進。會把身體埋進泥裡睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "腰腿十分结实，即使是在泥泞的地上也能稳步前进。会把身体埋进泥里睡觉。",
+        "zhHant": "下盤十分結實，即使是在泥濘的地上也能穩步前進。會把身體埋進泥裡睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "腰腿十分结实，即使是在泥泞的地上也能稳步前进。会把身体埋进泥里睡觉。",
+        "zhHant": "下盤十分結實，即使是在泥濘的地上也能穩步前進。會把身體埋進泥裡睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "生活在粘稠泥泞的地上，久而久之就锻炼出了强韧的腰腿。",
+        "zhHant": "生活在黏稠泥濘的地上，久而久之鍛鍊出了強韌的下盤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "为了能在地面上也可以生存，它的身体表面覆盖着一层薄薄的粘膜。会在退潮后的海岸边玩泥巴。",
+        "zhHant": "為了讓自己可以在地面上生活，牠的身體表面包覆著一層薄薄的黏膜。會在退潮後的海岸邊玩泥巴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "能在烂泥中快速移动。这绝对比在水中游动要来的更快。腰腿很发达，可以用２条腿走路。",
+        "zhHant": "在爛泥中移動的速度遠比在水中游動時更快。下盤很發達，可以用２條腿走路。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "腰腿十分结实，即使是在泥泞的地上也能稳步前进。会把身体埋进泥里睡觉。",
+        "zhHant": "下盤十分結實，即使是在泥濘的地上也能穩步前進。會把身體埋進泥裡睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "生活在粘稠泥泞的地上，久而久之就锻炼出了强韧的腰腿。",
+        "zhHant": "生活在黏稠泥濘的地上，久而久之鍛鍊出了強韌的下盤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "在泥泞的场地上能发挥出真本领。会一口气把无法动弹的对手逼入绝境。",
+        "zhHant": "在泥濘的地上更能發揮真本事。會把無法動彈的對手一口氣逼入絕境。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "腰腿十分结实，即使是在泥泞的地上也能稳步前进。会把身体埋进泥里睡觉。",
+        "zhHant": "下盤十分結實，即使是在泥濘的地上也能穩步前進。會把身體埋進泥裡睡覺。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "水跃鱼",
+        "sprite": "258Mudkip",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "沼跃鱼",
+        "sprite": "259Marshtomp",
+        "types": [
+          "water",
+          "ground"
+        ],
+        "typeNames": [
+          "水",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "巨沼怪",
+        "sprite": "260Swampert",
+        "types": [
+          "water",
+          "ground"
+        ],
+        "typeNames": [
+          "水",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "259Marshtomp Dream.png",
+    "259Marshtomp Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 85,
+      "defense": 70,
+      "specialAttack": 60,
+      "specialDefense": 70,
+      "speed": 50
+    },
+    "baseStatTotal": 405,
+    "abilityPool": [
+      "激流",
+      "湿气"
+    ],
+    "speciesTags": [
+      "starter"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "沼跃鱼",
+    "sourceName": "0259-marshtomp.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

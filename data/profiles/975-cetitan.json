@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "cetitan",
+  "nationalDex": 975,
+  "pageTitle": "浩大鲸",
+  "names": {
+    "zh": "浩大鯨",
+    "ja": "ハルクジラ",
+    "en": "Cetitan"
+  },
+  "category": "陆鲸宝可梦",
+  "types": [
+    "ice"
+  ],
+  "typeNames": [
+    "冰"
+  ],
+  "heightM": 4.5,
+  "weightKg": 700,
+  "abilities": [
+    {
+      "name": "厚脂肪",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "拨雪",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "强行",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 50,
+  "baseExperience": null,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "浩大鲸拥有支撑巨大身躯所需的强韧肌肉，拥有5根坚硬的角。",
+  "baseStats": {
+    "values": {
+      "hp": 170,
+      "attack": 113,
+      "defense": 65,
+      "specialAttack": 45,
+      "specialDefense": 55,
+      "speed": 73
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 521
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会在冰雪地带回游。以强韧的肌肉和厚实的皮下脂肪来保护身体。",
+        "zhHant": "迴游在冰雪地帶的寶可夢。會用強韌的肌肉和厚實的皮下脂肪保護自己的身體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "上颚的角集中了冰之能量，会使其变得超低温，以此来将自己的周围冻结。",
+        "zhHant": "會集中冰能量使上顎的角變得超低溫，然後將自己附近的一切都凍成冰塊。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "走鲸",
+        "sprite": "974Cetoddle",
+        "types": [
+          "ice"
+        ],
+        "typeNames": [
+          "冰"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "浩大鲸",
+        "sprite": "975Cetitan",
+        "types": [
+          "ice"
+        ],
+        "typeNames": [
+          "冰"
+        ],
+        "evolutionMethod": {
+          "type": "Item",
+          "level": null,
+          "item": "冰之石",
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "cetitan-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "礼物的浩大鲸",
+      "levelText": "50",
+      "originalTrainer": "霜抹山",
+      "games": "SV",
+      "region": "所有版本",
+      "period": "2023年9月6日~2024年8月31日",
+      "details": null,
+      "contextLabels": [
+        "冰",
+        "冰"
+      ],
+      "fields": [
+        "礼物的浩大鲸",
+        "50",
+        "霜抹山",
+        "SV",
+        "所有版本",
+        "2023年9月6日~2024年8月31日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "975Cetitan Dream.png",
+    "975Cetitan Dream 1.png",
+    "975Cetitan Dream 2.png",
+    "975Cetitan Dream 3.png",
+    "975Cetitan Dream 4.png",
+    "975Cetitan Dream 5.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 170,
+      "attack": 113,
+      "defense": 65,
+      "specialAttack": 45,
+      "specialDefense": 55,
+      "speed": 73
+    },
+    "baseStatTotal": 521,
+    "abilityPool": [
+      "厚脂肪",
+      "拨雪",
+      "强行"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "浩大鲸",
+    "sourceName": "0975-cetitan.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

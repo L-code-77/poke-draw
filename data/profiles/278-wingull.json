@@ -1,0 +1,332 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "wingull",
+  "nationalDex": 278,
+  "pageTitle": "长翅鸥",
+  "names": {
+    "zh": "长翅鸥",
+    "ja": "キャモメ",
+    "en": "Wingull"
+  },
+  "category": "海鸥宝可梦",
+  "types": [
+    "water",
+    "flying"
+  ],
+  "typeNames": [
+    "水",
+    "飞行"
+  ],
+  "heightM": 0.6,
+  "weightKg": 9.5,
+  "abilities": [
+    {
+      "name": "锐利目光",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "湿润之躯",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "雨盘",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "飞行"
+  ],
+  "catchRate": 190,
+  "baseExperience": 64,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "长翅鸥的外形十分小巧，为了轻盈，骨骼空空的。它的主色为白色，尾部、翼均有蓝色的花纹，喙和爪主要为橙黄色，其中喙尖为灰黑色，长长的鸟嘴十分便于衔取食物。长翅鸥的翅膀又细又长，每个羽翼约比身体大二分之一，可能是为了使身体在飞行时更加平衡。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 30,
+      "defense": 30,
+      "specialAttack": 55,
+      "specialDefense": 30,
+      "speed": 85
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 270
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "有用鸟嘴衔着食物和重要的东西，并把它们藏到各处的习性。会乘着风滑翔般地在空中飞行。",
+        "zhHant": "有著用鳥嘴銜著食物和重要的東西，把它們藏到各處的習性。會乘著風滑翔般地在空中飛行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "会乘着从海上吹来的上升气流，展开细长的翅膀滑翔。长长的鸟嘴十分便于衔取食物。",
+        "zhHant": "會乘著從海上吹來的上升氣流，展開細長的翅膀滑翔。長長的鳥嘴十分便於銜取食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在海边的悬崖峭壁上筑巢，不擅长长时间拍动翅膀，而是利用上升气流飞行。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "迎着海风，像滑翔机一般地翱翔。到了冬天就会把食物藏在巢的周围。",
+        "zhHant": "會迎著海風如滑翔機般滑翔。到了冬天就會將食物藏在巢的周圍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "会在海边的悬崖峭壁上筑巢。能借助上升气流飞向高空。",
+        "zhHant": "會在海邊的懸崖峭壁上築巢。能藉助上升氣流飛上高空。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "会用长长的翅膀迎着海风，像滑翔机一样滑翔。休息的时候会收拢翅膀。",
+        "zhHant": "會用長長的翅膀迎著海風，像滑翔機一樣滑翔。休息的時候會收攏翅膀。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "能乘着上升气流像滑翔机一样在空中飞翔，搬运鸟嘴中衔着的食物。",
+        "zhHant": "會乘著上升氣流，如同滑翔機般地飛在空中輸送鳥嘴銜著的食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "利用气流，不拍打翅膀就能飞上天空。会在海边的岩壁上筑巢。",
+        "zhHant": "利用氣流，不拍打翅膀就能飛上天空。會在海邊的岩壁上築巢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "能乘着上升气流像滑翔机一样在空中飞翔，搬运鸟嘴中衔着的食物。",
+        "zhHant": "會乘著上升氣流，如同滑翔機般地飛在空中輸送鳥嘴銜著的食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "在陡峭的岩壁上筑巢，会借助海风，飞升到广阔的天空中滑翔。",
+        "zhHant": "在陡峭的岩壁上築巢，會藉助海風，飛升到廣闊的天空中滑翔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会用长长的翅膀迎着海风，像滑翔机一样滑翔。休息的时候会收拢翅膀。",
+        "zhHant": "會用長長的翅膀迎著海風，像滑翔機一樣滑翔。休息的時候會收攏翅膀。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会在海边的悬崖峭壁上筑巢。能借助上升气流飞向高空。",
+        "zhHant": "會在海邊的懸崖峭壁上築巢。能藉助上升氣流飛上高空。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "有用鸟嘴衔着食物和重要的东西，并把它们藏到各处的习性。会乘着风滑翔般地在空中飞行。",
+        "zhHant": "有著用鳥嘴銜著食物和重要的東西，把它們藏到各處的習性。會乘著風滑翔般地在空中飛行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会乘着从海上吹来的上升气流，展开细长的翅膀滑翔。长长的鸟嘴十分便于衔取食物。",
+        "zhHant": "會乘著從海上吹來的上升氣流，展開細長的翅膀滑翔。長長的鳥嘴十分便於銜取食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "为了轻盈，骨骼空空的。用大大的翅膀迎风，向着浩瀚天空飞翔。",
+        "zhHant": "空心的骨頭是為了保持輕盈。用大大的翅膀迎著風，飛向浩瀚的天空。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "在长翅鸥飞来飞去的海下面聚集着成群的鱼宝可梦，所以渔夫会先寻找长翅鸥。",
+        "zhHant": "在長翅鷗飛來飛去的海底下聚集著成群的魚寶可夢，所以漁夫會先尋找長翅鷗。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "翅膀又细又长。能乘着上升气流，像滑翔机一样在空中翱翔。",
+        "zhHant": "翅膀又細又長，能乘著上升氣流，像滑翔機一般飛上天空。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "在海边的悬崖上筑巢。会在海上盘旋，寻找它非常爱吃的弱丁鱼。",
+        "zhHant": "在海邊的懸崖上築巢。會在海上盤旋，尋找牠最愛吃的弱丁魚。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "在陡峭的岩壁上筑巢，会借助海风，飞升到广阔的天空中滑翔。",
+        "zhHant": "在陡峭的岩壁上築巢，會藉助海風，飛升到廣闊的天空中滑翔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "利用气流，不拍打翅膀就能飞上天空。会在海边的岩壁上筑巢。",
+        "zhHant": "利用氣流，不拍打翅膀就能飛上天空。會在海邊的岩壁上築巢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "会在海边的悬崖峭壁上筑巢。能借助上升气流飞向高空。",
+        "zhHant": "會在海邊的懸崖峭壁上築巢。能藉助上升氣流飛上高空。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "会用长长的翅膀迎着海风，像滑翔机一样滑翔。休息的时候会收拢翅膀。",
+        "zhHant": "會用長長的翅膀迎著海風，像滑翔機一樣滑翔。休息的時候會收攏翅膀。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "能乘着上升气流像滑翔机一样在空中飞翔，搬运鸟嘴中衔着的食物。",
+        "zhHant": "會乘著上升氣流，如同滑翔機般地飛在空中輸送鳥嘴銜著的食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "迎着海风，像滑翔机一般地翱翔。到了冬天就会把食物藏在巢的周围。",
+        "zhHant": "會迎著海風如滑翔機般滑翔。到了冬天就會將食物藏在巢的周圍。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "长翅鸥",
+        "sprite": "278Wingull",
+        "types": [
+          "water",
+          "flying"
+        ],
+        "typeNames": [
+          "水",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "大嘴鸥",
+        "sprite": "279Pelipper",
+        "types": [
+          "water",
+          "flying"
+        ],
+        "typeNames": [
+          "水",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 25,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "278Wingull Dream.png",
+    "278Wingull Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 30,
+      "defense": 30,
+      "specialAttack": 55,
+      "specialDefense": 30,
+      "speed": 85
+    },
+    "baseStatTotal": 270,
+    "abilityPool": [
+      "锐利目光",
+      "湿润之躯",
+      "雨盘"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "长翅鸥",
+    "sourceName": "0278-wingull.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

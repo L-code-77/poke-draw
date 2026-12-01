@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "iron-valiant",
+  "nationalDex": 1006,
+  "pageTitle": "铁武者",
+  "names": {
+    "zh": "鐵武者",
+    "ja": "テツノブジン",
+    "en": "Iron Valiant"
+  },
+  "category": "悖谬宝可梦",
+  "types": [
+    "fairy",
+    "fighting"
+  ],
+  "typeNames": [
+    "妖精",
+    "格斗"
+  ],
+  "heightM": 1.4,
+  "weightKg": 35,
+  "abilities": [
+    {
+      "name": "夸克充能",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 10,
+  "baseExperience": null,
+  "eggCycles": 50,
+  "genderCode": 255,
+  "color": "白",
+  "summary": "铁武者看起来既像沙奈朵，又像艾路雷朵，样子十分奇妙。",
+  "baseStats": {
+    "values": {
+      "hp": 74,
+      "attack": 130,
+      "defense": 90,
+      "specialAttack": 120,
+      "specialDefense": 60,
+      "speed": 116
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 590
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "它与超自然杂志所报道的疯狂科学家的发明有几项相近的特征。",
+        "zhHant": "有幾項特徵與超自然雜誌所報導的瘋狂科學家的發明很相似。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "它有可能就是某本探险记中记载的名为铁武者的物体。",
+        "zhHant": "牠有可能就是在某本探險記裡，以鐵武者這個名字被記載下來的物體。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "铁武者",
+        "sprite": "1006Iron Valiant",
+        "types": [
+          "fairy",
+          "fighting"
+        ],
+        "typeNames": [
+          "妖精",
+          "格斗"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "iron-valiant-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "COROCORO的铁武者",
+      "levelText": "75",
+      "originalTrainer": "コロコロ",
+      "games": "SV",
+      "region": "日本",
+      "period": "2023年12月15日~2024年2月14日",
+      "details": null,
+      "contextLabels": [
+        "妖精",
+        "格斗"
+      ],
+      "fields": [
+        "COROCORO的铁武者",
+        "75",
+        "コロコロ",
+        "SV",
+        "日本",
+        "2023年12月15日~2024年2月14日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "iron-valiant-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的轰鸣月和最强的铁武者出现！？",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "V",
+      "region": null,
+      "period": "2025年10月3日~2025年10月13日",
+      "details": "天真，夸克充能\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "妖精",
+        "格斗"
+      ],
+      "fields": [
+        "V",
+        "最强的轰鸣月和最强的铁武者出现！？",
+        "妖精",
+        "2025年10月3日~2025年10月13日",
+        "天真，夸克充能\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "1006Iron Valiant Dream.png",
+    "1006Iron Valiant Dream 1.png",
+    "1006Iron Valiant Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 74,
+      "attack": 130,
+      "defense": 90,
+      "specialAttack": 120,
+      "specialDefense": 60,
+      "speed": 116
+    },
+    "baseStatTotal": 590,
+    "abilityPool": [
+      "夸克充能"
+    ],
+    "speciesTags": [
+      "paradox",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "铁武者",
+    "sourceName": "1006-iron-valiant.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

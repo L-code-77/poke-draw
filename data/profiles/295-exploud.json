@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "exploud",
+  "nationalDex": 295,
+  "pageTitle": "爆音怪",
+  "names": {
+    "zh": "爆音怪",
+    "ja": "バクオング",
+    "en": "Exploud"
+  },
+  "category": "噪音宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 1.5,
+  "weightKg": 84,
+  "abilities": [
+    {
+      "name": "隔音",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "胆量",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 184,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "爆音怪有一个特别大的嘴巴，牠的全身基本上都是紫色。",
+  "baseStats": {
+    "values": {
+      "hp": 104,
+      "attack": 91,
+      "defense": 63,
+      "specialAttack": 91,
+      "specialDefense": 73,
+      "speed": 68
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 490
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "能靠大叫产生的震动引发地震。开始用身上的洞猛烈地吸入空气就是要进行大叫的前兆。",
+        "zhHant": "能靠大叫產生的振動引發地震。當牠開始用身上的洞猛烈吸入空氣，就是準備要大叫的前兆。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "会从身上的洞里传出笛声一样的声音，并以此来将向伙伴传递感情。只有在战斗时才会发出大叫声。",
+        "zhHant": "會從身上的洞裡發出笛聲般的聲音，藉此向夥伴傳遞自己的情感。只有在戰鬥時才會發出大叫聲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在身体里面拥有能发出声音的机构。能善用声音的频率高低与音量大小来与同伴进行沟通。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "使用体内的孔能够发出各种各样的声音。距离10公里开外也能听见叫声。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "爆音怪的长嚎能传至１０公里之外。会从身上的多个洞里发出各种声音。",
+        "zhHant": "爆音怪的長嚎能傳到１０公里之外。會從身上的許多洞裡發出各種聲音。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "战斗时发出的吼声会像地震一样将地面震得摇晃不止。",
+        "zhHant": "戰鬥時發出的吼聲會像地震一樣把地面震得不停搖晃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "爆音怪的长嚎能传至１０公里之外。会从身上的多个洞里发出各种声音。",
+        "zhHant": "爆音怪的長嚎能傳到１０公里之外。會從身上的許多洞裡發出各種聲音。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "爆音怪的长嚎能传至１０公里之外。会从身上的多个洞里发出各种声音。",
+        "zhHant": "爆音怪的長嚎能傳到１０公里之外。會從身上的許多洞裡發出各種聲音。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "爆音怪的长嚎能传至１０公里之外。会从身上的多个洞里发出各种声音。",
+        "zhHant": "爆音怪的長嚎能傳到１０公里之外。會從身上的許多洞裡發出各種聲音。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "战斗时发出的吼声会像地震一样将地面震得摇晃不止。",
+        "zhHant": "戰鬥時發出的吼聲會像地震一樣把地面震得不停搖晃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "能靠大叫产生的震动引发地震。开始用身上的洞猛烈地吸入空气就是要进行大叫的前兆。",
+        "zhHant": "能靠大叫產生的振動引發地震。當牠開始用身上的洞猛烈吸入空氣，就是準備要大叫的前兆。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会从身上的洞里传出笛声一样的声音，并以此来将向伙伴传递感情。只有在战斗时才会发出大叫声。",
+        "zhHant": "會從身上的洞裡發出笛聲般的聲音，藉此向夥伴傳遞自己的情感。只有在戰鬥時才會發出大叫聲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "以前的人们曾利用爆音怪发出的巨响，与相隔遥远的城镇居民联系。",
+        "zhHant": "以前的人曾利用爆音怪的大吼聲，作為與遙遠城鎮彼此聯絡的方法。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "它不仅仅会大喊大叫。为了和伙伴相互传情达意，它会从身体的洞里发出各种各样的音色。",
+        "zhHant": "不只會大吼，還會從身上的洞發出各種音色與夥伴們彼此溝通。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "爆音怪的长嚎能传至１０公里之外。会从身上的多个洞里发出各种声音。",
+        "zhHant": "爆音怪的長嚎能傳到１０公里之外。會從身上的許多洞裡發出各種聲音。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "咕妞妞",
+        "sprite": "293Whismur",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "吼爆弹",
+        "sprite": "294Loudred",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "爆音怪",
+        "sprite": "295Exploud",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 40,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "exploud-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2003年纽约ＰＣ的爆音怪",
+      "levelText": "100\n50",
+      "originalTrainer": "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+      "games": "RS",
+      "region": "美版",
+      "period": "2003年10月25日~2003年10月31日",
+      "details": null,
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "2003年纽约ＰＣ的爆音怪",
+        "100\n50",
+        "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+        "RS",
+        "美版",
+        "2003年10月25日~2003年10月31日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "295Exploud Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 104,
+      "attack": 91,
+      "defense": 63,
+      "specialAttack": 91,
+      "specialDefense": 73,
+      "speed": 68
+    },
+    "baseStatTotal": 490,
+    "abilityPool": [
+      "隔音",
+      "胆量"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "爆音怪",
+    "sourceName": "0295-exploud.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "bramblin",
+  "nationalDex": 946,
+  "pageTitle": "纳噬草",
+  "names": {
+    "zh": "納噬草",
+    "ja": "アノクサ",
+    "en": "Bramblin"
+  },
+  "category": "滚草宝可梦",
+  "types": [
+    "grass",
+    "ghost"
+  ],
+  "typeNames": [
+    "草",
+    "幽灵"
+  ],
+  "heightM": 0.6,
+  "weightKg": 0.6,
+  "abilities": [
+    {
+      "name": "乘风",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "穿透",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物"
+  ],
+  "catchRate": 190,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "无法升天的灵魂在风的吹拂下被卷进枯草里，变成了纳噬草。它最讨厌身体被弄得湿答答的，会随着风在荒野之间滚动，自己也不知道会滚到哪里去。\n{|class=\"bd-幽靈 bgl-草 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-草 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-草 bw-2\"|64px||class=\"bgwhite roundy bl-草 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 65,
+      "defense": 30,
+      "specialAttack": 45,
+      "specialDefense": 35,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 275
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "无法升天的灵魂在风的吹拂下被卷进枯草里，变成了宝可梦。",
+        "zhHant": "無法升天的靈魂在風的吹拂下被捲進枯草裡，變成了寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "随着风在荒野之间滚动，自己也不知道会滚到哪里去。最讨厌身体被弄得湿答答的。",
+        "zhHant": "在風的吹拂下滾動於荒野間，就連自己也不知道會滾到哪裡去。最討厭身體被弄得濕答答的。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "纳噬草",
+        "sprite": "946Bramblin",
+        "types": [
+          "grass",
+          "ghost"
+        ],
+        "typeNames": [
+          "草",
+          "幽灵"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "怖纳噬草",
+        "sprite": "947Brambleghast",
+        "types": [
+          "grass",
+          "ghost"
+        ],
+        "typeNames": [
+          "草",
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Letsgo",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "946Bramblin Dream.png",
+    "946Bramblin Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 65,
+      "defense": 30,
+      "specialAttack": 45,
+      "specialDefense": 35,
+      "speed": 60
+    },
+    "baseStatTotal": 275,
+    "abilityPool": [
+      "乘风",
+      "穿透"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "纳噬草",
+    "sourceName": "0946-bramblin.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "tarountula",
+  "nationalDex": 917,
+  "pageTitle": "团珠蛛",
+  "names": {
+    "zh": "團珠蛛",
+    "ja": "タマンチュラ",
+    "en": "Tarountula"
+  },
+  "category": "线球宝可梦",
+  "types": [
+    "bug"
+  ],
+  "typeNames": [
+    "虫"
+  ],
+  "heightM": 0.3,
+  "weightKg": 4,
+  "abilities": [
+    {
+      "name": "不眠",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "蹲守",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 255,
+  "baseExperience": null,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "团珠蛛的身体被白色的线团包裹住。它的头部和八只脚是黄绿色的，脚的下一半部分是绿色的。团珠蛛的头上有对称的白色圆形花纹，眼睛也是白色的。",
+  "baseStats": {
+    "values": {
+      "hp": 35,
+      "attack": 41,
+      "defense": 45,
+      "specialAttack": 29,
+      "specialDefense": 40,
+      "speed": 20
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 210
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "包裹着身体的丝线团具有十足的弹力，能把天敌飞天螳螂的镰刀反弹回去。",
+        "zhHant": "包裹著身體的線球擁有足以把天敵飛天螳螂的鐮刀反彈回去的彈力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "从臀部射出的丝线的强度可以匹敌金属丝。强度的秘密至今仍在被研究中。",
+        "zhHant": "從臀部射出的絲線，強度足以與金屬絲匹敵。強度的秘密仍在研究中。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "团珠蛛",
+        "sprite": "917Tarountula",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "虫"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "操陷蛛",
+        "sprite": "918Spidops",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "虫"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 15,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "917Tarountula Dream.png",
+    "917Tarountula Dream 1.png",
+    "917Tarountula Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 35,
+      "attack": 41,
+      "defense": 45,
+      "specialAttack": 29,
+      "specialDefense": 40,
+      "speed": 20
+    },
+    "baseStatTotal": 210,
+    "abilityPool": [
+      "不眠",
+      "蹲守"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "团珠蛛",
+    "sourceName": "0917-tarountula.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "archen",
+  "nationalDex": 566,
+  "pageTitle": "始祖小鸟",
+  "names": {
+    "zh": "始祖小鳥",
+    "ja": "アーケン",
+    "en": "Archen"
+  },
+  "category": "远古鸟宝可梦",
+  "types": [
+    "rock",
+    "flying"
+  ],
+  "typeNames": [
+    "岩石",
+    "飞行"
+  ],
+  "heightM": 0.5,
+  "weightKg": 9.5,
+  "abilities": [
+    {
+      "name": "软弱",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行",
+    "水中3"
+  ],
+  "catchRate": 45,
+  "baseExperience": 71,
+  "eggCycles": 30,
+  "genderCode": 31,
+  "color": "黄",
+  "summary": "始祖小鸟的身体主要由红、黄、蓝三色构成，牠拥有较大的红色的喙，并且喙的上下方都突出了牠锐利的牙齿。牠的头部直到颈部都是蓝色的，牠的颈部中有一些红色的羽毛，腹部与翅膀上是黄色的，但翅膀末端也有一些蓝色的羽毛，翅膀上有两个爪子。它的腿部也是红色的，有三个爪子。牠也拥有一条长长的尾巴，尾巴前端是红色的，后端则是蓝色的。",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 112,
+      "defense": 45,
+      "specialAttack": 74,
+      "specialDefense": 45,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 401
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "据说是鸟宝可梦的祖先。不能飞行，好像会在枝条间跳来跳去生活。",
+        "zhHant": "據說是鳥寶可夢的祖先。不會飛，似乎過著在枝條間跳來跳去的生活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "由化石复活而来的宝可梦。被认为是所有鸟宝可梦的祖先。",
+        "zhHant": "從化石裡復活的寶可夢。被認為是所有鳥寶可夢的祖先。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "从古代的化石中复活。栖息在树上，可以不用飞行就在树枝之间跳来跳去。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "由化石复活而来的宝可梦。被认为是所有鸟宝可梦的祖先。",
+        "zhHant": "從化石裡復活的寶可夢。被認為是所有鳥寶可夢的祖先。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "据说是鸟宝可梦的祖先。不能飞行，好像会在枝条间跳来跳去生活。",
+        "zhHant": "據說是鳥寶可夢的祖先。不會飛，似乎過著在枝條間跳來跳去的生活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "由化石复活而来的宝可梦。被认为是所有鸟宝可梦的祖先。",
+        "zhHant": "從化石裡復活的寶可夢。被認為是所有鳥寶可夢的祖先。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "据说是鸟宝可梦的祖先。不能飞行，好像会在枝条间跳来跳去生活。",
+        "zhHant": "據說是鳥寶可夢的祖先。不會飛，似乎過著在枝條間跳來跳去的生活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "是所有鸟宝可梦的祖先。始祖小鸟本身还不会飞，在树上跳着移动。",
+        "zhHant": "是所有鳥寶可夢的祖先。始祖小鳥本身還不會飛，而是在樹上跳著移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "似乎不会飞行，但听说会从高高的树上滑翔捕捉猎物。",
+        "zhHant": "似乎不會飛行，但聽說會從高高的樹上滑翔捕捉獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "被认为是所有鸟宝可梦的祖先，但最近的研究里也有说法认为这个是错误的。",
+        "zhHant": "一直以來被認為是所有鳥寶可夢的祖先，但最近也有研究指出事實並非如此。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "从化石复原而来。有翅膀，但还不会飞。是古代的鸟宝可梦。",
+        "zhHant": "從化石復原而來。有翅膀，但還不會飛。是古代的鳥寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "从化石中成功复原。正如研究所说，它虽然不会飞，但却是擅长跳跃的宝可梦。",
+        "zhHant": "從化石成功復原的寶可夢。正如研究所指出的，雖然牠不會飛，但卻擅於跳躍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "被称为鸟宝可梦的祖先。栖息在树上，以树果和虫宝可梦为食。",
+        "zhHant": "被稱作是鳥寶可夢的祖先。棲息在樹上，以樹果和蟲寶可夢為食。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "始祖小鸟",
+        "sprite": "566Archen",
+        "types": [
+          "rock",
+          "flying"
+        ],
+        "typeNames": [
+          "岩石",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "始祖大鸟",
+        "sprite": "567Archeops",
+        "types": [
+          "rock",
+          "flying"
+        ],
+        "typeNames": [
+          "岩石",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 37,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "archen-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦探险营地的始祖小鸟",
+      "levelText": "15",
+      "originalTrainer": "キャンプ",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2012年7月21日",
+      "details": "雄性，携带番荔果",
+      "contextLabels": [
+        "岩石",
+        "飞行"
+      ],
+      "fields": [
+        "宝可梦探险营地的始祖小鸟",
+        "15",
+        "キャンプ",
+        "BWB2W2",
+        "日版",
+        "2012年7月21日",
+        "雄性，携带番荔果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "566Archen Dream.png",
+    "566Archen Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 112,
+      "defense": 45,
+      "specialAttack": 74,
+      "specialDefense": 45,
+      "speed": 70
+    },
+    "baseStatTotal": 401,
+    "abilityPool": [
+      "软弱"
+    ],
+    "speciesTags": [
+      "fossil",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "始祖小鸟",
+    "sourceName": "0566-archen.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

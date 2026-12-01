@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "chi-yu",
+  "nationalDex": 1004,
+  "pageTitle": "古玉鱼",
+  "names": {
+    "zh": "古玉魚",
+    "ja": "イーユイ",
+    "en": "Chi-Yu"
+  },
+  "category": "灾厄宝可梦",
+  "types": [
+    "dark",
+    "fire"
+  ],
+  "typeNames": [
+    "恶",
+    "火"
+  ],
+  "heightM": 0.4,
+  "weightKg": 4.9,
+  "abilities": [
+    {
+      "name": "灾祸之玉",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 6,
+  "baseExperience": null,
+  "eggCycles": 50,
+  "genderCode": 255,
+  "color": "红",
+  "summary": "古玉鱼的外形如同一只金鱼，它身体的大部分颜色为黄色，尾巴和鱼鳍的部分如同一簇燃烧着的火焰。它的瞳孔又大又黑，占据了眼睛的大部分。它的眼睛周围各自围着2个勾玉，勾玉的颜色从有孔的一端起逐渐变淡，當牠興奮時眼睛周圍的勾玉就會發出伴隨短暫紅光的金色光芒。",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 80,
+      "defense": 80,
+      "specialAttack": 135,
+      "specialDefense": 120,
+      "speed": 100
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 570
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会操控３０００度的火焰。熔化岩石和沙砾来做成熔岩海，并在里边悠闲自在地游泳。",
+        "zhHant": "能操控３０００度的火焰。會熔化岩石和沙礫做成熔岩海，並在裡面悠閒自在地游泳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "曾引起无数斗争的勾玉聚集了嫉妒之情。这些嫉妒缠绕了火焰，变成了宝可梦。",
+        "zhHant": "曾引起無數鬥爭的勾玉聚集了嫉妒之情。這些嫉妒之情纏繞了火焰，變成了寶可夢。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "古玉鱼",
+        "sprite": "1004Chi-Yu",
+        "types": [
+          "dark",
+          "fire"
+        ],
+        "typeNames": [
+          "恶",
+          "火"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "chi-yu-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "异色的灾祸之宝#异色的古玉鱼|异色的古玉鱼",
+      "levelText": "75",
+      "originalTrainer": "帕底亚",
+      "games": "SV",
+      "region": "所有版本",
+      "period": "2025年9月19日~2025年9月30日",
+      "details": "异色",
+      "contextLabels": [
+        "恶",
+        "火"
+      ],
+      "fields": [
+        "异色的灾祸之宝#异色的古玉鱼|异色的古玉鱼",
+        "75",
+        "帕底亚",
+        "SV",
+        "所有版本",
+        "2025年9月19日~2025年9月30日",
+        "异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "1004Chi-Yu Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 80,
+      "defense": 80,
+      "specialAttack": 135,
+      "specialDefense": 120,
+      "speed": 100
+    },
+    "baseStatTotal": 570,
+    "abilityPool": [
+      "灾祸之玉"
+    ],
+    "speciesTags": [
+      "legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "古玉鱼",
+    "sourceName": "1004-chi-yu.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "wyrdeer",
+  "nationalDex": 899,
+  "pageTitle": "诡角鹿",
+  "names": {
+    "zh": "诡角鹿",
+    "ja": "アヤシシ",
+    "en": "Wyrdeer"
+  },
+  "category": "大角宝可梦",
+  "types": [
+    "normal",
+    "psychic"
+  ],
+  "typeNames": [
+    "一般",
+    "超能力"
+  ],
+  "heightM": 1.8,
+  "weightKg": 95.1,
+  "abilities": [
+    {
+      "name": "威嚇",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "察覺",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "食草",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "洗翠地区的惊角鹿会进化为诡角鹿。它自古以来就是当地人不可或缺的宝可梦，一直都深受人们重视。与惊角鹿相比，诡角鹿毛皮变为灰白色，长出了浓密的白色胡须，四肢前端覆盖白毛并且有两个凸起，尾巴变成白色。下颚、尾巴、腿上的体毛也变得更加浓密，将脱落下来的体毛采集起来可以制成上等的防寒服，是人们的必备衣物。",
+  "baseStats": {
+    "values": {
+      "hp": 103,
+      "attack": 105,
+      "defense": 72,
+      "specialAttack": 105,
+      "specialDefense": 75,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 525
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "制造肉眼不可见的障壁时，黑珠会发出妖异的光辉。从它身上脱落的胡须是用来制作温暖冬衣的实用原料。",
+        "zhHant": "製造肉眼不可見的障壁時，黑珠會發出妖異的光輝。從牠身上脫落的鬍鬚是用來製作溫暖冬衣的實用原料。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "惊角鹿",
+        "sprite": "234Stantler",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "诡角鹿",
+        "sprite": "899Wyrdeer",
+        "types": [
+          "normal",
+          "psychic"
+        ],
+        "typeNames": [
+          "一般",
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Movetimes",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "899Wyrdeer Dream.png",
+    "899Wyrdeer Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 103,
+      "attack": 105,
+      "defense": 72,
+      "specialAttack": 105,
+      "specialDefense": 75,
+      "speed": 65
+    },
+    "baseStatTotal": 525,
+    "abilityPool": [
+      "威嚇",
+      "察覺",
+      "食草"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "诡角鹿",
+    "sourceName": "0899-wyrdeer.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

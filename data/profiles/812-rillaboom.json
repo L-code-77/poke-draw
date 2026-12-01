@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "rillaboom",
+  "nationalDex": 812,
+  "pageTitle": "轰擂金刚猩",
+  "names": {
+    "zh": "轰擂金刚猩",
+    "ja": "ゴリランダー",
+    "en": "Rillaboom"
+  },
+  "category": "鼓手宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 2.1,
+  "weightKg": 90,
+  "abilities": [
+    {
+      "name": "茂盛",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "青草制造者",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陸上",
+    "植物"
+  ],
+  "catchRate": 45,
+  "baseExperience": 265,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "绿",
+  "summary": "轰擂金刚猩进化后皮肤的颜色更深，手上拿的木棒也变成了两根“鼓棒”和一个“树桩鼓”，头上也长出了像树丛一样的毛。超极巨化的轰擂金刚猩的身体随着“树桩鼓”长在了一起，“树桩鼓”也长成了架子鼓的模样，身上长出的四根藤蔓像是手臂一样操控着木棒。",
+  "baseStats": {
+    "values": {
+      "hp": 100,
+      "attack": 125,
+      "defense": 90,
+      "specialAttack": 60,
+      "specialDefense": 70,
+      "speed": 85
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 530
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "能够通过打鼓来控制特别的树桩中的力量，操纵树根进行战斗。",
+        "zhHant": "能夠透過打鼓來控制特別的樹樁中的力量，操縱樹根進行戰鬥。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "打鼓技巧最高超的那一只会成为首领。性情温和，重视族群的和谐相处。",
+        "zhHant": "打鼓技巧最高超的那一隻會成為首領。性情溫和，重視族群的和諧相處。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "虽然拥有温和的性格，但绝不放过扰乱和谐者，会严格训导至其反省为止。",
+        "zhHant": "性情溫和，但對於擾亂和諧的傢伙是絕不輕饒，會嚴格指正直到對方反省為止。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "当首领遇到挑战者时，就会开始打鼓对决，胜者会成为族群的首领。",
+        "zhHant": "當轟擂金剛猩挑戰首領時，雙方就會以擊鼓來對決，勝者會成為群體的新首領。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "敲音猴",
+        "sprite": "810Grookey",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "啪咚猴",
+        "sprite": "811Thwackey",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "轰擂金刚猩",
+        "sprite": "812Rillaboom",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "rillaboom-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Wei Chyr的轰擂金刚猩",
+      "levelText": "50",
+      "originalTrainer": "Wei Chyr",
+      "games": "SV",
+      "region": "所有版本",
+      "period": "2025年4月19日~2025年7月31日",
+      "details": "雄性，携带讲究头带",
+      "contextLabels": [
+        "草"
+      ],
+      "fields": [
+        "Wei Chyr的轰擂金刚猩",
+        "50",
+        "Wei Chyr",
+        "SV",
+        "所有版本",
+        "2025年4月19日~2025年7月31日",
+        "雄性，携带讲究头带"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "rillaboom-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的轰擂金刚猩",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年7月28日~2023年7月31日\n2023年8月4日~2023年8月7日\n2026年6月5日～2026年6月12日",
+      "details": "雄性，爽朗，青草制造者\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "草",
+        "草"
+      ],
+      "fields": [
+        "SV",
+        "最强的轰擂金刚猩",
+        "一般",
+        "2023年7月28日~2023年7月31日\n2023年8月4日~2023年8月7日\n2026年6月5日～2026年6月12日",
+        "雄性，爽朗，青草制造者\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "812Rillaboom.png",
+    "812Rillaboom-Gigantamax.png",
+    "812Rillaboom Dream.png",
+    "812Rillaboom Dream 1.png",
+    "812Rillaboom Dream 2.png",
+    "812Rillaboom Dream 3.png",
+    "812Rillaboom Dream 4.png",
+    "812Rillaboom Dream 5.png",
+    "812Rillaboom Dream 6.png",
+    "812Rillaboom-Gigantamax Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 100,
+      "attack": 125,
+      "defense": 90,
+      "specialAttack": 60,
+      "specialDefense": 70,
+      "speed": 85
+    },
+    "baseStatTotal": 530,
+    "abilityPool": [
+      "茂盛",
+      "青草制造者"
+    ],
+    "speciesTags": [
+      "gigantamax",
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "轰擂金刚猩",
+    "sourceName": "0812-rillaboom.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

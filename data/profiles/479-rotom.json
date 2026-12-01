@@ -1,0 +1,380 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "rotom",
+  "nationalDex": 479,
+  "pageTitle": "洛托姆",
+  "names": {
+    "zh": "洛托姆",
+    "ja": "ロトム",
+    "en": "Rotom"
+  },
+  "category": "等离子宝可梦",
+  "types": [
+    "electric",
+    "ghost"
+  ],
+  "typeNames": [
+    "电",
+    "幽灵"
+  ],
+  "heightM": 0.3,
+  "weightKg": 0.3,
+  "abilities": [
+    {
+      "name": "飘浮",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "不定形"
+  ],
+  "catchRate": 45,
+  "baseExperience": 132,
+  "eggCycles": 20,
+  "genderCode": 255,
+  "color": "红",
+  "summary": "洛托姆的身體由等离子組成。橘色的身體是它的核心，外面有藍色半透明的等离子包圍，可以實體化作為洛托姆的雙手。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 50,
+      "defense": 77,
+      "specialAttack": 95,
+      "specialDefense": 77,
+      "speed": 91
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 440
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "身体由等离子构成。因潜入电器中搞恶作剧而闻名。",
+        "zhHant": "身體是由等離子構成。以會躲進電器裡搗亂而聞名。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "如同电一般的身体能够进入到一部分机器里，并将其作为躯体来恶作剧。",
+        "zhHant": "如同電一般的身體能進到一部分的機器裡，並用其作為身體來惡作劇。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "作为驱动特殊马达的动力能源而被长期研究的宝可梦。",
+        "zhHant": "被當作驅動特殊馬達的動力源，而被長期研究的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "如同电一般的身体能够进入到一部分机器里，并将其作为躯体来恶作剧。",
+        "zhHant": "如同電一般的身體能進到一部分的機器裡，並用其作為身體來惡作劇。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "如同电一般的身体能够进入到一部分机器里，并将其作为躯体来恶作剧。",
+        "zhHant": "如同電一般的身體能進到一部分的機器裡，並用其作為身體來惡作劇。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "作为驱动特殊马达的动力能源而被长期研究的宝可梦。",
+        "zhHant": "被當作驅動特殊馬達的動力源，而被長期研究的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "身体由等离子构成。因潜入电器中搞恶作剧而闻名。",
+        "zhHant": "身體是由等離子構成。以會躲進電器裡搗亂而聞名。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "作为驱动特殊马达的动力能源而被长期研究的宝可梦。",
+        "zhHant": "被當作驅動特殊馬達的動力源，而被長期研究的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "身体由等离子构成。因潜入电器中搞恶作剧而闻名。",
+        "zhHant": "身體是由等離子構成。以會躲進電器裡搗亂而聞名。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "某位少年的发明促使人们开始制造各种活用洛托姆的机器。",
+        "zhHant": "某位少年的發明促使人們開始製造各種活用洛托姆的機器。",
+        "plain": "（洛托姆的样子）（加热洛托姆）（清洗洛托姆）（结冰洛托姆）（旋转洛托姆）（切割洛托姆）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会用由离子构成的身体潜入各种各样的机器里。最喜欢恶作剧吓人。",
+        "zhHant": "會用等離子構成的身體潛入各式各樣的機器裡。最喜歡惡作劇嚇人。",
+        "plain": "（洛托姆的样子）（加热洛托姆）（清洗洛托姆）（结冰洛托姆）（旋转洛托姆）（切割洛托姆）"
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "身体由等离子构成。因潜入电器中搞恶作剧而闻名。",
+        "zhHant": "身體是由等離子構成。以會躲進電器裡搗亂而聞名。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "看来像是靠电能运作的灵魂，怪异至极的宝可梦。天生聪慧，但喜欢恶作剧，需小心应付。",
+        "zhHant": "看來像是靠電能動作的靈魂，怪異至極的寶可夢。天性聰穎但喜歡惡作劇，需小心應付。",
+        "plain": "（洛托姆的样子）（加热洛托姆）（清洗洛托姆）（结冰洛托姆）（旋转洛托姆）（切割洛托姆）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "如同电一般的身体能够进入到一部分机器里，并将其作为躯体来恶作剧。",
+        "zhHant": "如同電一般的身體能進到一部分的機器裡，並用其作為身體來惡作劇。",
+        "plain": "（加热洛托姆）（清洗洛托姆）（结冰洛托姆）（旋转洛托姆）（切割洛托姆）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "作为驱动特殊马达的动力能源而被长期研究的宝可梦。",
+        "zhHant": "被當作驅動特殊馬達的動力源，而被長期研究的寶可夢。",
+        "plain": "（加热洛托姆）（清洗洛托姆）（结冰洛托姆）（旋转洛托姆）（切割洛托姆）"
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "身体由等离子构成。因潜入电器中搞恶作剧而闻名。",
+        "zhHant": "身體是由等離子構成。以會躲進電器裡搗亂而聞名。",
+        "plain": "（加热洛托姆）（清洗洛托姆）（结冰洛托姆）（旋转洛托姆）（切割洛托姆）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "洛托姆",
+        "sprite": "479Rotom",
+        "types": [
+          "electric",
+          "ghost"
+        ],
+        "typeNames": [
+          "电",
+          "幽灵"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "rotom-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "大木博士的洛托姆",
+      "levelText": "10",
+      "originalTrainer": "オーキド",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2013年8月10日~2013年9月6日",
+      "details": "顽皮，飘浮",
+      "contextLabels": [
+        "电",
+        "幽灵"
+      ],
+      "fields": [
+        "大木博士的洛托姆",
+        "10",
+        "オーキド",
+        "BWB2W2",
+        "日版",
+        "2013年8月10日~2013年9月6日",
+        "顽皮，飘浮"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "rotom-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "TRETTA的洛托姆",
+      "levelText": "10",
+      "originalTrainer": "トレッタ",
+      "games": "XY",
+      "region": "日版",
+      "period": "2014年10月15日~2014年12月",
+      "details": "飘浮，部分具备宝可梦TRETTA的店铺",
+      "contextLabels": [
+        "电",
+        "幽灵"
+      ],
+      "fields": [
+        "TRETTA的洛托姆",
+        "10",
+        "トレッタ",
+        "XY",
+        "日版",
+        "2014年10月15日~2014年12月",
+        "飘浮，部分具备宝可梦TRETTA的店铺"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "rotom-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "LINE的洛托姆",
+      "levelText": "10",
+      "originalTrainer": "ククイ",
+      "games": "USUM",
+      "region": "日版",
+      "period": "2017年11月17日~2018年4月30日",
+      "details": "飘浮",
+      "contextLabels": [
+        "电",
+        "幽灵"
+      ],
+      "fields": [
+        "LINE的洛托姆",
+        "10",
+        "ククイ",
+        "USUM",
+        "日版",
+        "2017年11月17日~2018年4月30日",
+        "飘浮"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "rotom-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "GTS交换成功纪念的洛托姆",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "HOME",
+      "region": "所有版本",
+      "period": "2020年2月12日~达成条件后一个月",
+      "details": "胆小，飘浮",
+      "contextLabels": [
+        "电",
+        "幽灵"
+      ],
+      "fields": [
+        "GTS交换成功纪念的洛托姆",
+        "5",
+        "主角",
+        "HOME",
+        "所有版本",
+        "2020年2月12日~达成条件后一个月",
+        "胆小，飘浮"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "479Rotom.png",
+    "479Rotom-Heat.png",
+    "479Rotom-Wash.png",
+    "479Rotom-Frost.png",
+    "479Rotom-Fan.png",
+    "479Rotom-Mow.png",
+    "479Rotom Dream.png",
+    "479Rotom Dream 1.png",
+    "479Rotom Dream 2.png",
+    "479Rotom Dream 3.png",
+    "479Rotom phone Dream.png",
+    "479Rotom-Fan Dream.png",
+    "479Rotom-Fan Dream 1.png",
+    "479Rotom-Fan Dream 2.png",
+    "479Rotom-Frost Dream.png",
+    "479Rotom-Frost Dream 1.png",
+    "479Rotom-Frost Dream 2.png",
+    "479Rotom-Heat Dream.png",
+    "479Rotom-Heat Dream 1.png",
+    "479Rotom-Heat Dream 2.png",
+    "479Rotom-Mow Dream.png",
+    "479Rotom-Mow Dream 1.png",
+    "479Rotom-Mow Dream 2.png",
+    "479Rotom-Wash Dream.png",
+    "479Rotom-Wash Dream 1.png",
+    "479Rotom-Wash Dream 2.png",
+    "479Rotom-Wash Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 50,
+      "defense": 77,
+      "specialAttack": 95,
+      "specialDefense": 77,
+      "speed": 91
+    },
+    "baseStatTotal": 440,
+    "abilityPool": [
+      "飘浮"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "洛托姆",
+    "sourceName": "0479-rotom.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

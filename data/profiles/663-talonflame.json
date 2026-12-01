@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "talonflame",
+  "nationalDex": 663,
+  "pageTitle": "烈箭鹰",
+  "names": {
+    "zh": "烈箭鷹",
+    "ja": "ファイアロー",
+    "en": "Talonflame"
+  },
+  "category": "烈火宝可梦",
+  "types": [
+    "fire",
+    "flying"
+  ],
+  "typeNames": [
+    "火",
+    "飛行"
+  ],
+  "heightM": 1.2,
+  "weightKg": 24.5,
+  "abilities": [
+    {
+      "name": "火焰之躯",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "疾风之翼",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 45,
+  "baseExperience": 175,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "烈箭鹰头上的红色羽毛高高翘起，眼周的羽毛变成了黑色。牠的喙是黑色的，与头部连接的部分则为黄色。它的背部呈红色，腹部以灰白色为主，上面还分布着红色的细小花纹。牠的尾羽变得更长，并在中间分开。上面有三条\"V\"字形的花纹。细看则可观察到牠的翼尖、背部和腹部两种颜色羽毛交界处的花纹和火焰的形状有几分相似。",
+  "baseStats": {
+    "values": {
+      "hp": 78,
+      "attack": 81,
+      "defense": 71,
+      "specialAttack": 74,
+      "specialDefense": 69,
+      "speed": 126
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 499
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "因激烈的战斗而兴奋的话，会从全身的羽毛缝隙里喷出火花飞行。",
+        "zhHant": "因激烈的戰鬥感到興奮時，會從全身的羽毛間隙噴出火花飛行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "袭击猎物的时候，时速达到５００公里。用猛烈的脚踢了结对手。",
+        "zhHant": "襲擊獵物時的速度可達時速５００公里。用猛烈的腳踢解決對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "因激烈的战斗而兴奋的话，会从全身的羽毛缝隙里喷出火花飞行。",
+        "zhHant": "因激烈的戰鬥感到興奮時，會從全身的羽毛間隙噴出火花飛行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "袭击猎物的时候，时速达到５００公里。用猛烈的脚踢了结对手。",
+        "zhHant": "襲擊獵物時的速度可達時速５００公里。用猛烈的腳踢解決對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "喜欢吃的是长翅鸥和小笃儿。会施展猛烈的踢腿，用锐利的爪子牢牢抓住。",
+        "zhHant": "喜歡吃長翅鷗和小篤兒。會對獵物施展猛烈的踢腿，再用銳利的爪子牢牢抓住。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "从翅膀的缝隙里喷出火花，同时以５００公里的时速呈一直线冲向猎物。",
+        "zhHant": "從翅膀的縫隙裡噴出火花，同時以５００公里的時速直線衝向獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "羽毛很结实，连火都烧不穿。过去的消防员服就是用烈箭鹰的羽毛做成的。",
+        "zhHant": "羽毛很結實而且能夠防火。在過去消防隊員的制服是用烈箭鷹的羽毛製成的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "鸟宝可梦是它的主要猎物。用迅速接近后的强力踢将对方打落到地面。",
+        "zhHant": "主要的獵物是鳥寶可夢。會急速接近對手，然後用猛烈的腳踢把對手擊落到地面。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "主要以鸟宝可梦为食。会从羽毛的缝隙里喷出火花来威吓对手。",
+        "zhHant": "主要的獵物是鳥寶可夢。會從羽毛的縫隙裡噴出火花威嚇對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会以５００公里的时速进行突击。不给猎物留下逃跑的机会，直接以猛烈的踢击将其解决。",
+        "zhHant": "會以時速５００公里的速度進行突擊。對手連逃跑都來不及就被牠猛烈的腳踢給解決了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "它的飞行能力数一数二。能够抓着１００公斤以上的猎物轻轻松松地飞来飞去。",
+        "zhHant": "飛行能力數一數二。能夠攫著１００公斤以上的獵物輕輕鬆鬆地飛來飛去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "一旦兴奋就会从羽毛的空隙间喷出火花。它的羽毛不会烧焦，因此会被当成防火材料使用。",
+        "zhHant": "一旦興奮就會從羽毛間噴出火花。不會燒焦的羽毛會被當成防火材利用。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "因激烈的战斗而兴奋的话，会从全身的羽毛缝隙里喷出火花飞行。",
+        "zhHant": "因激烈的戰鬥感到興奮時，會從全身的羽毛間隙噴出火花飛行。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小箭雀",
+        "sprite": "661Fletchling",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "火箭雀",
+        "sprite": "662Fletchinder",
+        "types": [
+          "fire",
+          "flying"
+        ],
+        "typeNames": [
+          "火",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 17,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "烈箭鹰",
+        "sprite": "663Talonflame",
+        "types": [
+          "fire",
+          "flying"
+        ],
+        "typeNames": [
+          "火",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "talonflame-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ナーク的烈箭鹰",
+      "levelText": "50",
+      "originalTrainer": "ナーク",
+      "games": "SV",
+      "region": "所有版本",
+      "period": "2024年6月1日~2024年6月2日",
+      "details": "雄性，疾风之翼",
+      "contextLabels": [
+        "火",
+        "飞行"
+      ],
+      "fields": [
+        "ナーク的烈箭鹰",
+        "50",
+        "ナーク",
+        "SV",
+        "所有版本",
+        "2024年6月1日~2024年6月2日",
+        "雄性，疾风之翼"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "663Talonflame Dream.png",
+    "663Talonflame Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 78,
+      "attack": 81,
+      "defense": 71,
+      "specialAttack": 74,
+      "specialDefense": 69,
+      "speed": 126
+    },
+    "baseStatTotal": 499,
+    "abilityPool": [
+      "火焰之躯",
+      "疾风之翼"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "烈箭鹰",
+    "sourceName": "0663-talonflame.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

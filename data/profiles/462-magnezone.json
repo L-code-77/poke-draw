@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "magnezone",
+  "nationalDex": 462,
+  "pageTitle": "自爆磁怪",
+  "names": {
+    "zh": "自爆磁怪",
+    "ja": "ジバコイル",
+    "en": "Magnezone"
+  },
+  "category": "磁场宝可梦",
+  "types": [
+    "electric",
+    "steel"
+  ],
+  "typeNames": [
+    "电",
+    "钢"
+  ],
+  "heightM": 1.2,
+  "weightKg": 180,
+  "abilities": [
+    {
+      "name": "磁力",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "结实",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "分析",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 30,
+  "baseExperience": 211,
+  "eggCycles": 20,
+  "genderCode": 255,
+  "color": "灰",
+  "summary": "自爆磁怪的身体呈灰色。牠能够在空中漂浮而不接触地面。其躯体中间的红色眼睛外观近似装饰性花纹，实际具备视觉功能并且可以转动，但不具备情感表达能力。两侧肩上的圆形眼睛则表现出更为明显的生物意识。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 70,
+      "defense": 115,
+      "specialAttack": 130,
+      "specialDefense": 90,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 535
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "由受到特殊磁场影响的三合一磁怪进化而来。从３个组件中放出磁力。",
+        "zhHant": "由受到特殊磁場影響的三合一磁怪進化而來。會從３個組件放出磁力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "有集团曾经试图用科学的力量让自爆磁怪进化，但是以失败告终。"
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "在特殊磁场的影响下，三合一磁怪的分子构造被重组，从而进化成了自爆磁怪。",
+        "zhHant": "在特殊磁場的影響下，三合一磁怪的分子構造受到重組，從而進化成了自爆磁怪。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "有集团曾经试图用科学的力量让自爆磁怪进化，但是以失败告终。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "有时会放出过强的磁力，使自爆磁怪之间互相吸引，变得动弹不得。",
+        "zhHant": "有時會放出過於強烈的磁力，使自爆磁怪間互相吸住，變得無法動彈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "有时会放出过强的磁力，使自爆磁怪之间互相吸引，变得动弹不得。",
+        "zhHant": "有時會放出過於強烈的磁力，使自爆磁怪間互相吸住，變得無法動彈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "由受到特殊磁场影响的三合一磁怪进化而来。从３个组件中放出磁力。",
+        "zhHant": "由受到特殊磁場影響的三合一磁怪進化而來。會從３個組件放出磁力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "有时会放出过强的磁力，使自爆磁怪之间互相吸引，变得动弹不得。",
+        "zhHant": "有時會放出過於強烈的磁力，使自爆磁怪間互相吸住，變得無法動彈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "由受到特殊磁场影响的三合一磁怪进化而来。从３个组件中放出磁力。",
+        "zhHant": "由受到特殊磁場影響的三合一磁怪進化而來。會從３個組件放出磁力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "从３个组件中放出磁力。经常有把飞向夜空的自爆磁怪错看成ＵＦＯ的报告。",
+        "zhHant": "從３個組件中放出磁力。經常出現把飛上夜空的自爆磁怪錯看成ＵＦＯ的報告。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "据说会一边在空中来回飞行，一边发送怪异电波和接收未知电波。",
+        "zhHant": "據說會一邊發送怪異電波一邊在空中四處飛行，接收未知的電波。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "用雷达监视着自己的领地。一旦发现入侵者，就会立即用破坏光线惩治。",
+        "zhHant": "用雷達監視著自己的地盤。一旦發現入侵者，就會立刻用破壞光線來解決對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "直至今日仍有人们相信它是来自宇宙的。会释放出强力的磁力。",
+        "zhHant": "至今仍然有人相信牠來自宇宙。會釋放出強大的磁力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "据说它通过头部的天线接收来自宇宙的电波，受到未知对象的操控。",
+        "zhHant": "據說牠頭上的天線會接收來自宇宙的電波，讓牠被未知的對象控制。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "人们认为，它是因为受到特殊磁场的影响，身体的分子构造发生了变化，才进化成这样的。",
+        "zhHant": "人們認為牠是受到特殊磁場的影響，導致身體的分子結構發生變化才進化的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "由受到特殊磁场影响的三合一磁怪进化而来。从３个组件中放出磁力。",
+        "zhHant": "由受到特殊磁場影響的三合一磁怪進化而來。會從３個組件放出磁力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "考察结果显示，它的进化是分子构造受特殊磁场影响后发生改变所致。会从独角向天空发射神秘的电波。",
+        "zhHant": "考察結果顯示，牠的進化是分子構造受特殊磁場影響後發生改變所致。會從獨角向天空發射神秘的電波。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "据说会在空中来回飞行，一边发送怪异电波一边接收未知电波。",
+        "zhHant": "據說會一邊發送怪異電波一邊在空中四處飛行，接收未知的電波。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "在特殊磁场的影响下，三合一磁怪的分子构造被重组，从而进化成了自爆磁怪。",
+        "zhHant": "在特殊磁場的影響下，三合一磁怪的分子構造受到重組，從而進化成了自爆磁怪。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小磁怪",
+        "sprite": "081Magnemite",
+        "types": [
+          "electric",
+          "steel"
+        ],
+        "typeNames": [
+          "电",
+          "钢"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "三合一磁怪",
+        "sprite": "082Magneton",
+        "types": [
+          "electric",
+          "steel"
+        ],
+        "typeNames": [
+          "电",
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "自爆磁怪",
+        "sprite": "462Magnezone",
+        "types": [
+          "electric",
+          "steel"
+        ],
+        "typeNames": [
+          "电",
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Location",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "462Magnezone Dream.png",
+    "462Magnezone Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 70,
+      "defense": 115,
+      "specialAttack": 130,
+      "specialDefense": 90,
+      "speed": 60
+    },
+    "baseStatTotal": 535,
+    "abilityPool": [
+      "磁力",
+      "结实",
+      "分析"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "自爆磁怪",
+    "sourceName": "0462-magnezone.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

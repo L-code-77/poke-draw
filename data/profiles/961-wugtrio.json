@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "wugtrio",
+  "nationalDex": 961,
+  "pageTitle": "三海地鼠",
+  "names": {
+    "zh": "三海地鼠",
+    "ja": "ウミトリオ",
+    "en": "Wugtrio"
+  },
+  "category": "糯鳗宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 1.2,
+  "weightKg": 5.4,
+  "abilities": [
+    {
+      "name": "黏滑",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "胆怯",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "沙隐",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中3"
+  ],
+  "catchRate": 50,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "它是鱼宝可梦的一种。曾经也有人认为它是三地鼠的地区形态。不同于外表，它性格很粗暴。会用长长的身体勒住猎物，然后将其拖进自己的巢穴里。\n{|class=\"bd-水 bgl-水 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-水 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-水 bw-2\"|64px||class=\"bgwhite roundy bl-水 bw-2\"|64px||class=\"bgwhite roundy bl-水 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 35,
+      "attack": 100,
+      "defense": 50,
+      "specialAttack": 50,
+      "specialDefense": 70,
+      "speed": 120
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 425
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "不同于外表，它性格很粗暴。会用长长的身体勒住猎物，然后将其拖进自己的巢穴里。",
+        "zhHant": "有別於外表，性格非常粗暴。會用長長的身體勒緊獵物，然後拖進自己的巢穴裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "鱼宝可梦的一种。曾经也有人认为它是三地鼠的地区形态。",
+        "zhHant": "魚寶可夢的一種。曾經也有人認為牠是三地鼠的地區形態。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "海地鼠",
+        "sprite": "960Wiglett",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "三海地鼠",
+        "sprite": "961Wugtrio",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 26,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "961Wugtrio Dream.png",
+    "961Wugtrio Dream 1.png",
+    "961Wugtrio Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 35,
+      "attack": 100,
+      "defense": 50,
+      "specialAttack": 50,
+      "specialDefense": 70,
+      "speed": 120
+    },
+    "baseStatTotal": 425,
+    "abilityPool": [
+      "黏滑",
+      "胆怯",
+      "沙隐"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "三海地鼠",
+    "sourceName": "0961-wugtrio.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "silvally",
+  "nationalDex": 773,
+  "pageTitle": "银伴战兽",
+  "names": {
+    "zh": "银伴战兽",
+    "ja": "シルヴァディ",
+    "en": "Silvally"
+  },
+  "category": "人工宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 2.3,
+  "weightKg": 100.5,
+  "abilities": [
+    {
+      "name": "ＡＲ系统",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 3,
+  "baseExperience": 114,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "灰",
+  "summary": "属性：空遇到值得信頼的同伴后，因为与伙伴间深厚的牵绊让蕴藏在自己体内的力量觉醒，依靠自己的意志力破坏了束缚的面具。银伴战兽从沉重的面罩里被解放出来，速度大幅提升。这个名字是由第一个让属性：空进化成这个样子的少年来取的。它有着类似鸟类的头部，头顶的部位类似鸟类的翅膀，而身体的部分则看起来像是兽类，尾巴则看起来是鱼类的尾巴，让其看起来就像是几种生物分别组合在一起一样。",
+  "baseStats": {
+    "values": {
+      "hp": 95,
+      "attack": 95,
+      "defense": 95,
+      "specialAttack": 95,
+      "specialDefense": 95,
+      "speed": 95
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 570
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "因为与同伴之间的信赖而觉醒。发挥自由变换属性的能力进行战斗。",
+        "zhHant": "因為與同伴之間的信賴而覺醒。發揮自由變換屬性的能力進行戰鬥。",
+        "plain": "（属性：一般）（其他形态）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "这个名字是由第一个让“属性：空”进化成这个样子的少年来取的。",
+        "zhHant": "這個名字是由第一個讓「屬性：空」進化成這個樣子的少年所取名的。",
+        "plain": "（属性：一般）（其他形态）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "觉醒进化后的样子。从沉重的面罩里被解放出来，速度大幅提升。",
+        "zhHant": "覺醒進化之後的模樣。從沉重的面罩中獲得解放，速度大幅提升。",
+        "plain": "（属性：一般）（其他形态）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "能够破坏控制面罩，是因为通过与同伴的牵绊而获得了强大的精神力。",
+        "zhHant": "之所以能破壞控制面罩，是因為牠透過與夥伴的羈絆，獲得了強大的精神力。",
+        "plain": "（属性：一般）（其他形态）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "与伙伴间深厚的牵绊让蕴藏在自己体内的力量觉醒。可以随意改变属性。",
+        "zhHant": "與夥伴間深厚的牽絆讓蘊藏在自己體內的力量覺醒。可以隨意改變屬性。",
+        "plain": "（属性：一般）（属性：战斗）（属性：飞翔）（属性：毒）（属性：大地）（属性：岩石）（属性：虫子）（属性：幽灵）（属性：钢铁）（属性：火焰）（属性：清水）（属性：青草）（属性：电子）（属性：精神）（属性：冰雪）（属性：龙）（属性：黑暗）（属性：妖精）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "与所信赖的训练家之间的牵绊是解放它真正力量的最后一个要素。",
+        "zhHant": "與所信賴的訓練家之間的牽絆是解放牠真正力量的最後一個要素。",
+        "plain": "（属性：一般）（属性：战斗）（属性：飞翔）（属性：毒）（属性：大地）（属性：岩石）（属性：虫子）（属性：幽灵）（属性：钢铁）（属性：火焰）（属性：清水）（属性：青草）（属性：电子）（属性：精神）（属性：冰雪）（属性：龙）（属性：黑暗）（属性：妖精）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "属性：空",
+        "sprite": "772Type Null",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "银伴战兽",
+        "sprite": "773Silvally",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "silvally-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "散发光芒的银伴战兽",
+      "levelText": "100",
+      "originalTrainer": "エーテル\n에테르\nAether\nÆther",
+      "games": "SM",
+      "region": "所有版本",
+      "period": "2017年9月22日~2017年11月16日\n2017年9月22日~2017年12月16日\n2017年10月14日~2017年11月30日\n2017年10月23日~2017年11月13日\n2017年11月3日~2017年11月16日",
+      "details": "异色，携带金色王冠",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "散发光芒的银伴战兽",
+        "100",
+        "エーテル\n에테르\nAether\nÆther",
+        "SM",
+        "所有版本",
+        "2017年9月22日~2017年11月16日\n2017年9月22日~2017年12月16日\n2017年10月14日~2017年11月30日\n2017年10月23日~2017年11月13日\n2017年11月3日~2017年11月16日",
+        "异色，携带金色王冠"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "773Silvally Dream.png",
+    "773Silvally Dream 1.png",
+    "773Silvally Dream Fighting.png",
+    "773Silvally Dream Flying.png",
+    "773Silvally Dream Poison.png",
+    "773Silvally Dream Ground.png",
+    "773Silvally Dream Rock.png",
+    "773Silvally Dream Bug.png",
+    "773Silvally Dream Ghost.png",
+    "773Silvally Dream Steel.png",
+    "773Silvally Dream Fire.png",
+    "773Silvally Dream Water.png",
+    "773Silvally Dream Grass.png",
+    "773Silvally Dream Electric.png",
+    "773Silvally Dream Psychic.png",
+    "773Silvally Dream Ice.png",
+    "773Silvally Dream Dragon.png",
+    "773Silvally Dream Dark.png",
+    "773Silvally Dream Fairy.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 95,
+      "attack": 95,
+      "defense": 95,
+      "specialAttack": 95,
+      "specialDefense": 95,
+      "speed": 95
+    },
+    "baseStatTotal": 570,
+    "abilityPool": [
+      "ＡＲ系统"
+    ],
+    "speciesTags": [
+      "legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "银伴战兽",
+    "sourceName": "0773-silvally.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

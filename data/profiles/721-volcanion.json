@@ -1,0 +1,298 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "volcanion",
+  "nationalDex": 721,
+  "pageTitle": "波尔凯尼恩",
+  "names": {
+    "zh": "波爾凱尼恩",
+    "ja": "ボルケニオン",
+    "en": "Volcanion"
+  },
+  "category": "蒸汽宝可梦",
+  "types": [
+    "fire",
+    "water"
+  ],
+  "typeNames": [
+    "火",
+    "水"
+  ],
+  "heightM": 1.7,
+  "weightKg": 195,
+  "abilities": [
+    {
+      "name": "储水",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 3,
+  "baseExperience": 270,
+  "eggCycles": 121,
+  "genderCode": 255,
+  "color": "褐",
+  "summary": "波爾凱尼恩兩隻粗長的手臂平時合閉在一起時看起来就像拱形門，連接着旺盛燃燒的真紅身體。不斷集中力量於手臂，當手臂張開的時候就會解放出能炸平一座山的能量。它曾用这股力量創造出人類生活的平原，因而在卡洛斯地区西南方流传着波尔凯尼恩建国的传说。波爾凱尼恩没有性别。",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 110,
+      "defense": 120,
+      "specialAttack": 130,
+      "specialDefense": 90,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 600
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "喷出水蒸气，用浓雾隐藏自己。据说住在人类不会进入的山里。",
+        "zhHant": "噴出水蒸氣，用濃霧隱藏自己。據說住在渺無人煙的山裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "从背上的手臂里喷射出体内的水蒸气。有着把整座山一下子吹飞的威力。",
+        "zhHant": "從背上的手臂噴出體內的水蒸氣。有著將整座山轟飛的威力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "喷出水蒸气，用浓雾隐藏自己。据说住在人类不会进入的山里。",
+        "zhHant": "噴出水蒸氣，用濃霧隱藏自己。據說住在渺無人煙的山裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "从背上的手臂里喷射出体内的水蒸气。有着把整座山一下子吹飞的威力。",
+        "zhHant": "從背上的手臂噴出體內的水蒸氣。有著將整座山轟飛的威力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "从背上的手臂里喷射出体内的水蒸气。有着把整座山一下子吹飞的威力。",
+        "zhHant": "從背上的手臂噴出體內的水蒸氣。有著將整座山轟飛的威力。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "波尔凯尼恩",
+        "sprite": "721Volcanion",
+        "types": [
+          "fire",
+          "water"
+        ],
+        "typeNames": [
+          "火",
+          "水"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "volcanion-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "M19的波尔凯尼恩",
+      "levelText": "70",
+      "originalTrainer": "ネーベル",
+      "games": "XYORAS",
+      "region": "所有版本",
+      "period": "2016年4月16日~2016年9月30日\n2016年11月18日~2016年12月15日\n2016年11月12日~2017年1月25日\n2016年12月22日~2017年2月28日\n2017年1月21日~2017年2月28日",
+      "details": "携带愤怒馒头",
+      "contextLabels": [
+        "火",
+        "水"
+      ],
+      "fields": [
+        "M19的波尔凯尼恩",
+        "70",
+        "ネーベル",
+        "XYORAS",
+        "所有版本",
+        "2016年4月16日~2016年9月30日\n2016年11月18日~2016年12月15日\n2016年11月12日~2017年1月25日\n2016年12月22日~2017年2月28日\n2017年1月21日~2017年2月28日",
+        "携带愤怒馒头"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "volcanion-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "游戏店的波尔凯尼恩",
+      "levelText": "70",
+      "originalTrainer": "Helen",
+      "games": "XYORAS",
+      "region": "美欧澳版",
+      "period": "2016年10月10日~2016年10月31日\n2016年10月1日~2017年1月31日\n2016年10月11日~2017年10月31日",
+      "details": "携带突击背心",
+      "contextLabels": [
+        "火",
+        "水"
+      ],
+      "fields": [
+        "游戏店的波尔凯尼恩",
+        "70",
+        "Helen",
+        "XYORAS",
+        "美欧澳版",
+        "2016年10月10日~2016年10月31日\n2016年10月1日~2017年1月31日\n2016年10月11日~2017年10月31日",
+        "携带突击背心"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "volcanion-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收服挑战活动#收服挑战的波尔凯尼恩|收服挑战的波尔凯尼恩",
+      "levelText": "60",
+      "originalTrainer": "ゲッチャレ\n어드벤처",
+      "games": "SWSH",
+      "region": "日韩版",
+      "period": "2020年11月20日~2021年4月30日\n2021年4月26日~2021年9月30日",
+      "details": null,
+      "contextLabels": [
+        "火",
+        "水"
+      ],
+      "fields": [
+        "收服挑战活动#收服挑战的波尔凯尼恩|收服挑战的波尔凯尼恩",
+        "60",
+        "ゲッチャレ\n어드벤처",
+        "SWSH",
+        "日韩版",
+        "2020年11月20日~2021年4月30日\n2021年4月26日~2021年9月30日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "volcanion-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "幻之宝可梦配送活动#幻之宝可梦配送的波尔凯尼恩|幻之宝可梦配送的波尔凯尼恩",
+      "levelText": "60",
+      "originalTrainer": "Mythical22",
+      "games": "SWSH",
+      "region": "美欧澳版",
+      "period": "2022年9月8日~2022年9月30日\n2022年10月16日~2022年10月29日\n2022年10月21日~2022年11月18日",
+      "details": null,
+      "contextLabels": [
+        "火",
+        "水"
+      ],
+      "fields": [
+        "幻之宝可梦配送活动#幻之宝可梦配送的波尔凯尼恩|幻之宝可梦配送的波尔凯尼恩",
+        "60",
+        "Mythical22",
+        "SWSH",
+        "美欧澳版",
+        "2022年9月8日~2022年9月30日\n2022年10月16日~2022年10月29日\n2022年10月21日~2022年11月18日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "volcanion-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "软件图鉴完成纪念的波尔凯尼恩",
+      "levelText": "50",
+      "originalTrainer": "HOME",
+      "games": "HOME",
+      "region": "所有版本",
+      "period": "2026年4月27日~达成条件后",
+      "details": "异色",
+      "contextLabels": [
+        "火",
+        "水"
+      ],
+      "fields": [
+        "软件图鉴完成纪念的波尔凯尼恩",
+        "50",
+        "HOME",
+        "HOME",
+        "所有版本",
+        "2026年4月27日~达成条件后",
+        "异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "721Volcanion Dream.png",
+    "721Volcanion Dream 1.png",
+    "721Volcanion Dream 2.png",
+    "721Volcanion Dream 3.png",
+    "721Volcanion Dream 4.png",
+    "721Volcanion Dream 5.png",
+    "721Volcanion Dream 6.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 110,
+      "defense": 120,
+      "specialAttack": 130,
+      "specialDefense": 90,
+      "speed": 70
+    },
+    "baseStatTotal": 600,
+    "abilityPool": [
+      "储水"
+    ],
+    "speciesTags": [
+      "mythical",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "波尔凯尼恩",
+    "sourceName": "0721-volcanion.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

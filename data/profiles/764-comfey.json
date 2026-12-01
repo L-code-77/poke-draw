@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "comfey",
+  "nationalDex": 764,
+  "pageTitle": "花疗环环",
+  "names": {
+    "zh": "花療環環",
+    "ja": "キュワワー",
+    "en": "Comfey"
+  },
+  "category": "摘花宝可梦",
+  "types": [
+    "fairy"
+  ],
+  "typeNames": [
+    "妖精"
+  ],
+  "heightM": 0.1,
+  "weightKg": 0.3,
+  "abilities": [
+    {
+      "name": "花幕",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "先行治疗",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "自然回复",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物"
+  ],
+  "catchRate": 60,
+  "baseExperience": 170,
+  "eggCycles": 20,
+  "genderCode": 191,
+  "color": "绿",
+  "summary": "花療環環的身體呈綠色，上半部分是橙色的面部，下半部分有兩隻手。牠的面部有兩個綠色的眼睛和弧形的嘴。牠的頭上有一個翼狀絨毛，兩側各有一團乳白色絨毛。從翼狀絨毛頂端伸出藤蔓，從下方繞過一圈到達手中，藤蔓上穿滿花朵。",
+  "baseStats": {
+    "values": {
+      "hp": 51,
+      "attack": 52,
+      "defense": 90,
+      "specialAttack": 82,
+      "specialDefense": 110,
+      "speed": 100
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 485
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "将花粘在充满营养的藤蔓上。花会活化，芳香也会飘散出来。",
+        "zhHant": "將花黏在充滿營養的藤蔓上。花會活化，飄散出迷人的芳香。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "把藤蔓上附着的花漂浮在浴盆里，泡澡时会有舒缓的效果，在广大女性中极具人气。",
+        "zhHant": "把藤蔓上附著的花放進浴盆裡飄浮，泡澡時就會有舒緩的效果，在廣大女性中極具人氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "从头上伸出有粘性的藤蔓，用摘下的花朵装饰自己。没有花就会感到不安。",
+        "zhHant": "會從頭上伸出有黏性的藤蔓摘下花朵，拿來裝飾自己。沒有花就會感到不安。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "用体液把摘下的花粘在身上。从花瓣散发出来的香气具有治愈的效果。",
+        "zhHant": "會用體液把摘下的花黏在身上。花瓣散發出的香氣具有療癒的效果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "用藤蔓摘花来打扮自己。不知为何，附在它身上的花不会枯萎。",
+        "zhHant": "會用藤蔓摘花來裝飾自己。不知為何，黏在牠身上的花朵都不會枯萎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "散发着迷人香气的宝可梦。由于每只花疗环环身上的花都不一样，所以香味也各不相同。",
+        "zhHant": "飄散著迷人香氣的寶可夢。由於黏在身上的花朵不一樣，每隻花療環環的香味也都不同。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会用藤蔓摘花。附在它身上的花会产生治愈的效果。",
+        "zhHant": "會用藤蔓來摘花。黏在身上的花會產生療癒的效果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "身上附着花时会很开心，并发挥出治愈的效果。喜欢有很多花的地方。",
+        "zhHant": "如果身上黏著花就會很開心，並且發揮出治癒的效果。喜歡有很多花的地方。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "花疗环环",
+        "sprite": "764Comfey",
+        "types": [
+          "fairy"
+        ],
+        "typeNames": [
+          "妖精"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "comfey-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "生日的花疗环环",
+      "levelText": "10",
+      "originalTrainer": "ポケセン♪",
+      "games": "SMUSUM",
+      "region": "日版",
+      "period": "2016年11月18日~2017年10月31日SM\n2017年11月1日~2018年11月15日SMUSUM",
+      "details": "庆祝",
+      "contextLabels": [
+        "妖精"
+      ],
+      "fields": [
+        "生日的花疗环环",
+        "10",
+        "ポケセン♪",
+        "SMUSUM",
+        "日版",
+        "2016年11月18日~2017年10月31日SM\n2017年11月1日~2018年11月15日SMUSUM",
+        "庆祝"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "764Comfey Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 51,
+      "attack": 52,
+      "defense": 90,
+      "specialAttack": 82,
+      "specialDefense": 110,
+      "speed": 100
+    },
+    "baseStatTotal": 485,
+    "abilityPool": [
+      "花幕",
+      "先行治疗",
+      "自然回复"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "花疗环环",
+    "sourceName": "0764-comfey.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

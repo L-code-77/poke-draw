@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "morgrem",
+  "nationalDex": 860,
+  "pageTitle": "诈唬魔",
+  "names": {
+    "zh": "詐唬魔",
+    "ja": "ギモー",
+    "en": "Morgrem"
+  },
+  "category": "坏心眼宝可梦",
+  "types": [
+    "dark",
+    "fairy"
+  ],
+  "typeNames": [
+    "恶",
+    "妖精"
+  ],
+  "heightM": 0.8,
+  "weightKg": 12.5,
+  "abilities": [
+    {
+      "name": "恶作剧之心",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "察觉",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "顺手牵羊",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "妖精",
+    "人型"
+  ],
+  "catchRate": 120,
+  "baseExperience": 130,
+  "eggCycles": 20,
+  "genderCode": 0,
+  "color": "粉红",
+  "summary": "诈唬魔看起来是偏向于人形的宝可梦，它有着两个非常长的手臂，手臂的长度甚至直接延伸到了自己的脚部。它有着和捣蛋小妖一样很标志性的耳朵，鼻子很长，露出尖牙，是典型的恶魔形象，它头顶的毛发很长，且延伸到背部甚至是脚部，这让它尾端的毛发看起来就像是它的尾巴一样。诈唬魔只有雄性，对应的雌性宝可梦为提布莉姆。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 60,
+      "defense": 45,
+      "specialAttack": 75,
+      "specialDefense": 55,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 370
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会先装成要下跪道歉的样子，然后用后脑勺尖如长矛的头发刺向对手。",
+        "zhHant": "會先裝成要下跪道歉的樣子，然後用後腦勺尖如長矛的頭髮刺向對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "喜欢动歪脑筋，把人们引诱到深夜的森林中。似乎拥有培育农作物的能力。",
+        "zhHant": "喜歡動歪腦筋，把人們引誘到深夜的森林中。似乎擁有培育農作物的能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "它喜欢采取偷袭之类的卑鄙战术，那是因为它对自己的肌肉力量没信心。",
+        "zhHant": "牠之所以喜歡採取偷襲之類的卑鄙戰術，是因為牠對自己的肌力沒信心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "吸收负面情绪来转换成自身能量的宝可梦。思考方式消极的人群很喜欢它。",
+        "zhHant": "吸收負面情緒來轉化成自身能量的寶可夢。深受有負面思考習慣的人歡迎。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "捣蛋小妖",
+        "sprite": "859Impidimp",
+        "types": [
+          "dark",
+          "fairy"
+        ],
+        "typeNames": [
+          "恶",
+          "妖精"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "诈唬魔",
+        "sprite": "860Morgrem",
+        "types": [
+          "dark",
+          "fairy"
+        ],
+        "typeNames": [
+          "恶",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "长毛巨魔",
+        "sprite": "861Grimmsnarl",
+        "types": [
+          "dark",
+          "fairy"
+        ],
+        "typeNames": [
+          "恶",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 42,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "morgrem-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年10月1日~2020年10月31日",
+      "details": null,
+      "contextLabels": [
+        "恶",
+        "妖精",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年10月1日~2020年10月31日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "morgrem-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SH",
+      "region": null,
+      "period": "2020年2月7日~2020年3月8日",
+      "details": null,
+      "contextLabels": [
+        "恶",
+        "妖精",
+        "超极巨化"
+      ],
+      "fields": [
+        "SH",
+        "旷野地带新闻",
+        "否",
+        "2020年2月7日~2020年3月8日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "860Morgrem Dream.png",
+    "860Morgrem Dream 1.png",
+    "860Morgrem Dream 2.png",
+    "860Morgrem Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 60,
+      "defense": 45,
+      "specialAttack": 75,
+      "specialDefense": 55,
+      "speed": 70
+    },
+    "baseStatTotal": 370,
+    "abilityPool": [
+      "恶作剧之心",
+      "察觉",
+      "顺手牵羊"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "诈唬魔",
+    "sourceName": "0860-morgrem.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "mudbray",
+  "nationalDex": 749,
+  "pageTitle": "泥驴仔",
+  "names": {
+    "zh": "泥驴仔",
+    "ja": "ドロバンコ",
+    "en": "Mudbray"
+  },
+  "category": "驴宝可梦",
+  "types": [
+    "ground"
+  ],
+  "typeNames": [
+    "地面"
+  ],
+  "heightM": 1,
+  "weightKg": 110,
+  "abilities": [
+    {
+      "name": "我行我素",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "持久力",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "精神力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 190,
+  "baseExperience": 77,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "泥驴仔的身上有着浅色的花纹，鬃毛延续到头部，看起来就像是留着一顶中分的发型，它的眼睛一般呈现黑色的横状眼球，四肢在脚部和腿部的连接处有着凸出的部位。裹在身上的泥巴是它吃下的土反刍而成的，就算长时间晒在阳光下也不会干掉。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 100,
+      "defense": 70,
+      "specialAttack": 45,
+      "specialDefense": 55,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 385
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "牢牢地粘在脚上的泥会提高抓地力，让它能够矫健的奔跑。",
+        "zhHant": "牢牢地黏在腳上的泥提高了抓地力，讓牠能夠盡情地全力奔馳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "性格顽固，我行我素。吃土制作泥巴，玩泥巴是每天的功课。",
+        "zhHant": "性格頑固，並我行我素。會吃土製作泥巴，玩泥巴是每天的功課。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "非常喜欢玩泥巴。如果不每天在泥巴里玩的话，就会因压力而不听话。",
+        "zhHant": "最喜歡玩泥巴。如果沒有每天到泥巴裡玩的話，會因為壓力累積而變得不聽話。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "相当有力气。即使驼着比自己重５０倍的货物也完全轻轻松松的。",
+        "zhHant": "相當有力氣。即使背起比自己重５０倍的貨物也絲毫不會感到費力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "力气很大，能轻松搬运比自己重５０倍的货物。非常擅长使用泥巴。",
+        "zhHant": "力氣很大，能輕鬆搬運比自己重５０倍的貨物。非常擅長使用泥巴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "在把自己吃土制造出的泥巴涂在脚上之后，无论走在路况多么差的路上都不会打滑。",
+        "zhHant": "在把自己吃土製造出的泥巴塗在腳上之後，無論走在路況多麼差的路上都不會打滑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "裹在身上的泥巴是它吃下的土反刍而成的。就算长时间晒在阳光下也不会干掉。",
+        "zhHant": "裹在身上的泥巴是吃下的土反芻而成的。就算長時間曝曬在陽光下也不會乾掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "走路虽慢，力气却很大。即使背着比自己重５０倍的行李，走路速度也不会有变化。",
+        "zhHant": "走路雖然慢，力氣卻很大。即使背著比自己重５０倍的行李，走路速度也不會有變化。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "泥驴仔",
+        "sprite": "749Mudbray",
+        "types": [
+          "ground"
+        ],
+        "typeNames": [
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "重泥挽马",
+        "sprite": "750Mudsdale",
+        "types": [
+          "ground"
+        ],
+        "typeNames": [
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "749Mudbray Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 100,
+      "defense": 70,
+      "specialAttack": 45,
+      "specialDefense": 55,
+      "speed": 45
+    },
+    "baseStatTotal": 385,
+    "abilityPool": [
+      "我行我素",
+      "持久力",
+      "精神力"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "泥驴仔",
+    "sourceName": "0749-mudbray.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

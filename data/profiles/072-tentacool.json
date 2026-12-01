@@ -1,0 +1,442 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "tentacool",
+  "nationalDex": 72,
+  "pageTitle": "玛瑙水母",
+  "names": {
+    "zh": "玛瑙水母",
+    "ja": "メノクラゲ",
+    "en": "Tentacool"
+  },
+  "category": "水母宝可梦",
+  "types": [
+    "water",
+    "poison"
+  ],
+  "typeNames": [
+    "水",
+    "毒"
+  ],
+  "heightM": 0.9,
+  "weightKg": 45.5,
+  "abilities": [
+    {
+      "name": "恒净之躯",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "污泥浆",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "雨盘",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中3"
+  ],
+  "catchRate": 190,
+  "baseExperience": 105,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "玛瑙水母通体为蓝色，有一个菱形的鼻子。它的头部两侧有两大块类似红色玛瑙的透明物体，额头正中有一块稍小一点的。身体下部有两条灰色的触手。它身体的99%是水分，剩下的1%中包含了用来制造毒素的器官。虽然原野水母看起来像玛瑙水母，其实是截然不同的种类。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 40,
+      "defense": 35,
+      "specialAttack": 50,
+      "specialDefense": 100,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 335
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "会从水晶般晶莹剔透的眼珠里发射带有神奇光芒的光束。",
+        "zhHant": "會從透澈如水晶的眼珠裡發射帶有奇異光芒的光束。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "会在浅海处漂荡。经常会听到垂钓者因错把它钓上来而被蛰的事。",
+        "zhHant": "會漂浮在淺海。經常聽到釣客錯把牠釣上來而被刺的事。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "有时能在沙滩上发现它干巴巴的身体，但是它只要沾到水就能复活。",
+        "zhHant": "有時可以在海邊看見牠被曬乾的樣子，但只要把牠放進水裡就能讓牠復活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "在潮退后，能看到被留在沙滩上晒得干巴巴的玛瑙水母。",
+        "zhHant": "退潮之後，能見到被留在沙灘上而曬得乾巴巴的瑪瑙水母。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "漂满水面。在水中很难看清样子，也有被蜇到才发现的情况。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在波涛中漂流的时候，会对所有碰到的东西伸出有毒的触手。"
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "因为身体的绝大部分都是水组成的，所以离开大海后就会变得干巴巴的。它变得干巴巴时，就把它放回大海里去吧。",
+        "zhHant": "因為身體的絕大部分都是由水組成，所以離開大海後就會變得乾巴巴的。看見牠變得乾巴巴時，把牠放回大海去吧。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "会利用体内的水分折射太阳光线，将其转化成光束一样的能量，并从水晶般的眼珠里将其发射出来。",
+        "zhHant": "會利用體內的水分折射太陽光，將光線轉化成光束所需的能量，並從水晶般的眼珠裡發射光束。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "身体绝大部分由水组成。能以2只长长的触手缠住敌人全身，再刺进毒针。"
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "身体的绝大部分都是水。会从水晶般的眼珠里发射神奇的光束。",
+        "zhHant": "身體的絕大部分都是水。會從水晶般的眼珠裡發射奇異的光束。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "随着海潮四处漂荡。垂钓者被玛瑙水母的毒针刺到的情形屡见不鲜。",
+        "zhHant": "會隨著海流漂浮。釣客被瑪瑙水母的毒針刺中的事件屢見不鮮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "由于身体几乎都是水，被海浪冲到沙滩上之后就会被晒干。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "在潮退后，能看到被留在沙滩上晒得干巴巴的玛瑙水母。",
+        "zhHant": "退潮之後，能見到被留在沙灘上而曬得乾巴巴的瑪瑙水母。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "漂满水面。在水中很难看清样子，也有被蜇到才发现的情况。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "由于身体几乎都是水，被海浪冲到沙滩上之后就会被晒干。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "会从水晶般晶莹剔透的眼珠里发射带有神奇光芒的光束。",
+        "zhHant": "會從透澈如水晶的眼珠裡發射帶有奇異光芒的光束。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "会在浅海处漂荡。经常会听到垂钓者因错把它钓上来而被蛰的事。",
+        "zhHant": "會漂浮在淺海。經常聽到釣客錯把牠釣上來而被刺的事。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "由于身体几乎都是水，被海浪冲到沙滩上之后就会被晒干。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "身体的绝大部分都是水。会从水晶般的眼珠里发射神奇的光束。",
+        "zhHant": "身體的絕大部分都是水。會從水晶般的眼珠裡發射奇異的光束。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会在浅海处漂荡。经常会听到垂钓者因错把它钓上来而被蛰的事。",
+        "zhHant": "會漂浮在淺海。經常聽到釣客錯把牠釣上來而被刺的事。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "因为身体的绝大部分都是水组成的，所以离开大海后就会变得干巴巴的。它变得干巴巴时，就把它放回大海里去吧。",
+        "zhHant": "因為身體的絕大部分都是由水組成，所以離開大海後就會變得乾巴巴的。看見牠變得乾巴巴時，把牠放回大海去吧。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会利用体内的水分折射太阳光线，将其转化成光束一样的能量，并从水晶般的眼珠里将其发射出来。",
+        "zhHant": "會利用體內的水分折射太陽光，將光線轉化成光束所需的能量，並從水晶般的眼珠裡發射光束。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "在沙滩等地方晒干后，依然能存活的情况也有很多。泡在水里的话就会湿润复活。",
+        "zhHant": "就算在沙灘等地方曬得乾乾的，在很多情況下依然可以存活。泡在水裡就會回復濕潤而復活了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "漂浮在沙滩等浅滩地区。一旦被有毒的触手刺到或是被咬到，就要立刻去医院。",
+        "zhHant": "漂浮在沙灘等淺灘地區。要是被牠有毒的觸手刺到或是被咬到，就趕快去醫院吧。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "会漂浮在海边寻找猎物。虽然有毒的触手也会断掉，但过一段时间就会重新长出来。",
+        "zhHant": "會漂浮在海邊尋找獵物。有毒的觸手有時也會斷掉，但過了一段時間就會重新長出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "身体的９９％是水分。剩下的１％中包含了用来制造毒素的器官。",
+        "zhHant": "身體的９９％是水分。剩下的１％之中包含了用來製造毒素的器官。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "有时能在沙滩上发现它干巴巴的身体，但是它只要沾到水就能复活。",
+        "zhHant": "有時可以在海邊看見牠被曬乾的樣子，但只要把牠放進水裡就能讓牠復活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "游泳能力并不强。会漂浮在浅海的水面上寻找猎物。",
+        "zhHant": "游泳的力道並不強。會漂浮在淺海的水面上尋找獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "身体的大部分由水组成。在海中，会和海水混为一体，非常难以发现。",
+        "zhHant": "絕大部分都是由水組成的身體在海中會與海水同化，令其他生物很難看見牠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "身体的绝大部分都是水。会从水晶般的眼珠里发射神奇的光束。",
+        "zhHant": "身體的絕大部分都是水。會從水晶般的眼珠裡發射奇異的光束。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "随着海潮四处漂荡。垂钓者被玛瑙水母的毒针刺到的情形屡见不鲜。",
+        "zhHant": "會隨著海流漂浮。釣客被瑪瑙水母的毒針刺中的事件屢見不鮮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "会从玻璃般的赤红眼珠发出光线。平时漂浮在浅海中，退潮时偶尔会在海滩见到它们被晒得干瘪的身影。",
+        "zhHant": "會從玻璃般的赤紅眼珠發出光線。平時漂浮在淺海中，退潮時偶爾會在海灘見到牠們被曬得乾癟的身影。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "在潮退后，能看到被留在沙滩上晒得干巴巴的玛瑙水母。",
+        "zhHant": "退潮之後，能見到被留在沙灘上而曬得乾巴巴的瑪瑙水母。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会从水晶般晶莹剔透的眼珠里发射带有神奇光芒的光束。",
+        "zhHant": "會從透澈如水晶的眼珠裡發射帶有奇異光芒的光束。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "玛瑙水母",
+        "sprite": "072Tentacool",
+        "types": [
+          "water",
+          "poison"
+        ],
+        "typeNames": [
+          "水",
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "毒刺水母",
+        "sprite": "073Tentacruel",
+        "types": [
+          "water",
+          "poison"
+        ],
+        "typeNames": [
+          "水",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "tentacool-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的玛瑙水母",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "GSC",
+      "region": "美版",
+      "period": "2002年7月12日~2002年8月8日",
+      "details": "蛋，奇异之光",
+      "contextLabels": [
+        "水",
+        "毒"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的玛瑙水母",
+        "5",
+        "主角",
+        "GSC",
+        "美版",
+        "2002年7月12日~2002年8月8日",
+        "蛋，奇异之光"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "072Tentacool Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 40,
+      "defense": 35,
+      "specialAttack": 50,
+      "specialDefense": 100,
+      "speed": 70
+    },
+    "baseStatTotal": 335,
+    "abilityPool": [
+      "恒净之躯",
+      "污泥浆",
+      "雨盘"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "玛瑙水母",
+    "sourceName": "0072-tentacool.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

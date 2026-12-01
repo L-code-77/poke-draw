@@ -1,0 +1,416 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "jigglypuff",
+  "nationalDex": 39,
+  "pageTitle": "胖丁",
+  "names": {
+    "zh": "胖丁",
+    "ja": "プリン",
+    "en": "Jigglypuff"
+  },
+  "category": "气球宝可梦",
+  "types": [
+    "normal",
+    "fairy"
+  ],
+  "typeNames": [
+    "一般",
+    "妖精"
+  ],
+  "heightM": 0.5,
+  "weightKg": 5.5,
+  "abilities": [
+    {
+      "name": "迷人之躯",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "好胜",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "友情防守",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "妖精"
+  ],
+  "catchRate": 170,
+  "baseExperience": 76,
+  "eggCycles": 10,
+  "genderCode": 191,
+  "color": "粉红",
+  "summary": "胖丁是圆形的粉色球状宝可梦。牠有小而尖且类似猫耳的耳朵和天蓝色的大眼睛，有一束卷状的毛发在头顶。牠拥有有弹性的皮肤。牠的手臂十分短小，脚较大。",
+  "baseStats": {
+    "values": {
+      "hp": 115,
+      "attack": 45,
+      "defense": 20,
+      "specialAttack": 45,
+      "specialDefense": 25,
+      "speed": 20
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 270
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "会用圆圆的大眼睛来诱惑对手，并唱出悦耳的歌曲让其入睡。",
+        "zhHant": "會用圓圓的大眼睛誘惑對手，並唱出悅耳的歌聲讓對手睡著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "当它圆溜溜的大眼睛转动时就会唱起奇妙又令人惬意的歌曲，让人昏昏欲睡。",
+        "zhHant": "當牠圓圓的大眼睛轉動時，就會唱起奇妙的歌曲，讓人舒服地昏昏欲睡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "它会用圆溜溜的大眼睛盯着对手唱起不可思议的歌曲，这令人舒服的歌曲会让对手睡着。",
+        "zhHant": "會用圓圓的大眼睛凝視對手，然後唱出令人舒服的奇妙歌曲，讓對手陷入夢鄉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "身体胀大后唱出的摇篮曲会比平时持续的时间更长，绝对会让对方变得昏昏欲睡。",
+        "zhHant": "身體脹大後唱出的搖籃曲會比平常持續更長的時間，絕對會讓對方變得昏昏欲睡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "只要盯着它圆溜溜的眼睛，它就会唱起让听众惬意得无法抵挡睡意的歌曲。",
+        "zhHant": "只要盯著牠圓圓的眼睛看，牠就會開始唱出悅耳到讓對方忍不住入睡的歌曲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "一边转动可爱的大眼睛一边唱着温柔的摇篮曲，听到的对手会睡着。"
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "因为有着可以随意改变声音波长的声带，所以能以对手最容易睡着的波长来唱歌。",
+        "zhHant": "因為擁有能夠隨意改變聲音波長的聲帶，所以能以對手最容易睡著的波長來唱歌。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "唱歌时一口气都不会换。所以当遇上不容易睡着的对手时，唱歌不换气的胖丁也相当于是在拼命了。",
+        "zhHant": "唱歌時一口氣都不會換。所以當遇上不容易睡著的對手時，無法換氣的胖丁也等於是在拼命。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "没人能在听到胖丁的歌声后不会睡着的。牠唱歌时声音的波形，与熟睡时脑电波的形状是完全一样的。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "会用圆圆的大眼睛来诱惑对手，并唱出悦耳的歌曲让其入睡。",
+        "zhHant": "會用圓圓的大眼睛誘惑對手，並唱出悅耳的歌聲讓對手睡著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "当它圆溜溜的大眼睛转动时就会唱起奇妙又令人惬意的歌曲，让人昏昏欲睡。",
+        "zhHant": "當牠圓圓的大眼睛轉動時，就會唱起奇妙的歌曲，讓人舒服地昏昏欲睡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "当它那对圆溜溜的大眼睛转来转去时，会唱起谁听了都会昏昏欲睡的摇篮曲。",
+        "zhHant": "當牠圓圓的大眼睛開始轉動時，就會唱起任誰聽了都會昏昏欲睡的搖籃曲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "身体胀大后唱出的摇篮曲会比平时持续的时间更长，绝对会让对方变得昏昏欲睡。",
+        "zhHant": "身體脹大後唱出的搖籃曲會比平常持續更長的時間，絕對會讓對方變得昏昏欲睡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "只要盯着它圆溜溜的眼睛，它就会唱起让听众惬意得无法抵挡睡意的歌曲。",
+        "zhHant": "只要盯著牠圓圓的眼睛看，牠就會開始唱出悅耳到讓對方忍不住入睡的歌曲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "当它那对圆溜溜的大眼睛转来转去时，会唱起谁听了都会昏昏欲睡的摇篮曲。",
+        "zhHant": "當牠圓圓的大眼睛開始轉動時，就會唱起任誰聽了都會昏昏欲睡的搖籃曲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "凝视着牠那圆圆的大眼睛时，牠就会唱起愉快的小曲，令人不由自主的昏昏入眠。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会用圆圆的大眼睛来诱惑对手，并唱出悦耳的歌曲让其入睡。",
+        "zhHant": "會用圓圓的大眼睛誘惑對手，並唱出悅耳的歌聲讓對手睡著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "身体胀大后唱出的摇篮曲会比平时持续的时间更长，绝对会让对方变得昏昏欲睡。",
+        "zhHant": "身體脹大後唱出的搖籃曲會比平常持續更長的時間，絕對會讓對方變得昏昏欲睡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "因为有着可以随意改变声音波长的声带，所以能以对手最容易睡着的波长来唱歌。",
+        "zhHant": "因為擁有能夠隨意改變聲音波長的聲帶，所以能以對手最容易睡著的波長來唱歌。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "唱歌时一口气都不会换。所以当遇上不容易睡着的对手时，唱歌不换气的胖丁也相当于是在拼命了。",
+        "zhHant": "唱歌時一口氣都不會換。所以當遇上不容易睡著的對手時，無法換氣的胖丁也等於是在拼命。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "把肚子鼓得大大的，唱出神奇的旋律。听到后就会马上昏昏欲睡。",
+        "zhHant": "讓肚子脹得大大的，唱出神奇的旋律。聽到後就會馬上變得昏昏欲睡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "拥有超过１２个音阶的音域，至于歌唱得好不好就要靠胖丁们各自努力了。",
+        "zhHant": "擁有超過１２個八度音的音域，不過歌唱得好不好就要看每隻胖丁自己努力的程度了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "可以在百货商店的寝具区买到收录有胖丁那神奇摇篮曲的ＣＤ。",
+        "zhHant": "在百貨公司的寢具區可以買到收錄著胖丁那奇妙搖籃曲的ＣＤ。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "栖息的地区不同，它唱的歌也完全不同。里面甚至还有一些歌听起来像是在大喊大叫。",
+        "zhHant": "隨著棲息的地方不同，所唱的歌也完全不一樣。甚至有一部分胖丁唱的歌聽起來就像是在大吼大叫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "它会用圆溜溜的大眼睛盯着对手唱起不可思议的歌曲，这令人舒服的歌曲会让对手睡着。",
+        "zhHant": "會用圓圓的大眼睛凝視對手，然後唱出令人舒服的奇妙歌曲，讓對手陷入夢鄉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "肺活量之大，在整个宝可梦界数一数二。会一直哼唱摇篮曲直到对方睡着。",
+        "zhHant": "肺活量之大在寶可夢界數一數二。會不停唱搖籃曲直到對方睡著為止。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "能够随意改变声音的波长，唱出听了绝对会犯困的神奇旋律。",
+        "zhHant": "會自在地改變聲音的波長，唱出一聽見就絕對會昏昏欲睡的神奇旋律。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "当它那对圆溜溜的大眼睛转来转去时，会唱起谁听了都会昏昏欲睡的摇篮曲。",
+        "zhHant": "當牠圓圓的大眼睛開始轉動時，就會唱起任誰聽了都會昏昏欲睡的搖籃曲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "当它圆溜溜的大眼睛转动时就会唱起奇妙又令人惬意的歌曲，让人昏昏欲睡。",
+        "zhHant": "當牠圓圓的大眼睛轉動時，就會唱起奇妙的歌曲，讓人舒服地昏昏欲睡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "身体胀大后唱出的摇篮曲会比平时持续的时间更长，绝对会让对方变得昏昏欲睡。",
+        "zhHant": "身體脹大後唱出的搖籃曲會比平常持續更長的時間，絕對會讓對方變得昏昏欲睡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "只要盯着它圆溜溜的眼睛，它就会唱起让听众惬意得无法抵挡睡意的歌曲。",
+        "zhHant": "只要盯著牠圓圓的眼睛看，牠就會開始唱出悅耳到讓對方忍不住入睡的歌曲。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Baby",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "宝宝丁",
+        "sprite": "174Igglybuff",
+        "types": [
+          "normal",
+          "fairy"
+        ],
+        "typeNames": [
+          "一般",
+          "妖精"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "胖丁",
+        "sprite": "039Jigglypuff",
+        "types": [
+          "normal",
+          "fairy"
+        ],
+        "typeNames": [
+          "一般",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "胖可丁",
+        "sprite": "040Wigglytuff",
+        "types": [
+          "normal",
+          "fairy"
+        ],
+        "typeNames": [
+          "一般",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "039Jigglypuff Dream.png",
+    "039Jigglypuff Dream 1.png",
+    "039Jigglypuff Dream 2.png",
+    "039Jigglypuff Dream 3.png",
+    "039Jigglypuff Dream 4.png",
+    "039Jigglypuff Dream 5.png",
+    "039Jigglypuff Dream 6.png",
+    "039Jigglypuff Dream 7.png",
+    "039Jigglypuff Dream 8.png",
+    "039Jigglypuff Dream 9.png",
+    "039Jigglypuff Dream 10.png",
+    "039Jigglypuff Dream 11.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 115,
+      "attack": 45,
+      "defense": 20,
+      "specialAttack": 45,
+      "specialDefense": 25,
+      "speed": 20
+    },
+    "baseStatTotal": 270,
+    "abilityPool": [
+      "迷人之躯",
+      "好胜",
+      "友情防守"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "胖丁",
+    "sourceName": "0039-jigglypuff.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

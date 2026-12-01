@@ -1,0 +1,270 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "combee",
+  "nationalDex": 415,
+  "pageTitle": "三蜜蜂",
+  "names": {
+    "zh": "三蜜蜂",
+    "ja": "ミツハニー",
+    "en": "Combee"
+  },
+  "category": "幼蜂宝可梦",
+  "types": [
+    "bug",
+    "flying"
+  ],
+  "typeNames": [
+    "虫",
+    "飞行"
+  ],
+  "heightM": 0.3,
+  "weightKg": 5.5,
+  "abilities": [
+    {
+      "name": "采蜜",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "活力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 120,
+  "baseExperience": 63,
+  "eggCycles": 15,
+  "genderCode": 31,
+  "color": "黄",
+  "summary": "三蜜蜂像三个蜂孔，每个蜂孔各有张脸，上面两张脸各有一只触角，边上还各有一只翅膀。雄性三蜜蜂下面的臉上方沒有紅點。",
+  "baseStats": {
+    "values": {
+      "hp": 30,
+      "attack": 30,
+      "defense": 42,
+      "specialAttack": 30,
+      "specialDefense": 42,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 244
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "３只合为一只的宝可梦。一直在为蜂女王辛勤搬运甜甜的花蜜。",
+        "zhHant": "３隻合為１隻的寶可夢。會為了蜂女王勤勞地搬運甜甜的花蜜。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "会把采集到的花蜜搬运到住处。在夜里，许多三蜜蜂会重重叠叠形成蜂巢后睡觉。",
+        "zhHant": "會把採集到的花蜜搬運到住處。在夜裡，許多三蜜蜂會疊在一起，形成蜂巢後睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "从出生时起就是３只一起。为了取悦蜂女王，一直都在采集着花蜜。",
+        "zhHant": "從出生那時起就是３隻一起。為了取悅蜂女王，一直都在採集著花蜜。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "到了夜晚就会有大约１００只的三蜜蜂聚成一团，互相依偎着入睡。",
+        "zhHant": "到了晚上就會有１００隻左右的三蜜蜂集聚成堆，依偎著彼此睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "从出生时起就是３只一起。为了取悦蜂女王，一直都在采集着花蜜。",
+        "zhHant": "從出生那時起就是３隻一起。為了取悅蜂女王，一直都在採集著花蜜。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "3只一组。睡觉的时候，100只三蜜蜂聚集在一起形成巨大的蜂巢。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "从出生时起就是３只一起。为了取悦蜂女王，一直都在采集着花蜜。",
+        "zhHant": "從出生那時起就是３隻一起。為了取悅蜂女王，一直都在採集著花蜜。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会把采集到的花蜜搬运到住处。在夜里，许多三蜜蜂会重重叠叠形成蜂巢后睡觉。",
+        "zhHant": "會把採集到的花蜜搬運到住處。在夜裡，許多三蜜蜂會疊在一起，形成蜂巢後睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "从出生时起就是３只一起。为了取悦蜂女王，一直都在采集着花蜜。",
+        "zhHant": "從出生那時起就是３隻一起。為了取悅蜂女王，一直都在採集著花蜜。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会把采集到的花蜜搬运到住处。在夜里，许多三蜜蜂会重重叠叠形成蜂巢后睡觉。",
+        "zhHant": "會把採集到的花蜜搬運到住處。在夜裡，許多三蜜蜂會疊在一起，形成蜂巢後睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "３只一直都在一起，但每一只对花蜜的喜好却略有不同。",
+        "zhHant": "３隻一直都在一起，但每一隻對花蜜的喜好卻略有不同。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "从早到晚都在采集花蜜。这一切都是为了自己的族群和蜂女王。",
+        "zhHant": "從早到晚都在採集花蜜。這一切都是為了自己的族群和蜂女王。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "３只合为一只的宝可梦。一直在为蜂女王辛勤搬运甜甜的花蜜。",
+        "zhHant": "３隻合為１隻的寶可夢。會為了蜂女王勤勞地搬運甜甜的花蜜。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "会把采集到的花蜜搬运到住处。在夜里，许多三蜜蜂会重重叠叠形成蜂巢后睡觉。",
+        "zhHant": "會把採集到的花蜜搬運到住處。在夜裡，許多三蜜蜂會疊在一起，形成蜂巢後睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "对身为女王的宝可梦宣誓效忠，时刻都在辛勤地采集花蜜。花蜜的风味依群体的不同而异。",
+        "zhHant": "對身為女王的寶可夢宣誓效忠，時時刻刻都在辛勤地採集花蜜。花蜜的風味依群體的不同而異。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "到了夜晚就会有大约１００只的三蜜蜂聚成一团，互相依偎着入睡。",
+        "zhHant": "到了晚上就會有１００隻左右的三蜜蜂集聚成堆，依偎著彼此睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "从出生时起就是３只一起。为了取悦蜂女王，一直都在采集着花蜜。",
+        "zhHant": "從出生那時起就是３隻一起。為了取悅蜂女王，一直都在採集著花蜜。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "三蜜蜂",
+        "sprite": "415Combee",
+        "types": [
+          "bug",
+          "flying"
+        ],
+        "typeNames": [
+          "虫",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "蜂女王",
+        "sprite": "416Vespiquen",
+        "types": [
+          "bug",
+          "flying"
+        ],
+        "typeNames": [
+          "虫",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 21,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "415Combee Dream.png",
+    "415Combee Dream 1.png",
+    "415Combee Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 30,
+      "attack": 30,
+      "defense": 42,
+      "specialAttack": 30,
+      "specialDefense": 42,
+      "speed": 70
+    },
+    "baseStatTotal": 244,
+    "abilityPool": [
+      "采蜜",
+      "活力"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "三蜜蜂",
+    "sourceName": "0415-combee.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

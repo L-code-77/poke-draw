@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "amoonguss",
+  "nationalDex": 591,
+  "pageTitle": "败露球菇",
+  "names": {
+    "zh": "败露球菇",
+    "ja": "モロバレル",
+    "en": "Amoonguss"
+  },
+  "category": "蘑菇宝可梦",
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "typeNames": [
+    "草",
+    "毒"
+  ],
+  "heightM": 0.6,
+  "weightKg": 10.5,
+  "abilities": [
+    {
+      "name": "孢子",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "再生力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物"
+  ],
+  "catchRate": 75,
+  "baseExperience": 162,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "败露球菇是蘑菇状的宝可梦，有着大而色浅又带着疣的精灵球状菌伞。牠也有着巨大的灰色茎状身体、凶狠的眼神以及粉红色的大嘴巴。败露球菇挥舞着两个形似精灵球的护盾。",
+  "baseStats": {
+    "values": {
+      "hp": 114,
+      "attack": 85,
+      "defense": 70,
+      "specialAttack": 85,
+      "specialDefense": 80,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 464
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "摇晃着双臂酷似精灵球的菌伞，跳起引诱猎物的舞蹈。",
+        "zhHant": "緩慢地來回搖晃雙臂酷似精靈球的菌傘，跳起引誘獵物的舞蹈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "显摆着精灵球状的菌伞引诱猎物靠近，但是被骗到的宝可梦很少。",
+        "zhHant": "雖然想用精靈球般的菌傘引誘獵物靠近，但上當的寶可夢很少。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "挥动双臂上的伞，跳起引诱猎物的舞蹈。喜欢阴暗潮湿的地方。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "显摆着精灵球状的菌伞引诱猎物靠近，但是被骗到的宝可梦很少。",
+        "zhHant": "雖然想用精靈球般的菌傘引誘獵物靠近，但上當的寶可夢很少。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "摇晃着双臂酷似精灵球的菌伞，跳起引诱猎物的舞蹈。",
+        "zhHant": "緩慢地來回搖晃雙臂酷似精靈球的菌傘，跳起引誘獵物的舞蹈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "显摆着精灵球状的菌伞引诱猎物靠近，但是被骗到的宝可梦很少。",
+        "zhHant": "雖然想用精靈球般的菌傘引誘獵物靠近，但上當的寶可夢很少。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "摇晃着双臂酷似精灵球的菌伞，跳起引诱猎物的舞蹈。",
+        "zhHant": "緩慢地來回搖晃雙臂酷似精靈球的菌傘，跳起引誘獵物的舞蹈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会喷出带毒的孢子。如果不马上把它洗掉，那里就会长出蘑菇来哦。",
+        "zhHant": "會噴出帶有毒性的孢子。如果不盡快洗掉的話，就會從那裡長出蘑菇來喔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "平常一般不太动。只是一动不动地待在掉落于地面的精灵球旁边。",
+        "zhHant": "平時不太會有動作。只是一動也不動地待在地上掉落的精靈球旁邊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "小心它喷出的带毒的孢子。被喷到的地方会长出蘑菇，就像是败露球菇的菌伞。",
+        "zhHant": "小心牠噴出的毒孢子。因為被噴到的地方會長出蘑菇，形狀像是敗露球菇的菌傘。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会拟态成精灵球，但对宝可梦是否有效，目前尚不明确。",
+        "zhHant": "雖然會擬態成精靈球，但目前還不是很清楚對寶可夢是否有效果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "显摆着精灵球状的菌伞引诱猎物靠近，但是被骗到的宝可梦很少。",
+        "zhHant": "雖然想用精靈球般的菌傘引誘獵物靠近，但上當的寶可夢很少。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "哎呀球菇",
+        "sprite": "590Foongus",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "败露球菇",
+        "sprite": "591Amoonguss",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 39,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "amoonguss-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦训练家杯的败露球菇",
+      "levelText": "50",
+      "originalTrainer": "백종윤",
+      "games": "SWSH",
+      "region": "所有版本",
+      "period": "2020年8月9日~2020年8月10日",
+      "details": "雌性，异色，自大，携带氣勢披帶，昵称不可修改",
+      "contextLabels": [
+        "草",
+        "毒"
+      ],
+      "fields": [
+        "宝可梦训练家杯的败露球菇",
+        "50",
+        "백종윤",
+        "SWSH",
+        "所有版本",
+        "2020年8月9日~2020年8月10日",
+        "雌性，异色，自大，携带氣勢披帶，昵称不可修改"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "amoonguss-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "レイ的败露球菇",
+      "levelText": "50",
+      "originalTrainer": "レイ",
+      "games": "SV",
+      "region": "日本",
+      "period": "2025年6月20日~2025年10月1日",
+      "details": "雄性，悠闲，携带凸凸头盔",
+      "contextLabels": [
+        "草",
+        "毒"
+      ],
+      "fields": [
+        "レイ的败露球菇",
+        "50",
+        "レイ",
+        "SV",
+        "日本",
+        "2025年6月20日~2025年10月1日",
+        "雄性，悠闲，携带凸凸头盔"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "591Amoonguss Dream.png",
+    "591Amoonguss Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 114,
+      "attack": 85,
+      "defense": 70,
+      "specialAttack": 85,
+      "specialDefense": 80,
+      "speed": 30
+    },
+    "baseStatTotal": 464,
+    "abilityPool": [
+      "孢子",
+      "再生力"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "败露球菇",
+    "sourceName": "0591-amoonguss.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

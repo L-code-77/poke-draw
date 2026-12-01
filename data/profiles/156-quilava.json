@@ -1,0 +1,291 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "quilava",
+  "nationalDex": 156,
+  "pageTitle": "火岩鼠",
+  "names": {
+    "zh": "火岩鼠",
+    "ja": "マグマラシ",
+    "en": "Quilava"
+  },
+  "category": "火山宝可梦",
+  "types": [
+    "fire"
+  ],
+  "typeNames": [
+    "火"
+  ],
+  "heightM": 0.9,
+  "weightKg": 19,
+  "abilities": [
+    {
+      "name": "猛火",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "引火",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 142,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "黄",
+  "summary": "火岩鼠头顶上多了一处类似于毛发的火焰，身體也變長了。覆盖身体的毛皮是绝对不会烧起来的，不管怎样的火焰攻击都不怕。",
+  "baseStats": {
+    "values": {
+      "hp": 58,
+      "attack": 64,
+      "defense": 58,
+      "specialAttack": 80,
+      "specialDefense": 65,
+      "speed": 80
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 405
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "如果它在战斗中背过身去，那就要注意了。这是它即将用背上的火焰发动攻击的前兆。",
+        "zhHant": "如果牠在戰鬥中轉身背向這裡，那就要注意了。這是牠即將用背上的火焰發動攻擊的前兆。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "覆盖身体的皮毛绝不会被点燃。受到任何火焰攻击它都能安然无恙。",
+        "zhHant": "一身的毛皮絕不會被點燃。遭受任何火焰攻擊都能安然無恙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "战斗前会背过身去向对手展示自己的火焰有多么厉害。",
+        "zhHant": "戰鬥前會轉身背向對手，向對手展示自己的火焰有多麼厲害。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "会用火势和热风威吓对手。在用敏捷的身手躲避对手攻击的同时会用火焰点燃对手。",
+        "zhHant": "會用火勢和熱風威嚇對手。在用敏捷的身手躲避對手攻擊的同時會用火焰點燃對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "覆盖身体的皮毛绝不会被点燃。受到任何火焰攻击它都能安然无恙。",
+        "zhHant": "一身的毛皮絕不會被點燃。遭受任何火焰攻擊都能安然無恙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "如果它在战斗中背过身去，那就要注意了。这是它即将用背上的火焰发动攻击的前兆。",
+        "zhHant": "如果牠在戰鬥中轉身背向這裡，那就要注意了。這是牠即將用背上的火焰發動攻擊的前兆。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "会用炎热的火焰来威吓对手。在摆出战斗的架势时，火焰会烧得更旺。",
+        "zhHant": "會用火焰的熱氣來威嚇對手。當牠擺出戰鬥的架勢時，火勢就會變得更加猛烈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "如果它在战斗中背过身去，那就要注意了。这是它即将用背上的火焰发动攻击的前兆。",
+        "zhHant": "如果牠在戰鬥中轉身背向這裡，那就要注意了。這是牠即將用背上的火焰發動攻擊的前兆。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "覆盖身体的皮毛绝不会被点燃。受到任何火焰攻击它都能安然无恙。",
+        "zhHant": "一身的毛皮絕不會被點燃。遭受任何火焰攻擊都能安然無恙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会用炎热的火焰来威吓对手。在摆出战斗的架势时，火焰会烧得更旺。",
+        "zhHant": "會用火焰的熱氣來威嚇對手。當牠擺出戰鬥的架勢時，火勢就會變得更加猛烈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会用炎热的火焰来威吓对手。在摆出战斗的架势时，火焰会烧得更旺。",
+        "zhHant": "會用火焰的熱氣來威嚇對手。當牠擺出戰鬥的架勢時，火勢就會變得更加猛烈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "战斗前会背过身去向对手展示自己的火焰有多么厉害。",
+        "zhHant": "戰鬥前會轉身背向對手，向對手展示自己的火焰有多麼厲害。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "如果它在战斗中背过身去，那就要注意了。这是它即将用背上的火焰发动攻击的前兆。",
+        "zhHant": "如果牠在戰鬥中轉身背向這裡，那就要注意了。這是牠即將用背上的火焰發動攻擊的前兆。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "会用火势和热风威吓对手。在用敏捷的身手躲避对手攻击的同时会用火焰点燃对手。",
+        "zhHant": "會用火勢和熱風威嚇對手。在用敏捷的身手躲避對手攻擊的同時會用火焰點燃對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会用炎热的火焰来威吓对手。在摆出战斗的架势时，火焰会烧得更旺。",
+        "zhHant": "會用火焰的熱氣來威嚇對手。當牠擺出戰鬥的架勢時，火勢就會變得更加猛烈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "拥有一身绝不会被点燃的奇异体毛。当它背向自己时须特别小心，这是它将发动攻击的信号。",
+        "zhHant": "擁有一身絕不會被點燃的奇異體毛。當牠背向己方時須特別小心，這是牠將發動攻擊的信號。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "战斗前会背过身去向对手展示自己的火焰有多么厉害。",
+        "zhHant": "戰鬥前會轉身背向對手，向對手展示自己的火焰有多麼厲害。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "覆盖身体的皮毛绝不会被点燃。受到任何火焰攻击它都能安然无恙。",
+        "zhHant": "一身的毛皮絕不會被點燃。遭受任何火焰攻擊都能安然無恙。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "火球鼠",
+        "sprite": "155Cyndaquil",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "火岩鼠",
+        "sprite": "156Quilava",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 14,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "火暴兽",
+        "sprite": "157Typhlosion",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "156Quilava Dream.png",
+    "156Quilava Dream 1.png",
+    "156Quilava Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 58,
+      "attack": 64,
+      "defense": 58,
+      "specialAttack": 80,
+      "specialDefense": 65,
+      "speed": 80
+    },
+    "baseStatTotal": 405,
+    "abilityPool": [
+      "猛火",
+      "引火"
+    ],
+    "speciesTags": [
+      "starter"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "火岩鼠",
+    "sourceName": "0156-quilava.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

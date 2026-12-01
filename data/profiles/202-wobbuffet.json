@@ -1,0 +1,408 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "wobbuffet",
+  "nationalDex": 202,
+  "pageTitle": "果然翁",
+  "names": {
+    "zh": "果然翁",
+    "ja": "ソーナンス",
+    "en": "Wobbuffet"
+  },
+  "category": "忍耐宝可梦",
+  "types": [
+    "psychic"
+  ],
+  "typeNames": [
+    "超能力"
+  ],
+  "heightM": 1.3,
+  "weightKg": 28.5,
+  "abilities": [
+    {
+      "name": "踩影",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "心灵感应",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "不定形"
+  ],
+  "catchRate": 45,
+  "baseExperience": 177,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "果然翁有蓝色的身体和一个黑色的尾巴，尾巴上有看起来像一双眼睛的东西。它的上唇是锯齿状的，眼睛看起来像是紧眯着。它有一双扁平的手和四只粗短的脚，头上有类似带子的东西。雌性果然翁的嘴巴上有着看起来像口红的红色纹路。",
+  "baseStats": {
+    "values": {
+      "hp": 190,
+      "attack": 33,
+      "defense": 58,
+      "specialAttack": 33,
+      "specialDefense": 58,
+      "speed": 33
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 405
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "讨厌光和冲击。受到攻击时，身体就会膨胀，反击也会因此变强。",
+        "zhHant": "討厭光和衝擊。受到攻擊時身體會膨脹，反擊也會因此變強。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "为了隐藏漆黑的尾巴而悄悄地生活在黑暗之中。不会主动发起攻击。",
+        "zhHant": "為了隱藏漆黑的尾巴而悄悄地生活在黑暗之中。不會主動發動攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "为了藏起黑色的尾巴而居住在阴暗的洞窟中，甚至不到夜晚就不会移动。"
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "２只以上聚在一起就会开始比拼忍耐，就算肚子饿了也会一直忍耐下去，所以果然翁的训练家对此要多加注意。",
+        "zhHant": "２隻以上聚在一起就會開始比賽耐力，就算肚子餓了也會一直忍耐下去，果然翁的訓練家對此要多加注意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "虽然是会一味忍耐的宝可梦，但只有尾巴受到攻击这一点无法忍耐。会寻找和对手同归于尽的机会。",
+        "zhHant": "雖然是會不斷忍耐的寶可夢，但只有在尾巴受到攻擊的時候無法忍耐。會尋找和對手同歸於盡的機會。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "为了隐藏漆黑的尾巴而悄悄地生活在黑暗之中。不会主动发起攻击。",
+        "zhHant": "為了隱藏漆黑的尾巴而悄悄地生活在黑暗之中。不會主動發動攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "讨厌光和冲击。受到攻击时，身体就会膨胀，反击也会因此变强。",
+        "zhHant": "討厭光和衝擊。受到攻擊時身體會膨脹，反擊也會因此變強。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "虽然平常都十分乖巧，不过一旦黑色尾巴遭到攻击时就会猛烈反击。会在洞窟中的巢穴里等待日落。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "它会拼命隐藏黑色的尾巴，人们认为这正是尾巴里藏有秘密的证据。",
+        "zhHant": "牠會拼命地把黑黑的尾巴藏起來，人們推測這證明了牠的尾巴裡藏有秘密。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "讨厌光和冲击。受到攻击时，身体就会膨胀，反击也会因此变强。",
+        "zhHant": "討厭光和衝擊。受到攻擊時身體會膨脹，反擊也會因此變強。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "为了隐藏漆黑的尾巴而悄悄地生活在黑暗之中。不会主动发起攻击。",
+        "zhHant": "為了隱藏漆黑的尾巴而悄悄地生活在黑暗之中。不會主動發動攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "它会拼命隐藏黑色的尾巴，人们认为这正是尾巴里藏有秘密的证据。",
+        "zhHant": "牠會拼命地把黑黑的尾巴藏起來，人們推測這證明了牠的尾巴裡藏有秘密。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "它会拼命隐藏黑色的尾巴，人们认为这正是尾巴里藏有秘密的证据。",
+        "zhHant": "牠會拼命地把黑黑的尾巴藏起來，人們推測這證明了牠的尾巴裡藏有秘密。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "讨厌光和冲击。受到攻击时，身体就会膨胀，反击也会因此变强。",
+        "zhHant": "討厭光和衝擊。受到攻擊時身體會膨脹，反擊也會因此變強。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "为了隐藏漆黑的尾巴而悄悄地生活在黑暗之中。不会主动发起攻击。",
+        "zhHant": "為了隱藏漆黑的尾巴而悄悄地生活在黑暗之中。不會主動發動攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "２只以上聚在一起就会开始比拼忍耐，就算肚子饿了也会一直忍耐下去，所以果然翁的训练家对此要多加注意。",
+        "zhHant": "２隻以上聚在一起就會開始比賽耐力，就算肚子餓了也會一直忍耐下去，果然翁的訓練家對此要多加注意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "虽然是会一味忍耐的宝可梦，但只有尾巴受到攻击这一点无法忍耐。会寻找和对手同归于尽的机会。",
+        "zhHant": "雖然是會不斷忍耐的寶可夢，但只有在尾巴受到攻擊的時候無法忍耐。會尋找和對手同歸於盡的機會。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "讨厌光和冲击。受到攻击时，身体就会膨胀，反击也会因此变强。",
+        "zhHant": "討厭光和衝擊。受到攻擊時身體會膨脹，反擊也會因此變強。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "为了隐藏漆黑的尾巴而悄悄地生活在黑暗之中。不会主动发起攻击。",
+        "zhHant": "為了隱藏漆黑的尾巴而悄悄地生活在黑暗之中。不會主動發動攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "它会拼命隐藏黑色的尾巴，人们认为这正是尾巴里藏有秘密的证据。",
+        "zhHant": "牠會拼命地把黑黑的尾巴藏起來，人們推測這證明了牠的尾巴裡藏有秘密。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Incense",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小果然",
+        "sprite": "360Wynaut",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "果然翁",
+        "sprite": "202Wobbuffet",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 15,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "wobbuffet-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦节的果然翁",
+      "levelText": "5",
+      "originalTrainer": "サンデ－",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2005年7月17日~2005年8月21日",
+      "details": "携带奇迹邮件",
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "宝可梦节的果然翁",
+        "5",
+        "サンデ－",
+        "RSEFRLG",
+        "日版",
+        "2005年7月17日~2005年8月21日",
+        "携带奇迹邮件"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "wobbuffet-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Gotta Catch 'Em All第六期的果然翁",
+      "levelText": "10",
+      "originalTrainer": "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年4月22日~2006年5月7日",
+      "details": "雄性",
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "Gotta Catch 'Em All第六期的果然翁",
+        "10",
+        "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年4月22日~2006年5月7日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "wobbuffet-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦TRETTA游戏机的果然翁",
+      "levelText": "10",
+      "originalTrainer": "ヌケッタ",
+      "games": "XY",
+      "region": "日版",
+      "period": "2013年12月15日~2014年2月12日",
+      "details": "雄性",
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "宝可梦TRETTA游戏机的果然翁",
+        "10",
+        "ヌケッタ",
+        "XY",
+        "日版",
+        "2013年12月15日~2014年2月12日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "wobbuffet-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "武藏的果然翁",
+      "levelText": "15",
+      "originalTrainer": "Jessie",
+      "games": "XY",
+      "region": "意大利版",
+      "period": "2014年6月21日~2014年6月22日",
+      "details": "雄性",
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "武藏的果然翁",
+        "15",
+        "Jessie",
+        "XY",
+        "意大利版",
+        "2014年6月21日~2014年6月22日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "202Wobbuffet Dream.png",
+    "202Wobbuffet Dream 1.png",
+    "202Wobbuffet Dream 2.png",
+    "202Wobbuffet Dream 3.png",
+    "202Wobbuffet Dream 4.png",
+    "202Wobbuffet Dream 5.png",
+    "202Wobbuffet Dream 6.png",
+    "202Wobbuffet Dream 7.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 190,
+      "attack": 33,
+      "defense": 58,
+      "specialAttack": 33,
+      "specialDefense": 58,
+      "speed": 33
+    },
+    "baseStatTotal": 405,
+    "abilityPool": [
+      "踩影",
+      "心灵感应"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "果然翁",
+    "sourceName": "0202-wobbuffet.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

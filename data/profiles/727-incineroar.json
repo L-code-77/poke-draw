@@ -1,0 +1,303 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "incineroar",
+  "nationalDex": 727,
+  "pageTitle": "炽焰咆哮虎",
+  "names": {
+    "zh": "熾焰咆哮虎",
+    "ja": "ガオガエン",
+    "en": "Incineroar"
+  },
+  "category": "反派宝可梦",
+  "types": [
+    "fire",
+    "dark"
+  ],
+  "typeNames": [
+    "火",
+    "恶"
+  ],
+  "heightM": 1.8,
+  "weightKg": 83,
+  "abilities": [
+    {
+      "name": "猛火",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "威吓",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 239,
+  "eggCycles": 15,
+  "genderCode": 31,
+  "color": "红",
+  "summary": "炽焰咆哮虎擅长没有规则限制的粗暴战斗，对于强大的对手会拿出干劲来。它会在使出猛烈的拳击或脚踢后，从肚脐周围喷出火焰将敌人一击毙命。如果燃起了斗志，在它腰周围的火焰也会燃烧得格外猛烈。若对战的观众们气氛热烈，炽焰咆哮虎自己也会燃起更旺盛的斗志。相反，若观众没有兴奋起来，炽焰咆哮虎便无法集中且容易变得松懈。一旦开始战斗，炽焰咆哮虎不但不会关心对手，有时甚至会把对手的训练家卷入自己的攻击中。因此，炽焰咆哮虎经常被嫌弃，或是被人们敬而远之。虽然它的行为举止十分粗野，但讨厌欺凌弱小这类无聊的事，也有着会去帮助弱小宝可梦的温柔一面。当被幼小的宝可梦和小孩拥抱时，它虽表现冷酷但内心却会感到十分喜悦。在与明显地较柔弱或受伤的宝可梦的对战中，炽焰咆哮虎的斗争心会减弱，因此有机会被人乘虚而入。它性格粗鲁又任性。心情不爽的时候，连训练家的命令也会淡定地无视。\n{|class=\"bd-惡 bgl-火 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-火 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-火 bw-2\"|64px||class=\"bgwhite roundy bl-火 bw-2\"|64px||class=\"bgwhite roundy bl-火 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 95,
+      "attack": 115,
+      "defense": 90,
+      "specialAttack": 80,
+      "specialDefense": 90,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 530
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "性格粗鲁又任性。心情不爽的时候，连训练家的命令也会淡定地无视。",
+        "zhHant": "性格粗魯又任性。心情不爽的時候，連訓練家的命令也會冷漠地無視。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "在使出猛烈的拳击或脚踢后，会从肚脐周围喷出火焰，将敌人一击毙命。",
+        "zhHant": "在使出猛烈的拳擊或腳踢後，會從肚臍周圍噴出火焰，將敵人一擊斃命。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "性格暴躁又任性，但讨厌欺凌弱小这类无聊的事。对于强大的对手会拿出干劲来。",
+        "zhHant": "個性粗魯又任性，但討厭欺負弱小這種無聊的事，只有在面對強大對手時才會拿出幹勁。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "如果燃起了斗志，腰周围的火焰也会燃烧得格外猛烈。",
+        "zhHant": "當牠燃起鬥志的時候，腰部周圍的火焰也會燃燒得特別猛烈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会从自己的肚脐喷出摄氏２０００度以上的火焰。擅长没有规则限制的粗暴战斗。",
+        "zhHant": "會從自己的肚臍噴出攝氏２０００度以上的火焰。擅長沒有規則限制的粗暴戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "虽然行为举止十分粗野，却也有着会去帮助弱小宝可梦的温柔一面。",
+        "zhHant": "雖然行為舉止十分粗野，卻也有著會去幫助弱小寶可夢的溫柔一面。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "如果燃起了斗志，腰周围的火焰也会燃烧得格外猛烈。",
+        "zhHant": "當牠燃起鬥志的時候，腰部周圍的火焰也會燃燒得特別猛烈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "在使出猛烈的拳击或脚踢后，会从肚脐周围喷出火焰，将敌人一击毙命。",
+        "zhHant": "在使出猛烈的拳擊或腳踢後，會從肚臍周圍噴出火焰，將敵人一擊斃命。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "火斑喵",
+        "sprite": "725Litten",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "炎热喵",
+        "sprite": "726Torracat",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 17,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "炽焰咆哮虎",
+        "sprite": "727Incineroar",
+        "types": [
+          "fire",
+          "dark"
+        ],
+        "typeNames": [
+          "火",
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 34,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "incineroar-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦虚拟银行的炽焰咆哮虎",
+      "levelText": "50",
+      "originalTrainer": "主角",
+      "games": "SMUSUM",
+      "region": "所有版本",
+      "period": "2018年3月9日~2018年10月31日",
+      "details": "威吓，击掌奇袭",
+      "contextLabels": [
+        "火",
+        "恶"
+      ],
+      "fields": [
+        "宝可梦虚拟银行的炽焰咆哮虎",
+        "50",
+        "主角",
+        "SMUSUM",
+        "所有版本",
+        "2018年3月9日~2018年10月31日",
+        "威吓，击掌奇袭"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "incineroar-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Wolfe Glick的炽焰咆哮虎",
+      "levelText": "50",
+      "originalTrainer": "Wolfe",
+      "games": "SV",
+      "region": "所有版本",
+      "period": "2025年6月15日~2025年6月18日",
+      "details": "雄性，慎重，携带防尘护目镜",
+      "contextLabels": [
+        "火",
+        "恶"
+      ],
+      "fields": [
+        "Wolfe Glick的炽焰咆哮虎",
+        "50",
+        "Wolfe",
+        "SV",
+        "所有版本",
+        "2025年6月15日~2025年6月18日",
+        "雄性，慎重，携带防尘护目镜"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "incineroar-event-encounter-003",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的炽焰咆哮虎",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年9月6日~2024年9月9日\n2024年9月13日~2024年9月16日\n2026年5月22日~2026年5月29日",
+      "details": "雄性，急躁，威吓\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "火",
+        "恶"
+      ],
+      "fields": [
+        "SV",
+        "最强的炽焰咆哮虎",
+        "恶",
+        "2024年9月6日~2024年9月9日\n2024年9月13日~2024年9月16日\n2026年5月22日~2026年5月29日",
+        "雄性，急躁，威吓\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "727Incineroar Dream.png",
+    "727Incineroar Dream 1.png",
+    "727Incineroar Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 95,
+      "attack": 115,
+      "defense": 90,
+      "specialAttack": 80,
+      "specialDefense": 90,
+      "speed": 60
+    },
+    "baseStatTotal": 530,
+    "abilityPool": [
+      "猛火",
+      "威吓"
+    ],
+    "speciesTags": [
+      "exclusive-z-move",
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "炽焰咆哮虎",
+    "sourceName": "0727-incineroar.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

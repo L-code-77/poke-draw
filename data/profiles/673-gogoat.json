@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "gogoat",
+  "nationalDex": 673,
+  "pageTitle": "坐骑山羊",
+  "names": {
+    "zh": "坐骑山羊",
+    "ja": "ゴーゴート",
+    "en": "Gogoat"
+  },
+  "category": "坐骑宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 1.7,
+  "weightKg": 91,
+  "abilities": [
+    {
+      "name": "食草",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "草之毛皮",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 186,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "坐骑山羊的体型更大，而且眼神也变得比较刚毅，它们的角也变得更加长，看起来类似草丛的背部在进化后也有了变化，全身不再是被单纯的一层颜色所覆盖而是出现了其他的不同颜色，不过它依然有着看起来像是树叶组合而成的尾巴，它依然有着白色的腿部，以及有白色配色的脸庞。",
+  "baseStats": {
+    "values": {
+      "hp": 123,
+      "attack": 100,
+      "defense": 62,
+      "specialAttack": 97,
+      "specialDefense": 81,
+      "speed": 68
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 531
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "从握角的细微差异就能读取训练家的心情，所以会心灵一体奔跑。",
+        "zhHant": "可以從握住角時的些微差異領會訓練家的心情，所以能夠與訓練家一體同心地奔跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "在山岳地带生活。互相撞角比力气的胜利者就是群体的首领。",
+        "zhHant": "在山岳地帶生活。互相撞角比誰力氣大，勝利者將成為群體的領袖。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "从握角的细微差异就能读取训练家的心情，所以会心灵一体奔跑。",
+        "zhHant": "可以從握住角時的些微差異領會訓練家的心情，所以能夠與訓練家一體同心地奔跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "在山岳地带生活。互相撞角比力气的胜利者就是群体的首领。",
+        "zhHant": "在山岳地帶生活。互相撞角比誰力氣大，勝利者將成為群體的領袖。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "用角一碰就可以感受到对方的心情。从５０００年前起就一直协助着人类工作至今。",
+        "zhHant": "用角一碰就可以感受到對手的心情。從５０００年前起就一直協助著人類工作至今。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "在山岳地带成群生活。会用角互相顶撞来一较高下，胜利的个体将成为领袖。",
+        "zhHant": "在山岳地帶過著集體生活。會用角互相碰撞來一較高下，勝利的個體將成為領袖。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "从握角的细微差异就能读取训练家的心情，所以会心灵一体奔跑。",
+        "zhHant": "可以從握住角時的些微差異領會訓練家的心情，所以能夠與訓練家一體同心地奔跑。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "坐骑小羊",
+        "sprite": "672Skiddo",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "坐骑山羊",
+        "sprite": "673Gogoat",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "673Gogoat Dream.png",
+    "673Gogoat Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 123,
+      "attack": 100,
+      "defense": 62,
+      "specialAttack": 97,
+      "specialDefense": 81,
+      "speed": 68
+    },
+    "baseStatTotal": 531,
+    "abilityPool": [
+      "食草",
+      "草之毛皮"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "坐骑山羊",
+    "sourceName": "0673-gogoat.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

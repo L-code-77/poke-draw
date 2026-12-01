@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "lokix",
+  "nationalDex": 920,
+  "pageTitle": "烈腿蝗",
+  "names": {
+    "zh": "烈腿蝗",
+    "ja": "エクスレッグ",
+    "en": "Lokix"
+  },
+  "category": "蝗虫宝可梦",
+  "types": [
+    "bug",
+    "dark"
+  ],
+  "typeNames": [
+    "虫",
+    "恶"
+  ],
+  "heightM": 1,
+  "weightKg": 17.5,
+  "abilities": [
+    {
+      "name": "虫之预感",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "有色眼镜",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 30,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "烈腿蝗的身体由蓝灰色和黑色组成，被一条银色的花纹分为两段，腰间还有一个叉型花纹。它会用两条腿直立行走，上方的腿比较粗壮。四条腿的末端都有一根银色的爪和橙色的倒刺。它的第三对腿是折叠的，上面有一个白色圆环，内部有一条横线花纹，还有两根橙色倒刺。",
+  "baseStats": {
+    "values": {
+      "hp": 71,
+      "attack": 102,
+      "defense": 78,
+      "specialAttack": 52,
+      "specialDefense": 55,
+      "speed": 92
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 450
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "认真起来时会靠折起的脚站起来进入决战模式。会在短时间内压制敌人。",
+        "zhHant": "認真起來時會用折起的腳站起來，進入決戰模式。會在短時間內鎮壓住敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "进入决战模式时会使用折叠起来的第３双脚，这会给它身体造成很大的负担，因此无法久战。",
+        "zhHant": "進入決戰模式時會使用折疊起的第３對腳，但由於會造成身體很大的負擔，因此無法久戰。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "豆蟋蟀",
+        "sprite": "919Nymble",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "虫"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "烈腿蝗",
+        "sprite": "920Lokix",
+        "types": [
+          "bug",
+          "dark"
+        ],
+        "typeNames": [
+          "虫",
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 24,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "920Lokix Dream.png",
+    "920Lokix Dream 1.png",
+    "920Lokix-Showdown Mode Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 71,
+      "attack": 102,
+      "defense": 78,
+      "specialAttack": 52,
+      "specialDefense": 55,
+      "speed": 92
+    },
+    "baseStatTotal": 450,
+    "abilityPool": [
+      "虫之预感",
+      "有色眼镜"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "烈腿蝗",
+    "sourceName": "0920-lokix.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,315 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "natu",
+  "nationalDex": 177,
+  "pageTitle": "天然雀",
+  "names": {
+    "zh": "天然雀",
+    "ja": "ネイティ",
+    "en": "Natu"
+  },
+  "category": "小鸟宝可梦",
+  "types": [
+    "psychic",
+    "flying"
+  ],
+  "typeNames": [
+    "超能力",
+    "飞行"
+  ],
+  "heightM": 0.2,
+  "weightKg": 2,
+  "abilities": [
+    {
+      "name": "同步",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "早起",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "魔法镜",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 190,
+  "baseExperience": 73,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "天然雀的身子主要由一个头构成。牠的冠羽、尾羽和脚是红色，每只脚都有三个脚趾。牠有黄色的喙和一对翅膀。翅膀外侧为红色，里侧为黄色，两种颜色有黑色条纹。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 50,
+      "defense": 45,
+      "specialAttack": 70,
+      "specialDefense": 45,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 320
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "由于羽翼未丰，所以会跳着移动。一直在注视着什么。",
+        "zhHant": "翅膀還沒有完全長好，所以只能一跳一跳地移動。一直在注視著什麼。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "虽然平时都在地上寻找食物，但极偶尔也会跳上树枝啄食树芽。",
+        "zhHant": "雖然平時都在地上尋找食物，但很偶爾也會跳上樹枝啄食樹芽。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "能够灵巧地跳上树干。喜欢在枝头上啄食新长出来的嫩芽。",
+        "zhHant": "能夠靈巧地跳上樹幹。喜歡在枝頭上啄食新長出來的嫩芽。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "因为翅膀还没发育成熟所以无法飞行。虽然对上视线后就会一直盯着对方，但只要对方有一点点动作就会立刻跳起逃走。",
+        "zhHant": "因為翅膀還沒發育成熟所以無法飛行。雖然視線對上後就會一直盯著對方，但只要對方有一點點動作就會立刻跳起逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "弹跳力发达的宝可梦。能轻松跳上比成年人还高的枝头啄食树芽。",
+        "zhHant": "跳躍力發達的寶可夢。能輕鬆跳上比成年人還高的枝頭啄食樹芽。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "会冲上生长在热带草原上的低矮树木，啄取新长出来的嫩芽。眼睛就像在观察着什么似的。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "虽然平时都在地上寻找食物，但极偶尔也会跳上树枝啄食树芽。",
+        "zhHant": "雖然平時都在地上尋找食物，但很偶爾也會跳上樹枝啄食樹芽。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "由于羽翼未丰，所以会跳着移动。一直在注视着什么。",
+        "zhHant": "翅膀還沒有完全長好，所以只能一跳一跳地移動。一直在注視著什麼。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "在啄食时能灵巧地避开仙人掌的花蕾和刺。跳来跳去地移动。",
+        "zhHant": "能夠靈巧地避開仙人掌的花苞和刺來啄食。會一跳一跳地移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "由于羽翼未丰，所以会跳着移动。一直在注视着什么。",
+        "zhHant": "翅膀還沒有完全長好，所以只能一跳一跳地移動。一直在注視著什麼。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "虽然平时都在地上寻找食物，但极偶尔也会跳上树枝啄食树芽。",
+        "zhHant": "雖然平時都在地上尋找食物，但很偶爾也會跳上樹枝啄食樹芽。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "在啄食时能灵巧地避开仙人掌的花蕾和刺。跳来跳去地移动。",
+        "zhHant": "能夠靈巧地避開仙人掌的花苞和刺來啄食。會一跳一跳地移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "在啄食时能灵巧地避开仙人掌的花蕾和刺。跳来跳去地移动。",
+        "zhHant": "能夠靈巧地避開仙人掌的花苞和刺來啄食。會一跳一跳地移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "由于羽翼未丰，所以会跳着移动。一直在注视着什么。",
+        "zhHant": "翅膀還沒有完全長好，所以只能一跳一跳地移動。一直在注視著什麼。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "虽然平时都在地上寻找食物，但极偶尔也会跳上树枝啄食树芽。",
+        "zhHant": "雖然平時都在地上尋找食物，但很偶爾也會跳上樹枝啄食樹芽。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "因为翅膀还没发育成熟所以无法飞行。虽然对上视线后就会一直盯着对方，但只要对方有一点点动作就会立刻跳起逃走。",
+        "zhHant": "因為翅膀還沒發育成熟所以無法飛行。雖然視線對上後就會一直盯著對方，但只要對方有一點點動作就會立刻跳起逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "弹跳力发达的宝可梦。能轻松跳上比成年人还高的枝头啄食树芽。",
+        "zhHant": "跳躍力發達的寶可夢。能輕鬆跳上比成年人還高的枝頭啄食樹芽。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "虽然还无法飞行，但跳跃力超群。能跳上很高的树枝啄食树芽。",
+        "zhHant": "雖然還不會飛，但跳躍力超群，會跳上高處的樹枝去啄食樹芽。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "它的目光仿佛一直在观察着这里。只要稍有靠近，它就会一蹦一蹦地跳着逃开。",
+        "zhHant": "牠的眼神似乎一直在觀察著這裡。但只要稍微靠近，牠就會蹦蹦跳跳地逃開。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "能够灵巧地跳上树干。喜欢在枝头上啄食新长出来的嫩芽。",
+        "zhHant": "能夠靈巧地跳上樹幹。喜歡在枝頭上啄食新長出來的嫩芽。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "由于羽翼未丰，所以会跳着移动。一直在注视着什么。",
+        "zhHant": "翅膀還沒有完全長好，所以只能一跳一跳地移動。一直在注視著什麼。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "在啄食时能灵巧地避开仙人掌的花蕾和刺。跳来跳去地移动。",
+        "zhHant": "能夠靈巧地避開仙人掌的花苞和刺來啄食。會一跳一跳地移動。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "天然雀",
+        "sprite": "177Natu",
+        "types": [
+          "psychic",
+          "flying"
+        ],
+        "typeNames": [
+          "超能力",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "天然鸟",
+        "sprite": "178Xatu",
+        "types": [
+          "psychic",
+          "flying"
+        ],
+        "typeNames": [
+          "超能力",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 25,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "177Natu Dream.png",
+    "177Natu Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 50,
+      "defense": 45,
+      "specialAttack": 70,
+      "specialDefense": 45,
+      "speed": 70
+    },
+    "baseStatTotal": 320,
+    "abilityPool": [
+      "同步",
+      "早起",
+      "魔法镜"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "天然雀",
+    "sourceName": "0177-natu.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

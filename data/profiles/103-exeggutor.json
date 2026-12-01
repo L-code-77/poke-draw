@@ -1,0 +1,426 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "exeggutor",
+  "nationalDex": 103,
+  "pageTitle": "椰蛋树",
+  "names": {
+    "zh": "椰蛋树",
+    "ja": "ナッシー",
+    "en": "Exeggutor"
+  },
+  "category": "椰子宝可梦",
+  "types": [
+    "grass",
+    "psychic"
+  ],
+  "typeNames": [
+    "草",
+    "超能力"
+  ],
+  "heightM": 2,
+  "weightKg": 120,
+  "abilities": [
+    {
+      "name": "叶绿素",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "收获",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物"
+  ],
+  "catchRate": 45,
+  "baseExperience": 212,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "椰蛋树是很高的宝可梦，看起来很像一棵有腿的椰子树或菠萝树。它的腿和身体看起来像树幹，牠的腿很粗，脚上有两根脚趾，脚下部有浅黄色的肉垫。从牠身体的顶端抽出一些叶子。椰蛋树有三到六个圆形的浅黄色头部，看起来像椰子。类似蛋蛋，牠的每个头上都有不同的面部表情。阿罗拉椰蛋樹外形看上去就像長頸鹿一樣，但它的尾巴上有独立操控尾巴的第四颗头。和其他的頭不一樣的是，他是淺綠色的，用来对付在后面无法用头部攻击的敌人。",
+  "baseStats": {
+    "values": {
+      "hp": 95,
+      "attack": 95,
+      "defense": 85,
+      "specialAttack": 125,
+      "specialDefense": 75,
+      "speed": 55
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 530
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "被称为会走路的热带雨林。每个果实都有自己的脸，而且拥有各自的想法。",
+        "zhHant": "被稱為會走路的熱帶雨林。每個果實都有自己的臉，而且各有各的思想。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "据说在极少数的情况下，当有其中一个头掉落到地面，就会变成蛋蛋动起来。",
+        "zhHant": "聽說在極少數的情況下，當其中一顆頭掉落到地面，就會變成蛋蛋並且動起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "由于三个头各自都在思考自己喜欢的事情，所以它的叫声非常吵闹。",
+        "zhHant": "之所以會一直叫個不停，是因為３顆頭各自在想著自己喜歡的東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "虽然３个脑袋分别想着不同的事情，但它们感情很好，好像并不会吵架什么的。",
+        "zhHant": "雖然３顆頭各自想著不同的事，但牠們之間感情很好，似乎不會吵架的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "掉下来的头会作为蛋蛋，为了寻找伙伴而开始发出特殊的心灵感应。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在良好的环境里会发育过头，很多增加出来的头就掉到地上变成蛋蛋。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "据说在南国出生的椰蛋树的头会因长期受到阳光的强烈照射而不断长大，掉到地面上就会变成蛋蛋。",
+        "zhHant": "據說在南國出生的椰蛋樹的頭會因長期受到強烈陽光的照射而不斷長大，掉到地面上就會變成蛋蛋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "被称为会走路的热带雨林。每个果实都有自己的脸，而且拥有各自的想法。",
+        "zhHant": "被稱為會走路的熱帶雨林。每個果實都有自己的臉，而且各有各的思想。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "据说在极少数的情况下，当有其中一个头掉落到地面，就会变成蛋蛋动起来。",
+        "zhHant": "聽說在極少數的情況下，當其中一顆頭掉落到地面，就會變成蛋蛋並且動起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "被称为会走路的热带雨林。其中一个头长大后掉落到地面就会变成蛋蛋。",
+        "zhHant": "被稱為會走路的熱帶雨林。其中一顆頭長大後掉落到地面就會變成蛋蛋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "虽然３个脑袋分别想着不同的事情，但它们感情很好，好像并不会吵架什么的。",
+        "zhHant": "雖然３顆頭各自想著不同的事，但牠們之間感情很好，似乎不會吵架的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "掉下来的头会作为蛋蛋，为了寻找伙伴而开始发出特殊的心灵感应。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "被称为会走路的热带雨林。其中一个头长大后掉落到地面就会变成蛋蛋。",
+        "zhHant": "被稱為會走路的熱帶雨林。其中一顆頭長大後掉落到地面就會變成蛋蛋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "被称为会走路的热带雨林。其中一个头长大后掉落到地面就会变成蛋蛋。",
+        "zhHant": "被稱為會走路的熱帶雨林。其中一顆頭長大後掉落到地面就會變成蛋蛋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "虽然３个脑袋分别想着不同的事情，但它们感情很好，好像并不会吵架什么的。",
+        "zhHant": "雖然３顆頭各自想著不同的事，但牠們之間感情很好，似乎不會吵架的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "被称为会走路的热带雨林。其中一个头长大后掉落到地面就会变成蛋蛋。",
+        "zhHant": "被稱為會走路的熱帶雨林。其中一顆頭長大後掉落到地面就會變成蛋蛋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "据说在南国出生的椰蛋树的头会因长期受到阳光的强烈照射而不断长大，掉到地面上就会变成蛋蛋。",
+        "zhHant": "據說在南國出生的椰蛋樹的頭會因長期受到強烈陽光的照射而不斷長大，掉到地面上就會變成蛋蛋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "各个脑袋里有各自的思想，通过心灵感应来交谈，决定大家要做什么。",
+        "zhHant": "每個腦袋各有各的思想，會通過心靈感應來交談，決定大家要做什麼。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "某个时期到来的时候，３个头的某一个会掉落。之后不久就会成长为蛋蛋。",
+        "zhHant": "某個時期到來的時候，３個頭的某一個便會掉落，不久就會成長為蛋蛋。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "会用精神力量来迎击敌人。３个脑袋会分别放出念力，所以威力也会变成３倍。",
+        "zhHant": "會用精神力量迎戰敵人。３個頭會分別發出念力，所以威力也會變成３倍。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "３个脑袋分别想着不同的事情。如果每个脑袋想去的方向不同，身体就会无法动弹。",
+        "zhHant": "３個頭分別想著不同的事。如果每個頭想去的方向不同，就會在原地無法動彈。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "由于三个头各自都在思考自己喜欢的事情，所以它的叫声非常吵闹。",
+        "zhHant": "之所以會一直叫個不停，是因為３顆頭各自在想著自己喜歡的東西。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "３个脑袋分别在想不同的事。似乎对自己以外的事物没有什么兴趣。",
+        "zhHant": "３顆頭都想著不同的事。對自己以外的事情似乎都沒什麼興趣。",
+        "plain": "（阿罗拉的样子）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "３个脑袋联合起来能使出强大的精神力量。天气变阴时动作会变得迟钝。",
+        "zhHant": "３顆頭團結一致發出的精神力量威力強大。天氣變陰時動作就會變得遲緩。",
+        "plain": "（阿罗拉的样子）"
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "被称为会走路的热带雨林。其中一个头长大后掉落到地面就会变成蛋蛋。",
+        "zhHant": "被稱為會走路的熱帶雨林。其中一顆頭長大後掉落到地面就會變成蛋蛋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "被称为会走路的热带雨林。每个果实都有自己的脸，而且拥有各自的想法。",
+        "zhHant": "被稱為會走路的熱帶雨林。每個果實都有自己的臉，而且各有各的思想。",
+        "plain": "（阿罗拉的样子）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "据说在极少数的情况下，当有其中一个头掉落到地面，就会变成蛋蛋动起来。",
+        "zhHant": "聽說在極少數的情況下，當其中一顆頭掉落到地面，就會變成蛋蛋並且動起來。",
+        "plain": "（阿罗拉的样子）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "蛋蛋",
+        "sprite": "102Exeggcute",
+        "types": [
+          "grass",
+          "psychic"
+        ],
+        "typeNames": [
+          "草",
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "椰蛋树",
+        "sprite": "103Exeggutor",
+        "types": [
+          "grass",
+          "psychic"
+        ],
+        "typeNames": [
+          "草",
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "exeggutor-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "世锦赛的椰蛋树",
+      "levelText": "50",
+      "originalTrainer": "Worlds17",
+      "games": "SM",
+      "region": "美版",
+      "period": "2017年8月18日~2017年8月20日",
+      "details": "雄性，阿羅拉的樣子，庆祝，携带文柚果",
+      "contextLabels": [
+        "草",
+        "超能力"
+      ],
+      "fields": [
+        "世锦赛的椰蛋树",
+        "50",
+        "Worlds17",
+        "SM",
+        "美版",
+        "2017年8月18日~2017年8月20日",
+        "雄性，阿羅拉的樣子，庆祝，携带文柚果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "exeggutor-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "精选特辑！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2025年1月17日~2025年1月20日",
+      "details": "阿罗拉的样子",
+      "contextLabels": [
+        "草",
+        "超能力"
+      ],
+      "fields": [
+        "SV",
+        "精选特辑！",
+        "龙",
+        "2025年1月17日~2025年1月20日",
+        "阿罗拉的样子"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "103Exeggutor.png",
+    "103Exeggutor-Alola.png",
+    "103Exeggutor Dream.png",
+    "103Exeggutor Dream 1.png",
+    "103Exeggutor Dream 2.png",
+    "103Exeggutor Dream 3.png",
+    "103Exeggutor Dream 4.png",
+    "103Exeggutor Dream 5.png",
+    "103Exeggutor Dream 6.png",
+    "103Exeggutor Dream 7.png",
+    "103Exeggutor-Alola Dream.png",
+    "103Exeggutor-Alola Dream 1.png",
+    "103Exeggutor-Alola Dream 2.png",
+    "103Exeggutor-Alola Dream 3.png",
+    "103Exeggutor-Alola Dream 4.png",
+    "103Exeggutor-Alola Dream 5.png",
+    "103Exeggutor-Alola Dream 6.png",
+    "103Exeggutor-Alola Dream 7.png",
+    "103Exeggutor-Alola Dream 8.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 95,
+      "attack": 95,
+      "defense": 85,
+      "specialAttack": 125,
+      "specialDefense": 75,
+      "speed": 55
+    },
+    "baseStatTotal": 530,
+    "abilityPool": [
+      "叶绿素",
+      "收获"
+    ],
+    "speciesTags": [
+      "regional-form",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "椰蛋树",
+    "sourceName": "0103-exeggutor.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

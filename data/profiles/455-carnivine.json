@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "carnivine",
+  "nationalDex": 455,
+  "pageTitle": "尖牙笼",
+  "names": {
+    "zh": "尖牙笼",
+    "ja": "マスキッパ",
+    "en": "Carnivine"
+  },
+  "category": "捕虫宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 1.4,
+  "weightKg": 27,
+  "abilities": [
+    {
+      "name": "飘浮",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "植物"
+  ],
+  "catchRate": 200,
+  "baseExperience": 164,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "尖牙笼的外形基于{{wp|捕蝇草}}。牠有圆形的眼睛和小的瞳仁。尖牙笼黄色带着绿色斑点的茎干下连接着红色和绿色的藤蔓，看起来像触手一般。牠的叶子能像手臂一样使用，看起来有三个叶子做的手指。",
+  "baseStats": {
+    "values": {
+      "hp": 74,
+      "attack": 100,
+      "defense": 72,
+      "specialAttack": 90,
+      "specialDefense": 72,
+      "speed": 46
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 454
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "先用甜香的唾液引诱猎物，然后用大颚大口地嚼。要花１整天吃掉猎物。",
+        "zhHant": "以散發甜甜香氣的唾液吸引獵物，再用大顎一口咬住。會花上一整天吃掉獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "将触手缠绕上树枝后一动不动的样子像极了植物。会张开大嘴等待猎物上钩。",
+        "zhHant": "當牠用觸手纏繞在樹枝上不動聲響時，看起來就像一棵植物。會張著大嘴巴等待獵物上門。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "缠绕在潮湿地带生长的树木上，用甜香的唾液不断引诱猎物，再一口吃掉。",
+        "zhHant": "會纏繞在生長於潮濕地帶的樹木上，以散發甜甜香氣的唾液吸引獵物靠近，再一口吃掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "能灵巧地用触手来回行走，以寻找适合伏击猎物的树枝。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "缠绕在潮湿地带生长的树木上，用甜香的唾液不断引诱猎物，再一口吃掉。",
+        "zhHant": "會纏繞在生長於潮濕地帶的樹木上，以散發甜甜香氣的唾液吸引獵物靠近，再一口吃掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "将触手绕在树枝上，坐等被唾液的甜美气味诱惑的猎物的到来。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "先用甜香的唾液引诱猎物，然后用大颚大口地嚼。要花１整天吃掉猎物。",
+        "zhHant": "以散發甜甜香氣的唾液吸引獵物，再用大顎一口咬住。會花上一整天吃掉獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "缠绕在潮湿地带生长的树木上，用甜香的唾液不断引诱猎物，再一口吃掉。",
+        "zhHant": "會纏繞在生長於潮濕地帶的樹木上，以散發甜甜香氣的唾液吸引獵物靠近，再一口吃掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "先用甜香的唾液引诱猎物，然后用大颚大口地嚼。要花１整天吃掉猎物。",
+        "zhHant": "以散發甜甜香氣的唾液吸引獵物，再用大顎一口咬住。會花上一整天吃掉獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "缠绕在潮湿地带生长的树木上，用甜香的唾液不断引诱猎物，再一口吃掉。",
+        "zhHant": "會纏繞在生長於潮濕地帶的樹木上，以散發甜甜香氣的唾液吸引獵物靠近，再一口吃掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "先用甜香的唾液引诱猎物，然后用大颚大口地嚼。要花１整天吃掉猎物。",
+        "zhHant": "以散發甜甜香氣的唾液吸引獵物，再用大顎一口咬住。會花上一整天吃掉獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "将触手缠绕上树枝后一动不动的样子像极了植物。会张开大嘴等待猎物上钩。",
+        "zhHant": "當牠用觸手纏繞在樹枝上不動聲響時，看起來就像一棵植物。會張著大嘴巴等待獵物上門。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "虽是草木形态的宝可梦，但性情却是贪婪粗暴，会张开大口袭击猎物。",
+        "zhHant": "雖是草木形態的寶可夢，但性情卻是貪婪粗暴，會張開大口襲擊獵物。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "尖牙笼",
+        "sprite": "455Carnivine",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "455Carnivine Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 74,
+      "attack": 100,
+      "defense": 72,
+      "specialAttack": 90,
+      "specialDefense": 72,
+      "speed": 46
+    },
+    "baseStatTotal": 454,
+    "abilityPool": [
+      "飘浮"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "尖牙笼",
+    "sourceName": "0455-carnivine.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

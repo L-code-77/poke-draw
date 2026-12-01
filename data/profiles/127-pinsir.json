@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "pinsir",
+  "nationalDex": 127,
+  "pageTitle": "凯罗斯",
+  "names": {
+    "zh": "凱羅斯",
+    "ja": "カイロス",
+    "en": "Pinsir"
+  },
+  "category": "锹形虫宝可梦",
+  "types": [
+    "bug"
+  ],
+  "typeNames": [
+    "虫"
+  ],
+  "heightM": 1.5,
+  "weightKg": 55,
+  "abilities": [
+    {
+      "name": "怪力钳",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "破格",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "自信过度",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 45,
+  "baseExperience": 200,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "凱羅斯的身体是棕色的，头上有二个大且长着小刺的角。牠的牙齿是左右各一排牙刷状的，每只手脚都有三个指甲。超级凯罗斯保持飞行的状态。它身上的纹路变得更多，一直延伸到眼睛周围。身后的壳长出四个红色尖刺并且打开，从里面伸出一对有着橙色纹路的青色透明翅膀。它的手臂变得更长，前段的手臂上长出了两个突起物。它大角上的小刺变得更长、更锋利，眼睛多了一些纹路，眼球的颜色由白色变为黄色。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 125,
+      "defense": 100,
+      "specialAttack": 55,
+      "specialDefense": 70,
+      "speed": 85
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 500
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "两根长角力量十足。一旦被夹到，不被撕碎就不会被放开。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "如果用角夹不断，就会采用夹住甩来甩去，然后扔飞的战术。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "用犄角全力夹击！由于低温会使它无法动弹，所以它会选择在温暖的地方生活。",
+        "zhHant": "用角夾住對手全力突擊！氣溫低時會變得無法動彈，所以總是住在溫暖的地方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "晚上用角在地面挖洞睡在里面。清晨皮肤上会沾着潮湿的泥土。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "会挥舞着长角攻击过来。天冷的时候就会躲入森林深处。",
+        "zhHant": "會揮舞著長角攻擊過來。天冷的時候就會躲進森林深處。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "夜里气温下降后就到树顶上或树根下睡觉，不太容易看到牠了。"
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "具有能将自己２倍重的对手用角夹住并轻松举起的怪力。在寒冷的地方身体会变得迟钝。",
+        "zhHant": "擁有能將重量是自己２倍的對手用角夾住並輕鬆舉起的怪力。在寒冷的地方身體會變得遲鈍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "因为２只结实的角表面上的刺会深深地嵌入对手体内，所以被夹住后就无法轻易取下。",
+        "zhHant": "２隻結實的角表面的刺會深深嵌入對手體內，一旦被夾住就無法輕易掙脫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "两根长角力量十足。一旦被夹到，不被撕碎就不会被放开。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "如果用角夹不断，就会采用夹住甩来甩去，然后扔飞的战术。"
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "角有连大树都能折断的威力。凯罗斯是怕冷的宝可梦。气温骤降的夜里在土里睡觉。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "会用２只角夹住猎物，在撕碎猎物前不会松开。无法撕碎时就会把猎物扔到天边去。",
+        "zhHant": "會用２隻角夾住獵物，在撕碎獵物前不會鬆開。無法撕碎時就會把獵物扔到天邊去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "晚上用角在地面挖洞睡在里面。清晨皮肤上会沾着潮湿的泥土。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "会挥舞着长角攻击过来。天冷的时候就会躲入森林深处。",
+        "zhHant": "會揮舞著長角攻擊過來。天冷的時候就會躲進森林深處。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会用２只角夹住猎物，在撕碎猎物前不会松开。无法撕碎时就会把猎物扔到天边去。",
+        "zhHant": "會用２隻角夾住獵物，在撕碎獵物前不會鬆開。無法撕碎時就會把獵物扔到天邊去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "挥舞强力的角。不把两只角夹住的猎物撕碎绝不会放开。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会用２只角夹住猎物，在撕碎猎物前不会松开。无法撕碎时就会把猎物扔到天边去。",
+        "zhHant": "會用２隻角夾住獵物，在撕碎獵物前不會鬆開。無法撕碎時就會把獵物扔到天邊去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会挥舞着长角攻击过来。天冷的时候就会躲入森林深处。",
+        "zhHant": "會揮舞著長角攻擊過來。天冷的時候就會躲進森林深處。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "具有能将自己２倍重的对手用角夹住并轻松举起的怪力。在寒冷的地方身体会变得迟钝。",
+        "zhHant": "擁有能將重量是自己２倍的對手用角夾住並輕鬆舉起的怪力。在寒冷的地方身體會變得遲鈍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "因为２只结实的角表面上的刺会深深地嵌入对手体内，所以被夹住后就无法轻易取下。",
+        "zhHant": "２隻結實的角表面的刺會深深嵌入對手體內，一旦被夾住就無法輕易掙脫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "用长长的角把对手夹住，就这么把对方夹成两半。非常强大，但很害怕寒冷。",
+        "zhHant": "會用長長的角把對手夾住，就這樣把對方夾成兩半。力量非常強大，但很害怕寒冷。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "用角一击连大树都能折断。在阿罗拉，锹农炮虫是它最大的竞争者。",
+        "zhHant": "角的一擊連大樹都能折斷。在阿羅拉，鍬農炮蟲是牠最大的競爭者。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "会和锹农炮虫争夺领地。在阿罗拉，不知为何它和赫拉克罗斯的关系好像相当不错。",
+        "zhHant": "會和鍬農炮蟲爭奪地盤。不知為何，在阿羅拉這裡，牠和赫拉克羅斯的關係相當不錯。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "虽然身体壮实，但弱点是怕冷。到了晚上，就会将身体埋在树叶中睡觉。",
+        "zhHant": "雖然很強壯，但弱點是怕冷。到了晚上就會把身體埋在樹葉堆裡睡覺。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "用犄角全力夹击！由于低温会使它无法动弹，所以它会选择在温暖的地方生活。",
+        "zhHant": "用角夾住對手全力突擊！氣溫低時會變得無法動彈，所以總是住在溫暖的地方。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "同类之间以角的成色划分等级。一只凯罗斯的角越粗越结实，它就越受异性欢迎。",
+        "zhHant": "會以角來判斷彼此的地位。凱羅斯的角越是粗壯氣派，就越能得到異性的愛戴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "用角夹住猎物后，不是直接把对方切成两半，就是强行把对方扔飞。",
+        "zhHant": "會用角緊緊夾住獵物，就這樣把對方剪成兩半或是把牠硬扔到天邊去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会用２只角夹住猎物，在撕碎猎物前不会松开。无法撕碎时就会把猎物扔到天边去。",
+        "zhHant": "會用２隻角夾住獵物，在撕碎獵物前不會鬆開。無法撕碎時就會把獵物扔到天邊去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会挥舞着长角攻击过来。天冷的时候就会躲入森林深处。",
+        "zhHant": "會揮舞著長角攻擊過來。天冷的時候就會躲進森林深處。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "凯罗斯",
+        "sprite": "127Pinsir",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "虫"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "pinsir-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "世锦赛选拔赛的凯罗斯",
+      "levelText": "50",
+      "originalTrainer": "WCSK14",
+      "games": "X",
+      "region": "韩版",
+      "period": "2014年7月6日",
+      "details": "携带凯罗斯进化石",
+      "contextLabels": [
+        "虫"
+      ],
+      "fields": [
+        "世锦赛选拔赛的凯罗斯",
+        "50",
+        "WCSK14",
+        "X",
+        "韩版",
+        "2014年7月6日",
+        "携带凯罗斯进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pinsir-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "超级进化石活动的凯罗斯",
+      "levelText": "50",
+      "originalTrainer": "SUM2014",
+      "games": "Y",
+      "region": "美版",
+      "period": "2014年8月13日~2014年9月17日",
+      "details": "雌性",
+      "contextLabels": [
+        "虫"
+      ],
+      "fields": [
+        "超级进化石活动的凯罗斯",
+        "50",
+        "SUM2014",
+        "Y",
+        "美版",
+        "2014年8月13日~2014年9月17日",
+        "雌性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "127Pinsir.png",
+    "127Pinsir-Mega.png",
+    "127Pinsir Dream.png",
+    "127Pinsir Dream 1.png",
+    "127Pinsir Dream 2.png",
+    "127Pinsir-Mega Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 125,
+      "defense": 100,
+      "specialAttack": 55,
+      "specialDefense": 70,
+      "speed": 85
+    },
+    "baseStatTotal": 500,
+    "abilityPool": [
+      "怪力钳",
+      "破格",
+      "自信过度"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "凯罗斯",
+    "sourceName": "0127-pinsir.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

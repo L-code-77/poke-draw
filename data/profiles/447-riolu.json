@@ -1,0 +1,342 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "riolu",
+  "nationalDex": 447,
+  "pageTitle": "利欧路",
+  "names": {
+    "zh": "利欧路",
+    "ja": "リオル",
+    "en": "Riolu"
+  },
+  "category": "波纹宝可梦",
+  "types": [
+    "fighting"
+  ],
+  "typeNames": [
+    "格斗"
+  ],
+  "heightM": 0.7,
+  "weightKg": 20.2,
+  "abilities": [
+    {
+      "name": "不屈之心",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "精神力",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "恶作剧之心",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 75,
+  "baseExperience": 72,
+  "eggCycles": 25,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "利歐路體型較小，身體呈藍色，像一隻小狗。牠的腿與軀幹上半部分是黑色的。利歐路擁有一條藍色的尾巴，以及一個黃色的項圈。在利歐路的前爪背面，有一顆白色的圓塊。利歐路有一雙紅色的眼睛，脸上的有类似面罩的黑色纹路。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 70,
+      "defense": 40,
+      "specialAttack": 35,
+      "specialDefense": 40,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 285
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "从体内发出的波导会在害怕或悲伤时变强，并向伙伴传递危险的信号。",
+        "zhHant": "從身體發出的波導會在害怕或悲傷時變強，將危機傳遞給夥伴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "身体既柔韧又强健。只要一个晚上就能翻过３座山头，越过２条峡谷。",
+        "zhHant": "身體柔韌且結實。一晚就能翻越３個山頭和２座山谷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "它所拥有的神奇力量可以通过波形来分辨喜悦和愤怒这样的情感。",
+        "zhHant": "擁有能夠透過波形來分辨出喜悅及憤怒等情感的神奇力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "伙伴之间会通过发出波导来进行与彼此的沟通。可以持续奔跑一整晚。",
+        "zhHant": "夥伴們之間會透過發出波導來與彼此溝通。跑步可以跑上一整晚。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "它所拥有的神奇力量可以通过波形来分辨喜悦和愤怒这样的情感。",
+        "zhHant": "擁有能夠透過波形來分辨出喜悅及憤怒等情感的神奇力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "发出会根据感情而变化形状的波导，以此和伙伴进行交流。",
+        "zhHant": "會發出形狀依情感而變化的波導，藉此和夥伴之間進行溝通。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "发出会根据感情而变化形状的波导，以此和伙伴进行交流。",
+        "zhHant": "會發出形狀依情感而變化的波導，藉此和夥伴之間進行溝通。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "从体内发出的波导会在害怕或悲伤时变强，并向伙伴传递危险的信号。",
+        "zhHant": "從身體發出的波導會在害怕或悲傷時變強，將危機傳遞給夥伴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "发出会根据感情而变化形状的波导，以此和伙伴进行交流。",
+        "zhHant": "會發出形狀依情感而變化的波導，藉此和夥伴之間進行溝通。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "从体内发出的波导会在害怕或悲伤时变强，并向伙伴传递危险的信号。",
+        "zhHant": "從身體發出的波導會在害怕或悲傷時變強，將危機傳遞給夥伴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "以“波导”这种波的形式观察人和宝可梦的感情，以及自然的样子。",
+        "zhHant": "以「波導」這種波的形式觀察人和寶可夢的感情，以及自然的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "能跑整整一晚上，是非常坚毅勤奋的家伙，不过仍然是毛头小子。",
+        "zhHant": "能跑整整一晚上，是非常堅毅努力的傢伙，不過仍然是毛頭小子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "能看见被称为波导的一种波，感知人和宝可梦的心情。不会靠近危险的对手。",
+        "zhHant": "能夠看見被稱為波導的波動，藉此探知人和寶可夢的心情。不會靠近危險的對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "会使用一种叫做波导的波来和伙伴交流。由于交流时无需鸣叫，因此不会被敌人发现。",
+        "zhHant": "會使用一種被稱為波導的波來與夥伴溝通。因為不用發出聲音，所以不會被敵人發現。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "精力充沛，可以奔跑一整夜。由于它十分活泼，带它散步的人非常辛苦。",
+        "zhHant": "精力充沛，可以奔跑一整夜。由於牠十分活潑，帶牠散步的人非常辛苦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "除了能读懂对手的感情，也能以“波导”这种形式的波来观察大自然的样子。",
+        "zhHant": "除了能讀懂對手的感情，也能以「波導」這種形式的波來觀察大自然的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "从体内发出的波导会在害怕或悲伤时变强，并向伙伴传递危险的信号。",
+        "zhHant": "從身體發出的波導會在害怕或悲傷時變強，將危機傳遞給夥伴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "身体既柔韧又强健。只要一个晚上就能翻过３座山头，越过２条峡谷。",
+        "zhHant": "身體柔韌且結實。一晚就能翻越３個山頭和２座山谷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "外貌似幼童，却拥有能解读人心的奇异力量。心性良善者将受其认可，心性邪恶者则会遭到憎厌。",
+        "zhHant": "外貌彷若幼童，卻擁有能夠解讀人心的奇異力量。心性良善者將受其認可，心性邪惡者則會遭其厭憎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "伙伴之间会通过发出波导来进行与彼此的沟通。可以持续奔跑一整晚。",
+        "zhHant": "夥伴們之間會透過發出波導來與彼此溝通。跑步可以跑上一整晚。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "它所拥有的神奇力量可以通过波形来分辨喜悦和愤怒这样的情感。",
+        "zhHant": "擁有能夠透過波形來分辨出喜悅及憤怒等情感的神奇力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "从体内发出的波导会在害怕或悲伤时变强，并向伙伴传递危险的信号。",
+        "zhHant": "從身體發出的波導會在害怕或悲傷時變強，將危機傳遞給夥伴。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Baby",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "利欧路",
+        "sprite": "447Riolu",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "路卡利欧",
+        "sprite": "448Lucario",
+        "types": [
+          "fighting",
+          "steel"
+        ],
+        "typeNames": [
+          "格斗",
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "riolu-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年4月10日~2020年4月15日",
+      "details": null,
+      "contextLabels": [
+        "格斗",
+        "格斗",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年4月10日~2020年4月15日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "447Riolu Dream.png",
+    "447Riolu Dream 1.png",
+    "447Riolu Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 70,
+      "defense": 40,
+      "specialAttack": 35,
+      "specialDefense": 40,
+      "speed": 60
+    },
+    "baseStatTotal": 285,
+    "abilityPool": [
+      "不屈之心",
+      "精神力",
+      "恶作剧之心"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "利欧路",
+    "sourceName": "0447-riolu.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

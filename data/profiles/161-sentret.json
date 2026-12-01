@@ -1,0 +1,270 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "sentret",
+  "nationalDex": 161,
+  "pageTitle": "尾立",
+  "names": {
+    "zh": "尾立",
+    "ja": "オタチ",
+    "en": "Sentret"
+  },
+  "category": "放哨宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 0.8,
+  "weightKg": 6,
+  "abilities": [
+    {
+      "name": "逃跑",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "锐利目光",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "察觉",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 255,
+  "baseExperience": 57,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "尾立拥有椭圆的褐色身体，深褐色耳朵，它的外耳是桃红色的。它有两颗豆子大小的黑色眼睛，手与身体相接的地方有层厚厚的皮肤。它的肚皮上有一圈状的白色的花纹，背后有一条比身体还长的尾巴，上面布有深黑褐色的圈状花纹。",
+  "baseStats": {
+    "values": {
+      "hp": 35,
+      "attack": 46,
+      "defense": 34,
+      "specialAttack": 35,
+      "specialDefense": 45,
+      "speed": 20
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 215
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "立在尾巴上以便能观察到更远一点的地方的情况，警戒心非常强的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "为了能看清远处的情况，它会用尾巴站立起来。发现敌人后会大声地通知伙伴。",
+        "zhHant": "為了能看清遠處的狀況，牠會用尾巴站立起來。發現敵人時會大聲通知夥伴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "负责放哨的会通过尖叫或用尾巴拍打地面来通知伙伴注意危险。",
+        "zhHant": "負責放哨的會尖聲鳴叫，或用尾巴拍打地面來通知夥伴注意危險。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "睡觉的时候会轮流放哨。察觉到危险便会叫醒伙伴。和族群走散后会吓得睡不着觉。",
+        "zhHant": "睡覺的時候會輪流放哨。察覺到危險便會叫醒夥伴。和族群走散後會害怕得睡不著覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "为了能看清远处的情况，它会用尾巴站立起来。发现敌人后会大声地通知伙伴。",
+        "zhHant": "為了能看清遠處的狀況，牠會用尾巴站立起來。發現敵人時會大聲通知夥伴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "立在尾巴上以便能观察到更远一点的地方的情况，警戒心非常强的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "性格非常神经质。为了能看到远处的情况，它会用尾巴让自己站得更高。",
+        "zhHant": "性格非常神經質。為了能眺望遠處的狀況，牠會用尾巴墊高自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "立在尾巴上以便能观察到更远一点的地方的情况，警戒心非常强的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "为了能看清远处的情况，它会用尾巴站立起来。发现敌人后会大声地通知伙伴。",
+        "zhHant": "為了能看清遠處的狀況，牠會用尾巴站立起來。發現敵人時會大聲通知夥伴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "性格非常神经质。为了能看到远处的情况，它会用尾巴让自己站得更高。",
+        "zhHant": "性格非常神經質。為了能眺望遠處的狀況，牠會用尾巴墊高自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "性格非常神经质。为了能看到远处的情况，它会用尾巴让自己站得更高。",
+        "zhHant": "性格非常神經質。為了能眺望遠處的狀況，牠會用尾巴墊高自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "负责放哨的会通过尖叫或用尾巴拍打地面来通知伙伴注意危险。",
+        "zhHant": "負責放哨的會尖聲鳴叫，或用尾巴拍打地面來通知夥伴注意危險。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "为了能看清远处的情况，它会用尾巴站立起来。发现敌人后会大声地通知伙伴。",
+        "zhHant": "為了能看清遠處的狀況，牠會用尾巴站立起來。發現敵人時會大聲通知夥伴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "睡觉的时候会轮流放哨。察觉到危险便会叫醒伙伴。和族群走散后会吓得睡不着觉。",
+        "zhHant": "睡覺的時候會輪流放哨。察覺到危險便會叫醒夥伴。和族群走散後會害怕得睡不著覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "性格非常神经质。为了能看到远处的情况，它会用尾巴让自己站得更高。",
+        "zhHant": "性格非常神經質。為了能眺望遠處的狀況，牠會用尾巴墊高自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "警戒心很强的宝可梦。柔韧摆动的尾巴肌肉发达，摸上去很硬。",
+        "zhHant": "警戒心強的寶可夢。能夠柔韌擺動的尾巴肌肉發達，摸起來很硬。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "遭遇敌人时，会用尾巴站立，让身体显得比平时更大，并以此来威吓对手。",
+        "zhHant": "遇到敵人時會用尾巴站立，讓自己的身體看起來比平時更大，藉此威嚇對手。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "尾立",
+        "sprite": "161Sentret",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "大尾立",
+        "sprite": "162Furret",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 15,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "161Sentret Dream.png",
+    "161Sentret Dream 1.png",
+    "161Sentret Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 35,
+      "attack": 46,
+      "defense": 34,
+      "specialAttack": 35,
+      "specialDefense": 45,
+      "speed": 20
+    },
+    "baseStatTotal": 215,
+    "abilityPool": [
+      "逃跑",
+      "锐利目光",
+      "察觉"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "尾立",
+    "sourceName": "0161-sentret.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

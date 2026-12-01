@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "budew",
+  "nationalDex": 406,
+  "pageTitle": "含羞苞",
+  "names": {
+    "zh": "含羞苞",
+    "ja": "スボミー",
+    "en": "Budew"
+  },
+  "category": "花苞宝可梦",
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "typeNames": [
+    "草",
+    "毒"
+  ],
+  "heightM": 0.2,
+  "weightKg": 1.2,
+  "abilities": [
+    {
+      "name": "自然回复",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "毒刺",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "叶子防守",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 255,
+  "baseExperience": 68,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "含羞苞的身體玲瓏嬌小，牠有兩隻黃綠色的小腿，身體連着頭上還沒開的花苞，眼睛像是眯著。它的整体颜色偏向于绿色，胸前有着比较深绿色的三篇花瓣状的花纹，而头上花瓣的花纹则要偏向淡一些的颜色。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 30,
+      "defense": 35,
+      "specialAttack": 50,
+      "specialDefense": 70,
+      "speed": 55
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 280
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "冬季会合上花苞忍受严寒。春天到来时就会打开花苞，飞散出花粉。",
+        "zhHant": "冬季會閉上花苞抵禦嚴寒。春天到來時就會打開花苞，飛散出花粉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "栖息在清澈的池塘边。它散播的花粉能够引发喷嚏不停、鼻涕不止的症状。",
+        "zhHant": "棲息在清澈的池邊。會散播讓人猛打噴嚏、狂流鼻水的花粉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "对温度的变化十分敏感，据说当牠感受到温暖的阳光时，花蕾必定会绽放。"
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "如果沐浴到温暖的阳光，花苞就会打开，飞散出花粉。住在清澈的水边。",
+        "zhHant": "如果沐浴到溫暖的陽光，花苞就會打開並飛散出花粉。習慣住在清澈的水邊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "对温度的变化十分敏感，据说当牠感受到温暖的阳光时，花蕾必定会绽放。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "对周围的温度变化很敏感。天气变暖时花蕾绽放，播撒含有毒素的花粉。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "如果沐浴到温暖的阳光，花苞就会打开，飞散出花粉。住在清澈的水边。",
+        "zhHant": "如果沐浴到溫暖的陽光，花苞就會打開並飛散出花粉。習慣住在清澈的水邊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "冬季会合上花苞忍受严寒。春天到来时就会打开花苞，飞散出花粉。",
+        "zhHant": "冬季會閉上花苞抵禦嚴寒。春天到來時就會打開花苞，飛散出花粉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "如果沐浴到温暖的阳光，花苞就会打开，飞散出花粉。住在清澈的水边。",
+        "zhHant": "如果沐浴到溫暖的陽光，花苞就會打開並飛散出花粉。習慣住在清澈的水邊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "冬季会合上花苞忍受严寒。春天到来时就会打开花苞，飞散出花粉。",
+        "zhHant": "冬季會閉上花苞抵禦嚴寒。春天到來時就會打開花苞，飛散出花粉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会散布带有毒素的花粉。培育时所用的水越干净，所含有的毒性就越高。",
+        "zhHant": "會散佈帶有毒素的花粉。培育時所用的水越乾淨，所含有的毒性就越高。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "对气温的变化很敏感。当它开始打开花苞，便是冬去春来之时。",
+        "zhHant": "對氣溫的變化很敏感。當牠開始打開花苞，便是冬去春來之時。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "冬季会合上花苞忍受严寒。春天到来时就会打开花苞，飞散出花粉。",
+        "zhHant": "冬季會閉上花苞抵禦嚴寒。春天到來時就會打開花苞，飛散出花粉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "栖息在清澈的池塘边。它散播的花粉能够引发喷嚏不停、鼻涕不止的症状。",
+        "zhHant": "棲息在清澈的池邊。會散播讓人猛打噴嚏、狂流鼻水的花粉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "当日照变强，头顶上的花苞就会开放。人们由此得知寒冬已过，新芽生长的季节已经到来。",
+        "zhHant": "當日照變強，頭頂上的花苞就會開放。人們由此得知寒冬已過，新芽生長的季節已經到來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "如果沐浴到温暖的阳光，花苞就会打开，飞散出花粉。住在清澈的水边。",
+        "zhHant": "如果沐浴到溫暖的陽光，花苞就會打開並飛散出花粉。習慣住在清澈的水邊。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Incense",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "含羞苞",
+        "sprite": "406Budew",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "毒蔷薇",
+        "sprite": "315Roselia",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "罗丝雷朵",
+        "sprite": "407Roserade",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "406Budew Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 30,
+      "defense": 35,
+      "specialAttack": 50,
+      "specialDefense": 70,
+      "speed": 55
+    },
+    "baseStatTotal": 280,
+    "abilityPool": [
+      "自然回复",
+      "毒刺",
+      "叶子防守"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "含羞苞",
+    "sourceName": "0406-budew.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

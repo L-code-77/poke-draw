@@ -1,0 +1,342 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "samurott",
+  "nationalDex": 503,
+  "pageTitle": "大剑鬼",
+  "names": {
+    "zh": "大劍鬼",
+    "ja": "ダイケンキ",
+    "en": "Samurott"
+  },
+  "category": "威严宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 1.5,
+  "weightKg": 94.6,
+  "abilities": [
+    {
+      "name": "激流",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "硬壳盔甲",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 238,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "不同于至今为止所发现的大剑鬼，洗翠地区的大剑鬼身上覆盖着的贝壳变为深蓝色，弯曲的形状宛如层层波浪。贝壳上有着酒红色的花纹，与同样是酒红色的脚趾共同透露着一丝威严。它也有着鳍状八字形的尾巴，但其最内层却是深蓝色的。",
+  "baseStats": {
+    "values": {
+      "hp": 95,
+      "attack": 100,
+      "defense": 85,
+      "specialAttack": 108,
+      "specialDefense": 70,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 528
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "用收在铠甲里的剑攻击敌人，一挥就能将对手打倒。瞪一眼就能让敌人不敢出声。",
+        "zhHant": "揮舞藏在鎧甲裡的劍，一劍就能擊倒對手。瞪一眼就能讓敵人嚇得不敢出聲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "前脚盔甲的一部分化成了巨大的剑。咆哮一声便能威吓住敌人。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "能在敌人眨眼的瞬间，用前脚上带有的双足刃切斩对手，然后将其收回。",
+        "zhHant": "能在敵人眨眼的瞬間，用前腳的足刃斬切對手後將足刃收回前腳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "能在敌人眨眼的瞬间，用前脚上带有的双足刃切斩对手，然后将其收回。",
+        "zhHant": "能在敵人眨眼的瞬間，用前腳的足刃斬切對手後將足刃收回前腳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "用收在铠甲里的剑攻击敌人，一挥就能将对手打倒。瞪一眼就能让敌人不敢出声。",
+        "zhHant": "揮舞藏在鎧甲裡的劍，一劍就能擊倒對手。瞪一眼就能讓敵人嚇得不敢出聲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "能在敌人眨眼的瞬间，用前脚上带有的双足刃切斩对手，然后将其收回。",
+        "zhHant": "能在敵人眨眼的瞬間，用前腳的足刃斬切對手後將足刃收回前腳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "用收在铠甲里的剑攻击敌人，一挥就能将对手打倒。瞪一眼就能让敌人不敢出声。",
+        "zhHant": "揮舞藏在鎧甲裡的劍，一劍就能擊倒對手。瞪一眼就能讓敵人嚇得不敢出聲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "性情与刀路皆是残酷无情。连绵不断的攻击彷如千层浪涛。此乃只在洗翠进化而成的稀有姿态。",
+        "zhHant": "性情與刀路皆是殘酷無情。連綿不斷的攻擊彷如千層浪濤。此乃只在洗翠進化而成的稀有姿態。",
+        "plain": "（洗翠的样子）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "拔刀术的高手。会用收在前腿铠甲里的大刀一剑定胜负。",
+        "zhHant": "拔刀術的本領高強。會用藏在前腳鎧甲裡的大刀一劍定勝負。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "统率着群体，对不守规矩的家伙，会毫不手软地予以痛击，性情严格。",
+        "zhHant": "統率群體且性情嚴格，會毫不留情地教訓不遵守規矩的傢伙。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "水水獭",
+        "sprite": "501Oshawott",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "双刃丸",
+        "sprite": "502Dewott",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 17,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "大剑鬼",
+        "sprite": "503Samurott",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "samurott-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "15周年福冈的大劍鬼",
+      "levelText": "100",
+      "originalTrainer": "PCF",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2013年6月26日~2013年7月2日",
+      "details": "雄性，携带达人带",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "15周年福冈的大劍鬼",
+        "100",
+        "PCF",
+        "BWB2W2",
+        "日版",
+        "2013年6月26日~2013年7月2日",
+        "雄性，携带达人带"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "samurott-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "隱藏特性的大劍鬼",
+      "levelText": "50",
+      "originalTrainer": "プレゼント\nPresent\nRegalo\nGeschenk",
+      "games": "ORAS",
+      "region": "所有版本",
+      "period": "2015年1月16日~2015年11月30日\n2015年2月10日~2015年11月30日",
+      "details": "硬殼盔甲，手下留情\n密语：POKEMON503",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "隱藏特性的大劍鬼",
+        "50",
+        "プレゼント\nPresent\nRegalo\nGeschenk",
+        "ORAS",
+        "所有版本",
+        "2015年1月16日~2015年11月30日\n2015年2月10日~2015年11月30日",
+        "硬殼盔甲，手下留情\n密语：POKEMON503"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "samurott-event-encounter-003",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的大剑鬼",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年3月31日~2023年4月3日\n2023年4月7日~2023年4月10日\n2026年4月17日～2026年4月24日",
+      "details": "雄性，怕寂寞，硬壳盔甲\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "SV",
+        "最强的大剑鬼",
+        "虫",
+        "2023年3月31日~2023年4月3日\n2023年4月7日~2023年4月10日\n2026年4月17日～2026年4月24日",
+        "雄性，怕寂寞，硬壳盔甲\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "samurott-event-encounter-004",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的大剑鬼（洗翠的样子）",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年11月24日~2023年11月27日\n2023年12月1日~2023年12月4日\n2026年7月10日～2026年7月17日",
+      "details": "洗翠的样子，雄性，固执，锋锐\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "SV",
+        "最强的大剑鬼（洗翠的样子）",
+        "水",
+        "2023年11月24日~2023年11月27日\n2023年12月1日~2023年12月4日\n2026年7月10日～2026年7月17日",
+        "洗翠的样子，雄性，固执，锋锐\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "503Samurott.png",
+    "503Samurott-Hisui.png",
+    "503Samurott Dream.png",
+    "503Samurott Dream 1.png",
+    "503Samurott Dream 2.png",
+    "503Samurott Dream 3.png",
+    "503Samurott-Hisui Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 95,
+      "attack": 100,
+      "defense": 85,
+      "specialAttack": 108,
+      "specialDefense": 70,
+      "speed": 70
+    },
+    "baseStatTotal": 528,
+    "abilityPool": [
+      "激流",
+      "硬壳盔甲"
+    ],
+    "speciesTags": [
+      "starter",
+      "regional-form",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "大剑鬼",
+    "sourceName": "0503-samurott.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

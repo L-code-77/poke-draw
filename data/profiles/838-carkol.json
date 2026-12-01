@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "carkol",
+  "nationalDex": 838,
+  "pageTitle": "大炭车",
+  "names": {
+    "zh": "大炭车",
+    "ja": "トロッゴン",
+    "en": "Carkol"
+  },
+  "category": "煤炭宝可梦",
+  "types": [
+    "rock",
+    "fire"
+  ],
+  "typeNames": [
+    "岩石",
+    "火"
+  ],
+  "heightM": 1.1,
+  "weightKg": 78,
+  "abilities": [
+    {
+      "name": "蒸汽机",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "火焰之躯",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "引火",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 120,
+  "baseExperience": 144,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "黑",
+  "summary": "大炭车在外观上和小炭仔有了很大的区别，它身上的煤炭主要都集中在了自己的背部，从原本的单眼也变成了两只眼睛，且拥有了嘴巴，嘴巴里面可以看到有红彤彤的热气。大炭车拥有了四只脚，背部除了煤炭以外则由坚硬的类似石头的身体组成。",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 60,
+      "defense": 90,
+      "specialAttack": 60,
+      "specialDefense": 70,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 410
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "能在体内制造煤炭。在过去，伽勒尔人曾经用它身上掉下来的煤炭生活。",
+        "zhHant": "能在體內製造煤炭。在過去，伽勒爾人曾經用牠身上掉下來的煤炭生活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "能通过高速旋转自己的脚，以３０公里的时速奔跑。能喷出１０００度的火焰。",
+        "zhHant": "能透過高速旋轉自己的腳，以３０公里的時速奔跑。能噴出攝氏１０００度的火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "只要情绪激昂起来，体内的温度就会上升，会一边喷出火焰一边匆忙地奔跑。",
+        "zhHant": "情緒只要激昂起來，體內的溫度就會上升。會噴著火焰忙碌地奔跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "由于内部在制造煤焦油，因此就算它跑得再快，背上的煤炭山也不会崩塌。",
+        "zhHant": "由於內部製造著柏油，因此就算牠跑得再快，背上的煤炭山也不會崩塌。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小炭仔",
+        "sprite": "837Rolycoly",
+        "types": [
+          "rock"
+        ],
+        "typeNames": [
+          "岩石"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "大炭车",
+        "sprite": "838Carkol",
+        "types": [
+          "rock",
+          "fire"
+        ],
+        "typeNames": [
+          "岩石",
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 18,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "巨炭山",
+        "sprite": "839Coalossal",
+        "types": [
+          "rock",
+          "fire"
+        ],
+        "typeNames": [
+          "岩石",
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 34,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "carkol-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年6月30日~2020年7月16日\n2020年7月20日~2020年7月31日",
+      "details": null,
+      "contextLabels": [
+        "岩石",
+        "火",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年6月30日~2020年7月16日\n2020年7月20日~2020年7月31日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "carkol-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SW",
+      "region": null,
+      "period": "2020年1月9日~2020年1月31日",
+      "details": null,
+      "contextLabels": [
+        "岩石",
+        "火",
+        "超极巨化"
+      ],
+      "fields": [
+        "SW",
+        "旷野地带新闻",
+        "否",
+        "2020年1月9日~2020年1月31日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "838Carkol Dream.png",
+    "838Carkol Dream 1.png",
+    "838Carkol Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 60,
+      "defense": 90,
+      "specialAttack": 60,
+      "specialDefense": 70,
+      "speed": 50
+    },
+    "baseStatTotal": 410,
+    "abilityPool": [
+      "蒸汽机",
+      "火焰之躯",
+      "引火"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "大炭车",
+    "sourceName": "0838-carkol.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

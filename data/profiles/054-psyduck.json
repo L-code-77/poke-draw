@@ -1,0 +1,597 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "psyduck",
+  "nationalDex": 54,
+  "pageTitle": "可达鸭",
+  "names": {
+    "zh": "可达鸭",
+    "ja": "コダック",
+    "en": "Psyduck"
+  },
+  "category": "鸭宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 0.8,
+  "weightKg": 19.6,
+  "abilities": [
+    {
+      "name": "湿气",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "无关天气",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "悠游自如",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "陆上"
+  ],
+  "catchRate": 190,
+  "baseExperience": 80,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "可达鸭的身体是黄色的，牠的眼睛里有极小的瞳孔。牠的嘴巴是扁状的，头上有三条黑色的呆毛，四肢短壮，酷似河童。牠有短小的尾巴和有蹼的腳掌。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 52,
+      "defense": 48,
+      "specialAttack": 65,
+      "specialDefense": 50,
+      "speed": 55
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 320
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "一直受到头痛的困扰。在头痛欲裂时，就会开始使用神奇的力量。",
+        "zhHant": "一直受到頭痛的困擾。當頭痛欲裂時，就會開始使用神奇的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "看起来呆呆的样子，一旦放松警惕，会立即使出念力、定身法，是个不能轻视的家伙。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "一直被头痛困扰。能使用念力，但不知道那是否是出于它自己的意识。",
+        "zhHant": "總是因為頭痛所苦。會使用念力，但無法確認是不是出於牠自己的意志。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "虽然体内蕴含着神奇的力量，但由于不会记得有用过它，因此经常会不明所以地歪着脖子。",
+        "zhHant": "雖然身懷神奇的力量，但因為使用過也不會記得，所以總是不明所以地歪著脖子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "总是会在头痛欲裂时发挥出神奇的力量，但似乎没有当时的记忆。",
+        "zhHant": "總是會在頭痛欲裂時發揮出神奇的力量，但似乎沒有當下的記憶。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "似乎只有在沉睡的脑细胞因为偶然醒来的时候才能使用念力。"
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "从发挥着神奇力量的可达鸭身上观测到了本应只在睡着时才会出现的脑波，因此成为了学术界的话题。",
+        "zhHant": "從發揮著神奇力量的可達鴨身上觀測到了應該只有在睡眠時才會出現的腦波，因此在學術界造成了話題。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "之所以没有使用神奇力量的记忆，好像是因为它在发挥力量时的状态与熟睡时是一样的。",
+        "zhHant": "之所以沒有使用神奇力量的記憶，好像是因為牠在發揮力量時的狀態與熟睡時是一樣的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "虽然头痛变剧烈时就能使出不可思议的力量，不过当时的记忆却不会留下来。由于怎样也想不起来因此总歪着脖子。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "一直受到头痛的困扰。在头痛欲裂时，就会开始使用神奇的力量。",
+        "zhHant": "一直受到頭痛的困擾。當頭痛欲裂時，就會開始使用神奇的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "看起来呆呆的样子，一旦放松警惕，会立即使出念力、定身法，是个不能轻视的家伙。"
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "在头痛欲裂时会使出神奇的力量。但它并不会记得使用过力量。",
+        "zhHant": "當頭痛欲裂時就會使出神奇的力量。但牠不會記得自己使用過力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "虽然拥有神奇的力量，但由于没有使用时的记忆，因此经常会不明所以地歪着脖子。",
+        "zhHant": "雖然擁有神奇的力量，但因為使用過也不會記得，所以總是不知所以地歪著脖子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "无法控制不可思议的能力，总被头疼困扰。偶尔能使出不可思议的力量。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "虽然体内蕴含着神奇的力量，但由于不会记得有用过它，因此经常会不明所以地歪着脖子。",
+        "zhHant": "雖然身懷神奇的力量，但因為使用過也不會記得，所以總是不明所以地歪著脖子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "总是会在头痛欲裂时发挥出神奇的力量，但似乎没有当时的记忆。",
+        "zhHant": "總是會在頭痛欲裂時發揮出神奇的力量，但似乎沒有當下的記憶。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "无法控制不可思议的能力，总被头疼困扰。偶尔能使出不可思议的力量。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "头痛的时候，平日沉睡的脑细胞会被激发，使出不可思议的力量。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "一直受到头痛的困扰。在头痛欲裂时，就会开始使用神奇的力量。",
+        "zhHant": "一直受到頭痛的困擾。當頭痛欲裂時，就會開始使用神奇的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "虽然体内蕴含着神奇的力量，但由于不会记得有用过它，因此经常会不明所以地歪着脖子。",
+        "zhHant": "雖然身懷神奇的力量，但因為使用過也不會記得，所以總是不明所以地歪著脖子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "从发挥着神奇力量的可达鸭身上观测到了本应只在睡着时才会出现的脑波，因此成为了学术界的话题。",
+        "zhHant": "從發揮著神奇力量的可達鴨身上觀測到了應該只有在睡眠時才會出現的腦波，因此在學術界造成了話題。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "之所以没有使用神奇力量的记忆，好像是因为它在发挥力量时的状态与熟睡时是一样的。",
+        "zhHant": "之所以沒有使用神奇力量的記憶，好像是因為牠在發揮力量時的狀態與熟睡時是一樣的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "不受自己控制，时不时地会产生念力，导致头痛流泪。",
+        "zhHant": "身體無意識地不時產生念力，讓牠因為頭痛而哭泣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "一直因头痛而烦恼着。痛得越厉害，放出的念力越强。",
+        "zhHant": "一直因頭痛而煩惱著。痛得越厲害，放出的念力越強。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "使用念力会头痛，所以平时会尽量不做任何事，就在发呆中度过哦。",
+        "zhHant": "一使出念力就會頭痛，所以平常盡量什麼事都不做，整天不停地發呆。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "据了解，头痛发生时，它的脑细胞会比平时活跃１０倍。",
+        "zhHant": "據了解，當頭痛發生時，牠的腦細胞活動會比平時活躍１０倍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "一直被头痛困扰。能使用念力，但不知道那是否是出于它自己的意识。",
+        "zhHant": "總是因為頭痛所苦。會使用念力，但無法確認是不是出於牠自己的意志。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "总是因为头痛而烦恼。让神秘的力量爆发后，疼痛似乎就会暂时得到缓解。",
+        "zhHant": "總是因為頭痛而煩惱著。當牠讓神奇的力量爆發後，似乎就能暫時舒緩疼痛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "头痛会随着压力逐渐累积而不断加剧。会用强大的念力击垮周围的一切。",
+        "zhHant": "頭痛會隨著壓力累積而更加劇烈。會用強大的念力壓倒周圍的一切。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "在头痛欲裂时会使出神奇的力量。但它并不会记得使用过力量。",
+        "zhHant": "當頭痛欲裂時就會使出神奇的力量。但牠不會記得自己使用過力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "虽然拥有神奇的力量，但由于没有使用时的记忆，因此经常会不明所以地歪着脖子。",
+        "zhHant": "雖然擁有神奇的力量，但因為使用過也不會記得，所以總是不知所以地歪著脖子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "常年受头痛折磨。疼痛增强之时，蕴藏于体内之力将失控爆发。故本人正在摸索舒缓头痛之法。",
+        "zhHant": "常年為頭痛所苦。疼痛增強之時，蘊藏於體內之力將失控爆發。故吾人正在摸索舒緩頭痛之法。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "一直受到头痛的困扰。在头痛欲裂时，就会开始使用神奇的力量。",
+        "zhHant": "一直受到頭痛的困擾。當頭痛欲裂時，就會開始使用神奇的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "总是会在头痛欲裂时发挥出神奇的力量，但似乎没有当时的记忆。",
+        "zhHant": "總是會在頭痛欲裂時發揮出神奇的力量，但似乎沒有當下的記憶。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "可达鸭",
+        "sprite": "054Psyduck",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "哥达鸭",
+        "sprite": "055Golduck",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 33,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "psyduck-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "神秘之蛋的可达鸭",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "GSC",
+      "region": "日版",
+      "period": "2002年3月16日~2002年4月7日",
+      "details": "蛋，花瓣舞",
+      "contextLabels": [
+        "水",
+        "水"
+      ],
+      "fields": [
+        "神秘之蛋的可达鸭",
+        "5",
+        "主角",
+        "GSC",
+        "日版",
+        "2002年3月16日~2002年4月7日",
+        "蛋，花瓣舞"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "psyduck-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的可达鸭",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "GSC",
+      "region": "美版",
+      "period": "2002年4月12日~2002年5月4日\n2002年7月12日~2002年8月8日",
+      "details": "蛋，花瓣舞/三重攻击",
+      "contextLabels": [
+        "水",
+        "水"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的可达鸭",
+        "5",
+        "主角",
+        "GSC",
+        "美版",
+        "2002年4月12日~2002年5月4日\n2002年7月12日~2002年8月8日",
+        "蛋，花瓣舞/三重攻击"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "psyduck-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "交换对战日的可达鸭",
+      "levelText": "27",
+      "originalTrainer": "JEREMY",
+      "games": "FRLG",
+      "region": "美版",
+      "period": "2004年9月25日",
+      "details": "雄性，悠闲",
+      "contextLabels": [
+        "水",
+        "水"
+      ],
+      "fields": [
+        "交换对战日的可达鸭",
+        "27",
+        "JEREMY",
+        "FRLG",
+        "美版",
+        "2004年9月25日",
+        "雄性，悠闲"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "psyduck-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可公园的可达鸭",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2005年3月18日~2005年5月8日",
+      "details": "蛋，玩泥巴",
+      "contextLabels": [
+        "水",
+        "水"
+      ],
+      "fields": [
+        "宝可公园的可达鸭",
+        "5",
+        "主角",
+        "RSEFRLG",
+        "日版",
+        "2005年3月18日~2005年5月8日",
+        "蛋，玩泥巴"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "psyduck-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "全球贸易中心的可达鸭",
+      "levelText": "1",
+      "originalTrainer": "ジュン\nけん\nしげしげ",
+      "games": "DP",
+      "region": "美版",
+      "period": "2007年8月19日~2007年8月23日\n2007年8月26日~2007年8月30日",
+      "details": "用小火马交换",
+      "contextLabels": [
+        "水",
+        "水"
+      ],
+      "fields": [
+        "全球贸易中心的可达鸭",
+        "1",
+        "ジュン\nけん\nしげしげ",
+        "DP",
+        "美版",
+        "2007年8月19日~2007年8月23日\n2007年8月26日~2007年8月30日",
+        "用小火马交换"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "psyduck-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "增田顺一的可达鸭",
+      "levelText": "20",
+      "originalTrainer": "マスダ",
+      "games": "ORAS",
+      "region": "日版",
+      "period": "2016年3月5日~2016年10月16日",
+      "details": "雄性",
+      "contextLabels": [
+        "水",
+        "水"
+      ],
+      "fields": [
+        "增田顺一的可达鸭",
+        "20",
+        "マスダ",
+        "ORAS",
+        "日版",
+        "2016年3月5日~2016年10月16日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "054Psyduck Dream.png",
+    "054Psyduck Dream 1.png",
+    "054Psyduck Dream 2.png",
+    "054Psyduck Dream 3.png",
+    "054Psyduck Dream 4.png",
+    "054Psyduck Dream 5.png",
+    "054Psyduck Dream 6.png",
+    "054Psyduck Dream 7.png",
+    "054Psyduck Dream 8.png",
+    "054Psyduck Dream 9.png",
+    "054Psyduck Dream 10.png",
+    "054Psyduck Dream 11.png",
+    "054Psyduck Dream 12.png",
+    "054Psyduck Dream 13.png",
+    "054Psyduck Dream 14.png",
+    "054Psyduck Dream 15.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 52,
+      "defense": 48,
+      "specialAttack": 65,
+      "specialDefense": 50,
+      "speed": 55
+    },
+    "baseStatTotal": 320,
+    "abilityPool": [
+      "湿气",
+      "无关天气",
+      "悠游自如"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "可达鸭",
+    "sourceName": "0054-psyduck.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

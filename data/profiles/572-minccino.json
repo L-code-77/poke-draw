@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "minccino",
+  "nationalDex": 572,
+  "pageTitle": "泡沫栗鼠",
+  "names": {
+    "zh": "泡沫栗鼠",
+    "ja": "チラーミィ",
+    "en": "Minccino"
+  },
+  "category": "栗鼠宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 0.4,
+  "weightKg": 5.8,
+  "abilities": [
+    {
+      "name": "迷人之躯",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "技术高手",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "连续攻击",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 255,
+  "baseExperience": 60,
+  "eggCycles": 15,
+  "genderCode": 191,
+  "color": "灰",
+  "summary": "泡沫栗鼠头顶、耳朵和脖子都有一撮毛发。它的大耳朵在头的侧面，里侧红色的部分被毛发遮盖住。牠的大眼睛是褐色的。牠有小小的点状鼻子。牠的四肢有些圆圆的感觉，牠的尾巴很长并且有很细致的皮毛。",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 50,
+      "defense": 40,
+      "specialAttack": 40,
+      "specialDefense": 40,
+      "speed": 75
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 300
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "会用尾巴抚摸彼此的身体来打招呼。从不疏于打理，总会让尾巴保持清洁。",
+        "zhHant": "用尾巴撫摸彼此的身體來打招呼。從不會疏於打理，總是讓尾巴乾乾淨淨的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "是喜爱干净的宝可梦。总是把尾巴当做扫帚，来清扫住所的灰尘。",
+        "zhHant": "是愛乾淨的寶可夢。總是把尾巴當作掃把來除去居處的灰塵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "泡沫栗鼠会互相用尾巴将对方清理得干干净净，这是它们彼此打招呼的方式。",
+        "zhHant": "互相用尾巴把對方打理得乾乾淨淨，是泡沫栗鼠們打招呼的方式。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "泡沫栗鼠会互相用尾巴将对方清理得干干净净，这是它们彼此打招呼的方式。",
+        "zhHant": "互相用尾巴把對方打理得乾乾淨淨，是泡沫栗鼠們打招呼的方式。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "是喜爱干净的宝可梦。总是把尾巴当做扫帚，来清扫住所的灰尘。",
+        "zhHant": "是愛乾淨的寶可夢。總是把尾巴當作掃把來除去居處的灰塵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "泡沫栗鼠会互相用尾巴将对方清理得干干净净，这是它们彼此打招呼的方式。",
+        "zhHant": "互相用尾巴把對方打理得乾乾淨淨，是泡沫栗鼠們打招呼的方式。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "是喜爱干净的宝可梦。总是把尾巴当做扫帚，来清扫住所的灰尘。",
+        "zhHant": "是愛乾淨的寶可夢。總是把尾巴當作掃把來除去居處的灰塵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "因为有洁癖，所以不能容忍一丁点儿的脏污。会把尾巴当做拖把彻底地清除脏污。",
+        "zhHant": "因為有潔癖，無法容忍絲毫髒污。會把尾巴當成拖把，把髒污的地方徹底擦乾淨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "因为清洁自己的身体和巢穴而弄脏的尾巴，会花上１天的时间用涌出的干净泉水清洗。",
+        "zhHant": "當尾巴因為打掃自己的身體和巢穴而變髒時，會花一整天時間用乾淨的湧泉水把尾巴洗乾淨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "用尾巴来清扫灰尘。虽说能帮忙打扫是件好事，它的洁癖也会让人感到棘手。",
+        "zhHant": "用尾巴來清掃灰塵。雖說能幫忙打掃是件好事，但牠的潔癖也會讓人感到棘手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "用尾巴互相抚摸来打招呼。尾巴的毛比较蓬松的那一方会表现得稍微威风些。",
+        "zhHant": "用尾巴互相撫摸來打招呼。尾巴的毛比較蓬鬆的那一方會表現得稍微威風些。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "因为清洁自己的身体和巢穴而弄脏的尾巴，会花上１天的时间用涌出的干净泉水清洗。",
+        "zhHant": "當尾巴因為打掃自己的身體和巢穴而變髒時，會花一整天時間用乾淨的湧泉水把尾巴洗乾淨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "是喜爱干净的宝可梦。总是把尾巴当做扫帚，来清扫住所的灰尘。",
+        "zhHant": "是愛乾淨的寶可夢。總是把尾巴當作掃把來除去居處的灰塵。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "泡沫栗鼠",
+        "sprite": "572Minccino",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "奇诺栗鼠",
+        "sprite": "573Cinccino",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "572Minccino Dream.png",
+    "572Minccino Dream 1.png",
+    "572Minccino Dream 2.png",
+    "572Minccino Dream 3.png",
+    "572Minccino Dream 4.png",
+    "572Minccino Dream 5.png",
+    "572Minccino Dream 6.png",
+    "572Minccino Dream 7.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 50,
+      "defense": 40,
+      "specialAttack": 40,
+      "specialDefense": 40,
+      "speed": 75
+    },
+    "baseStatTotal": 300,
+    "abilityPool": [
+      "迷人之躯",
+      "技术高手",
+      "连续攻击"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "泡沫栗鼠",
+    "sourceName": "0572-minccino.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

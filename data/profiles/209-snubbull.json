@@ -1,0 +1,332 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "snubbull",
+  "nationalDex": 209,
+  "pageTitle": "布鲁",
+  "names": {
+    "zh": "布鲁",
+    "ja": "ブルー",
+    "en": "Snubbull"
+  },
+  "category": "妖精宝可梦",
+  "types": [
+    "fairy"
+  ],
+  "typeNames": [
+    "妖精"
+  ],
+  "heightM": 0.6,
+  "weightKg": 7.8,
+  "abilities": [
+    {
+      "name": "威吓",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "逃跑",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "胆怯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "妖精"
+  ],
+  "catchRate": 190,
+  "baseExperience": 63,
+  "eggCycles": 20,
+  "genderCode": 191,
+  "color": "粉红",
+  "summary": "布鲁类似于斗牛犬，全身主色为粉红色。类似裙子的部分盖住了腿。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 80,
+      "defense": 50,
+      "specialAttack": 40,
+      "specialDefense": 40,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 300
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "有着吓人的脸，但心地十分善良，就算在女性中也是很受欢迎的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "性格活泼爱玩。因为会亲近人，所以也有很多女性喜欢和它一起玩。",
+        "zhHant": "性格活潑愛玩。很容易親近人，因此也有許多女性喜歡和牠一起玩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "其实性格很胆小。为了掩饰害怕的样子，会拼命发出呜呜声。",
+        "zhHant": "其實個性相當膽小。會拼命地發出低吼聲，以防被察覺自己很害怕。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "如果露出牙齿摆出一张鬼面，小型宝可梦就会被吓跑。布鲁在它们逃走后看起来有点寂寞。",
+        "zhHant": "如果露出獠牙擺出可怕的表情，小型寶可夢就會被嚇跑。看著對方逃走的布魯看起來有些寂寞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "有着吓人的脸，但心地十分善良，就算在女性中也是很受欢迎的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "性格活泼爱玩。因为会亲近人，所以也有很多女性喜欢和它一起玩。",
+        "zhHant": "性格活潑愛玩。很容易親近人，因此也有許多女性喜歡和牠一起玩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "它是受女性欢迎的宝可梦。因为女性反倒会认为它那会吓跑小型宝可梦的鬼面很可爱。",
+        "zhHant": "深受女性歡迎的寶可夢。因為牠那足以嚇跑小型寶可夢的可怕長相在許多女性看來反而很可愛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "有着吓人的脸，但心地十分善良，就算在女性中也是很受欢迎的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "性格活泼爱玩。因为会亲近人，所以也有很多女性喜欢和它一起玩。",
+        "zhHant": "性格活潑愛玩。很容易親近人，因此也有許多女性喜歡和牠一起玩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "它是受女性欢迎的宝可梦。因为女性反倒会认为它那会吓跑小型宝可梦的鬼面很可爱。",
+        "zhHant": "深受女性歡迎的寶可夢。因為牠那足以嚇跑小型寶可夢的可怕長相在許多女性看來反而很可愛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "它是受女性欢迎的宝可梦。因为女性反倒会认为它那会吓跑小型宝可梦的鬼面很可爱。",
+        "zhHant": "深受女性歡迎的寶可夢。因為牠那足以嚇跑小型寶可夢的可怕長相在許多女性看來反而很可愛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "性格活泼爱玩。因为会亲近人，所以也有很多女性喜欢和它一起玩。",
+        "zhHant": "性格活潑愛玩。很容易親近人，因此也有許多女性喜歡和牠一起玩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "它是受女性欢迎的宝可梦。因为女性反倒会认为它那会吓跑小型宝可梦的鬼面很可爱。",
+        "zhHant": "深受女性歡迎的寶可夢。因為牠那足以嚇跑小型寶可夢的可怕長相在許多女性看來反而很可愛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "如果露出牙齿摆出一张鬼面，小型宝可梦就会被吓跑。布鲁在它们逃走后看起来有点寂寞。",
+        "zhHant": "如果露出獠牙擺出可怕的表情，小型寶可夢就會被嚇跑。看著對方逃走的布魯看起來有些寂寞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "脸很严厉，但其实相当胆小。拼命威吓的表情在女性中很有人气。",
+        "zhHant": "臉看起來很嚴厲，但其實相當膽小。那拼命作出威嚇的表情很受女性歡迎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "呜呜声让对手不安。平时是很悠闲的家伙，１天中有一半时间都在睡觉哦。",
+        "zhHant": "發出的嗚咽聲讓對手不安。平時是很悠閒的傢伙，１天中有一半時間都在睡覺哦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "喜欢亲近人，爱撒娇。它的动作与长相之间的反差好像会让年轻女性为之着迷。",
+        "zhHant": "喜歡與人親近，很會撒嬌。牠的動作與長相之間的反差似乎能讓年輕女性不禁著迷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "它和看上去不同，其实很胆小。所以如果把它和小狗宝可梦放在一起，它就有可能会受到欺负。",
+        "zhHant": "個性與外表相反，其實很膽小。要是把牠和其他小狗寶可夢放在一起，牠有可能會被欺負。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "它是受女性欢迎的宝可梦。因为女性反倒会认为它那会吓跑小型宝可梦的鬼面很可爱。",
+        "zhHant": "深受女性歡迎的寶可夢。因為牠那足以嚇跑小型寶可夢的可怕長相在許多女性看來反而很可愛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "其实性格很胆小。为了掩饰害怕的样子，会拼命发出呜呜声。",
+        "zhHant": "其實個性相當膽小。會拼命地發出低吼聲，以防被察覺自己很害怕。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "呜呜声让对手不安。平时是很悠闲的家伙，１天中有一半时间都在睡觉哦。",
+        "zhHant": "發出的低吼聲讓對手不安。平時是很悠閒的傢伙，１天中有一半時間都在睡覺。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "布鲁",
+        "sprite": "209Snubbull",
+        "types": [
+          "fairy"
+        ],
+        "typeNames": [
+          "妖精"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "布鲁皇",
+        "sprite": "210Granbull",
+        "types": [
+          "fairy"
+        ],
+        "typeNames": [
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 23,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "snubbull-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Gotta Catch 'Em All第六期的布鲁",
+      "levelText": "10",
+      "originalTrainer": "トウキョー ， オーサカ< ， ナゴヤ\nフクオカ ， ヨコハマ ， サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年4月22日~2006年5月7日",
+      "details": "雄性",
+      "contextLabels": [
+        "妖精"
+      ],
+      "fields": [
+        "Gotta Catch 'Em All第六期的布鲁",
+        "10",
+        "トウキョー ， オーサカ< ， ナゴヤ\nフクオカ ， ヨコハマ ， サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年4月22日~2006年5月7日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "209Snubbull Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 80,
+      "defense": 50,
+      "specialAttack": 40,
+      "specialDefense": 40,
+      "speed": 30
+    },
+    "baseStatTotal": 300,
+    "abilityPool": [
+      "威吓",
+      "逃跑",
+      "胆怯"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "布鲁",
+    "sourceName": "0209-snubbull.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "dusknoir",
+  "nationalDex": 477,
+  "pageTitle": "黑夜魔灵",
+  "names": {
+    "zh": "黑夜魔灵",
+    "ja": "ヨノワール",
+    "en": "Dusknoir"
+  },
+  "category": "抓握宝可梦",
+  "types": [
+    "ghost"
+  ],
+  "typeNames": [
+    "幽灵"
+  ],
+  "heightM": 2.2,
+  "weightKg": 106.6,
+  "abilities": [
+    {
+      "name": "压迫感",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "察觉",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "不定形"
+  ],
+  "catchRate": 45,
+  "baseExperience": 210,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "黑",
+  "summary": "黑夜魔灵全身基本都是黑色的，有鬼魅一样的尾巴而没有脚。它有一个灰色的头部，在头顶则有黄色的圆盘形的天线。它的额部有一条黄色的带子，下方是一只瞪着的眼睛，有着黄色的虹膜和红色的瞳仁，巩膜则是黑色的。连接它的头和躯干的部分有一个类似与衣领的结构，上面有六个花瓣似的结构围住了它的头部。在它躯干上有两个杏仁形眼睛一样的标记和一个可以像嘴一样张开的黄色横向折线，看上去像是一张生气的脸。在牠的背上也有像一张脸一样的标记，但眼睛形状的标记变成圆形，像嘴一样的横线像是在微笑一样。黑夜魔灵现在有完全形成的手臂，黑色手腕边上有两条黄色的带子，手和手腕的连接处有一个黑色圆环，手掌则是灰色的。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 100,
+      "defense": 135,
+      "specialAttack": 65,
+      "specialDefense": 135,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 525
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "用头部的天线接收来自灵界的电波。接收指示后将人带往灵界。",
+        "zhHant": "以頭上的天線接收來自靈界的電波。會接收指示，將人帶往靈界。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "据说，会把无处可去的魂魄吸入它那具有弹力的身体中，并带往另一个世界。",
+        "zhHant": "據說會把無處可去的靈魂吸入富有彈性的身體裡，並帶往另一個世界。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "往来于这个世界与另一个世界。因据说会吸收并带走徘徊的灵魂而遭人畏惧。",
+        "zhHant": "在這個世界與另一個世界間往返。據說會吸入並帶走遊蕩的靈魂，因此遭到人們畏懼。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "据说，会把无处可去的魂魄吸入它那具有弹力的身体中，并带往另一个世界。",
+        "zhHant": "據說會把無處可去的靈魂吸入富有彈性的身體裡，並帶往另一個世界。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "据说，会把无处可去的魂魄吸入它那具有弹力的身体中，并带往另一个世界。",
+        "zhHant": "據說會把無處可去的靈魂吸入富有彈性的身體裡，並帶往另一個世界。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "据说，会把无处可去的魂魄吸入它那具有弹力的身体中，并带往另一个世界。",
+        "zhHant": "據說會把無處可去的靈魂吸入富有彈性的身體裡，並帶往另一個世界。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "用头部的天线接收来自灵界的电波。接收指示后将人带往灵界。",
+        "zhHant": "以頭上的天線接收來自靈界的電波。會接收指示，將人帶往靈界。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "据说，会把无处可去的魂魄吸入它那具有弹力的身体中，并带往另一个世界。",
+        "zhHant": "據說會把無處可去的靈魂吸入富有彈性的身體裡，並帶往另一個世界。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "用头部的天线接收来自灵界的电波。接收指示后将人带往灵界。",
+        "zhHant": "以頭上的天線接收來自靈界的電波。會接收指示，將人帶往靈界。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "没人知道它是否拥有意识。会从来自灵界的电波中接受指示，将人和宝可梦带走。",
+        "zhHant": "沒人知道牠是否擁有意識。會從來自靈界的電波中接受指示，將人和寶可夢帶走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "用腹部的嘴将猎物整个吞下。只会吃掉对方的魂魄，离去时会把肉体吐出来。",
+        "zhHant": "用腹部的嘴將獵物整個吞下。只會吃掉對方的魂魄，離去時會把肉體吐出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "用头部的天线接收来自灵界的电波。接收指示后将人带往灵界。",
+        "zhHant": "以頭上的天線接收來自靈界的電波。會接收指示，將人帶往靈界。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "会来到寿命将尽之人身旁，将其魂魄引向黄泉。偶尔会误将阳寿未尽之人的魂魄带走。",
+        "zhHant": "會來到壽命將盡之人身旁，將其魂魄引向黃泉。偶爾會誤將陽壽未盡之人的魂魄帶走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "据说，会把无处可去的魂魄吸入它那具有弹力的身体中，并带往另一个世界。",
+        "zhHant": "據說會把無處可去的靈魂吸入富有彈性的身體裡，並帶往另一個世界。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "往来于这个世界与另一个世界。因据说会吸收并带走徘徊的灵魂而遭人畏惧。",
+        "zhHant": "在這個世界與另一個世界間往返。據說會吸入並帶走遊蕩的靈魂，因此遭到人們畏懼。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "夜巡灵",
+        "sprite": "355Duskull",
+        "types": [
+          "ghost"
+        ],
+        "typeNames": [
+          "幽灵"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "彷徨夜灵",
+        "sprite": "356Dusclops",
+        "types": [
+          "ghost"
+        ],
+        "typeNames": [
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 37,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "黑夜魔灵",
+        "sprite": "477Dusknoir",
+        "types": [
+          "ghost"
+        ],
+        "typeNames": [
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "477Dusknoir Dream.png",
+    "477Dusknoir Dream 1.png",
+    "477Dusknoir Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 100,
+      "defense": 135,
+      "specialAttack": 65,
+      "specialDefense": 135,
+      "speed": 45
+    },
+    "baseStatTotal": 525,
+    "abilityPool": [
+      "压迫感",
+      "察觉"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "黑夜魔灵",
+    "sourceName": "0477-dusknoir.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

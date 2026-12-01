@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "piloswine",
+  "nationalDex": 221,
+  "pageTitle": "长毛猪",
+  "names": {
+    "zh": "长毛猪",
+    "ja": "イノムー",
+    "en": "Piloswine"
+  },
+  "category": "野猪宝可梦",
+  "types": [
+    "ice",
+    "ground"
+  ],
+  "typeNames": [
+    "冰",
+    "地面"
+  ],
+  "heightM": 1.1,
+  "weightKg": 55.8,
+  "abilities": [
+    {
+      "name": "迟钝",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "雪隐",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "厚脂肪",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 75,
+  "baseExperience": 160,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "长毛猪全身被长长的体毛覆盖着。它有黑色的小眼睛、红色的鼻子和两个象牙，口部、双眼以至于四肢都被长毛所覆盖。雌性长毛猪的獠牙更短。",
+  "baseStats": {
+    "values": {
+      "hp": 100,
+      "attack": 100,
+      "defense": 80,
+      "specialAttack": 60,
+      "specialDefense": 60,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 450
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "由于被长长的体毛所覆盖，所以看不清眼前的情况，只会一个劲地来回猛撞。",
+        "zhHant": "由於被長長的體毛覆蓋，所以看不清眼前的情況，只會不斷地往前猛衝。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "朝着对手冲过去时，背上的体毛会倒竖起来。对声音极度敏感。",
+        "zhHant": "朝著對手衝過去時，背上的體毛會倒豎起來。對聲音極度敏感。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "虽然４只脚很短，但因为蹄子很宽很粗糙，所以就算在雪地上行走也不会打滑。",
+        "zhHant": "雖然４隻腳很短，但因為蹄很寬而且粗糙，所以就算在雪地上行走也不會打滑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "身上覆盖着可以抵抗冰寒的又厚又长的毛皮。会用牙齿挖出埋在冰里的食物。",
+        "zhHant": "為了抵禦刺骨的嚴寒，身上覆蓋著又厚又長的毛皮。會用牙齒挖出埋在冰裡的食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "朝着对手冲过去时，背上的体毛会倒竖起来。对声音极度敏感。",
+        "zhHant": "朝著對手衝過去時，背上的體毛會倒豎起來。對聲音極度敏感。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "由于被长长的体毛所覆盖，所以看不清眼前的情况，只会一个劲地来回猛撞。",
+        "zhHant": "由於被長長的體毛覆蓋，所以看不清眼前的情況，只會不斷地往前猛衝。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "全身被长长的体毛覆盖着。虽然眼睛看不见，但它能通过敏感的鼻子知晓周围的情况。",
+        "zhHant": "由於眼睛被長長的體毛蓋住，導致牠看不見任何東西，但牠會用靈敏的鼻子掌握周邊狀況。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "全身被长长的体毛覆盖着，非常耐寒。它的冰牙在下雪时会变得更粗。",
+        "zhHant": "全身被長長的體毛覆蓋，非常耐寒。冰的獠牙在下雪時會變得更粗。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "由于被长长的体毛所覆盖，所以看不清眼前的情况，只会一个劲地来回猛撞。",
+        "zhHant": "由於被長長的體毛覆蓋，所以看不清眼前的情況，只會不斷地往前猛衝。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "朝着对手冲过去时，背上的体毛会倒竖起来。对声音极度敏感。",
+        "zhHant": "朝著對手衝過去時，背上的體毛會倒豎起來。對聲音極度敏感。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "全身被长长的体毛覆盖着，非常耐寒。它的冰牙在下雪时会变得更粗。",
+        "zhHant": "全身被長長的體毛覆蓋，非常耐寒。冰的獠牙在下雪時會變得更粗。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "嗅觉十分灵敏，连结冻的地面下埋藏的蘑菇都能找出来。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "虽然４只脚很短，但因为蹄子很宽很粗糙，所以就算在雪地上行走也不会打滑。",
+        "zhHant": "雖然４隻腳很短，但因為蹄很寬而且粗糙，所以就算在雪地上行走也不會打滑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "由于被长长的体毛所覆盖，所以看不清眼前的情况，只会一个劲地来回猛撞。",
+        "zhHant": "由於被長長的體毛覆蓋，所以看不清眼前的情況，只會不斷地往前猛衝。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "身上覆盖着可以抵抗冰寒的又厚又长的毛皮。会用牙齿挖出埋在冰里的食物。",
+        "zhHant": "為了抵禦刺骨的嚴寒，身上覆蓋著又厚又長的毛皮。會用牙齒挖出埋在冰裡的食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "朝着对手冲过去时，背上的体毛会倒竖起来。对声音极度敏感。",
+        "zhHant": "朝著對手衝過去時，背上的體毛會倒豎起來。對聲音極度敏感。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "虽然４只脚很短，但因为蹄子很宽很粗糙，所以就算在雪地上行走也不会打滑。",
+        "zhHant": "雖然４隻腳很短，但因為蹄很寬而且粗糙，所以就算在雪地上行走也不會打滑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "全身被长长的体毛覆盖着。虽然眼睛看不见，但它能通过敏感的鼻子知晓周围的情况。",
+        "zhHant": "由於眼睛被長長的體毛蓋住，導致牠看不見任何東西，但牠會用靈敏的鼻子掌握周邊狀況。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "口部、双眼以至于四肢都被长毛所覆盖，因而得以对抗严寒。拥有足以击败敌手的白色獠牙。",
+        "zhHant": "口部、雙眼以至於四肢都被長毛所覆蓋，因而得以對抗嚴寒。擁有足以擊敗敵手的白色獠牙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "全身被长长的体毛覆盖着，非常耐寒。它的冰牙在下雪时会变得更粗。",
+        "zhHant": "全身被長長的體毛覆蓋，非常耐寒。冰的獠牙在下雪時會變得更粗。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "由于被长长的体毛所覆盖，所以看不清眼前的情况，只会一个劲地猛冲。",
+        "zhHant": "由於被長長的體毛覆蓋，所以看不清眼前的情況，只會不斷地往前猛衝。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小山猪",
+        "sprite": "220Swinub",
+        "types": [
+          "ice",
+          "ground"
+        ],
+        "typeNames": [
+          "冰",
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "长毛猪",
+        "sprite": "221Piloswine",
+        "types": [
+          "ice",
+          "ground"
+        ],
+        "typeNames": [
+          "冰",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 33,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "象牙猪",
+        "sprite": "473Mamoswine",
+        "types": [
+          "ice",
+          "ground"
+        ],
+        "typeNames": [
+          "冰",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Move",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "221Piloswine Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 100,
+      "attack": 100,
+      "defense": 80,
+      "specialAttack": 60,
+      "specialDefense": 60,
+      "speed": 50
+    },
+    "baseStatTotal": 450,
+    "abilityPool": [
+      "迟钝",
+      "雪隐",
+      "厚脂肪"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "长毛猪",
+    "sourceName": "0221-piloswine.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "turtonator",
+  "nationalDex": 776,
+  "pageTitle": "爆焰龟兽",
+  "names": {
+    "zh": "爆焰龜獸",
+    "ja": "バクガメス",
+    "en": "Turtonator"
+  },
+  "category": "爆炸龟宝可梦",
+  "types": [
+    "fire",
+    "dragon"
+  ],
+  "typeNames": [
+    "火",
+    "龍"
+  ],
+  "heightM": 2,
+  "weightKg": 212,
+  "abilities": [
+    {
+      "name": "硬壳盔甲",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "龙"
+  ],
+  "catchRate": 70,
+  "baseExperience": 170,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "爆焰龟兽是大型的龟类宝可梦，鼻子呈管状，扁平的头顶及龟甲都呈六芒星形，背上长满了棘突状的爆炸物，胸部的星型凹洞为其弱点，因此战斗时总是背对敌人。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 78,
+      "defense": 135,
+      "specialAttack": 91,
+      "specialDefense": 85,
+      "speed": 36
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 485
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "背上的甲壳是爆炸物。不小心打到的话会发生大爆炸。肚子上的小洞是弱点。",
+        "zhHant": "背上的甲殼是爆裂物，不小心打到的話會發生大爆炸。肚子上的小洞是弱點。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "从鼻孔里喷出火焰和毒瓦斯。粪便是爆炸物，有各式各样的用途。",
+        "zhHant": "從鼻孔裡噴出火焰和毒瓦斯。糞便是爆裂物，具有各式各樣的用途。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "栖息在火山，吃硫磺和矿物。所吃食物的成分会成为爆炸的甲壳的来源。",
+        "zhHant": "棲息在火山，吃硫磺和礦物為生。吃下的食物中所含的成分形成了牠那會爆炸的甲殼。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "爆炸的甲壳是个麻烦，但却很怕湿气。下雨天会一直静静地呆在洞窟深处。",
+        "zhHant": "會爆炸的甲殼雖然危險但很怕濕氣。下雨天會靜靜地待在洞窟深處。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "背上的甲壳上敷了炸药。会用大爆炸去回击来攻击自己的敌人。",
+        "zhHant": "背上的甲殼上敷了炸藥。會用大爆炸去回擊來攻擊自己的敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "在火山上生活，吃下的硫磺就是甲壳上炸药的原料。连粪便也会爆炸，十分危险。",
+        "zhHant": "在火山上生活，吃下的硫磺就是甲殼上炸藥的原料。連糞便也會爆炸，十分危險。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "爆焰龟兽",
+        "sprite": "776Turtonator",
+        "types": [
+          "fire",
+          "dragon"
+        ],
+        "typeNames": [
+          "火",
+          "龍"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "turtonator-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ＰＣ的爆焰龟兽",
+      "levelText": "1",
+      "originalTrainer": "主角",
+      "games": "SM",
+      "region": "日韩版",
+      "period": "2017年3月18日~2017年4月9日\n2017年4月29日~2017年5月7日",
+      "details": "寶可夢的蛋",
+      "contextLabels": [
+        "火",
+        "龙"
+      ],
+      "fields": [
+        "ＰＣ的爆焰龟兽",
+        "1",
+        "主角",
+        "SM",
+        "日韩版",
+        "2017年3月18日~2017年4月9日\n2017年4月29日~2017年5月7日",
+        "寶可夢的蛋"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "turtonator-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "卡奇的爆焰龟兽",
+      "levelText": "30",
+      "originalTrainer": "カキ\n키아웨",
+      "games": "SM",
+      "region": "日韩版",
+      "period": "2017年6月26日~2017年7月14日\n2017年7月22日~2017年8月13日\n2017年8月12日~2017年9月30日",
+      "details": "雄性，携带哞哞鲜奶",
+      "contextLabels": [
+        "火",
+        "龙"
+      ],
+      "fields": [
+        "卡奇的爆焰龟兽",
+        "30",
+        "カキ\n키아웨",
+        "SM",
+        "日韩版",
+        "2017年6月26日~2017年7月14日\n2017年7月22日~2017年8月13日\n2017年8月12日~2017年9月30日",
+        "雄性，携带哞哞鲜奶"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "776Turtonator Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 78,
+      "defense": 135,
+      "specialAttack": 91,
+      "specialDefense": 85,
+      "speed": 36
+    },
+    "baseStatTotal": 485,
+    "abilityPool": [
+      "硬壳盔甲"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "爆焰龟兽",
+    "sourceName": "0776-turtonator.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

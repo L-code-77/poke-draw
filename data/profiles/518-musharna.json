@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "musharna",
+  "nationalDex": 518,
+  "pageTitle": "梦梦蚀",
+  "names": {
+    "zh": "梦梦蚀",
+    "ja": "ムシャーナ",
+    "en": "Musharna"
+  },
+  "category": "半梦半醒宝可梦",
+  "types": [
+    "psychic"
+  ],
+  "typeNames": [
+    "超能力"
+  ],
+  "heightM": 1.1,
+  "weightKg": 60.5,
+  "abilities": [
+    {
+      "name": "预知梦",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "同步",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "心灵感应",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 75,
+  "baseExperience": 170,
+  "eggCycles": 10,
+  "genderCode": 127,
+  "color": "粉红",
+  "summary": "梦梦蚀是一種有着浅粉色的头部和淡紫色的背部的宝可梦。牠通常双眼紧闭着，有三根短短的黑色睫毛，眼瞼旁延伸出桃红色的红晕。梦梦蚀的身体呈球状紧缩着，如同{{wp|貘}}一般的头部的尖嘴与四肢包裹在一起。在梦梦蚀四肢的尖端同时也有粉红色的皮膚。梦梦蚀的头部的浅粉色和身体的淡紫色有着花瓣般波浪状的条纹。從頭頂冒出呈粉红色的梦之烟雾飘散在半空中，繚繞著梦梦蚀的整個額頭。",
+  "baseStats": {
+    "values": {
+      "hp": 116,
+      "attack": 55,
+      "defense": 85,
+      "specialAttack": 107,
+      "specialDefense": 95,
+      "speed": 29
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 487
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "从额头冒出的烟雾里载满许许多多的人和宝可梦做的梦。",
+        "zhHant": "額頭冒出的煙霧裡，滿載著許多人類與寶可夢的夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "会将吃掉的梦实体化。从额头漏出的烟雾会变成梦中出现之物的样子。",
+        "zhHant": "能將吃下的夢實體化。從額頭洩出的煙霧會變形成夢見的東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "从额头冒出的梦的烟雾，会根据所吃梦的内容，变成各种各样的颜色。",
+        "zhHant": "額頭冒出的夢之煙霧會隨著吃下的夢的內容變為各種不同的顏色。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "从额头冒出的烟雾里载满许许多多的人和宝可梦做的梦。",
+        "zhHant": "額頭冒出的煙霧裡，滿載著許多人類與寶可夢的夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "从额头冒出的梦的烟雾，会根据所吃梦的内容，变成各种各样的颜色。",
+        "zhHant": "額頭冒出的夢之煙霧會隨著吃下的夢的內容變為各種不同的顏色。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "从额头冒出的烟雾里载满许许多多的人和宝可梦做的梦。",
+        "zhHant": "額頭冒出的煙霧裡，滿載著許多人類與寶可夢的夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "从额头冒出的梦的烟雾，会根据所吃梦的内容，变成各种各样的颜色。",
+        "zhHant": "額頭冒出的夢之煙霧會隨著吃下的夢的內容變為各種不同的顏色。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "在它冒出黑黑的烟雾时，还是不要接近它为妙，否则噩梦将会成真。",
+        "zhHant": "在牠冒出黑黑的煙霧時，還是不要接近牠為妙，否則惡夢將會成真。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "总是在打瞌睡做梦。刚睡醒的时候会闹脾气，所以最好别去招惹它。",
+        "zhHant": "總是在打瞌睡作夢。剛睡醒的時候會鬧脾氣，所以最好別去招惹牠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会将吃掉的梦实体化。从额头漏出的烟雾会变成梦中出现之物的样子。",
+        "zhHant": "能將吃下的夢實體化。從額頭洩出的煙霧會變形成夢見的東西。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "食梦梦",
+        "sprite": "517Munna",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "梦梦蚀",
+        "sprite": "518Musharna",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "518Musharna Dream.png",
+    "518Musharna Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 116,
+      "attack": 55,
+      "defense": 85,
+      "specialAttack": 107,
+      "specialDefense": 95,
+      "speed": 29
+    },
+    "baseStatTotal": 487,
+    "abilityPool": [
+      "预知梦",
+      "同步",
+      "心灵感应"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "梦梦蚀",
+    "sourceName": "0518-musharna.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

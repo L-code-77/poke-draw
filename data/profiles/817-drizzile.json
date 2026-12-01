@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "drizzile",
+  "nationalDex": 817,
+  "pageTitle": "变涩蜥",
+  "names": {
+    "zh": "变涩蜥",
+    "ja": "ジメレオン",
+    "en": "Drizzile"
+  },
+  "category": "水蜥宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 0.7,
+  "weightKg": 11.5,
+  "abilities": [
+    {
+      "name": "激流",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "狙击手",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 147,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "变涩蜥的肤色变得灰暗，也不再有水汪汪的眼睛，它头上的鳍状结构垂到头上，手上、脚上和眼睛上方为灰绿色，肚皮则是白色的。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 60,
+      "defense": 55,
+      "specialAttack": 95,
+      "specialDefense": 55,
+      "speed": 90
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 420
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "很有战略头脑，会把手掌分泌出的水分做成水弹攻击敌人。",
+        "zhHant": "很有戰略頭腦，會把手掌分泌出的水分做成水彈攻擊敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "头脑聪明但是怕麻烦。为了不让敌人接近自己的地盘，在各个地方都设下了陷阱。",
+        "zhHant": "頭腦聰明但是很怕麻煩。為了不讓敵人接近自己的地盤，在各個地方都設下了陷阱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会用迅雷不及掩耳的速度伸出布满粘液的长舌头，漂亮地给予猎物致命一击。",
+        "zhHant": "會用迅雷不及掩耳的速度伸出滿是黏液的長舌頭，漂亮地給予獵物致命一擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "虽然性格上很怕麻烦，但智商很高，会设置陷阱来保护自己的住所。",
+        "zhHant": "雖然個性上很怕麻煩，但智商非常高，會設置陷阱來保護自己的住處。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "泪眼蜥",
+        "sprite": "816Sobble",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "变涩蜥",
+        "sprite": "817Drizzile",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "千面避役",
+        "sprite": "818Inteleon",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "817Drizzile Dream.png",
+    "817Drizzile Dream 1.png",
+    "817Drizzile Dream 2.png",
+    "817Drizzile Dream 3.png",
+    "817Drizzile Dream 4.png",
+    "817Drizzile Dream 5.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 60,
+      "defense": 55,
+      "specialAttack": 95,
+      "specialDefense": 55,
+      "speed": 90
+    },
+    "baseStatTotal": 420,
+    "abilityPool": [
+      "激流",
+      "狙击手"
+    ],
+    "speciesTags": [
+      "starter"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "变涩蜥",
+    "sourceName": "0817-drizzile.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "magcargo",
+  "nationalDex": 219,
+  "pageTitle": "熔岩蜗牛",
+  "names": {
+    "zh": "熔岩蜗牛",
+    "ja": "マグカルゴ",
+    "en": "Magcargo"
+  },
+  "category": "熔岩宝可梦",
+  "types": [
+    "fire",
+    "rock"
+  ],
+  "typeNames": [
+    "火",
+    "岩石"
+  ],
+  "heightM": 0.8,
+  "weightKg": 55,
+  "abilities": [
+    {
+      "name": "熔岩铠甲",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "火焰之躯",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "碎裂铠甲",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "不定形"
+  ],
+  "catchRate": 75,
+  "baseExperience": 154,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "熔岩蜗牛背上有了一个壳，上面布满熔岩。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 50,
+      "defense": 120,
+      "specialAttack": 90,
+      "specialDefense": 80,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 430
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "背上的壳只是冷却硬化的皮肤，所以只要被什么碰到就会轻易碎裂。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "背上的壳很容易崩裂，体内循环着的高热火焰会时不时地喷发出来。",
+        "zhHant": "背上的殼很容易崩裂，循環在體內的高熱火焰會不時噴發出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "身体总在不断起伏着，像熔岩一样灼热。时不时地会从壳里冒出火花。",
+        "zhHant": "身體總是不斷起伏著，像熔岩一樣灼熱。會不時從殼裡冒出火花。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "壳是由皮肤冷却后凝固而成的。只要碰一下就会崩裂成碎片。进入熔岩中就会恢复到原来的大小。",
+        "zhHant": "殼是由皮膚冷卻後凝固而成的。只要碰一下就會崩裂成碎片。進入熔岩中就會恢復到原來的大小。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "据说体温约有１万度，因此被雨点打到后会蒸汽弥漫，身体周围会被浓厚的雾气所笼罩。",
+        "zhHant": "據說體溫約有１萬度，因此被雨滴打到時會蒸汽瀰漫，讓周圍被濃厚的霧氣所籠罩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "背上的壳是岩浆凝固所形成的。数万年以来都居住在火山口，使得身体也变成了岩浆。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "背上的壳很容易崩裂，体内循环着的高热火焰会时不时地喷发出来。",
+        "zhHant": "背上的殼很容易崩裂，循環在體內的高熱火焰會不時噴發出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "背上的壳只是冷却硬化的皮肤，所以只要被什么碰到就会轻易碎裂。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "体温约有１万度。火焰会从岩浆凝固后形成的壳的缝隙处喷出。",
+        "zhHant": "體溫約有１萬度。會從熔岩凝固成的外殼縫隙裡噴出火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "背上的壳只是冷却硬化的皮肤，所以只要被什么碰到就会轻易碎裂。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "背上的壳很容易崩裂，体内循环着的高热火焰会时不时地喷发出来。",
+        "zhHant": "背上的殼很容易崩裂，循環在體內的高熱火焰會不時噴發出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "体温约有１万度。火焰会从岩浆凝固后形成的壳的缝隙处喷出。",
+        "zhHant": "體溫約有１萬度。會從熔岩凝固成的外殼縫隙裡噴出火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "体温约有１万度。火焰会从岩浆凝固后形成的壳的缝隙处喷出。",
+        "zhHant": "體溫約有１萬度。會從熔岩凝固成的外殼縫隙裡噴出火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "背上的壳很容易崩裂，体内循环着的高热火焰会时不时地喷发出来。",
+        "zhHant": "背上的殼很容易崩裂，循環在體內的高熱火焰會不時噴發出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "身体总在不断起伏着，像熔岩一样灼热。时不时地会从壳里冒出火花。",
+        "zhHant": "身體總是不斷起伏著，像熔岩一樣灼熱。會不時從殼裡冒出火花。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "壳是由皮肤冷却后凝固而成的。只要碰一下就会崩裂成碎片。进入熔岩中就会恢复到原来的大小。",
+        "zhHant": "殼是由皮膚冷卻後凝固而成的。只要碰一下就會崩裂成碎片。進入熔岩中就會恢復到原來的大小。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "据说体温约有１万度，因此被雨点打到后会蒸汽弥漫，身体周围会被浓厚的雾气所笼罩。",
+        "zhHant": "據說體溫約有１萬度，因此被雨滴打到時會蒸汽瀰漫，讓周圍被濃厚的霧氣所籠罩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "体温约有１万度。火焰会从岩浆凝固后形成的壳的缝隙处喷出。",
+        "zhHant": "體溫約有１萬度。會從熔岩凝固成的外殼縫隙裡噴出火焰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "生活在火山口附近。由熔岩冷却凝固而成的壳里积蓄着火之能量。",
+        "zhHant": "生活在火山口附近。在熔岩冷卻後凝固而成的殼裡面儲存火之能量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "传说野生的熔岩蜗牛数量突然增加是火山爆发的前兆。",
+        "zhHant": "自古相傳如果野生的熔岩蝸牛突然變多了，那就是火山爆發的前兆。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "熔岩虫",
+        "sprite": "218Slugma",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "熔岩蜗牛",
+        "sprite": "219Magcargo",
+        "types": [
+          "fire",
+          "rock"
+        ],
+        "typeNames": [
+          "火",
+          "岩石"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 38,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "219Magcargo Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 50,
+      "defense": 120,
+      "specialAttack": 90,
+      "specialDefense": 80,
+      "speed": 30
+    },
+    "baseStatTotal": 430,
+    "abilityPool": [
+      "熔岩铠甲",
+      "火焰之躯",
+      "碎裂铠甲"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "熔岩蜗牛",
+    "sourceName": "0219-magcargo.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "scream-tail",
+  "nationalDex": 985,
+  "pageTitle": "吼叫尾",
+  "names": {
+    "zh": "吼叫尾",
+    "ja": "サケブシッポ",
+    "en": "Scream Tail"
+  },
+  "category": "悖谬宝可梦",
+  "types": [
+    "fairy",
+    "psychic"
+  ],
+  "typeNames": [
+    "妖精",
+    "超能力"
+  ],
+  "heightM": 1.2,
+  "weightKg": 8,
+  "abilities": [
+    {
+      "name": "古代活性",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 50,
+  "baseExperience": null,
+  "eggCycles": 50,
+  "genderCode": 255,
+  "color": "粉红",
+  "summary": "吼叫尾在帕底亚某处的森林被人目击到，过去只有1次目击纪录。据说该生物似胖丁般可爱，但性情富有攻击性，接近它便会遭到袭击。因其充满原始气息的模样和凶暴的性情，有种说法认为它是十亿年前的胖丁。而吼叫尾之名取自《朱之书》中记载的名为吼叫之尾的神秘生物。\n{|class=\"bd-超能力 bgl-妖精 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-妖精 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-妖精 bw-2\"|64px||class=\"bgwhite roundy bl-妖精 bw-2\"|64px||class=\"bgwhite roundy bl-妖精 bw-2\"|64px||class=\"bgwhite roundy bl-妖精 bw-2\"|64px||class=\"bgwhite roundy bl-妖精 bw-2\"|64px||class=\"bgwhite roundy bl-妖精 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 115,
+      "attack": 65,
+      "defense": 99,
+      "specialAttack": 65,
+      "specialDefense": 115,
+      "speed": 111
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 570
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "过去只有１次目击纪录。这只宝可梦与古老的探险记所记载的神秘生物长得很像。",
+        "zhHant": "過去只有過１次目擊紀錄。是與古老的探險記裡記載的神秘生物長得很像的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "超自然杂志曾将某只神秘的宝可梦介绍为１０亿年前的胖丁，该宝可梦与它长得很相似。",
+        "zhHant": "與超自然雜誌裡被當成１０億年前的胖丁來介紹的謎之寶可夢長得很相似。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "吼叫尾",
+        "sprite": "985Scream Tail",
+        "types": [
+          "fairy",
+          "psychic"
+        ],
+        "typeNames": [
+          "妖精",
+          "超能力"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "scream-tail-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "COROCORO的吼叫尾",
+      "levelText": "75",
+      "originalTrainer": "コロコロ",
+      "games": "SV",
+      "region": "日本",
+      "period": "2024年1月15日~2024年3月14日",
+      "details": null,
+      "contextLabels": [
+        "妖精",
+        "超能力"
+      ],
+      "fields": [
+        "COROCORO的吼叫尾",
+        "75",
+        "コロコロ",
+        "SV",
+        "日本",
+        "2024年1月15日~2024年3月14日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "scream-tail-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "精选特辑！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "S",
+      "region": null,
+      "period": "2025年1月24日~2025年1月27日",
+      "details": null,
+      "contextLabels": [
+        "妖精",
+        "超能力"
+      ],
+      "fields": [
+        "S",
+        "精选特辑！",
+        "随机",
+        "2025年1月24日~2025年1月27日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "985Scream Tail Dream.png",
+    "985Scream Tail Dream 1.png",
+    "985Scream Tail Dream 2.png",
+    "985Scream Tail Dream 3.png",
+    "985Scream Tail Dream 4.png",
+    "985Scream Tail Dream 5.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 115,
+      "attack": 65,
+      "defense": 99,
+      "specialAttack": 65,
+      "specialDefense": 115,
+      "speed": 111
+    },
+    "baseStatTotal": 570,
+    "abilityPool": [
+      "古代活性"
+    ],
+    "speciesTags": [
+      "paradox",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "吼叫尾",
+    "sourceName": "0985-scream-tail.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

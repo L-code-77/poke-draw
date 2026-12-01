@@ -1,0 +1,391 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "drowzee",
+  "nationalDex": 96,
+  "pageTitle": "催眠貘",
+  "names": {
+    "zh": "催眠貘",
+    "ja": "スリープ",
+    "en": "Drowzee"
+  },
+  "category": "催眠宝可梦",
+  "types": [
+    "psychic"
+  ],
+  "typeNames": [
+    "超能力"
+  ],
+  "heightM": 1,
+  "weightKg": 32.4,
+  "abilities": [
+    {
+      "name": "不眠",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "预知梦",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "精神力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "人型"
+  ],
+  "catchRate": 190,
+  "baseExperience": 102,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "催眠貘的身体上半身为黄色，下半身为褐色，其颜色的分界线为波浪状。它的双手分为三指，双脚分为两趾。鼻子略长，上有褶皱。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 48,
+      "defense": 45,
+      "specialAttack": 43,
+      "specialDefense": 90,
+      "speed": 42
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 328
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "据说是传说中叫做貘的食梦动物的子孙。非常擅长催眠术。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "会让对方睡着然后去吃梦，但如果吃的全是恶梦，好像就会吃坏肚子。",
+        "zhHant": "會讓對方睡著然後去吃夢，但如果老是吃到惡夢，有時好像會吃壞肚子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "如果你每晚与它一起睡觉，它偶尔会让你梦见它以前吃过的梦。",
+        "zhHant": "如果每晚和牠一起睡覺，有時會讓你夢見牠過去吃過的夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "明明做了一个美梦，却怎么也想不起来的时候，那就一定是被催眠貘吃掉了。",
+        "zhHant": "明明做了一個美夢，卻怎麼也想不起來的時候，那就一定是被催眠貘吃掉了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "记得所有自己吃过的梦。由于小孩子的梦比较美味，因此几乎不吃大人的梦。",
+        "zhHant": "能記住所有自己吃下的夢。由於小孩的夢更加美味，因此幾乎不吃大人的夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "据说它那突出的鼻子在抽动时，无论是谁在哪里做着怎样的梦，都会被它知道得一清二楚。",
+        "zhHant": "據說當牠抽動凸出的鼻子，無論是誰在哪裡做著什麼夢，都會被牠知道得一清二楚。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "如果你睡着时觉得鼻子很痒，那就是站在枕边的催眠貘想从你鼻孔中食梦的信号。",
+        "zhHant": "如果你睡著時覺得鼻子發癢，那就是站在枕邊的催眠貘想從你鼻孔中食夢的信號。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "据说是传说中叫做貘的食梦动物的子孙。非常擅长催眠术。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "会让对方睡着然后去吃梦，但如果吃的全是恶梦，好像就会吃坏肚子。",
+        "zhHant": "會讓對方睡著然後去吃夢，但如果老是吃到惡夢，有時好像會吃壞肚子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "据说它那突出的鼻子在抽动时，可以知晓对方正在做的梦的内容。最喜欢吃愉快的梦。",
+        "zhHant": "據說當牠抽動凸出的鼻子，就能知道對方正在作的夢境內容。最喜歡吃的是快樂的夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "明明做了一个美梦，却怎么也想不起来的时候，那就一定是被催眠貘吃掉了。",
+        "zhHant": "明明做了一個美夢，卻怎麼也想不起來的時候，那就一定是被催眠貘吃掉了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "记得所有自己吃过的梦。由于小孩子的梦比较美味，因此几乎不吃大人的梦。",
+        "zhHant": "能記住所有自己吃下的夢。由於小孩的夢更加美味，因此幾乎不吃大人的夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "据说它那突出的鼻子在抽动时，可以知晓对方正在做的梦的内容。最喜欢吃愉快的梦。",
+        "zhHant": "據說當牠抽動凸出的鼻子，就能知道對方正在作的夢境內容。最喜歡吃的是快樂的夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "据说它那突出的鼻子在抽动时，可以知晓对方正在做的梦的内容。最喜欢吃愉快的梦。",
+        "zhHant": "據說當牠抽動凸出的鼻子，就能知道對方正在作的夢境內容。最喜歡吃的是快樂的夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会让对方睡着然后去吃梦，但如果吃的全是恶梦，好像就会吃坏肚子。",
+        "zhHant": "會讓對方睡著然後去吃夢，但如果老是吃到惡夢，有時好像會吃壞肚子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "明明做了一个美梦，却怎么也想不起来的时候，那就一定是被催眠貘吃掉了。",
+        "zhHant": "明明做了一個美夢，卻怎麼也想不起來的時候，那就一定是被催眠貘吃掉了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "如果你睡着时觉得鼻子很痒，那就是站在枕边的催眠貘想从你鼻孔中食梦的信号。",
+        "zhHant": "如果你睡著時覺得鼻子發癢，那就是站在枕邊的催眠貘想從你鼻孔中食夢的信號。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "吞食梦来生存的宝可梦。被认为与食梦梦和梦梦蚀有着共同的祖先。",
+        "zhHant": "吞食夢來生存的寶可夢。被認為與食夢夢和夢夢蝕有著共同的祖先。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "听说愉快的梦特别美味。变得亲密后，有时也会呈现最美味的梦哦。",
+        "zhHant": "聽說愉快的夢特別美味。變得親密後，有時也會讓人作最美味的夢哦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "能在娱乐设施的附近见到其身影。会偷吃那晚孩子们所做的美梦。",
+        "zhHant": "在遊樂設施附近可以看見牠的身影，因為牠想吃那一晚孩子們所做的美夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "会让猎物睡着并吃掉其所做的梦。恶梦酸酸的，它好像不怎么喜欢吃。",
+        "zhHant": "會讓獵物睡著，吃掉對方所做的夢。惡夢的味道是酸的，所以牠似乎不怎麼愛吃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "如果你每晚与它一起睡觉，它偶尔会让你梦见它以前吃过的梦。",
+        "zhHant": "如果每晚和牠一起睡覺，有時會讓你夢見牠過去吃過的夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "据说它那突出的鼻子在抽动时，可以知晓对方正在做的梦的内容。最喜欢吃愉快的梦。",
+        "zhHant": "據說當牠抽動凸出的鼻子，就能知道對方正在作的夢境內容。最喜歡吃的是快樂的夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "记得所有自己吃过的梦。由于小孩子的梦比较美味，因此几乎不吃大人的梦。",
+        "zhHant": "能記住所有自己吃下的夢。由於小孩的夢更加美味，因此幾乎不吃大人的夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "据说它那突出的鼻子在抽动时，无论是谁在哪里做着怎样的梦，都会被它知道得一清二楚。",
+        "zhHant": "據說當牠抽動凸出的鼻子，無論是誰在哪裡做著什麼夢，都會被牠知道得一清二楚。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Psychic",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "催眠貘",
+        "sprite": "096Drowzee",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "引夢貘人",
+        "sprite": "097Hypno",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 26,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "drowzee-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的催眠貘",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "GSC",
+      "region": "美版",
+      "period": "2002年11月29日~2002年12月5日",
+      "details": "蛋，瞬间失忆",
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的催眠貘",
+        "5",
+        "主角",
+        "GSC",
+        "美版",
+        "2002年11月29日~2002年12月5日",
+        "蛋，瞬间失忆"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "drowzee-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "祈愿蛋活动#周期活动的催眠貘|周期活动的催眠貘",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "FRLG",
+      "region": "美版",
+      "period": "2004年12月16日~2005年1月2日",
+      "details": "蛋，腹鼓、祈愿",
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "祈愿蛋活动#周期活动的催眠貘|周期活动的催眠貘",
+        "5",
+        "主角",
+        "FRLG",
+        "美版",
+        "2004年12月16日~2005年1月2日",
+        "蛋，腹鼓、祈愿"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "096Drowzee Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 48,
+      "defense": 45,
+      "specialAttack": 43,
+      "specialDefense": 90,
+      "speed": 42
+    },
+    "baseStatTotal": 328,
+    "abilityPool": [
+      "不眠",
+      "预知梦",
+      "精神力"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "催眠貘",
+    "sourceName": "0096-drowzee.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

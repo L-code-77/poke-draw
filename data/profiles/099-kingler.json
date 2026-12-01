@@ -1,0 +1,411 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "kingler",
+  "nationalDex": 99,
+  "pageTitle": "巨钳蟹",
+  "names": {
+    "zh": "巨钳蟹",
+    "ja": "キングラー",
+    "en": "Kingler"
+  },
+  "category": "钳子宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 1.3,
+  "weightKg": 60,
+  "abilities": [
+    {
+      "name": "怪力钳",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "硬壳盔甲",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "强行",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中3"
+  ],
+  "catchRate": 60,
+  "baseExperience": 206,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "巨钳蟹身体只有头与钳子是红色的，其余部分是白色的。它的头上布满凸起，左边的钳子大了很多，嘴巴生出了很多牙齿。超极巨化巨钳蟹也有一个大大的钳子，钳子与身体的连接处变得非常长，脚部也变得长了不少。超极巨化巨钳蟹身体被自己吐出来的泡沫给包裹着，而泡沫包裹全身的形状看起来就像是一个倒立的三角形。",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 130,
+      "defense": 115,
+      "specialAttack": 50,
+      "specialDefense": 50,
+      "speed": 75
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 475
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "虽然坚硬的钳子有着１万马力的力量，但因为太大而行动迟缓。",
+        "zhHant": "雖然堅硬的鉗子有著１萬馬力的力量，但因為太大而行動遲緩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "钳子蕴藏着１万马力的超级力量，但因为太大无法灵活活动。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "一边的钳子很是巨大，虽说硬如钢铁还拥有１万马力，但还是太重了。",
+        "zhHant": "只有一邊變得巨大的鉗子有著鋼鐵般的硬度和１萬馬力的力量，但實在是太重了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "不经常举起变得太大的钳子，好不容易瞄准了却不能顺利打到。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "气势汹汹地举起难看的大钳子却因失去平衡而变得摇摇晃晃。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "巨大的钳子破坏力十足，但是因为太过沉重，不战斗的时候就很碍事。",
+        "zhHant": "巨大的鉗子破壞力十足，但是因為太過沉重，不戰鬥的時候就很礙事。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "虽然巨钳蟹之间会通过挥舞巨大的钳子来传递信号，但由于钳子太重很快就会疲劳。",
+        "zhHant": "巨鉗蟹之間會透過揮舞巨大的鉗子來傳遞信號，但由於鉗子太重，很快就會累了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "虽然坚硬的钳子有着１万马力的力量，但因为太大而行动迟缓。",
+        "zhHant": "雖然堅硬的鉗子有著１萬馬力的力量，但因為太大而行動遲緩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "钳子蕴藏着１万马力的超级力量，但因为太大无法灵活活动。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "大的钳子拥有１万马力的力量。但由于太重了，导致很难瞄准目标。",
+        "zhHant": "大的鉗子擁有１萬馬力的力量。但由於實在太重了，導致牠不太擅長瞄準目標。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "不经常举起变得太大的钳子，好不容易瞄准了却不能顺利打到。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "气势汹汹地举起难看的大钳子却因失去平衡而变得摇摇晃晃。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "大的钳子拥有１万马力的力量。但由于太重了，导致很难瞄准目标。",
+        "zhHant": "大的鉗子擁有１萬馬力的力量。但由於實在太重了，導致牠不太擅長瞄準目標。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "大的钳子拥有１万马力的力量。但由于太重了，导致很难瞄准目标。",
+        "zhHant": "大的鉗子擁有１萬馬力的力量。但由於實在太重了，導致牠不太擅長瞄準目標。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "虽然坚硬的钳子有着１万马力的力量，但因为太大而行动迟缓。",
+        "zhHant": "雖然堅硬的鉗子有著１萬馬力的力量，但因為太大而行動遲緩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "如果以惊人的气势举起已变得不成比例的大钳子，就会因失去平衡而东倒西歪。",
+        "zhHant": "當一口氣把大到不成比例的鉗子舉起來的時候，會因為失去平衡而東倒西歪。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "虽然巨钳蟹之间会通过挥舞巨大的钳子来传递信号，但由于钳子太重很快就会疲劳。",
+        "zhHant": "巨鉗蟹之間會透過揮舞巨大的鉗子來傳遞信號，但由於鉗子太重，很快就會累了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "一边的钳子很是巨大，虽说硬如钢铁还拥有１万马力，但还是太重了。",
+        "zhHant": "只有一邊變得巨大的鉗子有著鋼鐵般的硬度和１萬馬力的力量，但實在是太重了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "虽然坚硬的钳子有着１万马力的力量，但因为太大而行动迟缓。",
+        "zhHant": "雖然堅硬的鉗子有著１萬馬力的力量，但尺寸太大讓牠行動遲緩。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "巨大的钳子破坏力十足，但是因为太过沉重，不战斗的时候就很碍事。",
+        "zhHant": "巨大的鉗子破壞力十足，但是因為太過沉重，不戰鬥的時候就很礙事。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "大的钳子拥有１万马力的力量。但由于太重了，导致很难瞄准目标。",
+        "zhHant": "大的鉗子擁有１萬馬力的力量。但由於實在太重了，導致牠不太擅長瞄準目標。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "大钳蟹",
+        "sprite": "098Krabby",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "巨钳蟹",
+        "sprite": "099Kingler",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 28,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "kingler-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年7月17日~2020年7月19日\n2022年11月1日至今",
+      "details": null,
+      "contextLabels": [
+        "水",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "是",
+        "2020年7月17日~2020年7月19日\n2022年11月1日至今"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "kingler-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年7月17日~2020年7月19日",
+      "details": null,
+      "contextLabels": [
+        "水",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年7月17日~2020年7月19日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "kingler-event-encounter-003",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SW",
+      "region": null,
+      "period": "2020年2月7日~2020年2月16日\n2020年2月16日~2020年3月8日\n2020年2月27日~2020年3月1日\n2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日",
+      "details": null,
+      "contextLabels": [
+        "水",
+        "超极巨化"
+      ],
+      "fields": [
+        "SW",
+        "旷野地带新闻",
+        "是",
+        "2020年2月7日~2020年2月16日\n2020年2月16日~2020年3月8日\n2020年2月27日~2020年3月1日\n2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "kingler-event-encounter-004",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SW",
+      "region": null,
+      "period": "2020年2月16日~2020年3月8日",
+      "details": null,
+      "contextLabels": [
+        "水",
+        "超极巨化"
+      ],
+      "fields": [
+        "SW",
+        "旷野地带新闻",
+        "否",
+        "2020年2月16日~2020年3月8日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "099Kingler.png",
+    "099Kingler-Gigantamax.png",
+    "099Kingler Dream.png",
+    "099Kingler-Gigantamax Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 130,
+      "defense": 115,
+      "specialAttack": 50,
+      "specialDefense": 50,
+      "speed": 75
+    },
+    "baseStatTotal": 475,
+    "abilityPool": [
+      "怪力钳",
+      "硬壳盔甲",
+      "强行"
+    ],
+    "speciesTags": [
+      "gigantamax",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "巨钳蟹",
+    "sourceName": "0099-kingler.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

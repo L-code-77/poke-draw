@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "rellor",
+  "nationalDex": 953,
+  "pageTitle": "虫滚泥",
+  "names": {
+    "zh": "蟲滾泥",
+    "ja": "シガロコ",
+    "en": "Rellor"
+  },
+  "category": "滚动宝可梦",
+  "types": [
+    "bug"
+  ],
+  "typeNames": [
+    "虫"
+  ],
+  "heightM": 0.2,
+  "weightKg": 1,
+  "abilities": [
+    {
+      "name": "复眼",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "蜕皮",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 190,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "虫滚泥将超能力混进泥土和沙子里制作泥球，泥球比自己的命还重要。它会一边滚着泥巴球，一边让进化所需的能量成熟，最终迎接进化的时刻。<!--",
+  "baseStats": {
+    "values": {
+      "hp": 41,
+      "attack": 50,
+      "defense": 60,
+      "specialAttack": 31,
+      "specialDefense": 58,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 270
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "将超能力混进泥土和沙子里制作泥球。泥球比自己的命还重要。",
+        "zhHant": "會將超能力混進泥土和沙子裡製作出泥球。泥球比自己的命還重要。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会一边滚着泥巴球，一边让进化所需的能量成熟。最终迎接进化的时刻。",
+        "zhHant": "會一邊滾著泥巴球，一邊使進化的能量成熟。最終會迎接進化的時刻。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "虫滚泥",
+        "sprite": "953Rellor",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "虫"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "虫甲圣",
+        "sprite": "954Rabsca",
+        "types": [
+          "bug",
+          "psychic"
+        ],
+        "typeNames": [
+          "虫",
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Letsgo",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "953Rellor Dream.png",
+    "953Rellor Dream 1.png",
+    "953Rellor Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 41,
+      "attack": 50,
+      "defense": 60,
+      "specialAttack": 31,
+      "specialDefense": 58,
+      "speed": 30
+    },
+    "baseStatTotal": 270,
+    "abilityPool": [
+      "复眼",
+      "蜕皮"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "虫滚泥",
+    "sourceName": "0953-rellor.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

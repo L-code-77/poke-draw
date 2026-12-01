@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "servine",
+  "nationalDex": 496,
+  "pageTitle": "青藤蛇",
+  "names": {
+    "zh": "青藤蛇",
+    "ja": "ジャノビー",
+    "en": "Servine"
+  },
+  "category": "草蛇宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 0.8,
+  "weightKg": 16,
+  "abilities": [
+    {
+      "name": "茂盛",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "唱反调",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "植物"
+  ],
+  "catchRate": 45,
+  "baseExperience": 145,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "绿",
+  "summary": "青藤蛇的身体颜色大多是绿色与奶油色。牠在上半身有一个黄色的类似领口的结构，背部有两片叶子。四肢短小但有力，面部神情经常表现为嘲笑与不屑。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 60,
+      "defense": 75,
+      "specialAttack": 60,
+      "specialDefense": 75,
+      "speed": 83
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 413
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "像滑行一样在地面奔跑。用敏捷的动作迷惑敌人，然后用藤鞭了结。",
+        "zhHant": "如滑行般地在地面前進。先用敏捷的動作使對手迷惑，再用藤鞭加以解決。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "躲进茂密草木的阴暗处躲避攻击。使用灵活的藤鞭技反击。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "如果身体变脏，就没法用叶子进行光合作用，所以它总是保持自身的清洁。",
+        "zhHant": "如果身體弄髒，就沒辦法用葉子進行光合作用。因此總是維持著身體的清潔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "像滑行一样在地面奔跑。用敏捷的动作迷惑敌人，然后用藤鞭了结。",
+        "zhHant": "如滑行般地在地面前進。先用敏捷的動作使對手迷惑，再用藤鞭加以解決。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "如果身体变脏，就没法用叶子进行光合作用，所以它总是保持自身的清洁。",
+        "zhHant": "如果身體弄髒，就沒辦法用葉子進行光合作用。因此總是維持著身體的清潔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "像滑行一样在地面奔跑。用敏捷的动作迷惑敌人，然后用藤鞭了结。",
+        "zhHant": "如滑行般地在地面前進。先用敏捷的動作使對手迷惑，再用藤鞭加以解決。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "如果身体变脏，就没法用叶子进行光合作用，所以它总是保持自身的清洁。",
+        "zhHant": "如果身體弄髒，就沒辦法用葉子進行光合作用。因此總是維持著身體的清潔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会低下身子飞快穿过草丛，用藤鞭毫不留情地打垮对手。",
+        "zhHant": "會壓低身體飛快穿過草叢，用藤鞭絲毫不留情地擊倒對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "过高的自尊心是它的美中不足之处。需要花上不少时间才能和其他宝可梦合作。",
+        "zhHant": "小缺點是自尊心過高。需要不少時間才能與其他寶可夢合作。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "藤藤蛇",
+        "sprite": "495Snivy",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "青藤蛇",
+        "sprite": "496Servine",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 17,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "君主蛇",
+        "sprite": "497Serperior",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "496Servine Dream.png",
+    "496Servine Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 60,
+      "defense": 75,
+      "specialAttack": 60,
+      "specialDefense": 75,
+      "speed": 83
+    },
+    "baseStatTotal": 413,
+    "abilityPool": [
+      "茂盛",
+      "唱反调"
+    ],
+    "speciesTags": [
+      "starter"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "青藤蛇",
+    "sourceName": "0496-servine.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

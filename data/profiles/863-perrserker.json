@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "perrserker",
+  "nationalDex": 863,
+  "pageTitle": "喵头目",
+  "names": {
+    "zh": "喵頭目",
+    "ja": "ニャイキング",
+    "en": "Perrserker"
+  },
+  "category": "维京宝可梦",
+  "types": [
+    "steel"
+  ],
+  "typeNames": [
+    "钢"
+  ],
+  "heightM": 0.8,
+  "weightKg": 28,
+  "abilities": [
+    {
+      "name": "战斗盔甲",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "硬爪",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "钢之意志",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 90,
+  "baseExperience": 154,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "喵头目可以靠两条后腿直立行走，身体以灰色为主色调，皮毛已经硬化。它拥有橙色的眼睛，耳朵的形状类似于犄角，脸上的毛犹如络腮胡，总是咧着一口尖牙的大嘴。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 110,
+      "defense": 100,
+      "specialAttack": 50,
+      "specialDefense": 60,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 440
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "有着十分好战的性格。头上像铁头盔一样的东西其实是它硬化后的体毛。",
+        "zhHant": "有著十分好戰的性格。頭上像鐵頭盔一樣的東西其實是牠硬化後的體毛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "在日复一日的战斗中得以进化。进化的结果是那危险的指甲，留长后能当作短剑来用。",
+        "zhHant": "在日復一日的戰鬥中得以進化。進化的結果是那危險的指甲，留長後能當作短劍來用。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "战斗中的实力无与伦比，留下了无数的英勇事迹，但栖身之处却堆满垃圾。",
+        "zhHant": "在戰鬥上以無與倫比的實力為傲，並留下了無數的英勇事蹟，但棲身之處卻堆滿了垃圾。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "喵喵",
+        "sprite": "052Meowth-Galar",
+        "types": [
+          "steel"
+        ],
+        "typeNames": [
+          "鋼"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "喵头目",
+        "sprite": "863Perrserker",
+        "types": [
+          "steel"
+        ],
+        "typeNames": [
+          "鋼"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 28,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "863Perrserker Dream.png",
+    "863Perrserker Dream 1.png",
+    "863Perrserker Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 110,
+      "defense": 100,
+      "specialAttack": 50,
+      "specialDefense": 60,
+      "speed": 50
+    },
+    "baseStatTotal": 440,
+    "abilityPool": [
+      "战斗盔甲",
+      "硬爪",
+      "钢之意志"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "喵头目",
+    "sourceName": "0863-perrserker.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

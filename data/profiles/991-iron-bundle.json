@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "iron-bundle",
+  "nationalDex": 991,
+  "pageTitle": "铁包袱",
+  "names": {
+    "zh": "鐵包袱",
+    "ja": "テツノツツミ",
+    "en": "Iron Bundle"
+  },
+  "category": "悖谬宝可梦",
+  "types": [
+    "ice",
+    "water"
+  ],
+  "typeNames": [
+    "冰",
+    "水"
+  ],
+  "heightM": 0.6,
+  "weightKg": 11,
+  "abilities": [
+    {
+      "name": "夸克充能",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 50,
+  "baseExperience": null,
+  "eggCycles": 50,
+  "genderCode": 255,
+  "color": "红",
+  "summary": "据说铁包袱有与信使鸟相似的形状，会从球体装置中喷射出大量的冰，从而在雪原上移动。它在过去只被目击过两次。关于其真面目虽然众说纷纭，但较为有力的说法认为，铁包袱是超古代文明的产物。根据太古的文献中留下的记录，曾有疑似铁包袱的机械被设计出来并使用。其名取自奇书《紫之书》中所记载的神秘物体。<!--",
+  "baseStats": {
+    "values": {
+      "hp": 56,
+      "attack": 80,
+      "defense": 114,
+      "specialAttack": 124,
+      "specialDefense": 60,
+      "speed": 136
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 570
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "它的外形就像是超自然杂志所报道的诞生于太古文明的机器人。",
+        "zhHant": "身形長得很像超自然雜誌所報導的在太古時代的文明下誕生的機器人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "与古老的书籍中记载的神秘物体相似的宝可梦。过去只被目击过２次。",
+        "zhHant": "與古書裡記載的神秘物體長得很相像的寶可夢。過去只被目擊過２次。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "铁包袱",
+        "sprite": "991Iron Bundle",
+        "types": [
+          "ice",
+          "water"
+        ],
+        "typeNames": [
+          "冰",
+          "水"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "iron-bundle-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的铁包袱",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年12月22日~2023年12月25日",
+      "details": "内敛，最强之证，只能捕捉1只",
+      "contextLabels": [
+        "冰",
+        "水"
+      ],
+      "fields": [
+        "SV",
+        "最强的铁包袱",
+        "冰",
+        "2023年12月22日~2023年12月25日",
+        "内敛，最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "iron-bundle-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "精选特辑！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "V",
+      "region": null,
+      "period": "2025年1月24日~2025年1月27日",
+      "details": null,
+      "contextLabels": [
+        "冰",
+        "水"
+      ],
+      "fields": [
+        "V",
+        "精选特辑！",
+        "随机",
+        "2025年1月24日~2025年1月27日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "991Iron Bundle Dream.png",
+    "991Iron Bundle Dream 1.png",
+    "991Iron Bundle Dream 2.png",
+    "991Iron Bundle Dream 3.png",
+    "991Iron Bundle Dream 4.png",
+    "991Iron Bundle Dream 5.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 56,
+      "attack": 80,
+      "defense": 114,
+      "specialAttack": 124,
+      "specialDefense": 60,
+      "speed": 136
+    },
+    "baseStatTotal": 570,
+    "abilityPool": [
+      "夸克充能"
+    ],
+    "speciesTags": [
+      "paradox",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "铁包袱",
+    "sourceName": "0991-iron-bundle.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

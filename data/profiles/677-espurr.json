@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "espurr",
+  "nationalDex": 677,
+  "pageTitle": "妙喵",
+  "names": {
+    "zh": "妙喵",
+    "ja": "ニャスパー",
+    "en": "Espurr"
+  },
+  "category": "自制宝可梦",
+  "types": [
+    "psychic"
+  ],
+  "typeNames": [
+    "超能力"
+  ],
+  "heightM": 0.3,
+  "weightKg": 3.5,
+  "abilities": [
+    {
+      "name": "锐利目光",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "穿透",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "我行我素",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 190,
+  "baseExperience": 71,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "妙喵的身體主要為灰色，有着清澈的粉紅色眼睛，紫色眼珠，白色手掌，頭上、臉側和頸部都有灰毛。",
+  "baseStats": {
+    "values": {
+      "hp": 62,
+      "attack": 48,
+      "defense": 54,
+      "specialAttack": 63,
+      "specialDefense": 60,
+      "speed": 68
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 355
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "为了不让强大的精神力量漏出，用耳朵捂住释放力量的器官。",
+        "zhHant": "為了不讓強大的精神力量流出，因此用耳朵掩住放出精神力量的器官。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "拥有足以把１００米内的东西全都吹飞的精神力量，但却控制不好它。",
+        "zhHant": "無法好好控制強度足以吹走１００公尺範圍內所有東西的精神力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "为了不让强大的精神力量漏出，用耳朵捂住释放力量的器官。",
+        "zhHant": "為了不讓強大的精神力量流出，因此用耳朵掩住放出精神力量的器官。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "拥有足以把１００米内的东西全都吹飞的精神力量，但却控制不好它。",
+        "zhHant": "無法好好控制強度足以吹走１００公尺範圍內所有東西的精神力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "虽然一直都面无表情，但是那其实是因为它在努力不让自己强力的精神力量漏出。",
+        "zhHant": "雖然一直都面無表情，但是那其實是因為牠在努力不讓自己強大的精神力量漏出。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "虽然拥有可以弹飞职业摔角手的精神力量，却因无法好好控制而感到烦恼。",
+        "zhHant": "雖然擁有可以彈飛職業摔角選手的精神力量，卻因無法好好控制而感到煩惱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会捂住耳朵以防止体内强大的精神力量漏出，但若积累过度便会失去意识。",
+        "zhHant": "會掩住耳朵來防止體內強大的精神力量漏出，但若過度累積就會失去意識。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "虽然面无表情，但其实内心正在努力抑制精神力量漏出。",
+        "zhHant": "雖然看起來面無表情，但其實內心正非常努力地在控制自己的精神力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "为了不让强大的精神力量漏出，用耳朵捂住释放力量的器官。",
+        "zhHant": "為了不讓強大的精神力量流出，因此用耳朵掩住放出精神力量的器官。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "妙喵",
+        "sprite": "677Espurr",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "超能妙喵",
+        "sprite": "678Meowstic-Male",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 25,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "677Espurr Dream.png",
+    "677Espurr Dream 1.png",
+    "677Espurr Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 62,
+      "attack": 48,
+      "defense": 54,
+      "specialAttack": 63,
+      "specialDefense": 60,
+      "speed": 68
+    },
+    "baseStatTotal": 355,
+    "abilityPool": [
+      "锐利目光",
+      "穿透",
+      "我行我素"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "妙喵",
+    "sourceName": "0677-espurr.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

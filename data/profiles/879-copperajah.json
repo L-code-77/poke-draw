@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "copperajah",
+  "nationalDex": 879,
+  "pageTitle": "大王铜象",
+  "names": {
+    "zh": "大王銅象",
+    "ja": "ダイオウドウ",
+    "en": "Copperajah"
+  },
+  "category": "像铜宝可梦",
+  "types": [
+    "steel"
+  ],
+  "typeNames": [
+    "钢"
+  ],
+  "heightM": 3,
+  "weightKg": 650,
+  "abilities": [
+    {
+      "name": "强行",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "重金属",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "矿物"
+  ],
+  "catchRate": 90,
+  "baseExperience": 175,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "大王铜象相比于进化之前，它的身上覆满了深绿色的锈迹，有青铜色泽的不规则的花纹。头上顶着几块巨大的青铜，同样布满了锈迹，只漏出几块没有生锈的青铜。大王铜象的额头旁边连接着两只青铜耳朵。耳朵下面是它的鼻子。它的鼻子的起始处下方是青铜色泽，但是它鼻子处的大部分还是被锈迹覆盖。鼻子下面是它的洁白的象牙。大王铜象的身躯是长方体形状，而它的四根大腿则是圆柱体。大王铜象的大腿花纹变得比较规则，脚趾处是白色的，而脚趾上面包围着青铜色的环状金属，最后就是深绿色的锈迹。大王铜象的身躯庞大，尾巴短小。超极巨化大王铜象站立起来了，两只更加粗短的腿支撑着超极巨化后巨大的身体，另两只腿在身体中部。它鼻子出现了很大的变化，变得又粗又长，并在末端向后反卷。鼻子末端有着锯齿状的巨大白色矿石。",
+  "baseStats": {
+    "values": {
+      "hp": 122,
+      "attack": 130,
+      "defense": 69,
+      "specialAttack": 80,
+      "specialDefense": 69,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 500
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "绿色的皮肤非常耐水。在很久以前从其他地区过来，之后便一直与人类一起工作。",
+        "zhHant": "綠色的皮膚非常耐水。在很久以前從其他地區過來，之後便一直與人類一起工作。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "群居的宝可梦。鼻子的握力十分强劲，甚至能把大石头弄得粉碎。",
+        "zhHant": "群居的寶可夢。鼻子的握力十分強勁，甚至能把大石頭弄得粉碎。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "在很久以前，人类带着它从遥远的地方来到了这里。是个能轻松拖动飞机的大力士。",
+        "zhHant": "在很久以前被人類從遙遠的地方帶來了這裡。是個能輕易拖動飛機的大力士。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "自尊心强，脾气刁钻。绿色的皮肤越是鲜艳，就越受到同伴的尊敬。",
+        "zhHant": "自尊心強，脾氣刁鑽。皮膚的綠色越是鮮豔，就越受到同伴的尊敬。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "铜象",
+        "sprite": "878Cufant",
+        "types": [
+          "steel"
+        ],
+        "typeNames": [
+          "钢"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "大王铜象",
+        "sprite": "879Copperajah",
+        "types": [
+          "steel"
+        ],
+        "typeNames": [
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 34,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "copperajah-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年3月26日~2020年4月27日\n2020年6月30日~2020年7月31日\n2022年11月1日至今",
+      "details": null,
+      "contextLabels": [
+        "钢",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "是",
+        "2020年3月26日~2020年4月27日\n2020年6月30日~2020年7月31日\n2022年11月1日至今"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "copperajah-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SW",
+      "region": null,
+      "period": "2020年4月10日~2020年4月15日",
+      "details": null,
+      "contextLabels": [
+        "钢",
+        "超极巨化"
+      ],
+      "fields": [
+        "SW",
+        "旷野地带新闻",
+        "是",
+        "2020年4月10日~2020年4月15日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "copperajah-event-encounter-003",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SH",
+      "region": null,
+      "period": "2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日",
+      "details": null,
+      "contextLabels": [
+        "钢",
+        "超极巨化"
+      ],
+      "fields": [
+        "SH",
+        "旷野地带新闻",
+        "是",
+        "2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "879Copperajah.png",
+    "879Copperajah-Gigantamax.png",
+    "879Copperajah Dream.png",
+    "879Copperajah Dream 1.png",
+    "879Copperajah Dream 2.png",
+    "879Copperajah-Gigantamax Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 122,
+      "attack": 130,
+      "defense": 69,
+      "specialAttack": 80,
+      "specialDefense": 69,
+      "speed": 30
+    },
+    "baseStatTotal": 500,
+    "abilityPool": [
+      "强行",
+      "重金属"
+    ],
+    "speciesTags": [
+      "gigantamax",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "大王铜象",
+    "sourceName": "0879-copperajah.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

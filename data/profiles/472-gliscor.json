@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "gliscor",
+  "nationalDex": 472,
+  "pageTitle": "天蝎王",
+  "names": {
+    "zh": "天蝎王",
+    "ja": "グライオン",
+    "en": "Gliscor"
+  },
+  "category": "牙蝎宝可梦",
+  "types": [
+    "ground",
+    "flying"
+  ],
+  "typeNames": [
+    "地面",
+    "飞行"
+  ],
+  "heightM": 2,
+  "weightKg": 42.5,
+  "abilities": [
+    {
+      "name": "怪力钳",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "沙隐",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "毒疗",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 30,
+  "baseExperience": 192,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "天蝎王具有蝎子和蝙蝠的特征，通体灰紫色。它的耳朵里、手臂和腹部是红色的，有着一双亮黄色的大眼睛。天蝎王的背后有一片巨大的黑色蝙蝠翅膀，它的翅膀与手完全分开。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 95,
+      "defense": 125,
+      "specialAttack": 45,
+      "specialDefense": 75,
+      "speed": 95
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 510
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "用尾巴倒挂在树枝上观察猎物。瞅准空当就从上空发动袭击。",
+        "zhHant": "用尾巴倒掛在樹枝上觀察獵物。會看準時機從上空偷襲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "只要顺利乘上微风，哪怕一次翅膀都不拍，也能环绕这个星球一周。",
+        "zhHant": "即使是微風，只要順利乘風滑翔，就能一次也不拍動翅膀地環繞這個星球一周。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "可以不发出振翅声而在空中飞行。用长长的尾巴捕捉猎物，再用牙齿一击刺中要害。",
+        "zhHant": "可不發出振翅聲而在空中飛行。先用長長的尾巴攫住獵物，再用牙齒朝弱點給予一刺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "只要顺利乘上微风，哪怕一次翅膀都不拍，也能环绕这个星球一周。",
+        "zhHant": "即使是微風，只要順利乘風滑翔，就能一次也不拍動翅膀地環繞這個星球一周。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "悄无声息地在空中飞舞，一旦猎物靠近，就在一瞬间向对手的要害发动致命的一刺。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "用尾巴倒挂在树枝上观察猎物。瞅准空当就从上空发动袭击。",
+        "zhHant": "用尾巴倒掛在樹枝上觀察獵物。會看準時機從上空偷襲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "可以不发出振翅声而在空中飞行。用长长的尾巴捕捉猎物，再用牙齿一击刺中要害。",
+        "zhHant": "可不發出振翅聲而在空中飛行。先用長長的尾巴攫住獵物，再用牙齒朝弱點給予一刺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "用尾巴倒挂在树枝上观察猎物。瞅准空当就从上空发动袭击。",
+        "zhHant": "用尾巴倒掛在樹枝上觀察獵物。會看準時機從上空偷襲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "可以不发出振翅声而在空中飞行。用长长的尾巴捕捉猎物，再用牙齿一击刺中要害。",
+        "zhHant": "可不發出振翅聲而在空中飛行。先用長長的尾巴攫住獵物，再用牙齒朝弱點給予一刺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "用尾巴倒挂在树枝上观察猎物。瞅准空当就从上空发动袭击。",
+        "zhHant": "用尾巴倒掛在樹枝上觀察獵物。會看準時機從上空偷襲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "用漆黑的双翼悄无声息地滑翔，而后将锐利的獠牙刺进猎物的喉咙，直至吸尽猎物血液后才会满足。",
+        "zhHant": "用漆黑的雙翼悄無聲息地滑翔，而後將銳利的獠牙刺進獵物的喉嚨，直至吸盡獵物血液後方可滿足。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "只要顺利乘上微风，哪怕一次翅膀都不拍，也能环绕这个星球一周。",
+        "zhHant": "即使是微風，只要順利乘風滑翔，就能一次也不拍動翅膀地環繞這個星球一周。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "可以不发出振翅声而在空中飞行。用长长的尾巴捕捉猎物，再用牙齿一击刺中要害。",
+        "zhHant": "可不發出振翅聲而在空中飛行。先用長長的尾巴攫住獵物，再用牙齒朝弱點給予一刺。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "天蝎",
+        "sprite": "207Gligar",
+        "types": [
+          "ground",
+          "flying"
+        ],
+        "typeNames": [
+          "地面",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "天蝎王",
+        "sprite": "472Gliscor",
+        "types": [
+          "ground",
+          "flying"
+        ],
+        "typeNames": [
+          "地面",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Held",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "472Gliscor Dream.png",
+    "472Gliscor Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 95,
+      "defense": 125,
+      "specialAttack": 45,
+      "specialDefense": 75,
+      "speed": 95
+    },
+    "baseStatTotal": 510,
+    "abilityPool": [
+      "怪力钳",
+      "沙隐",
+      "毒疗"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "天蝎王",
+    "sourceName": "0472-gliscor.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

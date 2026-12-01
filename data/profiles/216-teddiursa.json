@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "teddiursa",
+  "nationalDex": 216,
+  "pageTitle": "熊宝宝",
+  "names": {
+    "zh": "熊宝宝",
+    "ja": "ヒメグマ",
+    "en": "Teddiursa"
+  },
+  "category": "小熊宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 0.6,
+  "weightKg": 8.8,
+  "abilities": [
+    {
+      "name": "捡拾",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "飞毛腿",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "采蜜",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 120,
+  "baseExperience": 124,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "熊宝宝的身体是浅褐色的，头上有新月形的白色图案，牠还有一个棕色的球形小尾巴。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 80,
+      "defense": 50,
+      "specialAttack": 50,
+      "specialDefense": 50,
+      "speed": 40
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 330
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "找到蜂蜜后，新月花纹就会闪闪发光。一直在舔渗有甜甜蜂蜜的手掌。",
+        "zhHant": "找到蜜糖時，新月花紋就會閃閃發光。總是不停舔著滲入了甜美蜜糖的手掌。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "有着在食物短缺的冬季之前，将食物藏在各处的习性。",
+        "zhHant": "有著在食物短缺的冬季來臨之前，將食物藏在各處的習性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "一直在寻找蜂蜜。舔舐手掌上渗入的蜜汁，有甜甜的味道。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "一直在舔渗入了蜂蜜的手掌。熊宝宝的蜂蜜是由水果和大针蜂收集的花粉混合后制成的。",
+        "zhHant": "不停舔著滲入了蜜糖的手掌。熊寶寶的蜜糖是由水果和大針蜂採集的花粉混合後製成的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "有着在食物短缺的冬季之前，将食物藏在各处的习性。",
+        "zhHant": "有著在食物短缺的冬季來臨之前，將食物藏在各處的習性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "找到蜂蜜后，新月花纹就会闪闪发光。一直在舔渗有甜甜蜂蜜的手掌。",
+        "zhHant": "找到蜜糖時，新月花紋就會閃閃發光。總是不停舔著滲入了甜美蜜糖的手掌。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "会把甜甜的蜜渗入手掌里，然后舔个不停。每只熊宝宝的蜜味道都不一样。",
+        "zhHant": "會把甜美蜜糖滲進手掌裡，然後舔個不停。每隻熊寶寶的蜜糖味道都不一樣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "找到蜂蜜后，新月花纹就会闪闪发光。一直在舔渗有甜甜蜂蜜的手掌。",
+        "zhHant": "找到蜜糖時，新月花紋就會閃閃發光。總是不停舔著滲入了甜美蜜糖的手掌。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "有着在食物短缺的冬季之前，将食物藏在各处的习性。",
+        "zhHant": "有著在食物短缺的冬季來臨之前，將食物藏在各處的習性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会把甜甜的蜜渗入手掌里，然后舔个不停。每只熊宝宝的蜜味道都不一样。",
+        "zhHant": "會把甜美蜜糖滲進手掌裡，然後舔個不停。每隻熊寶寶的蜜糖味道都不一樣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会把甜甜的蜜渗入手掌里，然后舔个不停。每只熊宝宝的蜜味道都不一样。",
+        "zhHant": "會把甜美蜜糖滲進手掌裡，然後舔個不停。每隻熊寶寶的蜜糖味道都不一樣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "找到蜂蜜后，新月花纹就会闪闪发光。一直在舔渗有甜甜蜂蜜的手掌。",
+        "zhHant": "找到蜜糖時，新月花紋就會閃閃發光。總是不停舔著滲入了甜美蜜糖的手掌。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "有着在食物短缺的冬季之前，将食物藏在各处的习性。",
+        "zhHant": "有著在食物短缺的冬季來臨之前，將食物藏在各處的習性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "一直在舔渗入了蜂蜜的手掌。熊宝宝的蜂蜜是由水果和大针蜂收集的花粉混合后制成的。",
+        "zhHant": "不停舔著滲入了蜜糖的手掌。熊寶寶的蜜糖是由水果和大針蜂採集的花粉混合後製成的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会把甜甜的蜜渗入手掌里，然后舔个不停。每只熊宝宝的蜜味道都不一样。",
+        "zhHant": "會把甜美蜜糖滲進手掌裡，然後舔個不停。每隻熊寶寶的蜜糖味道都不一樣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "总是舔舐着渗入掌中的香甜蜜汁。三蜜蜂积蓄在巢中的花蜜时常被它毫不客气地占为己有。",
+        "zhHant": "總是舔舐著滲入掌中的香甜蜜汁。三蜜蜂積蓄在巢中的花蜜時常被牠毫不客氣地佔為己有。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会偷偷跟踪三蜜蜂找出它们的巢，然后用手掌挖起大量蜜汁来享用。",
+        "zhHant": "會偷偷跟蹤三蜜蜂找出牠們的巢，然後用手掌挖起大量的蜜汁來享用。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "手掌里渗入了满满的蜜汁。感到不安时只要舔舔手掌，就会喜笑颜开。",
+        "zhHant": "手掌裡滲入了滿滿的蜜糖。感到不安時只要舔舔手掌，就會笑逐顏開。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": null,
+  "eventDistributions": [
+    {
+      "eventId": "teddiursa-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的熊宝宝",
+      "levelText": "10",
+      "originalTrainer": "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年4月22日~2006年5月7日",
+      "details": "雄性",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的熊宝宝",
+        "10",
+        "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年4月22日~2006年5月7日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "216Teddiursa Dream.png",
+    "216Teddiursa Dream 1.png",
+    "216Teddiursa Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 80,
+      "defense": 50,
+      "specialAttack": 50,
+      "specialDefense": 50,
+      "speed": 40
+    },
+    "baseStatTotal": 330,
+    "abilityPool": [
+      "捡拾",
+      "飞毛腿",
+      "采蜜"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "熊宝宝",
+    "sourceName": "0216-teddiursa.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

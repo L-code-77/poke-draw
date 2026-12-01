@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "bastiodon",
+  "nationalDex": 411,
+  "pageTitle": "护城龙",
+  "names": {
+    "zh": "护城龙",
+    "ja": "トリデプス",
+    "en": "Bastiodon"
+  },
+  "category": "护盾宝可梦",
+  "types": [
+    "rock",
+    "steel"
+  ],
+  "typeNames": [
+    "岩石",
+    "钢"
+  ],
+  "heightM": 1.3,
+  "weightKg": 149.5,
+  "abilities": [
+    {
+      "name": "结实",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "隔音",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽"
+  ],
+  "catchRate": 45,
+  "baseExperience": 199,
+  "eggCycles": 30,
+  "genderCode": 31,
+  "color": "灰",
+  "summary": "护城龙的臉貌似一塊堅硬的石盾，它的身躯更加巨大。牠的头是灰色的，上面有黄黑相间的条纹，眼睛是黄色的而瞳孔是黑色的，眼睛上下都长有刺。黑色的脊背上长有一排钝状的白刺。牠的脊背，腿以及尾巴都是灰色的，身体主要是土黄色。脚趾和所有刺则是白色的。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 52,
+      "defense": 168,
+      "specialAttack": 47,
+      "specialDefense": 138,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 495
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "会反弹掉来自正面的全部攻击。性格温顺，吃草和树果。",
+        "zhHant": "會反彈掉來自正面的全部攻擊。性情溫順，主食是草和樹果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "受到敌人袭击时，会用脸上的盾来形成防护墙，以保护群里的孩子们。",
+        "zhHant": "遭受敵人攻擊時，會用臉上的盾牌形成防護牆，保護群體裡的孩子們。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "如果横着排成一排，无论什么宝可梦都无法突破。就这样保护着自己的孩子。",
+        "zhHant": "如果橫著排成一排，任何寶可夢都無法突破。牠們就這樣保護著自己的孩子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "群居的护城龙们在遭到敌人袭击时，会排成横排，用坚硬的脸来抵挡攻击。",
+        "zhHant": "群居生活的護城龍們在遭受外敵襲擊時，會橫著排成一排，以堅硬的臉抵擋攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "如果横着排成一排，无论什么宝可梦都无法突破。就这样保护着自己的孩子。",
+        "zhHant": "如果橫著排成一排，任何寶可夢都無法突破。牠們就這樣保護著自己的孩子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "如果横着排成一排，无论什么宝可梦都无法突破。就这样保护着自己的孩子。",
+        "zhHant": "如果橫著排成一排，任何寶可夢都無法突破。牠們就這樣保護著自己的孩子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "如果横着排成一排，无论什么宝可梦都无法突破。就这样保护着自己的孩子。",
+        "zhHant": "如果橫著排成一排，任何寶可夢都無法突破。牠們就這樣保護著自己的孩子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会反弹掉来自正面的全部攻击。性格温顺，吃草和树果。",
+        "zhHant": "會反彈掉來自正面的全部攻擊。性情溫順，主食是草和樹果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "如果横着排成一排，无论什么宝可梦都无法突破。就这样保护着自己的孩子。",
+        "zhHant": "如果橫著排成一排，任何寶可夢都無法突破。牠們就這樣保護著自己的孩子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会反弹掉来自正面的全部攻击。性格温顺，吃草和树果。",
+        "zhHant": "會反彈掉來自正面的全部攻擊。性情溫順，主食是草和樹果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "如果是从正面的话，可以防住所有的攻击，但从后方被袭的话就束手无策了。",
+        "zhHant": "如果是從正面的話，可以防住所有的攻擊，但從後方遇襲的話就束手無策了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "与战槌龙生活在相似的地方。也曾发现过２只互相争斗一起倒下后变成的化石。",
+        "zhHant": "與戰槌龍生活在相似的地方。也曾發現過２隻互相爭鬥後同歸於盡而變成的化石。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "脸部的骨头又大又硬，所以在复原成功前，一直被错误地认作了脊椎。",
+        "zhHant": "臉部的骨頭又大又硬，所以在復原成功之前一直被誤認為是脊椎骨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "大约１亿年前的宝可梦。极其结实的脸有着超越钢铁的硬度。",
+        "zhHant": "大約１億年前的寶可夢。結實到極點的臉擁有超越鋼鐵的硬度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "会反弹掉来自正面的全部攻击。性格温顺，吃草和树果。",
+        "zhHant": "會反彈掉來自正面的全部攻擊。性情溫順，主食是草和樹果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "受到敌人袭击时，会用脸上的盾来形成防护墙，以保护群里的孩子们。",
+        "zhHant": "遭受敵人攻擊時，會用臉上的盾牌形成防護牆，保護群體裡的孩子們。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "强固无比的脸部硬度堪比金刚石，使得它在守备方面固若金汤。包括栖息地在内的诸多信息至今不明。",
+        "zhHant": "強固無比的臉部硬度堪比金剛石，使得牠在守備方面固若金湯。包括棲息地在內的諸多資訊至今不明。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "如果是从正面的话，可以防住所有的攻击，但从后方被袭的话就束手无策了。",
+        "zhHant": "如果是從正面的話，可以防住所有的攻擊，但從後方遇襲的話就束手無策了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "群居的护城龙们在遭到敌人袭击时，会排成横排，用坚硬的脸来抵挡攻击。",
+        "zhHant": "群居生活的護城龍們在遭受外敵襲擊時，會橫著排成一排，以堅硬的臉抵擋攻擊。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "盾甲龙",
+        "sprite": "410Shieldon",
+        "types": [
+          "rock",
+          "steel"
+        ],
+        "typeNames": [
+          "岩石",
+          "钢"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "护城龙",
+        "sprite": "411Bastiodon",
+        "types": [
+          "rock",
+          "steel"
+        ],
+        "typeNames": [
+          "岩石",
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "411Bastiodon Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 52,
+      "defense": 168,
+      "specialAttack": 47,
+      "specialDefense": 138,
+      "speed": 30
+    },
+    "baseStatTotal": 495,
+    "abilityPool": [
+      "结实",
+      "隔音"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "护城龙",
+    "sourceName": "0411-bastiodon.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

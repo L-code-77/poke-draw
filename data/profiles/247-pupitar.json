@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "pupitar",
+  "nationalDex": 247,
+  "pageTitle": "沙基拉斯",
+  "names": {
+    "zh": "沙基拉斯",
+    "ja": "サナギラス",
+    "en": "Pupitar"
+  },
+  "category": "子弹宝可梦",
+  "types": [
+    "rock",
+    "ground"
+  ],
+  "typeNames": [
+    "岩石",
+    "地面"
+  ],
+  "heightM": 1.2,
+  "weightKg": 152,
+  "abilities": [
+    {
+      "name": "蜕皮",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽"
+  ],
+  "catchRate": 45,
+  "baseExperience": 144,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "沙基拉斯全身被灰蓝色的硬壳覆盖，两侧有四个尖角，额头上也有三个小角。它的双眼眼珠呈红色，透过壳体上的两个孔洞视物，眼孔上方另有两个三角形孔洞。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 84,
+      "defense": 70,
+      "specialAttack": 65,
+      "specialDefense": 70,
+      "speed": 51
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 410
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "虽然全身覆盖着岩盘一样的硬壳，但它力量强大，发狂后连山都会崩塌。",
+        "zhHant": "雖然全身覆蓋著岩盤般的硬殼，但牠的力量十分強大，發狂時連山都會崩塌。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "被外壳覆盖，但能自由自在地跳来跳去。兼具硬度和速度，因此破坏力超群。",
+        "zhHant": "被外殼覆蓋，但能自由自在地跳來跳去。兼具硬度與速度，因此破壞力超群。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "虽然是蛹却不会呆着不动。在坚硬的甲壳之下已经长出了手脚。",
+        "zhHant": "雖然是蛹卻不會呆著不動。在堅硬的甲殼之下已經長出了手腳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "会通过压缩体内制造的气体，然后再将其猛烈喷射出去进行飞行。身体就算撞上钢铁也没问题。",
+        "zhHant": "會壓縮體內製造的氣體，然後猛烈噴射出去讓自己飛行。身體就算撞上鋼鐵也不怕。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "被外壳覆盖，但能自由自在地跳来跳去。兼具硬度和速度，因此破坏力超群。",
+        "zhHant": "被外殼覆蓋，但能自由自在地跳來跳去。兼具硬度與速度，因此破壞力超群。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "虽然全身覆盖着岩盘一样的硬壳，但它力量强大，发狂后连山都会崩塌。",
+        "zhHant": "雖然全身覆蓋著岩盤般的硬殼，但牠的力量十分強大，發狂時連山都會崩塌。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "身体如岩盘一样坚硬。会喷射压缩气体，如同火箭一样飞出去。",
+        "zhHant": "身體像岩盤一樣堅硬。會噴射壓縮氣體，如同火箭一般地飛出去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "虽然全身覆盖着岩盘一样的硬壳，但它力量强大，发狂后连山都会崩塌。",
+        "zhHant": "雖然全身覆蓋著岩盤般的硬殼，但牠的力量十分強大，發狂時連山都會崩塌。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "被外壳覆盖，但能自由自在地跳来跳去。兼具硬度和速度，因此破坏力超群。",
+        "zhHant": "被外殼覆蓋，但能自由自在地跳來跳去。兼具硬度與速度，因此破壞力超群。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "身体如岩盘一样坚硬。会喷射压缩气体，如同火箭一样飞出去。",
+        "zhHant": "身體像岩盤一樣堅硬。會噴射壓縮氣體，如同火箭一般地飛出去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "这种蛹会猛烈地喷出在体内压缩好的气体，让自己飞起来搞破坏。",
+        "zhHant": "會以強勁的力道噴出在體內壓縮好的氣體，好讓自己能飛在空中大搞破壞的蛹。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "身体如岩盘一样坚硬。会喷射压缩气体，如同火箭一样飞出去。",
+        "zhHant": "身體像岩盤一樣堅硬。會噴射壓縮氣體，如同火箭一般地飛出去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "虽然全身覆盖着岩盘一样的硬壳，但它力量强大，发狂后连山都会崩塌。",
+        "zhHant": "雖然全身覆蓋著岩盤般的硬殼，但牠的力量十分強大，發狂時連山都會崩塌。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "会通过压缩体内制造的气体，然后再将其猛烈喷射出去进行飞行。身体就算撞上钢铁也没问题。",
+        "zhHant": "會壓縮體內製造的氣體，然後猛烈噴射出去讓自己飛行。身體就算撞上鋼鐵也不怕。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "它是令人头痛的宝可梦。不等进化完成就会利用压缩气体四处乱飞大闹来纾解压力。",
+        "zhHant": "等不及進化，就會用壓縮氣體四處亂飛大鬧來抒解壓力，是種令人頭痛的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "会到处胡闹，相当危险的蛹。在岩盘一样的外壳内，新的身体正在逐渐成形。",
+        "zhHant": "會到處大鬧，是種很危險的蛹。在彷彿岩盤一般的外殼裡，新的身體正在逐漸成形。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "被外壳覆盖，但能自由自在地跳来跳去。兼具硬度和速度，因此破坏力超群。",
+        "zhHant": "被外殼覆蓋，但能自由自在地跳來跳去。兼具硬度與速度，因此破壞力超群。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "虽然是蛹却不会呆着不动。在坚硬的甲壳之下已经长出了手脚。",
+        "zhHant": "雖然是蛹卻不會呆著不動。在堅硬的甲殼之下已經長出了手腳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "身体如岩盘一样坚硬。会喷射压缩气体，如同火箭一样飞出去。",
+        "zhHant": "身體像岩盤一樣堅硬。會噴射壓縮氣體，如同火箭一般地飛出去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "这种蛹会猛烈地喷出在体内压缩好的气体，让自己飞起来搞破坏。",
+        "zhHant": "會以強勁的力道噴出在體內壓縮好的氣體，好讓自己能飛在空中大搞破壞的蛹。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "虽然全身覆盖着岩盘一样的硬壳，但它力量强大，发狂后连山都会崩塌。",
+        "zhHant": "雖然全身覆蓋著岩盤般的硬殼，但牠的力量十分強大，發狂時連山都會崩塌。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "身体如岩盘一样坚硬。会喷射压缩气体，如同火箭一样飞出去。",
+        "zhHant": "身體像岩盤一樣堅硬。會噴射壓縮氣體，如同火箭一般地飛出去。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "幼基拉斯",
+        "sprite": "246Larvitar",
+        "types": [
+          "rock",
+          "ground"
+        ],
+        "typeNames": [
+          "岩石",
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "沙基拉斯",
+        "sprite": "247Pupitar",
+        "types": [
+          "rock",
+          "ground"
+        ],
+        "typeNames": [
+          "岩石",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "班基拉斯",
+        "sprite": "248Tyranitar",
+        "types": [
+          "rock",
+          "dark"
+        ],
+        "typeNames": [
+          "岩石",
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 55,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "pupitar-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年4月28日~2020年5月11日",
+      "details": null,
+      "contextLabels": [
+        "岩石",
+        "地面",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年4月28日~2020年5月11日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "247Pupitar Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 84,
+      "defense": 70,
+      "specialAttack": 65,
+      "specialDefense": 70,
+      "speed": 51
+    },
+    "baseStatTotal": 410,
+    "abilityPool": [
+      "蜕皮"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "沙基拉斯",
+    "sourceName": "0247-pupitar.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

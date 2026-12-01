@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "chespin",
+  "nationalDex": 650,
+  "pageTitle": "哈力栗",
+  "names": {
+    "zh": "哈力栗",
+    "ja": "ハリマロン",
+    "en": "Chespin"
+  },
+  "category": "刺栗宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 0.4,
+  "weightKg": 9,
+  "abilities": [
+    {
+      "name": "茂盛",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "防弹",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 63,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "绿",
+  "summary": "哈力栗头和背部用坚硬的木壳覆盖着，脸上有着三个棕色的三角形花纹。它的手也是棕色的，背部则为绿色，尾巴尖端则是橙色。",
+  "baseStats": {
+    "values": {
+      "hp": 56,
+      "attack": 61,
+      "defense": 65,
+      "specialAttack": 48,
+      "specialDefense": 45,
+      "speed": 38
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 313
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "头部的刺平时很柔软，如果注入了力量，就会变尖锐，硬得连岩石也能刺穿。",
+        "zhHant": "頭上的刺平時很柔軟，一旦集中力量就會變得尖銳，硬度足以刺穿岩石。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "头和背部用坚硬的木壳覆盖着，所以即使被卡车撞到也安然无恙。",
+        "zhHant": "頭和背部包覆著堅硬樹殼，即使被卡車撞上也能安然無事。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "头部的刺平时很柔软，如果注入了力量，就会变尖锐，硬得连岩石也能刺穿。",
+        "zhHant": "頭上的刺平時很柔軟，一旦集中力量就會變得尖銳，硬度足以刺穿岩石。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "头和背部用坚硬的木壳覆盖着，所以即使被卡车撞到也安然无恙。",
+        "zhHant": "頭和背部包覆著堅硬樹殼，即使被卡車撞上也能安然無事。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "若在头锤快命中前注入力量，就能让头上的刺变得尖锐，并贯穿敌人的身体。",
+        "zhHant": "若在頭錘快命中前集中力量，就能讓頭上的刺變得尖銳，並貫穿對手的身體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "吃下大量树果后，覆盖头和身体的树皮壳就会结实地成长。",
+        "zhHant": "如果吃下大量的樹果，包覆著頭和身體的樹皮殼就會長得結實堅固。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "头部的刺平时很柔软，如果注入了力量，就会变尖锐，硬得连岩石也能刺穿。",
+        "zhHant": "頭上的刺平時很柔軟，一旦集中力量就會變得尖銳，硬度足以刺穿岩石。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "哈力栗",
+        "sprite": "650Chespin",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "胖胖哈力",
+        "sprite": "651Quilladin",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "布里卡隆",
+        "sprite": "652Chesnaught",
+        "types": [
+          "grass",
+          "fighting"
+        ],
+        "typeNames": [
+          "草",
+          "格鬥"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "650Chespin Dream.png",
+    "650Chespin Dream 1.png",
+    "650Chespin Dream 2.png",
+    "650Chespin Dream 3.png",
+    "650Chespin Dream 4.png",
+    "650Chespin Dream 5.png",
+    "650Chespin Dream 6.png",
+    "650Chespin Dream 7.png",
+    "650Chespin Dream 8.png",
+    "650Chespin Dream 9.png",
+    "650Chespin Dream 10.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 56,
+      "attack": 61,
+      "defense": 65,
+      "specialAttack": 48,
+      "specialDefense": 45,
+      "speed": 38
+    },
+    "baseStatTotal": 313,
+    "abilityPool": [
+      "茂盛",
+      "防弹"
+    ],
+    "speciesTags": [
+      "starter"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "哈力栗",
+    "sourceName": "0650-chespin.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

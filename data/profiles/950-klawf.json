@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "klawf",
+  "nationalDex": 950,
+  "pageTitle": "毛崖蟹",
+  "names": {
+    "zh": "毛崖蟹",
+    "ja": "ガケガニ",
+    "en": "Klawf"
+  },
+  "category": "埋伏宝可梦",
+  "types": [
+    "rock"
+  ],
+  "typeNames": [
+    "岩石"
+  ],
+  "heightM": 1.3,
+  "weightKg": 79,
+  "abilities": [
+    {
+      "name": "愤怒甲壳",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "硬壳盔甲",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "再生力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中3"
+  ],
+  "catchRate": 120,
+  "baseExperience": null,
+  "eggCycles": 35,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "毛崖蟹生活在陡峭的悬崖上。它能骨碌碌地旋转凸出的眼球，不留死角地环顾四周。为了能对正上方的猎物发动袭击，它总是倒立过来贴在悬崖上。但由于会让血液流到头部导致自己头晕目眩，因此无法等待太长时间。它的钳子具有很强的夹力，只要抓到猎物就不会轻易放开。它会通过侧步来闪避攻击，然后用一边的钳子抓住对手，再用另一边的钳子击破对方的防守，接着攻击要害。钳子即使在战斗中脱落，也会在一段时间后再长出来。在帕底亚地区的一些地方，它的钳子被视为珍贵的食材。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 100,
+      "defense": 115,
+      "specialAttack": 35,
+      "specialDefense": 55,
+      "speed": 75
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 450
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会倒挂在悬崖上等待猎物。但那会让它的血液倒流，因此等不了太长的时间。",
+        "zhHant": "會倒立在懸崖上等獵物上門，但由於那會讓牠的血液倒流，因此等不了太長的時間。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "生活在陡峭的悬崖上。会通过侧步来闪避攻击，然后用钳子瞄准对手的要害。",
+        "zhHant": "生活在陡峭的懸崖上。會左右移動閃避攻擊，然後用鉗子瞄準對手的要害。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "毛崖蟹",
+        "sprite": "950Klawf",
+        "types": [
+          "rock"
+        ],
+        "typeNames": [
+          "岩石"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "950Klawf Dream.png",
+    "950Klawf Dream 1.png",
+    "950Klawf Dream 2.png",
+    "950Klawf Dream 3.png",
+    "950Klawf Dream 4.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 100,
+      "defense": 115,
+      "specialAttack": 35,
+      "specialDefense": 55,
+      "speed": 75
+    },
+    "baseStatTotal": 450,
+    "abilityPool": [
+      "愤怒甲壳",
+      "硬壳盔甲",
+      "再生力"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "毛崖蟹",
+    "sourceName": "0950-klawf.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

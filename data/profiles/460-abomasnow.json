@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "abomasnow",
+  "nationalDex": 460,
+  "pageTitle": "暴雪王",
+  "names": {
+    "zh": "暴雪王",
+    "ja": "ユキノオー",
+    "en": "Abomasnow"
+  },
+  "category": "树冰宝可梦",
+  "types": [
+    "grass",
+    "ice"
+  ],
+  "typeNames": [
+    "草",
+    "冰"
+  ],
+  "heightM": 2.2,
+  "weightKg": 135.5,
+  "abilities": [
+    {
+      "name": "降雪",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "隔音",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "植物"
+  ],
+  "catchRate": 60,
+  "baseExperience": 214,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "暴雪王用双脚站立，牠全身覆盖着毛茸茸的白色的毛，淡紫色的眼睛上有着浓密的眉毛，几缕长条状的毛皮盖着牠的嘴巴。牠的胸部和背部都会长出两簇更长的毛皮。牠深绿色的手、脚和尾巴都是粗短的。牠的背部上有四个类似于松果的绿色尖状物。雌性暴雪王胸部的毛皮更長。超级暴雪王背后的四颗新芽会长成巨大的冰柱。牠的毛会变得更长并让牠的整个身体变得毛茸茸的，尤其是牠的头部周围。绿色的毛皮和剩余的芽状物会绕着牠背上的冰柱根部形成环状，而冰柱中间的部分则环绕着白色的皮毛。",
+  "baseStats": {
+    "values": {
+      "hp": 90,
+      "attack": 92,
+      "defense": 75,
+      "specialAttack": 92,
+      "specialDefense": 85,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 494
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "生活在万年积雪的山上，会引发暴风雪。雪男的正身就是它。",
+        "zhHant": "生活在萬年積雪的山中，會引發暴風雪。雪男的原形就是牠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "会引发暴风雪，让周围变得一片雪白。别名叫冰雪怪物。",
+        "zhHant": "會引發暴風雪，讓四周變成一片雪白。別名是冰雪怪獸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "雪花盛开之时会从某处现身，雪花凋零之时则会再度前往某处并隐藏自己的身影。",
+        "zhHant": "雪花盛開之時會從某處現身，雪花凋零之際則會再度前往某處隱藏自己的身影。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "静静地生活在万年积雪的山脉。会引发暴风雪来隐藏自己。",
+        "zhHant": "在萬年積雪的山脈靜靜生活。會引發暴風雪來隱藏自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "雪花盛开之时会从某处现身，雪花凋零之时则会再度前往某处并隐藏自己的身影。",
+        "zhHant": "雪花盛開之時會從某處現身，雪花凋零之際則會再度前往某處隱藏自己的身影。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "雪花盛开之时会从某处现身，雪花凋零之时则会再度前往某处并隐藏自己的身影。",
+        "zhHant": "雪花盛開之時會從某處現身，雪花凋零之際則會再度前往某處隱藏自己的身影。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会引发暴风雪，让周围变得一片雪白。别名叫冰雪怪物。",
+        "zhHant": "會引發暴風雪，讓四周變成一片雪白。別名是冰雪怪獸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "静静地生活在万年积雪的山脉。会引发暴风雪来隐藏自己。",
+        "zhHant": "在萬年積雪的山脈靜靜生活。會引發暴風雪來隱藏自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会引发暴风雪，让周围变得一片雪白。别名叫冰雪怪物。",
+        "zhHant": "會引發暴風雪，讓四周變成一片雪白。別名是冰雪怪獸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "静静地生活在万年积雪的山脉。会引发暴风雪来隐藏自己。",
+        "zhHant": "在萬年積雪的山脈靜靜生活。會引發暴風雪來隱藏自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会像挥动锤子一样挥下自己大大的手臂，赶走要袭击雪笠怪的火红不倒翁群体。",
+        "zhHant": "會像揮動鎚子般揮下自己大大的手臂，趕走要襲擊雪笠怪的火紅不倒翁群體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会引发暴风雪的宝可梦。只要它摇动巨大的身体，周围立刻会变得一片雪白。",
+        "zhHant": "會引發暴風雪的寶可夢。只要牠搖動巨大的身體，周圍立刻會變得一片雪白。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "生活在万年积雪的山上，会引发暴风雪。雪男的正身就是它。",
+        "zhHant": "生活在萬年積雪的山中，會引發暴風雪。雪男的原形就是牠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "会引发暴风雪，让周围变得一片雪白。别名叫冰雪怪物。",
+        "zhHant": "會引發暴風雪，讓四周變成一片雪白。別名是冰雪怪獸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "就连巨石也能轻易劈开的大力士。不爱与外界接触，静静地生活在深山之中，平时只与白雪同乐。",
+        "zhHant": "就連巨石也能輕易劈開的大力士。不愛與外界接觸，靜靜地生活在深山之中，平時只與白雪同樂。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "静静地生活在万年积雪的山脉。会引发暴风雪来隐藏自己。",
+        "zhHant": "在萬年積雪的山脈靜靜生活。會引發暴風雪來隱藏自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "雪花盛开之时会从某处现身，雪花凋零之时则会再度前往某处并隐藏自己的身影。",
+        "zhHant": "雪花盛開之時會從某處現身，雪花凋零之際則會再度前往某處隱藏自己的身影。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会引发暴风雪，让周围变得一片雪白。别名叫冰雪怪物。",
+        "zhHant": "會引發暴風雪，讓四周變成一片雪白。別名是冰雪怪獸。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "雪笠怪",
+        "sprite": "459Snover",
+        "types": [
+          "grass",
+          "ice"
+        ],
+        "typeNames": [
+          "草",
+          "冰"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "暴雪王",
+        "sprite": "460Abomasnow",
+        "types": [
+          "grass",
+          "ice"
+        ],
+        "typeNames": [
+          "草",
+          "冰"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 40,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "460Abomasnow.png",
+    "460Abomasnow-Mega.png",
+    "460Abomasnow Dream.png",
+    "460Abomasnow-Mega Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 90,
+      "attack": 92,
+      "defense": 75,
+      "specialAttack": 92,
+      "specialDefense": 85,
+      "speed": 60
+    },
+    "baseStatTotal": 494,
+    "abilityPool": [
+      "降雪",
+      "隔音"
+    ],
+    "speciesTags": [
+      "mega-evolution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "暴雪王",
+    "sourceName": "0460-abomasnow.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

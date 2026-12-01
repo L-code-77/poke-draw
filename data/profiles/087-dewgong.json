@@ -1,0 +1,321 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "dewgong",
+  "nationalDex": 87,
+  "pageTitle": "白海狮",
+  "names": {
+    "zh": "白海狮",
+    "ja": "ジュゴン",
+    "en": "Dewgong"
+  },
+  "category": "海狮宝可梦",
+  "types": [
+    "water",
+    "ice"
+  ],
+  "typeNames": [
+    "水",
+    "冰"
+  ],
+  "heightM": 1.7,
+  "weightKg": 120,
+  "abilities": [
+    {
+      "name": "厚脂肪",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "湿润之躯",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "冰冻之躯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "陆上"
+  ],
+  "catchRate": 75,
+  "baseExperience": 176,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "白海狮全身覆盖有雪白的毛发。牠的头上长有尖角，嘴巴边有两个向下的牙齿。它身体有鳍，有一条尾巴。",
+  "baseStats": {
+    "values": {
+      "hp": 90,
+      "attack": 70,
+      "defense": 80,
+      "specialAttack": 70,
+      "specialDefense": 95,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 475
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "全身覆盖有雪白的毛发。与其说它耐寒，倒不如说越冷它越有精神。",
+        "zhHant": "全身覆蓋著雪白的皮毛。與其說牠耐寒，不如說牠越冷越有精神。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "为了战胜寒冷而在体内储存热能。即使在寒冷的大海也能以８节的速度前进。",
+        "zhHant": "為了戰勝寒冷，會在體內儲存熱能。在寒冷的海中也能以８節的速度前進。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "全身像雪一样白。十分耐寒，即使是在有浮冰的大海里也能很精神地游来游去。",
+        "zhHant": "全身上下一片雪白。不畏寒冷，在滿是浮冰的海上也能元氣十足地游來游去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "身体呈流线型，能减少水阻。天气越冷越有精神。",
+        "zhHant": "身體呈現能夠降低水阻力的流線型。天氣越冷越有精神。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "最喜欢漂有浮冰的寒冷海水，长尾巴起到快速转向的作用。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "会在水温下降的夜晚四处游动觅食。白天则会在较浅的海底睡觉。",
+        "zhHant": "會在水溫變低的夜晚為了尋找食物而四處游動。白天會在淺海的海底睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "非常喜欢在寒冷的冰面上睡觉。以前有水手看到它在冰山上的睡姿后，把它误认成了人鱼。",
+        "zhHant": "最喜歡在寒冷的冰面上睡覺。過去曾有水手看到牠在冰山上的睡姿，而把牠誤認成了人魚。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "全身覆盖有雪白的毛发。与其说它耐寒，倒不如说越冷它越有精神。",
+        "zhHant": "全身覆蓋著雪白的皮毛。與其說牠耐寒，不如說牠越冷越有精神。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "为了战胜寒冷而在体内储存热能。即使在寒冷的大海也能以８节的速度前进。",
+        "zhHant": "為了戰勝寒冷，會在體內儲存熱能。在寒冷的海中也能以８節的速度前進。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "因为全身覆盖着雪白的体毛，所以天敌无法在雪中发现它。",
+        "zhHant": "由於全身覆蓋著雪白的體毛，因此只要在雪中，就能不被天敵發現。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "身体呈流线型，能减少水阻。天气越冷越有精神。",
+        "zhHant": "身體呈現能夠降低水阻力的流線型。天氣越冷越有精神。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "最喜欢漂有浮冰的寒冷海水，长尾巴起到快速转向的作用。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "因为全身覆盖着雪白的体毛，所以天敌无法在雪中发现它。",
+        "zhHant": "由於全身覆蓋著雪白的體毛，因此只要在雪中，就能不被天敵發現。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "流线型的身体能减少水的阻力，以8节的速度在冰冷的海水中游动。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "全身覆盖有雪白的毛发。与其说它耐寒，倒不如说越冷它越有精神。",
+        "zhHant": "全身覆蓋著雪白的皮毛。與其說牠耐寒，不如說牠越冷越有精神。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "身体呈流线型，能减少水阻。天气越冷越有精神。",
+        "zhHant": "身體呈現能夠降低水阻力的流線型。天氣越冷越有精神。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "非常喜欢在寒冷的冰面上睡觉。以前有水手看到它在冰山上的睡姿后，把它误认成了人鱼。",
+        "zhHant": "最喜歡在寒冷的冰面上睡覺。過去曾有水手看到牠在冰山上的睡姿，而把牠誤認成了人魚。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "能以８节的速度在海里游动，并搜寻能当做猎物的宝可梦。特别喜欢吃弱丁鱼。",
+        "zhHant": "能以８節的速度在海中游動，尋找能當成獵物的寶可夢。弱丁魚是牠最愛吃的東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "进食后会在沙滩上晒日光浴。会通过提高体温来帮助消化。",
+        "zhHant": "進食之後會在沙灘上做日光浴，藉此提高體溫來幫助消化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "全身像雪一样白。十分耐寒，即使是在有浮冰的大海里也能很精神地游来游去。",
+        "zhHant": "全身上下一片雪白。不畏寒冷，在滿是浮冰的海上也能元氣十足地游來游去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "因为全身覆盖着雪白的体毛，所以天敌无法在雪中发现它。",
+        "zhHant": "由於全身覆蓋著雪白的體毛，因此只要在雪中，就能不被天敵發現。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会在水温下降的夜晚四处游动觅食。白天则会在较浅的海底睡觉。",
+        "zhHant": "會在水溫變低的夜晚為了尋找食物而四處游動。白天會在淺海的海底睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "为了战胜寒冷而在体内储存热能。即使在寒冷的大海也能以８节的速度前进。",
+        "zhHant": "為了戰勝寒冷，會在體內儲存熱能。在寒冷的海中也能以８節的速度前進。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小海狮",
+        "sprite": "086Seel",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "白海狮",
+        "sprite": "087Dewgong",
+        "types": [
+          "water",
+          "ice"
+        ],
+        "typeNames": [
+          "水",
+          "冰"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 34,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "087Dewgong Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 90,
+      "attack": 70,
+      "defense": 80,
+      "specialAttack": 70,
+      "specialDefense": 95,
+      "speed": 70
+    },
+    "baseStatTotal": 475,
+    "abilityPool": [
+      "厚脂肪",
+      "湿润之躯",
+      "冰冻之躯"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "白海狮",
+    "sourceName": "0087-dewgong.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,357 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "primeape",
+  "nationalDex": 57,
+  "pageTitle": "火暴猴",
+  "names": {
+    "zh": "火暴猴",
+    "ja": "オコリザル",
+    "en": "Primeape"
+  },
+  "category": "豬猴宝可梦",
+  "types": [
+    "fighting"
+  ],
+  "typeNames": [
+    "格斗"
+  ],
+  "heightM": 1,
+  "weightKg": 32,
+  "abilities": [
+    {
+      "name": "干劲",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "愤怒穴位",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "不服输",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 75,
+  "baseExperience": 149,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "火暴猴球状的身体长满了淡黄色的毛。它四肢的被毛消失且戴上了黑色的圆环，手变成了拳套的样子，脚也像人类的脚掌，只是只有两个脚趾。它的尾巴消失了，眼珠变成一条线，额头上一直有发怒隆起的十字青筋。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 105,
+      "defense": 60,
+      "specialAttack": 60,
+      "specialDefense": 70,
+      "speed": 95
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 455
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "它一直都在激烈地发怒，即便是你逃到天涯海角，它也会追上来。",
+        "zhHant": "總是激烈地發著怒，無論再怎麼逃，逃到哪裡，牠都會追上來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "会莫名其妙的暴怒，无论逃到哪里，它都会穷追不舍。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "只有在谁都不在身边的时候才不生气，但几乎没有人目击过这种情况。",
+        "zhHant": "只有當誰都不在身邊的時候才會停止生氣。然而要看到牠不生氣的樣子是很困難的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "如果在它睡觉时靠近，它会睡眼惺忪地发怒，然后不明所以地追过来。",
+        "zhHant": "要是靠近睡著的火爆猴，牠就會在半夢半醒中發怒，不知所以地猛追上來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "仅是感觉到他方的视线都会暴怒起来，然后去追与它对上视线的家伙。",
+        "zhHant": "光是感覺到他方的視線都會暴怒起來，然後去追和牠對到眼的傢伙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "是会把让自己发怒的东西穷追不舍到天涯海角并打倒的粗暴的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "暴怒会促进血液循环，让肌肉的力量变得更强。但是大脑的运转会变慢。",
+        "zhHant": "暴怒會促進血液循環，讓肌肉的力量變得更強。但是大腦的運轉會因此變慢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "它一直都在激烈地发怒，即便是你逃到天涯海角，它也会追上来。",
+        "zhHant": "總是激烈地發著怒，無論再怎麼逃，逃到哪裡，牠都會追上來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "会莫名其妙的暴怒，无论逃到哪里，它都会穷追不舍。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "只要视线对上它就会发怒，如果转身逃跑它还会发怒，就算打扁了对方，它仍然会发怒。",
+        "zhHant": "光是視線和牠對上，牠就會生氣。此時要是轉身逃跑，牠就會更生氣。就算已經揍扁對方，牠仍會繼續生氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "如果在它睡觉时靠近，它会睡眼惺忪地发怒，然后不明所以地追过来。",
+        "zhHant": "要是靠近睡著的火爆猴，牠就會在半夢半醒中發怒，不知所以地猛追上來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "仅是感觉到他方的视线都会暴怒起来，然后去追与它对上视线的家伙。",
+        "zhHant": "光是感覺到他方的視線都會暴怒起來，然後去追和牠對到眼的傢伙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "只要视线对上它就会发怒，如果转身逃跑它还会发怒，就算打扁了对方，它仍然会发怒。",
+        "zhHant": "光是視線和牠對上，牠就會生氣。此時要是轉身逃跑，牠就會更生氣。就算已經揍扁對方，牠仍會繼續生氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "只要视线对上它就会发怒，如果转身逃跑它还会发怒，就算打扁了对方，它仍然会发怒。",
+        "zhHant": "光是視線和牠對上，牠就會生氣。此時要是轉身逃跑，牠就會更生氣。就算已經揍扁對方，牠仍會繼續生氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "只有在谁都不在身边的时候才不生气，但几乎没有人目击过这种情况。",
+        "zhHant": "只有當誰都不在身邊的時候才會停止生氣。然而要看到牠不生氣的樣子是很困難的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "它一直都在激烈地发怒，即便是你逃到天涯海角，它也会追上来。",
+        "zhHant": "總是激烈地發著怒，無論再怎麼逃，逃到哪裡，牠都會追上來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "暴怒会促进血液循环，让肌肉的力量变得更强。但是大脑的运转会变慢。",
+        "zhHant": "暴怒會促進血液循環，讓肌肉的力量變得更強。但是大腦的運轉會因此變慢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "因为太过生气以致于就这么死去，这种事也是有的。但死的时候表情很安详。",
+        "zhHant": "因為太過生氣而就這樣死去，這樣的事也是有的。但死的時候表情很安詳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "根据某位研究者的论文，即使在精灵球里，火暴猴好像也在发怒。",
+        "zhHant": "某位研究者的學說中提到，即使在精靈球裡，火爆猴好像也在發怒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "它不会原谅激怒它的人或宝可梦，会持续地追击对方。就算把对方揍得无法动弹也依然不会原谅对方。",
+        "zhHant": "不會原諒激怒自己的對手，會不斷追擊，就算把對方揍到無法動彈也不會原諒對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "比起其他宝可梦，它的脑血管更加坚固，就算持续发怒也能精力充沛。",
+        "zhHant": "和其他的寶可夢比起來，牠的腦血管特別結實，就算一直發怒也能活得好好的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "只有在谁都不在身边的时候才不生气，但几乎没有人目击过这种情况。",
+        "zhHant": "只有當誰都不在身邊的時候才會停止生氣。然而要看到牠不生氣的樣子是很困難的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "只要视线对上它就会发怒，如果转身逃跑它还会发怒，就算打扁了对方，它仍然会发怒。",
+        "zhHant": "光是視線和牠對上，牠就會生氣。此時要是轉身逃跑，牠就會更生氣。就算已經揍扁對方，牠仍會繼續生氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "仅是感觉到他方的视线都会暴怒起来，然后去追与它对上视线的家伙。",
+        "zhHant": "光是感覺到他方的視線都會暴怒起來，然後去追和牠對到眼的傢伙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "根据某位研究者的论文，即使在精灵球里，火暴猴好像也在发怒。",
+        "zhHant": "某位研究者的學說中提到，即使在精靈球裡，火爆猴好像也在發怒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "如果在它睡觉时靠近，它会睡眼惺忪地发怒，然后不明所以地追过来。",
+        "zhHant": "要是靠近睡著的火爆猴，牠就會在半夢半醒中發怒，不知所以地猛追上來。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "猴怪",
+        "sprite": "056Mankey",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "火暴猴",
+        "sprite": "057Primeape",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 28,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "弃世猴",
+        "sprite": "979Annihilape",
+        "types": [
+          "fighting",
+          "ghost"
+        ],
+        "typeNames": [
+          "格斗",
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Movetimes",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 105,
+      "defense": 60,
+      "specialAttack": 60,
+      "specialDefense": 70,
+      "speed": 95
+    },
+    "baseStatTotal": 455,
+    "abilityPool": [
+      "干劲",
+      "愤怒穴位",
+      "不服输"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "火暴猴",
+    "sourceName": "0057-primeape.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

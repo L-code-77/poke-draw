@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "primarina",
+  "nationalDex": 730,
+  "pageTitle": "西狮海壬",
+  "names": {
+    "zh": "西狮海壬",
+    "ja": "アシレーヌ",
+    "en": "Primarina"
+  },
+  "category": "独唱者宝可梦",
+  "types": [
+    "water",
+    "fairy"
+  ],
+  "typeNames": [
+    "水",
+    "妖精"
+  ],
+  "heightM": 1.8,
+  "weightKg": 44,
+  "abilities": [
+    {
+      "name": "激流",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "湿润之声",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 239,
+  "eggCycles": 15,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "对于西狮海壬来说，战斗就是舞台，它会灵活运用歌声来战斗。西狮海壬会一边华丽地唱着歌跳着舞，一边向周围放出通过歌声的音波来操纵的水气球给猎物致命一击。它所发出的气球分为触碰后不会破裂的气球及会破裂的气球两种。它会通过不会破裂的气球进行跳跃玩弄对手，再用会破裂的气球引发连环爆炸。特别是反射了月光后闪闪发光的气球，像幻想的舞台般优美。西狮海壬的歌曲有许多不同的版本，各自气球的动态亦不一样。由于歌曲是通过周围的伙伴所传授的，因此不同群体有着不同的歌曲。这个旋律会在伙伴间学习，被一代代地群体传承下去。西狮海壬在月夜率领群体唱歌的样子充满了幻想色彩，那歌声和舞动气球的样子使观战的人们为之倾倒。凭着那动人的姿态，西狮海壬被冠以歌姬的美誉。但对于用歌声操纵气球的西狮海壬，喉咙受损会变成严重的问题。不正确的干燥的唱歌方法或因连续战斗而过度使用喉咙是它的大敌。每天对嗓子的保养是训练家的重要任务。\n{|class=\"bd-妖精 bgl-水 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-水 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-水 bw-2\"|64px||class=\"bgwhite roundy bl-水 bw-2\"|64px||class=\"bgwhite roundy bl-水 bw-2\"|64px||class=\"bgwhite roundy bl-水 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 74,
+      "defense": 74,
+      "specialAttack": 126,
+      "specialDefense": 116,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 530
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "用歌声操纵水做的气球。这个旋律会在伙伴间学习，被一代代地群体传承下去。",
+        "zhHant": "用歌聲操縱水氣球。這個旋律會在夥伴間互相學習，在群體中一代代地傳承下去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "灵活运用歌声来战斗。每天对嗓子的保养是训练家的重要任务。",
+        "zhHant": "靈活運用歌聲來戰鬥。每天保養牠的喉嚨，是訓練家的重要任務。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "对于西狮海壬来说，战斗就是舞台。华丽地唱着歌跳着舞，给猎物致命一击。",
+        "zhHant": "對西獅海壬來說，戰鬥就是表演的舞台，牠會在華麗地唱歌跳舞的同時給予獵物致命一擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "拥有歌姬这个别名。在月夜率领群体唱歌的样子充满了幻想色彩。",
+        "zhHant": "擁有歌姬的別名。在月夜裡率領群體歌唱的樣子充滿了幻想色彩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "利用口中发出的音波来操纵水气球。这种音波听起来就像清澈的歌声。",
+        "zhHant": "利用口中發出的音波來操縱水做的氣球。這種音波聽起來就像清澈的歌聲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "对战就是西狮海壬的舞台。它那歌声和舞动气球的样子使观战的人们为之倾倒。",
+        "zhHant": "對戰就是西獅海壬的舞台。牠那歌聲和舞動氣球的樣子使觀戰的人們為之傾倒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "对于西狮海壬来说，战斗就是舞台。华丽地唱着歌跳着舞，给猎物致命一击。",
+        "zhHant": "對西獅海壬來說，戰鬥就是表演的舞台，牠會在華麗地唱歌跳舞的同時給予獵物致命一擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "拥有歌姬这个别名。在月夜率领群体唱歌的样子充满了幻想色彩。",
+        "zhHant": "擁有歌姬的別名。在月夜裡率領群體歌唱的樣子充滿了幻想色彩。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "球球海獅",
+        "sprite": "728Popplio",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "花漾海狮",
+        "sprite": "729Brionne",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 17,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "西狮海壬",
+        "sprite": "730Primarina",
+        "types": [
+          "water",
+          "fairy"
+        ],
+        "typeNames": [
+          "水",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 34,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "primarina-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦虚拟银行的西狮海壬",
+      "levelText": "50",
+      "originalTrainer": "主角",
+      "games": "SMUSUM",
+      "region": "所有版本",
+      "period": "2018年3月9日~2018年10月31日",
+      "details": "湿润之声，灭亡之歌",
+      "contextLabels": [
+        "水",
+        "妖精"
+      ],
+      "fields": [
+        "宝可梦虚拟银行的西狮海壬",
+        "50",
+        "主角",
+        "SMUSUM",
+        "所有版本",
+        "2018年3月9日~2018年10月31日",
+        "湿润之声，灭亡之歌"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "primarina-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的西狮海壬",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年5月10日~2024年5月13日\n2024年5月17日~2024年5月20日\n2026年5月29日~2026年6月5日",
+      "details": "雌性，内敛，湿润之声\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "水",
+        "妖精"
+      ],
+      "fields": [
+        "SV",
+        "最强的西狮海壬",
+        "妖精",
+        "2024年5月10日~2024年5月13日\n2024年5月17日~2024年5月20日\n2026年5月29日~2026年6月5日",
+        "雌性，内敛，湿润之声\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "730Primarina Dream.png",
+    "730Primarina Dream 1.png",
+    "730Primarina Dream 2.png",
+    "730Primarina Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 74,
+      "defense": 74,
+      "specialAttack": 126,
+      "specialDefense": 116,
+      "speed": 60
+    },
+    "baseStatTotal": 530,
+    "abilityPool": [
+      "激流",
+      "湿润之声"
+    ],
+    "speciesTags": [
+      "exclusive-z-move",
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "西狮海壬",
+    "sourceName": "0730-primarina.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

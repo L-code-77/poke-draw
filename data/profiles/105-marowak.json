@@ -1,0 +1,347 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "marowak",
+  "nationalDex": 105,
+  "pageTitle": "嘎啦嘎啦",
+  "names": {
+    "zh": "嘎啦嘎啦",
+    "ja": "ガラガラ",
+    "en": "Marowak"
+  },
+  "category": "爱骨宝可梦",
+  "types": [
+    "ground"
+  ],
+  "typeNames": [
+    "地面"
+  ],
+  "heightM": 1,
+  "weightKg": 45,
+  "abilities": [
+    {
+      "name": "坚硬脑袋",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "避雷针",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "战斗盔甲",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽"
+  ],
+  "catchRate": 75,
+  "baseExperience": 124,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "嘎啦嘎啦是一种两足的宝可梦，腹部为浅褐色，身体大部分为深褐色。嘎啦嘎啦的尾巴上有一个尖状物，每只手上有一个小爪子来充当牠的拇指，两个趾甲则作为牠的脚趾。嘎啦嘎啦的头部和曾经戴上的头骨结合，现在是身体的一部分，因此无法再拿下头骨。嘎啦嘎啦的下巴也被骨覆盖，牠的鼻孔位于头骨的鼻子处，眼睛的形状近似三角形。阿罗拉的样子的嘎啦嘎啦的身体的颜色变为黑色，头部的骨头中间有一个类似于火的花纹，牠手里的骨头是母亲的骸骨，死后还念着孩子的母亲的遗憾化为浅绿色的火焰守护着嘎啦嘎啦。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 80,
+      "defense": 110,
+      "specialAttack": 50,
+      "specialDefense": 80,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 425
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "身体很小，原本很弱。学会使用骨头后，性格变得粗暴起来。",
+        "zhHant": "體型小的牠原本很弱。學會使用骨頭之後，性格變得兇暴了起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "骨头是它重要的武器。能像扔回力镖一样扔出去，将猎物砸晕。",
+        "zhHant": "骨頭是牠重要的武器。能像回力鏢一樣投擲出去，將獵物砸暈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "身体曾经又小又弱，在习惯了使用骨头战斗后才变成了粗暴的性格。",
+        "zhHant": "原本身體十分弱小，但如今已能靈活運用骨頭來戰鬥，性格也變得很兇暴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "曾被目击过用手中的骨头敲击石块发出声音来与同伴联络的样子。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "会从不知哪里捡来骨头。传闻说在世上某处有着只属于嘎啦嘎啦的墓地。",
+        "zhHant": "會從不知何處撿來骨頭。據說在世界的某處有著只屬於嘎啦嘎啦的墳場。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "好像在世界某处有嘎啦嘎啦专属坟地，据说牠手中持有的骨头就是在那里捡到的。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "卡拉卡拉摆脱了无法再见母亲的悲痛后，坚强地进化而来的样子。它的心受过锤炼，不会轻易沮丧。",
+        "zhHant": "卡拉卡拉克服了無法再見母親的悲痛，堅強地進化而成的樣子。經過磨練的心不會輕易氣餒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "身体很小，原本很弱。学会使用骨头后，性格变得粗暴起来。",
+        "zhHant": "體型小的牠原本很弱。學會使用骨頭之後，性格變得兇暴了起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "骨头是它重要的武器。能像扔回力镖一样扔出去，将猎物砸晕。",
+        "zhHant": "骨頭是牠重要的武器。能像回力鏢一樣投擲出去，將獵物砸暈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "能够熟练使用自出生起就拿在手上的骨头。性情很凶暴。",
+        "zhHant": "能夠靈活使用從出生起就一直拿在手上的骨頭。性情很兇暴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "曾被目击过用手中的骨头敲击石块发出声音来与同伴联络的样子。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "会从不知哪里捡来骨头。传闻说在世上某处有着只属于嘎啦嘎啦的墓地。",
+        "zhHant": "會從不知何處撿來骨頭。據說在世界的某處有著只屬於嘎啦嘎啦的墳場。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "能够熟练使用自出生起就拿在手上的骨头。性情很凶暴。",
+        "zhHant": "能夠靈活使用從出生起就一直拿在手上的骨頭。性情很兇暴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "能够熟练使用自出生起就拿在手上的骨头。性情很凶暴。",
+        "zhHant": "能夠靈活使用從出生起就一直拿在手上的骨頭。性情很兇暴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "身体很小，原本很弱。学会使用骨头后，性格变得粗暴起来。",
+        "zhHant": "體型小的牠原本很弱。學會使用骨頭之後，性格變得兇暴了起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "骨头是它重要的武器。能像扔回力镖一样扔出去，将猎物砸晕。",
+        "zhHant": "骨頭是牠重要的武器。能像回力鏢一樣投擲出去，將獵物砸暈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "卡拉卡拉摆脱了无法再见母亲的悲痛后，坚强地进化而来的样子。它的心受过锤炼，不会轻易沮丧。",
+        "zhHant": "卡拉卡拉克服了無法再見母親的悲痛，堅強地進化而成的樣子。經過磨練的心不會輕易氣餒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "原本因体弱而很胆小。进化后变成了挥舞着骨头的粗暴性格。",
+        "zhHant": "原本因體弱而很膽小。進化後變成了揮舞著骨頭的粗暴性格。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "将骨头像回力镖一样扔出去，击落天敌秃鹰娜来复仇。",
+        "zhHant": "將骨頭像回力鏢一樣扔出去，擊落天敵禿鷹娜來復仇。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "会用力扔骨头击落秃鹰娜。人们认为它这是在给亲人报仇。",
+        "zhHant": "會投擲骨頭擊落禿鷹娜。人們認為牠這麼做是為了幫母親報仇。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "会有节奏地敲响骨头，并以此和伙伴进行联络。节奏有着近５０种变化。",
+        "zhHant": "會節奏性地敲響骨頭，藉此與夥伴進行聯絡。節奏有著將近５０種不同變化。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "身体曾经又小又弱，在习惯了使用骨头战斗后才变成了粗暴的性格。",
+        "zhHant": "原本身體十分弱小，但如今已能靈活運用骨頭來戰鬥，性格也變得很兇暴。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "摆脱悲伤后，进化得更加强壮。以骨头为武器，勇敢地与敌人进行交锋。",
+        "zhHant": "克服了傷痛後進化得更強更壯。會把骨頭當作武器，勇敢地與敵人交鋒。",
+        "plain": "（阿罗拉的样子）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "进化后，与原本戴在头上的母亲头骨完全融为一体，而且性格也变得十分凶暴。",
+        "zhHant": "進化時，原本戴在頭上的母親頭骨化為了牠身體的一部份。不但如此，性格也變得很凶暴。",
+        "plain": "（阿罗拉的样子）"
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "能够熟练使用自出生起就拿在手上的骨头。性情很凶暴。",
+        "zhHant": "能夠靈活使用從出生起就一直拿在手上的骨頭。性情很兇暴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会从不知哪里捡来骨头。传闻说在世上某处有着只属于嘎啦嘎啦的墓地。",
+        "zhHant": "會從不知何處撿來骨頭。據說在世界的某處有著只屬於嘎啦嘎啦的墳場。",
+        "plain": "（阿罗拉的样子）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "卡拉卡拉",
+        "sprite": "104Cubone",
+        "types": [
+          "ground"
+        ],
+        "typeNames": [
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "嘎啦嘎啦",
+        "sprite": "105Marowak",
+        "types": [
+          "ground"
+        ],
+        "typeNames": [
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 28,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "105Marowak.png",
+    "105Marowak-Alola.png",
+    "105Marowak Dream.png",
+    "105Marowak Dream 1.png",
+    "105Marowak Dream 2.png",
+    "105Marowak-Alola Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 80,
+      "defense": 110,
+      "specialAttack": 50,
+      "specialDefense": 80,
+      "speed": 45
+    },
+    "baseStatTotal": 425,
+    "abilityPool": [
+      "坚硬脑袋",
+      "避雷针",
+      "战斗盔甲"
+    ],
+    "speciesTags": [
+      "regional-form"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "嘎啦嘎啦",
+    "sourceName": "0105-marowak.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

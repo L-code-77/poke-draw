@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "aurorus",
+  "nationalDex": 699,
+  "pageTitle": "冰雪巨龙",
+  "names": {
+    "zh": "冰雪巨龙",
+    "ja": "アマルルガ",
+    "en": "Aurorus"
+  },
+  "category": "冻原宝可梦",
+  "types": [
+    "rock",
+    "ice"
+  ],
+  "typeNames": [
+    "岩石",
+    "冰"
+  ],
+  "heightM": 2.7,
+  "weightKg": 225,
+  "abilities": [
+    {
+      "name": "冰凍皮膚",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "降雪",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽"
+  ],
+  "catchRate": 45,
+  "baseExperience": 104,
+  "eggCycles": 30,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "冰雪巨龙是一只深蓝色的长颈龙宝可梦。脖子下部到腹部都是浅蓝色冰晶状花纹。它的脑袋到脖子有两片黄白渐变的极光形的肉鳍，头上有部分白色斑纹。冰雪巨龙的头上和身上都有菱形的宝石状突起。",
+  "baseStats": {
+    "values": {
+      "hp": 123,
+      "attack": 77,
+      "defense": 72,
+      "specialAttack": 99,
+      "specialDefense": 92,
+      "speed": 58
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 521
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "从身上的菱形结晶里放出零下１５０度的冷气，把敌人包住并冰封起来。",
+        "zhHant": "從菱形的結晶裡放出零下１５０度的寒氣，包圍敵人並將其冰封。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "用身上的菱形结晶瞬间制成冰墙，抵御敌人的攻击。",
+        "zhHant": "用菱形的結晶瞬間做出冰之牆，抵禦敵人的攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "从身上的菱形结晶里放出零下１５０度的冷气，把敌人包住并冰封起来。",
+        "zhHant": "從菱形的結晶裡放出零下１５０度的寒氣，包圍敵人並將其冰封。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "用身上的菱形结晶瞬间制成冰墙，抵御敌人的攻击。",
+        "zhHant": "用菱形的結晶瞬間做出冰之牆，抵禦敵人的攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "报道里说，在冰山中发现了被冻住的冰雪巨龙，仍保持着当时的样子。",
+        "zhHant": "有人在冰山裡發現了結凍的冰雪巨龍，牠仍然保持著當時的模樣。這件事被新聞報了出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "身体表面的温度是零下１５０度。平常是非常稳重温和的宝可梦。",
+        "zhHant": "身體表面的溫度是零下１５０度。平常是非常穩重溫和的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "从化石复原而来。据说当冰雪巨龙吼叫时，夜空中就会出现极光。",
+        "zhHant": "從化石復原的寶可夢。據說當冰雪巨龍吼叫時，夜空中就會出現極光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "当它被激怒时，就会喷出猛烈的冷气，把周围都冰封起来。",
+        "zhHant": "當牠大大地被激怒時，就會噴出猛烈的冰氣讓周圍一帶全被冰封。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "从身上的菱形结晶里放出零下１５０度的冷气，把敌人包住并冰封起来。",
+        "zhHant": "從菱形的結晶裡放出零下１５０度的寒氣，包圍敵人並將其冰封。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "冰雪龙",
+        "sprite": "698Amaura",
+        "types": [
+          "rock",
+          "ice"
+        ],
+        "typeNames": [
+          "岩石",
+          "冰"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "冰雪巨龙",
+        "sprite": "699Aurorus",
+        "types": [
+          "rock",
+          "ice"
+        ],
+        "typeNames": [
+          "岩石",
+          "冰"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 39,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "699Aurorus Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 123,
+      "attack": 77,
+      "defense": 72,
+      "specialAttack": 99,
+      "specialDefense": 92,
+      "speed": 58
+    },
+    "baseStatTotal": 521,
+    "abilityPool": [
+      "冰凍皮膚",
+      "降雪"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "冰雪巨龙",
+    "sourceName": "0699-aurorus.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

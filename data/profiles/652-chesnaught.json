@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "chesnaught",
+  "nationalDex": 652,
+  "pageTitle": "布里卡隆",
+  "names": {
+    "zh": "布里卡隆",
+    "ja": "ブリガロン",
+    "en": "Chesnaught"
+  },
+  "category": "刺铠宝可梦",
+  "types": [
+    "grass",
+    "fighting"
+  ],
+  "typeNames": [
+    "草",
+    "格鬥"
+  ],
+  "heightM": 1.6,
+  "weightKg": 90,
+  "abilities": [
+    {
+      "name": "茂盛",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "防弹",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 239,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "綠",
+  "summary": "布里卡隆具有一些植物般的特徵。白色的胡须一直延伸到腹部，有一個小的粉紅色的鼻子，它擁有一個盔甲般的外殼，後面伸出四個大刺。布里卡隆的身體顏色與貝殼類似，尾部和臂部的頂部表面由綠色護甲保護，每個臂部有兩個小刺。",
+  "baseStats": {
+    "values": {
+      "hp": 88,
+      "attack": 107,
+      "defense": 122,
+      "specialAttack": 74,
+      "specialDefense": 75,
+      "speed": 64
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 530
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "有着用身体撞击来弄翻５０吨重坦克的力量。会把自己当作护盾来保护伙伴。",
+        "zhHant": "有著能夠用身體撞翻５０噸重坦克車的力量。會把自身當成護盾保護夥伴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "如果将双拳合拢挡在脸前，摆出防御的姿势，连炸弹的直接轰炸也能承受住。",
+        "zhHant": "讓雙拳擺在臉前，做出防禦姿勢的話，就算直接被炸彈轟中也能承受。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "有着用身体撞击来弄翻５０吨重坦克的力量。会把自己当作护盾来保护伙伴。",
+        "zhHant": "有著能夠用身體撞翻５０噸重坦克車的力量。會把自身當成護盾保護夥伴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "如果将双拳合拢挡在脸前，摆出防御的姿势，连炸弹的直接轰炸也能承受住。",
+        "zhHant": "讓雙拳擺在臉前，做出防禦姿勢的話，就算直接被炸彈轟中也能承受。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "当伙伴遇到危机时，就会展开手臂上的盾牌，把自身当成护盾来抵挡攻击。",
+        "zhHant": "當夥伴陷入危機時，會展開手臂的盾牌，把自己當成護盾來抵擋攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "性格温和，不爱争斗，但只要到了紧要关头，就会用带刺的拳头击溃对手。",
+        "zhHant": "性情溫和，會避免鬥爭，但遇到逼不得已的時候，就會用帶刺的拳頭擊潰對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "有着用身体撞击来弄翻５０吨重坦克的力量。会把自己当作护盾来保护伙伴。",
+        "zhHant": "有著能夠用身體撞翻５０噸重坦克車的力量。會把自身當成護盾保護夥伴。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "哈力栗",
+        "sprite": "650Chespin",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "胖胖哈力",
+        "sprite": "651Quilladin",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "布里卡隆",
+        "sprite": "652Chesnaught",
+        "types": [
+          "grass",
+          "fighting"
+        ],
+        "typeNames": [
+          "草",
+          "格鬥"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "chesnaught-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的布里卡隆",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年5月12日～2023年5月14日\n2023年6月16日～2023年6月18日\n2026年4月24日～2026年5月1日",
+      "details": "雄性，淘气，防弹\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "草",
+        "格斗"
+      ],
+      "fields": [
+        "SV",
+        "最强的布里卡隆",
+        "岩石",
+        "2023年5月12日～2023年5月14日\n2023年6月16日～2023年6月18日\n2026年4月24日～2026年5月1日",
+        "雄性，淘气，防弹\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "652Chesnaught.png",
+    "652Chesnaught-Mega.png",
+    "652Chesnaught Dream.png",
+    "652Chesnaught Dream 1.png",
+    "652Chesnaught Dream 2.png",
+    "652Chesnaught-Mega Dream.png",
+    "652Chesnaught-Mega Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 88,
+      "attack": 107,
+      "defense": 122,
+      "specialAttack": 74,
+      "specialDefense": 75,
+      "speed": 64
+    },
+    "baseStatTotal": 530,
+    "abilityPool": [
+      "茂盛",
+      "防弹"
+    ],
+    "speciesTags": [
+      "starter",
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "布里卡隆",
+    "sourceName": "0652-chesnaught.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

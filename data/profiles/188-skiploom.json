@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "skiploom",
+  "nationalDex": 188,
+  "pageTitle": "毽子花",
+  "names": {
+    "zh": "毽子花",
+    "ja": "ポポッコ",
+    "en": "Skiploom"
+  },
+  "category": "棉草宝可梦",
+  "types": [
+    "grass",
+    "flying"
+  ],
+  "typeNames": [
+    "草",
+    "飞行"
+  ],
+  "heightM": 0.6,
+  "weightKg": 1,
+  "abilities": [
+    {
+      "name": "叶绿素",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "叶子防守",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "穿透",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "妖精",
+    "植物"
+  ],
+  "catchRate": 120,
+  "baseExperience": 136,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "毽子花有着圆形的绿色身体，短粗的手臂、脚和尾巴。牠的头两边有大而扁平的耳朵，在头顶有一朵黄色的花朵。毽子花有卵圆形的红色眼睛。",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 45,
+      "defense": 50,
+      "specialAttack": 45,
+      "specialDefense": 65,
+      "speed": 80
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 340
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "头顶上盛开着的花有着根据气温变化而开合的特性。",
+        "zhHant": "頭頂上盛開著的花有著隨氣溫變化而開閉的特性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "为了沐浴阳光，不仅会打开花瓣，还会为了更接近太阳而飘在空中。",
+        "zhHant": "為了沐浴陽光，不僅會打開花瓣，還會為了更接近太陽而飄上空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "下雨的时候就会立刻闭合头顶的花瓣，为了不被淋湿而躲到树荫下。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "气温超过１８度就会开花。开花方式会随温度的不同而变化，所以有时也会用它来代替温度计。",
+        "zhHant": "氣溫超過１８度就會開花。開花方式會隨著溫度的不同而變化，所以有時也會用來代替溫度計。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "为了沐浴阳光，不仅会打开花瓣，还会为了更接近太阳而飘在空中。",
+        "zhHant": "為了沐浴陽光，不僅會打開花瓣，還會為了更接近太陽而飄上空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "头顶上盛开着的花有着根据气温变化而开合的特性。",
+        "zhHant": "頭頂上盛開著的花有著隨氣溫變化而開閉的特性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "气温变高就会开花。为了沐浴更多阳光而飘浮在空中。",
+        "zhHant": "只要氣溫升高就會開花。會為了沐浴到充分的陽光而飄浮在空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "头顶上盛开着的花有着根据气温变化而开合的特性。",
+        "zhHant": "頭頂上盛開著的花有著隨氣溫變化而開閉的特性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "为了沐浴阳光，不仅会打开花瓣，还会为了更接近太阳而飘在空中。",
+        "zhHant": "為了沐浴陽光，不僅會打開花瓣，還會為了更接近太陽而飄上空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "气温变高就会开花。为了沐浴更多阳光而飘浮在空中。",
+        "zhHant": "只要氣溫升高就會開花。會為了沐浴到充分的陽光而飄浮在空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "气温变高就会开花。为了沐浴更多阳光而飘浮在空中。",
+        "zhHant": "只要氣溫升高就會開花。會為了沐浴到充分的陽光而飄浮在空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "头顶上盛开着的花有着根据气温变化而开合的特性。",
+        "zhHant": "頭頂上盛開著的花有著隨氣溫變化而開閉的特性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "为了沐浴阳光，不仅会打开花瓣，还会为了更接近太阳而飘在空中。",
+        "zhHant": "為了沐浴陽光，不僅會打開花瓣，還會為了更接近太陽而飄上空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "气温超过１８度就会开花。开花方式会随温度的不同而变化，所以有时也会用它来代替温度计。",
+        "zhHant": "氣溫超過１８度就會開花。開花方式會隨著溫度的不同而變化，所以有時也會用來代替溫度計。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "气温变高就会开花。为了沐浴更多阳光而飘浮在空中。",
+        "zhHant": "只要氣溫升高就會開花。會為了沐浴到充分的陽光而飄浮在空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "据说热爱毽子花的人能够通过它头上花朵散发的香味猜出它在哪里出生的。",
+        "zhHant": "據說熱愛毽子花的人能夠透過牠頭上的花散發的香味，猜出牠是在哪裡出生的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "一旦天气变冷就会关上花瓣。由此就无法进行光合作用了，所以会飞到温暖的地区去。",
+        "zhHant": "天氣一變冷就會闔上花瓣。由於無法進行光合作用，因此會飛到溫暖的地區去。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "毽子草",
+        "sprite": "187Hoppip",
+        "types": [
+          "grass",
+          "flying"
+        ],
+        "typeNames": [
+          "草",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "毽子花",
+        "sprite": "188Skiploom",
+        "types": [
+          "grass",
+          "flying"
+        ],
+        "typeNames": [
+          "草",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 18,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "毽子棉",
+        "sprite": "189Jumpluff",
+        "types": [
+          "grass",
+          "flying"
+        ],
+        "typeNames": [
+          "草",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 27,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "188Skiploom Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 45,
+      "defense": 50,
+      "specialAttack": 45,
+      "specialDefense": 65,
+      "speed": 80
+    },
+    "baseStatTotal": 340,
+    "abilityPool": [
+      "叶绿素",
+      "叶子防守",
+      "穿透"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "毽子花",
+    "sourceName": "0188-skiploom.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

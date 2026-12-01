@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "shinx",
+  "nationalDex": 403,
+  "pageTitle": "小猫怪",
+  "names": {
+    "zh": "小猫怪",
+    "ja": "コリンク",
+    "en": "Shinx"
+  },
+  "category": "闪光宝可梦",
+  "types": [
+    "electric"
+  ],
+  "typeNames": [
+    "电"
+  ],
+  "heightM": 0.5,
+  "weightKg": 9.5,
+  "abilities": [
+    {
+      "name": "斗争心",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "威吓",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "毅力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 235,
+  "baseExperience": 60,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "小猫怪是一只蓝色的小兽，头部和前半段身体是浅蓝色，后半段身体和尾巴是黑色。它的耳朵和尾巴有黄色四芒星的图案，脖子末端是黑色，前腿有黄色环带。雌性小猫怪的後脚是藍色，头顶的毛更短。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 65,
+      "defense": 34,
+      "specialAttack": 40,
+      "specialDefense": 34,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 263
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "一旦感知到危险，全身的体毛都会发光。趁对手眼睛被闪到时逃之夭夭。",
+        "zhHant": "一旦感知到危險，全身的體毛就會發光，趁對手眼睛被閃到時逃之夭夭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "前脚有着通过肌肉运动来制造电力的构造。遇上危机时全身会发光。",
+        "zhHant": "前腳有著靠肌肉運動來製造電力的構造。遇上危機時全身就會發光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "每当活动身体时，肌肉就会伸缩产生电。危机时刻，身体会发光。",
+        "zhHant": "每當活動身體時，肌肉的伸縮會產生電流。當遇上危機時，身體會發光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "通过伸缩肌肉来产生电流。当它陷入危机时，体毛会发出刺眼的亮光。",
+        "zhHant": "只要伸縮肌肉就能夠產生電流。身陷危機時體毛會發出刺眼的亮光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "每当活动身体时，肌肉就会伸缩产生电。危机时刻，身体会发光。",
+        "zhHant": "每當活動身體時，肌肉的伸縮會產生電流。當遇上危機時，身體會發光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "每当活动身体时，肌肉就会伸缩产生电。危机时刻，身体会发光。",
+        "zhHant": "每當活動身體時，肌肉的伸縮會產生電流。當遇上危機時，身體會發光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "每当活动身体时，肌肉就会伸缩产生电。危机时刻，身体会发光。",
+        "zhHant": "每當活動身體時，肌肉的伸縮會產生電流。當遇上危機時，身體會發光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "一旦感知到危险，全身的体毛都会发光。趁对手眼睛被闪到时逃之夭夭。",
+        "zhHant": "一旦感知到危險，全身的體毛就會發光，趁對手眼睛被閃到時逃之夭夭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "每当活动身体时，肌肉就会伸缩产生电。危机时刻，身体会发光。",
+        "zhHant": "每當活動身體時，肌肉的伸縮會產生電流。當遇上危機時，身體會發光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "一旦感知到危险，全身的体毛都会发光。趁对手眼睛被闪到时逃之夭夭。",
+        "zhHant": "一旦感知到危險，全身的體毛就會發光，趁對手眼睛被閃到時逃之夭夭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "靠伸缩肌肉来制造电能。如果看到它兴奋地浑身颤抖，就说明它正在猛烈发电。",
+        "zhHant": "能利用肌肉的伸縮來產生電流。當牠全身都在抖動時，就代表牠正在激烈地發電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "体毛通电后就会发光。会摇晃明亮发光的尾巴尖端来向伙伴发送信号。",
+        "zhHant": "體毛通電就會發光。會揮動明亮發光的尾巴前端來向夥伴打信號。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "一旦感知到危险，全身的体毛都会发光。趁对手眼睛被闪到时逃之夭夭。",
+        "zhHant": "一旦感知到危險，全身的體毛就會發光，趁對手眼睛被閃到時逃之夭夭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "前脚有着通过肌肉运动来制造电力的构造。遇上危机时全身会发光。",
+        "zhHant": "前腳有著靠肌肉運動來製造電力的構造。遇上危機時全身就會發光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "会震动身体来产生电力。有着与体格不相称的凶猛性情，驯服它需要很大的耐心。",
+        "zhHant": "會震動身體來產生電力。有著與體格不相稱的暴躁性情，馴服牠需要很大的耐心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "每当活动身体时，肌肉就会伸缩产生电。危机时刻，身体会发光。",
+        "zhHant": "每當活動身體時，肌肉的伸縮會產生電流。當遇上危機時，身體會發光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "通过伸缩肌肉来产生电流。当它陷入危机时，体毛会发出刺眼的亮光。",
+        "zhHant": "只要伸縮肌肉就能夠產生電流。身陷危機時體毛會發出刺眼的亮光。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小猫怪",
+        "sprite": "403Shinx",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "勒克猫",
+        "sprite": "404Luxio",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 15,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "伦琴猫",
+        "sprite": "405Luxray",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "403Shinx Dream.png",
+    "403Shinx Dream 1.png",
+    "403Shinx Dream 2.png",
+    "403Shinx Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 65,
+      "defense": 34,
+      "specialAttack": 40,
+      "specialDefense": 34,
+      "speed": 45
+    },
+    "baseStatTotal": 263,
+    "abilityPool": [
+      "斗争心",
+      "威吓",
+      "毅力"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "小猫怪",
+    "sourceName": "0403-shinx.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

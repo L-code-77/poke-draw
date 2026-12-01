@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "quaxly",
+  "nationalDex": 912,
+  "pageTitle": "润水鸭",
+  "names": {
+    "zh": "潤水鴨",
+    "ja": "クワッス",
+    "en": "Quaxly"
+  },
+  "category": "小鸭宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 0.5,
+  "weightKg": 6.1,
+  "abilities": [
+    {
+      "name": "激流",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "自信过度",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行",
+    "水中1"
+  ],
+  "catchRate": 45,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "润水鸭有着蓝色的羽毛构成的飞机头，它身体的羽毛是白色的，脚掌是蓝色的。它有着黄色的扁扁的喙，眼睛则是深蓝色的。",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 65,
+      "defense": 45,
+      "specialAttack": 50,
+      "specialDefense": 45,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 310
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "很久以前从远方的土地来到这里栖息。羽毛分泌出的凝胶有防水和防污的效果。",
+        "zhHant": "很久以前從遠方來到了這裡棲息。羽毛分泌出的凝膠有防水和防污的效果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "脚力之强，即使在水流湍急的河川也能自在游动。爱干净，性格有些顽固。",
+        "zhHant": "擁有在水流湍急的河川也能自在游動的腳力。愛乾淨，個性不知變通。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "润水鸭",
+        "sprite": "912Quaxly",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "涌跃鸭",
+        "sprite": "913Quaxwell",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "狂欢浪舞鸭",
+        "sprite": "914Quaquaval",
+        "types": [
+          "water",
+          "fighting"
+        ],
+        "typeNames": [
+          "水",
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "quaxly-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "《宝可梦 朱／紫》关联纪念的润水鸭",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "HOME",
+      "region": "所有版本",
+      "period": "2023年5月30日至今",
+      "details": "雄性，爽朗，自信过度",
+      "contextLabels": [
+        "水",
+        "水"
+      ],
+      "fields": [
+        "《宝可梦 朱／紫》关联纪念的润水鸭",
+        "5",
+        "主角",
+        "HOME",
+        "所有版本",
+        "2023年5月30日至今",
+        "雄性，爽朗，自信过度"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "quaxly-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "小点的润水鸭/活动赠送宝可梦|小点的润水鸭",
+      "levelText": "5",
+      "originalTrainer": "小点\nDot\nドット\n도트",
+      "games": "SV",
+      "region": "所有版本",
+      "period": "2024年5月19日~2024年11月30日",
+      "details": "雄性,认真",
+      "contextLabels": [
+        "水",
+        "水"
+      ],
+      "fields": [
+        "小点的润水鸭/活动赠送宝可梦|小点的润水鸭",
+        "5",
+        "小点\nDot\nドット\n도트",
+        "SV",
+        "所有版本",
+        "2024年5月19日~2024年11月30日",
+        "雄性,认真"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "912Quaxly Dream.png",
+    "912Quaxly Dream 1.png",
+    "912Quaxly Dream 2.png",
+    "912Quaxly Dream 3.png",
+    "912Quaxly Dream 4.png",
+    "912Quaxly Dream 5.png",
+    "912Quaxly Dream 6.png",
+    "912Quaxly Dream 7.png",
+    "912Quaxly Dream 8.png",
+    "912Quaxly Dream 9.png",
+    "912Quaxly Dream 10.png",
+    "912Quaxly Dream 11.png",
+    "912Quaxly Dream 12.png",
+    "912Quaxly Dream 13.png",
+    "912Quaxly Dream 14.png",
+    "912Quaxly Dream 15.png",
+    "912Quaxly Dream 16.png",
+    "912Quaxly Dream 17.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 65,
+      "defense": 45,
+      "specialAttack": 50,
+      "specialDefense": 45,
+      "speed": 50
+    },
+    "baseStatTotal": 310,
+    "abilityPool": [
+      "激流",
+      "自信过度"
+    ],
+    "speciesTags": [
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "润水鸭",
+    "sourceName": "0912-quaxly.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

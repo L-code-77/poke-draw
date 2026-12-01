@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "combusken",
+  "nationalDex": 256,
+  "pageTitle": "力壮鸡",
+  "names": {
+    "zh": "力壮鸡",
+    "ja": "ワカシャモ",
+    "en": "Combusken"
+  },
+  "category": "幼鸡宝可梦",
+  "types": [
+    "fire",
+    "fighting"
+  ],
+  "typeNames": [
+    "火",
+    "格斗"
+  ],
+  "heightM": 0.9,
+  "weightKg": 19.5,
+  "abilities": [
+    {
+      "name": "猛火",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "加速",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 142,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "红",
+  "summary": "力壮鸡的身体主要由浅黄色和橙色构成。牠有着十分锋利的爪子。雌性力壮鸡頭部的羽毛更小。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 85,
+      "defense": 60,
+      "specialAttack": 85,
+      "specialDefense": 60,
+      "speed": 55
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 405
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "会在山野上跑来跑去锻炼腰腿。能用兼具速度和力量的腿在１秒内连踢１０次。",
+        "zhHant": "會在山野間跑來跑去鍛鍊腳力。能用兼具速度和力量的腿在１秒內連踢１０次。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "会用鸟嘴里吐出的灼热火焰和极具破坏力的腿技战斗。因为叫声很大，所以非常吵。",
+        "zhHant": "會用鳥嘴裡吐出的灼熱火焰和極具破壞力的踢腿來戰鬥。因為叫聲很大，所以非常吵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "能在1秒内连踢10次。在对方放弃之前会持续奋战，是拥有强烈战斗本能的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "有着１秒内连踢１０次的腿技。会用尖锐的叫声威吓对手。",
+        "zhHant": "有著１秒內連踢１０次的腿技。會用尖銳的叫聲威嚇對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "有着１秒内连踢１０次的腿技。会用尖锐的叫声威吓对手。",
+        "zhHant": "有著１秒內連踢１０次的腿技。會用尖銳的叫聲威嚇對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "战斗时体内的火焰便会熊熊燃烧。腿技极具破坏力。",
+        "zhHant": "戰鬥時體內的火焰會熊熊燃燒。踢腿極具破壞力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "会发出尖锐的叫声来提高注意力。腿技的破坏力超群。",
+        "zhHant": "會發出尖銳的叫聲來提高集中力。腿技極具破壞力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "有着１秒内连踢１０次的腿技。会用尖锐的叫声威吓对手。",
+        "zhHant": "有著１秒內連踢１０次的腿技。會用尖銳的叫聲威嚇對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "有着１秒内连踢１０次的腿技。会用尖锐的叫声威吓对手。",
+        "zhHant": "有著１秒內連踢１０次的腿技。會用尖銳的叫聲威嚇對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "战斗时体内的火焰便会熊熊燃烧。腿技极具破坏力。",
+        "zhHant": "戰鬥時體內的火焰會熊熊燃燒。踢腿極具破壞力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会在山野上跑来跑去锻炼腰腿。能用兼具速度和力量的腿在１秒内连踢１０次。",
+        "zhHant": "會在山野間跑來跑去鍛鍊腳力。能用兼具速度和力量的腿在１秒內連踢１０次。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会用鸟嘴里吐出的灼热火焰和极具破坏力的腿技战斗。因为叫声很大，所以非常吵。",
+        "zhHant": "會用鳥嘴裡吐出的灼熱火焰和極具破壞力的踢腿來戰鬥。因為叫聲很大，所以非常吵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "有着１秒内连踢１０次的腿技。会用尖锐的叫声威吓对手。",
+        "zhHant": "有著１秒內連踢１０次的腿技。會用尖銳的叫聲威嚇對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会发出尖锐的叫声来提高注意力。腿技的破坏力超群。",
+        "zhHant": "會發出尖銳的叫聲來提高集中力。腿技極具破壞力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "战斗时体内的火焰便会熊熊燃烧。腿技极具破坏力。",
+        "zhHant": "戰鬥時體內的火焰會熊熊燃燒。踢腿極具破壞力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "有着１秒内连踢１０次的腿技。会用尖锐的叫声威吓对手。",
+        "zhHant": "有著１秒內連踢１０次的腿技。會用尖銳的叫聲威嚇對手。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "火稚鸡",
+        "sprite": "255Torchic",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "力壮鸡",
+        "sprite": "256Combusken",
+        "types": [
+          "fire",
+          "fighting"
+        ],
+        "typeNames": [
+          "火",
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "火焰鸡",
+        "sprite": "257Blaziken",
+        "types": [
+          "fire",
+          "fighting"
+        ],
+        "typeNames": [
+          "火",
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "256Combusken Dream.png",
+    "256Combusken Dream 1.png",
+    "256Combusken Dream 2.png",
+    "256Combusken Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 85,
+      "defense": 60,
+      "specialAttack": 85,
+      "specialDefense": 60,
+      "speed": 55
+    },
+    "baseStatTotal": 405,
+    "abilityPool": [
+      "猛火",
+      "加速"
+    ],
+    "speciesTags": [
+      "starter"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "力壮鸡",
+    "sourceName": "0256-combusken.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

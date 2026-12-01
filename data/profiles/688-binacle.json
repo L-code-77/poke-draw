@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "binacle",
+  "nationalDex": 688,
+  "pageTitle": "龟脚脚",
+  "names": {
+    "zh": "龟脚脚",
+    "ja": "カメテテ",
+    "en": "Binacle"
+  },
+  "category": "双手宝可梦",
+  "types": [
+    "rock",
+    "water"
+  ],
+  "typeNames": [
+    "岩石",
+    "水"
+  ],
+  "heightM": 0.5,
+  "weightKg": 31,
+  "abilities": [
+    {
+      "name": "硬爪",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "狙击手",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "顺手牵羊",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中3"
+  ],
+  "catchRate": 120,
+  "baseExperience": 61,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "龟脚脚看上去就是一只爪子的造型，有四个指甲，中间两个并在一起。龟脚脚的身体是橙色的，有白色环带，头部基本是棕色的“外壳”，有橙色的“脸颊”。它的表情看上去一直很生气，平常都將身體固定在海邊的岩石上。两只龟脚脚生活在一块岩石上，如果吵架了，就会有某只转移到其他岩石上去。",
+  "baseStats": {
+    "values": {
+      "hp": 42,
+      "attack": 52,
+      "defense": 67,
+      "specialAttack": 39,
+      "specialDefense": 56,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 306
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "２只龟脚脚生活在一块岩石上。如果吵架了，就会有某只转移到其他岩石上去。",
+        "zhHant": "２隻龜腳腳在同一塊岩石上生活。一旦雙方吵架，其中１隻就會搬到別的岩石上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "利用拉伸身体的反作用力提着岩石走路。在波浪拍打的海滩上吃冲上来的海藻。",
+        "zhHant": "以伸長身體的反作用力提起岩石前進。會在波浪拍打的岸邊吃漂過來的海藻。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "２只龟脚脚生活在一块岩石上。如果吵架了，就会有某只转移到其他岩石上去。",
+        "zhHant": "２隻龜腳腳在同一塊岩石上生活。一旦雙方吵架，其中１隻就會搬到別的岩石上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "利用拉伸身体的反作用力提着岩石走路。在波浪拍打的海滩上吃冲上来的海藻。",
+        "zhHant": "以伸長身體的反作用力提起岩石前進。會在波浪拍打的岸邊吃漂過來的海藻。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "２只龟脚脚会在海边找一块大小合适的岩石，附在上面一起生活。涨潮的时候会互相合作寻找食物。",
+        "zhHant": "２隻龜腳腳會在海邊找一塊大小合適的岩石，附在上面一起生活。漲潮的時候會互相合作尋找食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "如果２只龟脚脚配合得不好，不但无法有效地攻击和防御，甚至没办法生存下去。",
+        "zhHant": "如果２隻龜腳腳配合得不好，不但無法有效地攻擊和防禦，甚至沒辦法生存下去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "２只龟脚脚生活在一块岩石上。如果吵架了，就会有某只转移到其他岩石上去。",
+        "zhHant": "２隻龜腳腳在同一塊岩石上生活。一旦雙方吵架，其中１隻就會搬到別的岩石上。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "龟脚脚",
+        "sprite": "688Binacle",
+        "types": [
+          "rock",
+          "water"
+        ],
+        "typeNames": [
+          "岩石",
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "龟足巨铠",
+        "sprite": "689Barbaracle",
+        "types": [
+          "rock",
+          "water"
+        ],
+        "typeNames": [
+          "岩石",
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 39,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "688Binacle Dream.png",
+    "688Binacle Dream 1.png",
+    "688Binacle Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 42,
+      "attack": 52,
+      "defense": 67,
+      "specialAttack": 39,
+      "specialDefense": 56,
+      "speed": 50
+    },
+    "baseStatTotal": 306,
+    "abilityPool": [
+      "硬爪",
+      "狙击手",
+      "顺手牵羊"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "龟脚脚",
+    "sourceName": "0688-binacle.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

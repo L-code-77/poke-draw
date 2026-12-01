@@ -1,0 +1,444 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "machop",
+  "nationalDex": 66,
+  "pageTitle": "腕力",
+  "names": {
+    "zh": "腕力",
+    "ja": "ワンリキー",
+    "en": "Machop"
+  },
+  "category": "怪力宝可梦",
+  "types": [
+    "fighting"
+  ],
+  "typeNames": [
+    "格斗"
+  ],
+  "heightM": 0.8,
+  "weightKg": 19.5,
+  "abilities": [
+    {
+      "name": "毅力",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "无防守",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "不屈之心",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "人型"
+  ],
+  "catchRate": 180,
+  "baseExperience": 75,
+  "eggCycles": 20,
+  "genderCode": 63,
+  "color": "灰",
+  "summary": "腕力身材如同小童，通体灰色。它有着红色的瞳仁和黑色的瞳孔，头顶有三个状似瓦片的物体。它的手部分为五个手指，足部不分趾。此外，牠还拥有着尾巴。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 80,
+      "defense": 50,
+      "specialAttack": 35,
+      "specialDefense": 35,
+      "speed": 35
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 305
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "全身都是肌肉，虽然只有小孩那么大，却可以扔飞１００个成年人。",
+        "zhHant": "全身都是肌肉，雖然體型只有小孩那麼大，卻可以扔飛１００個大人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "喜欢锻炼肌肉。为了变得更强壮，它修习各式各样的武术。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "它体格虽小却力大无比。不但如此，它还精通各种格斗技能，实力十分惊人。",
+        "zhHant": "身體雖小但力氣很大。此外還精通各種格鬥技，實力十分堅強。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "时时刻刻都充满力量。由于体力过剩而去举起岩石消磨时间，也因此变得更强。",
+        "zhHant": "時時刻刻都充滿力量。由於體力過剩而去舉岩石消磨時間，也因此變得更強。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "最喜欢锻炼身体，就算修炼了一整天也完全不满足。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "举起山里的石头来锻炼。就算是隆隆石也能轻松举起。"
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "拥有特殊肌肉的宝可梦。不管怎样运动都不会疼。有着可以扔飞１００个成年人的力量。",
+        "zhHant": "擁有特殊肌肉的寶可夢。不管怎樣運動都不會感到疼痛。有著可以扔飛１００個成年人的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "会举起隆隆石来锻炼身体。也有些腕力为了精通所有的格斗技而周游世界各地。",
+        "zhHant": "會舉起隆隆石來鍛鍊身體。也有些腕力為了精通所有的格鬥技而周遊世界各地。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "为了能精通所有格斗技而持续着严格的训练。力气很大，就连力士也能轻松举起。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "全身都是肌肉，虽然只有小孩那么大，却可以扔飞１００个成年人。",
+        "zhHant": "全身都是肌肉，雖然體型只有小孩那麼大，卻可以扔飛１００個大人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "喜欢锻炼肌肉。为了变得更强壮，它修习各式各样的武术。"
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "通过多次反复上下举动隆隆石来锻炼全身的肌肉。会使用所有的格斗技。",
+        "zhHant": "透過反覆舉起和放下隆隆石來鍛鍊全身的肌肉。會使用所有的格鬥技。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "不管怎么锻炼身体都不会感到肌肉酸痛的宝可梦。生活在远离人烟的山里。",
+        "zhHant": "不管怎樣鍛鍊身體都不會感到肌肉酸痛的寶可夢。住在遠離人煙的山裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "虽然身体矮小，却很有力气。能毫不费力地同时举起并抛出好几只小拳石。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "时时刻刻都充满力量。由于体力过剩而去举起岩石消磨时间，也因此变得更强。",
+        "zhHant": "時時刻刻都充滿力量。由於體力過剩而去舉岩石消磨時間，也因此變得更強。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "最喜欢锻炼身体，就算修炼了一整天也完全不满足。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "虽然身体矮小，却很有力气。能毫不费力地同时举起并抛出好几只小拳石。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "虽然身体矮小，却很有力气。能毫不费力地同时举起并抛出好几只小拳石。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "通过多次反复上下举动隆隆石来锻炼全身的肌肉。会使用所有的格斗技。",
+        "zhHant": "透過反覆舉起和放下隆隆石來鍛鍊全身的肌肉。會使用所有的格鬥技。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "全身都是肌肉，虽然只有小孩那么大，却可以扔飞１００个成年人。",
+        "zhHant": "全身都是肌肉，雖然體型只有小孩那麼大，卻可以扔飛１００個大人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "拥有特殊肌肉的宝可梦。不管怎样运动都不会疼。有着可以扔飞１００个成年人的力量。",
+        "zhHant": "擁有特殊肌肉的寶可夢。不管怎樣運動都不會感到疼痛。有著可以扔飛１００個成年人的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会举起隆隆石来锻炼身体。也有些腕力为了精通所有的格斗技而周游世界各地。",
+        "zhHant": "會舉起隆隆石來鍛鍊身體。也有些腕力為了精通所有的格鬥技而周遊世界各地。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "非常喜欢锻炼。盯着自己每天不断增大的肌肉，愈加勤奋地锻炼。",
+        "zhHant": "最喜歡鍛煉。盯著每天不斷增大的肌肉，就會越來越勤奮地鍛煉自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "那种能扔飞１００个成年人的可怕力量是通过每天上举隆隆石来练成的。",
+        "zhHant": "那種能扔飛１００個成年人的可怕力量是透過每天舉隆隆石來練成的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "在和伙伴们的锻炼中获得了自信和肌肉后，就会去向幕下力士挑战。",
+        "zhHant": "藉由與夥伴的鍛鍊獲得了自信與肌肉之後，就會向幕下力士挑戰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "喜食营养价值高的食物。为了能有效地增长肌肉，它发自本能地追求着这些食物。",
+        "zhHant": "喜歡營養價值高的食物。之所以如此是受到本能驅使，為的是讓肌肉增長得更有效率。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "它体格虽小却力大无比。不但如此，它还精通各种格斗技能，实力十分惊人。",
+        "zhHant": "身體雖小但力氣很大。此外還精通各種格鬥技，實力十分堅強。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "全身都是肌肉，虽然只有小孩那么大，却可以扔飞１００个成年人。",
+        "zhHant": "全身都是肌肉，雖然體型只有小孩那麼大，卻可以扔飛１００個大人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "时时刻刻都充满力量。由于体力过剩而去举起岩石消磨时间，也因此变得更强。",
+        "zhHant": "時時刻刻都充滿力量。由於體力過剩而去舉岩石消磨時間，也因此變得更強。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "通过多次反复上下举动隆隆石来锻炼全身的肌肉。会使用所有的格斗技。",
+        "zhHant": "透過反覆舉起和放下隆隆石來鍛鍊全身的肌肉。會使用所有的格鬥技。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "不管怎么锻炼身体都不会感到肌肉酸痛的宝可梦。生活在远离人烟的山里。",
+        "zhHant": "不管怎樣鍛鍊身體都不會感到肌肉酸痛的寶可夢。住在遠離人煙的山裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "身材如同小童，却身怀能轻易抛投巨汉的强健膂力。靠着举隆隆石努力将自己锻炼到更高境界。",
+        "zhHant": "身材如同小童，卻身懷能輕易拋投巨漢的強健膂力。靠著舉隆隆石努力將自己鍛鍊到更高境界。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "全身都是肌肉，虽然只有小孩那么大，却可以扔飞１００个成年人。",
+        "zhHant": "全身都是肌肉，雖然體型只有小孩那麼大，卻可以扔飛１００個大人。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "腕力",
+        "sprite": "066Machop",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "豪力",
+        "sprite": "067Machoke",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 28,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "怪力",
+        "sprite": "068Machamp",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "machop-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的腕力",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "GBC",
+      "region": "美版",
+      "period": "2002年12月13日~2002年12月19日\n2003年1月24日~2003年1月30日",
+      "details": "蛋，大闹一番/点到为止",
+      "contextLabels": [
+        "格斗"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的腕力",
+        "5",
+        "主角",
+        "GBC",
+        "美版",
+        "2002年12月13日~2002年12月19日\n2003年1月24日~2003年1月30日",
+        "蛋，大闹一番/点到为止"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "066Machop Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 80,
+      "defense": 50,
+      "specialAttack": 35,
+      "specialDefense": 35,
+      "speed": 35
+    },
+    "baseStatTotal": 305,
+    "abilityPool": [
+      "毅力",
+      "无防守",
+      "不屈之心"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "腕力",
+    "sourceName": "0066-machop.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

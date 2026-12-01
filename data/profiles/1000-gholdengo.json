@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "gholdengo",
+  "nationalDex": 1000,
+  "pageTitle": "赛富豪",
+  "names": {
+    "zh": "賽富豪",
+    "ja": "サーフゴー",
+    "en": "Gholdengo"
+  },
+  "category": "宝者宝可梦",
+  "types": [
+    "steel",
+    "ghost"
+  ],
+  "typeNames": [
+    "钢",
+    "幽灵"
+  ],
+  "heightM": 1.2,
+  "weightKg": 30,
+  "abilities": [
+    {
+      "name": "黄金之躯",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 45,
+  "baseExperience": null,
+  "eggCycles": 50,
+  "genderCode": 255,
+  "color": "黄",
+  "summary": "据说赛富豪的身体由1000枚硬币组成，是通过附在1000枚硬币上的思念而进化的。它性情活泼又开朗，对人和宝可梦都很友好。它十分喜爱热闹的地方，因此也会有居住在城镇的野生赛富豪。它会控制组成身体的硬币进行活动，对战时也把硬币当做武器使用。密集的硬币让它的身体非常结实，受到敌人攻击的部位会通过散落硬币来吸收冲击，从而减轻伤害。从身体的任何地方都能发射硬币来进行攻击。\n{|class=\"bd-幽靈 bgl-鋼 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-鋼 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-鋼 bw-2\"|64px||class=\"bgwhite roundy bl-鋼 bw-2\"|64px||class=\"bgwhite roundy bl-鋼 bw-2\"|64px||class=\"bgwhite roundy bl-鋼 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 87,
+      "attack": 60,
+      "defense": 95,
+      "specialAttack": 133,
+      "specialDefense": 91,
+      "speed": 84
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 550
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "据说它的身体是由１０００枚硬币组成的。喜欢与人亲近，不管与谁都能立刻处好关系。",
+        "zhHant": "據說身體是由１０００枚硬幣所組成的。喜歡與人親近，不管與誰都能馬上變得融洽。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "硬币堆叠起来而形成的身体非常结实。会连续发射硬币来压制敌人。",
+        "zhHant": "堆疊硬幣而形成的身體結實堅固。會連續發射硬幣來壓制敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "十分喜爱热闹的地方，因此也会有居住在城镇的野生赛富豪。",
+        "zhHant": "生性喜愛熱鬧的地方，因此也有居住在城鎮中的野生賽富豪。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "索财灵",
+        "sprite": "999Gimmighoul-Chest",
+        "types": [
+          "ghost"
+        ],
+        "typeNames": [
+          "幽灵"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "赛富豪",
+        "sprite": "1000Gholdengo",
+        "types": [
+          "steel",
+          "ghost"
+        ],
+        "typeNames": [
+          "钢",
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Other",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "1000Gholdengo Dream.png",
+    "1000Gholdengo Dream 1.png",
+    "1000Gholdengo Dream 2.png",
+    "1000Gholdengo Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 87,
+      "attack": 60,
+      "defense": 95,
+      "specialAttack": 133,
+      "specialDefense": 91,
+      "speed": 84
+    },
+    "baseStatTotal": 550,
+    "abilityPool": [
+      "黄金之躯"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "赛富豪",
+    "sourceName": "1000-gholdengo.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

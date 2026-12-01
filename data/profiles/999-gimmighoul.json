@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "gimmighoul",
+  "nationalDex": 999,
+  "pageTitle": "索财灵",
+  "names": {
+    "zh": "索財靈",
+    "ja": "コレクレー",
+    "en": "Gimmighoul"
+  },
+  "category": "宝箱宝可梦",
+  "types": [
+    "ghost"
+  ],
+  "typeNames": [
+    "幽灵"
+  ],
+  "heightM": 0.3,
+  "weightKg": 5,
+  "abilities": [
+    {
+      "name": "胆怯",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 45,
+  "baseExperience": null,
+  "eggCycles": 50,
+  "genderCode": 255,
+  "color": "红",
+  "summary": "宝箱形态的索财灵的外表看似宝箱，乍看上去难以看出是宝可梦。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 30,
+      "defense": 70,
+      "specialAttack": 75,
+      "specialDefense": 70,
+      "speed": 10
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 300
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "大约１５００年前在宝箱里出生。若有坏蛋打算偷走宝藏，就会被它吸走精气。",
+        "zhHant": "約１５００年前出生在寶箱裡。如果有惡棍打算偷走寶藏，就會被牠吸走精氣。",
+        "plain": "（宝箱形态）（徒步形态）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "栖息在老旧的宝箱中。有时会因没人注意到自己是宝可梦，而被搁置在道具店的角落。",
+        "zhHant": "棲息在老舊的寶箱中。有時會因沒人注意到自己是寶可夢，而被擱置在道具店的角落。",
+        "plain": "（宝箱形态）（徒步形态）"
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "藏身在坚固的宝箱里。虽然拥有很高的防御力，但身体沉重，不擅长移动。",
+        "zhHant": "潛藏在堅固的寶箱裡，擁有極高的防禦力。但身體沉重，不擅移動。",
+        "plain": "（宝箱形态）（徒步形态）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "索财灵",
+        "sprite": "999Gimmighoul",
+        "types": [
+          "ghost"
+        ],
+        "typeNames": [
+          "幽灵"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "赛富豪",
+        "sprite": "1000Gholdengo",
+        "types": [
+          "steel",
+          "ghost"
+        ],
+        "typeNames": [
+          "钢",
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Other",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "gimmighoul-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "礼物的索财灵",
+      "levelText": "20",
+      "originalTrainer": "帕底亚",
+      "games": "SV",
+      "region": "所有版本",
+      "period": "2023年12月13日~2024年11月30日",
+      "details": "宝箱形态",
+      "contextLabels": [
+        "幽灵",
+        "幽灵"
+      ],
+      "fields": [
+        "礼物的索财灵",
+        "20",
+        "帕底亚",
+        "SV",
+        "所有版本",
+        "2023年12月13日~2024年11月30日",
+        "宝箱形态"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "gimmighoul-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "发现宝物！？索财灵（宝箱形态）出现中！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年6月22日～2023年7月2日\n2024年8月9日～2024年8月23日\n2025年4月30日~2025年5月8日",
+      "details": "宝箱形态",
+      "contextLabels": [
+        "幽灵"
+      ],
+      "fields": [
+        "SV",
+        "发现宝物！？索财灵（宝箱形态）出现中！",
+        "随机",
+        "2023年6月22日～2023年7月2日\n2024年8月9日～2024年8月23日\n2025年4月30日~2025年5月8日",
+        "宝箱形态"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "999Gimmighoul-Chest.png",
+    "999Gimmighoul-Roaming.png",
+    "999Gimmighoul Dream.png",
+    "999Gimmighoul Dream 1.png",
+    "999Gimmighoul Dream 2.png",
+    "999Gimmighoul Dream 3.png",
+    "999Gimmighoul Dream 4.png",
+    "999Gimmighoul Dream 5.png",
+    "999Gimmighoul-Roaming Dream.png",
+    "999Gimmighoul-Roaming Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 30,
+      "defense": 70,
+      "specialAttack": 75,
+      "specialDefense": 70,
+      "speed": 10
+    },
+    "baseStatTotal": 300,
+    "abilityPool": [
+      "胆怯"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "索财灵",
+    "sourceName": "0999-gimmighoul.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

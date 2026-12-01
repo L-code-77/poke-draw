@@ -1,0 +1,410 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "exeggcute",
+  "nationalDex": 102,
+  "pageTitle": "蛋蛋",
+  "names": {
+    "zh": "蛋蛋",
+    "ja": "タマタマ",
+    "en": "Exeggcute"
+  },
+  "category": "蛋宝可梦",
+  "types": [
+    "grass",
+    "psychic"
+  ],
+  "typeNames": [
+    "草",
+    "超能力"
+  ],
+  "heightM": 0.4,
+  "weightKg": 2.5,
+  "abilities": [
+    {
+      "name": "叶绿素",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "收获",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物"
+  ],
+  "catchRate": 90,
+  "baseExperience": 98,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "粉红",
+  "summary": "蛋蛋看起来是六个浅粉色的蛋，蛋壳上会有些许裂纹，一般的排列形式都是五个头挤在第六个头周围。它的每个头有一副稍有不同的面部表情，有一个是微笑，四个是生气，还有一个是哀愁，其中只有微笑的那颗是完整没有裂纹的。每张脸都有小小的嘴巴和三角形的眼睛，里面有小而黑的锥形瞳孔。六个蛋中的其中一个会暴露着蛋黄。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 40,
+      "defense": 80,
+      "specialAttack": 60,
+      "specialDefense": 45,
+      "speed": 40
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 325
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "虽然看起来像是什么东西的蛋，但人们已经弄清了它其实是接近于植物种子的生物。",
+        "zhHant": "雖然看起來像是什麼東西的蛋，但人們已經知道牠其實是一種近似於植物種子的生物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "如果把它当成是蛋去触摸的话，它的伙伴就会不断聚集过来发起集体攻击。",
+        "zhHant": "若以為是蛋而去觸摸牠，就會被不斷聚集而來的蛋蛋的夥伴集體攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "每一个蛋都相互吸引着旋转。６个蛋凑不齐时它就无法保持平衡。",
+        "zhHant": "每顆蛋之間會互相吸引並且不停旋轉，只有在湊齊６顆時才會安定下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "表面相当硬，就算裂开，只要里边不漏出来之类的就可以活下去。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "因为会互相发出仅能在蛋蛋之间传递的心灵感应，所以无论何时都能集齐６只。",
+        "zhHant": "會發出只有蛋蛋才能收到的心靈感應，因此不論何時都能６隻聚集在一起。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "就算只想分开其中１只，也会因为互相吸引而马上集合起６只。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "６只情同手足的蛋会互相吸引，一起咕噜噜地滚动。如果蛋壳上的裂纹增多了，就表示它快进化了。",
+        "zhHant": "６隻情同手足的蛋會互相吸引，一起滾來滾去。當殼上的裂痕變多時，就表示快要進化了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "虽然看起来像是什么东西的蛋，但人们已经弄清了它其实是接近于植物种子的生物。",
+        "zhHant": "雖然看起來像是什麼東西的蛋，但人們已經知道牠其實是一種近似於植物種子的生物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "如果把它当成是蛋去触摸的话，它的伙伴就会不断聚集过来发起集体攻击。",
+        "zhHant": "若以為是蛋而去觸摸牠，就會被不斷聚集而來的蛋蛋的夥伴集體攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "由于会通过心灵感应进行对话，因此就算把这６只蛋蛋分开，它们也会马上重新聚在一起。",
+        "zhHant": "由於會透過心靈感應進行對話，因此就算把這６隻蛋蛋分開，牠們也會馬上重新聚在一起。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "表面相当硬，就算裂开，只要里边不漏出来之类的就可以活下去。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "因为会互相发出仅能在蛋蛋之间传递的心灵感应，所以无论何时都能集齐６只。",
+        "zhHant": "會發出只有蛋蛋才能收到的心靈感應，因此不論何時都能６隻聚集在一起。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "由于会通过心灵感应进行对话，因此就算把这６只蛋蛋分开，它们也会马上重新聚在一起。",
+        "zhHant": "由於會透過心靈感應進行對話，因此就算把這６隻蛋蛋分開，牠們也會馬上重新聚在一起。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "由于会通过心灵感应进行对话，因此就算把这６只蛋蛋分开，它们也会马上重新聚在一起。",
+        "zhHant": "由於會透過心靈感應進行對話，因此就算把這６隻蛋蛋分開，牠們也會馬上重新聚在一起。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "由于会通过心灵感应进行对话，因此就算把这６只蛋蛋分开，它们也会马上重新聚在一起。",
+        "zhHant": "由於會透過心靈感應進行對話，因此就算把這６隻蛋蛋分開，牠們也會馬上重新聚在一起。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "虽然看起来像是什么东西的蛋，但人们已经弄清了它其实是接近于植物种子的生物。",
+        "zhHant": "雖然看起來像是什麼東西的蛋，但人們已經知道牠其實是一種近似於植物種子的生物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "６只情同手足的蛋会互相吸引，一起咕噜噜地滚动。如果蛋壳上的裂纹增多了，就表示它快进化了。",
+        "zhHant": "６隻情同手足的蛋會互相吸引，一起滾來滾去。當殼上的裂痕變多時，就表示快要進化了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "用心灵感应与伙伴交流。据说兼有植物与某种别的遗传基因。",
+        "zhHant": "用心靈感應與夥伴交流。聽說同時具備植物與某種屬性的基因。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "６只成为１只完整的宝可梦。经常被好胜蟹袭击，但是会使用念力击退对方。",
+        "zhHant": "６隻為１個單位的寶可夢。經常被好勝蟹襲擊，但是會使用念力擊退對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "６只加在一起算１只。即便出于某些原因少了１只，到了次日清晨也一定会变回６只。",
+        "zhHant": "６隻合起來算是１隻。就算發生了什麼事導致少了１隻，隔天也一定會變回６隻。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "即便大小相同，阿罗拉产的蛋蛋却很沉重。这是因为里面长得十分密实。",
+        "zhHant": "即使大小相同，阿羅拉產的蛋蛋會特別重。這是因為牠裡面長得非常紮實。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "每一个蛋都相互吸引着旋转。６个蛋凑不齐时它就无法保持平衡。",
+        "zhHant": "每顆蛋之間會互相吸引並且不停旋轉，只有在湊齊６顆時才會安定下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "别看它看上去像蛋，其实是如假包换的宝可梦。据说它会用心灵感应来和伙伴通讯。",
+        "zhHant": "雖然看起來很像是蛋，但卻是如假包換的寶可夢。似乎會用心靈感應來與夥伴們交流喔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "６只不在一起就不安心。哪怕只是少了１只，都会马上想要逃跑。",
+        "zhHant": "非得湊齊６隻才會有安全感。那怕只是少了１隻，都會立刻變得很膽小，隨時想要逃跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "由于会通过心灵感应进行对话，因此就算把这６只蛋蛋分开，它们也会马上重新聚在一起。",
+        "zhHant": "由於會透過心靈感應進行對話，因此就算把這６隻蛋蛋分開，牠們也會馬上重新聚在一起。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "如果把它当成是蛋去触摸的话，它的伙伴就会不断聚集过来发起集体攻击。",
+        "zhHant": "若以為是蛋而去觸摸牠，就會被不斷聚集而來的蛋蛋的夥伴集體攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "因为会互相发出仅能在蛋蛋之间传递的心灵感应，所以无论何时都能集齐６只。",
+        "zhHant": "會發出只有蛋蛋才能收到的心靈感應，因此不論何時都能６隻聚集在一起。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "蛋蛋",
+        "sprite": "102Exeggcute",
+        "types": [
+          "grass",
+          "psychic"
+        ],
+        "typeNames": [
+          "草",
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "椰蛋树",
+        "sprite": "103Exeggutor",
+        "types": [
+          "grass",
+          "psychic"
+        ],
+        "typeNames": [
+          "草",
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "exeggcute-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的蛋蛋",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "GSC",
+      "region": "美版",
+      "period": "2004年12月16日~2005年1月2日",
+      "details": "蛋，甜甜香气",
+      "contextLabels": [
+        "草",
+        "超能力"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的蛋蛋",
+        "5",
+        "主角",
+        "GSC",
+        "美版",
+        "2004年12月16日~2005年1月2日",
+        "蛋，甜甜香气"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "exeggcute-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "祈愿蛋活动#周期活动的蛋蛋|周期活动的蛋蛋",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "FRLG",
+      "region": "美版",
+      "period": "2004年12月16日~2005年1月2日",
+      "details": "蛋，甜甜香气，祈愿",
+      "contextLabels": [
+        "草",
+        "超能力"
+      ],
+      "fields": [
+        "祈愿蛋活动#周期活动的蛋蛋|周期活动的蛋蛋",
+        "5",
+        "主角",
+        "FRLG",
+        "美版",
+        "2004年12月16日~2005年1月2日",
+        "蛋，甜甜香气，祈愿"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "102Exeggcute Dream.png",
+    "102Exeggcute Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 40,
+      "defense": 80,
+      "specialAttack": 60,
+      "specialDefense": 45,
+      "speed": 40
+    },
+    "baseStatTotal": 325,
+    "abilityPool": [
+      "叶绿素",
+      "收获"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "蛋蛋",
+    "sourceName": "0102-exeggcute.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

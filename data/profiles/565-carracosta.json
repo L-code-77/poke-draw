@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "carracosta",
+  "nationalDex": 565,
+  "pageTitle": "肋骨海龟",
+  "names": {
+    "zh": "肋骨海龜",
+    "ja": "アバゴーラ",
+    "en": "Carracosta"
+  },
+  "category": "古代龟宝可梦",
+  "types": [
+    "water",
+    "rock"
+  ],
+  "typeNames": [
+    "水",
+    "岩石"
+  ],
+  "heightM": 1.2,
+  "weightKg": 81,
+  "abilities": [
+    {
+      "name": "坚硬岩石",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "结实",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "悠游自如",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "水中3"
+  ],
+  "catchRate": 45,
+  "baseExperience": 173,
+  "eggCycles": 30,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "肋骨海龟变为了站立着行走。牠的身体主要以深蓝色组成，脸部上有黑蓝色的岩石，岩石从眼睛下突出了尖尖的物体。牠的眼睛里面是白色的，外面是浅蓝色的。它的双手上附着三个与他身体一样深蓝色的物体。牠的腹部是浅蓝色的，背部也有坚硬的外壳。牠的腿上有两个脚趾，脚趾是黑色的。",
+  "baseStats": {
+    "values": {
+      "hp": 74,
+      "attack": 108,
+      "defense": 133,
+      "specialAttack": 83,
+      "specialDefense": 65,
+      "speed": 32
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 495
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "生活在大海与陆地。是拥有强大力量，可以一掌击穿油轮底部的宝可梦。",
+        "zhHant": "在大海與陸地生活。有著一掌擊穿油輪底部的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "下颚的力量难以估计。将钢材和岩石连同猎物一起咬得粉碎。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "用发达的前肢将对手揍到昏厥，然后连壳带骨整个嚼碎。",
+        "zhHant": "用發達的前肢痛打對手直到昏厥，再連殼或骨頭一起咬碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "生活在大海与陆地。是拥有强大力量，可以一掌击穿油轮底部的宝可梦。",
+        "zhHant": "在大海與陸地生活。有著一掌擊穿油輪底部的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "用发达的前肢将对手揍到昏厥，然后连壳带骨整个嚼碎。",
+        "zhHant": "用發達的前肢痛打對手直到昏厥，再連殼或骨頭一起咬碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "生活在大海与陆地。是拥有强大力量，可以一掌击穿油轮底部的宝可梦。",
+        "zhHant": "在大海與陸地生活。有著一掌擊穿油輪底部的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "用发达的前肢将对手揍到昏厥，然后连壳带骨整个嚼碎。",
+        "zhHant": "用發達的前肢痛打對手直到昏厥，再連殼或骨頭一起咬碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "为了形成结实的甲壳，会把猎物的硬壳和骨头都整个嚼碎了吃下去。",
+        "zhHant": "為了形成結實的甲殼，會把獵物的硬殼和骨頭整個嚼碎後吃下去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "在大海和陆地两个地方活动。将陆地的猎物拖入海中后杀死。",
+        "zhHant": "在大海和陸地兩個地方活動。會將陸地的獵物拖入海中後殺死。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "颚部的力量非常惊人。连多刺菊石兽和菊石兽的壳也能轻轻松松地整个吃掉。",
+        "zhHant": "下巴的力量非常驚人，連多刺菊石獸和菊石獸的殼也能輕而易舉地整個吃掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "为了让坚硬的甲壳更为结实，会把捕捉到的猎物吃到连壳和骨头都不剩。",
+        "zhHant": "為了讓堅硬的甲殼變得更加結實，會把捉到的獵物吃到連殼和骨頭都不剩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "连猎物的壳和骨头也都会干干净净地吃得一丝不剩，所以甲壳成长得又厚又坚硬。",
+        "zhHant": "由於會將獵物的硬殼和骨頭也都吃得乾乾淨淨一點不剩，所以牠的甲殼長得又厚又堅硬。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "虽然和在水中相比动作会变得迟缓，但是为了寻找猎物也会登上陆地活动。",
+        "zhHant": "雖然和水中相比動作會變得比較遲緩，但為了尋找獵物牠還是會在陸地上活動。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "原盖海龟",
+        "sprite": "564Tirtouga",
+        "types": [
+          "water",
+          "rock"
+        ],
+        "typeNames": [
+          "水",
+          "岩石"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "肋骨海龟",
+        "sprite": "565Carracosta",
+        "types": [
+          "water",
+          "rock"
+        ],
+        "typeNames": [
+          "水",
+          "岩石"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 37,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "565Carracosta Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 74,
+      "attack": 108,
+      "defense": 133,
+      "specialAttack": 83,
+      "specialDefense": 65,
+      "speed": 32
+    },
+    "baseStatTotal": 495,
+    "abilityPool": [
+      "坚硬岩石",
+      "结实",
+      "悠游自如"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "肋骨海龟",
+    "sourceName": "0565-carracosta.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

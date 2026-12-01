@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "pumpkaboo",
+  "nationalDex": 710,
+  "pageTitle": "南瓜精",
+  "names": {
+    "zh": "南瓜精",
+    "ja": "バケッチャ",
+    "en": "Pumpkaboo"
+  },
+  "category": "南瓜宝可梦",
+  "types": [
+    "ghost",
+    "grass"
+  ],
+  "typeNames": [
+    "幽灵",
+    "草"
+  ],
+  "heightM": 0.4,
+  "weightKg": 5,
+  "abilities": [
+    {
+      "name": "捡拾",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "察觉",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "不眠",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "不定形"
+  ],
+  "catchRate": 120,
+  "baseExperience": 67,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "南瓜精在外观上就像是现实的南瓜，但并非是普通的南瓜，而是被做成南瓜灯的南瓜，它的中心有两个孔，就好似南瓜灯一般，孔里明亮，宛如南瓜灯插上了蜡烛，但实际上南瓜精的头部在顶上类似茎叶的位置，下半身看起来像眼睛的地方只是它的拟态。",
+  "baseStats": {
+    "values": {
+      "hp": 44,
+      "attack": 66,
+      "defense": 70,
+      "specialAttack": 44,
+      "specialDefense": 55,
+      "speed": 56
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 335
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "南瓜的身体里有无法往生的灵魂。黄昏到来便开始活动。",
+        "zhHant": "無法升天的靈魂進入了南瓜。夕陽西下之時就會開始活動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "据说，为了让游荡的灵魂往生，会助其前往死者居住的世界。",
+        "zhHant": "據說會將徘徊的靈魂運往死者居住的世界以使其升天。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "南瓜的身体里有无法往生的灵魂。黄昏到来便开始活动。",
+        "zhHant": "無法升天的靈魂進入了南瓜。夕陽西下之時就會開始活動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "据说，为了让游荡的灵魂往生，会助其前往死者居住的世界。",
+        "zhHant": "據說會將徘徊的靈魂運往死者居住的世界以使其升天。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "在这个世界游荡的灵魂会被装到南瓜精的身体里，启程前往另一个世界。",
+        "zhHant": "在這個世界遊蕩的靈魂會被裝到南瓜精的身體裡，啟程前往另一個世界。",
+        "plain": "（普通尺寸）（小尺寸）（大尺寸）（特大尺寸）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "南瓜的洞里发出的光会催眠并控制看到它的人和宝可梦。",
+        "zhHant": "南瓜的洞裡發出的光會催眠並控制看到牠的人和寶可夢。",
+        "plain": "（普通尺寸）（小尺寸）（大尺寸）（特大尺寸）"
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "最近发现各类尺寸的南瓜精品种不同，不仅身体大小有别，带走的灵魂尺寸也有差异。",
+        "zhHant": "最近發現牠是不同的品種，不僅是身體大小不一樣，會帶走的靈魂的尺寸也不相同。",
+        "plain": "（中颗种）（小颗种）（大颗种）（巨颗种）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "南瓜精",
+        "sprite": "710Pumpkaboo",
+        "types": [
+          "ghost",
+          "grass"
+        ],
+        "typeNames": [
+          "幽灵",
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "南瓜怪人",
+        "sprite": "711Gourgeist",
+        "types": [
+          "ghost",
+          "grass"
+        ],
+        "typeNames": [
+          "幽灵",
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "pumpkaboo-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "幽灵般的南瓜精",
+      "levelText": "50",
+      "originalTrainer": "Spooky2014\nHorreur 2014\nTétrico 2014\nGrusel 2014\nTenebre 2014",
+      "games": "XY",
+      "region": "所有版本",
+      "period": "2014年10月1日~2014年10月31日",
+      "details": "巨颗种\n捡拾/察觉/不眠\n携带凸凸头盔",
+      "contextLabels": [
+        "幽灵",
+        "草"
+      ],
+      "fields": [
+        "幽灵般的南瓜精",
+        "50",
+        "Spooky2014\nHorreur 2014\nTétrico 2014\nGrusel 2014\nTenebre 2014",
+        "XY",
+        "所有版本",
+        "2014年10月1日~2014年10月31日",
+        "巨颗种\n捡拾/察觉/不眠\n携带凸凸头盔"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pumpkaboo-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ＰＣ的南瓜精",
+      "levelText": "50",
+      "originalTrainer": "ポケセン",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2015年10月10日~2015年11月1日",
+      "details": "巨颗种\n捡拾/察觉/不眠",
+      "contextLabels": [
+        "幽灵",
+        "草"
+      ],
+      "fields": [
+        "ＰＣ的南瓜精",
+        "50",
+        "ポケセン",
+        "XYORAS",
+        "日版",
+        "2015年10月10日~2015年11月1日",
+        "巨颗种\n捡拾/察觉/不眠"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "710Pumpkaboo.png",
+    "710Pumpkaboo Dream.png",
+    "710Pumpkaboo Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 44,
+      "attack": 66,
+      "defense": 70,
+      "specialAttack": 44,
+      "specialDefense": 55,
+      "speed": 56
+    },
+    "baseStatTotal": 335,
+    "abilityPool": [
+      "捡拾",
+      "察觉",
+      "不眠"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "南瓜精",
+    "sourceName": "0710-pumpkaboo.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

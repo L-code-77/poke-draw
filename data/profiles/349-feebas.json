@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "feebas",
+  "nationalDex": 349,
+  "pageTitle": "丑丑鱼",
+  "names": {
+    "zh": "丑丑鱼",
+    "ja": "ヒンバス",
+    "en": "Feebas"
+  },
+  "category": "鱼宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 0.6,
+  "weightKg": 7.4,
+  "abilities": [
+    {
+      "name": "悠游自如",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "迟钝",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "适应力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "龙"
+  ],
+  "catchRate": 255,
+  "baseExperience": 61,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "丑丑鱼的鳍是蓝色的，它的身体由土黃色和藍色為主、身上有些坑坑巴巴的，眼睛呈現呆滯的表情。它的鳍天生就破破烂烂的很不好看，外形长得实在太丑，以样子寒酸而闻名。",
+  "baseStats": {
+    "values": {
+      "hp": 20,
+      "attack": 15,
+      "defense": 20,
+      "specialAttack": 10,
+      "specialDefense": 55,
+      "speed": 80
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 200
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "因为它的鳍天生就破破烂烂的很不好看，所以是谁都不会去理睬的宝可梦。在海洋和河流里都能生活。",
+        "zhHant": "魚鰭天生就破破爛爛的很難看，是誰都不會理睬的寶可夢。在海洋與河川裡都能生活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "该宝可梦虽然身上破破烂烂的，但有着在哪都能生存的顽强生命力。不过它行动迟缓，很容易被捉住。",
+        "zhHant": "身體破破爛爛卻有著頑強的生命力，能夠在任何地方生存的寶可夢。但因為很遲鈍所以很容易就會被捉住。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "由于据说外表很难看，连研究者也很少关注牠。生存在有很多水草的水池中。"
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "栖息在有许多水草的水池里面。由于外形长得实在太丑，因此会培养牠的训练家似乎很少。"
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "以样子寒酸而闻名。尽管数量非常多，但还是会聚居在一处。",
+        "zhHant": "以樣子寒酸而聞名。雖然數量非常多，卻有著齊聚一處的習性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "什么都吃，所以可以在肮脏的河流或湖泊中生存。是谁也不会去关注的宝可梦。",
+        "zhHant": "什麼都吃，所以能在骯髒的河川或湖泊裡生存。是誰都不會去注意的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "虽然外表丑陋，但拥有顽强的生命力，只要少量的水就能存活。",
+        "zhHant": "雖然看起來弱小又醜陋，但擁有頑強的生命力，只要少量的水就能存活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "最寒酸的宝可梦。会大量聚集在水草众多的河底生活。",
+        "zhHant": "最寒酸的寶可夢。在有許多水草的河底群聚而居。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "虽然外表丑陋，但拥有顽强的生命力，只要少量的水就能存活。",
+        "zhHant": "雖然看起來弱小又醜陋，但擁有頑強的生命力，只要少量的水就能存活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "虽然外表丑陋，但拥有顽强的生命力，只要少量的水就能存活。",
+        "zhHant": "雖然看起來弱小又醜陋，但擁有頑強的生命力，只要少量的水就能存活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "什么都吃，所以可以在肮脏的河流或湖泊中生存。是谁也不会去关注的宝可梦。",
+        "zhHant": "什麼都吃，所以能在骯髒的河川或湖泊裡生存。是誰都不會去注意的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "最寒酸的宝可梦。会大量聚集在水草众多的河底生活。",
+        "zhHant": "最寒酸的寶可夢。在有許多水草的河底群聚而居。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "因为它的鳍天生就破破烂烂的很不好看，所以是谁都不会去理睬的宝可梦。在海洋和河流里都能生活。",
+        "zhHant": "魚鰭天生就破破爛爛的很難看，是誰都不會理睬的寶可夢。在海洋與河川裡都能生活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "该宝可梦虽然身上破破烂烂的，但有着在哪都能生存的顽强生命力。不过它行动迟缓，很容易被捉住。",
+        "zhHant": "身體破破爛爛卻有著頑強的生命力，能夠在任何地方生存的寶可夢。但因為很遲鈍所以很容易就會被捉住。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "即使在脏水里也完全不介意的强壮的宝可梦。但破破烂烂一副寒酸的样子，所以不受欢迎。",
+        "zhHant": "即使在髒水裡也毫不介意的堅強寶可夢。但那一副破破爛爛的寒酸樣子並不受到歡迎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "外表丑陋，所以不受欢迎。拥有惊人的生命力，因而成为了研究对象。",
+        "zhHant": "外表醜陋，所以不受歡迎。擁有驚人的生命力，因而成為了研究對象。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "因为破破烂烂的，谁也不要捉。因为看起来不好吃，也不会被当做猎物。结果就是，数量嗖嗖地增加起来。",
+        "zhHant": "因為破破爛爛的，誰也不會去捉牠。因為看起來很難吃，所以不會被當成獵物。於是數量就變得越來越多了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "因为长得寒碜，大多数人看都不看，但是有只收集丑丑鱼的收藏家。",
+        "zhHant": "因為長得很難看，大多數的人對牠毫無興趣。但也有專門收集醜醜魚的收藏家存在。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "外表丑陋，所以不受欢迎。拥有惊人的生命力，因而成为了研究对象。",
+        "zhHant": "外表醜陋，所以不受歡迎。擁有驚人的生命力，因而成為了研究對象。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "虽然外表丑陋，但拥有顽强的生命力，只要少量的水就能存活。",
+        "zhHant": "雖然看起來弱小又醜陋，但擁有頑強的生命力，只要少量的水就能存活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "以样子寒酸而闻名。尽管数量非常多，但还是会聚居在一处。",
+        "zhHant": "以樣子寒酸而聞名。雖然數量非常多，卻有著齊聚一處的習性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "什么都吃，所以可以在肮脏的河流或湖泊中生存。是谁也不会去关注的宝可梦。",
+        "zhHant": "什麼都吃，所以能在骯髒的河川或湖泊裡生存。是誰都不會去注意的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "即使在脏水里也完全不介意的强壮的宝可梦。但破破烂烂一副寒酸的样子，所以不受欢迎。",
+        "zhHant": "即使在髒水裡也毫不介意的堅強寶可夢。但那一副破破爛爛的寒酸樣子並不受到歡迎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "最寒酸的宝可梦。会大量聚集在水草众多的河底生活。",
+        "zhHant": "最寒酸的寶可夢。在有許多水草的河底群聚而居。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "以样子寒酸而闻名。尽管数量非常多，但还是会聚居在一处。",
+        "zhHant": "以樣子寒酸而聞名。雖然數量非常多，卻有著齊聚一處的習性。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "丑丑鱼",
+        "sprite": "349Feebas",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "美纳斯",
+        "sprite": "350Milotic",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Beautiful",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "feebas-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "株式會社新世界的醜醜魚",
+      "levelText": "5",
+      "originalTrainer": "신세게",
+      "games": "DPPt",
+      "region": "韩版",
+      "period": "2009年7月4日~2009年7月5日",
+      "details": "携带椰木果",
+      "contextLabels": [
+        "水",
+        "水"
+      ],
+      "fields": [
+        "株式會社新世界的醜醜魚",
+        "5",
+        "신세게",
+        "DPPt",
+        "韩版",
+        "2009年7月4日~2009年7月5日",
+        "携带椰木果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "feebas-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年8月1日~2020年8月5日\n2020年8月10日~2020年8月31日",
+      "details": null,
+      "contextLabels": [
+        "水",
+        "水",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年8月1日~2020年8月5日\n2020年8月10日~2020年8月31日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "349Feebas Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 20,
+      "attack": 15,
+      "defense": 20,
+      "specialAttack": 10,
+      "specialDefense": 55,
+      "speed": 80
+    },
+    "baseStatTotal": 200,
+    "abilityPool": [
+      "悠游自如",
+      "迟钝",
+      "适应力"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "丑丑鱼",
+    "sourceName": "0349-feebas.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "deerling",
+  "nationalDex": 585,
+  "pageTitle": "四季鹿",
+  "names": {
+    "zh": "四季鹿",
+    "ja": "シキジカ",
+    "en": "Deerling"
+  },
+  "category": "季节宝可梦",
+  "types": [
+    "normal",
+    "grass"
+  ],
+  "typeNames": [
+    "一般",
+    "草"
+  ],
+  "heightM": 0.6,
+  "weightKg": 19.5,
+  "abilities": [
+    {
+      "name": "叶绿素",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "食草",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "天恩",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 190,
+  "baseExperience": 67,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "粉红",
+  "summary": "四季鹿的外形类似于梅花鹿的幼鹿，牠的脸部、腹部與四肢都呈奶油黃色，牠拥有黑色的鼻子，牠头上有一朵五个花瓣的黄色的花，耳朵底部也呈黄色，身上拥有六个小黄点，毛皮下有一条黄色的斑纹，牠的蹄和鼻子一样也呈黑色，牠也拥有一条细而长的尾巴，而牠毛皮的顏色會隨著季節變化成粉色、綠色、黃色或灰色。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 60,
+      "defense": 50,
+      "specialAttack": 40,
+      "specialDefense": 50,
+      "speed": 75
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 335
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "体毛的颜色和香气会变得和山野间的草相同。一旦感受到敌意就会躲进草丛里。",
+        "zhHant": "體毛的顏色和香氣會變得與山野間的草相同。一旦感受到敵意就會躲進草叢裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "到了换季的时候，体毛和气味会发生变化。是告知季节的宝可梦。",
+        "zhHant": "到了季節交替之際，體毛與氣味就會產生變化。是通知季節來臨的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "不只是换季时，即使是气温和湿度的变化，身体颜色也会有稍稍改变。",
+        "zhHant": "不僅是換季之時，氣溫及濕度的改變也會讓體色發生些許變化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "不只是换季时，即使是气温和湿度的变化，身体颜色也会有稍稍改变。",
+        "zhHant": "不僅是換季之時，氣溫及濕度的改變也會讓體色發生些許變化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "到了换季的时候，体毛和气味会发生变化。是告知季节的宝可梦。",
+        "zhHant": "到了季節交替之際，體毛與氣味就會產生變化。是通知季節來臨的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "不只是换季时，即使是气温和湿度的变化，身体颜色也会有稍稍改变。",
+        "zhHant": "不僅是換季之時，氣溫及濕度的改變也會讓體色發生些許變化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "到了换季的时候，体毛和气味会发生变化。是告知季节的宝可梦。",
+        "zhHant": "到了季節交替之際，體毛與氣味就會產生變化。是通知季節來臨的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "气味会随着季节而改变，初春的气味略带甘甜，能使情绪稳定下来。",
+        "zhHant": "氣味會隨季節變遷而改變。初春的氣味略帶香甜，能使情緒穩定下來。",
+        "plain": "（春天的样子）（夏天的样子）（秋天的样子）（冬天的样子）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "虽然外形很可爱，却因为喜爱吃草木的新芽而被农民们疏远。",
+        "zhHant": "雖然長相可愛，卻因為喜歡吃草木長出的新芽而遭到農民們的疏遠。",
+        "plain": "（春天的样子）（夏天的样子）（秋天的样子）（冬天的样子）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "四季鹿",
+        "sprite": "585Deerling-Spring",
+        "types": [
+          "normal",
+          "grass"
+        ],
+        "typeNames": [
+          "一般",
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "萌芽鹿",
+        "sprite": "586Sawsbuck",
+        "types": [
+          "normal",
+          "grass"
+        ],
+        "typeNames": [
+          "一般",
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 34,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "585Deerling-Spring.png",
+    "585Deerling-Summer.png",
+    "585Deerling-Autumn.png",
+    "585Deerling-Winter.png",
+    "585Deerling-Autumn Dream.png",
+    "585Deerling-Autumn Dream 1.png",
+    "585Deerling-Spring Dream.png",
+    "585Deerling-Spring Dream 1.png",
+    "585Deerling-Summer Dream.png",
+    "585Deerling-Summer Dream 2.png",
+    "585Deerling-Winter Dream.png",
+    "585Deerling-Winter Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 60,
+      "defense": 50,
+      "specialAttack": 40,
+      "specialDefense": 50,
+      "speed": 75
+    },
+    "baseStatTotal": 335,
+    "abilityPool": [
+      "叶绿素",
+      "食草",
+      "天恩"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "四季鹿",
+    "sourceName": "0585-deerling.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

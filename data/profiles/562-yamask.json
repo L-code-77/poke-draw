@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "yamask",
+  "nationalDex": 562,
+  "pageTitle": "哭哭面具",
+  "names": {
+    "zh": "哭哭面具",
+    "ja": "デスマス",
+    "en": "Yamask"
+  },
+  "category": "魂宝可梦",
+  "types": [
+    "ghost"
+  ],
+  "typeNames": [
+    "幽灵"
+  ],
+  "heightM": 0.5,
+  "weightKg": 1.5,
+  "abilities": [
+    {
+      "name": "木乃伊",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物",
+    "不定形"
+  ],
+  "catchRate": 190,
+  "baseExperience": 61,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "黑",
+  "summary": "哭哭面具的身体由黑色组成，牠拥有大大的红色眼睛，眼睛的形状虽然看起来是圆形，但旁边还有个像眼泪的小圆形，牠的头部有几个突起，牠也拥有一对长长的双手，牠的手指只有三个，牠头部下的类似脚但更类似于尾巴的物体上拿着一个米色的面具。伽勒尔哭哭面具有着像是流眼泪的紫色眼睛，不过比目前已经发现的哭哭面具还多一个泪滴。伽勒尔哭哭面具的尾巴上挂着的并非面具而是一个印有某种图案的石板。",
+  "baseStats": {
+    "values": {
+      "hp": 38,
+      "attack": 30,
+      "defense": 85,
+      "specialAttack": 55,
+      "specialDefense": 65,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 303
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "拿着的面具是哭哭面具还是人类时的脸。偶尔会注视着面具哭泣。",
+        "zhHant": "拿著的面具是當牠還是人類時的臉的模樣。有時會看著面具哭泣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "从古代墓穴中埋葬的人的灵魂中诞生。持有过去的记忆。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "埋葬在墓穴里的人类灵魂变化而成的宝可梦。还残留着死前的记忆。",
+        "zhHant": "埋葬在墓穴裡的人類的靈魂變成的寶可夢。還留有死前的記憶。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "埋葬在墓穴里的人类灵魂变化而成的宝可梦。还残留着死前的记忆。",
+        "zhHant": "埋葬在墓穴裡的人類的靈魂變成的寶可夢。還留有死前的記憶。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "拿着的面具是哭哭面具还是人类时的脸。偶尔会注视着面具哭泣。",
+        "zhHant": "拿著的面具是當牠還是人類時的臉的模樣。有時會看著面具哭泣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "埋葬在墓穴里的人类灵魂变化而成的宝可梦。还残留着死前的记忆。",
+        "zhHant": "埋葬在墓穴裡的人類的靈魂變成的寶可夢。還留有死前的記憶。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "拿着的面具是哭哭面具还是人类时的脸。偶尔会注视着面具哭泣。",
+        "zhHant": "拿著的面具是當牠還是人類時的臉的模樣。有時會看著面具哭泣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "每天夜里都在遗迹中徘徊。据说它拿着的面具是它还是人类时的脸。",
+        "zhHant": "每天夜裡都在遺跡中徘徊。據說牠拿著的面具是牠還是人類時的臉。",
+        "plain": "（伽勒尔的样子）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "古代人的灵魂变成了宝可梦。为了寻找认得自己长相的人而在遗迹里徘徊。",
+        "zhHant": "古代人的靈魂變成了寶可夢。為了尋找認得自己長相的人而在遺跡裡徘徊。",
+        "plain": "（伽勒尔的样子）"
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "拿着的面具是哭哭面具还是人类时的脸。偶尔会注视着面具哭泣。",
+        "zhHant": "拿著的面具是當牠還是人類時的臉的模樣。有時會看著面具哭泣。",
+        "plain": "（伽勒尔的样子）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "哭哭面具",
+        "sprite": "562Yamask",
+        "types": [
+          "ghost"
+        ],
+        "typeNames": [
+          "幽灵"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "死神棺",
+        "sprite": "563Cofagrigus",
+        "types": [
+          "ghost"
+        ],
+        "typeNames": [
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 34,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "562Yamask.png",
+    "562Yamask-Galar.png",
+    "562Yamask Dream.png",
+    "562Yamask-Galar Dream.png",
+    "562Yamask-Galar Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 38,
+      "attack": 30,
+      "defense": 85,
+      "specialAttack": 55,
+      "specialDefense": 65,
+      "speed": 30
+    },
+    "baseStatTotal": 303,
+    "abilityPool": [
+      "木乃伊"
+    ],
+    "speciesTags": [
+      "regional-form"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "哭哭面具",
+    "sourceName": "0562-yamask.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

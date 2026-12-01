@@ -1,0 +1,327 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "snorunt",
+  "nationalDex": 361,
+  "pageTitle": "雪童子",
+  "names": {
+    "zh": "雪童子",
+    "ja": "ユキワラシ",
+    "en": "Snorunt"
+  },
+  "category": "雪笠宝可梦",
+  "types": [
+    "ice"
+  ],
+  "typeNames": [
+    "冰"
+  ],
+  "heightM": 0.7,
+  "weightKg": 16.8,
+  "abilities": [
+    {
+      "name": "精神力",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "冰冻之躯",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "心情不定",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "妖精",
+    "矿物"
+  ],
+  "catchRate": 190,
+  "baseExperience": 74,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "雪童子是小小的、黑色的宝可梦，牠有锥形的身体、圆形的手和双脚。牠有蓝色的眼睛和咧开的嘴。雪童子的身体覆盖着有橙色边缘的黄色锥形斗篷，斗篷的背面上有三个橙色的菱形斑块。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 50,
+      "defense": 50,
+      "specialAttack": 50,
+      "specialDefense": 50,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 300
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "该宝可梦生活在经常下雪的地方。在不下雪的春夏季节，会安静地生活在钟乳石洞的深处。",
+        "zhHant": "生活在多雪地帶的寶可夢。在不下雪的春夏季節，會安靜地生活在鐘乳石洞的深處。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "只靠吃雪和冰为生。有这样的传说，雪童子到访过的家会世代繁荣。",
+        "zhHant": "只靠吃冰雪為生。傳說中雪童子到訪過的家將會世代繁榮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "以5只左右为一群行动。在雪国里传说如果在半夜看到雪童子，早上起来就会积雪。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "据说雪童子造访过的家将会变得富裕。零下１００度也奈何不了它。",
+        "zhHant": "據說雪童子到訪過的家將會變得富有。對牠來說零下１００度根本不算什麼。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "在雪国有着这样的传说，雪童子所居住的人家会变得富有。",
+        "zhHant": "在雪國有著這樣的傳說，雪童子所居住的人家會變得富有。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "据说，好几只雪童子会聚集在大大的叶片底下，融洽地生活在一起。",
+        "zhHant": "據說，好幾隻雪童子會聚集在大大的樹葉底下，融洽地生活在一起。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "据说半夜出现的雪童子会带来大雪。靠吃雪和冰为生。",
+        "zhHant": "據說半夜出現的雪童子會帶來大雪。靠吃雪和冰維生。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "据说，好几只雪童子会聚集在大大的叶片底下，融洽地生活在一起。",
+        "zhHant": "據說，好幾隻雪童子會聚集在大大的樹葉底下，融洽地生活在一起。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "据说，好几只雪童子会聚集在大大的叶片底下，融洽地生活在一起。",
+        "zhHant": "據說，好幾隻雪童子會聚集在大大的樹葉底下，融洽地生活在一起。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "据说，好几只雪童子会聚集在大大的叶片底下，融洽地生活在一起。",
+        "zhHant": "據說，好幾隻雪童子會聚集在大大的樹葉底下，融洽地生活在一起。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "在雪国有着这样的传说，雪童子所居住的人家会变得富有。",
+        "zhHant": "在雪國有著這樣的傳說，雪童子所居住的人家會變得富有。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "该宝可梦生活在经常下雪的地方。在不下雪的春夏季节，会安静地生活在钟乳石洞的深处。",
+        "zhHant": "生活在多雪地帶的寶可夢。在不下雪的春夏季節，會安靜地生活在鐘乳石洞的深處。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "只靠吃雪和冰为生。有这样的传说，雪童子到访过的家会世代繁荣。",
+        "zhHant": "只靠吃冰雪為生。傳說中雪童子到訪過的家將會世代繁榮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "等发觉时，已在阿罗拉增多起来。据说，雪童子栖息过的家庭会子孙满堂家族繁荣。",
+        "zhHant": "不知不覺間已在阿羅拉增多起來。據說，有雪童子棲息的家庭會子孫滿堂家族繁榮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "只能在寒冷的土地上生存。即使在零下１００度的环境下也能充满活力地到处蹦蹦跳跳。",
+        "zhHant": "只能在寒冷的土地上生存。即使在零下１００度的環境下也能充滿活力地到處蹦蹦跳跳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "雪和冰是它的主要食物。在温暖的阿罗拉只能在限定的地方生存。",
+        "zhHant": "雪和冰是牠的主食。在溫暖的阿羅拉地區，牠只能在少數地方生存。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "寒冷地方的富人们，好像都会有小时候和雪童子一起玩的回忆。",
+        "zhHant": "寒冷地帶的有錢人們好像都有在小時候和雪童子一起玩的回憶。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "据说半夜出现的雪童子会带来大雪。靠吃雪和冰为生。",
+        "zhHant": "據說半夜出現的雪童子會帶來大雪。靠吃雪和冰維生。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "只能在寒冷的土地上生存。即使在零下１００度的环境下也能充满活力地到处蹦蹦跳跳。",
+        "zhHant": "只能在寒冷的土地上生存。即使在零下１００度的環境下也能充滿活力地到處蹦蹦跳跳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "在雪国有着这样的传说，雪童子所居住的人家会变得富有。",
+        "zhHant": "在雪國有著這樣的傳說，雪童子所居住的人家會變得富有。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "在刚开始降雪的时节现身。人们相信雪童子造访的家将会代代繁荣，因此有着将清水制成冰块供奉在门口的习俗。",
+        "zhHant": "在初開始降雪的時節現身。人們相信雪童子造訪的家將會代代繁榮，因而有著將清水製成冰塊供奉在門口的習俗。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "据说，好几只雪童子会聚集在大大的叶片底下，融洽地生活在一起。",
+        "zhHant": "據說，好幾隻雪童子會聚集在大大的樹葉底下，融洽地生活在一起。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "据说雪童子造访过的家将会变得富裕。零下１００度也奈何不了它。",
+        "zhHant": "據說雪童子到訪過的家將會變得富有。對牠來說零下１００度根本不算什麼。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "在雪国有着这样的传说，雪童子所居住的人家会变得富有。",
+        "zhHant": "在雪國有著這樣的傳說，雪童子所居住的人家會變得富有。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "雪童子",
+        "sprite": "361Snorunt",
+        "types": [
+          "ice"
+        ],
+        "typeNames": [
+          "冰"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "冰鬼护",
+        "sprite": "362Glalie",
+        "types": [
+          "ice"
+        ],
+        "typeNames": [
+          "冰"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 42,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "361Snorunt Dream.png",
+    "361Snorunt Dream 1.png",
+    "361Snorunt Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 50,
+      "defense": 50,
+      "specialAttack": 50,
+      "specialDefense": 50,
+      "speed": 50
+    },
+    "baseStatTotal": 300,
+    "abilityPool": [
+      "精神力",
+      "冰冻之躯",
+      "心情不定"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "雪童子",
+    "sourceName": "0361-snorunt.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

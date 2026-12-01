@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "litleo",
+  "nationalDex": 667,
+  "pageTitle": "小狮狮",
+  "names": {
+    "zh": "シシコ",
+    "ja": "シシコ",
+    "en": "Litleo"
+  },
+  "category": "幼狮宝可梦",
+  "types": [
+    "fire",
+    "normal"
+  ],
+  "typeNames": [
+    "火",
+    "一般"
+  ],
+  "heightM": 0.6,
+  "weightKg": 13.5,
+  "abilities": [
+    {
+      "name": "斗争心",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "紧张感",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "自信过度",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 220,
+  "baseExperience": 74,
+  "eggCycles": 20,
+  "genderCode": 223,
+  "color": "褐",
+  "summary": "小狮狮是一种深褐色的狮子宝可梦。它的脸部、耳朵、脚掌和尾巴末端的一簇毛是浅棕色的。小狮狮的鼻子和头上的火焰般的毛发都是鲜艳的红色，尾巴端是一团类似勾玉或者蝎子尾巴的浅色毛发。",
+  "baseStats": {
+    "values": {
+      "hp": 62,
+      "attack": 50,
+      "defense": 58,
+      "specialAttack": 73,
+      "specialDefense": 54,
+      "speed": 72
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 369
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "面对的对手越强大，鬃毛的温度就变得越高，全身都充满了力量。",
+        "zhHant": "越是面對強大的對手，鬃毛的溫度就會變得越高，讓全身充滿力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "为了变强而开始离开群体，独自生活。血气旺盛，很冲动。",
+        "zhHant": "為了變強而離開群體獨自生活。血氣方剛，十分衝動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "面对的对手越强大，鬃毛的温度就变得越高，全身都充满了力量。",
+        "zhHant": "越是面對強大的對手，鬃毛的溫度就會變得越高，讓全身充滿力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "为了变强而开始离开群体，独自生活。血气旺盛，很冲动。",
+        "zhHant": "為了變強而離開群體獨自生活。血氣方剛，十分衝動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "小时候会与伙伴们群居生活。一旦自己能捕猎后，就会被赶出群体独立生活。",
+        "zhHant": "小時候會和夥伴們群居在一起，當成長到能自己捕捉獵物之後，就會被趕出群體獨立生活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "血气方刚且好奇心旺盛。如果生气或是开始战斗，短短的鬃毛就会变热。",
+        "zhHant": "血氣方剛且好奇心旺盛。當牠生氣或是開始戰鬥時，短短的鬃毛就會變熱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "年幼时会由雌性的火炎狮来教导它如何狩猎，等到长大后就会离群索居。",
+        "zhHant": "年幼時雌性的火炎獅會教導自己如何狩獵，長大後就會離群索居。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "小狮狮会通过与强敌战斗来锻炼身心。越多的锻炼能使它鬃毛的温度变得越高。",
+        "zhHant": "小獅獅會透過與強敵戰鬥來鍛鍊身心。越多的鍛鍊能使牠的鬃毛溫度變得越高。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "为了变强而开始离开群体，独自生活。血气旺盛，很冲动。",
+        "zhHant": "為了變強而離開群體獨自生活。血氣方剛，十分衝動。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小狮狮",
+        "sprite": "667Litleo",
+        "types": [
+          "fire",
+          "normal"
+        ],
+        "typeNames": [
+          "火",
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "火炎狮",
+        "sprite": "668Pyroar",
+        "types": [
+          "fire",
+          "normal"
+        ],
+        "typeNames": [
+          "火",
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "667Litleo Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 62,
+      "attack": 50,
+      "defense": 58,
+      "specialAttack": 73,
+      "specialDefense": 54,
+      "speed": 72
+    },
+    "baseStatTotal": 369,
+    "abilityPool": [
+      "斗争心",
+      "紧张感",
+      "自信过度"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "小狮狮",
+    "sourceName": "0667-litleo.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

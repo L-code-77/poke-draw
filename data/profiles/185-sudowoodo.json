@@ -1,0 +1,350 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "sudowoodo",
+  "nationalDex": 185,
+  "pageTitle": "树才怪",
+  "names": {
+    "zh": "树才怪",
+    "ja": "ウソッキー",
+    "en": "Sudowoodo"
+  },
+  "category": "模仿宝可梦",
+  "types": [
+    "rock"
+  ],
+  "typeNames": [
+    "岩石"
+  ],
+  "heightM": 1.2,
+  "weightKg": 38,
+  "abilities": [
+    {
+      "name": "结实",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "坚硬脑袋",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "胆怯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 65,
+  "baseExperience": 135,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "树才怪的外型類似灌木樹木，腹部有五个黄色斑点。它的每只手上有三个绿色的指。和雄性相比，雌性树才怪頭上的枝更小。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 100,
+      "defense": 115,
+      "specialAttack": 30,
+      "specialDefense": 65,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 410
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "总是伪装成树的样子。身体构造比起植物来，好像更接近石头或岩石一类的东西。",
+        "zhHant": "總是偽裝成樹的樣子。身體構造比起植物來，好像更接近石頭或岩石之類的東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "为了不被袭击会模仿树的样子。很讨厌水，所以下雨后，不知什么时候就会消失。",
+        "zhHant": "為了不被襲擊而模仿樹的樣子。很討厭水，所以一開始下雨就會在不知不覺間消失無蹤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "如果在没风的日子看见树在摇摆，那就是树才怪。据说在下雨时会躲起来。",
+        "zhHant": "如果在沒風的日子看見樹在搖擺，那就是樹才怪。據說在下雨時會躲起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "为了不被敌人袭击会伪装成树的样子。因为双手一年到头都是绿色，所以冬天时立刻就会被发现是冒牌货。",
+        "zhHant": "為了不被敵人襲擊而偽裝成樹的樣子。因為雙手一年到頭都是綠色，所以冬天時立刻就會被發現是冒牌貨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "总是伪装成树的样子。身体构造比起植物来，好像更接近石头或岩石一类的东西。",
+        "zhHant": "總是偽裝成樹的樣子。身體構造比起植物來，好像更接近石頭或岩石之類的東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "为了不被袭击会模仿树的样子。很讨厌水，所以下雨后，不知什么时候就会消失。",
+        "zhHant": "為了不被襲擊而模仿樹的樣子。很討厭水，所以一開始下雨就會在不知不覺間消失無蹤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "虽然身体看上去像树木，但其实更接近石头或岩石。对水完全没有抵抗力。",
+        "zhHant": "看起來像是樹木的身體，實際上更接近石頭或岩石。對水完全沒有抵抗力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "会伪装成树的样子站在路边，如果天上开始下雨，就会在不知不觉间消失不见。",
+        "zhHant": "總是偽裝成樹的樣子站在路邊。只要一開始下雨，就會在不知不覺間消失無蹤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "为了不受到攻击而一直模仿成树的样子。但因为怕水，所以只要下雨就会逃得无影无踪。",
+        "zhHant": "為了不讓自己受到攻擊，而不停模仿著樹的樣子，但因為很怕水，所以一下起雨就會逃得無影無蹤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "总是伪装成树的样子。身体构造比起植物来，好像更接近石头或岩石一类的东西。",
+        "zhHant": "總是偽裝成樹的樣子。身體構造比起植物來，好像更接近石頭或岩石之類的東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "为了不被袭击会模仿树的样子。很讨厌水，所以下雨后，不知什么时候就会消失。",
+        "zhHant": "為了不被襲擊而模仿樹的樣子。很討厭水，所以一開始下雨就會在不知不覺間消失無蹤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "为了不受到攻击而一直模仿成树的样子。但因为怕水，所以只要下雨就会逃得无影无踪。",
+        "zhHant": "為了不讓自己受到攻擊，而不停模仿著樹的樣子，但因為很怕水，所以一下起雨就會逃得無影無蹤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "为了不受到攻击而一直模仿成树的样子。但因为怕水，所以只要下雨就会逃得无影无踪。",
+        "zhHant": "為了不讓自己受到攻擊，而不停模仿著樹的樣子，但因為很怕水，所以一下起雨就會逃得無影無蹤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "总是伪装成树的样子。身体构造比起植物来，好像更接近石头或岩石一类的东西。",
+        "zhHant": "總是偽裝成樹的樣子。身體構造比起植物來，好像更接近石頭或岩石之類的東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "为了不被袭击会模仿树的样子。很讨厌水，所以下雨后，不知什么时候就会消失。",
+        "zhHant": "為了不被襲擊而模仿樹的樣子。很討厭水，所以一開始下雨就會在不知不覺間消失無蹤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "为了不被敌人袭击会伪装成树的样子。因为双手一年到头都是绿色，所以冬天时立刻就会被发现是冒牌货。",
+        "zhHant": "為了不被敵人襲擊而偽裝成樹的樣子。因為雙手一年到頭都是綠色，所以冬天時立刻就會被發現是冒牌貨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "为了不被袭击而模仿成树木的样子，但如果被讨厌的水泼到，就会慌慌张张地逃走。",
+        "zhHant": "為了不被襲擊而模仿成樹木的樣子，但如果被討厭的水潑到，就會慌慌張張地逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "在老年人当中很受欢迎。听说绿色的部分越大，爱好者们的评价就越高。",
+        "zhHant": "很受以老年人為中心的人們歡迎。聽說綠色的部分越大，愛好者們的評價就越高。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "很受老年人喜爱，甚至还有关于它的专门杂志。它的爱好者很讲究它手臂的长度和角度。",
+        "zhHant": "很受老人家喜愛，甚至有關於牠的專門雜誌。愛好者特別講究牠的手臂長度和角度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "它之所以会有柔软又结实的手臂，是因为在长期摆出同样姿势的过程中得到了锻炼。",
+        "zhHant": "牠那柔韌又強壯的手臂，是因為長期擺著同樣姿勢而獲得的鍛鍊成果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "如果在没风的日子看见树在摇摆，那就是树才怪。据说在下雨时会躲起来。",
+        "zhHant": "如果在沒風的日子看見樹在搖擺，那就是樹才怪。據說在下雨時會躲起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "为了不被袭击会模仿树的样子。很讨厌水，所以下雨后，不知什么时候就会消失。",
+        "zhHant": "為了不被襲擊而模仿樹的樣子。很討厭水，所以一開始下雨就會在不知不覺間消失無蹤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "虽然身体看上去像树木，但其实更接近石头或岩石。对水完全没有抵抗力。",
+        "zhHant": "看起來像是樹木的身體，實際上更接近石頭或岩石。對水完全沒有抵抗力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "会伪装成树的样子站在路边，如果天上开始下雨，就会在不知不觉间消失不见。",
+        "zhHant": "總是偽裝成樹的樣子站在路邊。只要一開始下雨，就會在不知不覺間消失無蹤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "伪装成树木，却连幼童也难以骗过。体表并非树皮，触感仿若岩石。值得一提的是，此宝可梦极其怕水。",
+        "zhHant": "偽裝成樹木，卻連幼童也難以騙過。體表並非樹皮，觸感彷若岩石。值得一提的是，此寶可夢極其怕水。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "总是伪装成树的样子。身体构造比起植物来，好像更接近石头或岩石一类的东西。",
+        "zhHant": "總是偽裝成樹的樣子。身體構造比起植物來，好像更接近石頭或岩石之類的東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "为了不受到攻击而一直模仿成树的样子。但因为怕水，所以只要下雨就会逃得无影无踪。",
+        "zhHant": "為了不讓自己受到攻擊，而不停模仿著樹的樣子，但因為很怕水，所以一下起雨就會逃得無影無蹤。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Incense",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "盆才怪",
+        "sprite": "438Bonsly",
+        "types": [
+          "rock"
+        ],
+        "typeNames": [
+          "岩石"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "树才怪",
+        "sprite": "185Sudowoodo",
+        "types": [
+          "rock"
+        ],
+        "typeNames": [
+          "岩石"
+        ],
+        "evolutionMethod": {
+          "type": "Move",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "185Sudowoodo Dream.png",
+    "185Sudowoodo Dream 1.png",
+    "185Sudowoodo Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 100,
+      "defense": 115,
+      "specialAttack": 30,
+      "specialDefense": 65,
+      "speed": 30
+    },
+    "baseStatTotal": 410,
+    "abilityPool": [
+      "结实",
+      "坚硬脑袋",
+      "胆怯"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "树才怪",
+    "sourceName": "0185-sudowoodo.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

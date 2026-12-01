@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "nihilego",
+  "nationalDex": 793,
+  "pageTitle": "虚吾伊德",
+  "names": {
+    "zh": "虛吾伊德",
+    "ja": "ウツロイド",
+    "en": "Nihilego"
+  },
+  "category": "寄生宝可梦",
+  "types": [
+    "rock",
+    "poison"
+  ],
+  "typeNames": [
+    "岩石",
+    "毒"
+  ],
+  "heightM": 1.2,
+  "weightKg": 55.5,
+  "abilities": [
+    {
+      "name": "异兽提升",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 45,
+  "baseExperience": 114,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "白",
+  "summary": "虛吾伊德是究極異獸的一种，代号为「ＵＢ０１：寄生物」。虛吾伊德有着类似铃形水母的身体。半透明的上伞面周围环绕着一些白色的六角星标记，波浪形的伞缘呈亮蓝色。它的触须呈胶状，整体形状接近于人形。几条触须交织在一起形成披风或长发的外观，四条较短的触须则类似于较短的头发和手臂，而两条长长的触须则构成人形的腿部。它的身体是由像是玻璃的物质所构成的，可是经常产生变化，没有固定的形态。",
+  "baseStats": {
+    "values": {
+      "hp": 109,
+      "attack": 53,
+      "defense": 47,
+      "specialAttack": 127,
+      "specialDefense": 131,
+      "speed": 103
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 570
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "被谜团包围的究极异兽的一种。有人目击了街上的人们被寄生后暴走起来的样子。",
+        "zhHant": "是充滿謎團的ＵＢ的一種。有人曾目擊到走在街上的路人被寄生後暴走的模樣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "究极异兽中的一种。是否有自主意识尚不清楚，但时不时会展现少女般的姿态。",
+        "zhHant": "ＵＢ的一種。是否有自主意識尚不清楚，但不時會展現少女般的姿態。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "是被称为究极异兽的其他世界的生命体。被认为拥有强力的神经毒素。",
+        "zhHant": "被稱為究極異獸，是來自其他世界的生命體。被認為擁有強烈的神經毒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "从究极之洞出现，来到这个世界。好像会寄生在宝可梦或人类的身上生存下去。",
+        "zhHant": "從究極之洞中現身來到這個世界。似乎會靠寄生在寶可夢或人類身上來生存。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "虚吾伊德",
+        "sprite": "793Nihilego",
+        "types": [
+          "rock",
+          "poison"
+        ],
+        "typeNames": [
+          "岩石",
+          "毒"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "793Nihilego Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 109,
+      "attack": 53,
+      "defense": 47,
+      "specialAttack": 127,
+      "specialDefense": 131,
+      "speed": 103
+    },
+    "baseStatTotal": 570,
+    "abilityPool": [
+      "异兽提升"
+    ],
+    "speciesTags": [
+      "ultra-beast"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "虚吾伊德",
+    "sourceName": "0793-nihilego.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

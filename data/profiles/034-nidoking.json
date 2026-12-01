@@ -1,0 +1,354 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "nidoking",
+  "nationalDex": 34,
+  "pageTitle": "尼多王",
+  "names": {
+    "zh": "尼多王",
+    "ja": "ニドキング",
+    "en": "Nidoking"
+  },
+  "category": "钻锥宝可梦",
+  "types": [
+    "poison",
+    "ground"
+  ],
+  "typeNames": [
+    "毒",
+    "地面"
+  ],
+  "heightM": 1.4,
+  "weightKg": 62,
+  "abilities": [
+    {
+      "name": "毒刺",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "斗争心",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "强行",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 195,
+  "eggCycles": 20,
+  "genderCode": 0,
+  "color": "紫",
+  "summary": "尼多王是紫色的，身上没有斑点，只有胸腹部为白色。像石头一样坚硬的皮肤以及长长的毒角是它的特征。它耳朵的边缘有小而尖的刺，耳朵内部是绿色的。它下颚的每一侧上有五个齿，第五颗为长獠牙。它的眼睛的形状是三角形，黑眼珠白瞳仁。尼多王的后背从颈部到尾部长有一排粗大的尖刺。牠的尾巴有几个细条纹装饰。尼多王的前爪是三趾的，牠的后肢只有一个单一的大型蹄状趾。尼多王只有雄性，牠的雌性对应宝可梦是尼多后。",
+  "baseStats": {
+    "values": {
+      "hp": 81,
+      "attack": 102,
+      "defense": 77,
+      "specialAttack": 85,
+      "specialDefense": 75,
+      "speed": 85
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 505
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "像石头一样坚硬的皮肤以及长长的角是它的特征。角上有毒需要注意。",
+        "zhHant": "像石頭一樣堅硬的皮膚，以及長長的角是牠的特徵。必須注意的是角上有毒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "它用強而有力的尾巴來橫掃、緊纏獵物，使之骨頭碎裂。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "通过活用自己钢一般坚硬的皮肤来使出强力的撞击。它的犄角坚硬得能够刺穿钻石。",
+        "zhHant": "會利用全身鋼鐵般的皮膚，使出威力強大的撞擊。頭上的角連鑽石也能穿透。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "當敵人因為牠揮舞過來的碩大的尾巴，而感到畏縮時，牠便用強壯的身軀去撞擊對方。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "粗大且充滿力量的尾巴一旦勒住敵人時，就能輕鬆折斷對方的脊椎。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "以可以一往无前进攻的巨大手足和尾巴而自豪。擅长近身战。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "粗尾巴的挥击有着能将坚固铁塔都折断的惊人破坏力。一旦陷入狂暴就拿它没办法了。",
+        "zhHant": "粗壯的尾巴揮出的一擊有著能將堅固鐵塔折斷的驚人破壞力。一旦鬧了起來就無人能擋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "像石头一样坚硬的皮肤以及长长的角是它的特征。角上有毒需要注意。",
+        "zhHant": "像石頭一樣堅硬的皮膚，以及長長的角是牠的特徵。必須注意的是角上有毒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "它用強而有力的尾巴來橫掃、緊纏獵物，使之骨頭碎裂。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "尾巴只要一击就能将电线杆像折火柴棍一样折成两段。",
+        "zhHant": "尾巴揮出的一擊能將電線桿像火柴棒一樣折成兩段。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "當敵人因為牠揮舞過來的碩大的尾巴，而感到畏縮時，牠便用強壯的身軀去撞擊對方。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "粗大且充滿力量的尾巴一旦勒住敵人時，就能輕鬆折斷對方的脊椎。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "尾巴只要一击就能将电线杆像折火柴棍一样折成两段。",
+        "zhHant": "尾巴揮出的一擊能將電線桿像火柴棒一樣折成兩段。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "尾巴只要一击就能将电线杆像折火柴棍一样折成两段。",
+        "zhHant": "尾巴揮出的一擊能將電線桿像火柴棒一樣折成兩段。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "像石头一样坚硬的皮肤以及长长的角是它的特征。角上有毒需要注意。",
+        "zhHant": "像石頭一樣堅硬的皮膚，以及長長的角是牠的特徵。必須注意的是角上有毒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "尾巴能一击将电线杆像折火柴棍一样折成两段。",
+        "zhHant": "尾巴揮出的一擊能將電線桿像火柴棒一樣折成兩段。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "粗尾巴的挥击有着能将坚固铁塔都折断的惊人破坏力。一旦陷入狂暴就拿它没办法了。",
+        "zhHant": "粗壯的尾巴揮出的一擊有著能將堅固鐵塔折斷的驚人破壞力。一旦鬧了起來就無人能擋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "通过活用自己钢一般坚硬的皮肤来使出强力的撞击。它的犄角坚硬得能够刺穿钻石。",
+        "zhHant": "會利用全身鋼鐵般的皮膚，使出威力強大的撞擊。頭上的角連鑽石也能穿透。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "虽然一旦大闹起来便会令人束手无措，但在长年一起生活的尼多后面前却会露出温和的一面。",
+        "zhHant": "一旦大鬧起來就無人能擋，但在長年相伴的尼多后面前則會露出溫和的表情。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "以力量为傲的宝可梦。用自己的粗尾巴和连钻石都能击碎的角，豪爽地战斗。",
+        "zhHant": "以力氣為傲的寶可夢。會善用粗壯的尾巴和連鑽石也能擊碎的角，豪邁地戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "尾巴只要一击就能将电线杆像折火柴棍一样折成两段。",
+        "zhHant": "尾巴揮出的一擊能將電線桿像火柴棒一樣折成兩段。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "尼多朗",
+        "sprite": "032Nidoran♂",
+        "types": [
+          "poison"
+        ],
+        "typeNames": [
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "尼多力诺",
+        "sprite": "033Nidorino",
+        "types": [
+          "poison"
+        ],
+        "typeNames": [
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "尼多王",
+        "sprite": "034Nidoking",
+        "types": [
+          "poison",
+          "ground"
+        ],
+        "typeNames": [
+          "毒",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "nidoking-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "阪木的尼多王#活动赠送宝可梦|阪木的尼多王",
+      "levelText": "68",
+      "originalTrainer": "サカキ",
+      "games": "USUM",
+      "region": "所有版本",
+      "period": "2018年1月20日~2018年3月11日",
+      "details": "雄性",
+      "contextLabels": [
+        "毒",
+        "地面"
+      ],
+      "fields": [
+        "阪木的尼多王#活动赠送宝可梦|阪木的尼多王",
+        "68",
+        "サカキ",
+        "USUM",
+        "所有版本",
+        "2018年1月20日~2018年3月11日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "034Nidoking Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 81,
+      "attack": 102,
+      "defense": 77,
+      "specialAttack": 85,
+      "specialDefense": 75,
+      "speed": 85
+    },
+    "baseStatTotal": 505,
+    "abilityPool": [
+      "毒刺",
+      "斗争心",
+      "强行"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "尼多王",
+    "sourceName": "0034-nidoking.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

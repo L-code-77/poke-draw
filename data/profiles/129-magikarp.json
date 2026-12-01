@@ -1,0 +1,584 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "magikarp",
+  "nationalDex": 129,
+  "pageTitle": "鲤鱼王",
+  "names": {
+    "zh": "鲤鱼王",
+    "ja": "コイキング",
+    "en": "Magikarp"
+  },
+  "category": "鱼宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 0.9,
+  "weightKg": 10,
+  "abilities": [
+    {
+      "name": "悠游自如",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "胆怯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中2",
+    "龙"
+  ],
+  "catchRate": 255,
+  "baseExperience": 20,
+  "eggCycles": 5,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "鲤鱼王的身体是红色的而且非常坚硬，牠有两根像鲶鱼一样的长丝长在口边。它的背鳍和腹鳍的形状看起来像王冠。雄性鲤鱼王的胡须为黄色，雌性鲤鱼王的则是白色的。",
+  "baseStats": {
+    "values": {
+      "hp": 20,
+      "attack": 10,
+      "defense": 55,
+      "specialAttack": 15,
+      "specialDefense": 20,
+      "speed": 80
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 200
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "力量和速度几乎都不行。是世界上最弱最可怜的宝可梦。",
+        "zhHant": "力量和速度都不太行。是世界上最弱最可憐的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "很久以前的鲤鱼王好像要比现在强上一些。但是现在却弱得可怜。",
+        "zhHant": "很久以前的鯉魚王好像比現在強上一些。但是現在卻弱得可憐。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "因靠不住而出名的宝可梦。海里、河里、池子里、还有水洼里……它们会在各种地方游来游去。",
+        "zhHant": "以靠不住而聞名的寶可夢。不管是海、河、池塘或水窪，都能看見牠們在裡頭游來游去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "没力量的可怜宝可梦。即使偶尔跳得比较高，也只能勉强超过2米。",
+        "zhHant": "沒力量的可憐寶可夢。偶爾跳得比較高時，也只是勉強高過2公尺而已。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "总之就是跳，无意义地跳，跳的时候会被飞来的比比鸟之流给抓住。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "又弱又可怜的宝可梦。在水流比较快的地方只能任凭自己被水冲走。",
+        "zhHant": "又弱又可憐的寶可夢。在水流比較快的地方，只能任憑自己被水沖走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "只会跳来跳去的可怜宝可梦。甚至还有研究者调查过它为什么会跳。总之它就是跳啊、跳啊、不停地跳啊。",
+        "zhHant": "除了彈跳什麼都不會的可憐寶可夢。成天只會跳啊跳個不停，甚至有研究者調查牠為什麼要跳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "虽然只会一直地跳，无法尽力战斗的它被认为很弱，但它却是能在任何污水里生活的顽强宝可梦。",
+        "zhHant": "雖然只會一直跳而無法好好戰鬥的牠被認為很弱，但其實牠是一種不管在多髒的水中都能生活的頑強寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "由于游泳力气太弱会被冲走。看一眼流水停滞的地方，里面堆满了被冲走的鲤鱼王。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "力量和速度几乎都不行。是世界上最弱最可怜的宝可梦。",
+        "zhHant": "力量和速度都不太行。是世界上最弱最可憐的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "很久以前的鲤鱼王好像要比现在强上一些。但是现在却弱得可怜。",
+        "zhHant": "很久以前的鯉魚王好像比現在強上一些。但是現在卻弱得可憐。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "谁也说不清为什么被称为世界最弱的鲤鱼王能够存活至今。",
+        "zhHant": "沒人知道為何被稱為全世界最弱的鯉魚王能夠存活至今。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "在水流很缓的河川也无法逆流而上，只能被水冲走。不知为何总是跳个不停。",
+        "zhHant": "連在水流緩慢的河川也無法逆流而上，只能被水沖走。不知為何總是跳個不停。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "活了很久的鲤鱼王可以一跳就翻过大山，但招式的威力却还是那么弱。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "没力量的可怜宝可梦。即使偶尔跳得比较高，也只能勉强超过2米。",
+        "zhHant": "沒力量的可憐寶可夢。偶爾跳得比較高時，也只是勉強高過2公尺而已。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "总之就是跳，无意义地跳，跳的时候会被飞来的比比鸟之流给抓住。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "活了很久的鲤鱼王可以一跳就翻过大山，但招式的威力却还是那么弱。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "活了很久的鲤鱼王可以一跳就翻过大山，但招式的威力却还是那么弱。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "力量和速度几乎都不行。是世界上最弱最可怜的宝可梦。",
+        "zhHant": "力量和速度都不太行。是世界上最弱最可憐的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "很久以前的鲤鱼王好像要比现在强上一些。但是现在却弱得可怜。",
+        "zhHant": "很久以前的鯉魚王好像比現在強上一些。但是現在卻弱得可憐。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "只会跳来跳去的可怜宝可梦。甚至还有研究者调查过它为什么会跳。总之它就是跳啊、跳啊、不停地跳啊。",
+        "zhHant": "除了彈跳什麼都不會的可憐寶可夢。成天只會跳啊跳個不停，甚至有研究者調查牠為什麼要跳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "虽然只会一直地跳，无法尽力战斗的它被认为很弱，但它却是能在任何污水里生活的顽强宝可梦。",
+        "zhHant": "雖然只會一直跳而無法好好戰鬥的牠被認為很弱，但其實牠是一種不管在多髒的水中都能生活的頑強寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "力量很弱，派不上用场，但就只有繁殖力惊人。多得简直要看腻了。",
+        "zhHant": "力量很弱，派不上用場，只有繁殖力異常驚人。多得簡直要看膩了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "因为胡乱跃起，马上就被袭击了，但据说多亏了鲤鱼王，大多数宝可梦都能活得更久。",
+        "zhHant": "因為胡亂躍起，總是馬上就被襲擊。但據說多虧了鯉魚王，大多數寶可夢都能活得更久。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "在非常遥远的过去，它还是十分强大的，但随着时间的推移，它变得越来越弱，越来越弱了。",
+        "zhHant": "在遙遠的過去實力還算強大，但隨著時光的流轉，牠變得越來越弱了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "生命力顽强，即便在污水中也毫不在意。生活在世界各地的水边。",
+        "zhHant": "生命力頑強，即使待在污水中也不怕。棲息在世界各地的水邊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "因靠不住而出名的宝可梦。海里、河里、池子里、还有水洼里……它们会在各种地方游来游去。",
+        "zhHant": "以靠不住而聞名的寶可夢。不管是海、河、池塘或水窪，都能看見牠們在裡頭游來游去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "力量和速度几乎都不行。是世界上最弱最可怜的宝可梦。",
+        "zhHant": "力量和速度都不太行。是世界上最弱最可憐的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "又弱又可怜的宝可梦。在水流比较快的地方只能任凭自己被水冲走。",
+        "zhHant": "又弱又可憐的寶可夢。在水流比較快的地方，只能任憑自己被水沖走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "谁也说不清为什么被称为世界最弱的鲤鱼王能够存活至今。",
+        "zhHant": "沒人知道為何被稱為全世界最弱的鯉魚王能夠存活至今。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "在水流很缓的河川也无法逆流而上，只能被水冲走。不知为何总是跳个不停。",
+        "zhHant": "連在水流緩慢的河川也無法逆流而上，只能被水沖走。不知為何總是跳個不停。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "身体孱弱，心智驽钝，唯独生命力十分强劲，不惧浊水。故在所有地域都能发现其踪迹。",
+        "zhHant": "身體孱弱，心智駑鈍。唯獨生命力十分強勁，不懼濁水，故在所有地域都能發現其蹤跡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "没力量的可怜宝可梦。即使偶尔跳得比较高，也只能勉强超过2米。",
+        "zhHant": "沒力量的可憐寶可夢。偶爾跳得比較高時，也只是勉強高過2公尺而已。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "很久以前的鲤鱼王好像要比现在强上一些。但是现在却弱得可怜。",
+        "zhHant": "很久以前的鯉魚王好像比現在強上一些。但是現在卻弱得可憐。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "力量和速度几乎都不行。是世界上最弱最可怜的宝可梦。",
+        "zhHant": "力量和速度都不太行。是世界上最弱最可憐的寶可夢。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "鲤鱼王",
+        "sprite": "129Magikarp",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "暴鲤龙",
+        "sprite": "130Gyarados",
+        "types": [
+          "water",
+          "flying"
+        ],
+        "typeNames": [
+          "水",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "magikarp-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦发烧友俱乐部的鲤鱼王",
+      "levelText": "4\n5\n5\n6\n7",
+      "originalTrainer": "りゅうた\nナナ\nウッツ－\nルイルイθ\nノリィ♪",
+      "games": "DP",
+      "region": "日版",
+      "period": "2007年2月14日",
+      "details": "雄性，携带甜蜜邮件\n雌性，携带甜蜜邮件\n雄性，携带甜蜜邮件\n雌性，携带甜蜜邮件\n雌性，携带甜蜜邮件",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "宝可梦发烧友俱乐部的鲤鱼王",
+        "4\n5\n5\n6\n7",
+        "りゅうた\nナナ\nウッツ－\nルイルイθ\nノリィ♪",
+        "DP",
+        "日版",
+        "2007年2月14日",
+        "雄性，携带甜蜜邮件\n雌性，携带甜蜜邮件\n雄性，携带甜蜜邮件\n雌性，携带甜蜜邮件\n雌性，携带甜蜜邮件"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "magikarp-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "名古屋宝可梦中心的金色鲤鱼王",
+      "levelText": "99",
+      "originalTrainer": "ナゴヤ",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2013年3月20日~2013年5月6日",
+      "details": "雄性，异色，水炮，携带神奇糖果",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "名古屋宝可梦中心的金色鲤鱼王",
+        "99",
+        "ナゴヤ",
+        "BWB2W2",
+        "日版",
+        "2013年3月20日~2013年5月6日",
+        "雄性，异色，水炮，携带神奇糖果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "magikarp-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "广岛宝可梦中心的鲤鱼王",
+      "levelText": "1",
+      "originalTrainer": "ポケセン",
+      "games": "XYORAS",
+      "region": "所有版本",
+      "period": "2015年6月26日~2015年8月31日",
+      "details": "有可能异色，庆祝、欢乐时光，携带星星沙子",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "广岛宝可梦中心的鲤鱼王",
+        "1",
+        "ポケセン",
+        "XYORAS",
+        "所有版本",
+        "2015年6月26日~2015年8月31日",
+        "有可能异色，庆祝、欢乐时光，携带星星沙子"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "magikarp-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "农历春节的金色鲤鱼王",
+      "levelText": "19",
+      "originalTrainer": "Lunar",
+      "games": "SM",
+      "region": "所有版本",
+      "period": "2017年1月28日~2017年2月6日",
+      "details": "异色，弹跳，携带神奇糖果",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "农历春节的金色鲤鱼王",
+        "19",
+        "Lunar",
+        "SM",
+        "所有版本",
+        "2017年1月28日~2017年2月6日",
+        "异色，弹跳，携带神奇糖果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "magikarp-event-encounter-005",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2019年12月31日~2020年1月4日",
+      "details": null,
+      "contextLabels": [
+        "水",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2019年12月31日~2020年1月4日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "magikarp-event-encounter-006",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的鲤鱼王",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2026年7月17日~2026年8月7日",
+      "details": "雄性，固执，胆怯\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "SV",
+        "最强的鲤鱼王",
+        "龙",
+        "2026年7月17日~2026年8月7日",
+        "雄性，固执，胆怯\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "129Magikarp Dream.png",
+    "129Magikarp Dream 1.png",
+    "129Magikarp Dream 2.png",
+    "129Magikarp Dream 3.png",
+    "129Magikarp Dream 4.png",
+    "129Magikarp Dream 5.png",
+    "129Magikarp Dream 6.png",
+    "129Magikarp Dream 7.png",
+    "129Magikarp Dream 8.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 20,
+      "attack": 10,
+      "defense": 55,
+      "specialAttack": 15,
+      "specialDefense": 20,
+      "speed": 80
+    },
+    "baseStatTotal": 200,
+    "abilityPool": [
+      "悠游自如",
+      "胆怯"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "鲤鱼王",
+    "sourceName": "0129-magikarp.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

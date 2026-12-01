@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "dustox",
+  "nationalDex": 269,
+  "pageTitle": "毒粉蛾",
+  "names": {
+    "zh": "毒粉蛾",
+    "ja": "ドクケイル",
+    "en": "Dustox"
+  },
+  "category": "毒蛾宝可梦",
+  "types": [
+    "bug",
+    "poison"
+  ],
+  "typeNames": [
+    "虫",
+    "毒"
+  ],
+  "heightM": 1.2,
+  "weightKg": 31.6,
+  "abilities": [
+    {
+      "name": "鳞粉",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "复眼",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 45,
+  "baseExperience": 161,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "毒粉蛾的身体呈紫色，黄色的复眼上均有三个黑点，有金黄色的棒状触角。它的两对足呈深粉色，有绿色的翅膀，翅膀上有红色的环状花纹。雌性毒粉蛾的觸角更小。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 50,
+      "defense": 70,
+      "specialAttack": 50,
+      "specialDefense": 90,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 385
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "有着被灯光吸引的习性。被路灯引诱的毒粉蛾群会把行道树上的叶子吃得一塌糊涂。",
+        "zhHant": "有著被燈光吸引的習性。被路燈引誘的毒粉蛾群會把行道樹上的葉子吃得一塌糊塗。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "扇动翅膀会扬起细小的剧毒粉末。一旦吸入就连职业摔角手也会卧病不起。会用像雷达一样的触角寻找食物。",
+        "zhHant": "揮動翅膀就會揚起細小的劇毒粉末，一旦吸入就連職業摔角手也會臥病不起。會用像雷達一樣的觸角尋找食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "会被半夜里街道的灯光所引诱，而从野地飞来的夜行性宝可梦，能从翅膀洒下含有剧毒的粉末。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "感觉到危险就会撒下剧毒的粉末。生性会聚集在路灯灯光下。"
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "夜行性宝可梦。被灯光引诱的毒粉蛾会把行道树上的叶子吃得一塌糊涂。",
+        "zhHant": "夜行性寶可夢。被燈光引誘的毒粉蛾會把行道樹的葉子吃得一塌糊塗。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "受到袭击时会猛烈地扇动翅膀撒出剧毒的粉末。太阳下山后就会开始活动。",
+        "zhHant": "受到襲擊時會猛烈地揮動翅膀撒出劇毒的粉末。太陽下山後就會開始活動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "扑打翅膀时，毒粉随之飞舞。也会在夜间把行道树的叶子啃得七零八落。"
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "撒下剧毒的粉末来对抗敌人的攻击。在夜晚活动的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "扑打翅膀时，毒粉随之飞舞。也会在夜间把行道树的叶子啃得七零八落。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "扑打翅膀时，毒粉随之飞舞。也会在夜间把行道树的叶子啃得七零八落。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "夜行性宝可梦。被灯光引诱的毒粉蛾会把行道树上的叶子吃得一塌糊涂。",
+        "zhHant": "夜行性寶可夢。被燈光引誘的毒粉蛾會把行道樹的葉子吃得一塌糊塗。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "受到袭击时会猛烈地扇动翅膀撒出剧毒的粉末。太阳下山后就会开始活动。",
+        "zhHant": "受到襲擊時會猛烈地揮動翅膀撒出劇毒的粉末。太陽下山後就會開始活動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "有着被灯光吸引的习性。被路灯引诱的毒粉蛾群会把行道树上的叶子吃得一塌糊涂。",
+        "zhHant": "有著被燈光吸引的習性。被路燈引誘的毒粉蛾群會把行道樹上的葉子吃得一塌糊塗。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "扇动翅膀会扬起细小的剧毒粉末。一旦吸入就连职业摔角手也会卧病不起。会用像雷达一样的触角寻找食物。",
+        "zhHant": "揮動翅膀就會揚起細小的劇毒粉末，一旦吸入就連職業摔角手也會臥病不起。會用像雷達一樣的觸角尋找食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "夜行性宝可梦。被灯光引诱的毒粉蛾会把行道树上的叶子吃得一塌糊涂。",
+        "zhHant": "夜行性寶可夢。被燈光引誘的毒粉蛾會把行道樹的葉子吃得一塌糊塗。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "受到袭击时会猛烈地扇动翅膀撒出剧毒的粉末。太阳下山后就会开始活动。",
+        "zhHant": "受到襲擊時會猛烈地揮動翅膀撒出劇毒的粉末。太陽下山後就會開始活動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "有着被黑暗中的篝火吸引的习性。会散布毒性猛烈的鳞粉，令人们为了将它们驱离村落而煞费苦心。",
+        "zhHant": "有著被黑暗中的篝火吸引的習性。會散布毒性猛烈的鱗粉，令人們為了將牠們驅離村落而煞費苦心。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "刺尾虫",
+        "sprite": "265Wurmple",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "虫"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "盾甲茧",
+        "sprite": "268Cascoon",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "虫"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 7,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "毒粉蛾",
+        "sprite": "269Dustox",
+        "types": [
+          "bug",
+          "poison"
+        ],
+        "typeNames": [
+          "虫",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 10,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "269Dustox Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 50,
+      "defense": 70,
+      "specialAttack": 50,
+      "specialDefense": 90,
+      "speed": 65
+    },
+    "baseStatTotal": 385,
+    "abilityPool": [
+      "鳞粉",
+      "复眼"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "毒粉蛾",
+    "sourceName": "0269-dustox.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

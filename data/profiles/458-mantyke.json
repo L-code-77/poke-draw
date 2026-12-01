@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "mantyke",
+  "nationalDex": 458,
+  "pageTitle": "小球飞鱼",
+  "names": {
+    "zh": "小球飞鱼",
+    "ja": "タマンタ",
+    "en": "Mantyke"
+  },
+  "category": "风筝宝可梦",
+  "types": [
+    "water",
+    "flying"
+  ],
+  "typeNames": [
+    "水",
+    "飞行"
+  ],
+  "heightM": 1,
+  "weightKg": 65,
+  "abilities": [
+    {
+      "name": "悠游自如",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "储水",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "水幕",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 25,
+  "baseExperience": 108,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "小球飞鱼的背部是蓝色的，腹部是浅蓝色的。它的背上有类似笑脸的花纹，好像有白色的眼睛，红色的眼珠，浅蓝色的嘴巴。小球飞鱼的眼睛各连着两条黑线，眼睛下方有一道弧线。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 20,
+      "defense": 50,
+      "specialAttack": 60,
+      "specialDefense": 120,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 345
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "２根触角能够感受到海水细微的流动。是种很亲近人的宝可梦。",
+        "zhHant": "能透過２根觸角來感知海水細微的流動。是種愛親近人的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "学者们通过研究发现，它们背上独特的花纹会因栖息的地域而有所不同。",
+        "zhHant": "根據學者的研究發現，小球飛魚獨特的背部花紋，會因地域而有所差別。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "人们组成观光团去观赏牠们一边在水面上跳跃，一边与铁炮鱼嬉闹的景象。"
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "因为游在接近海面的地方，所以可以从船上观察到它背上的花纹。",
+        "zhHant": "游在接近海面的地方，所以可以從船上觀察牠背部的花紋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "人们组成观光团去观赏牠们一边在水面上跳跃，一边与铁炮鱼嬉闹的景象。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "背上的花纹根据地域而有所不同。常常混在铁炮鱼群里。",
+        "zhHant": "背部的花紋會因地域而有差別。常混在鐵炮魚魚群裡游著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "背上的花纹根据地域而有所不同。常常混在铁炮鱼群里。",
+        "zhHant": "背部的花紋會因地域而有差別。常混在鐵炮魚魚群裡游著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "因为游在接近海面的地方，所以可以从船上观察到它背上的花纹。",
+        "zhHant": "游在接近海面的地方，所以可以從船上觀察牠背部的花紋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "背上的花纹根据地域而有所不同。常常混在铁炮鱼群里。",
+        "zhHant": "背部的花紋會因地域而有差別。常混在鐵炮魚魚群裡游著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "因为游在接近海面的地方，所以可以从船上观察到它背上的花纹。",
+        "zhHant": "游在接近海面的地方，所以可以從船上觀察牠背部的花紋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "非常不认生，很容易亲近。与小球飞鱼的互动巡游是非常受欢迎的海滩活动。",
+        "zhHant": "性情毫不怕生，很容易親近人。與小球飛魚互動的行程是非常受歡迎的海灘活動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "不认生，会靠近人类的船只。背上的花纹根据地域而有所不同。",
+        "zhHant": "很親近人類，會主動靠近人類的船隻。背上的花紋依地域而有所不同。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "也许是因为海水温度偏低，伽勒尔地区的小球飞鱼动作似乎有点迟缓。",
+        "zhHant": "也許是因為海水溫度偏低，伽勒爾地區的小球飛魚動作似乎有點遲緩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "混在铁炮鱼的大群里游泳。受到敌人袭击的时候，会和铁炮鱼们并肩作战。",
+        "zhHant": "混在鐵炮魚的大群裡游泳。受到敵人襲擊的時候，會和鐵炮魚們並肩作戰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "２根触角能够感受到海水细微的流动。是种很亲近人的宝可梦。",
+        "zhHant": "能透過２根觸角來感知海水細微的流動。是種愛親近人的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "学者们通过研究发现，它们背上独特的花纹会因栖息的地域而有所不同。",
+        "zhHant": "根據學者的研究發現，小球飛魚獨特的背部花紋，會因地域而有所差別。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "姿态浑圆如球，却是个游泳高手。目前已知与铁炮鱼群体交流较多的个体最终得以进化。",
+        "zhHant": "姿態渾圓如球，卻是個游泳高手。目前已知與鐵炮魚群體交流較多的個體最終將得以進化。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Incense",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小球飞鱼",
+        "sprite": "458Mantyke",
+        "types": [
+          "water",
+          "flying"
+        ],
+        "typeNames": [
+          "水",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "巨翅飞鱼",
+        "sprite": "226Mantine",
+        "types": [
+          "water",
+          "flying"
+        ],
+        "typeNames": [
+          "水",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Pokémon",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "458Mantyke Dream.png",
+    "458Mantyke Dream 1.png",
+    "458Mantyke Dream 2.png",
+    "458Mantyke Dream 3.png",
+    "458Mantyke Dream 4.png",
+    "458Mantyke Dream 5.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 20,
+      "defense": 50,
+      "specialAttack": 60,
+      "specialDefense": 120,
+      "speed": 50
+    },
+    "baseStatTotal": 345,
+    "abilityPool": [
+      "悠游自如",
+      "储水",
+      "水幕"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "小球飞鱼",
+    "sourceName": "0458-mantyke.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

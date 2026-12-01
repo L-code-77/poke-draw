@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "quaxwell",
+  "nationalDex": 913,
+  "pageTitle": "涌跃鸭",
+  "names": {
+    "zh": "湧躍鴨",
+    "ja": "ウェルカモ",
+    "en": "Quaxwell"
+  },
+  "category": "习艺宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 1.2,
+  "weightKg": 21.5,
+  "abilities": [
+    {
+      "name": "激流",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "自信过度",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行",
+    "水中1"
+  ],
+  "catchRate": 45,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "涌跃鸭全身覆盖着白色羽毛，手上和尾巴的羽毛是深蓝色。它的身上有背心一样的深蓝色羽毛，下端是波浪形的，还有一些浅蓝色的羽毛。它的脚蹼变成了黄色，头上的毛发变成了深蓝色，眼睛上方还有像头冠一样的青色羽毛。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 85,
+      "defense": 65,
+      "specialAttack": 65,
+      "specialDefense": 60,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 410
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "通过在浅滩持续奔跑来锻炼腰腿，借此与伙伴比拼谁的腿技更为华丽。",
+        "zhHant": "會在淺灘不斷跑步來鍛鍊下盤的筋骨，好跟夥伴們競爭誰的腿技最為華麗。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "性情勤奋。会观察各个地区的人和宝可梦的动作来吸取到自己的舞蹈里。",
+        "zhHant": "個性勤奮，會觀察各地區的人和寶可夢，並將其動作融入自己的舞蹈裡。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "润水鸭",
+        "sprite": "912Quaxly",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "涌跃鸭",
+        "sprite": "913Quaxwell",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "狂欢浪舞鸭",
+        "sprite": "914Quaquaval",
+        "types": [
+          "water",
+          "fighting"
+        ],
+        "typeNames": [
+          "水",
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "913Quaxwell Dream.png",
+    "913Quaxwell Dream 1.png",
+    "913Quaxwell Dream 2.png",
+    "913Quaxwell Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 85,
+      "defense": 65,
+      "specialAttack": 65,
+      "specialDefense": 60,
+      "speed": 65
+    },
+    "baseStatTotal": 410,
+    "abilityPool": [
+      "激流",
+      "自信过度"
+    ],
+    "speciesTags": [
+      "starter"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "涌跃鸭",
+    "sourceName": "0913-quaxwell.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

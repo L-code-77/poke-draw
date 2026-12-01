@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "inkay",
+  "nationalDex": 686,
+  "pageTitle": "好啦鱿",
+  "names": {
+    "zh": "好啦鱿",
+    "ja": "マーイーカ",
+    "en": "Inkay"
+  },
+  "category": "回转宝可梦",
+  "types": [
+    "dark",
+    "psychic"
+  ],
+  "typeNames": [
+    "惡",
+    "超能力"
+  ],
+  "heightM": 0.4,
+  "weightKg": 3.5,
+  "abilities": [
+    {
+      "name": "唱反调",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "吸盘",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "穿透",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "水中2"
+  ],
+  "catchRate": 190,
+  "baseExperience": 58,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "好啦鱿是一只外形像鱿鱼的宝可梦。它的身体是蓝色的，有着两条辫子一般的白色触手。",
+  "baseStats": {
+    "values": {
+      "hp": 53,
+      "attack": 54,
+      "defense": 53,
+      "specialAttack": 37,
+      "specialDefense": 46,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 288
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "如果对手盯着它闪烁的发光体看，就会头晕眼花，斗志全无。",
+        "zhHant": "盯著閃爍的發光器的對手會頭昏眼花，失去戰意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "通过光的闪烁让来袭击的敌人战意全消。就在那空当隐藏自己的身体。",
+        "zhHant": "會以光的閃爍讓襲擊自己的對手失去戰意。並趁機隱藏自己的身影。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "如果对手盯着它闪烁的发光体看，就会头晕眼花，斗志全无。",
+        "zhHant": "盯著閃爍的發光器的對手會頭昏眼花，失去戰意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "通过光的闪烁让来袭击的敌人战意全消。就在那空当隐藏自己的身体。",
+        "zhHant": "會以光的閃爍讓襲擊自己的對手失去戰意。並趁機隱藏自己的身影。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "闪烁着光，让猎物受诱惑靠近后，会用长长的触手缠住对方，封住其行动。",
+        "zhHant": "會利用閃爍的光吸引獵物靠近，然後用長長的觸手纏住對手，封鎖獵物的行動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "与伙伴交换信息时，会让身上的发光体以复杂的节奏发光。",
+        "zhHant": "與夥伴交換訊息時，會讓身上的發光體以複雜的節奏發光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "旋转着闪烁自己的发光体。通过改变闪烁的方式来和其他伙伴交流。",
+        "zhHant": "旋轉著閃爍自己的發光體。透過改變閃爍的方式來和其他夥伴交流。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会让敌人看到自己闪烁的发光体来让对方丧失战意，然后趁机逃之夭夭。",
+        "zhHant": "會讓敵人看到自己閃爍的發光體來讓對方喪失戰意，然後趁機逃之夭夭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会闪烁发光体来让对手丧失斗志，从而保护自己不受强敌袭击。",
+        "zhHant": "會閃爍發光體讓對手提不起勁，從而保護自己免受強敵襲擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "倒立会让它血流通畅，头脑清晰，因此超能力招式的威力也会大大提高。",
+        "zhHant": "倒立能使牠血流暢通、頭腦清晰，因此超能力屬性的招式威力也會變得強上加強。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "通过光的闪烁让来袭击的敌人战意全消。就在那空当隐藏自己的身体。",
+        "zhHant": "會以光的閃爍讓襲擊自己的對手失去戰意。並趁機隱藏自己的身影。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "好啦鱿",
+        "sprite": "686Inkay",
+        "types": [
+          "dark",
+          "psychic"
+        ],
+        "typeNames": [
+          "惡",
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "乌贼王",
+        "sprite": "687Malamar",
+        "types": [
+          "dark",
+          "psychic"
+        ],
+        "typeNames": [
+          "惡",
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "inkay-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "东京湾ＰＣ的好啦鱿",
+      "levelText": "10",
+      "originalTrainer": "ＰＣＴＢ",
+      "games": "XY",
+      "region": "日版",
+      "period": "2013年11月22日~2014年1月26日\n2013年12月26日~2014年1月26日",
+      "details": "欢乐时光，催眠术Lv. 10，颠倒Lv. 10\n携带利木果",
+      "contextLabels": [
+        "恶",
+        "超能力"
+      ],
+      "fields": [
+        "东京湾ＰＣ的好啦鱿",
+        "10",
+        "ＰＣＴＢ",
+        "XY",
+        "日版",
+        "2013年11月22日~2014年1月26日\n2013年12月26日~2014年1月26日",
+        "欢乐时光，催眠术Lv. 10，颠倒Lv. 10\n携带利木果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "686Inkay Dream.png",
+    "686Inkay Dream 1.png",
+    "686Inkay Dream 2.png",
+    "686Inkay Dream 3.png",
+    "686Inkay Dream 4.png",
+    "686Inkay Dream 5.png",
+    "686Inkay Dream 6.png",
+    "686Inkay Dream 7.png",
+    "686Inkay Dream 8.png",
+    "686Inkay Dream 9.png",
+    "686Inkay Dream 10.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 53,
+      "attack": 54,
+      "defense": 53,
+      "specialAttack": 37,
+      "specialDefense": 46,
+      "speed": 45
+    },
+    "baseStatTotal": 288,
+    "abilityPool": [
+      "唱反调",
+      "吸盘",
+      "穿透"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "好啦鱿",
+    "sourceName": "0686-inkay.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

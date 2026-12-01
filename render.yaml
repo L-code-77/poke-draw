@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: pokemon-card-packs
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: POKE_DRAW_SECRET_KEY
+        generateValue: true
+      - key: POKE_DRAW_SECURE_COOKIES
+        value: "1"
+      - key: POKE_DRAW_DB
+        value: /tmp/poke-draw.sqlite3

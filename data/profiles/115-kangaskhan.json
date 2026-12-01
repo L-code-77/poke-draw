@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "kangaskhan",
+  "nationalDex": 115,
+  "pageTitle": "袋兽",
+  "names": {
+    "zh": "袋獸",
+    "ja": "ガルーラ",
+    "en": "Kangaskhan"
+  },
+  "category": "亲子宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 2.2,
+  "weightKg": 80,
+  "abilities": [
+    {
+      "name": "早起",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "胆量",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "精神力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽"
+  ],
+  "catchRate": 45,
+  "baseExperience": 175,
+  "eggCycles": 20,
+  "genderCode": 254,
+  "color": "褐",
+  "summary": "袋兽全身大部分为褐色，耳朵以及腹部为灰黄色。它的肩部及腿部有多处凸起，肚子前面的育儿袋里面有着牠的孩子。小袋兽的身体为淡紫色，其余部分与牠的母亲很相似。超级袋兽袋中的孩子变大了很多，眼睛是红色的，下面有一个红晕。它的腹部以及膝盖长出了凸起，尾巴上有一个尖刺。小袋兽还没有育儿袋。袋獸只有雌性，没有与它对应的雄性宝可梦。",
+  "baseStats": {
+    "values": {
+      "hp": 105,
+      "attack": 95,
+      "defense": 80,
+      "specialAttack": 40,
+      "specialDefense": 80,
+      "speed": 90
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 490
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "雌性把宝宝放在腹袋里抚育。擅长连续拳攻击。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "孩子几乎不会从母亲腹袋中出来。大约３年后会离开父母独立生活。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "在腹部的袋子里养育自己的宝宝。为了保护宝宝，遇到什么样的敌人都不会退缩。",
+        "zhHant": "把孩子放在腹部的袋中養育。為了保護自己的孩子，不管遇上什麼對手都會勇敢對抗。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "如果是在安全的地方，孩子就会从腹袋中出来玩。母亲会静静地在旁守护。",
+        "zhHant": "如果是在安全的地方，孩子就會從腹部的袋子中出來玩。母親會靜靜地在一旁守候。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "为了保护宝宝，不管受多么严重的伤都不会放弃战斗。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "睡觉的时候也为了不压到腹袋里的宝宝而不躺着，稳坐着睡觉。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "就算只有１只袋兽宝宝在玩，也绝对不要去捉它哦。因为那样在它附近的母亲会非常生气。",
+        "zhHant": "就算只有１隻袋獸寶寶在玩，也絕對不可以去捉牠。不然待在附近的母親會非常生氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "雌性把宝宝放在腹袋里抚育。擅长连续拳攻击。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "孩子几乎不会从母亲腹袋中出来。大约３年后会离开父母独立生活。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "会在腹袋中抚育孩子。只有在安全的时候，才会让孩子从袋中出来玩。",
+        "zhHant": "在腹部的袋子中養育孩子。只有在安全的時候，才會讓孩子從袋中出來玩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "如果是在安全的地方，孩子就会从腹袋中出来玩。母亲会静静地在旁守护。",
+        "zhHant": "如果是在安全的地方，孩子就會從腹部的袋子中出來玩。母親會靜靜地在一旁守候。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "为了保护宝宝，不管受多么严重的伤都不会放弃战斗。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会在腹袋中抚育孩子。只有在安全的时候，才会让孩子从袋中出来玩。",
+        "zhHant": "在腹部的袋子中養育孩子。只有在安全的時候，才會讓孩子從袋中出來玩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会在腹袋中抚育孩子。只有在安全的时候，才会让孩子从袋中出来玩。",
+        "zhHant": "在腹部的袋子中養育孩子。只有在安全的時候，才會讓孩子從袋中出來玩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会在腹袋中抚育孩子。只有在安全的时候，才会让孩子从袋中出来玩。",
+        "zhHant": "在腹部的袋子中養育孩子。只有在安全的時候，才會讓孩子從袋中出來玩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "如果是在安全的地方，孩子就会从腹袋中出来玩。母亲会静静地在旁守护。",
+        "zhHant": "如果是在安全的地方，孩子就會從腹部的袋子中出來玩。母親會靜靜地在一旁守候。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "就算只有１只袋兽宝宝在玩，也绝对不要去捉它哦。因为那样在它附近的母亲会非常生气。",
+        "zhHant": "就算只有１隻袋獸寶寶在玩，也絕對不可以去捉牠。不然待在附近的母親會非常生氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "袋兽的母爱很深。如果是为了守护自己的孩子，据说连死都毫不畏惧。",
+        "zhHant": "袋獸的母愛很深。如果是為了守護自己的孩子，據說連死都毫不畏懼。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "育儿袋中的孩子大约３年后才会离开母亲。只有在那个时候母亲才会大声地鸣叫。",
+        "zhHant": "育兒袋裡的孩子大約３年左右會離開母親自立。只有在那個時候母親才會大聲鳴叫。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "会把自己的孩子放入腹袋里保护起来。对于胆敢伤害自己孩子的家伙，会毫不留情地予以痛击。",
+        "zhHant": "把自己的孩子放進腹部的袋子裡保護，會毫不留情地狠狠教訓傷害自己孩子的傢伙。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "不能接近从袋里溜出来玩耍的孩子。因为它的母亲就在某处守护着它。",
+        "zhHant": "絕對不要靠近從袋獸腹中溜出來玩耍的孩子，因為母親正在某處守護著牠。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "在腹部的袋子里养育自己的宝宝。为了保护宝宝，遇到什么样的敌人都不会退缩。",
+        "zhHant": "把孩子放在腹部的袋中養育。為了保護自己的孩子，不管遇上什麼對手都會勇敢對抗。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "虽然腹部的袋子里装着宝宝，步法却极为轻盈。会用快速的刺拳威吓对手。",
+        "zhHant": "腹部的袋子裡裝著孩子，但是步法非常輕盈。會用高速的刺拳威嚇對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "据记载，曾有没孩子的袋兽将遇难人类的小孩抚养长大。",
+        "zhHant": "紀錄中記載著，曾經有沒孩子的袋獸養育了遇難的人類孩子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会在腹袋中抚育孩子。只有在安全的时候，才会让孩子从袋中出来玩。",
+        "zhHant": "在腹部的袋子中養育孩子。只有在安全的時候，才會讓孩子從袋中出來玩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会在腹袋中抚育孩子。只有在安全的时候，才会让孩子从袋中出来玩。",
+        "zhHant": "在腹部的袋子中養育孩子。只有在安全的時候，才會讓孩子從袋中出來玩。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "袋兽",
+        "sprite": "115Kangaskhan",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "kangaskhan-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的袋兽",
+      "levelText": "5",
+      "originalTrainer": "主角\nトウキョー\nオーサカ\nナゴヤ\nフクオカ\nヨコハマ\nサッポロ",
+      "games": "GSC\nRSEFRLG",
+      "region": "美版",
+      "period": "2002年8月9日~2002年8月29日sup/2\n2002年12月13日~2002年12月19日sup/2\n2006年1月14日~2006年1月29日sup/3",
+      "details": "蛋，出奇一击sup/2",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的袋兽",
+        "5",
+        "主角\nトウキョー\nオーサカ\nナゴヤ\nフクオカ\nヨコハマ\nサッポロ",
+        "GSC\nRSEFRLG",
+        "美版",
+        "2002年8月9日~2002年8月29日sup/2\n2002年12月13日~2002年12月19日sup/2\n2006年1月14日~2006年1月29日sup/3",
+        "蛋，出奇一击sup/2"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "kangaskhan-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "祈愿蛋活动|周期活动的袋兽",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2004年12月16日~2005年1月2日",
+      "details": "蛋，哈欠、祈愿",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "祈愿蛋活动|周期活动的袋兽",
+        "10",
+        "主角",
+        "RSEFRLG",
+        "日版",
+        "2004年12月16日~2005年1月2日",
+        "蛋，哈欠、祈愿"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "kangaskhan-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "超级进化的宝可梦|超级进化的宝可梦的袋兽",
+      "levelText": "50",
+      "originalTrainer": "ポケセン",
+      "games": "XY",
+      "region": "日版",
+      "period": "2014年5月26日~2014年6月1日\n2014年6月23日~2014年7月6日",
+      "details": "携带袋兽进化石",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "超级进化的宝可梦|超级进化的宝可梦的袋兽",
+        "50",
+        "ポケセン",
+        "XY",
+        "日版",
+        "2014年5月26日~2014年6月1日\n2014年6月23日~2014年7月6日",
+        "携带袋兽进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "kangaskhan-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "复活节的袋兽",
+      "levelText": "50",
+      "originalTrainer": "2015 Spring",
+      "games": "ORAS",
+      "region": "台港版",
+      "period": "2015年4月3日~2015年4月9日",
+      "details": "携带袋兽进化石",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "复活节的袋兽",
+        "50",
+        "2015 Spring",
+        "ORAS",
+        "台港版",
+        "2015年4月3日~2015年4月9日",
+        "携带袋兽进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "115Kangaskhan.png",
+    "115Kangaskhan-Mega.png",
+    "115Kangaskhan Dream.png",
+    "115Kangaskhan Dream 2.png",
+    "115Kangaskhan Dream 3.png",
+    "115Kangaskhan-Mega Dream.png",
+    "115Kangaskhan-Mega Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 105,
+      "attack": 95,
+      "defense": 80,
+      "specialAttack": 40,
+      "specialDefense": 80,
+      "speed": 90
+    },
+    "baseStatTotal": 490,
+    "abilityPool": [
+      "早起",
+      "胆量",
+      "精神力"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "袋兽",
+    "sourceName": "0115-kangaskhan.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

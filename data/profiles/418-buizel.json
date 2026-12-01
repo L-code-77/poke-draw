@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "buizel",
+  "nationalDex": 418,
+  "pageTitle": "泳圈鼬",
+  "names": {
+    "zh": "泳圈鼬",
+    "ja": "ブイゼル",
+    "en": "Buizel"
+  },
+  "category": "海鼬宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 0.7,
+  "weightKg": 29.5,
+  "abilities": [
+    {
+      "name": "悠游自如",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "水幕",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "陆上"
+  ],
+  "catchRate": 190,
+  "baseExperience": 75,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "泳圈鼬的身體是橙色的。只有下半臉、肚皮、眉毛和尾巴頂端是米黃色的。它的脖子上有个浮囊，手背上有藍色的魚鰭，眼睛下面有兩條黑紋。雄性泳圈鼬的背面有兩個白點，而雌性泳圈鼬只有一個。",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 65,
+      "defense": 35,
+      "specialAttack": 60,
+      "specialDefense": 30,
+      "speed": 85
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 330
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "脖子上的浮囊充满空气后会像泳圈一样膨胀。它浮在水上时会从水面露出脸。",
+        "zhHant": "脖子上的浮囊儲存空氣後，就會像泳圈一樣膨脹起來。會露出臉浮在水面上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "会像螺旋桨一样旋转２条尾巴来游泳。潜水的时候浮囊会瘪掉。",
+        "zhHant": "會像螺旋槳一樣旋轉２根尾巴來游泳。潛水的時候浮囊會洩氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "像螺旋桨一样旋转着尾巴，不仅能让它在水里游泳，还能切断缠住自己的海草。",
+        "zhHant": "像螺旋槳一樣旋轉的尾巴除了能夠讓牠在水裡游泳，還能切斷纏住自己的海草。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "使脖子上的浮囊膨胀，来让脸部露出水面，以此探查岸上猎物的动静。",
+        "zhHant": "會膨脹頸部的浮囊讓自己能把臉露出水面，以探查地上獵物的動靜。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "像螺旋桨一样旋转着尾巴，不仅能让它在水里游泳，还能切断缠住自己的海草。",
+        "zhHant": "像螺旋槳一樣旋轉的尾巴除了能夠讓牠在水裡游泳，還能切斷纏住自己的海草。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "使脖子上的浮囊膨胀，从水面露出脸，观察周围的情况。",
+        "zhHant": "使脖子上的浮囊膨脹，從水面露出臉，觀察著周圍的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会像螺旋桨一样旋转２条尾巴来游泳。潜水的时候浮囊会瘪掉。",
+        "zhHant": "會像螺旋槳一樣旋轉２根尾巴來游泳。潛水的時候浮囊會洩氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "使脖子上的浮囊膨胀，从水面露出脸，观察周围的情况。",
+        "zhHant": "使脖子上的浮囊膨脹，從水面露出臉，觀察著周圍的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会像螺旋桨一样旋转２条尾巴来游泳。潜水的时候浮囊会瘪掉。",
+        "zhHant": "會像螺旋槳一樣旋轉２根尾巴來游泳。潛水的時候浮囊會洩氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "使脖子上的浮囊膨胀，从水面露出脸，观察周围的情况。",
+        "zhHant": "使脖子上的浮囊膨脹，從水面露出臉，觀察著周圍的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "脖子上的浮囊充满空气后会像泳圈一样膨胀。它浮在水上时会从水面露出脸。",
+        "zhHant": "脖子上的浮囊儲存空氣後，就會像泳圈一樣膨脹起來。會露出臉浮在水面上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "会像螺旋桨一样旋转２条尾巴来游泳。潜水的时候浮囊会瘪掉。",
+        "zhHant": "會像螺旋槳一樣旋轉２根尾巴來游泳。潛水的時候浮囊會洩氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "会转动分岔的尾巴形成推进力，借此在水中自在移动。偶然的是，此构造与蒸汽船的螺旋桨十分相似。",
+        "zhHant": "會轉動分岔的尾巴形成推進力，藉此在水中自在移動。偶然的是，此構造與蒸汽船的螺旋槳十分相似。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "像螺旋桨一样旋转着尾巴，不仅能让它在水里游泳，还能切断缠住自己的海草。",
+        "zhHant": "像螺旋槳一樣旋轉的尾巴除了能夠讓牠在水裡游泳，還能切斷纏住自己的海草。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "使脖子上的浮囊膨胀，来让脸部露出水面，以此探查岸上猎物的动静。",
+        "zhHant": "會膨脹頸部的浮囊讓自己能把臉露出水面，以探查地上獵物的動靜。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "泳圈鼬",
+        "sprite": "418Buizel",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "浮潜鼬",
+        "sprite": "419Floatzel",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 26,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "418Buizel Dream.png",
+    "418Buizel Dream 1.png",
+    "418Buizel Dream 2.png",
+    "418Buizel Dream 3.png",
+    "418Buizel Dream 4.png",
+    "418Buizel Dream 5.png",
+    "418Buizel Dream 6.png",
+    "418Buizel Dream 7.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 65,
+      "defense": 35,
+      "specialAttack": 60,
+      "specialDefense": 30,
+      "speed": 85
+    },
+    "baseStatTotal": 330,
+    "abilityPool": [
+      "悠游自如",
+      "水幕"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "泳圈鼬",
+    "sourceName": "0418-buizel.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

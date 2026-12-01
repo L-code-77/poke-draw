@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "ferroseed",
+  "nationalDex": 597,
+  "pageTitle": "种子铁球",
+  "names": {
+    "zh": "種子鐵球",
+    "ja": "テッシード",
+    "en": "Ferroseed"
+  },
+  "category": "刺果宝可梦",
+  "types": [
+    "grass",
+    "steel"
+  ],
+  "typeNames": [
+    "草",
+    "钢"
+  ],
+  "heightM": 0.6,
+  "weightKg": 18.8,
+  "abilities": [
+    {
+      "name": "铁刺",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "铁刺",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物",
+    "矿物"
+  ],
+  "catchRate": 255,
+  "baseExperience": 61,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "种子铁球看起来像个榴莲，在身体上有很多用来保护自己的刺。种子铁球有金属质的身体，上面有绿色的刺和带状的黑色条纹。牠们还有两个小小的黄色眼睛，之中有黑色的瞳仁。",
+  "baseStats": {
+    "values": {
+      "hp": 44,
+      "attack": 50,
+      "defense": 91,
+      "specialAttack": 24,
+      "specialDefense": 86,
+      "speed": 10
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 305
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "察觉到危险的同时会发射尖刺反击。然后趁机翻滚着逃跑。",
+        "zhHant": "察覺到危險時會同時射出尖刺反擊。並趁這個機會滾動逃跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "尖刺插入洞穴的墙壁并吸附在上面。会吸取岩石中的矿物。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "刺入洞顶，吸取岩石中的铁质。当危险逼近，就会射出尖刺。",
+        "zhHant": "刺入洞穴的天花板，吸取岩石中的鐵質。危險逼近時，會射出尖刺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "察觉到危险的同时会发射尖刺反击。然后趁机翻滚着逃跑。",
+        "zhHant": "察覺到危險時會同時射出尖刺反擊，並趁這個機會滾動逃跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "刺入洞顶，吸取岩石中的铁质。当危险逼近，就会射出尖刺。",
+        "zhHant": "刺入洞穴的頂部，吸取岩石中的鐵質。危險逼近時，會射出尖刺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "察觉到危险的同时会发射尖刺反击。然后趁机翻滚着逃跑。",
+        "zhHant": "察覺到危險時會同時射出尖刺反擊，並趁這個機會滾動逃跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "刺入洞顶，吸取岩石中的铁质。当危险逼近，就会射出尖刺。",
+        "zhHant": "刺入洞穴的頂部，吸取岩石中的鐵質。危險逼近時，會射出尖刺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会发射尖刺来保护自己。需要反复训练才能将尖刺准确地射中目标。",
+        "zhHant": "會發射尖刺來保護自己。需要反覆訓練才能將尖刺準確地射中目標。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "偏爱长着青苔的洞窟。青苔中所含的酶能使它的尖刺成长得又大又结实。",
+        "zhHant": "偏愛長著青苔的洞窟。青苔中所含的酵素能使牠的尖刺成長得又大又結實。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "种子铁球",
+        "sprite": "597Ferroseed",
+        "types": [
+          "grass",
+          "steel"
+        ],
+        "typeNames": [
+          "草",
+          "钢"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "坚果哑铃",
+        "sprite": "598Ferrothorn",
+        "types": [
+          "grass",
+          "steel"
+        ],
+        "typeNames": [
+          "草",
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 40,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "ferroseed-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年9月1日~2020年9月30日",
+      "details": null,
+      "contextLabels": [
+        "草",
+        "钢",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年9月1日~2020年9月30日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "597Ferroseed Dream.png",
+    "597Ferroseed Dream 1.png",
+    "597Ferroseed Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 44,
+      "attack": 50,
+      "defense": 91,
+      "specialAttack": 24,
+      "specialDefense": 86,
+      "speed": 10
+    },
+    "baseStatTotal": 305,
+    "abilityPool": [
+      "铁刺",
+      "铁刺"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "种子铁球",
+    "sourceName": "0597-ferroseed.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

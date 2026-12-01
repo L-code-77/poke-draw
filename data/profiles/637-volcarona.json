@@ -1,0 +1,297 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "volcarona",
+  "nationalDex": 637,
+  "pageTitle": "火神蛾",
+  "names": {
+    "zh": "火神蛾",
+    "ja": "ウルガモス",
+    "en": "Volcarona"
+  },
+  "category": "太阳宝可梦",
+  "types": [
+    "bug",
+    "fire"
+  ],
+  "typeNames": [
+    "虫",
+    "火"
+  ],
+  "heightM": 1.6,
+  "weightKg": 46,
+  "abilities": [
+    {
+      "name": "火焰之躯",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "蟲之預感",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 15,
+  "baseExperience": 248,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "火神蛾是一种大型蛾类宝可梦，双眼呈蓝色，一对红色的触角环绕在双颊。牠躯体饱满，上身围着一圈白色绒毛，且长有四个小脚。它的腹部中央为黑色，外部为浅蓝色。牠背部长有三对橘红色翅膀，同时翅膀和腹部外侧还分布了黑色斑点。",
+  "baseStats": {
+    "values": {
+      "hp": 85,
+      "attack": 60,
+      "defense": 65,
+      "specialAttack": 135,
+      "specialDefense": 105,
+      "speed": 100
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 550
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "据说，当地面因火山灰而变得一片漆黑时，火神蛾的火焰就会代替太阳的作用。",
+        "zhHant": "據說地表因火山灰而陷入一片黑暗時，火神蛾的火焰代替了太陽。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "战斗时，从６根翅膀到处飞撒火花鳞粉，把周围变成一片火海。",
+        "zhHant": "戰鬥時，會從６片翅膀四處飛灑火花鱗粉，讓周圍變成一片火海。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "被认为是太阳的化身。在严寒的冬天出现，拯救被冻得胆怯的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "战斗时，从６根翅膀到处飞撒火花鳞粉，把周围变成一片火海。",
+        "zhHant": "戰鬥時，會從６片翅膀四處飛灑火花鱗粉，讓周圍變成一片火海。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "据说，当地面因火山灰而变得一片漆黑时，火神蛾的火焰就会代替太阳的作用。",
+        "zhHant": "據說地表因火山灰而陷入一片黑暗時，火神蛾的火焰代替了太陽。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "战斗时，从６根翅膀到处飞撒火花鳞粉，把周围变成一片火海。",
+        "zhHant": "戰鬥時，會從６片翅膀四處飛灑火花鱗粉，讓周圍變成一片火海。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "据说，当地面因火山灰而变得一片漆黑时，火神蛾的火焰就会代替太阳的作用。",
+        "zhHant": "據說地表因火山灰而陷入一片黑暗時，火神蛾的火焰代替了太陽。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "一边挥撒火焰鳞粉一边到处飞翔。古代的人们惧怕地称之为太阳的怒火。",
+        "zhHant": "一邊散佈火焰鱗粉，一邊四處飛翔。古代的人們稱呼牠為太陽的怒火，對牠十分畏懼。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "传说，它从熊熊燃烧着火焰的茧中诞生，会救助受寒冷之苦的人和宝可梦。",
+        "zhHant": "傳說中，牠是從熊熊燃燒著火焰的繭中誕生。會去救助受寒冷所苦的人和寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "据说它会挥撒自己的火焰鳞粉，造成火灾。也有说法说它会拯救遭受寒冷之苦的生灵。",
+        "zhHant": "據說牠會飛灑火焰鱗粉造成火災，也有說法說牠會去救助受寒冷所苦的生物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "从熊熊燃烧的火焰之茧中诞生。在古代的壁画上被描绘为火之神。",
+        "zhHant": "從熊熊燃燒著火焰的繭中誕生。在古代的壁畫上被描繪為火神。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "在炎热之地因其燃烧的身体而备受嫌弃，但在寒冷之地却被信奉为太阳的化身。",
+        "zhHant": "燃燒的身體在炎熱之地備受嫌棄，但在寒冷之地卻被信奉為太陽的化身。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会撒出火焰鳞粉。最危险的不是高温，而是会耗尽周围的氧气。",
+        "zhHant": "會朝四周灑出火焰鱗粉。最危險的不是高溫，而是會耗盡周圍的氧氣。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "燃烧虫",
+        "sprite": "636Larvesta",
+        "types": [
+          "bug",
+          "fire"
+        ],
+        "typeNames": [
+          "虫",
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "火神蛾",
+        "sprite": "637Volcarona",
+        "types": [
+          "bug",
+          "fire"
+        ],
+        "typeNames": [
+          "虫",
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 59,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "volcarona-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "韩国VGC的火神蛾",
+      "levelText": "100",
+      "originalTrainer": "선발전12",
+      "games": "BW",
+      "region": "韩版",
+      "period": "2012年6月9日~2012年6月10日",
+      "details": "雄性，异色，携带气势披带",
+      "contextLabels": [
+        "虫",
+        "火"
+      ],
+      "fields": [
+        "韩国VGC的火神蛾",
+        "100",
+        "선발전12",
+        "BW",
+        "韩版",
+        "2012年6月9日~2012年6月10日",
+        "雄性，异色，携带气势披带"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "volcarona-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "阿戴克的火神蛾",
+      "levelText": "77",
+      "originalTrainer": "アデク",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2013年8月17日~2013年8月18日",
+      "details": "雄性，温和",
+      "contextLabels": [
+        "虫",
+        "火"
+      ],
+      "fields": [
+        "阿戴克的火神蛾",
+        "77",
+        "アデク",
+        "BWB2W2",
+        "日版",
+        "2013年8月17日~2013年8月18日",
+        "雄性，温和"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "637Volcarona Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 85,
+      "attack": 60,
+      "defense": 65,
+      "specialAttack": 135,
+      "specialDefense": 105,
+      "speed": 100
+    },
+    "baseStatTotal": 550,
+    "abilityPool": [
+      "火焰之躯",
+      "蟲之預感"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "火神蛾",
+    "sourceName": "0637-volcarona.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

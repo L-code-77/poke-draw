@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "simipour",
+  "nationalDex": 516,
+  "pageTitle": "冷水猿",
+  "names": {
+    "zh": "冷水猿",
+    "ja": "ヒヤッキー",
+    "en": "Simipour"
+  },
+  "category": "放水宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 1,
+  "weightKg": 29,
+  "abilities": [
+    {
+      "name": "贪吃鬼",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "激流",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 75,
+  "baseExperience": 174,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "冷水猿的头顶有一團水蓝色的穗子狀毛髮，在穗子毛團下方，是一张又大又圆的面孔，头两侧是巨大的扇形耳朵。它一般瞇著双眼，偶爾才会突然睁开双眼。冷水猿流水状的穗子毛髮直垂落到其脖子处，而在冷水猿的脖子处有一个白色的类似于围兜的绒毛团。在绒毛团的两侧正是冷水猿淺黄色的双臂。冷水猿那底边为大型锯齿状的身体下方紧接着的是修长的双腿。冷水猿的脚掌类似于{{wp|猫爪}}或是狮子的爪子，有三根弯曲的脚趾。在冷水猿的臀部后方，是一条细细长长的小麦色尾巴，在尾巴的末端是一团既可以吸取又可以储蓄水分的水蓝色云团状的绒毛团。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 98,
+      "defense": 63,
+      "specialAttack": 98,
+      "specialDefense": 63,
+      "speed": 101
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 498
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "会在头上的毛发丛里储水。储水量减少时，就会用尾巴将水吸上来进行补给。",
+        "zhHant": "會把水儲藏在頭上的毛髮叢裡。當蓄水量減少時，就會從尾巴吸取水來補給。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "如果从尾巴发射出高压水，那威力甚至能破坏混凝土墙壁。",
+        "zhHant": "從尾巴發射出的高壓水柱，有著能把水泥牆也破壞掉的威力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "喜欢水很干净的地方。一旦头上储藏的水减少，就会用尾巴吸水来补充。",
+        "zhHant": "喜歡水質乾淨的地方。頭上儲存的水如果減少，就會從尾巴吸取水來補給。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "如果从尾巴发射出高压水，那威力甚至能破坏混凝土墙壁。",
+        "zhHant": "從尾巴發射出的高壓水柱，有著能把水泥牆也破壞掉的威力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "喜欢水很干净的地方。一旦头上储藏的水减少，就会用尾巴吸水来补充。",
+        "zhHant": "喜歡水質乾淨的地方。頭上儲存的水如果減少，就會從尾巴吸取水來補給。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "如果从尾巴发射出高压水，那威力甚至能破坏混凝土墙壁。",
+        "zhHant": "從尾巴發射出的高壓水柱，有著能把水泥牆也破壞掉的威力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "喜欢水很干净的地方。一旦头上储藏的水减少，就会用尾巴吸水来补充。",
+        "zhHant": "喜歡水質乾淨的地方。頭上儲存的水如果減少，就會從尾巴吸取水來補給。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "喜欢水很干净的地方。一旦头上储藏的水减少，就会用尾巴吸水来补充。",
+        "zhHant": "喜歡水質乾淨的地方。頭上儲存的水如果減少，就會從尾巴吸取水來補給。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "冷水猴",
+        "sprite": "515Panpour",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "冷水猿",
+        "sprite": "516Simipour",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "516Simipour Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 98,
+      "defense": 63,
+      "specialAttack": 98,
+      "specialDefense": 63,
+      "speed": 101
+    },
+    "baseStatTotal": 498,
+    "abilityPool": [
+      "贪吃鬼",
+      "激流"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "冷水猿",
+    "sourceName": "0516-simipour.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

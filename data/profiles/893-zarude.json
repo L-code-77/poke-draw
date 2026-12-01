@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "zarude",
+  "nationalDex": 893,
+  "pageTitle": "萨戮德",
+  "names": {
+    "zh": "萨戮德",
+    "ja": "ザルード",
+    "en": "Zarude"
+  },
+  "category": "恶猿宝可梦",
+  "types": [
+    "dark",
+    "grass"
+  ],
+  "typeNames": [
+    "恶",
+    "草"
+  ],
+  "heightM": 1.8,
+  "weightKg": 70,
+  "abilities": [
+    {
+      "name": "叶子防守",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": 300,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "黑",
+  "summary": "萨戮德是一只猿猴类的宝可梦。它有着黑色的毛发，胸背部的部分毛发是灰色的，形成了特殊的图案。它的双手都缠绕着藤蔓，后背和脚跟也有着藤蔓的种子。阿爸形态的萨戮德有着一件粉红色的披风，披风上写有251的字样。",
+  "baseStats": {
+    "values": {
+      "hp": 105,
+      "attack": 120,
+      "defense": 105,
+      "specialAttack": 70,
+      "specialDefense": 95,
+      "speed": 105
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 600
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "成群结队地在密林中生活。攻击性很强，森林中栖息的宝可梦都很怕它。",
+        "zhHant": "集結成群生活在密林裡。攻擊性很強，令棲息在森林的寶可夢們畏懼不已。",
+        "plain": "（阿爸）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "长在身上的藤蔓断掉之后会变成土壤的养分，帮助森林中的植物成长。",
+        "zhHant": "生長在身上的藤蔓斷落後會化為土壤的養分，孕育森林裡的各種植物。",
+        "plain": "（阿爸）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "萨戮德",
+        "sprite": "893Zarude",
+        "types": [
+          "dark",
+          "grass"
+        ],
+        "typeNames": [
+          "恶",
+          "草"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "zarude-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "奥可雅森林的萨戮德",
+      "levelText": "60",
+      "originalTrainer": "对应游戏语言",
+      "games": "SWSH",
+      "region": "所有版本",
+      "period": "2020年8月7日~2020年12月24日\n2020年11月13日~2020年12月13日\n2020年12月11日~2021年3月31日\n2021年9月15日~2021年11月30日",
+      "details": "自大，携带吃剩的东西",
+      "contextLabels": [
+        "恶",
+        "草"
+      ],
+      "fields": [
+        "奥可雅森林的萨戮德",
+        "60",
+        "对应游戏语言",
+        "SWSH",
+        "所有版本",
+        "2020年8月7日~2020年12月24日\n2020年11月13日~2020年12月13日\n2020年12月11日~2021年3月31日\n2021年9月15日~2021年11月30日",
+        "自大，携带吃剩的东西"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "zarude-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "奥可雅森林的萨戮德",
+      "levelText": "70",
+      "originalTrainer": "对应游戏语言",
+      "games": "SWSH",
+      "region": "所有版本",
+      "period": "2020年12月25日~2021年3月31日\n2021年9月15日~2021年11月30日\n2021年10月7日~2021年12月31日",
+      "details": "固执，阿爸，携带讲究围巾",
+      "contextLabels": [
+        "恶",
+        "草"
+      ],
+      "fields": [
+        "奥可雅森林的萨戮德",
+        "70",
+        "对应游戏语言",
+        "SWSH",
+        "所有版本",
+        "2020年12月25日~2021年3月31日\n2021年9月15日~2021年11月30日\n2021年10月7日~2021年12月31日",
+        "固执，阿爸，携带讲究围巾"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "zarude-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "幻之宝可梦萨戮德",
+      "levelText": "50",
+      "originalTrainer": "だいさくせん\n대작전",
+      "games": "SV",
+      "region": "日韩版",
+      "period": "2024年11月22日~2025年5月30日",
+      "details": "浮躁",
+      "contextLabels": [
+        "恶",
+        "草"
+      ],
+      "fields": [
+        "幻之宝可梦萨戮德",
+        "50",
+        "だいさくせん\n대작전",
+        "SV",
+        "日韩版",
+        "2024年11月22日~2025年5月30日",
+        "浮躁"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "893Zarude.png",
+    "893Zarude-Dada.png",
+    "893Zarude Dream.png",
+    "893Zarude Dream 1.png",
+    "893Zarude Dream 2.png",
+    "893Zarude Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 105,
+      "attack": 120,
+      "defense": 105,
+      "specialAttack": 70,
+      "specialDefense": 95,
+      "speed": 105
+    },
+    "baseStatTotal": 600,
+    "abilityPool": [
+      "叶子防守"
+    ],
+    "speciesTags": [
+      "mythical",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "萨戮德",
+    "sourceName": "0893-zarude.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

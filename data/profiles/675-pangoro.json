@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "pangoro",
+  "nationalDex": 675,
+  "pageTitle": "流氓熊猫",
+  "names": {
+    "zh": "流氓熊猫",
+    "ja": "ゴロンダ",
+    "en": "Pangoro"
+  },
+  "category": "恶颜宝可梦",
+  "types": [
+    "fighting",
+    "dark"
+  ],
+  "typeNames": [
+    "格鬥",
+    "惡"
+  ],
+  "heightM": 2.1,
+  "weightKg": 136,
+  "abilities": [
+    {
+      "name": "铁拳",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "破格",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "胆量",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "人型"
+  ],
+  "catchRate": 65,
+  "baseExperience": 173,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "流氓熊猫的体色黑白相间，样子十分凶恶，总是叼着一根竹枝。",
+  "baseStats": {
+    "values": {
+      "hp": 95,
+      "attack": 124,
+      "defense": 78,
+      "specialAttack": 69,
+      "specialDefense": 71,
+      "speed": 58
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 495
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "性格暴躁，很冲动，但不容许欺负弱小。会用叶子洞悉敌人的动向。",
+        "zhHant": "性格暴躁衝動，但絕不容許欺負弱小。會用樹葉預測敵人的動作。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "即使受到攻击也不会畏缩，而是猛冲上去，用能将电线杆折断的臂力击垮对手。",
+        "zhHant": "即使受到攻擊也會不退縮地繼續猛衝。用能夠折斷電線桿的強大臂力擊垮對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "性格暴躁，很冲动，但不容许欺负弱小。会用叶子洞悉敌人的动向。",
+        "zhHant": "性格暴躁衝動，但絕不容許欺負弱小。會用樹葉預測敵人的動作。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "即使受到攻击也不会畏缩，而是猛冲上去，用能将电线杆折断的臂力击垮对手。",
+        "zhHant": "即使受到攻擊也會不退縮地繼續猛衝。用能夠折斷電線桿的強大臂力擊垮對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "以腕力为傲，很豪迈。想要成为霸道熊猫的训练家的话，只能用拳头来和它磋商。",
+        "zhHant": "以腕力為傲，個性豪邁。想要成為流氓熊貓的訓練家的話，只能用拳頭來和牠交心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "通过竹叶的摇摆来洞悉敌人的动向。很粗暴，但是对伙伴的感情很深厚。",
+        "zhHant": "透過竹葉的擺動來洞悉敵人的動向。性格很粗暴，但是對夥伴的感情很深厚。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "以腕力为傲的野性的宝可梦。性格豪爽，因此迷恋它的训练家也很多。",
+        "zhHant": "以自己的腕力為傲，充滿野性的寶可夢。豪爽的性情令許多訓練家為之著迷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "是用拳头来说话的那一型。一句话也不说就猛殴，会使出连翻斗车都能击飞的猛撞。",
+        "zhHant": "屬於用拳頭來說話的類型。會二話不說地揮拳痛毆，或使出連大卡車都能撞飛的猛撞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "性格暴躁，靠力气解决问题。为与堵拦熊一对一比拼而燃烧自己的斗志。",
+        "zhHant": "性情暴躁，靠力氣解決問題。為與堵攔熊一對一比拼而燃燒自己的鬥志。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "通过叶子来洞悉敌人的动向。只要使出一记拳击就能让大型翻斗车变成废铁。",
+        "zhHant": "透過葉子來洞悉敵人的動向。只要使出一記拳擊就能讓大型砂石車變成廢鐵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "性格暴躁，很冲动，但不容许欺负弱小。会用叶子洞悉敌人的动向。",
+        "zhHant": "性格暴躁衝動，但絕不容許欺負弱小。會用樹葉預測敵人的動作。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "顽皮熊猫",
+        "sprite": "674Pancham",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格鬥"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "流氓熊猫",
+        "sprite": "675Pangoro",
+        "types": [
+          "fighting",
+          "dark"
+        ],
+        "typeNames": [
+          "格鬥",
+          "惡"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "675Pangoro Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 95,
+      "attack": 124,
+      "defense": 78,
+      "specialAttack": 69,
+      "specialDefense": 71,
+      "speed": 58
+    },
+    "baseStatTotal": 495,
+    "abilityPool": [
+      "铁拳",
+      "破格",
+      "胆量"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "流氓熊猫",
+    "sourceName": "0675-pangoro.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

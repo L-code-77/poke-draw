@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "wiglett",
+  "nationalDex": 960,
+  "pageTitle": "海地鼠",
+  "names": {
+    "zh": "海地鼠",
+    "ja": "ウミディグダ",
+    "en": "Wiglett"
+  },
+  "category": "糯鳗宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 1.2,
+  "weightKg": 1.8,
+  "abilities": [
+    {
+      "name": "黏滑",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "胆怯",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "沙隐",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中3"
+  ],
+  "catchRate": 255,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "海地鼠有着白色可伸长的身体和一个红色的鼻子，乍看起来和地鼠很相像，却是完全不同的种类。在沙子里时它的身体是怎样的，究竟有多长，至今仍是未解之谜。",
+  "baseStats": {
+    "values": {
+      "hp": 10,
+      "attack": 55,
+      "defense": 25,
+      "specialAttack": 35,
+      "specialDefense": 25,
+      "speed": 95
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 245
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "就算身处２０米之外，它也能嗅出轻身鳕散发出的气味，然后躲进沙子里藏身。",
+        "zhHant": "就算身處於２０公尺外，牠都能嗅出輕身鱈散發出的氣味，躲進沙子裡面藏身。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "虽与地鼠相似，却是完全不同的种类。据说是为了适应生活环境，才偶然变得相似。",
+        "zhHant": "雖然長得像地鼠，但卻是完全不同的種類。據說是為了適應生活環境，才偶然變得相像。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "海地鼠",
+        "sprite": "960Wiglett",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "三海地鼠",
+        "sprite": "961Wugtrio",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 26,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "960Wiglett Dream.png",
+    "960Wiglett Dream 1.png",
+    "960Wiglett Dream 2.png",
+    "960Wiglett Dream 3.png",
+    "960Wiglett Dream 4.png",
+    "960Wiglett Dream 5.png",
+    "960Wiglett Dream 6.png",
+    "960Wiglett Dream 7.png",
+    "960Wiglett Dream 8.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 10,
+      "attack": 55,
+      "defense": 25,
+      "specialAttack": 35,
+      "specialDefense": 25,
+      "speed": 95
+    },
+    "baseStatTotal": 245,
+    "abilityPool": [
+      "黏滑",
+      "胆怯",
+      "沙隐"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "海地鼠",
+    "sourceName": "0960-wiglett.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

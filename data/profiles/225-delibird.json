@@ -1,0 +1,513 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "delibird",
+  "nationalDex": 225,
+  "pageTitle": "信使鸟",
+  "names": {
+    "zh": "信使鸟",
+    "ja": "デリバード",
+    "en": "Delibird"
+  },
+  "category": "搬运宝可梦",
+  "types": [
+    "ice",
+    "flying"
+  ],
+  "typeNames": [
+    "冰",
+    "飞行"
+  ],
+  "heightM": 0.9,
+  "weightKg": 16,
+  "abilities": [
+    {
+      "name": "干劲",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "活力",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "不眠",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 183,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "信使鸟是一只红色的，拥有空心尾巴的宝可梦。牠的脸部和胸前覆盖着白色的羽毛，在眼睛上有着两三处突出的鬃毛。牠的眼睛周围有一圈黑色的标记，有着亮黄色的喙和脚，肚子上有一个白色的点。牠的每只脚上各有两个趾。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 55,
+      "defense": 45,
+      "specialAttack": 65,
+      "specialDefense": 45,
+      "speed": 75
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 330
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "一整天都在搬运食物。据说曾有遇险的人因为信使鸟的食物而得救。",
+        "zhHant": "一整天都在搬運食物。據說曾經有遇難的人因為信使鳥的食物而得救。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "为了在峭壁顶端巢穴里的等待着的雏鸟们，一整天都在搬运食物。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "总是在搬运食物，遇到袭击时，会丢出身上带着的食物来保护自己。",
+        "zhHant": "總是在搬運著食物。遭到襲擊時，會丟出身上帶著的食物來保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "会把食物裹在尾巴里搬运的宝可梦。有的冒险家多亏了从信使鸟那里分到了食物，所以才登上了珠穆朗玛峰。",
+        "zhHant": "會把食物裹在尾巴裡搬運的寶可夢。有的冒險家是靠著從信使鳥那裡分到的食物才成功登上了聖母峰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "为了在峭壁顶端巢穴里的等待着的雏鸟们，一整天都在搬运食物。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "一整天都在搬运食物。据说曾有遇险的人因为信使鸟的食物而得救。",
+        "zhHant": "一整天都在搬運食物。據說曾經有遇難的人因為信使鳥的食物而得救。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "会把食物裹在尾巴里搬运。有把食物分给山中受困者的习性。",
+        "zhHant": "會把食物裹在尾巴裡搬運。有把食物分給山中遇難者的習性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "一整天都在搬运食物。据说曾有遇险的人因为信使鸟的食物而得救。",
+        "zhHant": "一整天都在搬運食物。據說曾經有遇難的人因為信使鳥的食物而得救。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "为了在峭壁顶端巢穴里的等待着的雏鸟们，一整天都在搬运食物。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会把食物裹在尾巴里搬运。有把食物分给山中受困者的习性。",
+        "zhHant": "會把食物裹在尾巴裡搬運。有把食物分給山中遇難者的習性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "整天都在搬运食物。如果有人受困山中，它就会把自己的食物分出一部分来救助他们。",
+        "zhHant": "整天都在搬運食物。如果有人在山中遇難，牠就會分出一部分食物來救人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会把食物裹在尾巴里搬运。有把食物分给山中受困者的习性。",
+        "zhHant": "會把食物裹在尾巴裡搬運。有把食物分給山中遇難者的習性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "整天都在搬运食物。如果有人受困山中，它就会把自己的食物分出一部分来救助他们。",
+        "zhHant": "整天都在搬運食物。如果有人在山中遇難，牠就會分出一部分食物來救人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "会把食物裹在尾巴里搬运的宝可梦。有的冒险家多亏了从信使鸟那里分到了食物，所以才登上了珠穆朗玛峰。",
+        "zhHant": "會把食物裹在尾巴裡搬運的寶可夢。有的冒險家是靠著從信使鳥那裡分到的食物才成功登上了聖母峰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "原本很喜欢寒冷的地方，但是阿罗拉的信使鸟好像即便是有点儿炎热也能忍耐。",
+        "zhHant": "原本很喜歡寒冷的地方，但是阿羅拉的信使鳥好像也能忍耐一定程度的炎熱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "因为有跟人类及宝可梦分享自己食物的习性，所以一直都在到处寻找食物。",
+        "zhHant": "因為有跟人類及寶可夢分享自己食物的習性，所以一直都在到處尋找食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "会把自己的食物分给遇难者。因为它是杂食性的宝可梦，所以有时会把虫宝可梦分给对方。",
+        "zhHant": "會把自己的食物分給遇難者。因為牠是雜食性的寶可夢，分到的食物有時會是蟲寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "会用尾巴将食物裹起来运送。尾巴最大的信使鸟就是群体里的老大。",
+        "zhHant": "會用尾巴包住食物來搬運。尾巴最大的信使鳥就是群體裡的老大。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "一整天都在搬运食物。据说曾有遇险的人因为信使鸟的食物而得救。",
+        "zhHant": "一整天都在搬運食物。據說曾經有遇難的人因為信使鳥的食物而得救。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "因为有跟人类及宝可梦分享自己食物的习性，所以一直都在到处寻找食物。",
+        "zhHant": "因為有跟人類及寶可夢分享自己食物的習性，所以一直都在到處尋找食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会把食物裹在尾巴里搬运。有把食物分给山中受困者的习性。",
+        "zhHant": "會把食物裹在尾巴裡搬運。有把食物分給山中遇難者的習性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "一整天都在搬运食物。据说曾有遇险的人因为信使鸟的食物而得救。",
+        "zhHant": "一整天都在搬運食物。據說曾經有遇難的人因為信使鳥的食物而得救。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "总是在搬运食物，遇到袭击时，会丢出身上带着的食物来保护自己。",
+        "zhHant": "總是在搬運著食物。遭到襲擊時，會丟出身上帶著的食物來保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会把食物裹在尾巴里搬运。有把食物分给山中受困者的习性。",
+        "zhHant": "會把食物裹在尾巴裡搬運。有把食物分給山中遇難者的習性。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "信使鸟",
+        "sprite": "225Delibird",
+        "types": [
+          "ice",
+          "flying"
+        ],
+        "typeNames": [
+          "冰",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "delibird-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Gotta Catch 'Em All第一期的信使鸟",
+      "levelText": "5",
+      "originalTrainer": "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+      "games": "GSC",
+      "region": "美版",
+      "period": "2001年12月21日~2001年12月27日",
+      "details": "聚宝功",
+      "contextLabels": [
+        "冰",
+        "飞行"
+      ],
+      "fields": [
+        "Gotta Catch 'Em All第一期的信使鸟",
+        "5",
+        "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+        "GSC",
+        "美版",
+        "2001年12月21日~2001年12月27日",
+        "聚宝功"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "delibird-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Gotta Catch 'Em All第二期的信使鸟",
+      "levelText": "5",
+      "originalTrainer": "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+      "games": "GSC",
+      "region": "美版",
+      "period": "2002年12月20日~2001年12月26日",
+      "details": "撒菱",
+      "contextLabels": [
+        "冰",
+        "飞行"
+      ],
+      "fields": [
+        "Gotta Catch 'Em All第二期的信使鸟",
+        "5",
+        "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+        "GSC",
+        "美版",
+        "2002年12月20日~2001年12月26日",
+        "撒菱"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "delibird-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Gotta Catch 'Em All第三期的信使鸟",
+      "levelText": "10",
+      "originalTrainer": "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年1月14日~2006年1月29日",
+      "details": "雄性",
+      "contextLabels": [
+        "冰",
+        "飞行"
+      ],
+      "fields": [
+        "Gotta Catch 'Em All第三期的信使鸟",
+        "10",
+        "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年1月14日~2006年1月29日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "delibird-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ＰＧＬ的信使鸟",
+      "levelText": "10",
+      "originalTrainer": "ＰＧＬ",
+      "games": "ORAS",
+      "region": "所有版本",
+      "period": "2015年12月25日~2016年2月29日",
+      "details": "欢乐时光，携带古代金币",
+      "contextLabels": [
+        "冰",
+        "飞行"
+      ],
+      "fields": [
+        "ＰＧＬ的信使鸟",
+        "10",
+        "ＰＧＬ",
+        "ORAS",
+        "所有版本",
+        "2015年12月25日~2016年2月29日",
+        "欢乐时光，携带古代金币"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "delibird-event-encounter-005",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2019年12月20日~2019年12月25日",
+      "details": null,
+      "contextLabels": [
+        "冰",
+        "飞行",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2019年12月20日~2019年12月25日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "delibird-event-encounter-006",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "来自信使鸟的礼物！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2022年12月23日~2022年12月25日",
+      "details": null,
+      "contextLabels": [
+        "冰",
+        "飞行"
+      ],
+      "fields": [
+        "SV",
+        "来自信使鸟的礼物！",
+        "随机",
+        "2022年12月23日~2022年12月25日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "delibird-event-encounter-007",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "信使鸟大量出现！来欢度圣诞节吧！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年12月22日~2023年12月25日",
+      "details": null,
+      "contextLabels": [
+        "冰",
+        "飞行",
+        "活动地点"
+      ],
+      "fields": [
+        "SV",
+        "信使鸟大量出现！来欢度圣诞节吧！",
+        "帕底亚地区\n北上乡\n蓝莓学园",
+        "2023年12月22日~2023年12月25日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "225Delibird Dream.png",
+    "225Delibird Dream 1.png",
+    "225Delibird Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 55,
+      "defense": 45,
+      "specialAttack": 65,
+      "specialDefense": 45,
+      "speed": 75
+    },
+    "baseStatTotal": 330,
+    "abilityPool": [
+      "干劲",
+      "活力",
+      "不眠"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "信使鸟",
+    "sourceName": "0225-delibird.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

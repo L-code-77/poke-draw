@@ -1,0 +1,291 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "ledyba",
+  "nationalDex": 165,
+  "pageTitle": "芭瓢虫",
+  "names": {
+    "zh": "芭瓢虫",
+    "ja": "レディバ",
+    "en": "Ledyba"
+  },
+  "category": "五星宝可梦",
+  "types": [
+    "bug",
+    "flying"
+  ],
+  "typeNames": [
+    "虫",
+    "飞行"
+  ],
+  "heightM": 1,
+  "weightKg": 10.8,
+  "abilities": [
+    {
+      "name": "虫之预感",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "早起",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "胆怯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 255,
+  "baseExperience": 54,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "芭瓢虫的身体是红色的，腹部和嘴巴下半部是米色的。它的腹部中间有一条直线，头上有一对黑色的触角，雌性芭瓢虫的觸角更短。牠有三对蓝色的手，戴着白色的手套，手套中间有一个圆圈。牠的翅膀部分有五个黑点，背后的花纹每只都会有细微的不同。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 20,
+      "defense": 30,
+      "specialAttack": 40,
+      "specialDefense": 80,
+      "speed": 55
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 265
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "虽然胆小到若不是成群行动就会害怕得无法动弹，但只要有同伴在就会活跃起来。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "天气变冷后，大量的芭瓢虫会从各处聚集到一起抱团取暖。",
+        "zhHant": "天氣變冷時，大量的芭瓢蟲會從各處聚集起來，互相靠在一起取暖。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "胆小怯懦，会立刻聚集成群。能通过脚分泌出的液体气味告知自己的位置。",
+        "zhHant": "膽小怯懦，一有事就會聚集成群。會透過腳部分泌出的液體氣味告知自己的位置。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "会通过从腿根处分泌出的液体臭味和伙伴进行交流。据说能根据不同的臭味来传递不同的感情。",
+        "zhHant": "會用腿根處分泌出的液體臭味和夥伴進行交流。據說能用不同的臭味來傳遞不同的感情。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "天气变冷后，大量的芭瓢虫会从各处聚集到一起抱团取暖。",
+        "zhHant": "天氣變冷時，大量的芭瓢蟲會從各處聚集起來，互相靠在一起取暖。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "虽然胆小到若不是成群行动就会害怕得无法动弹，但只要有同伴在就会活跃起来。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "非常胆小，不聚集成群就会因不安而无法动弹。用气味与伙伴互传心情。",
+        "zhHant": "非常膽小，不聚集成群就會因不安而無法動彈。會用氣味來傳達彼此的心情。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "虽然胆小到若不是成群行动就会害怕得无法动弹，但只要有同伴在就会活跃起来。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "天气变冷后，大量的芭瓢虫会从各处聚集到一起抱团取暖。",
+        "zhHant": "天氣變冷時，大量的芭瓢蟲會從各處聚集起來，互相靠在一起取暖。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "非常胆小，不聚集成群就会因不安而无法动弹。用气味与伙伴互传心情。",
+        "zhHant": "非常膽小，不聚集成群就會因不安而無法動彈。會用氣味來傳達彼此的心情。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "非常胆小，不聚集成群就会因不安而无法动弹。用气味与伙伴互传心情。",
+        "zhHant": "非常膽小，不聚集成群就會因不安而無法動彈。會用氣味來傳達彼此的心情。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "天气变冷后，大量的芭瓢虫会从各处聚集到一起抱团取暖。",
+        "zhHant": "天氣變冷時，大量的芭瓢蟲會從各處聚集起來，互相靠在一起取暖。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "胆小怯懦，会立刻聚集成群。能通过脚分泌出的液体气味告知自己的位置。",
+        "zhHant": "膽小怯懦，一有事就會聚集成群。會透過腳部分泌出的液體氣味告知自己的位置。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "会通过从腿根处分泌出的液体臭味和伙伴进行交流。据说能根据不同的臭味来传递不同的感情。",
+        "zhHant": "會用腿根處分泌出的液體臭味和夥伴進行交流。據說能用不同的臭味來傳遞不同的感情。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "因为胆小，不总是聚在一起就会感到不安。背后的花纹每只都会有细微的不同。",
+        "zhHant": "天性膽小，總是成群結隊，不然就會感到不安。背上的花紋每隻都有細微的不同。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "用带气味的体液与伙伴交流。发怒的时候，气味会酸酸的。",
+        "zhHant": "用帶氣味的體液與夥伴交流。發怒的時候，氣味會酸酸的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "非常怕冷的宝可梦。在温暖的阿罗拉，可以看到它生气勃勃的样子。",
+        "zhHant": "非常怕冷的寶可夢。在溫暖的阿羅拉可以看見牠生氣勃勃的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "非常胆小的宝可梦。会和伙伴一起张开反射壁来保护巢穴。",
+        "zhHant": "非常膽小的寶可夢。會和夥伴一起張開反射壁，藉此保護巢穴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "非常胆小，不聚集成群就会因不安而无法动弹。用气味与伙伴互传心情。",
+        "zhHant": "非常膽小，不聚集成群就會因不安而無法動彈。會用氣味來傳達彼此的心情。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "芭瓢虫",
+        "sprite": "165Ledyba",
+        "types": [
+          "bug",
+          "flying"
+        ],
+        "typeNames": [
+          "虫",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "安瓢虫",
+        "sprite": "166Ledian",
+        "types": [
+          "bug",
+          "flying"
+        ],
+        "typeNames": [
+          "虫",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 18,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "165Ledyba Dream.png",
+    "165Ledyba Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 20,
+      "defense": 30,
+      "specialAttack": 40,
+      "specialDefense": 80,
+      "speed": 55
+    },
+    "baseStatTotal": 265,
+    "abilityPool": [
+      "虫之预感",
+      "早起",
+      "胆怯"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "芭瓢虫",
+    "sourceName": "0165-ledyba.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

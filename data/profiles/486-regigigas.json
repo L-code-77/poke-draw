@@ -1,0 +1,383 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "regigigas",
+  "nationalDex": 486,
+  "pageTitle": "雷吉奇卡斯",
+  "names": {
+    "zh": "雷吉奇卡斯",
+    "ja": "レジギガス",
+    "en": "Regigigas"
+  },
+  "category": "巨大宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 3.7,
+  "weightKg": 420,
+  "abilities": [
+    {
+      "name": "慢启动",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": 220,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "白",
+  "summary": "雷吉奇卡斯有着巨大白色躯干，没有明显的头部。它的躯干中央从后到前有着黄色条状结构，其上有7个圆孔，呈北斗七星状排列。它的双臂很长，肩膀部和手腕部有黄色的圆盘结构，末端有三根白色手指，双腿较为短小。它的头顶、腰部、背后和四肢上都覆盖着黑色折线形纹路，头顶中央两侧和双脚覆盖着绿色植被。在躯干中央两侧有三对眼睛一般的圆点，颜色从上到下分别为红、蓝、灰。",
+  "baseStats": {
+    "values": {
+      "hp": 110,
+      "attack": 160,
+      "defense": 110,
+      "specialAttack": 80,
+      "specialDefense": 110,
+      "speed": 100
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 670
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "世间流传着这样的传说，据说它拖动了用绳捆绑的大陆。",
+        "zhHant": "在世上流傳著的傳說中，牠拉動了被繩子所綑綁的大地。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "据说用特殊的冰山、岩石和熔岩制作出了形似自己的宝可梦。",
+        "zhHant": "據說牠以特殊的冰山、岩石和熔岩做出了神似自己的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "据说牠用黏土、寒冰和熔岩做出了雷吉洛克、雷吉艾斯和雷吉斯奇鲁三只宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "据说用特殊的冰山、岩石和熔岩制作出了形似自己的宝可梦。",
+        "zhHant": "據說牠以特殊的冰山、岩石和熔岩做出了神似自己的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "据说用特殊的冰山、岩石和熔岩制作出了形似自己的宝可梦。",
+        "zhHant": "據說牠以特殊的冰山、岩石和熔岩做出了神似自己的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "据说用特殊的冰山、岩石和熔岩制作出了形似自己的宝可梦。",
+        "zhHant": "據說牠以特殊的冰山、岩石和熔岩做出了神似自己的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "世间流传着这样的传说，据说它拖动了用绳捆绑的大陆。",
+        "zhHant": "在世上流傳著的傳說中，牠拉動了被繩子所綑綁的大地。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "据说用特殊的冰山、岩石和熔岩制作出了形似自己的宝可梦。",
+        "zhHant": "據說牠以特殊的冰山、岩石和熔岩做出了神似自己的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "世间流传着这样的传说，据说它拖动了用绳捆绑的大陆。",
+        "zhHant": "在世上流傳著的傳說中，牠拉動了被繩子所綑綁的大地。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "在世上流传着的传说中，它曾模仿自己的样子创造出过宝可梦。",
+        "zhHant": "世界各地的傳說都有提到牠曾經模仿自己的樣子做出了寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "据说它用各种各样的材料制作了宝可梦后，把大陆移动到了现在的位置。",
+        "zhHant": "據說牠曾使用各種材料製作了寶可夢，然後把大陸移動到了現在的位置。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "世间流传着这样的传说，据说它拖动了用绳捆绑的大陆。",
+        "zhHant": "在世上流傳著的傳說中，牠拉動了被繩子所綑綁的大地。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "传说雷吉奇卡斯用绳索将大陆拖曳而来，创造了洗翠的大地。传说内容虽存疑，但其中或许蕴藏着一丝真理。",
+        "zhHant": "傳說雷吉奇卡斯用繩索將大陸拖曳而來，創造了洗翠的大地。傳說內容雖有疑義，但其中或許蘊藏著一絲真理。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "雷吉奇卡斯",
+        "sprite": "486Regigigas",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "regigigas-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "电影预售券的雷吉奇卡斯",
+      "levelText": "100",
+      "originalTrainer": "テンイむら",
+      "games": "DP",
+      "region": "日版",
+      "period": "2008年6月20日~2008年8月31日",
+      "details": "命中注定般的相遇\n携带释陀果",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "电影预售券的雷吉奇卡斯",
+        "100",
+        "テンイむら",
+        "DP",
+        "日版",
+        "2008年6月20日~2008年8月31日",
+        "命中注定般的相遇\n携带释陀果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "regigigas-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "玩具反斗城的雷吉奇卡斯",
+      "levelText": "100",
+      "originalTrainer": "TRU",
+      "games": "DP",
+      "region": "美版",
+      "period": "2009年3月8日~2009年3月21日",
+      "details": "命中注定般的相遇\n携带释陀果",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "玩具反斗城的雷吉奇卡斯",
+        "100",
+        "TRU",
+        "DP",
+        "美版",
+        "2009年3月8日~2009年3月21日",
+        "命中注定般的相遇\n携带释陀果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "regigigas-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "电影院的雷吉奇卡斯",
+      "levelText": "100",
+      "originalTrainer": "EUVER09\nESTEU09\nEUSMR09\nEUETE09",
+      "games": "DPPt",
+      "region": "欧版",
+      "period": "2009年7月11日~2009年8月31日\n2009年7月18日~2009年7月19日\n2009年7月25日~2009年10月4日\n2009年9月18日~2009年11月2日",
+      "details": "命中注定般的相遇\n携带释陀果",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "电影院的雷吉奇卡斯",
+        "100",
+        "EUVER09\nESTEU09\nEUSMR09\nEUETE09",
+        "DPPt",
+        "欧版",
+        "2009年7月11日~2009年8月31日\n2009年7月18日~2009年7月19日\n2009年7月25日~2009年10月4日\n2009年9月18日~2009年11月2日",
+        "命中注定般的相遇\n携带释陀果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "regigigas-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2018年传说的雷吉奇卡斯",
+      "levelText": "60S\n100US",
+      "originalTrainer": "2018 Legends\nLégendes2018\nLegenden2018\nLeggende2018\nLeyendas2018",
+      "games": "SUS",
+      "region": "美欧澳\n台湾·香港版",
+      "period": "2018年3月1日~2018年3月24日\n2018年3月16日~2018年6月28日",
+      "details": "携带金色王冠US",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "2018年传说的雷吉奇卡斯",
+        "60S\n100US",
+        "2018 Legends\nLégendes2018\nLegenden2018\nLeggende2018\nLeyendas2018",
+        "SUS",
+        "美欧澳\n台湾·香港版",
+        "2018年3月1日~2018年3月24日\n2018年3月16日~2018年6月28日",
+        "携带金色王冠US"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "regigigas-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "韩国电影院的雷吉奇卡斯",
+      "levelText": "100",
+      "originalTrainer": "전이마을",
+      "games": "BDSP",
+      "region": "所有版本",
+      "period": "2022年6月1日~2022年7月31日",
+      "details": "命中注定般的相遇\n携带释陀果\n铁头、冰冻之风",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "韩国电影院的雷吉奇卡斯",
+        "100",
+        "전이마을",
+        "BDSP",
+        "所有版本",
+        "2022年6月1日~2022年7月31日",
+        "命中注定般的相遇\n携带释陀果\n铁头、冰冻之风"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "regigigas-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "韩国电影院的雷吉奇卡斯",
+      "levelText": "100",
+      "originalTrainer": "전이마을",
+      "games": "LA",
+      "region": "所有版本",
+      "period": "2022年6月1日~2022年7月31日",
+      "details": "命中注定般的相遇",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "韩国电影院的雷吉奇卡斯",
+        "100",
+        "전이마을",
+        "LA",
+        "所有版本",
+        "2022年6月1日~2022年7月31日",
+        "命中注定般的相遇"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "486Regigigas Dream.png",
+    "486Regigigas Dream 1.png",
+    "486Regigigas Dream 2.png",
+    "486Regigigas Dream 3.png",
+    "486Regigigas Dream 4.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 110,
+      "attack": 160,
+      "defense": 110,
+      "specialAttack": 80,
+      "specialDefense": 110,
+      "speed": 100
+    },
+    "baseStatTotal": 670,
+    "abilityPool": [
+      "慢启动"
+    ],
+    "speciesTags": [
+      "legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "雷吉奇卡斯",
+    "sourceName": "0486-regigigas.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

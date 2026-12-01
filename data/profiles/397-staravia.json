@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "staravia",
+  "nationalDex": 397,
+  "pageTitle": "姆克鸟",
+  "names": {
+    "zh": "姆克鸟",
+    "ja": "ムクバード",
+    "en": "Staravia"
+  },
+  "category": "椋鸟宝可梦",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "typeNames": [
+    "一般",
+    "飞行"
+  ],
+  "heightM": 0.6,
+  "weightKg": 15.5,
+  "abilities": [
+    {
+      "name": "威吓",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "舍身",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 120,
+  "baseExperience": 113,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "姆克鸟頭頂的羽毛翘得更高，捲曲程度變得更大，爪子的前端出現了黑色的部分，顯得更為銳利。牠胸前的白色斑点更大，額頭上的圓班则变为了灰色，雌性姆克鸟前額的斑點更小。它尾部的羽毛也变得更长，鸟喙尖端依然有着黑色的一块花纹。",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 75,
+      "defense": 50,
+      "specialAttack": 40,
+      "specialDefense": 40,
+      "speed": 80
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 340
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "在森林和草原上空飞来飞去，追捕虫宝可梦。会聚集成大群一起行动。",
+        "zhHant": "為了捕捉蟲寶可夢在森林和草原四處飛行。會結成大型群體來行動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "栖息在森林和草原。如果遇到同类的团队，就会开始争夺领地。",
+        "zhHant": "棲息在森林和草原。如果遇上同類的團隊，就會開始爭奪地盤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "对自己的弱小心知肚明，所以平时总是群体生活。独处时会发出吵闹的叫声。",
+        "zhHant": "心知肚明自己的弱小，所以平時都是群體生活。單獨行動時會發出吵鬧的叫聲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "有组成庞大的团队来行动的习性。各个团队之间的争斗很激烈。",
+        "zhHant": "有組成龐大團隊來行動的習性。各個團隊之間的爭鬥很激烈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "对自己的弱小心知肚明，所以平时总是群体生活。独处时会发出吵闹的叫声。",
+        "zhHant": "心知肚明自己的弱小，所以平時都是群體生活。單獨行動時會發出吵鬧的叫聲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "对自己的弱小心知肚明，所以平时总是群体生活。独处时会发出吵闹的叫声。",
+        "zhHant": "心知肚明自己的弱小，所以平時都是群體生活。單獨行動時會發出吵鬧的叫聲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "有组成庞大的团队来行动的习性。各个团队之间的争斗很激烈。",
+        "zhHant": "有組成龐大團隊來行動的習性。各個團隊之間的爭鬥很激烈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "栖息在森林和草原。如果遇到同类的团队，就会开始争夺领地。",
+        "zhHant": "棲息在森林和草原。如果遇上同類的團隊，就會開始爭奪地盤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "有组成庞大的团队来行动的习性。各个团队之间的争斗很激烈。",
+        "zhHant": "有組成龐大團隊來行動的習性。各個團隊之間的爭鬥很激烈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "栖息在森林和草原。如果遇到同类的团队，就会开始争夺领地。",
+        "zhHant": "棲息在森林和草原。如果遇上同類的團隊，就會開始爭奪地盤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "在森林和草原上空飞来飞去，追捕虫宝可梦。会聚集成大群一起行动。",
+        "zhHant": "為了捕捉蟲寶可夢在森林和草原四處飛行。會結成大型群體來行動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "栖息在森林和草原。如果遇到同类的团队，就会开始争夺领地。",
+        "zhHant": "棲息在森林和草原。如果遇上同類的團隊，就會開始爭奪地盤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "会形成醒目的大群体来生活，群体内总是纷争不断。据考察，头顶上冠羽的气派程度对它们而言是强者的象征。",
+        "zhHant": "會形成醒目的大群體來生活，群體內總是紛爭不斷。據考察，頭頂上羽冠的氣派程度對牠們而言是強者的象徵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "对自己的弱小心知肚明，所以平时总是群体生活。独处时会发出吵闹的叫声。",
+        "zhHant": "心知肚明自己的弱小，所以平時都是群體生活。單獨行動時會發出吵鬧的叫聲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "有组成庞大的团队来行动的习性。各个团队之间的争斗很激烈。",
+        "zhHant": "有組成龐大團隊來行動的習性。各個團隊之間的爭鬥很激烈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "栖息在森林和草原。如果遇到同类的团队，就会开始争夺领地。",
+        "zhHant": "棲息在森林和草原。如果遇上同類的團隊，就會開始爭奪地盤。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "姆克儿",
+        "sprite": "396Starly",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "姆克鸟",
+        "sprite": "397Staravia",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 14,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "姆克鹰",
+        "sprite": "398Staraptor",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 34,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "397Staravia Dream.png",
+    "397Staravia Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 75,
+      "defense": 50,
+      "specialAttack": 40,
+      "specialDefense": 40,
+      "speed": 80
+    },
+    "baseStatTotal": 340,
+    "abilityPool": [
+      "威吓",
+      "舍身"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "姆克鸟",
+    "sourceName": "0397-staravia.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

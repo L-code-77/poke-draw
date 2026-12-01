@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "florges",
+  "nationalDex": 671,
+  "pageTitle": "花洁夫人",
+  "names": {
+    "zh": "花洁夫人",
+    "ja": "フラージェス",
+    "en": "Florges"
+  },
+  "category": "花园宝可梦",
+  "types": [
+    "fairy"
+  ],
+  "typeNames": [
+    "妖精"
+  ],
+  "heightM": 1.1,
+  "weightKg": 10,
+  "abilities": [
+    {
+      "name": "花幕",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "共生",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "妖精"
+  ],
+  "catchRate": 45,
+  "baseExperience": 248,
+  "eggCycles": 20,
+  "genderCode": 254,
+  "color": "白",
+  "summary": "与花蓓蓓一样，與花洁夫人共生的花朵顏色有5种，与进化前相同。花洁夫人外表看起来就像是一朵拟人化的花朵，身体的下半部分有着类似茎叶的结构，而头部则看起来像是一朵花，根据形态的不同，花洁夫人身上的花以及身体的颜色也会因此发生改变，花洁夫人有着纤细的身体，看起来就像是人类女性一般。花洁夫人只有雌性，没有与牠对应的雄性宝可梦。",
+  "baseStats": {
+    "values": {
+      "hp": 78,
+      "attack": 65,
+      "defense": 68,
+      "specialAttack": 112,
+      "specialDefense": 154,
+      "speed": 75
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 552
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "领地是漂亮的花园。沐浴着花草释放的能量，作为自己的力量。",
+        "zhHant": "牠的地盤是漂亮的花園。沐浴在花草放出的能量下，使之成為自己的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "过去的城堡主人们为了装饰庭园而招待花洁夫人进入，让其建造花园。",
+        "zhHant": "以前的城堡主人們為了裝飾庭園，因而邀請花潔夫人到來，讓牠們打造花園。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "领地是漂亮的花园。沐浴着花草释放的能量，作为自己的力量。",
+        "zhHant": "牠的地盤是漂亮的花園。沐浴在花草放出的能量下，使之成為自己的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "过去的城堡主人们为了装饰庭园而招待花洁夫人进入，让其建造花园。",
+        "zhHant": "以前的城堡主人們為了裝飾庭園，因而邀請花潔夫人到來，讓牠們打造花園。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "会操纵自己培育的花。花洁夫人释放的落英缤纷，其美貌和力量都是压倒性的。",
+        "zhHant": "會操縱自己培育的花朵。花潔夫人使出的落英繽紛有著壓倒性的力與美。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "拥有几百年的寿命。据说会终其一生不断地守护着庭园。",
+        "zhHant": "擁有數百年的壽命。據說牠終其一生都會不斷守護著庭園。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会在自己的地盘内打造出漂亮的花园。能激发颈部上红花的力量。",
+        "zhHant": "會在自己的地盤內打造出漂亮的花園。能激發頸部上紅花的力量。",
+        "plain": "（红花）（黄花）（橙花）（蓝花）（白花）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "据说由花洁夫人打造的花园中会源源不断地倾注着能够治愈身心的力量。",
+        "zhHant": "據說花潔夫人打造的花園裡會源源不絕地傾注著能夠治癒身心的力量。",
+        "plain": "（红花）（黄花）（橙花）（蓝花）（白花）"
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "据说由花洁夫人打造的花园中会源源不断地倾注着能够治愈身心的力量。",
+        "zhHant": "據說花潔夫人打造的花園裡會源源不絕地傾注著能夠治癒身心的力量。",
+        "plain": "（红花）（黄花）（橙花）（蓝花）（白花）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "花蓓蓓",
+        "sprite": "669Flabébé",
+        "types": [
+          "fairy"
+        ],
+        "typeNames": [
+          "妖精"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "花叶蒂",
+        "sprite": "670Floette",
+        "types": [
+          "fairy"
+        ],
+        "typeNames": [
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 19,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "花洁夫人",
+        "sprite": "671Florges",
+        "types": [
+          "fairy"
+        ],
+        "typeNames": [
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "florges-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的喷火龙",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2022年12月2日~2022年12月4日\n2022年12月16日~2022年12月18日",
+      "details": null,
+      "contextLabels": [
+        "妖精"
+      ],
+      "fields": [
+        "SV",
+        "最强的喷火龙",
+        "随机",
+        "2022年12月2日~2022年12月4日\n2022年12月16日~2022年12月18日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "671Florges.png",
+    "671Florges Dream.png",
+    "671Florges Orange Dream.png",
+    "671Florges Blue Dream.png",
+    "671Florges White Dream.png",
+    "671Florges Yellow Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 78,
+      "attack": 65,
+      "defense": 68,
+      "specialAttack": 112,
+      "specialDefense": 154,
+      "speed": 75
+    },
+    "baseStatTotal": 552,
+    "abilityPool": [
+      "花幕",
+      "共生"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "花洁夫人",
+    "sourceName": "0671-florges.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

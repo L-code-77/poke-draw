@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "dartrix",
+  "nationalDex": 723,
+  "pageTitle": "投羽枭",
+  "names": {
+    "zh": "投羽梟",
+    "ja": "フクスロー",
+    "en": "Dartrix"
+  },
+  "category": "刃羽宝可梦",
+  "types": [
+    "grass",
+    "flying"
+  ],
+  "typeNames": [
+    "草",
+    "飛行"
+  ],
+  "heightM": 0.7,
+  "weightKg": 16,
+  "abilities": [
+    {
+      "name": "茂盛",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "远隔",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 45,
+  "baseExperience": 147,
+  "eggCycles": 15,
+  "genderCode": 31,
+  "color": "褐",
+  "summary": "投羽枭经常为了积蓄力量而沐浴阳光，只要有空便会整理翅膀，对整理翅膀丝毫不会怠慢。如果不勤快地给它打理，或许会不听话。这不单是因为它注重形象，也是为了让刃羽保持锐利。有时投羽枭会因为过于在意羽毛有否弄脏或不整齐，而变得无法集中战斗。亦有投羽枭由于无法集中战斗而从战斗中退下来。但超越了这段敏感时期的投羽枭便会突飞猛进地变得更强。投羽枭的翅膀内侧藏着刀刃般锋利的羽毛，会准确地射出这些羽毛进行攻击。不只是直线射出羽毛，它亦可让羽毛弯曲使轨道转弯，使用被称为刃羽的锐利羽毛能精准地贯穿敌人要害，确切地了结敌人。它对于四周的气息与一举一动非常敏感。它可从气息察觉身后对手的举动，即使没有看见对手亦可百发百中地射出羽毛给予致命一击。但实际上投羽枭也有冒冒失失且笨拙的一面，一旦失败，有时会为了想解决问题而令自己陷入困境。\n{|class=\"bd-飛行 bgl-草 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-草 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-草 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 78,
+      "attack": 75,
+      "defense": 75,
+      "specialAttack": 70,
+      "specialDefense": 70,
+      "speed": 52
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 420
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "很注重外表，只要有空就会整理翅膀。有时候也会因为过于在意羽毛的整洁而无法战斗。",
+        "zhHant": "很注重外表，只要有空就會整理翅膀。有時候也會因為過於在意羽毛的整潔而無法戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "将被称为刃羽的锐利羽毛投向敌人和猎物。基本上百发百中。",
+        "zhHant": "將被稱為刃羽的銳利羽毛射向敵人或獵物。基本上百發百中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "非常自恋，又爱美。如果不勤快地给它打理，或许会不听话。",
+        "zhHant": "個性自戀又愛美，如果不勤快地為牠打理外表，牠有可能會因此變得不聽話。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "对气息非常敏感。从气息就能察觉身后所站的对手，投掷出锋利的羽毛给予致命一击。",
+        "zhHant": "對周圍的動靜非常敏感，能夠察覺到站在身後的對手，投擲鋒利的羽毛給予致命一擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "连续投出被称为是刃羽的刀般锐利羽毛，能精准地贯穿敌人要害。",
+        "zhHant": "連續投出被稱為是刃羽的刀般銳利羽毛，能精準地貫穿敵人要害。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "对整理翅膀丝毫不会怠慢。这不单是因为它注重形象，也是为了让刃羽保持锐利。",
+        "zhHant": "對整理翅膀絲毫不會怠慢。這不單是因為牠注重形象，也是為了讓刃羽保持銳利。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "经常为了积蓄力量而沐浴阳光。本人推测这是因为当地气候较为寒冷，然而藏于双翅中的刃羽锋利程度并无不同。",
+        "zhHant": "經常為了積蓄力量而沐浴陽光。吾人推測這是因為當地氣候較為寒冷，然而藏於雙翅中的刃羽鋒利程度並無不同。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "非常自恋，又爱美。如果不勤快地给它打理，或许会不听话。",
+        "zhHant": "個性自戀又愛美，如果不勤快地為牠打理外表，牠有可能會因此變得不聽話。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "将被称为刃羽的锐利羽毛投向敌人和猎物。基本上百发百中。",
+        "zhHant": "將被稱為刃羽的銳利羽毛射向敵人或獵物。基本上百發百中。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "木木梟",
+        "sprite": "722Rowlet",
+        "types": [
+          "grass",
+          "flying"
+        ],
+        "typeNames": [
+          "草",
+          "飛行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "投羽枭",
+        "sprite": "723Dartrix",
+        "types": [
+          "grass",
+          "flying"
+        ],
+        "typeNames": [
+          "草",
+          "飛行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 17,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "狙射树枭",
+        "sprite": "724Decidueye",
+        "types": [
+          "grass",
+          "ghost"
+        ],
+        "typeNames": [
+          "草",
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 34,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "723Dartrix Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 78,
+      "attack": 75,
+      "defense": 75,
+      "specialAttack": 70,
+      "specialDefense": 70,
+      "speed": 52
+    },
+    "baseStatTotal": 420,
+    "abilityPool": [
+      "茂盛",
+      "远隔"
+    ],
+    "speciesTags": [
+      "starter"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "投羽枭",
+    "sourceName": "0723-dartrix.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

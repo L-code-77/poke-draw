@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "swoobat",
+  "nationalDex": 528,
+  "pageTitle": "心蝙蝠",
+  "names": {
+    "zh": "心蝙蝠",
+    "ja": "ココロモリ",
+    "en": "Swoobat"
+  },
+  "category": "求爱宝可梦",
+  "types": [
+    "psychic",
+    "flying"
+  ],
+  "typeNames": [
+    "超能力",
+    "飞行"
+  ],
+  "heightM": 0.9,
+  "weightKg": 10.5,
+  "abilities": [
+    {
+      "name": "纯朴",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "笨拙",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "单纯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "飞行"
+  ],
+  "catchRate": 45,
+  "baseExperience": 149,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "心蝙蝠头部与躯干中的脖子被浅蓝色的毛发所覆盖。在毛发中同时也延伸出一对黑色的前肢与一双黑色的蝙蝠翅膀。心蝙蝠拥有一双闪亮的眼睛，黑色瞳仁。其鼻子为心形，而在鼻子正中央有一个黑色的心形印记。位于鼻子下方，从其下颚延伸出两颗尖锐的獠牙。位于心蝙蝠的下半身末端，有两条互相交错螺旋缠绕下来的粉色尾巴。心蝙蝠的左右两只耳朵是相连的，并且位于其头顶形成三角形結構。耳廓由与脖颈毛发类似的浅蓝色皮膜所构成，内部还构有竖条黑色的纹路。",
+  "baseStats": {
+    "values": {
+      "hp": 67,
+      "attack": 57,
+      "defense": 55,
+      "specialAttack": 77,
+      "specialDefense": 55,
+      "speed": 114
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 425
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "会从鼻孔发射出各种频率的音波。其中也有能够破坏岩石的音波。",
+        "zhHant": "從鼻孔能夠發射出高高低低各種頻率的音波。甚至能發出破壞岩石的音波。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "如果被雄性向雌性求爱时发出的超音波照到，心情就会变得非常快乐。",
+        "zhHant": "如果被雄性向雌性求愛時發出的超音波照到，心情就會變得非常好。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "发出连混凝土都能破坏的强力超音波时，尾巴会激烈地振动。",
+        "zhHant": "當發出威力足以破壞水泥塊的超音波時，尾巴會激烈振動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "发出连混凝土都能破坏的强力超音波时，尾巴会激烈地振动。",
+        "zhHant": "當發出威力足以破壞水泥塊的超音波時，尾巴會激烈振動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "如果被雄性向雌性求爱时发出的超音波照到，心情就会变得非常快乐。",
+        "zhHant": "如果被雄性向雌性求愛時發出的超音波照到，心情就會變得非常好。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "发出连混凝土都能破坏的强力超音波时，尾巴会激烈地振动。",
+        "zhHant": "當發出威力足以破壞水泥塊的超音波時，尾巴會激烈振動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "如果被雄性向雌性求爱时发出的超音波照到，心情就会变得非常快乐。",
+        "zhHant": "如果被雄性向雌性求愛時發出的超音波照到，心情就會變得非常好。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "在发出极其强力的音波后会陷入疲劳，暂时无法飞行。",
+        "zhHant": "在發出極其強力的音波後會陷入疲勞，暫時無法飛行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "据说有些地区的人觉得它鼻子的形状很吉利，而把它当成幸福的象征来祭拜。",
+        "zhHant": "據說有些地區的人覺得牠鼻子的形狀很吉利，而把牠當成幸福的象徵來祭拜。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "滚滚蝙蝠",
+        "sprite": "527Woobat",
+        "types": [
+          "psychic",
+          "flying"
+        ],
+        "typeNames": [
+          "超能力",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "心蝙蝠",
+        "sprite": "528Swoobat",
+        "types": [
+          "psychic",
+          "flying"
+        ],
+        "typeNames": [
+          "超能力",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "528Swoobat Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 67,
+      "attack": 57,
+      "defense": 55,
+      "specialAttack": 77,
+      "specialDefense": 55,
+      "speed": 114
+    },
+    "baseStatTotal": 425,
+    "abilityPool": [
+      "纯朴",
+      "笨拙",
+      "单纯"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "心蝙蝠",
+    "sourceName": "0528-swoobat.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

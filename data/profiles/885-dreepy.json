@@ -1,0 +1,226 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "dreepy",
+  "nationalDex": 885,
+  "pageTitle": "多龙梅西亚",
+  "names": {
+    "zh": "多龍梅西亞",
+    "ja": "ドラメシヤ",
+    "en": "Dreepy"
+  },
+  "category": "哀怨宝可梦",
+  "types": [
+    "dragon",
+    "ghost"
+  ],
+  "typeNames": [
+    "龙",
+    "幽灵"
+  ],
+  "heightM": 0.5,
+  "weightKg": 2,
+  "abilities": [
+    {
+      "name": "恒净之躯",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "穿透",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "诅咒之躯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "不定形",
+    "龙"
+  ],
+  "catchRate": 45,
+  "baseExperience": 144,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "多龙梅西亚看起来就像是小小的龙，它有着宽大而扁平的头部，两只眼睛比较突出，嘴巴也比较尖，而身体则相对比较狭长，有两个小手，有两个角，每个角下面似乎还有两个小角，尾巴和腹部中间有一个连接处，连接的部位颜色要深一点，有“三根刺”。",
+  "baseStats": {
+    "values": {
+      "hp": 28,
+      "attack": 60,
+      "defense": 30,
+      "specialAttack": 40,
+      "specialDefense": 30,
+      "speed": 82
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 270
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "曾经栖息在古代的大海。在重生为幽灵宝可梦后，会在昔日的住处徘徊。",
+        "zhHant": "曾經棲息在古代的大海。在重生為幽靈寶可夢後，會在昔日的住處徘徊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "虽然单独１只弱得甚至敌不过小孩，但会和伙伴合作一起锻炼，通过进化而变得更强。",
+        "zhHant": "雖然單獨１隻弱得甚至敵不過小孩，但會和夥伴合作一起鍛鍊，透過進化而變得更強。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "傍晚时会成群结队地快速环游在海上，戳水里的宝可梦玩。",
+        "zhHant": "傍晚時會成群結隊飛快地環繞在海上，戳著水裡的寶可夢玩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "明明不吃却又会咬住铁臂枪虾不放。听说这是它生前遗留下来的活动习性。",
+        "zhHant": "明明不吃卻又愛死咬著鐵臂槍蝦不放，聽說是牠生前殘留下來的活動習性。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "多龙梅西亚",
+        "sprite": "885Dreepy",
+        "types": [
+          "dragon",
+          "ghost"
+        ],
+        "typeNames": [
+          "龙",
+          "幽灵"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "多龙奇",
+        "sprite": "886Drakloak",
+        "types": [
+          "dragon",
+          "ghost"
+        ],
+        "typeNames": [
+          "龙",
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 50,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "多龙巴鲁托",
+        "sprite": "887Dragapult",
+        "types": [
+          "dragon",
+          "ghost"
+        ],
+        "typeNames": [
+          "龙",
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 60,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "dreepy-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年4月28日~2020年5月11日",
+      "details": null,
+      "contextLabels": [
+        "龙",
+        "幽灵",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年4月28日~2020年5月11日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "885Dreepy Dream.png",
+    "885Dreepy Dream 1.png",
+    "885Dreepy Dream 2.png",
+    "885Dreepy Dream 3.png",
+    "885Dreepy Dream 4.png",
+    "885Dreepy Dream 5.png",
+    "885Dreepy Dream 6.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 28,
+      "attack": 60,
+      "defense": 30,
+      "specialAttack": 40,
+      "specialDefense": 30,
+      "speed": 82
+    },
+    "baseStatTotal": 270,
+    "abilityPool": [
+      "恒净之躯",
+      "穿透",
+      "诅咒之躯"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "多龙梅西亚",
+    "sourceName": "0885-dreepy.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

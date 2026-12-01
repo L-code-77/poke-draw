@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "great-tusk",
+  "nationalDex": 984,
+  "pageTitle": "雄伟牙",
+  "names": {
+    "zh": "雄偉牙",
+    "ja": "イダイナキバ",
+    "en": "Great Tusk"
+  },
+  "category": "悖谬宝可梦",
+  "types": [
+    "ground",
+    "fighting"
+  ],
+  "typeNames": [
+    "地面",
+    "格斗"
+  ],
+  "heightM": 2.2,
+  "weightKg": 320,
+  "abilities": [
+    {
+      "name": "古代活性",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 30,
+  "baseExperience": null,
+  "eggCycles": 50,
+  "genderCode": 255,
+  "color": "紫",
+  "summary": "雄伟牙一眼看上去很像顿甲，长着巨大的牙齿和坚硬的紫色鳞片。",
+  "baseStats": {
+    "values": {
+      "hp": 115,
+      "attack": 131,
+      "defense": 131,
+      "specialAttack": 53,
+      "specialDefense": 53,
+      "speed": 87
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 570
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "近年有人目击到它。雄伟牙这个名字来自于某本书里记载的生物。",
+        "zhHant": "近年曾經有人目擊到牠。雄偉牙這個名字來自於某本書裡記載的生物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "长得就像是超自然杂志曾介绍的自太古以来就存活至今的神秘宝可梦。",
+        "zhHant": "長得就像是超自然雜誌曾介紹的自太古以來就存活至今的謎之寶可夢。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "雄伟牙",
+        "sprite": "984Great Tusk",
+        "types": [
+          "ground",
+          "fighting"
+        ],
+        "typeNames": [
+          "地面",
+          "格斗"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "great-tusk-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "精选特辑！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "S",
+      "region": null,
+      "period": "2023年6月16日~2023年6月18日",
+      "details": null,
+      "contextLabels": [
+        "地面",
+        "格斗"
+      ],
+      "fields": [
+        "S",
+        "精选特辑！",
+        "随机，钢*",
+        "2023年6月16日~2023年6月18日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "984Great Tusk Dream.png",
+    "984Great Tusk Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 115,
+      "attack": 131,
+      "defense": 131,
+      "specialAttack": 53,
+      "specialDefense": 53,
+      "speed": 87
+    },
+    "baseStatTotal": 570,
+    "abilityPool": [
+      "古代活性"
+    ],
+    "speciesTags": [
+      "paradox",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "雄伟牙",
+    "sourceName": "0984-great-tusk.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

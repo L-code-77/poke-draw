@@ -1,0 +1,449 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "sableye",
+  "nationalDex": 302,
+  "pageTitle": "勾魂眼",
+  "names": {
+    "zh": "勾魂眼",
+    "ja": "ヤミラミ",
+    "en": "Sableye"
+  },
+  "category": "黑暗宝可梦",
+  "types": [
+    "dark",
+    "ghost"
+  ],
+  "typeNames": [
+    "恶",
+    "幽灵"
+  ],
+  "heightM": 0.5,
+  "weightKg": 11,
+  "abilities": [
+    {
+      "name": "锐利目光",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "慢出",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "恶作剧之心",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "人型"
+  ],
+  "catchRate": 45,
+  "baseExperience": 98,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "勾魂眼有着深紫色的身体，十分矮小。牠有着像蓝宝石一样的双眼，双眼在漆黑一片的地方会发出宝石的光芒。它的胸口和背部也长着宝石。超级进化勾魂眼的双眼变得更大，看起来像是红宝石。它躲在了一块比牠自身还要大的红宝石后面。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 75,
+      "defense": 75,
+      "specialAttack": 65,
+      "specialDefense": 65,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 380
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "会悄悄地生活在洞窟深处。人们很惧怕它，认为它的眼睛在暗处发出诡异光芒时就会摄取人的魂魄。",
+        "zhHant": "悄悄地生活在洞窟深處。人們很懼怕牠，認為當牠的眼睛在暗處發出詭異光芒時會攝取人的靈魂。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "会用锋利的爪子从泥土中挖石头吃。石头中含有的成分会变成结晶，浮现在它身体的表面。",
+        "zhHant": "會用鋒利的爪子從土中挖石頭吃。石頭中含有的成分會變成結晶，浮現在身體的表面。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "会用锐利的爪子在洞窟里挖横洞，找出宝石的原石之后把它吃掉。潜藏在黑暗里，鲜少能看得到牠。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "会去吃宝石的结晶。双眼在漆黑一片的地方会发出宝石的光芒。",
+        "zhHant": "會去吃寶石的結晶。雙眼在漆黑一片的地方會發出寶石的光芒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "潜伏于洞窟的阴暗处。在吃宝石的过程中，眼睛变成了宝石。",
+        "zhHant": "潛伏在洞窟的陰暗處。在不斷吃寶石的過程中，自己的眼睛變成了寶石。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "会在阴暗的洞窟建造住所，并用锋利的爪子挖宝石吃。",
+        "zhHant": "會在陰暗的洞窟裡建造住所，並用鋒利的爪子挖寶石吃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "潜伏于洞窟的阴暗处。在吃宝石的过程中，眼睛变成了宝石。",
+        "zhHant": "潛伏在洞窟的陰暗處。在不斷吃寶石的過程中，自己的眼睛變成了寶石。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "潜伏于洞窟的阴暗处。在吃宝石的过程中，眼睛变成了宝石。",
+        "zhHant": "潛伏在洞窟的陰暗處。在不斷吃寶石的過程中，自己的眼睛變成了寶石。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "潜伏于洞窟的阴暗处。在吃宝石的过程中，眼睛变成了宝石。",
+        "zhHant": "潛伏在洞窟的陰暗處。在不斷吃寶石的過程中，自己的眼睛變成了寶石。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会在阴暗的洞窟建造住所，并用锋利的爪子挖宝石吃。",
+        "zhHant": "會在陰暗的洞窟裡建造住所，並用鋒利的爪子挖寶石吃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会悄悄地生活在洞窟深处。人们很惧怕它，认为它的眼睛在暗处发出诡异光芒时就会摄取人的魂魄。",
+        "zhHant": "悄悄地生活在洞窟深處。人們很懼怕牠，認為當牠的眼睛在暗處發出詭異光芒時會攝取人的靈魂。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会用锋利的爪子从泥土中挖石头吃。石头中含有的成分会变成结晶，浮现在它身体的表面。",
+        "zhHant": "會用鋒利的爪子從土中挖石頭吃。石頭中含有的成分會變成結晶，浮現在身體的表面。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "非常喜欢宝石，因此到处追着小碎钻。但却被尖牙陆鲨半路夺走。",
+        "zhHant": "非常喜歡寶石，因此到處追著小碎鑽跑，但卻被尖牙陸鯊半路奪走。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "宝石的眼睛发出诡异光芒时，就会摄取人的魂魄。是令人恐惧的宝可梦。",
+        "zhHant": "寶石的眼睛發出詭異光芒時，就會攝取人的魂魄。是令人恐懼的寶可夢。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "用坚硬的爪子掘土，用粗粗的牙齿嘎嘣嘎嘣地嚼宝石。非常喜欢吃小碎钻。",
+        "zhHant": "會用堅硬的爪子挖土，並用粗壯的獠牙啃食寶石。最喜歡吃小碎鑽。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "所吃宝石的成分会在身体表面浮现出来。所形成的花纹变化无限。",
+        "zhHant": "吃下的寶石成分會在身體表面浮現出來。所形成的花紋有無限多種變化。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "宝石的眼睛发出诡异光芒时，就会摄取人的魂魄。是令人恐惧的宝可梦。",
+        "zhHant": "寶石的眼睛發出詭異光芒時，就會攝取人的魂魄。是令人恐懼的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会去吃宝石的结晶。双眼在漆黑一片的地方会发出宝石的光芒。",
+        "zhHant": "會去吃寶石的結晶。雙眼在漆黑一片的地方會發出寶石的光芒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "潜伏于洞窟的阴暗处。在吃宝石的过程中，眼睛变成了宝石。",
+        "zhHant": "潛伏在洞窟的陰暗處。在不斷吃寶石的過程中，自己的眼睛變成了寶石。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会在阴暗的洞窟建造住所，并用锋利的爪子挖宝石吃。",
+        "zhHant": "會在陰暗的洞窟裡建造住所，並用鋒利的爪子挖寶石吃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "身体的表面会浮现出它所吃下的宝石成分。其花纹有无数的类型。",
+        "zhHant": "吃下的寶石成分會在身體表面浮現出來。所形成的花紋有無限多種變化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "潜伏于洞窟的阴暗处。在吃宝石的过程中，眼睛变成了宝石。",
+        "zhHant": "潛伏在洞窟的陰暗處。在不斷吃寶石的過程中，自己的眼睛變成了寶石。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "勾魂眼",
+        "sprite": "302Sableye",
+        "types": [
+          "dark",
+          "ghost"
+        ],
+        "typeNames": [
+          "恶",
+          "幽灵"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "sableye-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的勾魂眼",
+      "levelText": "10",
+      "originalTrainer": "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年3月21日~2006年4月9日",
+      "details": "雄性",
+      "contextLabels": [
+        "恶",
+        "幽灵"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的勾魂眼",
+        "10",
+        "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年3月21日~2006年4月9日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "sableye-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "戈尔戈所长的勾魂眼",
+      "levelText": "50",
+      "originalTrainer": "しょちょう",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2013年9月15日~2013年9月28日",
+      "details": "雄性，章魚桶炮、搔癢，携带黑色污泥",
+      "contextLabels": [
+        "恶",
+        "幽灵"
+      ],
+      "fields": [
+        "戈尔戈所长的勾魂眼",
+        "50",
+        "しょちょう",
+        "BWB2W2",
+        "日版",
+        "2013年9月15日~2013年9月28日",
+        "雄性，章魚桶炮、搔癢，携带黑色污泥"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "sableye-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Gamescom的勾魂眼",
+      "levelText": "50",
+      "originalTrainer": "Shigeshige",
+      "games": "AS",
+      "region": "欧版",
+      "period": "2015年8月5日~2015年10月25日",
+      "details": "悠闲，携带勾魂眼进化石",
+      "contextLabels": [
+        "恶",
+        "幽灵"
+      ],
+      "fields": [
+        "Gamescom的勾魂眼",
+        "50",
+        "Shigeshige",
+        "AS",
+        "欧版",
+        "2015年8月5日~2015年10月25日",
+        "悠闲，携带勾魂眼进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "sableye-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "超级宣传活动的勾魂眼",
+      "levelText": "100",
+      "originalTrainer": "ポケセン",
+      "games": "ORAS",
+      "region": "日版",
+      "period": "2016年1月1日~2016年1月31日",
+      "details": "大胆，携带勾魂眼进化石",
+      "contextLabels": [
+        "恶",
+        "幽灵"
+      ],
+      "fields": [
+        "超级宣传活动的勾魂眼",
+        "100",
+        "ポケセン",
+        "ORAS",
+        "日版",
+        "2016年1月1日~2016年1月31日",
+        "大胆，携带勾魂眼进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "sableye-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦日本锦标赛的勾魂眼",
+      "levelText": "50",
+      "originalTrainer": "コウ",
+      "games": "SWSH",
+      "region": "所有版本",
+      "period": "2022年6月11日~2022年6月12日",
+      "details": "雌性，慎重，携带逃脱按键",
+      "contextLabels": [
+        "恶",
+        "幽灵"
+      ],
+      "fields": [
+        "宝可梦日本锦标赛的勾魂眼",
+        "50",
+        "コウ",
+        "SWSH",
+        "所有版本",
+        "2022年6月11日~2022年6月12日",
+        "雌性，慎重，携带逃脱按键"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "302Sableye.png",
+    "302Sableye-Mega.png",
+    "302Sableye Dream.png",
+    "302Sableye Dream 1.png",
+    "302Sableye-Mega Dream.png",
+    "302Sableye-Mega Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 75,
+      "defense": 75,
+      "specialAttack": 65,
+      "specialDefense": 65,
+      "speed": 50
+    },
+    "baseStatTotal": 380,
+    "abilityPool": [
+      "锐利目光",
+      "慢出",
+      "恶作剧之心"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "勾魂眼",
+    "sourceName": "0302-sableye.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

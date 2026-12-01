@@ -1,0 +1,465 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "zapdos",
+  "nationalDex": 145,
+  "pageTitle": "闪电鸟",
+  "names": {
+    "zh": "闪电鸟",
+    "ja": "サンダー",
+    "en": "Zapdos"
+  },
+  "category": "电击宝可梦",
+  "types": [
+    "electric",
+    "flying"
+  ],
+  "typeNames": [
+    "电",
+    "飞行"
+  ],
+  "heightM": 1.6,
+  "weightKg": 52.6,
+  "abilities": [
+    {
+      "name": "压迫感",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "静电",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": 216,
+  "eggCycles": 80,
+  "genderCode": 255,
+  "color": "黄",
+  "summary": "闪电鸟是一种长有黄色羽毛的鸟类宝可梦。其眼周有黑色环状羽毛包围，长有橘色的长尖喙。其翅膀和尾巴上長有大量尖钉似的羽毛，其翼背部和尾羽内侧长有黑色羽毛。头冠完全由一大撮尖锐的羽毛构成。其腿部为土黄色，大腿部分没有任何羽毛，并在足部分出四趾。尾巴很短。伽勒尔的样子的闪电鸟长有橙色羽毛。其眼睛周围有针状黑色羽毛，长有黑色的长尖喙。其翅膀内侧，尾巴外侧和背部长有钉状黑色羽毛，翅膀外侧，尾巴内侧和腹部则是橙色钉状羽毛。其腿部为黑色，大腿肌肉发达，没有羽毛，足部分有四趾，爪子内侧有少量橙色，主要为黄色。尾巴呈涡轮状，较短。",
+  "baseStats": {
+    "values": {
+      "hp": 90,
+      "attack": 90,
+      "defense": 85,
+      "specialAttack": 125,
+      "specialDefense": 90,
+      "speed": 100
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 580
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "传说的鸟宝可梦，飞的时候会发出爆裂的啪啪声。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "会从云端落下巨大闪电，并随之现身的传说的鸟宝可梦。",
+        "zhHant": "在現身的同時，會讓雲端落下巨大閃電的傳說的鳥寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "当天空黑暗，落雷不断时，这只传说的宝可梦就会出现。",
+        "zhHant": "當天空被陰霾籠罩，落雷不斷時，傳說的寶可夢將會現身。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "拍动耀眼的翅膀产生强烈的雷电，传说的鸟宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "传说在雷云分成两片时能看到其身影，传说的鸟宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "扇动翅膀就会落下雷声，制造夏天的暴风雨的传说的鸟宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "操控电的传说的鸟宝可梦。平时生活在雷云之中。被雷电击中，体内就会涌现出力量。",
+        "zhHant": "操縱電的傳說的鳥寶可夢。平時生活在雷雲之中。被雷電擊中時體內會湧現出力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "传说的鸟宝可梦，飞的时候会发出爆裂的啪啪声。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "会从云端落下巨大闪电，并随之现身的传说的鸟宝可梦。",
+        "zhHant": "在現身的同時，會讓雲端落下巨大閃電的傳說的鳥寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "据说是在雷云中的传说的宝可梦。能够随心所欲地操纵雷电。",
+        "zhHant": "據說藏身在雷雲中的傳說的寶可夢。能夠隨心所欲地操縱雷電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "拍动耀眼的翅膀产生强烈的雷电，传说的鸟宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "传说在雷云分成两片时能看到其身影，传说的鸟宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "据说是在雷云中的传说的宝可梦。能够随心所欲地操纵雷电。",
+        "zhHant": "據說藏身在雷雲中的傳說的寶可夢。能夠隨心所欲地操縱雷電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "据说是在雷云中的传说的宝可梦。能够随心所欲地操纵雷电。",
+        "zhHant": "據說藏身在雷雲中的傳說的寶可夢。能夠隨心所欲地操縱雷電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会从云端落下巨大闪电，并随之现身的传说的鸟宝可梦。",
+        "zhHant": "在現身的同時，會讓雲端落下巨大閃電的傳說的鳥寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "据说是在雷云中的传说的宝可梦。能够随心所欲地操纵雷电。",
+        "zhHant": "據說藏身在雷雲中的傳說的寶可夢。能夠隨心所欲地操縱雷電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "操控电的传说的鸟宝可梦。平时生活在雷云之中。被雷电击中，体内就会涌现出力量。",
+        "zhHant": "操縱電的傳說的鳥寶可夢。平時生活在雷雲之中。被雷電擊中時體內會湧現出力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "当天空黑暗，落雷不断时，这只传说的宝可梦就会出现。",
+        "zhHant": "當天空被陰霾籠罩，落雷不斷時，傳說的寶可夢將會現身。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "能够随心所欲地操纵雷电。据传说，它的巢穴处在漆黑的雷云中。",
+        "zhHant": "能夠自在地操縱雷電。相傳牠的巢穴就在烏黑的雷雲之中。",
+        "plain": "（伽勒爾的樣子）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "传说的鸟宝可梦。据说只要它一摩擦翅膀，就会立刻发生落雷。",
+        "zhHant": "傳說的鳥寶可夢。據說只要牠磨蹭翅膀，立刻就會有雷電劈下。",
+        "plain": "（伽勒爾的樣子）"
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "据说是在雷云中的传说的宝可梦。能够随心所欲地操纵雷电。",
+        "zhHant": "據說藏身在雷雲中的傳說的寶可夢。能夠隨心所欲地操縱雷電。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "闪电鸟",
+        "sprite": "145Zapdos",
+        "types": [
+          "electric",
+          "flying"
+        ],
+        "typeNames": [
+          "电",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "zapdos-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "10周年的闪电鸟",
+      "levelText": "70",
+      "originalTrainer": "美国",
+      "games": "RSEFRLG",
+      "region": "美版",
+      "period": "美国\n美国布莱恩特公园",
+      "details": null,
+      "contextLabels": [
+        "电",
+        "飞行"
+      ],
+      "fields": [
+        "10周年的闪电鸟",
+        "70",
+        "美国",
+        "RSEFRLG",
+        "美版",
+        "美国\n美国布莱恩特公园"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "zapdos-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Ｐスクラップ的闪电鸟",
+      "levelText": "70",
+      "originalTrainer": "Ｐスクラップ",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2016年3月1日至2016年8月31日",
+      "details": "静电",
+      "contextLabels": [
+        "电",
+        "飞行"
+      ],
+      "fields": [
+        "Ｐスクラップ的闪电鸟",
+        "70",
+        "Ｐスクラップ",
+        "XYORAS",
+        "日版",
+        "2016年3月1日至2016年8月31日",
+        "静电"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "zapdos-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "天赐的闪电鸟",
+      "levelText": "70",
+      "originalTrainer": "Aldora",
+      "games": "XYORAS",
+      "region": "欧美版",
+      "period": "2016年3月11日~2016年9月30日",
+      "details": "静电",
+      "contextLabels": [
+        "电",
+        "飞行"
+      ],
+      "fields": [
+        "天赐的闪电鸟",
+        "70",
+        "Aldora",
+        "XYORAS",
+        "欧美版",
+        "2016年3月11日~2016年9月30日",
+        "静电"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "zapdos-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "传说的闪电鸟",
+      "levelText": "70",
+      "originalTrainer": "포켓몬영화",
+      "games": "XYORAS",
+      "region": "韩版",
+      "period": "2016年5月2日~2016年6月31日",
+      "details": "静电，密语：OLLEHTVPOKEMON",
+      "contextLabels": [
+        "电",
+        "飞行"
+      ],
+      "fields": [
+        "传说的闪电鸟",
+        "70",
+        "포켓몬영화",
+        "XYORAS",
+        "韩版",
+        "2016年5月2日~2016年6月31日",
+        "静电，密语：OLLEHTVPOKEMON"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "zapdos-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦训练家俱乐部的传说的鸟宝可梦#宝可梦训练家俱乐部的闪电鸟|宝可梦训练家俱乐部的闪电鸟",
+      "levelText": "70",
+      "originalTrainer": "Aldora",
+      "games": "XYORAS",
+      "region": "美版",
+      "period": "2016年5月3日~2016年6月31日",
+      "details": "静电\n需要先订阅宝可梦训练家俱乐部网站的邮件获得",
+      "contextLabels": [
+        "电",
+        "飞行"
+      ],
+      "fields": [
+        "宝可梦训练家俱乐部的传说的鸟宝可梦#宝可梦训练家俱乐部的闪电鸟|宝可梦训练家俱乐部的闪电鸟",
+        "70",
+        "Aldora",
+        "XYORAS",
+        "美版",
+        "2016年5月3日~2016年6月31日",
+        "静电\n需要先订阅宝可梦训练家俱乐部网站的邮件获得"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "zapdos-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "异色的传说的鸟宝可梦活动#异色的闪电鸟|异色的闪电鸟",
+      "levelText": "70",
+      "originalTrainer": "旷野",
+      "games": "SWSH",
+      "region": "所有版本",
+      "period": "2022年3月14日 ~",
+      "details": "异色，伽勒尔的样子",
+      "contextLabels": [
+        "电",
+        "飞行"
+      ],
+      "fields": [
+        "异色的传说的鸟宝可梦活动#异色的闪电鸟|异色的闪电鸟",
+        "70",
+        "旷野",
+        "SWSH",
+        "所有版本",
+        "2022年3月14日 ~",
+        "异色，伽勒尔的样子"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "145Zapdos.png",
+    "145Zapdos-Galar.png",
+    "145Zapdos Dream.png",
+    "145Zapdos Dream 1.png",
+    "145Zapdos-Galar Dream.png",
+    "145Zapdos-Galar Dream 1.png",
+    "145Zapdos-Galar Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 90,
+      "attack": 90,
+      "defense": 85,
+      "specialAttack": 125,
+      "specialDefense": 90,
+      "speed": 100
+    },
+    "baseStatTotal": 580,
+    "abilityPool": [
+      "压迫感",
+      "静电"
+    ],
+    "speciesTags": [
+      "legendary",
+      "regional-form",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "闪电鸟",
+    "sourceName": "0145-zapdos.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

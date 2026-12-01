@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "ducklett",
+  "nationalDex": 580,
+  "pageTitle": "鸭宝宝",
+  "names": {
+    "zh": "鴨寶寶",
+    "ja": "コアルヒー",
+    "en": "Ducklett"
+  },
+  "category": "水鸟宝可梦",
+  "types": [
+    "water",
+    "flying"
+  ],
+  "typeNames": [
+    "水",
+    "飞行"
+  ],
+  "heightM": 0.5,
+  "weightKg": 5.5,
+  "abilities": [
+    {
+      "name": "锐利目光",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "健壮胸肌",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "湿润之躯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "飞行"
+  ],
+  "catchRate": 190,
+  "baseExperience": 61,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "鸭宝宝的外形与天鹅的幼鸟十分相似，全身覆蓋著淺藍色羽毛，頭頂突出的羽毛呈現爱心的形状，有著黃色的蹼和喙。牠腹部的藍色的羽毛也呈心形，在那之下还有云状的蓝色皮肤。",
+  "baseStats": {
+    "values": {
+      "hp": 62,
+      "attack": 44,
+      "defense": 50,
+      "specialAttack": 44,
+      "specialDefense": 50,
+      "speed": 55
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 305
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "擅长潜水的鸟宝可梦。会为了吃到喜欢的水苔而在水中游来游去。",
+        "zhHant": "擅長潛水的鳥寶可夢。會為了尋找愛吃的水苔而在水中四處游動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "如果被敌人袭击，就会从全身的羽毛里喷出水花。混在一片水雾中逃之夭夭。",
+        "zhHant": "受到敵人襲擊時，會從全身上下的羽毛噴出水花。混在一片水霧中逃之夭夭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "比起飞行，更擅长游泳。会潜入水中，开心地吃非常喜欢的水青苔。",
+        "zhHant": "比起飛行更擅長游泳。一潛入水中就會開心地吃起最愛的水苔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "如果被敌人袭击，就会从全身的羽毛里喷出水花。混在一片水雾中逃之夭夭。",
+        "zhHant": "受到敵人襲擊時，會從全身上下的羽毛噴出水花。混在一片水霧中逃之夭夭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "比起飞行，更擅长游泳。会潜入水中，开心地吃非常喜欢的水青苔。",
+        "zhHant": "比起飛行更擅長游泳。一潛入水中就會開心地吃起最愛的水苔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "如果被敌人袭击，就会从全身的羽毛里喷出水花。混在一片水雾中逃之夭夭。",
+        "zhHant": "受到敵人襲擊時，會從全身上下的羽毛噴出水花。混在一片水霧中逃之夭夭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "比起飞行，更擅长游泳。会潜入水中，开心地吃非常喜欢的水青苔。",
+        "zhHant": "比起飛行更擅長游泳。一潛入水中就會開心地吃起最愛的水苔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "还不擅长飞行。会看着双亲舞天鹅跳舞来学习如何拍动翅膀。",
+        "zhHant": "還不擅長在空中飛翔。會觀察親鳥舞天鵝的舞蹈來學習拍動翅膀的方式。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "为了寻找水苔来吃，会在池中水深的地方游来游去，顺便锻炼身体。",
+        "zhHant": "會在池塘水深的地方四處游動找水苔來吃，順便鍛鍊身體。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "鸭宝宝",
+        "sprite": "580Ducklett",
+        "types": [
+          "water",
+          "flying"
+        ],
+        "typeNames": [
+          "水",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "舞天鹅",
+        "sprite": "581Swanna",
+        "types": [
+          "water",
+          "flying"
+        ],
+        "typeNames": [
+          "水",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "580Ducklett Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 62,
+      "attack": 44,
+      "defense": 50,
+      "specialAttack": 44,
+      "specialDefense": 50,
+      "speed": 55
+    },
+    "baseStatTotal": 305,
+    "abilityPool": [
+      "锐利目光",
+      "健壮胸肌",
+      "湿润之躯"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "鸭宝宝",
+    "sourceName": "0580-ducklett.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

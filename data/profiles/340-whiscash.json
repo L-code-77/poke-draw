@@ -1,0 +1,370 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "whiscash",
+  "nationalDex": 340,
+  "pageTitle": "鲶鱼王",
+  "names": {
+    "zh": "鲶鱼王",
+    "ja": "ナマズン",
+    "en": "Whiscash"
+  },
+  "category": "须鱼宝可梦",
+  "types": [
+    "water",
+    "ground"
+  ],
+  "typeNames": [
+    "水",
+    "地面"
+  ],
+  "heightM": 0.9,
+  "weightKg": 23.6,
+  "abilities": [
+    {
+      "name": "迟钝",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "危险预知",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "湿润之躯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中2"
+  ],
+  "catchRate": 75,
+  "baseExperience": 158,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "鲶鱼王外形类似一条巨大的鲶鱼，皮肤呈深蓝色，腹部呈黄色。牠有一副海绵状的浅蓝色嘴唇，嘴角长出一对细长的黄色胡须，前额有一个W型的黄色斑纹。牠的胸鳍和腹鳍颜色与皮肤一致，背鳍颜色则为浅蓝色，上面分布着三个黑色斑点。",
+  "baseStats": {
+    "values": {
+      "hp": 110,
+      "attack": 78,
+      "defense": 73,
+      "specialAttack": 76,
+      "specialDefense": 71,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 468
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "领地意识非常强烈的宝可梦。会把大沼泽全部当做自己的领地。如果有敌人接近，就会狂暴起来并引发地震。",
+        "zhHant": "地盤意識非常強烈的寶可夢。會將大沼澤全部當作自己的領地。一旦敵人接近，就會變得粗暴並引起地震。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "如果狂暴起来的话，沼泽周围５公里的范围内就会产生类似地震的晃动。也有着能预知真正地震的能力。",
+        "zhHant": "一旦開始發狂大鬧，沼澤周圍５公里內就會發生地震般的搖晃。也有著預知真正地震的能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "拥有能预测地震的神奇力量。白天都在沼泽底部的泥巴里睡觉，醒来后便会一整晚持续吃着猎物。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "会在沼泽底部筑巢。只要是活物就来者不拒，是什么都吃的大胃王。",
+        "zhHant": "會在沼澤底部建造居所。只要是活著的東西都會吃下肚，是個不挑食的大胃王。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "领地意识非常强烈。能引发周围５公里范围内的地震以击退对手。",
+        "zhHant": "地盤意識非常強烈。會在自己周圍５公里的範圍內引起地震擊退對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "会疯狂大闹并引发大地震。日子一久，它变得能够预知出真正的地震到来。",
+        "zhHant": "在牠發狂大鬧、不斷引起地震的過程中，牠變得能夠預知出真正的地震。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "领地意识非常强烈。如果有外敌接近，就会剧烈摇晃地面并发动袭击。",
+        "zhHant": "地盤意識非常強烈，如果有外敵靠近，就會劇烈搖晃地面發動襲擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "会将大沼泽划为自己的领地。如果有敌人接近的话，它就会狂暴起来，并引发大地震。",
+        "zhHant": "把大沼澤當成自己的地盤。敵人一旦接近就會變得十分粗暴，並引起大地震。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "领地意识非常强烈。如果有外敌接近，就会剧烈摇晃地面并发动袭击。",
+        "zhHant": "地盤意識非常強烈，如果有外敵靠近，就會劇烈搖晃地面發動襲擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "领地意识非常强烈。如果有外敌接近，就会剧烈摇晃地面并发动袭击。",
+        "zhHant": "地盤意識非常強烈，如果有外敵靠近，就會劇烈搖晃地面發動襲擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会将大沼泽划为自己的领地。如果有敌人接近的话，它就会狂暴起来，并引发大地震。",
+        "zhHant": "把大沼澤當成自己的地盤。敵人一旦接近就會變得十分粗暴，並引起大地震。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会在沼泽底部筑巢。只要是活物就来者不拒，是什么都吃的大胃王。",
+        "zhHant": "會在沼澤底部建造居所。只要是活著的東西都會吃下肚，是個不挑食的大胃王。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "领地意识非常强烈的宝可梦。会把大沼泽全部当做自己的领地。如果有敌人接近，就会狂暴起来并引发地震。",
+        "zhHant": "地盤意識非常強烈的寶可夢。會將大沼澤全部當作自己的領地。一旦敵人接近，就會變得粗暴並引起地震。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "如果狂暴起来的话，沼泽周围５公里的范围内就会产生类似地震的晃动。也有着能预知真正地震的能力。",
+        "zhHant": "一旦開始發狂大鬧，沼澤周圍５公里內就會發生地震般的搖晃。也有著預知真正地震的能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "只要是动的东西，无论什么都会咬住不放大吃特吃。平常就一直埋伏在沼泽底部一动不动地等待着猎物。",
+        "zhHant": "只要是會動的東西，無論什麼都會咬住不放大吃特吃。平常會靜靜埋伏在沼澤底部動也不動地等待著獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "成群的鲶鱼王在水面上跳跃的景象被认为是地震的前兆。",
+        "zhHant": "成群的鯰魚王在水面上跳躍的景象被認為是地震的先兆。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "猛烈地摇晃地面，威吓对手。会将沼泽底部的猎物连同泥巴一起整个吞下。",
+        "zhHant": "會猛烈地搖晃地面來威嚇對手。獵食沼澤底部的獵物時，會把獵物連同泥巴整個吞下去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "它的视力不太好。会通过胡子来感知水的振动，掌握猎物的位置。",
+        "zhHant": "視力不太好。會透過鬍鬚來感知水的振動，藉此掌握獵物的位置。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会在沼泽底部筑巢。只要是活物就来者不拒，是什么都吃的大胃王。",
+        "zhHant": "會在沼澤底部建造居所。只要是活著的東西都會吃下肚，是個不挑食的大胃王。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会将大沼泽划为自己的领地。如果有敌人接近的话，它就会狂暴起来，并引发大地震。",
+        "zhHant": "把大沼澤當成自己的地盤。敵人一旦接近就會變得十分粗暴，並引起大地震。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "领地意识非常强烈。能引发周围５公里范围内的地震以击退对手。",
+        "zhHant": "地盤意識非常強烈。會在自己周圍５公里的範圍內引起地震擊退對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "会疯狂大闹并引发大地震。日子一久，它变得能够预知出真正的地震到来。",
+        "zhHant": "在牠發狂大鬧、不斷引起地震的過程中，牠變得能夠預知出真正的地震。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "用尾鳍拍击沼底地面制造震动，趁机吞食因受惊而逃窜的猎物。人们因此误以为它是地震的源头。",
+        "zhHant": "用尾鰭拍擊沼底地面製造震動，趁機吞食因受驚而逃竄的獵物。人們因此誤以為牠是地震的源頭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "领地意识非常强烈。如果有外敌接近，就会剧烈摇晃地面并发动袭击。",
+        "zhHant": "地盤意識非常強烈，如果有外敵靠近，就會劇烈搖晃地面發動襲擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "成群的鲶鱼王在水面上跳跃的景象被认为是地震的前兆。",
+        "zhHant": "成群的鯰魚王在水面上跳躍的景象被認為是地震的先兆。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "泥泥鳅",
+        "sprite": "339Barboach",
+        "types": [
+          "water",
+          "ground"
+        ],
+        "typeNames": [
+          "水",
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "鲶鱼王",
+        "sprite": "340Whiscash",
+        "types": [
+          "water",
+          "ground"
+        ],
+        "typeNames": [
+          "水",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "whiscash-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦星期天的鲶鱼王",
+      "levelText": "51",
+      "originalTrainer": "やまもと",
+      "games": "DP",
+      "region": "日版",
+      "period": "2007年3月21日~2007年4月9日",
+      "details": "雌性，携带罗子果",
+      "contextLabels": [
+        "水",
+        "地面"
+      ],
+      "fields": [
+        "宝可梦星期天的鲶鱼王",
+        "51",
+        "やまもと",
+        "DP",
+        "日版",
+        "2007年3月21日~2007年4月9日",
+        "雌性，携带罗子果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "340Whiscash Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 110,
+      "attack": 78,
+      "defense": 73,
+      "specialAttack": 76,
+      "specialDefense": 71,
+      "speed": 60
+    },
+    "baseStatTotal": 468,
+    "abilityPool": [
+      "迟钝",
+      "危险预知",
+      "湿润之躯"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "鲶鱼王",
+    "sourceName": "0340-whiscash.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,354 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "dugtrio",
+  "nationalDex": 51,
+  "pageTitle": "三地鼠",
+  "names": {
+    "zh": "三地鼠",
+    "ja": "ダグトリオ",
+    "en": "Dugtrio"
+  },
+  "category": "鼹鼠宝可梦",
+  "types": [
+    "ground"
+  ],
+  "typeNames": [
+    "地面"
+  ],
+  "heightM": 0.7,
+  "weightKg": 33.3,
+  "abilities": [
+    {
+      "name": "沙隐",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "沙穴",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "沙之力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 50,
+  "baseExperience": 153,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "三地鼠是擅长团队合作的三胞胎地鼠。牠比進化前多出了兩個和地鼠一模一樣的腦袋，只是在高度上，三個頭有所差別。虽然长得很圆润，但却有着出奇坚硬的脑袋。没人知道它在地下的部分究竟长成什么样子。阿罗拉三地鼠头顶上的胡须像金髮一样闪闪发光，又长又漂亮。它与地鼠的胡须一样虽可弯曲但坚硬强韧，生长速度非常缓慢但会终生持续生长。虽说是三胞胎，但各自身体中的金属成分却略有不同，胡子不同的造型就是最好的证明。曾经也有人认为三海地鼠是三地鼠的地区形态。",
+  "baseStats": {
+    "values": {
+      "hp": 35,
+      "attack": 100,
+      "defense": 50,
+      "specialAttack": 50,
+      "specialDefense": 70,
+      "speed": 120
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 425
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "在地下挖洞前进，会趁对手不注意的时候，从其他地方发动攻击。",
+        "zhHant": "會在地底下挖洞前進，趁對手不注意的時候從其他地方發動攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "擅长团队合作的三胞胎地鼠。有时会挖掘到１００公里深的地底，甚至引发地震。",
+        "zhHant": "擅長團隊合作的三胞胎地鼠。有時會挖掘到１００公里深的地底，甚至引發地震。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "三合一的力量能让它们挖地深至100公里，甚至有报告说它们会引发地震。",
+        "zhHant": "會以三胞胎的力量一路往下挖到100公里的深度。有報告指出這是地震的成因之一。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "３个脑袋会轮流行动，是为了让周围的土地变得松软而容易挖掘。",
+        "zhHant": "三顆頭會輪流活動，是為了讓周圍的土變得更鬆更好挖。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "有着惊人的力量，无论地面多么坚硬，都能挖到地下１００公里。",
+        "zhHant": "有著驚人的力量，無論是多麼堅硬的地面，都能挖到地下１００公里。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "三胞胎的地鼠，拥有能够挖掘到地下１００公里深的潜力。没人知道它在地下的部分究竟长成什么样子。",
+        "zhHant": "三胞胎的地鼠，擁有能夠挖掘到地下１００公里深的潛力。沒人知道牠在地下的部分究竟長成什麼樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "因为本来就是一体生三子，所以大家想的事情是一样的。可以齐心协力挖到地下的任何地方。",
+        "zhHant": "因為是從一個身體長出來的三胞胎，所以大家想的事情是一樣的。可以同心協力挖到任何地方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "在地下挖洞前进，会趁对手不注意的时候，从其他地方发动攻击。",
+        "zhHant": "會在地底下挖洞前進，趁對手不注意的時候從其他地方發動攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "擅长团队合作的三胞胎地鼠。有时会挖掘到１００公里深的地底，甚至引发地震。",
+        "zhHant": "擅長團隊合作的三胞胎地鼠。有時會挖掘到１００公里深的地底，甚至引發地震。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "３个脑袋会轮流行动，无论多么坚硬的地层也能挖到地下１００公里深。",
+        "zhHant": "３顆頭會輪流活動，無論是多麼堅硬的地層，都能挖到地下１００公里深。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "３个脑袋会轮流行动，是为了让周围的土地变得松软而容易挖掘。",
+        "zhHant": "三顆頭會輪流活動，是為了讓周圍的土變得更鬆更好挖。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "有着惊人的力量，无论地面多么坚硬，都能挖到地下１００公里。",
+        "zhHant": "有著驚人的力量，無論是多麼堅硬的地面，都能挖到地下１００公里。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "３个脑袋会轮流行动，无论多么坚硬的地层也能挖到地下１００公里深。",
+        "zhHant": "３顆頭會輪流活動，無論是多麼堅硬的地層，都能挖到地下１００公里深。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "３个脑袋会轮流行动，无论多么坚硬的地层也能挖到地下１００公里深。",
+        "zhHant": "３顆頭會輪流活動，無論是多麼堅硬的地層，都能挖到地下１００公里深。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "在地下挖洞前进，会趁对手不注意的时候，从其他地方发动攻击。",
+        "zhHant": "會在地底下挖洞前進，趁對手不注意的時候從其他地方發動攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "有着惊人的力量，无论地面多么坚硬，都能挖到地下１００公里。",
+        "zhHant": "有著驚人的力量，無論是多麼堅硬的地面，都能挖到地下１００公里。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "因为本来就是一体生三子，所以大家想的事情是一样的。可以齐心协力挖到地下的任何地方。",
+        "zhHant": "因為是從一個身體長出來的三胞胎，所以大家想的事情是一樣的。可以同心協力挖到任何地方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "三胞胎合作行动。甚至连地下１００公里都能挖到，这种力量是团队合作的成果。",
+        "zhHant": "三胞胎合作行動。足以挖到地下１００公里深的力量是團隊合作的成果。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "和农户等大多数人都很亲近，不过还是没有人见过它在地面下的样子。",
+        "zhHant": "和農戶等大多數人都很親近，不過還是沒有人見過牠在地面下的樣子。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "三胞胎的感情一直很好，但在极少数情况下，也会为哪个脑袋先进食而激烈争吵。",
+        "zhHant": "三胞胎的感情一向很好，但在極少數情況下也會為了哪個頭先吃東西而大吵一架。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "虽然长得很圆润，但却有着出奇坚硬的脑袋。不管是怎样的地层，它都能用头锤的方式挖掘前进。",
+        "zhHant": "腦袋長得渾圓光滑，但卻極為堅硬。不管是哪種地層都能用頭錘挖掘前進。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "三合一的力量能让它们挖地深至１００公里，甚至有报告说它们会引发地震。",
+        "zhHant": "會以三胞胎的力量一路往下挖到100公里的深度。有報告指出這是地震的成因之一。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "擅长团队合作的三胞胎地鼠。有时会挖掘到１００公里深的地底，甚至引发地震。",
+        "zhHant": "擅長團隊合作的三胞胎地鼠。有時會挖掘到１００公里深的地底，甚至引發地震。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "三胞胎的地鼠，拥有能够挖掘到地下１００公里深的潜力。没人知道它在地下的部分究竟长成什么样子。",
+        "zhHant": "三胞胎的地鼠，擁有能夠挖掘到地下１００公里深的潛力。沒人知道牠在地下的部分究竟長成什麼樣子。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "３个脑袋会轮流行动，无论多么坚硬的地层也能挖到地下１００公里深。",
+        "zhHant": "３顆頭會輪流活動，無論是多麼堅硬的地層，都能挖到地下１００公里深。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "３个脑袋会轮流行动，是为了让周围的土地变得松软而容易挖掘。",
+        "zhHant": "三顆頭會輪流活動，是為了讓周圍的土變得更鬆更好挖。",
+        "plain": "（阿罗拉的样子）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "在地下挖洞前进，会趁对手不注意的时候，从其他地方发动攻击。",
+        "zhHant": "會在地底下挖洞前進，趁對手不注意的時候從其他地方發動攻擊。",
+        "plain": "（阿罗拉的样子）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "地鼠",
+        "sprite": "050Diglett",
+        "types": [
+          "ground"
+        ],
+        "typeNames": [
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "三地鼠",
+        "sprite": "051Dugtrio",
+        "types": [
+          "ground"
+        ],
+        "typeNames": [
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 26,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "051Dugtrio.png",
+    "051Dugtrio-Alola.png",
+    "051Dugtrio Dream.png",
+    "051Dugtrio Dream 1.png",
+    "051Dugtrio-Alola Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 35,
+      "attack": 100,
+      "defense": 50,
+      "specialAttack": 50,
+      "specialDefense": 70,
+      "speed": 120
+    },
+    "baseStatTotal": 425,
+    "abilityPool": [
+      "沙隐",
+      "沙穴",
+      "沙之力"
+    ],
+    "speciesTags": [
+      "regional-form"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "三地鼠",
+    "sourceName": "0051-dugtrio.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

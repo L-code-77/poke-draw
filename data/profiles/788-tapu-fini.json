@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "tapu-fini",
+  "nationalDex": 788,
+  "pageTitle": "卡璞・鳍鳍",
+  "names": {
+    "zh": "卡璞・鰭鰭",
+    "ja": "カプ・レヒレ",
+    "en": "Tapu Fini"
+  },
+  "category": "土地神宝可梦",
+  "types": [
+    "water",
+    "fairy"
+  ],
+  "typeNames": [
+    "水",
+    "妖精"
+  ],
+  "heightM": 1.3,
+  "weightKg": 21.2,
+  "abilities": [
+    {
+      "name": "薄雾制造者",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "心灵感应",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 3,
+  "baseExperience": 114,
+  "eggCycles": 15,
+  "genderCode": 255,
+  "color": "紫",
+  "summary": "卡璞・鳍鳍有一个形似美人鱼的黑色身体与飘逸的长发。它有浅蓝色的眼睛与白色的眼睑，在每只眼睛的外角有一个浅蓝色的鳍状标记。它的前额有一个白色的T形标记，胸部有一个白色的小V形。它的肩膀上环绕着紫色的环，细长的手臂上有三个手指的蹼状手并长有紫色的尖锐指甲。它的主体居住在一个紫罗兰色的壳内，当壳关闭时形状类似于剑旗鱼的头部。贝壳的上半部分长有一个鳍，前边缘有一个长矛般的角。顶壳的每一侧都有两个C形标记，彼此相对形成一个粗糙的圆。一个标记为白色，一个标记为浅蓝色，但两个标记都用黑色勾勒。这些标记形成了剑旗鱼的“眼睛”。沿着两半壳的边缘是一系列带黑色轮廓的白色三角形。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 75,
+      "defense": 115,
+      "specialAttack": 95,
+      "specialDefense": 130,
+      "speed": 85
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 570
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "拥有利用浓雾迷惑敌人，让其自我毁灭那种程度的可怕。海流是其能量的来源。",
+        "zhHant": "擁有利用濃霧迷惑敵人，讓其自我毀滅的可怕能力。海流是其能量的來源。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "操纵水的波尼的守护神。传说会生出去除污秽的清澈之水。",
+        "zhHant": "操縱水的波尼守護神。傳說會生出能夠除去污穢的清淨之水。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "栖息在浓雾深处而被人们敬畏着。是操纵着水的波尼的守护神。",
+        "zhHant": "棲息在濃霧的深處，受到了人們的敬畏。能夠操縱水，是波尼的守護神。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "被称为守护神，但有时会给随便靠近的对方带去恐怖的灾难。",
+        "zhHant": "被稱為守護神，但有時會對隨便靠近自己的對手帶來恐怖的災難。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "卡璞・鳍鳍",
+        "sprite": "788Tapu Fini",
+        "types": [
+          "water",
+          "fairy"
+        ],
+        "typeNames": [
+          "水",
+          "妖精"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "tapu-fini-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "异色的卡璞・鳍鳍",
+      "levelText": "60",
+      "originalTrainer": "ポニ\n포니\nPoni",
+      "games": "USUM",
+      "region": "所有版本",
+      "period": "2019年5月21日~2019年6月28日\n2019年6月11日~2019年7月31日",
+      "details": "异色、携带薄雾种子",
+      "contextLabels": [
+        "水",
+        "妖精"
+      ],
+      "fields": [
+        "异色的卡璞・鳍鳍",
+        "60",
+        "ポニ\n포니\nPoni",
+        "USUM",
+        "所有版本",
+        "2019年5月21日~2019年6月28日\n2019年6月11日~2019年7月31日",
+        "异色、携带薄雾种子"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "788Tapu Fini Dream.png",
+    "788Tapu Fini Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 75,
+      "defense": 115,
+      "specialAttack": 95,
+      "specialDefense": 130,
+      "speed": 85
+    },
+    "baseStatTotal": 570,
+    "abilityPool": [
+      "薄雾制造者",
+      "心灵感应"
+    ],
+    "speciesTags": [
+      "exclusive-z-move",
+      "legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "卡璞・鳍鳍",
+    "sourceName": "0788-tapu-fini.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

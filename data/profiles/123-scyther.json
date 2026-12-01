@@ -1,0 +1,467 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "scyther",
+  "nationalDex": 123,
+  "pageTitle": "飞天螳螂",
+  "names": {
+    "zh": "飞天螳螂",
+    "ja": "ストライク",
+    "en": "Scyther"
+  },
+  "category": "螳螂宝可梦",
+  "types": [
+    "bug",
+    "flying"
+  ],
+  "typeNames": [
+    "虫",
+    "飞行"
+  ],
+  "heightM": 1.5,
+  "weightKg": 56,
+  "abilities": [
+    {
+      "name": "蟲之預感",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "技术高手",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "不屈之心",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 45,
+  "baseExperience": 187,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "飞天螳螂的头型如爬行动物，上面有三个分立的角。双臂的大镰刀锋利程度堪比神兵利器。他有两对小翅膀，但只有极少数情况下会用翅膀飞行。大腿上充满了尖刺一般的棱角，双足上各有三根长了尖爪子的脚趾。雌性飞天螳螂的腹部更大。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 110,
+      "defense": 80,
+      "specialAttack": 55,
+      "specialDefense": 80,
+      "speed": 105
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 500
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "会用锋利的镰刀斩断猎物取其性命。只有极少数情况下会用翅膀飞行。",
+        "zhHant": "會用鋒利的鐮刀斬斷獵物取其性命。在極少數情況下會用翅膀飛行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "像忍者一样的敏捷。移动得太快时，看起来像有好几只。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "突然从草丛里窜出来，用锋利的镰刀斩砍的样子仿佛就像是忍者。",
+        "zhHant": "會從草叢中忽然撲出，用鋒利的鐮刀斬斷對手。這模樣看起來就像個忍者。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "会用锋利的镰刀割开草丛前进。因为动作实在太快，眼睛来不及看清。",
+        "zhHant": "會用鋒利的鐮刀割開草叢前進。因為動作實在太快，甚至無法用肉眼看清。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "就算移动也只能看到残影。停在草丛里躲起来也会因为保护色而看不出来。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "自傲于迅捷的动作。动作快到对手还没发现到就已经被打倒了。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "眼睛无法看清的速度会让双臂上的镰刀变得更加锋利。只要挥动一次，即使是大树也能一刀两断。",
+        "zhHant": "肉眼無法看清的速度讓雙臂上的鐮刀變得更加鋒利。只要一揮鐮刀，就連大樹也能一分為二。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "会用锋利的镰刀斩断猎物取其性命。只有极少数情况下会用翅膀飞行。",
+        "zhHant": "會用鋒利的鐮刀斬斷獵物取其性命。在極少數情況下會用翅膀飛行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "像忍者一样的敏捷。移动得太快时，看起来像有好几只。"
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "几乎无法防御它双臂上的镰刀所使出的攻击。身手之敏捷简直就像是忍者。",
+        "zhHant": "要擋住牠雙臂上鐮刀的攻擊幾乎是不可能的。那動作看起來簡直就是個忍者。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "双手的镰刀锋利无比，砍断越多坚硬的东西，锋利的程度就越能得到提升。",
+        "zhHant": "雙手的鐮刀鋒利無比，砍斷越多堅硬的東西，其鋒利程度也會隨之提升。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "会用锋利的镰刀割开草丛前进。因为动作实在太快，眼睛来不及看清。",
+        "zhHant": "會用鋒利的鐮刀割開草叢前進。因為動作實在太快，甚至無法用肉眼看清。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "就算移动也只能看到残影。停在草丛里躲起来也会因为保护色而看不出来。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "双手的镰刀锋利无比，砍断越多坚硬的东西，锋利的程度就越能得到提升。",
+        "zhHant": "雙手的鐮刀鋒利無比，砍斷越多堅硬的東西，其鋒利程度也會隨之提升。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "双手的镰刀锋利无比，砍断越多坚硬的东西，锋利的程度就越能得到提升。",
+        "zhHant": "雙手的鐮刀鋒利無比，砍斷越多堅硬的東西，其鋒利程度也會隨之提升。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会用锋利的镰刀斩断猎物取其性命。只有极少数情况下会用翅膀飞行。",
+        "zhHant": "會用鋒利的鐮刀斬斷獵物取其性命。在極少數情況下會用翅膀飛行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会用锋利的镰刀割开草丛前进。因为动作实在太快，眼睛来不及看清。",
+        "zhHant": "會用鋒利的鐮刀割開草叢前進。因為動作實在太快，甚至無法用肉眼看清。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "眼睛无法看清的速度会让双臂上的镰刀变得更加锋利。只要挥动一次，即使是大树也能一刀两断。",
+        "zhHant": "肉眼無法看清的速度讓雙臂上的鐮刀變得更加鋒利。只要一揮鐮刀，就連大樹也能一分為二。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "以忍者般敏捷的动作令猎物感到迷惑。然后趁对方麻痹大意的一瞬间用镰刀将其切碎。",
+        "zhHant": "以忍者般敏捷的動作迷惑獵物，然後趁對方露出破綻的一瞬間用鐮刀將獵物切碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "年轻的时候，在深山里群居生活，修炼用镰刀进行战斗以及高速移动。",
+        "zhHant": "年輕的時候在深山裡群居生活，修鍊用鐮刀戰鬥以及高速移動的技術。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "２把锋利的镰刀并不单单是武器。还能灵活地运用它们来切割猎物，然后食用。",
+        "zhHant": "鋒利的２把鐮刀不只是武器，飛天螳螂會靈巧地用鐮刀分解獵物來進食。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "连眼睛都无法看清的麻利手法甚至能切开空气。它被称为忍者，在阿罗拉非常具有人气。",
+        "zhHant": "肉眼無法看清的迅速動作甚至能夠斬斷空氣。被稱為忍者的牠在阿羅拉很受歡迎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "突然从草丛里窜出来，用锋利的镰刀斩砍的样子仿佛就像是忍者。",
+        "zhHant": "會從草叢中忽然撲出，用鋒利的鐮刀斬斷對手。這模樣看起來就像個忍者。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "战斗的次数越多，镰刀就变得越锋利。就算是大树也能一刀劈成两段。",
+        "zhHant": "隨著牠歷經越多的對戰，鐮刀也就會變得越鋒利。連大樹也能一刀劈成兩半。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "如果在森林中发现某个地方有大量树木被砍倒，就说明那里是飞天螳螂的领地。",
+        "zhHant": "如果在森林裡發現了有很多樹被砍倒的地方，那就是飛天螳螂的地盤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "几乎无法防御它双臂上的镰刀所使出的攻击。身手之敏捷简直就像是忍者。",
+        "zhHant": "要擋住牠雙臂上鐮刀的攻擊幾乎是不可能的。那動作看起來簡直就是個忍者。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "双臂的大镰刀锋利程度堪比神兵利器。动作迅捷灵敏，没有猎物能逃出其指掌。",
+        "zhHant": "雙臂的大鐮刀鋒利程度堪比神兵利器。動作迅捷靈敏，沒有獵物能逃出其指掌。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会用锋利的镰刀割开草丛前进。因为动作实在太快，眼睛来不及看清。",
+        "zhHant": "會用鋒利的鐮刀割開草叢前進。因為動作實在太快，甚至無法用肉眼看清。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "双手的镰刀锋利无比，砍断越多坚硬的东西，锋利的程度就越能得到提升。",
+        "zhHant": "雙手的鐮刀鋒利無比，砍斷越多堅硬的東西，其鋒利程度也會隨之提升。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会用锋利的镰刀斩断猎物取其性命。只有极少数情况下会用翅膀飞行。",
+        "zhHant": "會用鋒利的鐮刀斬斷獵物取其性命。在極少數情況下會用翅膀飛行。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "飞天螳螂",
+        "sprite": "123Scyther",
+        "types": [
+          "bug",
+          "flying"
+        ],
+        "typeNames": [
+          "虫",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "巨钳螳螂",
+        "sprite": "212Scizor",
+        "types": [
+          "bug",
+          "steel"
+        ],
+        "typeNames": [
+          "虫",
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "scyther-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的飞天螳螂",
+      "levelText": "10",
+      "originalTrainer": "主角\nトウキョー\nオーサカ\nナゴヤ\nフクオカ\nヨコハマ\nサッポロ",
+      "games": "GSC\nRSEFRLG",
+      "region": "日版",
+      "period": "2003年2月28日~2003年3月6日sup/2\n2006年1月14日~2006年1月29日sup/3",
+      "details": "音爆sup/2",
+      "contextLabels": [
+        "虫"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的飞天螳螂",
+        "10",
+        "主角\nトウキョー\nオーサカ\nナゴヤ\nフクオカ\nヨコハマ\nサッポロ",
+        "GSC\nRSEFRLG",
+        "日版",
+        "2003年2月28日~2003年3月6日sup/2\n2006年1月14日~2006年1月29日sup/3",
+        "音爆sup/2"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "scyther-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "学园祭交换进化的飞天螳螂",
+      "levelText": "30",
+      "originalTrainer": "めいじろう\nおおくま\nほうせい\nめいがく\nセントポル\nせいしゃ\nこまざわ\nはくもん\nYNU\nとうかい\nミカエル\nいちだい\nまちかね\nすえかわ\nロンクー\nもみじ",
+      "games": "BW",
+      "region": "日版",
+      "period": "2010年10月10日~2010年11月28日",
+      "details": "携带金属膜",
+      "contextLabels": [
+        "虫"
+      ],
+      "fields": [
+        "学园祭交换进化的飞天螳螂",
+        "30",
+        "めいじろう\nおおくま\nほうせい\nめいがく\nセントポル\nせいしゃ\nこまざわ\nはくもん\nYNU\nとうかい\nミカエル\nいちだい\nまちかね\nすえかわ\nロンクー\nもみじ",
+        "BW",
+        "日版",
+        "2010年10月10日~2010年11月28日",
+        "携带金属膜"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "scyther-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "《宝可梦 Ｘ／Ｙ》圣诞交换会和交换节的宝可梦#飞天螳螂|《宝可梦 Ｘ／Ｙ》圣诞交换会和交换节的飞天螳螂",
+      "levelText": "25",
+      "originalTrainer": "クリスマス\n새해복많이",
+      "games": "XY",
+      "region": "日韩版",
+      "period": "2013年12月21日~2013年12月26日\n2014年2月8日~2014年2月22日",
+      "details": "固执，携带金属膜",
+      "contextLabels": [
+        "虫"
+      ],
+      "fields": [
+        "《宝可梦 Ｘ／Ｙ》圣诞交换会和交换节的宝可梦#飞天螳螂|《宝可梦 Ｘ／Ｙ》圣诞交换会和交换节的飞天螳螂",
+        "25",
+        "クリスマス\n새해복많이",
+        "XY",
+        "日韩版",
+        "2013年12月21日~2013年12月26日\n2014年2月8日~2014年2月22日",
+        "固执，携带金属膜"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "123Scyther Dream.png",
+    "123Scyther Dream 1.png",
+    "123Scyther Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 110,
+      "defense": 80,
+      "specialAttack": 55,
+      "specialDefense": 80,
+      "speed": 105
+    },
+    "baseStatTotal": 500,
+    "abilityPool": [
+      "蟲之預感",
+      "技术高手",
+      "不屈之心"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "飞天螳螂",
+    "sourceName": "0123-scyther.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

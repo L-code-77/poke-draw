@@ -1,0 +1,472 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "raichu",
+  "nationalDex": 26,
+  "pageTitle": "雷丘",
+  "names": {
+    "zh": "雷丘",
+    "ja": "ライチュウ",
+    "en": "Raichu"
+  },
+  "category": "鼠宝可梦",
+  "types": [
+    "electric"
+  ],
+  "typeNames": [
+    "电"
+  ],
+  "heightM": 0.8,
+  "weightKg": 30,
+  "abilities": [
+    {
+      "name": "静电",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "避雷针",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "妖精"
+  ],
+  "catchRate": 75,
+  "baseExperience": 122,
+  "eggCycles": 10,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "雷丘是两足啮齿动物外形的宝可梦。雷丘周身皮毛为暗橙色，腹部为白色。和皮卡丘一样，雷丘的背上有两个褐色的条纹。长而细的黑色尾部末端有为电光型，扁平且呈黄色。牠不像皮卡丘一样有手指，取而代之的是圆乎乎的褐色小掌。黑色的小眼珠下面，有着黄色的电气袋。牠的脚很大，是褐色的。脚掌为米色且分三趾，脚后跟还有淡黄色的肉球。其分叉的耳朵外侧是褐色的，内侧是黄色的，耳朵的末梢有一个卷曲的部位。雌性的尾巴尖端缺少了一点。阿罗拉样子的雷丘毛色为深褐色，双手双脚变为白色，体态也更加圆润。黄色耳朵相对于至今为止已经发现的雷丘更加圆滑，并且在内部有卷曲。它眼睛的颜色从黑色变为由蓝至黄的渐变色，鼻子也变成了浅色。电力袋和尾巴末端的黄色更加明亮，尾巴的形状变得很圆滑且比以前更长，可以踩上去当做冲浪板。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 90,
+      "defense": 55,
+      "specialAttack": 90,
+      "specialDefense": 80,
+      "speed": 110
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 485
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "电击有时候会达到十万伏特，不小心碰到的话，连印度象也会昏厥。",
+        "zhHant": "電擊有時候會達到十萬伏特，不小心碰到的話，連印度象也會昏厥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "长长的尾巴能够像接地线一样保护自己，因此即使是高压电也不会让它麻痹。",
+        "zhHant": "長長的尾巴能夠像接地線一樣保護自己，因此即使是高壓電也不會讓牠麻痺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "体内的电力累积到一定程度时，性格会变得带有攻击性。在昏暗处看起来就像是在发亮。",
+        "zhHant": "體內的電力累積到一定程度時，性情會變得帶有攻擊性。在昏暗處看起來就像是在發亮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "如果储存的电力过多，肌肉就会受到刺激，它也会变得比平时更具攻击性。",
+        "zhHant": "儲存的電力達到一定程度時，肌肉會受到刺激，變得比平時更有攻擊性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "如果脸颊上的电囊储存的电力达到最大时，两只耳朵就会直直地竖起。",
+        "zhHant": "如果雙頰上的電囊儲存了飽滿的電力，兩隻耳朵就會直直地豎起。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "如果电囊空了，它就会直直地竖起尾巴，收集空气中的电流。",
+        "zhHant": "如果電囊空了，牠就會直直地豎起尾巴，收集空氣中的電流。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "电力袋中的电力储存过多时，就会把尾巴贴着地面放电。因此巢穴附近的地面上会有烧焦的痕迹。",
+        "zhHant": "電力袋中儲存了過多的電力時，就會把尾巴貼著地面放電。巢穴附近的地面上會有燒焦的痕跡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "全身上下一直在发出微弱的电力，所以在黑暗中看上去会隐隐发光哦。会将尾巴插入地下放电。",
+        "zhHant": "全身上下不斷發出著微弱的電力，所以在黑暗中看起來隱隱發光哦。會把尾巴插入地面放電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "储存了过多的电气的时候就会变得具有攻击性，为了让自己冷静下来也会主动放电。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "电击有时候会达到十万伏特，不小心碰到的话，连印度象也会昏厥。",
+        "zhHant": "電擊有時候會達到十萬伏特，不小心碰到的話，連印度象也會昏厥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "长长的尾巴能够像接地线一样保护自己，因此即使是高压电也不会让它麻痹。",
+        "zhHant": "長長的尾巴能夠像接地線一樣保護自己，因此即使是高壓電也不會讓牠麻痺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "如果身体里积蓄的电力过多，情绪就会变得具有攻击性。会从尾巴处放电。",
+        "zhHant": "當體內累積了過多的電力，情緒就會變得帶有攻擊性。會從尾巴放電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "电击的威力高达十万伏特。能一击击晕比自己大好几倍的对手。",
+        "zhHant": "電擊的威力高達十萬伏特。能一擊電暈比自己大好幾倍的對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "尾巴会发挥接地线的作用把电导入地面，因此自己不会被电到。",
+        "zhHant": "尾巴會發揮接地線的作用把電氣導入地面，所以自己不會被電得發麻。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "如果储存的电力过多，肌肉就会受到刺激，它也会变得比平时更具攻击性。",
+        "zhHant": "儲存的電力達到一定程度時，肌肉會受到刺激，變得比平時更有攻擊性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "如果脸颊上的电囊储存的电力达到最大时，两只耳朵就会直直地竖起。",
+        "zhHant": "如果雙頰上的電囊儲存了飽滿的電力，兩隻耳朵就會直直地豎起。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "尾巴会发挥接地线的作用把电导入地面，因此自己不会被电到。",
+        "zhHant": "尾巴會發揮接地線的作用把電氣導入地面，所以自己不會被電得發麻。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "尾巴会发挥接地线的作用把电导入地面，因此自己不会被电到。",
+        "zhHant": "尾巴會發揮接地線的作用把電氣導入地面，所以自己不會被電得發麻。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "如果储存的电力过多，肌肉就会受到刺激，它也会变得比平时更具攻击性。",
+        "zhHant": "儲存的電力達到一定程度時，肌肉會受到刺激，變得比平時更有攻擊性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "电击的威力高达十万伏特。能一击击晕比自己大好几倍的对手。",
+        "zhHant": "電擊的威力高達十萬伏特。能一擊電暈比自己大好幾倍的對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "电力袋中的电力储存过多时，就会把尾巴贴着地面放电。因此巢穴附近的地面上会有烧焦的痕迹。",
+        "zhHant": "電力袋中儲存了過多的電力時，就會把尾巴貼著地面放電。巢穴附近的地面上會有燒焦的痕跡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "全身上下一直在发出微弱的电力，所以在黑暗中看上去会隐隐发光哦。会将尾巴插入地下放电。",
+        "zhHant": "全身上下不斷發出著微弱的電力，所以在黑暗中看起來隱隱發光哦。會把尾巴插入地面放電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "电击有时候会达到十万伏特，不小心碰到的话，连印度象也会昏厥。",
+        "zhHant": "電擊有時候會達到十萬伏特，不小心碰到的話，連印度象也會昏厥。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "电力积聚的话，脾气就会变坏。即便是训练家，一不留神也会被袭击。",
+        "zhHant": "電力積聚的話，脾氣就會變壞。即使是訓練家，一不留神也會被襲擊。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "随着电力在体内的积聚，它会越发地具有攻击性。也有说法讲到其实电力就是它的压力。",
+        "zhHant": "隨著體內電力的累積，性情會變得具有攻擊性。也有人認為電力對牠其實是種壓力。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "因为有很多训练家喜欢它进化前的皮卡丘模样，所以这种宝可梦十分少见。",
+        "zhHant": "許多訓練家比較喜歡皮卡丘的模樣，因而使得這種寶可夢相當少見。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "体内的电力累积到一定程度时，性格会变得带有攻击性。在昏暗处看起来就像是在发亮。",
+        "zhHant": "體內的電力累積到一定程度時，性情會變得帶有攻擊性。在昏暗處看起來就像是在發亮。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "长长的尾巴能够像接地线一样保护自己，因此即使是高压电也不会让它麻痹。",
+        "zhHant": "長長的尾巴能夠像接地線一樣保護自己，因此即使是高壓電也不會讓牠麻痺。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "如果电囊空了，它就会直直地竖起尾巴，收集空气中的电流。",
+        "zhHant": "如果電囊空了，牠就會直直地豎起尾巴，收集空氣中的電流。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "如果身体里积蓄的电力过多，情绪就会变得具有攻击性。会从尾巴处放电。",
+        "zhHant": "當體內累積了過多的電力，情緒就會變得帶有攻擊性。會從尾巴放電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "电击的威力高达十万伏特。能一击击晕比自己大好几倍的对手。",
+        "zhHant": "電擊的威力高達十萬伏特。能一擊電暈比自己大好幾倍的對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "发出的电击能超过十万伏特。其威力之强，即使是本人故乡的大王铜象也能一击电晕。",
+        "zhHant": "發出的電擊能超過１０萬伏特。其威力之強，即使是吾人故鄉的大王銅象也能一擊電暈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "尾巴会发挥接地线的作用把电导入地面，因此自己不会被电到。",
+        "zhHant": "尾巴會發揮接地線的作用把電氣導入地面，所以自己不會被電得發麻。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "如果脸颊上的电囊储存的电力达到最大时，两只耳朵就会直直地竖起。",
+        "zhHant": "如果雙頰上的電囊儲存了飽滿的電力，兩隻耳朵就會直直地豎起。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "如果储存的电力过多，肌肉就会受到刺激，它也会变得比平时更具攻击性。",
+        "zhHant": "儲存的電力達到一定程度時，肌肉會受到刺激，變得比平時更有攻擊性。",
+        "plain": "（阿罗拉的样子）（超级雷丘Ｘ）（超级雷丘Ｙ）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Baby",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "皮丘",
+        "sprite": "172Pichu",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "皮卡丘",
+        "sprite": "025Pikachu",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "雷丘",
+        "sprite": "026Raichu",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "raichu-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "夏日活动第1弹！寻找皮卡丘与伙伴们吧！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年7月12日~2024年7月26日",
+      "details": "至今为止发现的样子，阿罗拉的样子",
+      "contextLabels": [
+        "电",
+        "电",
+        "活动地点"
+      ],
+      "fields": [
+        "SV",
+        "夏日活动第1弹！寻找皮卡丘与伙伴们吧！",
+        "蓝莓学园",
+        "2024年7月12日~2024年7月26日",
+        "至今为止发现的样子，阿罗拉的样子"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "026Raichu.png",
+    "026Raichu-Alola.png",
+    "026Raichu-Mega X.png",
+    "026Raichu-Mega Y.png",
+    "026Raichu Dream.png",
+    "026Raichu Dream 1.png",
+    "026Raichu Dream 2.png",
+    "026Raichu Dream 3.png",
+    "026Raichu Dream 4.png",
+    "026Raichu-Alola Dream.png",
+    "026Raichu-Alola Dream 1.png",
+    "026Raichu-Mega X Dream.png",
+    "026Raichu-Mega X Dream 1.png",
+    "026Raichu-Mega Y Dream.png",
+    "026Raichu-Mega Y Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 90,
+      "defense": 55,
+      "specialAttack": 90,
+      "specialDefense": 80,
+      "speed": 110
+    },
+    "baseStatTotal": 485,
+    "abilityPool": [
+      "静电",
+      "避雷针"
+    ],
+    "speciesTags": [
+      "regional-form",
+      "electric-cheek-pouch",
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "雷丘",
+    "sourceName": "0026-raichu.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

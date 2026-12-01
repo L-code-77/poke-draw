@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "darumaka",
+  "nationalDex": 554,
+  "pageTitle": "火红不倒翁",
+  "names": {
+    "zh": "火红不倒翁",
+    "ja": "ダルマッカ",
+    "en": "Darumaka"
+  },
+  "category": "不倒翁宝可梦",
+  "types": [
+    "fire"
+  ],
+  "typeNames": [
+    "火"
+  ],
+  "heightM": 0.6,
+  "weightKg": 37.5,
+  "abilities": [
+    {
+      "name": "活力",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "精神力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 120,
+  "baseExperience": 63,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "火紅不倒翁外表是一隻圓滾滾的紅毛猿猴，全身覆蓋蓬鬆的紅色體毛，四肢一收縮就可以藏在體毛當中，變成圓形的不倒翁。眉毛呈現是黃色雲狀，腹部有三個黃色斑點，背上則有海鷗狀的黃色條紋。伽勒尔火红不倒翁在外形上和至今为止已经发现的火红不倒翁有很多的相似之处，但它的整体发色从红色变成了白色。它原本眉毛棱角产生了变化，但基本还是呈现螺旋状分布，伽勒尔地区的火红不倒翁腹部的花纹是两块水晶，它白色之外的发色为蓝色的，眼镜周围的颜色更深一些。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 90,
+      "defense": 45,
+      "specialAttack": 15,
+      "specialDefense": 45,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 315
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "体内有火焰在燃烧时，会因为无法冷静下来而跑来跑去。如果火焰变小就会睡着。",
+        "zhHant": "體內燃燒著火焰時，會靜不下來到處跑來跑去。如果火焰變小了就會睡著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "火红不倒翁的粪便是热的，因此过去的人们会放入怀中取暖。",
+        "zhHant": "火紅不倒翁的糞便是熱的，所以以前的人們會將它放入懷中取暖。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "睡觉的时候，会蜷缩起手脚，体内燃烧着的６００度的火焰也会变小，并安静下来哦。",
+        "zhHant": "睡覺的時候會收起手足，體內燃燒著的６００度火焰也會變小並沉靜下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "火红不倒翁的粪便是热的，因此过去的人们会放入怀中取暖。",
+        "zhHant": "火紅不倒翁的糞便是熱的，所以以前的人們會將它放入懷中取暖。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "睡觉的时候，会蜷缩起手脚，体内燃烧着的６００度的火焰也会变小，并安静下来哦。",
+        "zhHant": "睡覺的時候會收起手足，體內燃燒著的６００度火焰也會變小並沉靜下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "火红不倒翁的粪便是热的，因此过去的人们会放入怀中取暖。",
+        "zhHant": "火紅不倒翁的糞便是熱的，所以以前的人們會將它放入懷中取暖。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "睡觉的时候，会蜷缩起手脚，体内燃烧着的６００度的火焰也会变小，并安静下来哦。",
+        "zhHant": "睡覺的時候會收起手足，體內燃燒著的６００度火焰也會變小並沉靜下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "能量之源是体内的火焰。如果火焰变小了，它马上就会睡着。",
+        "zhHant": "能量之源是體內的火焰。如果火焰變小了，牠馬上就會睡著。",
+        "plain": "（伽勒尔的樣子）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "在它睡觉的时候，无论是推是拉，它都不会倒下。因为象征着吉利而大受欢迎。",
+        "zhHant": "在牠睡覺的時候，無論是推是拉，牠都不會倒下。因為象徵著吉利而大受歡迎。",
+        "plain": "（伽勒尔的樣子）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "火红不倒翁",
+        "sprite": "554Darumaka",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "达摩狒狒",
+        "sprite": "555Darmanitan",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "darumaka-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年3月19日~2020年3月25日",
+      "details": null,
+      "contextLabels": [
+        "火",
+        "火",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年3月19日~2020年3月25日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "554Darumaka.png",
+    "554Darumaka-Galar.png",
+    "554Darumaka Dream.png",
+    "554Darumaka Dream 1.png",
+    "554Darumaka Dream 2.png",
+    "554Darumaka Dream 3.png",
+    "554Darumaka Dream 4.png",
+    "554Darumaka-Galar Dream.png",
+    "554Darumaka-Galar Dream 1.png",
+    "554Darumaka-Galar Dream 2.png",
+    "554Darumaka-Galar Dream 3.png",
+    "554Darumaka-Galar Dream 4.png",
+    "554Darumaka-Galar Dream 5.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 90,
+      "defense": 45,
+      "specialAttack": 15,
+      "specialDefense": 45,
+      "speed": 50
+    },
+    "baseStatTotal": 315,
+    "abilityPool": [
+      "活力",
+      "精神力"
+    ],
+    "speciesTags": [
+      "regional-form",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "火红不倒翁",
+    "sourceName": "0554-darumaka.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

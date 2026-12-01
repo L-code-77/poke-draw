@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "dondozo",
+  "nationalDex": 977,
+  "pageTitle": "吃吼霸",
+  "names": {
+    "zh": "吃吼霸",
+    "ja": "ヘイラッシャ",
+    "en": "Dondozo"
+  },
+  "category": "大鲶宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 12,
+  "weightKg": 220,
+  "abilities": [
+    {
+      "name": "纯朴",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "迟钝",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "水幕",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中2"
+  ],
+  "catchRate": 25,
+  "baseExperience": null,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "吃吼霸虽然是个大胃王，拥有巨大的身体和惊人的力量，却不怎么擅长捕食。它虽然是个大力士，但头脑似乎不是很聪明，大闹起来时会引发巨浪。它会和米立龙联手捕捉猎物，把米立龙当作头领般敬重。米立龙则会住在吃吼霸嘴里，保护自己免于外敌袭击。",
+  "baseStats": {
+    "values": {
+      "hp": 150,
+      "attack": 100,
+      "defense": 115,
+      "specialAttack": 65,
+      "specialDefense": 65,
+      "speed": 35
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 530
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "虽然是个大胃王，却不怎么擅长捕食。会和米立龙联手捕捉猎物。",
+        "zhHant": "雖然是個大胃王，但不擅長捕食。會和米立龍聯手捕捉獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "把米立龙当作头领般敬重。虽然是个大力士，但头脑似乎不是很聪明。",
+        "zhHant": "將米立龍當成頭領般敬重。雖然是個大力士，但頭腦似乎不是很聰明。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "大闹起来时会引发巨浪。它虽然拥有巨大的身体和惊人的力量，却不擅长捕食。",
+        "zhHant": "有著大鬧起來會掀起大浪的巨大身體與驚人力量，但卻不擅長捕食。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "吃吼霸",
+        "sprite": "977Dondozo",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "dondozo-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的吃吼霸",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年7月25日~2024年8月4日",
+      "details": "雄性，固执，纯朴\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "SV",
+        "最强的吃吼霸",
+        "水",
+        "2024年7月25日~2024年8月4日",
+        "雄性，固执，纯朴\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "dondozo-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "满满当当！？在大锅湖有宝可梦大量出现中！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2026年7月17日~2026年8月7日",
+      "details": null,
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "SV",
+        "满满当当！？在大锅湖有宝可梦大量出现中！",
+        "大锅湖",
+        "2026年7月17日~2026年8月7日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "977Dondozo Dream.png",
+    "977Dondozo Dream 1.png",
+    "977Dondozo Dream 2.png",
+    "977Dondozo Dream 3.png",
+    "977Dondozo Dream 4.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 150,
+      "attack": 100,
+      "defense": 115,
+      "specialAttack": 65,
+      "specialDefense": 65,
+      "speed": 35
+    },
+    "baseStatTotal": 530,
+    "abilityPool": [
+      "纯朴",
+      "迟钝",
+      "水幕"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "吃吼霸",
+    "sourceName": "0977-dondozo.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

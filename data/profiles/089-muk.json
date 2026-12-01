@@ -1,0 +1,362 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "muk",
+  "nationalDex": 89,
+  "pageTitle": "臭臭泥",
+  "names": {
+    "zh": "臭臭泥",
+    "ja": "ベトベトン",
+    "en": "Muk"
+  },
+  "category": "污泥宝可梦",
+  "types": [
+    "poison"
+  ],
+  "typeNames": [
+    "毒"
+  ],
+  "heightM": 1.2,
+  "weightKg": 30,
+  "abilities": [
+    {
+      "name": "恶臭",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "黏着",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "毒手",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "不定形"
+  ],
+  "catchRate": 75,
+  "baseExperience": 157,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "臭臭泥全身都是烂泥，明显进化后嘴巴变得更大更凶了，双臂变得更长了。从它身体里渗出的体液会散发出能让鼻子都失灵的带有强烈臭味的剧毒体液，只要一滴就能让泳池里的水变浑发臭，草木一沾上那液体就会瞬间枯萎。阿罗拉臭臭泥的颜色不再是之前的紫色，身体的颜色极度鲜艳，这是因为吃下的垃圾经常在体内引起化学反应。看上去像牙齿或爪子的东西其实是毒素的结晶。只要碰到就会中毒，所以靠近它很危险。由于阿罗拉地区的臭泥及臭臭泥会在体内制造并储存毒素，跟其他地区的臭泥及臭臭泥不一样，即使靠近也不会闻到令人厌恶的气味。",
+  "baseStats": {
+    "values": {
+      "hp": 105,
+      "attack": 105,
+      "defense": 75,
+      "specialAttack": 65,
+      "specialDefense": 100,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 500
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "平时和地面混在一起看不出来。碰到牠身体的话会被猛毒侵蚀。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "全身上下沾满污泥。光是碰到它的足迹都会遭到毒素的侵袭。",
+        "zhHant": "全身上下沾滿污泥。光是碰到牠的足跡，都會受到毒素的侵襲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "非常难闻！气味臭到让人窒息，但由于鼻子的退化，它自己完全闻不到味道。",
+        "zhHant": "奇臭無比！雖然臭到令人昏倒，但臭臭泥的鼻子已經退化，所以牠自己聞不到味道。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "喜欢聚集在污泥堆积发臭的地方，所以那附近会变得更臭。",
+        "zhHant": "喜歡聚集在污泥堆積發臭的地方，所以那一帶會變得更臭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "全身都是猛毒。不留神碰到的话会发烧卧床不起。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "臭臭泥通过的痕迹有猛毒渗入，过3年都草木不生。"
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "从身体里渗出的体液会散发出能让鼻子都失灵的强烈臭味。只要１滴就能让泳池里的水变浑发臭。",
+        "zhHant": "從體內滲出的體液會散發出足以讓鼻子失靈的強烈臭味。只要１滴就能讓整個泳池的水混濁發臭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "因为十分喜欢脏东西，所以臭臭泥会聚集在有人往街边乱扔垃圾的城镇里。",
+        "zhHant": "因為十分喜歡髒東西，臭臭泥會聚集在會把垃圾往路邊丟的人居住的城鎮裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "喜欢有暖烘烘潮气多的土地。夏天体内的毒素变得更强，散发出像腐烂了的厨余垃圾一样的味道。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "平时和地面混在一起看不出来。碰到牠身体的话会被猛毒侵蚀。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "全身上下沾满污泥。光是碰到它的足迹都会遭到毒素的侵袭。",
+        "zhHant": "全身上下沾滿污泥。光是碰到牠的足跡，都會受到毒素的侵襲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "从身体里会渗出有剧毒的体液。草木一沾上那液体就会瞬间枯萎。",
+        "zhHant": "牠的身體會滲出有劇毒的體液。草木一沾上那種液體就會瞬間枯萎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "喜欢聚集在污泥堆积发臭的地方，所以那附近会变得更臭。",
+        "zhHant": "喜歡聚集在污泥堆積發臭的地方，所以那一帶會變得更臭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "全身都是猛毒。不留神碰到的话会发烧卧床不起。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "从身体里会渗出有剧毒的体液。草木一沾上那液体就会瞬间枯萎。",
+        "zhHant": "牠的身體會滲出有劇毒的體液。草木一沾上那種液體就會瞬間枯萎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "奇臭无比！身体带有剧毒，只要是它所经之处，任何草木都会枯萎。",
+        "zhHant": "奇臭無比！身體帶有劇毒，舉凡所經之處，任何草木都會枯萎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "喜欢聚集在污泥堆积发臭的地方，所以那附近会变得更臭。",
+        "zhHant": "喜歡聚集在污泥堆積發臭的地方，所以那一帶會變得更臭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "从身体里会渗出有剧毒的体液。草木一沾上那液体就会瞬间枯萎。",
+        "zhHant": "牠的身體會滲出有劇毒的體液。草木一沾上那種液體就會瞬間枯萎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "从身体里渗出的体液会散发出能让鼻子都失灵的强烈臭味。只要１滴就能让泳池里的水变浑发臭。",
+        "zhHant": "從體內滲出的體液會散發出足以讓鼻子失靈的強烈臭味。只要１滴就能讓整個泳池的水混濁發臭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "因为十分喜欢脏东西，所以臭臭泥会聚集在有人往街边乱扔垃圾的城镇里。",
+        "zhHant": "因為十分喜歡髒東西，臭臭泥會聚集在會把垃圾往路邊丟的人居住的城鎮裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "总之就是臭得鼻子都不敢呼吸。但是也存在着部分觉得这味道很不错的臭臭泥爱好者。",
+        "zhHant": "總之就是臭得讓人不敢用鼻子呼吸。但是也存在著少數覺得這味道很不錯的臭臭泥愛好者。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "在环境治理后的现在，明显已经看不到它们的身影了。据说早晚会灭绝。",
+        "zhHant": "經過環境整治後，最近已經很難看到牠的身影了。據說早晚會滅絕。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "食物变少数量也会急剧减少。为了防止它灭绝，人们开始了制造人工污泥池。",
+        "zhHant": "因為食物減少而導致數量驟減。為了防止牠絕種，人們開始建造人工的污泥池。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "因为它会播撒病原菌，所以一直遭到人们的驱逐，结果它的数量也急剧减少了。",
+        "zhHant": "由於牠會散播病原菌，因此不斷遭到驅逐，結果導致牠的數量急遽減少。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "非常难闻！气味臭到让人窒息，但由于鼻子的退化，它自己完全闻不到味道。",
+        "zhHant": "奇臭無比！雖然臭到令人昏倒，但臭臭泥的鼻子已經退化，所以牠自己聞不到味道。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "从身体里会渗出有剧毒的体液。草木一沾上那液体就会瞬间枯萎。",
+        "zhHant": "牠的身體會滲出有劇毒的體液。草木一沾上那種液體就會瞬間枯萎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "全身上下沾满污泥。光是碰到它的足迹都会遭到毒素的侵袭。",
+        "zhHant": "全身上下沾滿污泥。光是碰到牠的足跡，都會受到毒素的侵襲。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "奇臭无比！身体带有剧毒，只要是它所经之处，任何草木都会枯萎。",
+        "zhHant": "奇臭無比！身體帶有劇毒，舉凡所經之處，任何草木都會枯萎。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "臭泥",
+        "sprite": "088Grimer",
+        "types": [
+          "poison"
+        ],
+        "typeNames": [
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "臭臭泥",
+        "sprite": "089Muk",
+        "types": [
+          "poison"
+        ],
+        "typeNames": [
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 38,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "089Muk.png",
+    "089Muk-Alola.png",
+    "089Muk Dream.png",
+    "089Muk Dream 1.png",
+    "089Muk-Alola Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 105,
+      "attack": 105,
+      "defense": 75,
+      "specialAttack": 65,
+      "specialDefense": 100,
+      "speed": 50
+    },
+    "baseStatTotal": 500,
+    "abilityPool": [
+      "恶臭",
+      "黏着",
+      "毒手"
+    ],
+    "speciesTags": [
+      "regional-form"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "臭臭泥",
+    "sourceName": "0089-muk.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "pidgey",
+  "nationalDex": 16,
+  "pageTitle": "波波",
+  "names": {
+    "zh": "波波",
+    "ja": "ポッポ",
+    "en": "Pidgey"
+  },
+  "category": "小鸟宝可梦",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "typeNames": [
+    "一般",
+    "飞行"
+  ],
+  "heightM": 0.3,
+  "weightKg": 1.8,
+  "abilities": [
+    {
+      "name": "锐利目光",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "蹒跚",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "健壮胸肌",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 255,
+  "baseExperience": 55,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "波波的外形像小型鸟类。牠的脸部、腹部和翅膀末端的羽毛是奶油色的，其他部位是褐色的。它的喙和爪子是紫色的，爪子有三个趾，两根朝前，一根朝后。头顶上有三簇毛，两边的毛是白色的，中间的则是褐色。牠的尾羽由三簇褐色羽毛组成。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 40,
+      "specialAttack": 35,
+      "specialDefense": 35,
+      "speed": 56
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 251
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "不喜歡戰鬥，經常藏身在草叢中，抓取小蟲做為食物。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "大量分布在森林或树丛中。即使是在地上，有时也会用力拍打翅膀泼洒沙子。",
+        "zhHant": "大量分佈在森林或樹叢中。即使是在地上，有時也會用力拍打翅膀潑灑沙子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "性格沉着冷静，即使受到攻击也很少反击，只会朝对手扬起沙子保护自己。",
+        "zhHant": "性情溫馴，即使遭到襲擊也很少反擊，只會朝對手潑沙子來保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "普通時候是躲在草叢裡的，戰鬥時，會先驚叫，才朝敵人丟沙來保護自己。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "草叢和森林分布相當多，個性雖然溫順，但遇到敵人時，會拍動翅膀丟灑沙礫，來驅退敵人。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在草丛里用翅膀拍击地面激起沙尘，捕食小虫子。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "因为方向感非常好，所以无论离自己的巢穴多远，都能毫不迷路地飞回来。",
+        "zhHant": "因為方向感非常好，所以無論到了離巢穴多遠的地方，都能不迷路地飛回巢穴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "不喜歡戰鬥，經常藏身在草叢中，抓取小蟲做為食物。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "大量分布在森林或树丛中。即使是在地上，有时也会用力拍打翅膀泼洒沙子。",
+        "zhHant": "大量分佈在森林或樹叢中。即使是在地上，有時也會用力拍打翅膀潑灑沙子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "虽然它性情温和不喜战斗，但要是随意对它出手的话，就会受到它强烈的反击。",
+        "zhHant": "雖然性情溫和不愛戰鬥，但要是隨意對牠出手的話，就會受到牠強烈的反擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "普通時候是躲在草叢裡的，戰鬥時，會先驚叫，才朝敵人丟沙來保護自己。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "草叢和森林分布相當多，個性雖然溫順，但遇到敵人時，會拍動翅膀丟灑沙礫，來驅退敵人。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "虽然它性情温和不喜战斗，但要是随意对它出手的话，就会受到它强烈的反击。",
+        "zhHant": "雖然性情溫和不愛戰鬥，但要是隨意對牠出手的話，就會受到牠強烈的反擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "虽然它情格温和不喜战斗，但要是随意对它出手的话，就会受到它强烈的反击。",
+        "zhHant": "雖然性情溫和不愛戰鬥，但要是隨意對牠出手的話，就會受到牠強烈的反擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "虽然它性情温和不喜战斗，但要是随意对它出手的话，就会受到它强烈的反击。",
+        "zhHant": "雖然性情溫和不愛戰鬥，但要是隨意對牠出手的話，就會受到牠強烈的反擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "大量分布在森林或树丛中。即使是在地上，有时也会用力拍打翅膀泼洒沙子。",
+        "zhHant": "大量分佈在森林或樹叢中。即使是在地上，有時也會用力拍打翅膀潑灑沙子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "因为方向感非常好，所以无论离自己的巢穴多远，都能毫不迷路地飞回来。",
+        "zhHant": "因為方向感非常好，所以無論到了離巢穴多遠的地方，都能不迷路地飛回巢穴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "性格沉着冷静，即使受到攻击也很少反击，只会朝对手扬起沙子保护自己。",
+        "zhHant": "性情溫馴，即使遭到襲擊也很少反擊，只會朝對手潑沙子來保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "虽然它性情温和不喜战斗，但要是随意对它出手的话，就会受到它强烈的反击。",
+        "zhHant": "雖然性情溫和不愛戰鬥，但要是隨意對牠出手的話，就會受到牠強烈的反擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "虽然它性情温和不喜战斗，但要是随意对它出手的话，就会受到它强烈的反击。",
+        "zhHant": "雖然性情溫和不愛戰鬥，但要是隨意對牠出手的話，就會受到牠強烈的反擊。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "波波",
+        "sprite": "016Pidgey",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "比比鸟",
+        "sprite": "017Pidgeotto",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 18,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "大比鸟",
+        "sprite": "018Pidgeot",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "016Pidgey Dream.png",
+    "016Pidgey Dream 1.png",
+    "016Pidgey Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 40,
+      "specialAttack": 35,
+      "specialDefense": 35,
+      "speed": 56
+    },
+    "baseStatTotal": 251,
+    "abilityPool": [
+      "锐利目光",
+      "蹒跚",
+      "健壮胸肌"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "波波",
+    "sourceName": "0016-pidgey.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

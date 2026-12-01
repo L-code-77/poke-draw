@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "bewear",
+  "nationalDex": 760,
+  "pageTitle": "穿着熊",
+  "names": {
+    "zh": "穿着熊",
+    "ja": "キテルグマ",
+    "en": "Bewear"
+  },
+  "category": "强臂宝可梦",
+  "types": [
+    "normal",
+    "fighting"
+  ],
+  "typeNames": [
+    "一般",
+    "格鬥"
+  ],
+  "heightM": 2.1,
+  "weightKg": 135,
+  "abilities": [
+    {
+      "name": "毛茸茸",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "笨拙",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "紧张感",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 70,
+  "baseExperience": 175,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "粉红",
+  "summary": "穿着熊看起来像一只粉红色的绒毛玩具熊，头部及尾巴是粉红色，身体则是黑色。",
+  "baseStats": {
+    "values": {
+      "hp": 120,
+      "attack": 125,
+      "defense": 80,
+      "specialAttack": 55,
+      "specialDefense": 60,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 500
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "拥有压倒性的肌肉力量，是非常危险的宝可梦。栖息地基本是禁止进入。",
+        "zhHant": "擁有壓倒性的肌肉力量，是非常危險的寶可夢。棲息地基本上是禁止進入。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "有和伙伴互相紧抱的习性。被这个力量压碎脊椎而去世的训练家也很多。",
+        "zhHant": "有和夥伴互相緊抱的習性。被這個力量壓碎脊椎而去世的訓練家也很多。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "大幅度地挥手是威吓和警戒的信号。一刻也不能耽误，不逃就没命了。",
+        "zhHant": "大動作的揮手是威嚇與警戒的信號。看見時一定要立刻逃走，不然可是會沒命的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "以惊人的怪力而自豪。在阿罗拉地区也有很多人称之为最危险的宝可梦。",
+        "zhHant": "以驚人的怪力而自豪。在阿羅拉地區，也有很多人稱呼牠為最危險的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "如果它认定你是它的伙伴，便会要来拥抱你来表示喜爱。但这会弄碎你的骨头，非常危险。",
+        "zhHant": "如果牠認定你是牠的夥伴，便會試著擁抱你來表示喜愛。但這會弄碎你的骨頭，非常危險。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会用令格斗家都无地自容的技术把逮住的猎物夹在腋下，带回自己的住处。",
+        "zhHant": "會用令格鬥家都無地自容的技術把逮住的獵物夾在腋下，帶回自己的住處。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "童偶熊",
+        "sprite": "759Stufful",
+        "types": [
+          "normal",
+          "fighting"
+        ],
+        "typeNames": [
+          "一般",
+          "格鬥"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "穿着熊",
+        "sprite": "760Bewear",
+        "types": [
+          "normal",
+          "fighting"
+        ],
+        "typeNames": [
+          "一般",
+          "格鬥"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 27,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "bewear-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ＰＣ的穿着熊",
+      "levelText": "50",
+      "originalTrainer": "ポケセン",
+      "games": "SM",
+      "region": "日版",
+      "period": "2017年4月15日~2017年5月7日",
+      "details": "携带紧绑束带",
+      "contextLabels": [
+        "一般",
+        "格斗"
+      ],
+      "fields": [
+        "ＰＣ的穿着熊",
+        "50",
+        "ポケセン",
+        "SM",
+        "日版",
+        "2017年4月15日~2017年5月7日",
+        "携带紧绑束带"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "760Bewear Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 120,
+      "attack": 125,
+      "defense": 80,
+      "specialAttack": 55,
+      "specialDefense": 60,
+      "speed": 60
+    },
+    "baseStatTotal": 500,
+    "abilityPool": [
+      "毛茸茸",
+      "笨拙",
+      "紧张感"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "穿着熊",
+    "sourceName": "0760-bewear.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

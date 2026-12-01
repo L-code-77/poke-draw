@@ -1,0 +1,306 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "dragapult",
+  "nationalDex": 887,
+  "pageTitle": "多龙巴鲁托",
+  "names": {
+    "zh": "多龍巴魯托",
+    "ja": "ドラパルト",
+    "en": "Dragapult"
+  },
+  "category": "隐形宝可梦",
+  "types": [
+    "dragon",
+    "ghost"
+  ],
+  "typeNames": [
+    "龙",
+    "幽灵"
+  ],
+  "heightM": 3,
+  "weightKg": 50,
+  "abilities": [
+    {
+      "name": "恒净之躯",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "穿透",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "诅咒之躯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "不定形",
+    "龙"
+  ],
+  "catchRate": 45,
+  "baseExperience": 300,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "多龙巴鲁托头部呈三角形，向两侧延展的角上有四个发射口般的洞。它的尾部末端渐渐变得透明，如同幽灵漂浮在空中。它头部的角的洞里经常会各自栖息着一只多龙梅西亚。",
+  "baseStats": {
+    "values": {
+      "hp": 88,
+      "attack": 120,
+      "defense": 75,
+      "specialAttack": 100,
+      "specialDefense": 75,
+      "speed": 142
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 600
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "让多龙梅西亚住在自己角上的洞里。战斗开始后会用音速将多龙梅西亚发射出去。",
+        "zhHant": "讓多龍梅西亞住在自己角上的洞裡。戰鬥開始後會用音速將多龍梅西亞發射出去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "它角里的多龙梅西亚似乎满心期待着能被以音速发射出去。",
+        "zhHant": "牠角裡的多龍梅西亞似乎滿心期待著能被以音速發射出去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "磨炼意志，就能让全身变透明。就连角里的多龙梅西亚也变得看不到。",
+        "zhHant": "只要集中精神，就能夠讓全身變透明。甚至連角裡的多龍梅西亞也會變得看不見。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "群体里飞得最快的个体总是被想要体验音速飞行的多龙梅西亚包围。",
+        "zhHant": "群體裡飛得最快的個體，身邊經常都圍繞著想體驗音速飛行的多龍梅西亞。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "多龙梅西亚",
+        "sprite": "885Dreepy",
+        "types": [
+          "dragon",
+          "ghost"
+        ],
+        "typeNames": [
+          "龙",
+          "幽灵"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "多龙奇",
+        "sprite": "886Drakloak",
+        "types": [
+          "dragon",
+          "ghost"
+        ],
+        "typeNames": [
+          "龙",
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 50,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "多龙巴鲁托",
+        "sprite": "887Dragapult",
+        "types": [
+          "dragon",
+          "ghost"
+        ],
+        "typeNames": [
+          "龙",
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 60,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "dragapult-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Alex的多龙巴鲁托",
+      "levelText": "50",
+      "originalTrainer": "Alex",
+      "games": "SV",
+      "region": "所有版本",
+      "period": "2023年11月17日~2023年11月20日",
+      "details": "雄性，爽朗，携带讲究头带",
+      "contextLabels": [
+        "龙",
+        "幽灵"
+      ],
+      "fields": [
+        "Alex的多龙巴鲁托",
+        "50",
+        "Alex",
+        "SV",
+        "所有版本",
+        "2023年11月17日~2023年11月20日",
+        "雄性，爽朗，携带讲究头带"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "dragapult-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年4月28日~2020年5月11日",
+      "details": null,
+      "contextLabels": [
+        "龙",
+        "幽灵",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年4月28日~2020年5月11日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "dragapult-event-encounter-003",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "精选特辑！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "V",
+      "region": null,
+      "period": "2023年1月6日~2023年1月9日",
+      "details": null,
+      "contextLabels": [
+        "龙",
+        "幽灵"
+      ],
+      "fields": [
+        "V",
+        "精选特辑！",
+        "随机，龙*",
+        "2023年1月6日~2023年1月9日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "dragapult-event-encounter-004",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的多龙巴鲁托",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2025年12月5日~2025年12月7日\n2025年12月12日~2025年12月14日\n2026年11月20日～2026年11月27日",
+      "details": "雄性，天真，咒术之躯\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "龙",
+        "幽灵"
+      ],
+      "fields": [
+        "SV",
+        "最强的多龙巴鲁托",
+        "龙",
+        "2025年12月5日~2025年12月7日\n2025年12月12日~2025年12月14日\n2026年11月20日～2026年11月27日",
+        "雄性，天真，咒术之躯\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "887Dragapult Dream.png",
+    "887Dragapult Dream 1.png",
+    "887Dragapult Dream 2.png",
+    "887Dragapult Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 88,
+      "attack": 120,
+      "defense": 75,
+      "specialAttack": 100,
+      "specialDefense": 75,
+      "speed": 142
+    },
+    "baseStatTotal": 600,
+    "abilityPool": [
+      "恒净之躯",
+      "穿透",
+      "诅咒之躯"
+    ],
+    "speciesTags": [
+      "pseudo-legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "多龙巴鲁托",
+    "sourceName": "0887-dragapult.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

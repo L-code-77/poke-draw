@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "barbaracle",
+  "nationalDex": 689,
+  "pageTitle": "龟足巨铠",
+  "names": {
+    "zh": "龜足巨鎧",
+    "ja": "ガメノデス",
+    "en": "Barbaracle"
+  },
+  "category": "集合宝可梦",
+  "types": [
+    "rock",
+    "water"
+  ],
+  "typeNames": [
+    "岩石",
+    "水"
+  ],
+  "heightM": 1.3,
+  "weightKg": 96,
+  "abilities": [
+    {
+      "name": "硬爪",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "狙击手",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "顺手牵羊",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中3"
+  ],
+  "catchRate": 45,
+  "baseExperience": 175,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "七只龟脚脚固定在两块岩石上组成了一只龟足巨铠的身体，由头部对手脚发号施令。龟足巨铠有四只手，作为手的龟脚脚只有一只眼睛。它全身橙色与棕色相间。组成头部和身体的龟脚脚演变出了五个指甲，“五指”弯曲，形状更类似于兽类的爪子。",
+  "baseStats": {
+    "values": {
+      "hp": 72,
+      "attack": 105,
+      "defense": 115,
+      "specialAttack": 54,
+      "specialDefense": 86,
+      "speed": 68
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 500
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "进化的时候，２只龟脚脚会分裂为７只的宝可梦。会以７只的力量战斗。",
+        "zhHant": "進化時，２隻龜腳腳分裂成７隻的寶可夢。會用相當於７隻的力量戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "手脚也有大脑，可以随意活动。但通常会听从头部龟足巨铠的命令。",
+        "zhHant": "雖然手腳上也有大腦，會擅自活動，但平常還是會聽從頭部龜足巨鎧的命令。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "进化的时候，２只龟脚脚会分裂为７只的宝可梦。会以７只的力量战斗。",
+        "zhHant": "進化時，２隻龜腳腳分裂成７隻的寶可夢。會用相當於７隻的力量戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "手脚也有大脑，可以随意活动。但通常会听从头部龟足巨铠的命令。",
+        "zhHant": "雖然手腳上也有大腦，會擅自活動，但平常還是會聽從頭部龜足巨鎧的命令。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "７只龟脚脚组成了１只龟足巨铠的身体。由头部对手脚发号施令。",
+        "zhHant": "７隻龜腳腳組成了１隻龜足巨鎧的身體。由頭部對手腳發號施令。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "用手掌上的眼珠来观察前后左右的状况。遇上危机时手脚会自己动起来打倒对手。",
+        "zhHant": "用手掌上的眼珠來觀察前後左右的狀況。遇上危機時手腳會自己動起來打倒對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "手脚也有大脑，可以随意活动。但通常会听从头部龟足巨铠的命令。",
+        "zhHant": "雖然手腳上也有大腦，會擅自活動，但平常還是會聽從頭部龜足巨鎧的命令。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "龟脚脚",
+        "sprite": "688Binacle",
+        "types": [
+          "rock",
+          "water"
+        ],
+        "typeNames": [
+          "岩石",
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "龟足巨铠",
+        "sprite": "689Barbaracle",
+        "types": [
+          "rock",
+          "water"
+        ],
+        "typeNames": [
+          "岩石",
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 39,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "689Barbaracle.png",
+    "689Barbaracle-Mega.png",
+    "689Barbaracle Dream.png",
+    "689Barbaracle-Mega Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 72,
+      "attack": 105,
+      "defense": 115,
+      "specialAttack": 54,
+      "specialDefense": 86,
+      "speed": 68
+    },
+    "baseStatTotal": 500,
+    "abilityPool": [
+      "硬爪",
+      "狙击手",
+      "顺手牵羊"
+    ],
+    "speciesTags": [
+      "mega-evolution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "龟足巨铠",
+    "sourceName": "0689-barbaracle.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,386 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "metang",
+  "nationalDex": 375,
+  "pageTitle": "金属怪",
+  "names": {
+    "zh": "金属怪",
+    "ja": "メタング",
+    "en": "Metang"
+  },
+  "category": "铁爪宝可梦",
+  "types": [
+    "steel",
+    "psychic"
+  ],
+  "typeNames": [
+    "钢",
+    "超能力"
+  ],
+  "heightM": 1.2,
+  "weightKg": 202.5,
+  "abilities": [
+    {
+      "name": "恒净之躯",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "轻金属",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 3,
+  "baseExperience": 153,
+  "eggCycles": 40,
+  "genderCode": 255,
+  "color": "蓝",
+  "summary": "金属怪的身体是青蓝的，身体呈碟形，两条手臂上长着巨大的铁爪。金属怪落地时，会用两条手臂来站立。牠的两眼为红色，脸上和背后各有一根银色的尖刺，身体左右两侧斜向后伸出两对银色的利刃。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 75,
+      "defense": 100,
+      "specialAttack": 55,
+      "specialDefense": 80,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 420
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "２只铁哑铃组合起来的样子。磁力神经把２个大脑连接起来，从而产生出强大的精神能量。",
+        "zhHant": "２隻鐵啞鈴組合起來的樣子。磁力神經把２個大腦連結起來，產生出強大的精神能量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "２只铁哑铃组合起来时，２个大脑会通过磁力神经连接起来。会向后转动手臂高速移动。",
+        "zhHant": "２隻鐵啞鈴組合起來時，２個大腦會透過磁力神經連結起來。會向後轉動手臂高速移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "两手上的爪子能将厚重的铁板像丝绸一样地撕裂破坏。能以时速100公里在空中飞行。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "用磁力浮在空中。坚硬的身体就算撞上喷气飞机也不会受伤。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "由２只铁哑铃组合而成。钢铁的身躯即使和喷气式飞机相撞也不会受伤。",
+        "zhHant": "由２隻鐵啞鈴組合而成。鋼鐵的身軀即使和噴射機相撞也不會受傷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "是两只铁哑铃的合体，两个大脑为磁力神经所连接。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "由２只铁哑铃组合而成。钢铁的身躯即使和喷气式飞机相撞也不会受伤。",
+        "zhHant": "由２隻鐵啞鈴組合而成。鋼鐵的身軀即使和噴射機相撞也不會受傷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "由２只铁哑铃组合而成。因为２个大脑结合了，所以精神力量也变得更强了。",
+        "zhHant": "由２隻鐵啞鈴組合而成。因為２個大腦互相連結，所以精神力量變得更強了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "由２只铁哑铃组合而成。钢铁的身躯即使和喷气式飞机相撞也不会受伤。",
+        "zhHant": "由２隻鐵啞鈴組合而成。鋼鐵的身軀即使和噴射機相撞也不會受傷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "由２只铁哑铃组合而成。因为２个大脑结合了，所以精神力量也变得更强了。",
+        "zhHant": "由２隻鐵啞鈴組合而成。因為２個大腦互相連結，所以精神力量變得更強了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "２只铁哑铃组合起来的样子。磁力神经把２个大脑连接起来，从而产生出强大的精神能量。",
+        "zhHant": "２隻鐵啞鈴組合起來的樣子。磁力神經把２個大腦連結起來，產生出強大的精神能量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "２只铁哑铃组合起来时，２个大脑会通过磁力神经连接起来。会向后转动手臂高速移动。",
+        "zhHant": "２隻鐵啞鈴組合起來時，２個大腦會透過磁力神經連結起來。會向後轉動手臂高速移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "２只铁哑铃组合起来，精神力量也变为２倍。但是智商并没有发生改变。",
+        "zhHant": "２隻鐵啞鈴結合起來，精神力量也變為２倍。但是智商並沒有發生改變。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "非常喜欢能放出磁力的矿物。会以１００公里的时速穷追朝北鼻。",
+        "zhHant": "非常喜歡能放出磁力的礦物。會以１００公里的時速窮追朝北鼻。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "会从２个大脑里放射出强力的精神能量，封住猎物的行动。",
+        "zhHant": "會從２個大腦發射出強大的精神能量，藉此封鎖獵物的行動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "以高速在空中飞来飞去，如果发现猎物就会用锐利的爪子牢牢抓住，绝不松开。",
+        "zhHant": "會以高速在空中四處飛行。當發現獵物時，會用銳利的爪子牢牢抓住獵物，絕不鬆開。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "２只铁哑铃因磁力结合起来了。因为有了２个大脑，精神力量也强化到了２倍。",
+        "zhHant": "由２隻鐵啞鈴以磁力結合而成。因為有２個大腦，精神力量也強化成２倍了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "依靠磁力飞行。能够在空中以高速穿过险峻的山岳，让追捕的猎物无处可逃。",
+        "zhHant": "會以磁力在空中飛行。能在險峻的山岳中高速穿梭，將獵物逼入絕境。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "由２只铁哑铃组合而成。钢铁的身躯即使和喷气式飞机相撞也不会受伤。",
+        "zhHant": "由２隻鐵啞鈴組合而成。鋼鐵的身軀即使和噴射機相撞也不會受傷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "由２只铁哑铃组合而成。因为２个大脑结合了，所以精神力量也变得更强了。",
+        "zhHant": "由２隻鐵啞鈴組合而成。因為２個大腦互相連結，所以精神力量變得更強了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "非常喜欢能放出磁力的矿物。会以１００公里的时速穷追朝北鼻。",
+        "zhHant": "非常喜歡能放出磁力的礦物。會以１００公里的時速窮追朝北鼻。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "由２只铁哑铃组合而成。钢铁的身躯即使和喷气式飞机相撞也不会受伤。",
+        "zhHant": "由２隻鐵啞鈴組合而成。鋼鐵的身軀即使和噴射機相撞也不會受傷。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "铁哑铃",
+        "sprite": "374Beldum",
+        "types": [
+          "steel",
+          "psychic"
+        ],
+        "typeNames": [
+          "钢",
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "金属怪",
+        "sprite": "375Metang",
+        "types": [
+          "steel",
+          "psychic"
+        ],
+        "typeNames": [
+          "钢",
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "巨金怪",
+        "sprite": "376Metagross",
+        "types": [
+          "steel",
+          "psychic"
+        ],
+        "typeNames": [
+          "钢",
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 45,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "metang-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "PokéFesta的金属怪",
+      "levelText": "30",
+      "originalTrainer": "フェスタ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2005年7月17日~2005年8月21日",
+      "details": null,
+      "contextLabels": [
+        "钢",
+        "超能力"
+      ],
+      "fields": [
+        "PokéFesta的金属怪",
+        "30",
+        "フェスタ",
+        "RSEFRLG",
+        "日版",
+        "2005年7月17日~2005年8月21日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "metang-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Pokémon Rocks America的金属怪",
+      "levelText": "30",
+      "originalTrainer": "ROCKS",
+      "games": "RSEFRLG",
+      "region": "美版",
+      "period": "2005年19月17日~2005年10月22日",
+      "details": null,
+      "contextLabels": [
+        "钢",
+        "超能力"
+      ],
+      "fields": [
+        "Pokémon Rocks America的金属怪",
+        "30",
+        "ROCKS",
+        "RSEFRLG",
+        "美版",
+        "2005年19月17日~2005年10月22日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "375Metang Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 75,
+      "defense": 100,
+      "specialAttack": 55,
+      "specialDefense": 80,
+      "speed": 50
+    },
+    "baseStatTotal": 420,
+    "abilityPool": [
+      "恒净之躯",
+      "轻金属"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "金属怪",
+    "sourceName": "0375-metang.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

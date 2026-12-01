@@ -1,0 +1,295 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "whismur",
+  "nationalDex": 293,
+  "pageTitle": "咕妞妞",
+  "names": {
+    "zh": "咕妞妞",
+    "ja": "ゴニョニョ",
+    "en": "Whismur"
+  },
+  "category": "细语宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 0.6,
+  "weightKg": 16.3,
+  "abilities": [
+    {
+      "name": "隔音",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "胆怯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "陆上"
+  ],
+  "catchRate": 190,
+  "baseExperience": 68,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "粉红",
+  "summary": "咕妞妞的躯干呈球形，有着两只长耳朵，眼睛看起来是四个椭圆形的小点。",
+  "baseStats": {
+    "values": {
+      "hp": 64,
+      "attack": 51,
+      "defense": 23,
+      "specialAttack": 51,
+      "specialDefense": 23,
+      "speed": 28
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 240
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "平时细声细气，不注意听就听不到，但如果察觉到危险，就会用能引起头痛的叫声大叫。",
+        "zhHant": "平時聲音小到不注意聽就聽不到，但如果察覺到危險，就會用能引起頭痛的聲音大叫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "一旦大叫起来，就会被自己的声音吓到，然后以更大的声音大吼大叫起来。停止大叫后就会累得睡着。",
+        "zhHant": "一旦大叫起來，就會被自己的聲音嚇到，然後用更大的聲音大吼大叫起來。停止大叫後就會累得睡著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "叫声的音量和喷射机一样大，可以从耳朵的洞里吸进空气，因此可以一直持续大叫而不会没气。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "平时细声细气。如果察觉到危险就会大叫。把耳朵的盖子合上会停止大叫。",
+        "zhHant": "平時的聲音很小。如果察覺到危險就會大叫。把耳朵的蓋子關上就會停止大叫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "平时叫起来细声细气。一旦觉得不安，就会用等同喷气式飞机的音量叫个不停。",
+        "zhHant": "平時的叫聲就像喃喃細語。一旦感到不安，就會用和噴射機同等的音量叫個不停。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "察觉到危险时，会发出和喷气式飞机同等音量的叫声，让敌人畏缩。",
+        "zhHant": "察覺到危險時，會發出和噴射機同等音量的叫聲來讓敵人畏縮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "平时叫起来细声细气。一旦觉得不安，就会用等同喷气式飞机的音量叫个不停。",
+        "zhHant": "平時的叫聲就像喃喃細語。一旦感到不安，就會用和噴射機同等的音量叫個不停。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "平时叫起来细声细气。一旦觉得不安，就会用等同喷气式飞机的音量叫个不停。",
+        "zhHant": "平時的叫聲就像喃喃細語。一旦感到不安，就會用和噴射機同等的音量叫個不停。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "平时细声细气。如果察觉到危险就会大叫。把耳朵的盖子合上会停止大叫。",
+        "zhHant": "平時的聲音很小。如果察覺到危險就會大叫。把耳朵的蓋子關上就會停止大叫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "察觉到危险时，会发出和喷气式飞机同等音量的叫声，让敌人畏缩。",
+        "zhHant": "察覺到危險時，會發出和噴射機同等音量的叫聲來讓敵人畏縮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "平时细声细气，不注意听就听不到，但如果察觉到危险，就会用能引起头痛的叫声大叫。",
+        "zhHant": "平時聲音小到不注意聽就聽不到，但如果察覺到危險，就會用能引起頭痛的聲音大叫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "一旦大叫起来，就会被自己的声音吓到，然后以更大的声音大吼大叫起来。停止大叫后就会累得睡着。",
+        "zhHant": "一旦大叫起來，就會被自己的聲音嚇到，然後用更大的聲音大吼大叫起來。停止大叫後就會累得睡著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "叫声的音量超过了１００分贝。如果听到它在近处大叫，之后的一整天都会头痛不止。",
+        "zhHant": "叫聲的音量會超過１００分貝。要是被牠在近距離大叫，就會一整天都會頭痛不止。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "一旦开始喊叫，就会被自己的声音惊吓到，然后以更大的声音大吼大叫起来。叫累了以后就会睡着。",
+        "zhHant": "一旦叫了起來，就會被自己的聲音嚇到，然後用更大的聲音大吼大叫。叫到累了就會睡著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "平时叫起来细声细气。一旦觉得不安，就会用等同喷气式飞机的音量叫个不停。",
+        "zhHant": "平時的叫聲就像喃喃細語。一旦感到不安，就會用和噴射機同等的音量叫個不停。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "咕妞妞",
+        "sprite": "293Whismur",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "吼爆弹",
+        "sprite": "294Loudred",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "爆音怪",
+        "sprite": "295Exploud",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 40,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "whismur-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可公园的咕妞妞",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2005年3月18日~2005年5月8日",
+      "details": "蛋活动赠送，摇晃舞",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "宝可公园的咕妞妞",
+        "5",
+        "主角",
+        "RSEFRLG",
+        "日版",
+        "2005年3月18日~2005年5月8日",
+        "蛋活动赠送，摇晃舞"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "293Whismur Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 64,
+      "attack": 51,
+      "defense": 23,
+      "specialAttack": 51,
+      "specialDefense": 23,
+      "speed": 28
+    },
+    "baseStatTotal": 240,
+    "abilityPool": [
+      "隔音",
+      "胆怯"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "咕妞妞",
+    "sourceName": "0293-whismur.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

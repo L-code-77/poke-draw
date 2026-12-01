@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "blipbug",
+  "nationalDex": 824,
+  "pageTitle": "索侦虫",
+  "names": {
+    "zh": "索偵蟲",
+    "ja": "サッチムシ",
+    "en": "Blipbug"
+  },
+  "category": "幼虫宝可梦",
+  "types": [
+    "bug"
+  ],
+  "typeNames": [
+    "虫"
+  ],
+  "heightM": 0.4,
+  "weightKg": 8,
+  "abilities": [
+    {
+      "name": "虫之预感",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "复眼",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "心灵感应",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 255,
+  "baseExperience": 36,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "索侦虫有着非常奇异的外观，它的头部非常长，而身体的颜色也以黄色以及蓝色两种颜色为主，虽然头部让索侦虫看起来很长，但实际上索侦虫的身子很短，而索侦虫的眼睛也很大，眼睛占据了头部的大部分位置，眼睛分为两种颜色，上半部分是白色的眼白，而下半部分则是灰色的眼球，索侦虫身上还有凸出来的一些触觉之类的部位。",
+  "baseStats": {
+    "values": {
+      "hp": 25,
+      "attack": 20,
+      "defense": 20,
+      "specialAttack": 25,
+      "specialDefense": 45,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 180
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "总是孜孜不倦地收集情报，所以头脑相当地聪明，但力量方面就差了一些。",
+        "zhHant": "總是孜孜不倦地收集情報，所以頭腦相當地聰明，但是力量方面就差了一些。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "经常出现在田地里的宝可梦。会通过长在身体上的毛来感应周围发生的事。",
+        "zhHant": "經常出現在田地裡的寶可夢。會透過長在身體上的毛來感應周圍發生的事。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "索偵蟲",
+        "sprite": "824Blipbug",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "蟲"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "天罩蟲",
+        "sprite": "825Dottler",
+        "types": [
+          "bug",
+          "psychic"
+        ],
+        "typeNames": [
+          "蟲",
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 10,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "以歐路普",
+        "sprite": "826Orbeetle",
+        "types": [
+          "bug",
+          "psychic"
+        ],
+        "typeNames": [
+          "蟲",
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "blipbug-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2022年11月1日至今",
+      "details": null,
+      "contextLabels": [
+        "虫",
+        "虫",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2022年11月1日至今"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "824Blipbug Dream.png",
+    "824Blipbug Dream 1.png",
+    "824Blipbug Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 25,
+      "attack": 20,
+      "defense": 20,
+      "specialAttack": 25,
+      "specialDefense": 45,
+      "speed": 45
+    },
+    "baseStatTotal": 180,
+    "abilityPool": [
+      "虫之预感",
+      "复眼",
+      "心灵感应"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "索侦虫",
+    "sourceName": "0824-blipbug.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

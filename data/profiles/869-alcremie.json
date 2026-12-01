@@ -1,0 +1,344 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "alcremie",
+  "nationalDex": 869,
+  "pageTitle": "霜奶仙",
+  "names": {
+    "zh": "霜奶仙",
+    "ja": "マホイップ",
+    "en": "Alcremie"
+  },
+  "category": "鲜奶油宝可梦",
+  "types": [
+    "fairy"
+  ],
+  "typeNames": [
+    "妖精"
+  ],
+  "heightM": 0.3,
+  "weightKg": 0.5,
+  "abilities": [
+    {
+      "name": "甜幕",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "芳香幕",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "妖精",
+    "不定形"
+  ],
+  "catchRate": 100,
+  "baseExperience": 173,
+  "eggCycles": 20,
+  "genderCode": 254,
+  "color": "白",
+  "summary": "霜奶仙能从手中生成打好的鲜奶油，它会把自己用鲜奶油装饰过的树果送给自己信任的训练家。霜奶仙感到越幸福，鲜奶油的味道就越香浓。霜奶仙装饰过的甜点甜味浓郁，不论是谁吃了之后都能变得幸福。由于用这种鲜奶油装裱的甜点异常美味，所以让霜奶仙成为伙伴是每一位甜点师的憧憬。备受照料的霜奶仙产出的鲜奶油可谓极品，因此训练家都会温柔地培育它。当霜奶仙受到袭击时会投掷香甜的鲜奶油，以此吸引对手的注意力或遮蔽对手的视线，然后趁机脚底抹油。此时投掷出的鲜奶油含有强力的镇静成分，一旦吃进嘴里就会丧失战意。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 60,
+      "defense": 75,
+      "specialAttack": 110,
+      "specialDefense": 121,
+      "speed": 64
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 495
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "它会把自己用鲜奶油装饰过的树果送给自己信任的训练家。",
+        "zhHant": "牠會把自己用鮮奶油裝飾過的樹果送給自己信任的訓練家。",
+        "plain": "（奶香香草）（奶香红钻）（奶香抹茶）（奶香薄荷）（奶香柠檬）（奶香雪盐）（红钻综合）（焦糖综合）（三色综合）（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "当它感到幸福的时候，手中产生出的鲜奶油会变得更加香浓甜美。",
+        "zhHant": "當牠感到幸福的時候，手中產生出的鮮奶油會變得更加香濃甜美。",
+        "plain": "（奶香香草）（奶香红钻）（奶香抹茶）（奶香薄荷）（奶香柠檬）（奶香雪盐）（红钻综合）（焦糖综合）（三色综合）（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "霜奶仙装饰过的甜点甜味浓郁，不论是谁吃了之后都能变得幸福。",
+        "zhHant": "由霜奶仙裝飾的甜點帶有濃郁豐厚的甜味，任誰吃下都會感到幸福。",
+        "plain": "（奶香香草）（奶香红钻）（奶香抹茶）（奶香薄荷）（奶香柠檬）（奶香雪盐）（红钻综合）（焦糖综合）（三色综合）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "备受照料的霜奶仙产出的鲜奶油可谓极品，因此训练家都会温柔地培育它。",
+        "zhHant": "備受疼愛的霜奶仙做出的鮮奶油美味至極，令訓練家都會溫柔地培育牠。",
+        "plain": "（奶香香草）（奶香红钻）（奶香抹茶）（奶香薄荷）（奶香柠檬）（奶香雪盐）（红钻综合）（焦糖综合）（三色综合）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小仙奶",
+        "sprite": "868Milcery",
+        "types": [
+          "fairy"
+        ],
+        "typeNames": [
+          "妖精"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "霜奶仙",
+        "sprite": "869Alcremie",
+        "types": [
+          "fairy"
+        ],
+        "typeNames": [
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Spin",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "alcremie-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年1月9日~2020年1月31日",
+      "details": null,
+      "contextLabels": [
+        "妖精",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "是",
+        "2020年1月9日~2020年1月31日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "alcremie-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SW",
+      "region": null,
+      "period": "2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日",
+      "details": null,
+      "contextLabels": [
+        "妖精",
+        "超极巨化"
+      ],
+      "fields": [
+        "SW",
+        "旷野地带新闻",
+        "是",
+        "2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "869Alcremie.png",
+    "869Alcremie-Gigantamax.png",
+    "869Alcremie Dream 1.png",
+    "869Alcremie-CSB Dream.png",
+    "869Alcremie-CSC Dream.png",
+    "869Alcremie-CSF Dream.png",
+    "869Alcremie-CSL Dream.png",
+    "869Alcremie-CSR Dream.png",
+    "869Alcremie-CSSb Dream.png",
+    "869Alcremie-CSSt Dream.png",
+    "869Alcremie-LCB Dream.png",
+    "869Alcremie-LCC Dream.png",
+    "869Alcremie-LCF Dream.png",
+    "869Alcremie-LCL Dream.png",
+    "869Alcremie-LCR Dream.png",
+    "869Alcremie-LCSb Dream.png",
+    "869Alcremie-LCSt Dream.png",
+    "869Alcremie-MaCB Dream.png",
+    "869Alcremie-MaCC Dream.png",
+    "869Alcremie-MaCF Dream.png",
+    "869Alcremie-MaCL Dream.png",
+    "869Alcremie-MaCR Dream.png",
+    "869Alcremie-MaCSb Dream.png",
+    "869Alcremie-MaCSt Dream.png",
+    "869Alcremie-MiCB Dream.png",
+    "869Alcremie-MiCC Dream.png",
+    "869Alcremie-MiCF Dream.png",
+    "869Alcremie-MiCL Dream.png",
+    "869Alcremie-MiCR Dream.png",
+    "869Alcremie-MiCSb Dream.png",
+    "869Alcremie-MiCSt Dream.png",
+    "869Alcremie-RaSB Dream.png",
+    "869Alcremie-RaSC Dream.png",
+    "869Alcremie-RaSF Dream.png",
+    "869Alcremie-RaSL Dream.png",
+    "869Alcremie-RaSR Dream.png",
+    "869Alcremie-RaSSb Dream.png",
+    "869Alcremie-RaSSt Dream.png",
+    "869Alcremie-RCB Dream.png",
+    "869Alcremie-RCC Dream.png",
+    "869Alcremie-RCF Dream.png",
+    "869Alcremie-RCL Dream.png",
+    "869Alcremie-RCR Dream.png",
+    "869Alcremie-RCSb Dream.png",
+    "869Alcremie-RCSt Dream.png",
+    "869Alcremie-RuSB Dream.png",
+    "869Alcremie-RuSC Dream.png",
+    "869Alcremie-RuSF Dream.png",
+    "869Alcremie-RuSL Dream.png",
+    "869Alcremie-RuSR Dream.png",
+    "869Alcremie-RuSSb Dream.png",
+    "869Alcremie-RuSSt Dream.png",
+    "869Alcremie-SCB Dream.png",
+    "869Alcremie-SCC Dream.png",
+    "869Alcremie-SCF Dream.png",
+    "869Alcremie-SCL Dream.png",
+    "869Alcremie-SCR Dream.png",
+    "869Alcremie-SCSb Dream.png",
+    "869Alcremie-SCSt Dream.png",
+    "869Alcremie-B Dream.png",
+    "869Alcremie-C Dream.png",
+    "869Alcremie-F Dream.png",
+    "869Alcremie-L Dream.png",
+    "869Alcremie-R Dream.png",
+    "869Alcremie Dream.png",
+    "869Alcremie-St Dream.png",
+    "869Alcremie-Gigantamax Dream.png",
+    "869Alcremie-VanillaCreamSbS.png",
+    "869Alcremie-CaramelSwirlSbS.png",
+    "869Alcremie-RubyCreamSbS.png",
+    "869Alcremie-RubySwirlSbS.png",
+    "869Alcremie-MatchaCreamSbS.png",
+    "869Alcremie-LemonCreamSbS.png",
+    "869Alcremie-SaltedCreamSbS.png",
+    "869Alcremie-MintCreamSbS.png",
+    "869Alcremie-RainbowSwirlSbS.png",
+    "869Alcremie-VanillaCreamLS.png",
+    "869Alcremie-CaramelSwirlLS.png",
+    "869Alcremie-RubyCreamLS.png",
+    "869Alcremie-RubySwirlLS.png",
+    "869Alcremie-MatchaCreamLS.png",
+    "869Alcremie-LemonCreamLS.png",
+    "869Alcremie-SaltedCreamLS.png",
+    "869Alcremie-MintCreamLS.png",
+    "869Alcremie-RainbowSwirlLS.png",
+    "869Alcremie-VanillaCreamBS.png",
+    "869Alcremie-CaramelSwirlBS.png",
+    "869Alcremie-RubyCreamBS.png",
+    "869Alcremie-RubySwirlBS.png",
+    "869Alcremie-MatchaCreamBS.png",
+    "869Alcremie-LemonCreamBS.png",
+    "869Alcremie-SaltedCreamBS.png",
+    "869Alcremie-MintCreamBS.png",
+    "869Alcremie-RainbowSwirlBS.png",
+    "869Alcremie-VanillaCreamCS.png",
+    "869Alcremie-CaramelSwirlCS.png",
+    "869Alcremie-RubyCreamCS.png",
+    "869Alcremie-RubySwirlCS.png",
+    "869Alcremie-MatchaCreamCS.png",
+    "869Alcremie-LemonCreamCS.png",
+    "869Alcremie-SaltedCreamCS.png",
+    "869Alcremie-MintCreamCS.png",
+    "869Alcremie-RainbowSwirlCS.png",
+    "869Alcremie-VanillaCreamFS.png",
+    "869Alcremie-CaramelSwirlFS.png",
+    "869Alcremie-RubyCreamFS.png",
+    "869Alcremie-RubySwirlFS.png",
+    "869Alcremie-MatchaCreamFS.png",
+    "869Alcremie-LemonCreamFS.png",
+    "869Alcremie-SaltedCreamFS.png",
+    "869Alcremie-MintCreamFS.png",
+    "869Alcremie-RainbowSwirlFS.png",
+    "869Alcremie-VanillaCreamStS.png",
+    "869Alcremie-CaramelSwirlStS.png",
+    "869Alcremie-RubyCreamStS.png",
+    "869Alcremie-RubySwirlStS.png",
+    "869Alcremie-MatchaCreamStS.png",
+    "869Alcremie-LemonCreamStS.png",
+    "869Alcremie-SaltedCreamStS.png",
+    "869Alcremie-MintCreamStS.png",
+    "869Alcremie-RainbowSwirlStS.png",
+    "869Alcremie-VanillaCreamRS.png",
+    "869Alcremie-CaramelSwirlRS.png",
+    "869Alcremie-RubyCreamRS.png",
+    "869Alcremie-RubySwirlRS.png",
+    "869Alcremie-MatchaCreamRS.png",
+    "869Alcremie-LemonCreamRS.png",
+    "869Alcremie-SaltedCreamRS.png",
+    "869Alcremie-MintCreamRS.png",
+    "869Alcremie-RainbowSwirlRS.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 60,
+      "defense": 75,
+      "specialAttack": 110,
+      "specialDefense": 121,
+      "speed": 64
+    },
+    "baseStatTotal": 495,
+    "abilityPool": [
+      "甜幕",
+      "芳香幕"
+    ],
+    "speciesTags": [
+      "gigantamax",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "霜奶仙",
+    "sourceName": "0869-alcremie.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

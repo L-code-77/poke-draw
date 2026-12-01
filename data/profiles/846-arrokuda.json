@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "arrokuda",
+  "nationalDex": 846,
+  "pageTitle": "刺梭鱼",
+  "names": {
+    "zh": "刺梭魚",
+    "ja": "サシカマス",
+    "en": "Arrokuda"
+  },
+  "category": "突击宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 0.5,
+  "weightKg": 1,
+  "abilities": [
+    {
+      "name": "悠游自如",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "螺旋尾鳍",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中2"
+  ],
+  "catchRate": 255,
+  "baseExperience": 56,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "刺梭鱼体呈鱼雷状，头如梭，嘴巴尖，下颌稍长于上颌，长有突出的犬齿。尾鳍三片，形似螺旋桨。",
+  "baseStats": {
+    "values": {
+      "hp": 41,
+      "attack": 63,
+      "defense": 40,
+      "specialAttack": 40,
+      "specialDefense": 30,
+      "speed": 66
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 280
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "尖锐的下巴是它的骄傲。只要发现周围有什么小动作，就会一直线冲过去。",
+        "zhHant": "尖銳的下巴是牠的驕傲。只要發現周圍有什麼小動作，就會一直線衝過去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "吃饱了之后动作会变得极度迟缓，于是就被古月鸟整只吞了下去。",
+        "zhHant": "吃飽了之後動作會變得極度遲緩，於是就被古月鳥整隻吞了下去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "只能直线游泳。因吃太饱而动作变得迟缓的个体会先遭到电海燕的群体袭击。",
+        "zhHant": "游泳只能游直線。因吃太飽而行動變得遲緩的個體會先遭到電海燕的群體襲擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会用又硬又尖的下巴发动突击捕杀猎物。视力很差，因此成功率很低。",
+        "zhHant": "會用又尖又硬的下巴發動突擊來捕殺獵物。視力很差，因此成功率很低。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "刺梭鱼",
+        "sprite": "846Arrokuda",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "戽斗尖梭",
+        "sprite": "847Barraskewda",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 26,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "846Arrokuda Dream.png",
+    "846Arrokuda Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 41,
+      "attack": 63,
+      "defense": 40,
+      "specialAttack": 40,
+      "specialDefense": 30,
+      "speed": 66
+    },
+    "baseStatTotal": 280,
+    "abilityPool": [
+      "悠游自如",
+      "螺旋尾鳍"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "刺梭鱼",
+    "sourceName": "0846-arrokuda.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

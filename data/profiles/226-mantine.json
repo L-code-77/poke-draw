@@ -1,0 +1,356 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "mantine",
+  "nationalDex": 226,
+  "pageTitle": "巨翅飞鱼",
+  "names": {
+    "zh": "巨翅飞鱼",
+    "ja": "マンタイン",
+    "en": "Mantine"
+  },
+  "category": "风筝宝可梦",
+  "types": [
+    "water",
+    "flying"
+  ],
+  "typeNames": [
+    "水",
+    "飞行"
+  ],
+  "heightM": 2.1,
+  "weightKg": 220,
+  "abilities": [
+    {
+      "name": "悠游自如",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "储水",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "水幕",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1"
+  ],
+  "catchRate": 25,
+  "baseExperience": 168,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "巨翅飞鱼全身都很粗糙，外型类似于现实中的蝠鲼，身体上附着铁炮鱼。",
+  "baseStats": {
+    "values": {
+      "hp": 85,
+      "attack": 40,
+      "defense": 70,
+      "specialAttack": 80,
+      "specialDefense": 140,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 485
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "悠然地畅游在大海中。就算有觊觎食物残渣的铁炮鱼吸附在自己身上也毫不在意。",
+        "zhHant": "悠然地暢游在大海中。就算有覬覦食物殘渣的鐵炮魚吸附在自己身上也毫不在意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在广阔的大海里自由地游泳，达到高速后能飞越波涛之巅。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "自由地游泳的时候吃掉跑进嘴里的东西。全身都很粗糙。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "可以在晴朗的日子里看到在海上优雅跳跃的巨翅飞鱼群哦。就算被铁炮鱼吸附在身上也不会在意。",
+        "zhHant": "在晴朗的日子可以看到在海上優雅跳躍的巨翅飛魚群。就算被鐵炮魚吸附在身上也不會在意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在广阔的大海里自由地游泳，达到高速后能飞越波涛之巅。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "悠然地畅游在大海中。就算有觊觎食物残渣的铁炮鱼吸附在自己身上也毫不在意。",
+        "zhHant": "悠然地暢游在大海中。就算有覬覦食物殘渣的鐵炮魚吸附在自己身上也毫不在意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "风平浪静的时候，你可能会遭遇到在大海里游得飞快的巨翅飞鱼群。",
+        "zhHant": "風平浪靜的時候會遇見像飛一樣地暢游在汪洋大海上的巨翅飛魚群。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "并不在意大大的鳍上吸附着铁炮鱼，在水中优雅地游泳。是种性格温顺的宝可梦。",
+        "zhHant": "會任憑鐵炮魚吸附在牠大大的鰭上，在水中優雅地游泳。是種性情溫馴的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "虽然在大海里悠闲游动时，觊觎食物残渣的铁炮鱼会吸附在它的鳍上，但它并不会在意。",
+        "zhHant": "雖然在大海裡悠閒游動時，覬覦食物殘渣的鐵炮魚會吸附在牠的鰭上，但牠並不在意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "悠然地畅游在大海中。就算有觊觎食物残渣的铁炮鱼吸附在自己身上也毫不在意。",
+        "zhHant": "悠然地暢游在大海中。就算有覬覦食物殘渣的鐵炮魚吸附在自己身上也毫不在意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在广阔的大海里自由地游泳，达到高速后能飞越波涛之巅。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "虽然在大海里悠闲游动时，觊觎食物残渣的铁炮鱼会吸附在它的鳍上，但它并不会在意。",
+        "zhHant": "雖然在大海裡悠閒游動時，覬覦食物殘渣的鐵炮魚會吸附在牠的鰭上，但牠並不在意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "游动时速度上来后，甚至会从波浪上起飞，然后就这样滑翔１００米。",
+        "zhHant": "游動時速度上來後，甚至會從波浪上飛起來，然後就這樣滑翔１００公尺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "游动时速度上来后，甚至会冲到波浪上面，然后就这样滑翔１００米。",
+        "zhHant": "游動時速度上來後，甚至會衝出到波浪上，然後就這樣滑翔１００公尺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "虽然在大海里悠闲游动时，觊觎食物残渣的铁炮鱼会吸附在它的鳍上，但它并不会在意。",
+        "zhHant": "雖然在大海裡悠閒游動時，覬覦食物殘渣的鐵炮魚會吸附在牠的鰭上，但牠並不在意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "可以在晴朗的日子里看到在海上优雅跳跃的巨翅飞鱼群哦。就算被铁炮鱼吸附在身上也不会在意。",
+        "zhHant": "在晴朗的日子可以看到在海上優雅跳躍的巨翅飛魚群。就算被鐵炮魚吸附在身上也不會在意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "阿罗拉的人气特产是绘有巨翅飞鱼在海浪上优雅跳跃的明信片及海报。",
+        "zhHant": "阿羅拉的熱門特產是畫了巨翅飛魚在海浪上優雅跳躍的手繪明信片和海報。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "也有很多人是因为向往巨翅飞鱼那华丽的泳姿才开始冲浪的。",
+        "zhHant": "也有許多人是因為嚮往巨翅飛魚的華麗泳姿才開始衝浪的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "游动时速度上来后，甚至会冲到波浪上面，然后就这样滑翔１００米。",
+        "zhHant": "游動時速度上來後，甚至會衝出到波浪上，然後就這樣滑翔１００公尺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "悠然地畅游在大海中。就算有觊觎食物残渣的铁炮鱼吸附在自己身上也毫不在意。",
+        "zhHant": "悠然地暢游在大海中。就算有覬覦食物殘渣的鐵炮魚吸附在自己身上也毫不在意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "风平浪静的时候，你可能会遭遇到在大海里游得飞快的巨翅飞鱼群。",
+        "zhHant": "風平浪靜的時候會遇見像飛一樣地暢游在汪洋大海上的巨翅飛魚群。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "并不在意大大的鳍上吸附着铁炮鱼，在水中优雅地游泳。是种性格温顺的宝可梦。",
+        "zhHant": "會任憑鐵炮魚吸附在牠大大的鰭上，在水中優雅地游泳。是種性情溫馴的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "性情温和，悠游于大海之中。游泳速度增快时会跃出海面，人们常将其误认为鸟宝可梦。",
+        "zhHant": "性情溫和，悠游於大海之中。游泳速度增快時會躍出海面，人們常將其誤認為鳥寶可夢。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Incense",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小球飞鱼",
+        "sprite": "458Mantyke",
+        "types": [
+          "water",
+          "flying"
+        ],
+        "typeNames": [
+          "水",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "巨翅飞鱼",
+        "sprite": "226Mantine",
+        "types": [
+          "water",
+          "flying"
+        ],
+        "typeNames": [
+          "水",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Pokémon",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "mantine-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Gotta Catch 'Em All第三期的巨翅飞鱼",
+      "levelText": "10",
+      "originalTrainer": "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年1月14日~2006年1月29日",
+      "details": "雄性",
+      "contextLabels": [
+        "水",
+        "飞行"
+      ],
+      "fields": [
+        "Gotta Catch 'Em All第三期的巨翅飞鱼",
+        "10",
+        "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年1月14日~2006年1月29日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "226Mantine Dream.png",
+    "226Mantine Dream 1.png",
+    "226Mantine Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 85,
+      "attack": 40,
+      "defense": 70,
+      "specialAttack": 80,
+      "specialDefense": 140,
+      "speed": 70
+    },
+    "baseStatTotal": 485,
+    "abilityPool": [
+      "悠游自如",
+      "储水",
+      "水幕"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "巨翅飞鱼",
+    "sourceName": "0226-mantine.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

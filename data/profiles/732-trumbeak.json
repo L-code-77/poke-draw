@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "trumbeak",
+  "nationalDex": 732,
+  "pageTitle": "喇叭啄鸟",
+  "names": {
+    "zh": "喇叭啄鸟",
+    "ja": "ケララッパ",
+    "en": "Trumbeak"
+  },
+  "category": "喇叭喙宝可梦",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "typeNames": [
+    "一般",
+    "飛行"
+  ],
+  "heightM": 0.6,
+  "weightKg": 14.8,
+  "abilities": [
+    {
+      "name": "锐利目光",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "连续攻击",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "捡拾",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 120,
+  "baseExperience": 124,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "黑",
+  "summary": "喇叭啄鸟比起小笃儿体型要大了一些，依然有着深色的羽毛以及尖尖的嘴巴，它背面的羽毛以及颈部的羽毛的颜色是白色的，头部的羽毛向后延伸，其有着锐利的爪子，以及短短的尾巴。",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 85,
+      "defense": 50,
+      "specialAttack": 40,
+      "specialDefense": 50,
+      "speed": 75
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 355
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "把吃掉的树果的种子储藏在鸟嘴里。遇到敌人或猎物时，就一口气发射出去。",
+        "zhHant": "把吃掉的樹果的種子儲藏在鳥嘴裡。遇到敵人或獵物時，就一口氣發射出去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "扬起鸟嘴，发出各种叫声。因为相当吵闹，所以周围的居民们很讨厌它。",
+        "zhHant": "揚起鳥嘴，以各種聲音鳴叫。因為相當吵鬧，所以被周圍的居民們嫌棄。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "嘟起鸟嘴的嘴尖，可以自由地叫出１００种以上的声音。",
+        "zhHant": "只要噘起鳥嘴的前端，就能自在地發出１００種以上的叫聲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "会将吃掉的树果种子从口中射出。种子散落在大地上，新的草木便会生长出来。",
+        "zhHant": "會將吃掉的樹果種子從口中發射出去。散落在大地上的種子將孕育出新的草木。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会一边灵活运用１００种叫声宣示自己的地盘，一边飞来飞去。",
+        "zhHant": "會到處飛來飛去，並靈活使用１００種叫聲來宣示自己的地盤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "遇到敌人时，会把大量储藏在鸟嘴里的树果种子呈放射状地发射出去。",
+        "zhHant": "當遇到敵人的時候，就會把大量儲藏在鳥嘴裡的樹果種子呈放射狀地發射出去。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小笃儿",
+        "sprite": "731Pikipek",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飛行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "喇叭啄鸟",
+        "sprite": "732Trumbeak",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飛行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 14,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "铳嘴大鸟",
+        "sprite": "733Toucannon",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飛行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 28,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "732Trumbeak Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 85,
+      "defense": 50,
+      "specialAttack": 40,
+      "specialDefense": 50,
+      "speed": 75
+    },
+    "baseStatTotal": 355,
+    "abilityPool": [
+      "锐利目光",
+      "连续攻击",
+      "捡拾"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "喇叭啄鸟",
+    "sourceName": "0732-trumbeak.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

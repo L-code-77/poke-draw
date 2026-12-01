@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 2,
+  "method": "base-pack-weighted-subject-monte-carlo",
+  "packId": "archive-starlight",
+  "packName": "宝可梦卡包",
+  "seed": 20261201,
+  "rarityPolicy": {
+    "version": "potential-iv-cap-v2",
+    "description": "Level, individual values, effort values, and computed final stats produce a 0-100 potential score. The score selects a candidate band, while perfect IV count caps the final rarity so a 0V card cannot outrank C and a 5V card cannot outrank XR."
+  },
+  "cardSubjects": 2544,
+  "sourceWeights": {
+    "random-species": 1.0,
+    "random-event-encounter": 0.32,
+    "fixed-legendary": 0.16,
+    "fixed-mythical": 0.08,
+    "fixed-event-gift": 0.035
+  },
+  "sourceWeightShare": {
+    "random-species": 86.5128,
+    "random-event-encounter": 8.5441,
+    "fixed-legendary": 1.0399,
+    "fixed-mythical": 0.4848,
+    "fixed-event-gift": 3.4184
+  },
+  "pity": {
+    "limit": 40,
+    "minimumRarity": "SSR",
+    "guaranteeTriggers": 2062,
+    "guaranteeTriggerPercentage": 2.062
+  },
+  "noPity": {
+    "samples": 100000,
+    "counts": {
+      "C": 82508,
+      "R": 12138,
+      "SR": 763,
+      "SSR": 77,
+      "UR": 1,
+      "XR": 847,
+      "PR": 295,
+      "EVENT": 3371
+    },
+    "percentages": {
+      "C": 82.508,
+      "R": 12.138,
+      "SR": 0.763,
+      "SSR": 0.077,
+      "UR": 0.001,
+      "XR": 0.847,
+      "PR": 0.295,
+      "EVENT": 3.371
+    },
+    "averagePotentialScore": 58.85,
+    "scoredDraws": 96629
+  },
+  "sequential40PullPity": {
+    "samples": 100000,
+    "counts": {
+      "C": 81146,
+      "R": 11773,
+      "SR": 694,
+      "SSR": 196,
+      "UR": 2,
+      "XR": 2098,
+      "PR": 806,
+      "EVENT": 3285
+    },
+    "percentages": {
+      "C": 81.146,
+      "R": 11.773,
+      "SR": 0.694,
+      "SSR": 0.196,
+      "UR": 0.002,
+      "XR": 2.098,
+      "PR": 0.806,
+      "EVENT": 3.285
+    },
+    "averagePotentialScore": 59.31,
+    "scoredDraws": 96715
+  },
+  "counts": {
+    "C": 82508,
+    "R": 12138,
+    "SR": 763,
+    "SSR": 77,
+    "UR": 1,
+    "XR": 847,
+    "PR": 295,
+    "EVENT": 3371
+  },
+  "percentages": {
+    "C": 82.508,
+    "R": 12.138,
+    "SR": 0.763,
+    "SSR": 0.077,
+    "UR": 0.001,
+    "XR": 0.847,
+    "PR": 0.295,
+    "EVENT": 3.371
+  }
+}

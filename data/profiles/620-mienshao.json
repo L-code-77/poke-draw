@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "mienshao",
+  "nationalDex": 620,
+  "pageTitle": "师父鼬",
+  "names": {
+    "zh": "師父鼬",
+    "ja": "コジョンド",
+    "en": "Mienshao"
+  },
+  "category": "武术宝可梦",
+  "types": [
+    "fighting"
+  ],
+  "typeNames": [
+    "格斗"
+  ],
+  "heightM": 1.4,
+  "weightKg": 35.5,
+  "abilities": [
+    {
+      "name": "精神力",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "再生力",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "舍身",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "人型"
+  ],
+  "catchRate": 45,
+  "baseExperience": 179,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "师父鼬是类似鼬的宝可梦，它有着白色修长的身体以及淡紫色的花纹。它的手臂长着两簇长毛，看起来就像是挽着两个长长的袖子。它有着很长的胡须以及很长的尾巴，腿部则相对比较短。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 125,
+      "defense": 60,
+      "specialAttack": 95,
+      "specialDefense": 60,
+      "speed": 105
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 510
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "手臂上的体毛运用得像鞭子一样灵活。双臂的攻击速度快到迅雷不及掩耳。",
+        "zhHant": "如鞭子般地靈活使用手臂上的毛。雙臂使出的攻擊，速度快到眼睛無法捕捉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "甩动手臂上修长的体毛战斗。像鞭子一样鞭打敌人。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "双臂上的体毛使用得像鞭子一样熟练。一旦开始连续攻击，谁也无法阻止。",
+        "zhHant": "將雙臂的毛如鞭子般靈活使用。一旦開始連續攻擊，誰也無法阻止。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "手臂上的体毛运用得像鞭子一样灵活。双臂的攻击速度快到迅雷不及掩耳。",
+        "zhHant": "如鞭子般地靈活使用手臂上的毛。雙臂使出的攻擊，速度快到眼睛無法捕捉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "双臂上的体毛使用得像鞭子一样熟练。一旦开始连续攻击，谁也无法阻止。",
+        "zhHant": "將雙臂的毛如鞭子般靈活使用。一旦開始連續攻擊，誰也無法阻止。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "手臂上的体毛运用得像鞭子一样灵活。双臂的攻击速度快到迅雷不及掩耳。",
+        "zhHant": "如鞭子般地靈活使用手臂上的毛。雙臂使出的攻擊，速度快到眼睛無法捕捉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "双臂上的体毛使用得像鞭子一样熟练。一旦开始连续攻击，谁也无法阻止。",
+        "zhHant": "將雙臂的毛如鞭子般靈活使用。一旦開始連續攻擊，誰也無法阻止。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "会用连续攻击压倒对手。致命的一击会在缓慢蓄力后施展出来。",
+        "zhHant": "會用連續攻擊壓倒對手。致命的一擊會在緩慢蓄力之後施展出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "用奇妙的声音叫唤的话，就危险了。它会展开飞快的踢和劈来连续攻击。",
+        "zhHant": "當牠用奇妙聲音發出叫喊時是很危險的，由快到無法看清的踢腿和手刀組成的連續攻擊將接踵而來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "遇到真正的强敌时，为了让身体更加灵便，会咬断自己双手的毛扔掉。",
+        "zhHant": "當牠遇上真正的強敵時，會將雙臂的毛咬斷丟棄，讓自己的身體更加輕盈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "以迅雷不及掩耳的速度使出踢击，即使是巨大的岩石也能击得粉碎。",
+        "zhHant": "快到無法看清的踢腿非常強烈，即使是巨大的岩石也能粉碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "用奇妙的声音叫唤的话，就危险了。它会展开飞快的踢和劈来连续攻击。",
+        "zhHant": "當牠用奇妙聲音發出叫喊時是很危險的。由快到無法看清的踢腿和手刀組成的連續攻擊將接踵而來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "双臂上的体毛使用得像鞭子一样熟练。一旦开始连续攻击，谁也无法阻止。",
+        "zhHant": "將雙臂的毛如鞭子般靈活使用。一旦開始連續攻擊，誰也無法阻止。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "功夫鼬",
+        "sprite": "619Mienfoo",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "师父鼬",
+        "sprite": "620Mienshao",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 50,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "mienshao-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "弗拉達利的師父鼬",
+      "levelText": "65",
+      "originalTrainer": "フラダリ",
+      "games": "SMUSUM",
+      "region": "所有版本",
+      "period": "2018年1月20日~2018年3月11日",
+      "details": "雄性",
+      "contextLabels": [
+        "格斗"
+      ],
+      "fields": [
+        "弗拉達利的師父鼬",
+        "65",
+        "フラダリ",
+        "SMUSUM",
+        "所有版本",
+        "2018年1月20日~2018年3月11日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "620Mienshao Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 125,
+      "defense": 60,
+      "specialAttack": 95,
+      "specialDefense": 60,
+      "speed": 105
+    },
+    "baseStatTotal": 510,
+    "abilityPool": [
+      "精神力",
+      "再生力",
+      "舍身"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "师父鼬",
+    "sourceName": "0620-mienshao.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

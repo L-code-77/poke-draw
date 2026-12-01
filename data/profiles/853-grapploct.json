@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "grapploct",
+  "nationalDex": 853,
+  "pageTitle": "八爪武师",
+  "names": {
+    "zh": "八爪武師",
+    "ja": "オトスパス",
+    "en": "Grapploct"
+  },
+  "category": "柔术宝可梦",
+  "types": [
+    "fighting"
+  ],
+  "typeNames": [
+    "格斗"
+  ],
+  "heightM": 1.6,
+  "weightKg": 39,
+  "abilities": [
+    {
+      "name": "柔软",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "技术高手",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "人型"
+  ],
+  "catchRate": 45,
+  "baseExperience": 168,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "八爪武师外形是一只蓝色的章鱼，拥有黄色的吸盘及斑点，面部花纹形似蝴蝶。八爪武师总共拥有八条触手，其中一条触手如腰带般将三条用于站立的触手缠住，剩下的四条触手则用于打斗。它的嘴位于头部的蓝色和身体的黑色的分界线处。它快速行动时是用八只触手触地蜿蜒爬行。",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 118,
+      "defense": 90,
+      "specialAttack": 70,
+      "specialDefense": 80,
+      "speed": 42
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 480
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "全身都是肌肉。会用触手施展绞技，威力无与伦比。",
+        "zhHant": "全身都是肌肉。會用觸手施展絞技，威力無與倫比。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会为了试自己的身手而登上陆地寻找对手。战斗结束后就会回到海里。",
+        "zhHant": "會為了試自己的身手而登上陸地尋找對手。戰鬥結束後就會回到海裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会用自豪的触手施展寝技压制对手。即便力量惊人的宝可梦也无法挣脱并逃走。",
+        "zhHant": "會以自豪的觸手施展寢技制服對手。即使是力大無窮的寶可夢也沒有辦法掙脫逃跑。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "拳拳蛸",
+        "sprite": "852Clobbopus",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "八爪武师",
+        "sprite": "853Grapploct",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Move",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "853Grapploct Dream.png",
+    "853Grapploct Dream 1.png",
+    "853Grapploct Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 118,
+      "defense": 90,
+      "specialAttack": 70,
+      "specialDefense": 80,
+      "speed": 42
+    },
+    "baseStatTotal": 480,
+    "abilityPool": [
+      "柔软",
+      "技术高手"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "八爪武师",
+    "sourceName": "0853-grapploct.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

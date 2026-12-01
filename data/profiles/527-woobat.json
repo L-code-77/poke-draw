@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "woobat",
+  "nationalDex": 527,
+  "pageTitle": "滚滚蝙蝠",
+  "names": {
+    "zh": "滚滚蝙蝠",
+    "ja": "コロモリ",
+    "en": "Woobat"
+  },
+  "category": "蝙蝠宝可梦",
+  "types": [
+    "psychic",
+    "flying"
+  ],
+  "typeNames": [
+    "超能力",
+    "飞行"
+  ],
+  "heightM": 0.4,
+  "weightKg": 2.1,
+  "abilities": [
+    {
+      "name": "纯朴",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "笨拙",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "单纯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "飞行"
+  ],
+  "catchRate": 190,
+  "baseExperience": 63,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "滚滚蝙蝠没有四肢，只有球状的身体与一双黑色的蝙蝠翅膀。滚滚蝙蝠的圓滾的身體被浅蓝色的毛发所覆盖，其双眸处也被两撮长的浅蓝色毛发遮住。渾圓的身體正中央，有一颗椭圆形的粉色鼻子，上面長有黑色的心形印记。位于鼻子下方的嘴巴半咧开着，露出粉红色的舌头与小小的白色倒三角形門牙。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 45,
+      "defense": 43,
+      "specialAttack": 55,
+      "specialDefense": 43,
+      "speed": 72
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 323
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "生活在昏暗的森林和洞穴中。从鼻孔里发出超音波探查周边的情形。",
+        "zhHant": "生活在陰暗的森林或洞穴中。會從鼻孔發出超音波，探索周遭的環境。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "以鼻孔吸附在洞穴岩壁上睡觉。吸附过的地方会留下心形的痕迹。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "据说如果按住滚滚蝙蝠的鼻子，接触到它鼻子的地方留下心形痕迹的话，就会有好事发生。",
+        "zhHant": "據說滾滾蝙蝠的鼻子壓過的地方留下心形痕跡的話，就會有好事發生。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "生活在昏暗的森林和洞穴中。从鼻孔里发出超音波探查周边的情形。",
+        "zhHant": "生活在陰暗的森林或洞穴中。會從鼻孔發出超音波，探索周遭的環境。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "据说如果按住滚滚蝙蝠的鼻子，接触到它鼻子的地方留下心形痕迹的话，就会有好事发生。",
+        "zhHant": "據說滾滾蝙蝠的鼻子壓過的地方留下心形痕跡的話，就會有好事發生。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "生活在昏暗的森林和洞穴中。从鼻孔里发出超音波探查周边的情形。",
+        "zhHant": "生活在陰暗的森林或洞穴中。會從鼻孔發出超音波，探索周遭的環境。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "据说如果按住滚滚蝙蝠的鼻子，接触到它鼻子的地方留下心形痕迹的话，就会有好事发生。",
+        "zhHant": "據說滾滾蝙蝠的鼻子壓過的地方留下心形痕跡的話，就會有好事發生。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "在洞窟中，如果抬头看到墙壁上留着心形的痕迹，就代表滚滚蝙蝠住在那里。",
+        "zhHant": "在洞窟中，如果抬頭看到牆壁上留著心形的痕跡，就代表滾滾蝙蝠住在那裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "一边发出超音波，一边飞来飞去寻找虫宝可梦来填饱自己的肚子。",
+        "zhHant": "一邊發出超音波，一邊飛來飛去尋找蟲寶可夢來填飽自己的肚子。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "滚滚蝙蝠",
+        "sprite": "527Woobat",
+        "types": [
+          "psychic",
+          "flying"
+        ],
+        "typeNames": [
+          "超能力",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "心蝙蝠",
+        "sprite": "528Swoobat",
+        "types": [
+          "psychic",
+          "flying"
+        ],
+        "typeNames": [
+          "超能力",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "527Woobat Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 45,
+      "defense": 43,
+      "specialAttack": 55,
+      "specialDefense": 43,
+      "speed": 72
+    },
+    "baseStatTotal": 323,
+    "abilityPool": [
+      "纯朴",
+      "笨拙",
+      "单纯"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "滚滚蝙蝠",
+    "sourceName": "0527-woobat.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,622 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "blissey",
+  "nationalDex": 242,
+  "pageTitle": "幸福蛋",
+  "names": {
+    "zh": "幸福蛋",
+    "ja": "ハピナス",
+    "en": "Blissey"
+  },
+  "category": "幸福宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 1.5,
+  "weightKg": 46.8,
+  "abilities": [
+    {
+      "name": "自然回复",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "天恩",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "治愈之心",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "妖精"
+  ],
+  "catchRate": 30,
+  "baseExperience": 255,
+  "eggCycles": 40,
+  "genderCode": 254,
+  "color": "粉红",
+  "summary": "幸福蛋有一个大大的蛋形身体，牠身体的上半部分是粉色，下半部分是白色，头上有一些蜷曲起来的毛发。牠的肩膀上有白色的翅膀，白色的花纹纹环绕身体一圈，肚子上有一个装着一个蛋的口袋。幸福蛋只有雌性，也没有与它对应的雄性宝可梦。",
+  "baseStats": {
+    "values": {
+      "hp": 255,
+      "attack": 10,
+      "defense": 10,
+      "specialAttack": 75,
+      "specialDefense": 135,
+      "speed": 55
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 540
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "只要吃下幸福蛋的蛋，哪怕只有一口也会对任何人都温柔和善。",
+        "zhHant": "只要吃下幸福蛋的蛋，即便是只吃了一口，也能對任何人都溫和相待。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "性格善良，发现生病的宝可梦便会照顾其直到康复为止。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "据说能产下包含幸福的蛋，不管谁只要吃上一口就会笑容满面。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "用蓬松的体毛捕捉到悲伤的心后，无论多远它都会飞奔而去，并将能带来笑容的幸运蛋分给对方。",
+        "zhHant": "用蓬鬆的體毛感知到悲傷的心時，無論多遠牠都會飛奔而去，並將能帶來笑容的幸運蛋分給對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "性格善良，发现生病的宝可梦便会照顾其直到康复为止。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "只要吃下幸福蛋的蛋，哪怕只有一口也会对任何人都温柔和善。",
+        "zhHant": "只要吃下幸福蛋的蛋，即便是只吃了一口，也能對任何人都溫和相待。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "温柔的宝可梦，会照顾虚弱的宝可梦并直到对方痊愈。能够捕捉悲伤的情绪。",
+        "zhHant": "會照顧虛弱的寶可夢直到對方痊癒的善良寶可夢。能夠感知悲傷的情緒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "据说只要吃了幸福蛋的蛋，就会变得对任何人都温柔和善。它是能带来幸福的宝可梦。",
+        "zhHant": "據說只要吃下幸福蛋的蛋，就能對任何人都溫和相待。是種會帶來幸福的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "幸福蛋生的蛋里饱含幸福，只要吃上一口，不管是谁都会笑逐颜开。",
+        "zhHant": "幸福蛋生的蛋裡富含幸福，只要吃上一口，不管是誰都會笑逐顏開。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "幸福蛋生的蛋里饱含幸福，只要吃上一口，不管是谁都会笑逐颜开。",
+        "zhHant": "幸福蛋生的蛋裡富含幸福，只要吃上一口，不管是誰都會笑逐顏開。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "只要吃下幸福蛋的蛋，哪怕只有一口也会对任何人都温柔和善。",
+        "zhHant": "只要吃下幸福蛋的蛋，即便是只吃了一口，也能對任何人都溫和相待。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "性格善良，发现生病的宝可梦便会照顾其直到康复为止。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "幸福蛋生的蛋里饱含幸福，只要吃上一口，不管是谁都会笑逐颜开。",
+        "zhHant": "幸福蛋生的蛋裡富含幸福，只要吃上一口，不管是誰都會笑逐顏開。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "幸福蛋生的蛋里饱含幸福，只要吃上一口，不管是谁都会笑逐颜开。",
+        "zhHant": "幸福蛋生的蛋裡富含幸福，只要吃上一口，不管是誰都會笑逐顏開。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "温柔的宝可梦，会照顾虚弱的宝可梦并直到对方痊愈。能够捕捉悲伤的情绪。",
+        "zhHant": "會照顧虛弱的寶可夢直到對方痊癒的善良寶可夢。能夠感知悲傷的情緒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "用蓬松的体毛捕捉到悲伤的心后，无论多远它都会飞奔而去，并将能带来笑容的幸运蛋分给对方。",
+        "zhHant": "用蓬鬆的體毛感知到悲傷的心時，無論多遠牠都會飛奔而去，並將能帶來笑容的幸運蛋分給對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "如果吃了据说饱含着幸福的幸福蛋的蛋，无论怎么残暴的宝可梦都会变得温和。",
+        "zhHant": "只要吃了據說飽含著幸福的幸福蛋的蛋，無論多麼殘暴的寶可夢都會變得溫馴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "蓬松的体毛是感应器。可以捕捉到宝可梦和人类的心情。",
+        "zhHant": "蓬鬆的體毛有感應的作用。能夠察覺寶可夢和人類的心情。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "这个蛋是天下一绝，甚至有吃下去就会获得幸福的说法。所以它在市场上的价格是最高的。",
+        "zhHant": "牠的蛋美味至極，甚至有吃了就能獲得幸福的說法，所以在市場上的價格是最高的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "心中充满着爱的宝可梦。据说只有和训练家心灵相通的吉利蛋才能进化。",
+        "zhHant": "心中充滿了愛的寶可夢。據說只有和訓練家心靈相通的吉利蛋才能進化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "发现虚弱的宝可梦时就会把自己的蛋分给它，并一直精心照顾它直到痊愈。",
+        "zhHant": "發現虛弱的寶可夢時就會把自己的蛋分給牠，並且一直照顧對方直到牠痊癒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会生下装满幸福的奇妙之蛋。据说，吃下它的蛋的人，能够对所有人都温柔相待。",
+        "zhHant": "會生下飽含幸福的神奇的蛋。據說吃下蛋的人，就能夠對任何人都很溫和相待。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "温柔的宝可梦，会照顾虚弱的宝可梦并直到对方痊愈。能够捕捉悲伤的情绪。",
+        "zhHant": "會照顧虛弱的寶可夢直到對方痊癒的善良寶可夢。能夠感知悲傷的情緒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "据说只要吃了幸福蛋的蛋，就会变得对任何人都温柔和善。它是能带来幸福的宝可梦。",
+        "zhHant": "據說只要吃下幸福蛋的蛋，就能對任何人都溫和相待。是種會帶來幸福的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "富有同情心，会照顾患病的人或宝可梦直至对方痊愈。所生的蛋滋味绝佳，能为吃下的人带来幸福。",
+        "zhHant": "富有同情心，會照顧患病的人或寶可夢直至對方痊癒。所生的蛋滋味絕佳，能為吃下的人帶來幸福。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "只要吃下幸福蛋的蛋，哪怕只有一口也会对任何人都温柔和善。",
+        "zhHant": "只要吃下幸福蛋的蛋，即便是只吃了一口，也能對任何人都溫和相待。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "幸福蛋生的蛋里饱含幸福，只要吃上一口，不管是谁都会笑逐颜开。",
+        "zhHant": "幸福蛋生的蛋裡富含幸福，只要吃上一口，不管是誰都會笑逐顏開。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Incense",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小福蛋",
+        "sprite": "440Happiny",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "吉利蛋",
+        "sprite": "113Chansey",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Held",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "幸福蛋",
+        "sprite": "242Blissey",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "blissey-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦中心圣诞节的幸福蛋",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "日版",
+      "period": "2011年11月19日~2011年12月25日",
+      "details": "雌性，治癒之心",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "宝可梦中心圣诞节的幸福蛋",
+        "10",
+        "主角",
+        "BW",
+        "日版",
+        "2011年11月19日~2011年12月25日",
+        "雌性，治癒之心"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "blissey-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "幸福蛋！幸福周末！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年3月24日~2023年3月26日\n2023年4月21日~2023年4月24日\n2023年10月20日～2023年10月23日",
+      "details": null,
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "SV",
+        "幸福蛋！幸福周末！",
+        "随机",
+        "2023年3月24日~2023年3月26日\n2023年4月21日~2023年4月24日\n2023年10月20日～2023年10月23日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "blissey-event-encounter-003",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "目标是成为攻击手！热身备战最强的超梦！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年8月9日~2023年8月18日\n2023年9月1日~2023年9月18日",
+      "details": null,
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "SV",
+        "目标是成为攻击手！热身备战最强的超梦！",
+        "随机",
+        "2023年8月9日~2023年8月18日\n2023年9月1日~2023年9月18日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "blissey-event-encounter-004",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "闪耀吧，支援手！热身备战最强的超梦！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年8月18日~2023年9月1日\n2023年9月1日~2023年9月18日",
+      "details": null,
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "SV",
+        "闪耀吧，支援手！热身备战最强的超梦！",
+        "随机",
+        "2023年8月18日~2023年9月1日\n2023年9月1日~2023年9月18日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "blissey-event-encounter-005",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的铁包袱",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年12月22日~2023年12月25日",
+      "details": null,
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "SV",
+        "最强的铁包袱",
+        "随机",
+        "2023年12月22日~2023年12月25日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "blissey-event-encounter-006",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的火焰鸡",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年1月19日~2024年1月22日",
+      "details": null,
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "SV",
+        "最强的火焰鸡",
+        "随机",
+        "2024年1月19日~2024年1月22日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "blissey-event-encounter-007",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的帝王拿波",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年2月9日~2024年2月12日",
+      "details": null,
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "SV",
+        "最强的帝王拿波",
+        "随机",
+        "2024年2月9日~2024年2月12日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "blissey-event-encounter-008",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的大竺葵",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年4月12日~2024年4月15日",
+      "details": null,
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "SV",
+        "最强的大竺葵",
+        "随机",
+        "2024年4月12日~2024年4月15日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "blissey-event-encounter-009",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的西狮海壬",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年5月17日~2024年5月20日",
+      "details": null,
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "SV",
+        "最强的西狮海壬",
+        "随机",
+        "2024年5月17日~2024年5月20日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "blissey-event-encounter-010",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的巨沼怪",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年6月7日~2024年6月10日",
+      "details": null,
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "SV",
+        "最强的巨沼怪",
+        "随机",
+        "2024年6月7日~2024年6月10日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "242Blissey Dream.png",
+    "242Blissey Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 255,
+      "attack": 10,
+      "defense": 10,
+      "specialAttack": 75,
+      "specialDefense": 135,
+      "speed": 55
+    },
+    "baseStatTotal": 540,
+    "abilityPool": [
+      "自然回复",
+      "天恩",
+      "治愈之心"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "幸福蛋",
+    "sourceName": "0242-blissey.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

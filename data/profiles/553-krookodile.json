@@ -1,0 +1,317 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "krookodile",
+  "nationalDex": 553,
+  "pageTitle": "流氓鳄",
+  "names": {
+    "zh": "流氓鱷",
+    "ja": "ワルビアル",
+    "en": "Krookodile"
+  },
+  "category": "威吓宝可梦",
+  "types": [
+    "ground",
+    "dark"
+  ],
+  "typeNames": [
+    "地面",
+    "恶"
+  ],
+  "heightM": 1.5,
+  "weightKg": 96.3,
+  "abilities": [
+    {
+      "name": "威吓",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "自信过度",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "愤怒穴位",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 229,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "流氓鳄的肤色从浅褐色变为了深红色。牠有著又长又有力的下颚，腹部呈白色，身上有许多黑色条纹，手脚各有三个锐利的爪子。",
+  "baseStats": {
+    "values": {
+      "hp": 95,
+      "attack": 117,
+      "defense": 80,
+      "specialAttack": 65,
+      "specialDefense": 70,
+      "speed": 92
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 519
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "遇见它的猎物无处可逃。拥有可以咬烂汽车车身的强力颚部。",
+        "zhHant": "遇上的獵物絕不放過。有著能夠咬爛汽車車身的強力下顎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "眼睛可以像望远镜一般放大远处的事物。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "是性格非常粗暴的宝可梦。出现在眼前的活动物体全都要扑过去咬碎。",
+        "zhHant": "是非常凶暴的寶可夢。凡是眼前會動的物體，都想撲上去咬碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "是性格非常粗暴的宝可梦。出现在眼前的活动物体全都要扑过去咬碎。",
+        "zhHant": "是非常凶暴的寶可夢。凡是眼前會動的物體，都想撲上去咬碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "遇见它的猎物无处可逃。拥有可以咬烂汽车车身的强力颚部。",
+        "zhHant": "遇上的獵物絕不放過。有著能夠咬爛汽車車身的強力下顎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "是性格非常粗暴的宝可梦。出现在眼前的活动物体全都要扑过去咬碎。",
+        "zhHant": "是非常凶暴的寶可夢。凡是眼前會動的物體，都想撲上去咬碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "遇见它的猎物无处可逃。拥有可以咬烂汽车车身的强力颚部。",
+        "zhHant": "遇上的獵物絕不放過。有著能夠咬爛汽車車身的強力下顎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "拥有特殊的双眼，即使在沙暴中也能发现前方５０公里处的小猎物。",
+        "zhHant": "擁有特殊的雙眼，即使在沙暴中也能發現前方５０公里處的小獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "用强力的颚咬住后，就这么拼命扭转身体，将猎物切断。",
+        "zhHant": "用強力的顎咬住後，狠狠地扭動身體，將獵物切斷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "如果发现前方５０公里处的猎物，就会像游泳一样在沙漠里移动，扑过去咬住。",
+        "zhHant": "當發現了前方５０公里處的獵物，就會像游泳一樣在沙漠上移動，然後飛撲過去咬住。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "把身体藏在沙漠蜻蜓引起的沙暴中，静静地等待着猎物的到来。",
+        "zhHant": "會藏身在沙漠蜻蜓引發的沙暴中，靜靜等待著獵物的到來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "被称为沙之恶霸。就连厚厚的铁板也能用强力的颚轻松咬断。",
+        "zhHant": "又被稱為沙之惡霸。就連厚厚的鐵板也能被牠用強力的下顎輕鬆咬爛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "虽然凶暴，但也有擅长忍耐的一面。为了捕获猎物，可以在沙子里静静等上好几天。",
+        "zhHant": "雖然凶暴，但同時也具有很強的忍耐力。為了捕捉獵物能在沙子裡等上很多天。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "用强力的颚咬住后，就这么拼命扭转身体，将猎物切断。",
+        "zhHant": "用強力的顎咬住後，狠狠地扭動身體，將獵物切斷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "拥有特殊的双眼，即使在沙暴中也能发现前方５０公里处的小猎物。",
+        "zhHant": "擁有特殊的雙眼，即使在沙暴中也能發現前方５０公里處的小獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "遇见它的猎物无处可逃。拥有可以咬烂汽车车身的强力颚部。",
+        "zhHant": "遇上的獵物絕不放過。有著能夠咬爛汽車車身的強力下顎。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "黑眼鳄",
+        "sprite": "551Sandile",
+        "types": [
+          "ground",
+          "dark"
+        ],
+        "typeNames": [
+          "地面",
+          "恶"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "混混鳄",
+        "sprite": "552Krokorok",
+        "types": [
+          "ground",
+          "dark"
+        ],
+        "typeNames": [
+          "地面",
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 29,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "流氓鳄",
+        "sprite": "553Krookodile",
+        "types": [
+          "ground",
+          "dark"
+        ],
+        "typeNames": [
+          "地面",
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 40,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "krookodile-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2018年世锦赛的流氓鳄",
+      "levelText": "50",
+      "originalTrainer": "ルイ",
+      "games": "SMUSUM",
+      "region": "美版",
+      "period": "2018年7月3日~2018年7月8日",
+      "details": "雄性，固执",
+      "contextLabels": [
+        "地面",
+        "恶"
+      ],
+      "fields": [
+        "2018年世锦赛的流氓鳄",
+        "50",
+        "ルイ",
+        "SMUSUM",
+        "美版",
+        "2018年7月3日~2018年7月8日",
+        "雄性，固执"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "553Krookodile Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 95,
+      "attack": 117,
+      "defense": 80,
+      "specialAttack": 65,
+      "specialDefense": 70,
+      "speed": 92
+    },
+    "baseStatTotal": 519,
+    "abilityPool": [
+      "威吓",
+      "自信过度",
+      "愤怒穴位"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "流氓鳄",
+    "sourceName": "0553-krookodile.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,503 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "porygon",
+  "nationalDex": 137,
+  "pageTitle": "多边兽",
+  "names": {
+    "zh": "多邊獸",
+    "ja": "ポリゴン",
+    "en": "Porygon"
+  },
+  "category": "虚拟宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 0.8,
+  "weightKg": 36.5,
+  "abilities": [
+    {
+      "name": "复制",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "下载",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "分析",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 45,
+  "baseExperience": 130,
+  "eggCycles": 20,
+  "genderCode": 255,
+  "color": "粉红",
+  "summary": "多边兽的身体由程序构成，它的头是红色的，嘴巴是蓝色的。它的身体后部是红色的，尾部和胸前则是蓝色的。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 60,
+      "defense": 70,
+      "specialAttack": 85,
+      "specialDefense": 75,
+      "speed": 40
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 395
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "使用最先进的科学技术，终于成功制造出人工的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "身体由程序构成。有着能在电子空间自由移动的能力。",
+        "zhHant": "身體由程式構成。有著能在電子空間自在移動的能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "人们期待它能成为唯一能够飞到宇宙的宝可梦，然而至今也努力未果。",
+        "zhHant": "人們期待牠會是唯一能夠飛上宇宙的寶可夢，但至今還沒有成功的案例。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "因为不需要呼吸而被期待在任何地方都能大显身手的人工宝可梦。",
+        "zhHant": "人工創造的寶可夢。沒有呼吸，因此被期待在任何地方都能大展身手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "经过研究而诞生出的人工宝可梦。只被编入了一些基本动作。",
+        "zhHant": "經過不斷的研究所誕生出的人工寶可夢。程式裡只設入了基本動作。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "使用最先进的科学技术，终于成功制造出人工的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "身体由程序构成。有着能在电子空间自由移动的能力。",
+        "zhHant": "身體由程式構成。有著能在電子空間自在移動的能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "为了宝可梦研究而诞生的人工宝可梦。没编程的动作就做不出来。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "可以将全身转回程序数据并进入电子空间。因为有防拷贝保护，所以无法复制。",
+        "zhHant": "能夠將全身轉換回程式，讓自己進入電子空間。因為有防拷保護，所以無法複製。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "它是世界上第一只人工制造出来的宝可梦。能够在电子空间移动。",
+        "zhHant": "牠是世界上首度以人工創造出來的寶可夢。能在電子空間裡移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "利用最顶尖的科学力量创造出的人工宝可梦。能够在电子空间移动。",
+        "zhHant": "以最尖端的科學力量創造出來的人工寶可夢。能在電子空間移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "因为不需要呼吸而被期待在任何地方都能大显身手的人工宝可梦。",
+        "zhHant": "人工創造的寶可夢。沒有呼吸，因此被期待在任何地方都能大展身手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "经过研究而诞生出的人工宝可梦。只被编入了一些基本动作。",
+        "zhHant": "經過不斷的研究所誕生出的人工寶可夢。程式裡只設入了基本動作。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "利用最顶尖的科学力量创造出的人工宝可梦。能够在电子空间移动。",
+        "zhHant": "以最尖端的科學力量創造出來的人工寶可夢。能在電子空間移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "利用最顶尖的科学力量创造出的人工宝可梦。能够在电子空间移动。",
+        "zhHant": "以最尖端的科學力量創造出來的人工寶可夢。能在電子空間移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "经过研究而诞生出的人工宝可梦。只被编入了一些基本动作。",
+        "zhHant": "經過不斷的研究所誕生出的人工寶可夢。程式裡只設入了基本動作。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "身体由程序构成。有着能在电子空间自由移动的能力。",
+        "zhHant": "身體由程式構成。有著能在電子空間自在移動的能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "可以将全身转回程序数据并进入电子空间。因为有防拷贝保护，所以无法复制。",
+        "zhHant": "能夠將全身轉換回程式，讓自己進入電子空間。因為有防拷保護，所以無法複製。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "大约２０年前，集当时的科学力量于一身，创造出来的人工宝可梦。",
+        "zhHant": "大約２０年前，集結了當時的科學力量創造出來的人工寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "因为能将身体化为数字数据，所以可以进入电脑空间。",
+        "zhHant": "可將身體化為數位資料，所以可進入電腦空間。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "由大约２０年前的科学力量创造出来的宝可梦，所以现在很多部分已经过时了。",
+        "zhHant": "由於是大約２０年前的科學技術創造出的寶可夢，如今許多部分已經過時了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "由２０年前梦想着宇宙的科学家们创造而成。那梦想至今仍未实现。",
+        "zhHant": "在２０年前被夢想著能探索宇宙的科學家們創造出來。這個夢想至今仍未實現。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "人们期待它能成为唯一能够飞到宇宙的宝可梦，然而至今也努力未果。",
+        "zhHant": "人們期待牠會是唯一能夠飛上宇宙的寶可夢，但至今還沒有成功的案例。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "它是世界上第一个由程序编成的人工宝可梦。运用最先进的科技制成。",
+        "zhHant": "牠是以最尖端的科學力量，首度在世上利用程式創造出來的人工寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "近年来十分活跃于电脑空间。到处检查有没有可疑的数据。",
+        "zhHant": "近年在電腦空間大展身手。會四處巡邏查看有沒有可疑的資料。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "它是世界上第一只人工制造出来的宝可梦。能够在电子空间移动。",
+        "zhHant": "牠是世界上首度以人工創造出來的寶可夢。能在電子空間裡移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "听不见心脏鼓动，亦感受不到它的呼吸，但毫不影响它的行动。太过不可思议以致完全无法理解。",
+        "zhHant": "聽不見心臟鼓動，亦感受不到牠的呼吸，但毫不影響牠的行動。太過不可思議以致完全無法理解。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "因为不需要呼吸而被期待在任何地方都能大显身手的人工宝可梦。",
+        "zhHant": "人工創造的寶可夢。沒有呼吸，因此被期待在任何地方都能大展身手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "利用最顶尖的科学力量创造出的人工宝可梦。能够在电子空间移动。",
+        "zhHant": "以最尖端的科學力量創造出來的人工寶可夢。能在電子空間移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "经过研究而诞生出的人工宝可梦。只被编入了一些基本动作。",
+        "zhHant": "經過不斷的研究所誕生出的人工寶可夢。程式裡只設入了基本動作。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "多边兽",
+        "sprite": "137Porygon",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "多边兽Ⅱ",
+        "sprite": "233Porygon2",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "多边兽Ｚ",
+        "sprite": "474Porygon-Z",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "porygon-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "多人游戏指南的多边兽",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "日版",
+      "period": "2011年5月18日~2012年4月26日",
+      "details": "分析，连入之森捕捉",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "多人游戏指南的多边兽",
+        "10",
+        "主角",
+        "BW",
+        "日版",
+        "2011年5月18日~2012年4月26日",
+        "分析，连入之森捕捉"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "porygon-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦全球连接的多边兽",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "欧美版",
+      "period": "2011年7月12日~2011年9月27日\n2011年7月12日~2011年10月18日\n2011年7月19日~2011年10月18日",
+      "details": "分析，连入之森捕捉",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "宝可梦全球连接的多边兽",
+        "10",
+        "主角",
+        "BW",
+        "欧美版",
+        "2011年7月12日~2011年9月27日\n2011年7月12日~2011年10月18日\n2011年7月19日~2011年10月18日",
+        "分析，连入之森捕捉"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "porygon-event-encounter-003",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "多边兽大量出现中！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2025年6月2日~2025年6月5日",
+      "details": null,
+      "contextLabels": [
+        "一般",
+        "一般",
+        "活动地点"
+      ],
+      "fields": [
+        "SV",
+        "多边兽大量出现中！",
+        "帕底亚地区\n北上乡\n蓝莓学园",
+        "2025年6月2日~2025年6月5日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "porygon-event-encounter-004",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "庆祝“Pokémon Day”！红色、绿色、蓝色的宝可梦大量出现中！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2025年2月28日~2025年3月20日",
+      "details": null,
+      "contextLabels": [
+        "一般",
+        "一般",
+        "活动地点"
+      ],
+      "fields": [
+        "SV",
+        "庆祝“Pokémon Day”！红色、绿色、蓝色的宝可梦大量出现中！",
+        "蓝莓学园",
+        "2025年2月28日~2025年3月20日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "137Porygon Dream.png",
+    "137Porygon Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 60,
+      "defense": 70,
+      "specialAttack": 85,
+      "specialDefense": 75,
+      "speed": 40
+    },
+    "baseStatTotal": 395,
+    "abilityPool": [
+      "复制",
+      "下载",
+      "分析"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "多边兽",
+    "sourceName": "0137-porygon.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

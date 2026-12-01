@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "regidrago",
+  "nationalDex": 895,
+  "pageTitle": "雷吉铎拉戈",
+  "names": {
+    "zh": "雷吉铎拉戈",
+    "ja": "レジドラゴ",
+    "en": "Regidrago"
+  },
+  "category": "龙玉宝可梦",
+  "types": [
+    "dragon"
+  ],
+  "typeNames": [
+    "龙"
+  ],
+  "heightM": 2.1,
+  "weightKg": 200,
+  "abilities": [
+    {
+      "name": "龙颚",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": 290,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "绿",
+  "summary": "雷吉铎拉戈就像是一颗暗红色球，它的头上有七个蓝色的圆点，身体上有着锯齿形的纹路，就像尖利的牙齿。它的身体下方有着两条短粗的小腿，踩着靴子似的两块黑色锯齿状鳞片。它被一块巨大的、类似于西方龙黑色头骨的物质包围着；它的右边是黑色的上颚及头盖，龙角、眼睛部位、牙齿清晰可见，十分威武；它的左边是下颚，黑色尖利的牙齿冲里。它们也可能是雷吉铎拉戈的左右臂。有一种未经证实的学术说法认为它手臂的形状是古代龙宝可梦的头。",
+  "baseStats": {
+    "values": {
+      "hp": 200,
+      "attack": 100,
+      "defense": 50,
+      "specialAttack": 100,
+      "specialDefense": 50,
+      "speed": 80
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 580
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "有一种未经证实的学术说法认为它手臂的形状是古代龙宝可梦的头。",
+        "zhHant": "有學者認為牠的手臂是古代龍寶可夢頭部的形狀。但這個學說尚未被證實。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "整个身体是龙之能量的结晶。据说它拥有所有龙宝可梦的能力。",
+        "zhHant": "全身是由龍之能量的結晶打造而成。據說牠擁有所有的龍寶可夢的力量。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "雷吉铎拉戈",
+        "sprite": "895Regidrago",
+        "types": [
+          "dragon"
+        ],
+        "typeNames": [
+          "龙"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "895Regidrago Dream.png",
+    "895Regidrago Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 200,
+      "attack": 100,
+      "defense": 50,
+      "specialAttack": 100,
+      "specialDefense": 50,
+      "speed": 80
+    },
+    "baseStatTotal": 580,
+    "abilityPool": [
+      "龙颚"
+    ],
+    "speciesTags": [
+      "legendary"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "雷吉铎拉戈",
+    "sourceName": "0895-regidrago.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

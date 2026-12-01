@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "rampardos",
+  "nationalDex": 409,
+  "pageTitle": "战槌龙",
+  "names": {
+    "zh": "战槌龙",
+    "ja": "ラムパルド",
+    "en": "Rampardos"
+  },
+  "category": "头锤宝可梦",
+  "types": [
+    "rock"
+  ],
+  "typeNames": [
+    "岩石"
+  ],
+  "heightM": 1.6,
+  "weightKg": 102.5,
+  "abilities": [
+    {
+      "name": "破格",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "强行",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽"
+  ],
+  "catchRate": 45,
+  "baseExperience": 199,
+  "eggCycles": 30,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "战槌龙的体型更为庞大，身体是灰色的，尾巴、膝盖和颈部有蓝色的条纹。头部的侧边和脚上长出了白色的尖刺，眼睛是红色的，脚趾有三根。它的头盖骨像铁一样坚硬。",
+  "baseStats": {
+    "values": {
+      "hp": 97,
+      "attack": 165,
+      "defense": 60,
+      "specialAttack": 65,
+      "specialDefense": 50,
+      "speed": 58
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 495
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "头锤攻击的威力巨大，不管多坚固的东西也只要一击就能粉碎。",
+        "zhHant": "牠強烈的頭錘攻擊有著不管是多堅固的東西都能一擊粉碎的威力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "头盖骨像铁一样坚硬。会一路撞倒丛林里的树木捕捉猎物，是个粗暴的家伙。",
+        "zhHant": "頭蓋骨像鐵一般堅硬。會撞倒叢林裡的樹木來捕捉獵物，是個粗暴的傢伙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "因为头盖骨厚达３０厘米，所以即使用头激烈对撞也绝对不会晕倒。",
+        "zhHant": "由於頭蓋骨厚達３０公分，就算用頭部激烈互撞，也絕對不會昏倒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "被能够经受任何冲击的极其厚实的头盖骨压着，因此大脑没能长大。",
+        "zhHant": "被能夠抵擋任何衝擊的厚實頭蓋骨壓著，所以大腦沒能長大。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "因为头盖骨厚达３０厘米，所以即使用头激烈对撞也绝对不会晕倒。",
+        "zhHant": "由於頭蓋骨厚達３０公分，就算用頭部激烈互撞，也絕對不會昏倒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "因为头盖骨厚达３０厘米，所以即使用头激烈对撞也绝对不会晕倒。",
+        "zhHant": "由於頭蓋骨厚達３０公分，就算用頭部激烈互撞，也絕對不會昏倒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "被能够经受任何冲击的极其厚实的头盖骨压着，因此大脑没能长大。",
+        "zhHant": "被能夠抵擋任何衝擊的厚實頭蓋骨壓著，所以大腦沒能長大。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "头盖骨像铁一样坚硬。会一路撞倒丛林里的树木捕捉猎物，是个粗暴的家伙。",
+        "zhHant": "頭蓋骨像鐵一般堅硬。會撞倒叢林裡的樹木來捕捉獵物，是個粗暴的傢伙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "被能够经受任何冲击的极其厚实的头盖骨压着，因此大脑没能长大。",
+        "zhHant": "被能夠抵擋任何衝擊的厚實頭蓋骨壓著，所以大腦沒能長大。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "头盖骨像铁一样坚硬。会一路撞倒丛林里的树木捕捉猎物，是个粗暴的家伙。",
+        "zhHant": "頭蓋骨像鐵一般堅硬。會撞倒叢林裡的樹木來捕捉獵物，是個粗暴的傢伙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "反复使出头锤的头盖骨变得又硬又厚。但脑子比起头盖龙有所缩减。",
+        "zhHant": "反復使出頭錘的頭蓋骨變得又硬又厚。但腦容量比起頭蓋龍有所縮減。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "曾经有过复原进化后的战槌龙逃之夭夭，用头锤破坏高层建筑的记录。",
+        "zhHant": "曾經有過復原進化後的戰槌龍逃之夭夭，用頭錘破壞高層建築的記錄。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "过去的人们曾在挖出化石后，用比钢铁还硬的头盖骨做成头盔。",
+        "zhHant": "古時候人們會挖出牠的化石，用比鋼鐵還要堅硬的頭蓋骨製作頭盔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "擅长头锤的古代宝可梦。因为大脑真的很小，所以也有说法它是因愚笨而灭亡的。",
+        "zhHant": "擅長頭錘的古代寶可夢。因為大腦真的很小，所以也有說法認為牠是因為太笨而滅亡的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "头锤攻击的威力巨大，不管多坚固的东西也只要一击就能粉碎。",
+        "zhHant": "牠強烈的頭錘攻擊有著不管是多堅固的東西都能一擊粉碎的威力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "头盖骨像铁一样坚硬。会一路撞倒丛林里的树木捕捉猎物，是个粗暴的家伙。",
+        "zhHant": "頭蓋骨像鐵一般堅硬。會撞倒叢林裡的樹木來捕捉獵物，是個粗暴的傢伙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "关于其生态的信息十分缺乏。当它用珍珠般光滑亮丽的头顶猛撞时，就连巨树也能撞断。",
+        "zhHant": "關於其生態的資訊十分缺乏。當牠用珍珠般光滑亮麗的頭頂猛撞時，就連巨樹也能撞斷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "被能够经受任何冲击的极其厚实的头盖骨压着，因此大脑没能长大。",
+        "zhHant": "被能夠抵擋任何衝擊的厚實頭蓋骨壓著，所以大腦沒能長大。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "因为头盖骨厚达３０厘米，所以即使用头激烈对撞也绝对不会晕倒。",
+        "zhHant": "由於頭蓋骨厚達３０公分，就算用頭部激烈互撞，也絕對不會昏倒。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "头盖龙",
+        "sprite": "408Cranidos",
+        "types": [
+          "rock"
+        ],
+        "typeNames": [
+          "岩石"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "战槌龙",
+        "sprite": "409Rampardos",
+        "types": [
+          "rock"
+        ],
+        "typeNames": [
+          "岩石"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "409Rampardos Dream.png",
+    "409Rampardos Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 97,
+      "attack": 165,
+      "defense": 60,
+      "specialAttack": 65,
+      "specialDefense": 50,
+      "speed": 58
+    },
+    "baseStatTotal": 495,
+    "abilityPool": [
+      "破格",
+      "强行"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "战槌龙",
+    "sourceName": "0409-rampardos.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

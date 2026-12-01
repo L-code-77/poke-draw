@@ -1,0 +1,349 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "whimsicott",
+  "nationalDex": 547,
+  "pageTitle": "风妖精",
+  "names": {
+    "zh": "風妖精",
+    "ja": "エルフーン",
+    "en": "Whimsicott"
+  },
+  "category": "风隐宝可梦",
+  "types": [
+    "grass",
+    "fairy"
+  ],
+  "typeNames": [
+    "草",
+    "妖精"
+  ],
+  "heightM": 0.7,
+  "weightKg": 6.6,
+  "abilities": [
+    {
+      "name": "恶作剧之心",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "穿透",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "叶绿素",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物",
+    "妖精"
+  ],
+  "catchRate": 75,
+  "baseExperience": 168,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "风妖精是體型很小，样子有些像绵羊的宝可梦。牠有橙色、椭圆形的眼睛和绿色且卷曲的耳朵。牠褐色的身體被棉花覆蓋，棉花從頭頂延伸至後背膨成一團，就像蓬鬆的頭髮。在這一大團棉花後面有一个绿色、星形的梗。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 67,
+      "defense": 85,
+      "specialAttack": 77,
+      "specialDefense": 75,
+      "speed": 116
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 480
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "像风一样无孔不入，无论多细小的缝隙都能穿过。会留下白色的毛球。",
+        "zhHant": "無論是多麼窄小的縫隙，都能像風兒般地穿過。會留下白色的毛球。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "乘着旋风而来。从缝隙中钻进民宅爱捣乱的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "伴随着旋风出现，把家里的家具挪来挪去，或留下棉花来恶作剧。",
+        "zhHant": "伴隨著旋風現身，會移動家裡的家具，或是留下棉花來搗蛋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "伴随着旋风出现，把家里的家具挪来挪去，或留下棉花来恶作剧。",
+        "zhHant": "伴隨著旋風現身，會移動家裡的家具，或是留下棉花來搗蛋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "像风一样无孔不入，无论多细小的缝隙都能穿过。会留下白色的毛球。",
+        "zhHant": "無論是多麼窄小的縫隙，都能像風兒般地穿過。會留下白色的毛球。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "伴随着旋风出现，把家里的家具挪来挪去，或留下棉花来恶作剧。",
+        "zhHant": "伴隨著旋風現身，會移動家裡的家具，或是留下棉花來搗蛋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "像风一样无孔不入，无论多细小的缝隙都能穿过。会留下白色的毛球。",
+        "zhHant": "無論是多麼窄小的縫隙，都能像風兒般地穿過。會留下白色的毛球。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "乘着风侵入民居。把房间里弄得满是棉花后，咯咯咯地笑着离去。",
+        "zhHant": "乘著風侵入民居。把房間裡弄得滿是棉絮後，就會嘻嘻哈哈地笑著離去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "乘着风出现，但如果风力过强，头上的棉花就会被风扯掉。",
+        "zhHant": "乘著風出現，但如果風力過強，頭上的棉花就會被風扯掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "潜入民居，藏起重要的东西，或是在屋子里到处撒棉花，是个捣蛋的家伙。",
+        "zhHant": "會潛入人們家裡藏起重要的東西，或是把棉花撒得滿屋子都是，是個麻煩的傢伙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "并没有特定的栖息地。乘着旋风到处现身，搞恶作剧。",
+        "zhHant": "沒有特定的棲息地。會乘著旋風移動，到處現身去惡作劇。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "喜欢到处撒棉花捣蛋。沾水之后就会变重而动弹不得，只能听天由命。",
+        "zhHant": "喜歡到處撒棉花搗蛋。沾水之後就會變重而動彈不得，只能聽天由命。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "每当沐浴阳光，身上的棉花就会膨胀。如果膨胀过了头，它就会把棉花扯开到处乱撒。",
+        "zhHant": "每當沐浴陽光，身上的棉花就會膨脹。如果膨脹過了頭，牠就會把棉花扯開到處亂撒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "像风一样无孔不入，无论多细小的缝隙都能穿过。会留下白色的毛球。",
+        "zhHant": "無論是多麼窄小的縫隙，都能像風兒般地穿過。會留下白色的毛球。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "乘着风侵入民居。把房间里弄得满是棉花后，咯咯咯地笑着离去。",
+        "zhHant": "乘著風侵入民居。把房間裡弄得滿是棉絮後，就會嘻嘻哈哈地笑著離去。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "木棉球",
+        "sprite": "546Cottonee",
+        "types": [
+          "grass",
+          "fairy"
+        ],
+        "typeNames": [
+          "草",
+          "妖精"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "风妖精",
+        "sprite": "547Whimsicott",
+        "types": [
+          "grass",
+          "fairy"
+        ],
+        "typeNames": [
+          "草",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "whimsicott-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "强力组队的宝可梦#风妖精|强力组队的风妖精",
+      "levelText": "50",
+      "originalTrainer": "PC",
+      "games": "BW",
+      "region": "日版",
+      "period": "2012年6月1日~2012年6月22日",
+      "details": "雌性，胆小， 携带樱子果",
+      "contextLabels": [
+        "草",
+        "妖精"
+      ],
+      "fields": [
+        "强力组队的宝可梦#风妖精|强力组队的风妖精",
+        "50",
+        "PC",
+        "BW",
+        "日版",
+        "2012年6月1日~2012年6月22日",
+        "雌性，胆小， 携带樱子果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "whimsicott-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Federico的风妖精",
+      "levelText": "50",
+      "originalTrainer": "Federico",
+      "games": "SV",
+      "region": "所有版本",
+      "period": "2025年11月21日~2025年11月23日",
+      "details": "雌性，温和， 携带密探斗篷",
+      "contextLabels": [
+        "草",
+        "妖精"
+      ],
+      "fields": [
+        "Federico的风妖精",
+        "50",
+        "Federico",
+        "SV",
+        "所有版本",
+        "2025年11月21日~2025年11月23日",
+        "雌性，温和， 携带密探斗篷"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "whimsicott-event-encounter-003",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年4月28日~2020年5月11日\n2020年9月17日~2020年9月20日",
+      "details": null,
+      "contextLabels": [
+        "草",
+        "妖精",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年4月28日~2020年5月11日\n2020年9月17日~2020年9月20日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "547Whimsicott Dream.png",
+    "547Whimsicott Dream 1.png",
+    "547Whimsicott Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 67,
+      "defense": 85,
+      "specialAttack": 77,
+      "specialDefense": 75,
+      "speed": 116
+    },
+    "baseStatTotal": 480,
+    "abilityPool": [
+      "恶作剧之心",
+      "穿透",
+      "叶绿素"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "风妖精",
+    "sourceName": "0547-whimsicott.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

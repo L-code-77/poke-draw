@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "reuniclus",
+  "nationalDex": 579,
+  "pageTitle": "人造细胞卵",
+  "names": {
+    "zh": "人造细胞卵",
+    "ja": "ランクルス",
+    "en": "Reuniclus"
+  },
+  "category": "增幅宝可梦",
+  "types": [
+    "psychic"
+  ],
+  "typeNames": [
+    "超能力"
+  ],
+  "heightM": 1,
+  "weightKg": 20.1,
+  "abilities": [
+    {
+      "name": "防尘",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "魔法防守",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "再生力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "不定形"
+  ],
+  "catchRate": 50,
+  "baseExperience": 221,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "人造细胞卵的细胞核呈浅绿色，拥有四肢，但头部显得更大。牠拥有红色的嘴巴以及一双黑色的眼睛，全身都被青色的细胞膜裹住，从头部两旁上突出了一部分，突出的细胞膜中都有浅绿色的結構。在牠手兩側突出的细胞膜中含有如細胞核般的結構，由內向外來看，前两个是浅绿色的，第三个则是橙色，而最后一个则呈红色，其体积都比其他三个更大。",
+  "baseStats": {
+    "values": {
+      "hp": 110,
+      "attack": 65,
+      "defense": 75,
+      "specialAttack": 125,
+      "specialDefense": 85,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 490
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "如果人造细胞卵互相握住手，大脑就像通过网络连接一样，精神力量得以增强。",
+        "zhHant": "當人造細胞卵彼此握手時，大腦就會如網路般連接，精神力量將得到提升。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "操纵可以捏碎岩石的手臂战斗。拥有极高的智能。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "使用发出的精神力量，操纵特殊液体做成的手臂将岩石击碎。",
+        "zhHant": "使用發出的精神力量，操縱特殊液體形成的手臂破壞岩石。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "使用发出的精神力量，操纵特殊液体做成的手臂将岩石击碎。",
+        "zhHant": "使用發出的精神力量，操縱特殊液體形成的手臂破壞岩石。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "如果人造细胞卵互相握住手，大脑就像通过网络连接一样，精神力量得以增强。",
+        "zhHant": "當人造細胞卵彼此握手時，大腦就會如網路般連接，精神力量將得到提升。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "使用发出的精神力量，操纵特殊液体做成的手臂将岩石击碎。",
+        "zhHant": "使用發出的精神力量，操縱特殊液體形成的手臂破壞岩石。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "如果人造细胞卵互相握住手，大脑就像通过网络连接一样，精神力量得以增强。",
+        "zhHant": "當人造細胞卵彼此握手時，大腦就會如網路般連接，精神力量將得到提升。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "比起使用超能力，它更喜欢靠着挥动自傲的手臂来打倒对手。",
+        "zhHant": "比起使用超能力，牠更喜歡靠著揮動自傲的手臂來打倒對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "虽然有人说只要喝掉它特殊的液体就能得到智慧，但对人造细胞卵以外来说，那其实是剧毒。",
+        "zhHant": "雖然有人說只要喝掉牠特殊的液體就能得到智慧，但對人造細胞卵以外來說，那其實是劇毒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "使用发出的精神力量，操纵特殊液体做成的手臂将岩石击碎。",
+        "zhHant": "使用發出的精神力量，操縱特殊液體形成的手臂破壞岩石。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "如果人造细胞卵互相握住手，大脑就像通过网络连接一样，精神力量得以增强。",
+        "zhHant": "當人造細胞卵彼此握手時，大腦就會如網路般連接，精神力量將得到提升。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "单卵细胞球",
+        "sprite": "577Solosis",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "双卵细胞球",
+        "sprite": "578Duosion",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "人造细胞卵",
+        "sprite": "579Reuniclus",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 41,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "579Reuniclus Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 110,
+      "attack": 65,
+      "defense": 75,
+      "specialAttack": 125,
+      "specialDefense": 85,
+      "speed": 30
+    },
+    "baseStatTotal": 490,
+    "abilityPool": [
+      "防尘",
+      "魔法防守",
+      "再生力"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "人造细胞卵",
+    "sourceName": "0579-reuniclus.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

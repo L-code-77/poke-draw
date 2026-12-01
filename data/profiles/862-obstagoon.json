@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "obstagoon",
+  "nationalDex": 862,
+  "pageTitle": "堵拦熊",
+  "names": {
+    "zh": "堵攔熊",
+    "ja": "タチフサグマ",
+    "en": "Obstagoon"
+  },
+  "category": "停止宝可梦",
+  "types": [
+    "dark",
+    "normal"
+  ],
+  "typeNames": [
+    "惡",
+    "一般"
+  ],
+  "heightM": 1.6,
+  "weightKg": 46,
+  "abilities": [
+    {
+      "name": "捨身",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "毅力",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "不服输",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 260,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "堵拦熊的身体主要是黑白两色，眼睛偏粉红色。堵拦熊以双腿站立，身上、手臂、小腿部分有绒毛，胳膊上有一个类似“X”的标志，脸上和脖子处都有花纹，有一条短短的尾巴。",
+  "baseStats": {
+    "values": {
+      "hp": 93,
+      "attack": 90,
+      "defense": 101,
+      "specialAttack": 60,
+      "specialDefense": 81,
+      "speed": 95
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 520
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "能够发出惊人的音量。它在大叫的同时威吓对手的样子被称为“拦堵”。",
+        "zhHant": "能夠發出驚人的音量。牠在大叫的同時威嚇對手的樣子被稱為「攔堵」。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "在不断的斗争中得到了进化。它交叉着双臂发出的怒吼能让一切对手都为之胆怯。",
+        "zhHant": "在不斷的鬥爭中得到了進化。牠交叉著雙臂發出的怒吼能讓一切對手都為之膽怯。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "蛇纹熊",
+        "sprite": "263Zigzagoon-Galar",
+        "types": [
+          "dark",
+          "normal"
+        ],
+        "typeNames": [
+          "恶",
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "直冲熊",
+        "sprite": "264Linoone-Galar",
+        "types": [
+          "dark",
+          "normal"
+        ],
+        "typeNames": [
+          "恶",
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "堵拦熊",
+        "sprite": "862Obstagoon",
+        "types": [
+          "dark",
+          "normal"
+        ],
+        "typeNames": [
+          "恶",
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "862Obstagoon Dream.png",
+    "862Obstagoon Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 93,
+      "attack": 90,
+      "defense": 101,
+      "specialAttack": 60,
+      "specialDefense": 81,
+      "speed": 95
+    },
+    "baseStatTotal": 520,
+    "abilityPool": [
+      "捨身",
+      "毅力",
+      "不服输"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "堵拦熊",
+    "sourceName": "0862-obstagoon.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,374 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "cubone",
+  "nationalDex": 104,
+  "pageTitle": "卡拉卡拉",
+  "names": {
+    "zh": "卡拉卡拉",
+    "ja": "カラカラ",
+    "en": "Cubone"
+  },
+  "category": "孤独宝可梦",
+  "types": [
+    "ground"
+  ],
+  "typeNames": [
+    "地面"
+  ],
+  "heightM": 0.4,
+  "weightKg": 6.5,
+  "abilities": [
+    {
+      "name": "坚硬脑袋",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "避雷针",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "战斗盔甲",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽"
+  ],
+  "catchRate": 190,
+  "baseExperience": 87,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "卡拉卡拉出生之后立刻戴着与自己天人永隔的母亲的头骨，绝不露出本来的面貌。头骨的边缘有些开裂，只有眼睛可以看见，戴着的头骨上的污渍是泪水的痕迹。牠拿着一根骨头，并作为武器，身体是褐色的，腹部为亚麻色，手指、脚尖有着白色的指甲，还有着短短的尾巴。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 50,
+      "defense": 95,
+      "specialAttack": 40,
+      "specialDefense": 50,
+      "speed": 35
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 320
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "头上戴着与自己天人永隔的母亲的头骨。据说在寂寞的时候会大声哭泣。",
+        "zhHant": "頭上戴著與自己天人永隔的母親的頭骨。據說在寂寞的時候會放聲大哭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "头上戴着骨头头盔，没有人见过它真正的面目。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "它头上戴着死去母亲的头骨。它的哭声会在头骨里回响出悲伤的旋律。",
+        "zhHant": "頭上戴著死去母親的頭骨。牠的叫聲會在頭骨內迴響，形成哀傷的旋律。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "悲伤和寂寞时戴着的头盖骨会摆动发出短暂悲伤的声音。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "头上一直戴着与自己天人永隔的母亲的头骨，所以没人知道它本来的面貌。",
+        "zhHant": "頭上一直戴著與自己天人永隔的母親的頭骨，所以沒人知道牠本來的面貌。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "戴着自己出生后不久就去世的母亲的头骨，绝不露出本来的面貌。",
+        "zhHant": "戴著自己一出生就死別的母親的頭骨，絕對不露出真面貌。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "在满月之夜看到了已无法再见的母亲容貌后就会放声哭泣。戴着的头骨上的污渍是泪水的痕迹。",
+        "zhHant": "對著滿月想起已無法再見的母親的面容，於是放聲哭泣。戴著的頭骨上的污漬是淚水的痕跡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "头上戴着与自己天人永隔的母亲的头骨。据说在寂寞的时候会大声哭泣。",
+        "zhHant": "頭上戴著與自己天人永隔的母親的頭骨。據說在寂寞的時候會放聲大哭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "头上戴着骨头头盔，没有人见过它真正的面目。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "想起与自己永别了的母亲而哭泣时，戴在头上的头骨会发出咔啦咔啦的响声。",
+        "zhHant": "想起與自己死別的母親而哭泣時，戴在頭上的頭骨會發出喀啦喀啦的聲響。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "悲伤和寂寞时戴着的头盖骨会摆动发出短暂悲伤的声音。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "头上一直戴着与自己天人永隔的母亲的头骨，所以没人知道它本来的面貌。",
+        "zhHant": "頭上一直戴著與自己天人永隔的母親的頭骨，所以沒人知道牠本來的面貌。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "想起与自己永别了的母亲而哭泣时，戴在头上的头骨会发出咔啦咔啦的响声。",
+        "zhHant": "想起與自己死別的母親而哭泣時，戴在頭上的頭骨會發出喀啦喀啦的聲響。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "想起与自己永别了的母亲而哭泣时，戴在头上的头骨会发出咔啦咔啦的响声。",
+        "zhHant": "想起與自己死別的母親而哭泣時，戴在頭上的頭骨會發出喀啦喀啦的聲響。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "头上戴着与自己天人永隔的母亲的头骨。据说在寂寞的时候会大声哭泣。",
+        "zhHant": "頭上戴著與自己天人永隔的母親的頭骨。據說在寂寞的時候會放聲大哭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "头上一直戴着与自己天人永隔的母亲的头骨，所以没人知道它本来的面貌。",
+        "zhHant": "頭上一直戴著與自己天人永隔的母親的頭骨，所以沒人知道牠本來的面貌。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "在满月之夜看到了已无法再见的母亲容貌后就会放声哭泣。戴着的头骨上的污渍是泪水的痕迹。",
+        "zhHant": "對著滿月想起已無法再見的母親的面容，於是放聲哭泣。戴著的頭骨上的污漬是淚水的痕跡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "想起与自己天人永隔的母亲而大声哭泣。被听到声音的秃鹰娜从空中袭击。",
+        "zhHant": "想起與自己死別的母親而大聲哭泣，被聽到聲音的禿鷹娜從空中襲擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "头上戴着的是死去母亲的头盖骨。据说，当它摆脱母亲死亡的悲痛时就会进化。",
+        "zhHant": "頭上戴著的是死去母親的頭蓋骨。據說，當牠擺脫母親死亡的悲痛時就會進化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "会思念已故的母亲而在夜里哭叫，因此会被其天敌秃鹰娜发现。",
+        "zhHant": "因為思念死去的母親，會在夜裡大聲哭叫，導致自己被天敵禿鷹娜發現。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "头上戴着母亲的骨头，因此无法知晓其长相和表情，只知道它一直在哭。",
+        "zhHant": "頭上戴著母親的骨頭，所以看不見牠的長相和表情，只知道牠一直在哭泣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "它头上戴着死去母亲的头骨。它的哭声会在头骨里回响出悲伤的旋律。",
+        "zhHant": "頭上戴著死去母親的頭骨。牠的叫聲會在頭骨內迴響，形成哀傷的旋律。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "因想起与自己天人永隔的母亲而哭泣时，哀伤的哭声便会回荡在它头上戴着的头骨中。",
+        "zhHant": "當牠想起與自己死別的母親而哭泣時，哭聲就會在頭上戴的骨頭中哀傷地迴盪。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "它头上戴着死去母亲的头骨。虽然也会因悲伤的梦境而哭泣，但每流一次泪，都会变得更加坚强。",
+        "zhHant": "頭上戴著死去母親的頭骨。雖然有時會因為作夢而哭泣，但每次流淚後都會變得更強。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "想起与自己永别了的母亲而哭泣时，戴在头上的头骨会发出咔啦咔啦的响声。",
+        "zhHant": "想起與自己死別的母親而哭泣時，戴在頭上的頭骨會發出喀啦喀啦的聲響。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "戴着自己出生后不久就去世的母亲的头骨，绝不露出本来的面貌。",
+        "zhHant": "戴著自己一出生就死別的母親的頭骨，絕對不露出真面貌。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "卡拉卡拉",
+        "sprite": "104Cubone",
+        "types": [
+          "ground"
+        ],
+        "typeNames": [
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "嘎啦嘎啦",
+        "sprite": "105Marowak",
+        "types": [
+          "ground"
+        ],
+        "typeNames": [
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 28,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "cubone-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的卡拉卡拉",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "GSC",
+      "region": "美版",
+      "period": "2002年12月13日~2002年12月19日",
+      "details": "蛋，乱击",
+      "contextLabels": [
+        "地面"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的卡拉卡拉",
+        "5",
+        "主角",
+        "GSC",
+        "美版",
+        "2002年12月13日~2002年12月19日",
+        "蛋，乱击"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "104Cubone Dream.png",
+    "104Cubone Dream 1.png",
+    "104Cubone Dream 2.png",
+    "104Cubone Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 50,
+      "defense": 95,
+      "specialAttack": 40,
+      "specialDefense": 50,
+      "speed": 35
+    },
+    "baseStatTotal": 320,
+    "abilityPool": [
+      "坚硬脑袋",
+      "避雷针",
+      "战斗盔甲"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "卡拉卡拉",
+    "sourceName": "0104-cubone.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

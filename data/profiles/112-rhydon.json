@@ -1,0 +1,383 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "rhydon",
+  "nationalDex": 112,
+  "pageTitle": "钻角犀兽",
+  "names": {
+    "zh": "鑽角犀獸",
+    "ja": "サイドン",
+    "en": "Rhydon"
+  },
+  "category": "钻锥宝可梦",
+  "types": [
+    "ground",
+    "rock"
+  ],
+  "typeNames": [
+    "地面",
+    "岩石"
+  ],
+  "heightM": 1.9,
+  "weightKg": 120,
+  "abilities": [
+    {
+      "name": "避雷针",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "坚硬脑袋",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "舍身",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "陆上"
+  ],
+  "catchRate": 60,
+  "baseExperience": 204,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "钻角犀兽全身呈灰色，额头上有一个很尖锐的钻锥，雌性的角较小。它的头上有几个突出来的尖角，背部上有几个尖刺物。它的颈部粗且短，其上有个弘形的盔甲。它的手上有三个爪，脚上有两个爪，拥有一条强而有力的尾巴。",
+  "baseStats": {
+    "values": {
+      "hp": 105,
+      "attack": 130,
+      "defense": 120,
+      "specialAttack": 45,
+      "specialDefense": 45,
+      "speed": 40
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 485
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "进化后会变得仅用后脚就能站立。如果被它的角刺中，就连岩石也会被开个洞。",
+        "zhHant": "進化後變得只用後腳就能站立。如果被牠的角刺中，就連岩石也會被開出洞來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "全身被铠甲般的皮肤保护着。甚至能在２０００度的熔岩里生存。",
+        "zhHant": "全身被鎧甲般的皮膚保護著。甚至能在２０００度的熔岩中生存。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "可以只用后腿行走，智力也发达了许多。像盔甲一样的皮肤可以抵挡住岩浆。",
+        "zhHant": "變得能夠只用後腳步行，智能也發達了許多。鎧甲般的皮膚足以抵擋熔岩的高溫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "拥有连岩浆的热度都感觉不到的结实皮肤，但也因此变得迟钝。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "能用后脚站立，脑子变得发达了。厚实的皮肤在岩浆里都没事。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "轻松地转动变成钻头的角，连钻石原石也可以轻易粉碎。"
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "角能粉碎钻石原石，尾巴能一击扫塌大楼。坚硬的皮肤连大炮也无法伤及分毫。",
+        "zhHant": "角能粉碎鑽石原石，尾巴一掃就能讓大樓倒塌。堅硬的皮膚連大砲也無法傷及分毫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "会用变成钻头的角破坏岩石。虽然这样做有时会让熔岩喷发，但像铠甲一样的皮肤不会感觉到热度。",
+        "zhHant": "會用變成鑽頭的角破壞岩石。有時會因此讓熔岩噴發，但牠身上鎧甲般的皮膚不會感覺到熱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "像钻头一样旋转的角可以一击破坏高楼大厦。可以用后脚站立，脑也发达了。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "进化后会变得仅用后脚就能站立。如果被它的角刺中，就连岩石也会被开个洞。",
+        "zhHant": "進化後變得只用後腳就能站立。如果被牠的角刺中，就連岩石也會被開出洞來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "全身被铠甲般的皮肤保护着。甚至能在２０００度的熔岩里生存。",
+        "zhHant": "全身被鎧甲般的皮膚保護著。甚至能在２０００度的熔岩中生存。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "变得用后脚就能站立，大脑也变大了。用钻头般的角来钻开岩石，挖掘隧道。",
+        "zhHant": "變得能用後腳站立，腦容量也變大了。會用鑽頭狀的角鑿穿岩石，挖出隧道。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "仅仅靠后腿就能站立，前腿就变得自由了。智力发达了，但还总是忘事。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "拥有连岩浆的热度都感觉不到的结实皮肤，但也因此变得迟钝。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "能用后脚站立，脑子变得发达了。厚实的皮肤在岩浆里都没事。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "仅仅靠后腿就能站立，前腿就变得自由了。智力发达了，但还总是忘事。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "仅仅靠后腿就能站立，前腿就变得自由了。智力发达了，但还总是忘事。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "全身被铠甲般的皮肤保护着。甚至能在２０００度的熔岩里生存。",
+        "zhHant": "全身被鎧甲般的皮膚保護著。甚至能在２０００度的熔岩中生存。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "进化后会变得仅用后脚就能站立。如果被它的角刺中，就连岩石也会被开个洞。",
+        "zhHant": "進化後變得只用後腳就能站立。如果被牠的角刺中，就連岩石也會被開出洞來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "角能粉碎钻石原石，尾巴能一击扫塌大楼。坚硬的皮肤连大炮也无法伤及分毫。",
+        "zhHant": "角能粉碎鑽石原石，尾巴一掃就能讓大樓倒塌。堅硬的皮膚連大砲也無法傷及分毫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会用变成钻头的角破坏岩石。虽然这样做有时会让熔岩喷发，但像铠甲一样的皮肤不会感觉到热度。",
+        "zhHant": "會用變成鑽頭的角破壞岩石。有時會因此讓熔岩噴發，但牠身上鎧甲般的皮膚不會感覺到熱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "可以只用后腿行走，智力也发达了许多。像盔甲一样的皮肤可以抵挡住岩浆。",
+        "zhHant": "變得能夠只用後腳步行，智能也發達了許多。鎧甲般的皮膚足以抵擋熔岩的高溫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "进化后会变得仅用后脚就能站立。如果被它的角刺中，就连岩石也会被开个洞。",
+        "zhHant": "進化後變得只用後腳就能站立。如果被牠的角刺中，就連岩石也會被開出洞來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "全身被铠甲般的皮肤保护着。甚至能在２０００度的熔岩里生存。",
+        "zhHant": "全身被鎧甲般的皮膚保護著。甚至能在２０００度的熔岩中生存。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "变得用后脚就能站立，大脑也变大了。用钻头般的角来钻开岩石，挖掘隧道。",
+        "zhHant": "變得能用後腳站立，腦容量也變大了。會用鑽頭狀的角鑿穿岩石，挖出隧道。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "高速旋转的钻角能够穿透岩石。甲胄般坚硬的皮肤不惧熔岩高温，使它得以横行于火山地带。",
+        "zhHant": "高速旋轉的鑽角能夠穿透岩石。甲冑般堅硬的皮膚不懼熔岩高溫，使牠得以橫行於火山地帶。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "角的威力足以粉碎钻石原石。会和伙伴碰撞彼此的角，来对角进行打磨。",
+        "zhHant": "角的威力足以粉碎鑽石原石。會與夥伴碰撞彼此的角，藉此來打磨打亮它。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "因为进化成仅靠后腿便能走路了，所以即使在险要的山上，也能扩展栖息地了。",
+        "zhHant": "進化後變得可以只用後腳步行，因此將棲息地拓展到了險峻的山地。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "独角犀牛",
+        "sprite": "111Rhyhorn",
+        "types": [
+          "ground",
+          "rock"
+        ],
+        "typeNames": [
+          "地面",
+          "岩石"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "钻角犀兽",
+        "sprite": "112Rhydon",
+        "types": [
+          "ground",
+          "rock"
+        ],
+        "typeNames": [
+          "地面",
+          "岩石"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 42,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "超甲狂犀",
+        "sprite": "464Rhyperior",
+        "types": [
+          "ground",
+          "rock"
+        ],
+        "typeNames": [
+          "地面",
+          "岩石"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "112Rhydon Dream.png",
+    "112Rhydon Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 105,
+      "attack": 130,
+      "defense": 120,
+      "specialAttack": 45,
+      "specialDefense": 45,
+      "speed": 40
+    },
+    "baseStatTotal": 485,
+    "abilityPool": [
+      "避雷针",
+      "坚硬脑袋",
+      "舍身"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "钻角犀兽",
+    "sourceName": "0112-rhydon.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "pawmo",
+  "nationalDex": 922,
+  "pageTitle": "布土拨",
+  "names": {
+    "zh": "布土撥",
+    "ja": "パモット",
+    "en": "Pawmo"
+  },
+  "category": "鼠宝可梦",
+  "types": [
+    "electric",
+    "fighting"
+  ],
+  "typeNames": [
+    "电",
+    "格斗"
+  ],
+  "heightM": 0.4,
+  "weightKg": 6.5,
+  "abilities": [
+    {
+      "name": "蓄电",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "自然回复",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "铁拳",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 80,
+  "baseExperience": null,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "当群体受到袭击的时候，布土拨会率先挑起战斗，并活用电击的格斗招式打倒敌人。它使用的格斗技非常独特，会一边用手掌给予打击，一边用肉球释放电击。\n{|class=\"bd-格鬥 bgl-電 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-電 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-電 bw-2\"|64px||class=\"bgwhite roundy bl-電 bw-2\"|64px||class=\"bgwhite roundy bl-電 bw-2\"|64px||class=\"bgwhite roundy bl-電 bw-2\"|64px||class=\"bgwhite roundy bl-電 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 75,
+      "defense": 40,
+      "specialAttack": 50,
+      "specialDefense": 40,
+      "speed": 85
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 350
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "当群体受到袭击的时候，会率先挑起战斗，并活用电击的格斗招式打倒敌人。",
+        "zhHant": "當群體受到襲擊的時候，會率先挑起戰鬥，以結合了電擊的格鬥技撂倒敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "使用的格斗技非常独特。会一边用手掌给予打击，一边用肉球释放电击。",
+        "zhHant": "使用的格鬥技非常獨特，會一邊用手掌給予打擊，並一邊用肉球施放電擊。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "布拨",
+        "sprite": "921Pawmi",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "布土拨",
+        "sprite": "922Pawmo",
+        "types": [
+          "electric",
+          "fighting"
+        ],
+        "typeNames": [
+          "电",
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 18,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "巴布土拨",
+        "sprite": "923Pawmot",
+        "types": [
+          "electric",
+          "fighting"
+        ],
+        "typeNames": [
+          "电",
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Letsgo",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "922Pawmo Dream.png",
+    "922Pawmo Dream 1.png",
+    "922Pawmo Dream 2.png",
+    "922Pawmo Dream 3.png",
+    "922Pawmo Dream 4.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 75,
+      "defense": 40,
+      "specialAttack": 50,
+      "specialDefense": 40,
+      "speed": 85
+    },
+    "baseStatTotal": 350,
+    "abilityPool": [
+      "蓄电",
+      "自然回复",
+      "铁拳"
+    ],
+    "speciesTags": [
+      "electric-cheek-pouch"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "布土拨",
+    "sourceName": "0922-pawmo.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

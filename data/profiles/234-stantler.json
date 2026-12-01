@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "stantler",
+  "nationalDex": 234,
+  "pageTitle": "惊角鹿",
+  "names": {
+    "zh": "惊角鹿",
+    "ja": "オドシシ",
+    "en": "Stantler"
+  },
+  "category": "大角宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 1.4,
+  "weightKg": 71.2,
+  "abilities": [
+    {
+      "name": "威吓",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "察觉",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "食草",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 165,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "惊角鹿身形壮硕，全身呈棕色，腹部呈米色，背上还有两处米色的小斑点，尾巴呈巨大的团状。脸部和身上的颜色一样，都是棕色，但口鼻部分呈深棕色，两颊有看似颊囊的构造。圆环形的双角中间各有一个黑色的球。",
+  "baseStats": {
+    "values": {
+      "hp": 73,
+      "attack": 95,
+      "defense": 62,
+      "specialAttack": 85,
+      "specialDefense": 65,
+      "speed": 85
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 465
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "角的曲度可以微妙地改变周围空气的流动，制造出一个神奇的空间。",
+        "zhHant": "角彎曲的幅度可以微妙地改變周圍空氣的流動，製造出奇異的空間。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "看着牠的角的形状，感觉会渐渐变得奇怪，无法用自己的力量站稳。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "据说把脱落的角根部的圆球磨成粉喝下的话，就会沉沉睡去。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "由于形状完美的角作为艺术品可以卖出高价钱，因此该宝可梦曾遭滥捕差点灭绝。",
+        "zhHant": "由於形狀完美的角作為藝術品可以賣出高價，因此這種寶可夢曾遭到濫捕而差點滅絕。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "看着牠的角的形状，感觉会渐渐变得奇怪，无法用自己的力量站稳。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "角的曲度可以微妙地改变周围空气的流动，制造出一个神奇的空间。",
+        "zhHant": "角彎曲的幅度可以微妙地改變周圍空氣的流動，製造出奇異的空間。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "如果盯着它的角看，就会产生一种似乎要被吸入圆心的神奇感觉。",
+        "zhHant": "如果盯著牠的角看，就會產生一種似乎要被吸入圓心的奇異感覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "角的曲度可以微妙地改变周围空气的流动，制造出一个神奇的空间。",
+        "zhHant": "角彎曲的幅度可以微妙地改變周圍空氣的流動，製造出奇異的空間。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "看着牠的角的形状，感觉会渐渐变得奇怪，无法用自己的力量站稳。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "如果盯着它的角看，就会产生一种似乎要被吸入圆心的神奇感觉。",
+        "zhHant": "如果盯著牠的角看，就會產生一種似乎要被吸入圓心的奇異感覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "如果盯着它的角看，就会产生一种似乎要被吸入圆心的神奇感觉。",
+        "zhHant": "如果盯著牠的角看，就會產生一種似乎要被吸入圓心的奇異感覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "如果盯着它的角看，就会产生一种似乎要被吸入圆心的神奇感觉。",
+        "zhHant": "如果盯著牠的角看，就會產生一種似乎要被吸入圓心的奇異感覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "角的曲度可以微妙地改变周围空气的流动，制造出一个神奇的空间。",
+        "zhHant": "角彎曲的幅度可以微妙地改變周圍空氣的流動，製造出奇異的空間。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "由于形状完美的角作为艺术品可以卖出高价钱，因此该宝可梦曾遭滥捕差点灭绝。",
+        "zhHant": "由於形狀完美的角作為藝術品可以賣出高價，因此這種寶可夢曾遭到濫捕而差點滅絕。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "如果盯着它的角看，就会产生一种似乎要被吸入圆心的神奇感觉。",
+        "zhHant": "如果盯著牠的角看，就會產生一種似乎要被吸入圓心的奇異感覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "形状怪异的犄角蕴含迷惑他人之力。从角上脱落的黑珠在磨碎后可以入药，用以治疗失眠。",
+        "zhHant": "形狀怪異的犄角蘊含迷惑他人之力。從角上脫落的黑珠在磨碎後可以入藥，用以治療失眠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "过去生活在严苛的环境下，因此当时的精神力量似乎比现在还要强。",
+        "zhHant": "過去生活在嚴苛的環境下，因此當時的精神力量似乎比現在還要強。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "据说在过去外敌众多的时候实力更强，甚至还靠着自己的力量进化过。",
+        "zhHant": "據說過去外敵眾多，實力比現在來得強，甚至還靠著自己的力量進化過。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "惊角鹿",
+        "sprite": "234Stantler",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "诡角鹿",
+        "sprite": "899Wyrdeer",
+        "types": [
+          "normal",
+          "psychic"
+        ],
+        "typeNames": [
+          "一般",
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Movetimes",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "stantler-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Gotta Catch 'Em All第六期的惊角鹿",
+      "levelText": "10",
+      "originalTrainer": "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年4月22日~2006年5月7日",
+      "details": "雄性",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "Gotta Catch 'Em All第六期的惊角鹿",
+        "10",
+        "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年4月22日~2006年5月7日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "234Stantler Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 73,
+      "attack": 95,
+      "defense": 62,
+      "specialAttack": 85,
+      "specialDefense": 65,
+      "speed": 85
+    },
+    "baseStatTotal": 465,
+    "abilityPool": [
+      "威吓",
+      "察觉",
+      "食草"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "惊角鹿",
+    "sourceName": "0234-stantler.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

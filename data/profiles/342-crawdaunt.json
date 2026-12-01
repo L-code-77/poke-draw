@@ -1,0 +1,348 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "crawdaunt",
+  "nationalDex": 342,
+  "pageTitle": "铁螯龙虾",
+  "names": {
+    "zh": "铁螯龙虾",
+    "ja": "シザリガー",
+    "en": "Crawdaunt"
+  },
+  "category": "流氓宝可梦",
+  "types": [
+    "water",
+    "dark"
+  ],
+  "typeNames": [
+    "水",
+    "恶"
+  ],
+  "heightM": 1.1,
+  "weightKg": 32.8,
+  "abilities": [
+    {
+      "name": "怪力钳",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "硬壳盔甲",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "适应力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "水中3"
+  ],
+  "catchRate": 155,
+  "baseExperience": 161,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "铁螯龙虾头上有一个五角星，胸前有蓝色的花纹。",
+  "baseStats": {
+    "values": {
+      "hp": 63,
+      "attack": 120,
+      "defense": 85,
+      "specialAttack": 90,
+      "specialDefense": 55,
+      "speed": 55
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 468
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "脾气暴躁，动不动就会挑起战斗。铁螯龙虾住的池塘里不会有其他生物居住，会变成一个寂寞的地方。",
+        "zhHant": "性情暴躁，會馬上挑起紛爭。鐵螯龍蝦居住的池塘會因為其他生物無法居住而變得冷冷清清。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "刚蜕完皮时的甲壳是软的。在甲壳变硬之前，为了躲避敌人的攻击会藏身在河底的洞穴中。",
+        "zhHant": "剛蛻完皮時的甲殼很軟。在甲殼變硬之前，為了躲避敵人的攻擊會藏身在河底的洞穴中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "十分喜爱战斗的粗暴的宝可梦。身经百战磨练的铁螯龙虾，拥有留下数道伤痕的巨大钳子。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "它是个粗暴的家伙。会用钳子把住在池塘里的其他宝可梦夹起来扔到外面去。",
+        "zhHant": "是個會用鉗子把其他住在池塘裡的寶可夢夾起來並趕出去的粗暴傢伙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "有着热爱战斗的性格。当遇到靠近自己领地的对手，会毫不留情地将之打倒。",
+        "zhHant": "有著熱愛戰鬥的性格。當遇到靠近自己領地的對手，會毫不留情地將之打倒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "它是个粗暴的家伙。会用钳子把住在池塘里的其他宝可梦夹起来扔到外面去。",
+        "zhHant": "是個會用鉗子把其他住在池塘裡的寶可夢夾起來並趕出去的粗暴傢伙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "不停挥舞自己巨大的钳子，是个性格粗暴的家伙。被认为是很难培育的宝可梦。",
+        "zhHant": "不停揮舞自己巨大的鉗子，是個性情粗暴的傢伙。被認為是很難培育的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "好战的宝可梦，会用钳子把自己领地里的所有宝可梦夹住后扔飞出去！",
+        "zhHant": "性情好戰的寶可夢。會用鉗子把自己地盤裡所有的寶可夢夾起來然後扔飛出去！",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "它是个粗暴的家伙。会用钳子把住在池塘里的其他宝可梦夹起来扔到外面去。",
+        "zhHant": "是個會用鉗子把其他住在池塘裡的寶可夢夾起來並趕出去的粗暴傢伙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "好战的宝可梦，会用钳子把自己领地里的所有宝可梦夹住后扔飞出去！",
+        "zhHant": "性情好戰的寶可夢。會用鉗子把自己地盤裡所有的寶可夢夾起來然後扔飛出去！",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "脾气暴躁，动不动就会挑起战斗。铁螯龙虾住的池塘里不会有其他生物居住，会变成一个寂寞的地方。",
+        "zhHant": "性情暴躁，會馬上挑起紛爭。鐵螯龍蝦居住的池塘會因為其他生物無法居住而變得冷冷清清。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "刚蜕完皮时的甲壳是软的。在甲壳变硬之前，为了躲避敌人的攻击会藏身在河底的洞穴中。",
+        "zhHant": "剛蛻完皮時的甲殼很軟。在甲殼變硬之前，為了躲避敵人的攻擊會藏身在河底的洞穴中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "性格暴躁，喜欢打架，但如果钳子掉落，就会一下子弱下来。在再生之前，都会提心吊胆的。",
+        "zhHant": "性情粗暴愛打架，然而一旦鉗子掉落就會馬上變得軟弱，在重新長出之前都會提心吊膽。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "钳子经常会掉。钳子里面跟好胜蟹和铁臂枪虾不同，有臭泥味，实在很难吃。",
+        "zhHant": "鉗子經常脫落。與好勝蟹還有鐵臂槍蝦不同，鉗子裡頭的肉帶有泥臭味所以很難吃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "不停挥舞自己巨大的钳子，是个性格粗暴的家伙。被认为是很难培育的宝可梦。",
+        "zhHant": "不停揮舞自己巨大的鉗子，是個性情粗暴的傢伙。被認為是很難培育的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "有着热爱战斗的性格。当遇到靠近自己领地的对手，会毫不留情地将之打倒。",
+        "zhHant": "有著熱愛戰鬥的性格。當遇到靠近自己領地的對手，會毫不留情地將之打倒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "它是个粗暴的家伙。会用钳子把住在池塘里的其他宝可梦夹起来扔到外面去。",
+        "zhHant": "是個會用鉗子把其他住在池塘裡的寶可夢夾起來並趕出去的粗暴傢伙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "好战的宝可梦，会用钳子把自己领地里的所有宝可梦夹住后扔飞出去！",
+        "zhHant": "性情好戰的寶可夢。會用鉗子把自己地盤裡所有的寶可夢夾起來然後扔飛出去！",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "不停挥舞自己巨大的钳子，是个性格粗暴的家伙。被认为是很难培育的宝可梦。",
+        "zhHant": "不停揮舞自己巨大的鉗子，是個性情粗暴的傢伙。被認為是很難培育的寶可夢。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "龙虾小兵",
+        "sprite": "341Corphish",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "铁螯龙虾",
+        "sprite": "342Crawdaunt",
+        "types": [
+          "water",
+          "dark"
+        ],
+        "typeNames": [
+          "水",
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "crawdaunt-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2003年纽约ＰＣ的铁螯龙虾",
+      "levelText": "100",
+      "originalTrainer": "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+      "games": "RS",
+      "region": "美版",
+      "period": "2003年10月25日-2003年10月31日",
+      "details": null,
+      "contextLabels": [
+        "水",
+        "恶"
+      ],
+      "fields": [
+        "2003年纽约ＰＣ的铁螯龙虾",
+        "100",
+        "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+        "RS",
+        "美版",
+        "2003年10月25日-2003年10月31日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "crawdaunt-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2003年纽约ＰＣ的铁螯龙虾",
+      "levelText": "50",
+      "originalTrainer": "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+      "games": "RS",
+      "region": "美版",
+      "period": "2003年10月25日-2003年10月31日",
+      "details": null,
+      "contextLabels": [
+        "水",
+        "恶"
+      ],
+      "fields": [
+        "2003年纽约ＰＣ的铁螯龙虾",
+        "50",
+        "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+        "RS",
+        "美版",
+        "2003年10月25日-2003年10月31日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "342Crawdaunt Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 63,
+      "attack": 120,
+      "defense": 85,
+      "specialAttack": 90,
+      "specialDefense": 55,
+      "speed": 55
+    },
+    "baseStatTotal": 468,
+    "abilityPool": [
+      "怪力钳",
+      "硬壳盔甲",
+      "适应力"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "铁螯龙虾",
+    "sourceName": "0342-crawdaunt.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

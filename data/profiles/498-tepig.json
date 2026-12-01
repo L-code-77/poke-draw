@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "tepig",
+  "nationalDex": 498,
+  "pageTitle": "暖暖猪",
+  "names": {
+    "zh": "暖暖猪",
+    "ja": "ポカブ",
+    "en": "Tepig"
+  },
+  "category": "火猪宝可梦",
+  "types": [
+    "fire"
+  ],
+  "typeNames": [
+    "火"
+  ],
+  "heightM": 0.5,
+  "weightKg": 9.9,
+  "abilities": [
+    {
+      "name": "猛火",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "厚脂肪",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 28,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "红",
+  "summary": "暖暖猪是以猪为原型的宝可梦。牠身体主要呈橙色，而身体后端、臉的一部分和耳朵是黑色，鼻子前端的皮肤是黄色的。牠有两只大眼睛，红色的猪鼻子，短小的腿。弹簧状的尾巴上还有一个红色的球状物。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 63,
+      "defense": 45,
+      "specialAttack": 45,
+      "specialDefense": 45,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 308
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "可以轻巧地躲避敌人的攻击，从鼻子里射出火球来。会用火烤树果吃。",
+        "zhHant": "可以輕盈地閃避敵人的攻擊，並從鼻子射出火球。會用火焰烤樹果來吃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "鼻孔中喷出火焰。如果感冒了喷出的将不是火焰而是乌黑的烟雾。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "非常喜欢吃烤过的树果，但因为太兴奋而时常烤得焦黑。",
+        "zhHant": "最喜歡吃烤過的樹果，但有時候會因為興奮過頭，把樹果烤得焦黑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "可以轻巧地躲避敌人的攻击，从鼻子里射出火球来。会用火烤树果吃。",
+        "zhHant": "可以輕盈地閃避敵人的攻擊，並從鼻子射出火球。會用火焰烤樹果來吃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "非常喜欢吃烤过的树果，但因为太兴奋而时常烤得焦黑。",
+        "zhHant": "最喜歡吃烤過的樹果，但有時候會因為興奮過頭，把樹果烤得焦黑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "可以轻巧地躲避敌人的攻击，从鼻子里射出火球来。会用火烤树果吃。",
+        "zhHant": "可以輕盈地閃避敵人的攻擊，並從鼻子射出火球。會用火焰烤樹果來吃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "非常喜欢吃烤过的树果，但因为太兴奋而时常烤得焦黑。",
+        "zhHant": "最喜歡吃烤過的樹果，但有時候會因為興奮過頭，把樹果烤得焦黑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "能以有别外表的轻巧动作玩弄敌人。可从左右两个鼻孔连续发射出火球。",
+        "zhHant": "會用有別外表的輕盈動作戲弄敵人。可從左右兩邊的鼻孔連續發射火球。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "爱吃的大胃王。会把用灵敏的鼻子找出的食物烤到刚刚好再享用。",
+        "zhHant": "貪吃無比的大胃王。會用靈敏的鼻子找出食物，將其烤到恰到好處再享用。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "可以轻巧地躲避敌人的攻击，从鼻子里射出火球来。会用火烤树果吃。",
+        "zhHant": "可以輕盈地閃避敵人的攻擊，並從鼻子射出火球。會用火焰烤樹果來吃。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "暖暖猪",
+        "sprite": "498Tepig",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "炒炒猪",
+        "sprite": "499Pignite",
+        "types": [
+          "fire",
+          "fighting"
+        ],
+        "typeNames": [
+          "火",
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 17,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "炎武王",
+        "sprite": "500Emboar",
+        "types": [
+          "fire",
+          "fighting"
+        ],
+        "typeNames": [
+          "火",
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "tepig-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "《宝可梦传说 Z-A》关联纪念的暖暖猪",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "HOME",
+      "region": "所有版本",
+      "period": "2026年4月2日至今",
+      "details": "雄性，头目，勇敢，舍身",
+      "contextLabels": [
+        "火",
+        "火"
+      ],
+      "fields": [
+        "《宝可梦传说 Z-A》关联纪念的暖暖猪",
+        "5",
+        "主角",
+        "HOME",
+        "所有版本",
+        "2026年4月2日至今",
+        "雄性，头目，勇敢，舍身"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "498Tepig Dream.png",
+    "498Tepig Dream 1.png",
+    "498Tepig Dream 2.png",
+    "498Tepig Dream 3.png",
+    "498Tepig Dream 4.png",
+    "498Tepig Dream 5.png",
+    "498Tepig Dream 6.png",
+    "498Tepig Dream 7.png",
+    "498Tepig Dream 8.png",
+    "498Tepig Dream 9.png",
+    "498Tepig Dream 10.png",
+    "498Tepig Dream 11.png",
+    "498Tepig Dream 12.png",
+    "498Tepig Dream 13.png",
+    "498Tepig Dream 14.png",
+    "498Tepig Dream 15.png",
+    "498Tepig Dream 16.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 63,
+      "defense": 45,
+      "specialAttack": 45,
+      "specialDefense": 45,
+      "speed": 45
+    },
+    "baseStatTotal": 308,
+    "abilityPool": [
+      "猛火",
+      "厚脂肪"
+    ],
+    "speciesTags": [
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "暖暖猪",
+    "sourceName": "0498-tepig.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,534 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "milotic",
+  "nationalDex": 350,
+  "pageTitle": "美纳斯",
+  "names": {
+    "zh": "美纳斯",
+    "ja": "ミロカロス",
+    "en": "Milotic"
+  },
+  "category": "慈爱宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 6.2,
+  "weightKg": 162,
+  "abilities": [
+    {
+      "name": "神奇鳞片",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "好胜",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "迷人之躯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "龙"
+  ],
+  "catchRate": 60,
+  "baseExperience": 213,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "粉红",
+  "summary": "美纳斯的外表与海蛇相似。它的身体是奶油色，有红色的眼睛，脖子下方有三个黑点。牠的头比较长，头顶有一个突起。它的眉毛从身体延伸出去，与眼睑相连的地方是奶油色，其余大部分为红色。此外还有红色的发状鳍遮盖在头的两边。牠的尾巴被蓝色和粉色的鳞片覆盖，带有黑色的条纹。重叠在尾巴末端的四片蓝色的大鳞片中央有红色的椭圆形花纹。雄性美纳斯的眉毛下垂的部分更短。",
+  "baseStats": {
+    "values": {
+      "hp": 95,
+      "attack": 60,
+      "defense": 79,
+      "specialAttack": 100,
+      "specialDefense": 125,
+      "speed": 81
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 540
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "据说是最美的宝可梦。有着能安抚愤怒和憎恨之心，并平息争斗的力量。",
+        "zhHant": "據說是最美的寶可夢。有著能安撫憤怒及憎恨之心，並平息爭鬥的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "居住在大湖的湖底。身上发出鲜艳的粉红色光辉时，就会放出能安抚暴躁之心的波动。",
+        "zhHant": "居住在大湖的底部。身體發出鮮豔的粉紅色光輝的同時，也會釋放安撫暴躁之心的波動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "据说牠生活在广大的湖边。被人称为最美丽的宝可梦，也被当作绘画与雕刻的对象。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "据说见过美纳斯优美的身姿后，就会把争斗的情绪忘得一干二净。",
+        "zhHant": "據說看見美納斯的美麗身姿者，會把爭鬥的心情忘得一乾二淨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "据说当人们开始争斗时，会现身自湖底，并治愈人们躁动的心。",
+        "zhHant": "據說只要人們開始鬥爭，牠就會從湖泊深處現身，安撫人們心中一切的憤恨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "世上最美的宝可梦。有着很多以美纳斯为原型的绘画和雕刻。",
+        "zhHant": "世上最美的寶可夢。有很多以美納斯為原型的畫作及雕刻。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "号称彩虹色的美丽鳞片只要从不同的方向观看，就会变化为各种颜色。",
+        "zhHant": "被稱為是虹色的美麗鱗片若是改變觀看的方向，就會變化成各種顏色。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "据说目睹了美纳斯美丽身姿的人，心中一切的愤恨都能得到抚慰。",
+        "zhHant": "據說目睹了美納斯美麗身姿的人，心中一切的憤恨都能得到撫慰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "号称彩虹色的美丽鳞片只要从不同的方向观看，就会变化为各种颜色。",
+        "zhHant": "被稱為是虹色的美麗鱗片若是改變觀看的方向，就會變化成各種顏色。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "号称彩虹色的美丽鳞片只要从不同的方向观看，就会变化为各种颜色。",
+        "zhHant": "被稱為是虹色的美麗鱗片若是改變觀看的方向，就會變化成各種顏色。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "据说见过美纳斯优美的身姿后，就会把争斗的情绪忘得一干二净。",
+        "zhHant": "據說看見美納斯的美麗身姿者，會把爭鬥的心情忘得一乾二淨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "世上最美的宝可梦。有着很多以美纳斯为原型的绘画和雕刻。",
+        "zhHant": "世上最美的寶可夢。有很多以美納斯為原型的畫作及雕刻。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "据说是最美的宝可梦。有着能安抚愤怒和憎恨之心，并平息争斗的力量。",
+        "zhHant": "據說是最美的寶可夢。有著能安撫憤怒及憎恨之心，並平息爭鬥的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "居住在大湖的湖底。身上发出鲜艳的粉红色光辉时，就会放出能安抚暴躁之心的波动。",
+        "zhHant": "居住在大湖的底部。身體發出鮮豔的粉紅色光輝的同時，也會釋放安撫暴躁之心的波動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "也被称为最美的宝可梦，一直给予许多艺术家灵感。",
+        "zhHant": "也被稱為是最美的寶可夢。一直以來為無數的藝術家提供了靈感。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "栖息在清澈的湖底。在发生战争时出现，治愈人们的心。",
+        "zhHant": "棲息在清澈的湖底。在發生戰爭時出現，治癒人們的心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "被称为最美的宝可梦，对于因喜爱丑丑鱼而培育它的训练家，好像很微妙。",
+        "zhHant": "被稱為最美的寶可夢。但就喜歡醜醜魚而培育牠的訓練家看來卻未必如此。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "栖息在很大的湖底。听说，只要看见它那美丽的样子，心里的污秽就会被清除。",
+        "zhHant": "棲息在大湖的湖底。據說只要看見牠美麗的身影，心中的污穢就會得到淨化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "也被称为最美的宝可梦，一直给予许多艺术家灵感。",
+        "zhHant": "也被稱為是最美的寶可夢。一直以來為無數的藝術家提供了靈感。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "据说目睹了美纳斯美丽身姿的人，心中一切的愤恨都能得到抚慰。",
+        "zhHant": "據說目睹了美納斯美麗身姿的人，心中一切的憤恨都能得到撫慰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "据说当人们开始争斗时，会现身自湖底，并治愈人们躁动的心。",
+        "zhHant": "據說只要人們開始鬥爭，牠就會從湖泊深處現身，安撫人們心中一切的憤恨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "世上最美的宝可梦。有着很多以美纳斯为原型的绘画和雕刻。",
+        "zhHant": "世上最美的寶可夢。有很多以美納斯為原型的畫作及雕刻。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "号称彩虹色的美丽鳞片只要从不同的方向观看，就会变化为各种颜色。",
+        "zhHant": "被稱為是虹色的美麗鱗片若是改變觀看的方向，就會變化成各種顏色。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "栖息在清澈的湖底。在发生战争时出现，治愈人们的心。",
+        "zhHant": "棲息在清澈的湖底。在發生戰爭時出現，治癒人們的心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "栖息在很大的湖底。听说，只要看见它那美丽的样子，心里的污秽就会被清除。",
+        "zhHant": "棲息在大湖的湖底。據說只要看見牠美麗的身影，心中的污穢就會得到淨化。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "丑丑鱼",
+        "sprite": "349Feebas",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "美纳斯",
+        "sprite": "350Milotic",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Beautiful",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "milotic-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "蛇行&游泳周活动",
+      "levelText": "35",
+      "originalTrainer": "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+      "games": "RS",
+      "region": "美版",
+      "period": "2003年12月25日",
+      "details": null,
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "蛇行&游泳周活动",
+        "35",
+        "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+        "RS",
+        "美版",
+        "2003年12月25日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "milotic-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "最强的美纳斯",
+      "levelText": "50",
+      "originalTrainer": "さいきょう",
+      "games": "DP",
+      "region": "日版",
+      "period": "2007年12月15日~2008年1月15日",
+      "details": "携带火焰宝珠",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "最强的美纳斯",
+        "50",
+        "さいきょう",
+        "DP",
+        "日版",
+        "2007年12月15日~2008年1月15日",
+        "携带火焰宝珠"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "milotic-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "WCS08的美纳斯",
+      "levelText": "50",
+      "originalTrainer": "WCS",
+      "games": "Pt",
+      "region": "日版",
+      "period": "2008年10月12日~2009年1月25日",
+      "details": "异色，携带火焰宝珠",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "WCS08的美纳斯",
+        "50",
+        "WCS",
+        "Pt",
+        "日版",
+        "2008年10月12日~2009年1月25日",
+        "异色，携带火焰宝珠"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "milotic-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "VGC09的美纳斯",
+      "levelText": "50",
+      "originalTrainer": "VGC09",
+      "games": "DPPt",
+      "region": "美欧版",
+      "period": "美国\n欧洲",
+      "details": "异色，携带火焰宝珠",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "VGC09的美纳斯",
+        "50",
+        "VGC09",
+        "DPPt",
+        "美欧版",
+        "美国\n欧洲",
+        "异色，携带火焰宝珠"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "milotic-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "九州列车活动的美纳斯",
+      "levelText": "50",
+      "originalTrainer": "さが，こくら，ながさき\nくまもと，させぼ，べっぷ\nみやざき，かごしま",
+      "games": "BW",
+      "region": "日版",
+      "period": "2012年4月2日~2012年4月22日",
+      "details": "有可能异色",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "九州列车活动的美纳斯",
+        "50",
+        "さが，こくら，ながさき\nくまもと，させぼ，べっぷ\nみやざき，かごしま",
+        "BW",
+        "日版",
+        "2012年4月2日~2012年4月22日",
+        "有可能异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "milotic-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "米可利的美纳斯",
+      "levelText": "58",
+      "originalTrainer": "ミクリ",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2013年8月17日~2013年8月18日",
+      "details": "携带文柚果",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "米可利的美纳斯",
+        "58",
+        "ミクリ",
+        "BWB2W2",
+        "日版",
+        "2013年8月17日~2013年8月18日",
+        "携带文柚果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "milotic-event-encounter-007",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年8月1日~2020年8月5日\n2020年8月10日~2020年8月31日",
+      "details": null,
+      "contextLabels": [
+        "水",
+        "水",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年8月1日~2020年8月5日\n2020年8月10日~2020年8月31日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "350Milotic Dream.png",
+    "350Milotic Dream 1.png",
+    "350Milotic Dream 2.png",
+    "350Milotic Dream 3.png",
+    "350Milotic Dream 4.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 95,
+      "attack": 60,
+      "defense": 79,
+      "specialAttack": 100,
+      "specialDefense": 125,
+      "speed": 81
+    },
+    "baseStatTotal": 540,
+    "abilityPool": [
+      "神奇鳞片",
+      "好胜",
+      "迷人之躯"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "美纳斯",
+    "sourceName": "0350-milotic.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

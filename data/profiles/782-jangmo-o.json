@@ -1,0 +1,247 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "jangmo-o",
+  "nationalDex": 782,
+  "pageTitle": "心鳞宝",
+  "names": {
+    "zh": "心鳞宝",
+    "ja": "ジャラコ",
+    "en": "Jangmo-o"
+  },
+  "category": "鳞片宝可梦",
+  "types": [
+    "dragon"
+  ],
+  "typeNames": [
+    "龍"
+  ],
+  "heightM": 0.6,
+  "weightKg": 29.7,
+  "abilities": [
+    {
+      "name": "防弹",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "隔音",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "防尘",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "龙"
+  ],
+  "catchRate": 45,
+  "baseExperience": 60,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "心鳞宝看起来就像是一头幼龙宝宝，它四肢着地，身上有着大小不一的鳞片，最大的鳞片位于它的头顶，一个巨大的鳞片将其的双眼隔开，鳞片呈现心形，而身体的背部也有着鳞片，就连尾巴的尾端也有鳞片，但这些鳞片是水滴状的，只有头顶的鳞片是心形的。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 55,
+      "defense": 65,
+      "specialAttack": 45,
+      "specialDefense": 45,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 300
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "敲击鳞片，传递自己的心情。在心鳞宝栖息的高山上，回荡着金属的声音。",
+        "zhHant": "透過敲擊鱗片來傳遞自己的心情。在心鱗寶棲息的高山上，迴盪著金屬的聲音。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "生活在渺无人烟的山里。心鳞宝们一边互相战斗，一边渐渐地成长。",
+        "zhHant": "生活在渺無人煙的山裡。心鱗寶們會透過和同伴間的戰鬥而逐漸成長。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "用头部的鳞片砰砰砰地敲响岩石和地面，威吓对手。也会用声音和伙伴联络。",
+        "zhHant": "會用頭部的鱗片敲擊岩石或地面來威嚇對手。也會用這種聲音和夥伴聯絡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "战斗的时候不会让敌人看到背部。因为性格勇敢，古代的战士很喜欢让它做自己的伙伴。",
+        "zhHant": "戰鬥時不會讓對手看見自己背後。因為性情勇敢，古代的戰士很喜歡讓牠做自己的夥伴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "和伙伴们互相撞击头上的鳞片，学习战斗的方法。这样做可以锻炼它们的技术和心志。",
+        "zhHant": "和夥伴們互相撞擊頭上的鱗片，學習戰鬥的方法。這樣做可以鍛鍊牠們的技術和心志。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "体毛变成了像金属一般坚硬的鳞片。通过敲击鳞片来和伙伴交流。",
+        "zhHant": "體毛變成了像金屬一般堅硬的鱗片。透過敲響鱗片來和夥伴溝通。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "头上的鳞片攻守兼备，即使面对强敌也会正面迎上，勇敢对抗。",
+        "zhHant": "頭部的鱗片能攻亦能守。面對強敵也是勇敢迎戰，不會讓對手看見自己背後。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "通过敲击鳞片的声音来和伙伴交流。聚在一起时就会非常吵。",
+        "zhHant": "會透過敲擊鱗片的聲音來與夥伴溝通。成群在一起時非常吵。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "心鳞宝",
+        "sprite": "782Jangmo-o",
+        "types": [
+          "dragon"
+        ],
+        "typeNames": [
+          "龍"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "鳞甲龙",
+        "sprite": "783Hakamo-o",
+        "types": [
+          "dragon",
+          "fighting"
+        ],
+        "typeNames": [
+          "龍",
+          "格鬥"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "杖尾鳞甲龙",
+        "sprite": "784Kommo-o",
+        "types": [
+          "dragon",
+          "fighting"
+        ],
+        "typeNames": [
+          "龍",
+          "格鬥"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 45,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "jangmo-o-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "龙属性大量出现！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年12月25日~2024年1月4日",
+      "details": null,
+      "contextLabels": [
+        "龙",
+        "龙",
+        "活动地点"
+      ],
+      "fields": [
+        "SV",
+        "龙属性大量出现！",
+        "北上乡",
+        "2023年12月25日~2024年1月4日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "782Jangmo-o Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 55,
+      "defense": 65,
+      "specialAttack": 45,
+      "specialDefense": 45,
+      "speed": 45
+    },
+    "baseStatTotal": 300,
+    "abilityPool": [
+      "防弹",
+      "隔音",
+      "防尘"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "心鳞宝",
+    "sourceName": "0782-jangmo-o.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "metapod",
+  "nationalDex": 11,
+  "pageTitle": "铁甲蛹",
+  "names": {
+    "zh": "铁甲蛹",
+    "ja": "トランセル",
+    "en": "Metapod"
+  },
+  "category": "蛹宝可梦",
+  "types": [
+    "bug"
+  ],
+  "typeNames": [
+    "虫"
+  ],
+  "heightM": 0.7,
+  "weightKg": 9.9,
+  "abilities": [
+    {
+      "name": "蜕皮",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 120,
+  "baseExperience": 72,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "铁甲蛹是绿色的虫蛹外形的宝可梦。牠的身体呈新月状，尾部分节。前端也有分节，看上去像牠的五官。背后有一个小突起。牠的眼睛经常半张半闭，眼珠是黑色的。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 20,
+      "defense": 55,
+      "specialAttack": 25,
+      "specialDefense": 25,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 205
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "虽然有坚硬的外壳，因为壳里的身体很软，所以无法抵抗强力的攻击。",
+        "zhHant": "雖然有堅硬的外殼，但因為殼裡的身體很軟，所以無法抵抗強力的攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "值得注意的是，在外壳变硬之前，如果受到强烈的冲击，里面的身体就会露出来。",
+        "zhHant": "必須注意的是，在外殼變硬之前，如果遭受到強烈的衝擊，裡面的身體就會露出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "它会让外壳变硬来保护自己。然而在遇到强烈的冲击力时，它的身体还是会被撞出来。",
+        "zhHant": "靠著堅硬無比的外殼來保護自己。然而一旦遭受到強烈衝擊，殼裡的身體就會跑出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "殼內因為正在準備進化的緣故，十分柔軟脆弱，所以盡量不要輕舉妄動。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "努力鞏固外側的殼，才能保護正在進化中柔軟脆弱的身體。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "正处于等待进化的状态。除了变硬之外什么都做不了，只能动也不动以免引来袭击。",
+        "zhHant": "正處於等待進化的狀態。除了變硬之外什麼都做不了，只能動也不動以免遭受攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "虽然有坚硬的外壳，因为壳里的身体很软，所以无法抵抗强力的攻击。",
+        "zhHant": "雖然有堅硬的外殼，但因為殼裡的身體很軟，所以無法抵抗強力的攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "值得注意的是，在外壳变硬之前，如果受到强烈的冲击，里面的身体就会露出来。",
+        "zhHant": "必須注意的是，在外殼變硬之前，如果遭受到強烈的衝擊，裡面的身體就會露出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "身体外面的壳有铁板那么硬。不怎么动是因为壳里面的柔软身体正在为进化做准备。",
+        "zhHant": "包裹身體的外殼像鐵板一般堅硬。之所以不怎麼動，是因為殼裡面的柔軟身體正在為進化做準備。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "会用钢铁般坚硬的外壳保护里面柔软的身体。在进化之前会一直默默地忍受。",
+        "zhHant": "會用鋼鐵般堅硬的外殼保護裡面柔軟的身體。在進化之前會一直默默忍耐。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "殼內因為正在準備進化的緣故，十分柔軟脆弱，所以盡量不要輕舉妄動。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "努力鞏固外側的殼，才能保護正在進化中柔軟脆弱的身體。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会用钢铁般坚硬的外壳保护里面柔软的身体。在进化之前会一直默默地忍受。",
+        "zhHant": "會用鋼鐵般堅硬的外殼保護裡面柔軟的身體。在進化之前會一直默默忍耐。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会用钢铁般坚硬的外壳保护里面柔软的身体。在进化之前会一直默默地忍受。",
+        "zhHant": "會用鋼鐵般堅硬的外殼保護裡面柔軟的身體。在進化之前會一直默默忍耐。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会用钢铁般坚硬的外壳保护里面柔软的身体。在进化之前会一直默默地忍受。",
+        "zhHant": "會用鋼鐵般堅硬的外殼保護裡面柔軟的身體。在進化之前會一直默默忍耐。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "值得注意的是，在外壳变硬之前，如果受到强烈的冲击，里面的身体就会露出来。",
+        "zhHant": "必須注意的是，在外殼變硬之前，如果遭受到強烈的衝擊，裡面的身體就會露出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "身体外面的壳有铁板那么硬。不怎么动是因为壳里面的柔软身体正在为进化做准备。",
+        "zhHant": "包裹身體的外殼像鐵板一般堅硬。之所以不怎麼動，是因為殼裡面的柔軟身體正在為進化做準備。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "壳中藏着软乎乎的身体。几乎不动是为了防止身体一不留神就露出来。",
+        "zhHant": "殼中塞滿了軟綿綿的身體。幾乎動也不動是為了防止身體在不留神時露出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "虽说坚硬，但还是虫的外壳。因为有时也会破裂，所以禁止用于激烈的战斗。",
+        "zhHant": "雖說堅硬，但還是蟲的外殼。有時還是會破裂的，所以禁止用於激烈的戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "壳里面是黏糊糊的液体。为了准备迎接进化，正在不断地更新体内的细胞。",
+        "zhHant": "殼裡面是黏糊糊的液體。為了準備迎接進化，正不斷更新全身的細胞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "外壳非常坚硬，即使受到小笃儿的啄击也能安然无恙，但壳里的身体会因晃动而流出来。",
+        "zhHant": "外殼非常堅硬，就算被小篤兒啄到也能平安無事，但殼裡的身體會因為晃動而流出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "它会让外壳变硬来保护自己。然而在遇到强烈的冲击力时，它的身体还是会被撞出来。",
+        "zhHant": "靠著堅硬無比的外殼來保護自己。然而一旦遭受到強烈衝擊，殼裡的身體就會跑出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "正处于等待进化的状态。除了变硬之外什么都做不了，只能动也不动以免引来袭击。",
+        "zhHant": "正處於等待進化的狀態。除了變硬之外什麼都做不了，只能動也不動以免遭受攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "虽然有坚硬的外壳，因为壳里的身体很软，所以无法抵抗强力的攻击。",
+        "zhHant": "雖然有堅硬的外殼，但因為殼裡的身體很軟，所以無法抵抗強力的攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会用钢铁般坚硬的外壳保护里面柔软的身体。在进化之前会一直默默地忍受。",
+        "zhHant": "會用鋼鐵般堅硬的外殼保護裡面柔軟的身體。在進化之前會一直默默忍耐。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "绿毛虫",
+        "sprite": "010Caterpie",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "虫"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "铁甲蛹",
+        "sprite": "011Metapod",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "虫"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 7,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "巴大蝶",
+        "sprite": "012Butterfree",
+        "types": [
+          "bug",
+          "flying"
+        ],
+        "typeNames": [
+          "虫",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 10,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "011Metapod Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 20,
+      "defense": 55,
+      "specialAttack": 25,
+      "specialDefense": 25,
+      "speed": 30
+    },
+    "baseStatTotal": 205,
+    "abilityPool": [
+      "蜕皮"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "铁甲蛹",
+    "sourceName": "0011-metapod.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

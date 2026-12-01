@@ -1,0 +1,350 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "steelix",
+  "nationalDex": 208,
+  "pageTitle": "大钢蛇",
+  "names": {
+    "zh": "大钢蛇",
+    "ja": "ハガネール",
+    "en": "Steelix"
+  },
+  "category": "铁蛇宝可梦",
+  "types": [
+    "steel",
+    "ground"
+  ],
+  "typeNames": [
+    "钢",
+    "地面"
+  ],
+  "heightM": 9.2,
+  "weightKg": 400,
+  "abilities": [
+    {
+      "name": "坚硬脑袋",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "结实",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "强行",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 25,
+  "baseExperience": 196,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "大钢蛇的身体是灰色的，牠的眼睛以红色为主，尾巴类似于钉子。雌性大钢蛇少了一對外牙，而且钉锥也比雄性短一些。超级大钢蛇更加巨大，在脖颈处多了一圈漂浮金属碎片，碎片分为六组，顺时针旋转着。瞳色由红色变为蓝色，嘴两侧出现了六根尖牙状突起。原本身上的三对棍状突起变成了类似于钻石一样的晶彩材质，尾尖也变成了钻石材质。而四个没有棍状突起的体节的两侧各有了一个蓝色六边环形图案。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 85,
+      "defense": 200,
+      "specialAttack": 55,
+      "specialDefense": 65,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 510
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在深层地底经过压缩的身体比钻石还要坚硬。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "据说当大岩蛇活到了１００年以上，身体的成分就会变得如同钻石一般。",
+        "zhHant": "據說當大岩蛇活到了１００年以上，身體的成分就會變得如同鑽石一般。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "覆盖全身的钢铁的碎片黏在一起， 反射出闪烁的光芒。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "在地下住得比大岩蛇还深。会朝着地球的中心挖掘，有时洞深可达１公里。",
+        "zhHant": "在地下住得比大岩蛇還深。會朝著地球的中心挖掘，有時深度可達１公里。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "据说当大岩蛇活到了１００年以上，身体的成分就会变得如同钻石一般。",
+        "zhHant": "據說當大岩蛇活到了１００年以上，身體的成分就會變得如同鑽石一般。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在深层地底经过压缩的身体比钻石还要坚硬。"
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "由地下高压和高热锻炼出来的身体比任何金属都要坚硬。",
+        "zhHant": "由地底下的高壓與高溫鍛鍊出來的身體比任何金屬都要堅硬。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "会用结实的颚咬碎岩石前进。有着即使是在漆黑的地下也能看清东西的眼睛。",
+        "zhHant": "會用結實的下顎咬碎岩石前進。有著即使是在漆黑的地底也能看見東西的眼睛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "一般认为是和泥土一起吞下的钢铁积存起来，身体才会发生变化。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在深层地底经过压缩的身体比钻石还要坚硬。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "据说当大岩蛇活到了１００年以上，身体的成分就会变得如同钻石一般。",
+        "zhHant": "據說當大岩蛇活到了１００年以上，身體的成分就會變得如同鑽石一般。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "一般认为是和泥土一起吞下的钢铁积存起来，身体才会发生变化。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "随泥土一起吞下的钢铁让身体发生了变化，变得比钻石更坚硬。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "由地下高压和高热锻炼出来的身体比任何金属都要坚硬。",
+        "zhHant": "由地底下的高壓與高溫鍛鍊出來的身體比任何金屬都要堅硬。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会用结实的颚咬碎岩石前进。有着即使是在漆黑的地下也能看清东西的眼睛。",
+        "zhHant": "會用結實的下顎咬碎岩石前進。有著即使是在漆黑的地底也能看見東西的眼睛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "在地下住得比大岩蛇还深。会朝着地球的中心挖掘，有时洞深可达１公里。",
+        "zhHant": "在地下住得比大岩蛇還深。會朝著地球的中心挖掘，有時深度可達１公里。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "据说当大岩蛇活到了１００年以上，身体的成分就会变得如同钻石一般。",
+        "zhHant": "據說當大岩蛇活到了１００年以上，身體的成分就會變得如同鑽石一般。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "人们认为它的身体是因为堆积了很多和泥土一起吞下的铁元素，才会发生变化的。",
+        "zhHant": "人們認為牠的身體是因為堆積了和泥土一起吞下的鐵質，才會發生變化的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "由地下高压和高热锻炼出来的身体比任何金属都要坚硬。",
+        "zhHant": "由地底下的高壓與高溫鍛鍊出來的身體比任何金屬都要堅硬。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "会用结实的颚咬碎岩石前进。有着即使是在漆黑的地下也能看清东西的眼睛。",
+        "zhHant": "會用結實的下顎咬碎岩石前進。有著即使是在漆黑的地底也能看見東西的眼睛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "凭借奇异的道具进化而成。全身涂满钢铁粒子，身躯极为坚硬，即便金刚石也无法伤其分毫。",
+        "zhHant": "憑藉奇異的道具進化而成。全身塗滿鋼鐵粒子，身軀極為堅硬，即便金剛石也無法傷其分毫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会用结实的颚咬碎岩石前进。有着即使是在漆黑的地下也能看清东西的眼睛。",
+        "zhHant": "會用結實的下顎咬碎岩石前進。有著即使是在漆黑的地底也能看見東西的眼睛。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "大岩蛇",
+        "sprite": "095Onix",
+        "types": [
+          "rock",
+          "ground"
+        ],
+        "typeNames": [
+          "岩石",
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "大钢蛇",
+        "sprite": "208Steelix",
+        "types": [
+          "steel",
+          "ground"
+        ],
+        "typeNames": [
+          "钢",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "steelix-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦虚拟银行的大钢蛇",
+      "levelText": "40",
+      "originalTrainer": "オメガ\nOrlando\n오메가",
+      "games": "ORAS",
+      "region": "日版",
+      "period": "2014年10月15日至今",
+      "details": "携带大钢蛇进化石",
+      "contextLabels": [
+        "钢",
+        "地面"
+      ],
+      "fields": [
+        "宝可梦虚拟银行的大钢蛇",
+        "40",
+        "オメガ\nOrlando\n오메가",
+        "ORAS",
+        "日版",
+        "2014年10月15日至今",
+        "携带大钢蛇进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "208Steelix.png",
+    "208Steelix-Mega.png",
+    "208Steelix Dream.png",
+    "208Steelix-Mega Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 85,
+      "defense": 200,
+      "specialAttack": 55,
+      "specialDefense": 65,
+      "speed": 30
+    },
+    "baseStatTotal": 510,
+    "abilityPool": [
+      "坚硬脑袋",
+      "结实",
+      "强行"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "大钢蛇",
+    "sourceName": "0208-steelix.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

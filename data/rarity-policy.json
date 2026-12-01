@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "rarityPolicy": {
+    "version": "potential-variant-v3",
+    "description": "Level, individual values, effort values, computed final stats, shiny coloring, and foil card finish produce a 0-100 potential score. Perfect IV count caps ordinary cards, while shiny and foil variants receive rarity allowances and minimum variant floors.",
+    "scoreFormula": {
+      "level": 0.3,
+      "individualValues": 0.25,
+      "effortValues": 0.1,
+      "finalStats": 0.25,
+      "shiny": 0.06,
+      "foil": 0.04
+    },
+    "normalization": {
+      "levelMinimum": 1,
+      "levelMaximum": 100,
+      "individualValueMaximum": 31,
+      "effortValueMaximumTotal": 510,
+      "finalStatTotalMinimum": 20,
+      "finalStatTotalMaximum": 720
+    },
+    "bands": [
+      {
+        "code": "C",
+        "name": "普通",
+        "rank": 0,
+        "minimumScore": 0,
+        "maximumScore": 45.499
+      },
+      {
+        "code": "R",
+        "name": "稀有",
+        "rank": 1,
+        "minimumScore": 45.5,
+        "maximumScore": 62.999
+      },
+      {
+        "code": "SR",
+        "name": "特殊稀有",
+        "rank": 2,
+        "minimumScore": 63,
+        "maximumScore": 70.499
+      },
+      {
+        "code": "SSR",
+        "name": "超稀有",
+        "rank": 3,
+        "minimumScore": 70.5,
+        "maximumScore": 75.999
+      },
+      {
+        "code": "UR",
+        "name": "究极稀有",
+        "rank": 4,
+        "minimumScore": 76,
+        "maximumScore": 80.999
+      },
+      {
+        "code": "XR",
+        "name": "极稀有",
+        "rank": 5,
+        "minimumScore": 81,
+        "maximumScore": 87.499
+      },
+      {
+        "code": "PR",
+        "name": "完美稀有",
+        "rank": 6,
+        "minimumScore": 87.5,
+        "maximumScore": 100
+      }
+    ]
+  },
+  "randomSpecimenPolicy": {
+    "level": {
+      "minimum": 1,
+      "maximum": 100,
+      "cardRange": "Random species and event encounters use the levelMin/levelMax recorded on their card-pool entry."
+    },
+    "individualValues": {
+      "minimumPerStat": 0,
+      "maximumPerStat": 31,
+      "distribution": "uniform-independent"
+    },
+    "effortValues": {
+      "minimumTotal": 0,
+      "maximumTotal": 510,
+      "step": 4,
+      "maximumPerStat": 252
+    },
+    "nature": "random-from-standard-25",
+    "ability": "random-from-species-ability-pool"
+  },
+  "fixedSpeciesSpecimenPolicy": {
+    "version": "archive-specimen-v1",
+    "levelByBaseStatTotal": [
+      {
+        "minimum": 0,
+        "maximum": 499,
+        "level": 40
+      },
+      {
+        "minimum": 500,
+        "maximum": 579,
+        "level": 50
+      },
+      {
+        "minimum": 580,
+        "maximum": 619,
+        "level": 60
+      },
+      {
+        "minimum": 620,
+        "maximum": 659,
+        "level": 70
+      },
+      {
+        "minimum": 660,
+        "maximum": 999,
+        "level": 80
+      }
+    ],
+    "individualValues": {
+      "hp": 31,
+      "attack": 31,
+      "defense": 31,
+      "specialAttack": 31,
+      "specialDefense": 31,
+      "speed": 31
+    },
+    "effortValues": {
+      "hp": 85,
+      "attack": 85,
+      "defense": 85,
+      "specialAttack": 85,
+      "specialDefense": 85,
+      "speed": 85
+    },
+    "nature": "认真",
+    "description": "Deterministic catalog specimen for legendary and mythical species. Level is selected from the scraped base-stat-total band; IVs and EVs are fixed by the archive policy. This is a product rule, not a claim that every game encounter had these exact values."
+  }
+}

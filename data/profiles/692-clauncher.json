@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "clauncher",
+  "nationalDex": 692,
+  "pageTitle": "铁臂枪虾",
+  "names": {
+    "zh": "铁臂枪虾",
+    "ja": "ウデッポウ",
+    "en": "Clauncher"
+  },
+  "category": "水枪宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 0.5,
+  "weightKg": 8.3,
+  "abilities": [
+    {
+      "name": "超级发射器",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "水中3"
+  ],
+  "catchRate": 225,
+  "baseExperience": 66,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "铁臂枪虾的一只钳子远比另一只大。牠有三对浅灰色的腿和两对蓝色尖刺钳子，每个钳子的顶部都有黑色条纹。牠有一对黄色触角，黄色眼睛。背部有三条黑色条纹，将其身体分成几个部分，底部为浅灰色。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 53,
+      "defense": 62,
+      "specialAttack": 58,
+      "specialDefense": 63,
+      "speed": 44
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 330
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "像手枪一样把压缩过的水从大大的钳子里射出，击落飞着的猎物。",
+        "zhHant": "如手槍般從巨大的鉗子裡射出壓縮過的水，擊落空中的獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "通过体内气体的爆炸，像手枪一样发射水。极近距离的话，能击碎岩石。",
+        "zhHant": "透過體內的氣體爆炸，如手槍似地發射出水。在極近距離下連岩石都能擊碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "像手枪一样把压缩过的水从大大的钳子里射出，击落飞着的猎物。",
+        "zhHant": "如手槍般從巨大的鉗子裡射出壓縮過的水，擊落空中的獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "通过体内气体的爆炸，像手枪一样发射水。极近距离的话，能击碎岩石。",
+        "zhHant": "透過體內的氣體爆炸，如手槍似地發射出水。在極近距離下連岩石都能擊碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "钳子时常会掉落，在再生之前，会悄悄地生活。钳子里面的肉非常美味哦。",
+        "zhHant": "鉗子時常會脫落，在重新長出前會偷偷摸摸地生活。鉗子裡面的肉非常美味。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "从右侧的钳子里喷出水来移动。因为平衡性很差，所以不擅长直线游泳。",
+        "zhHant": "從右邊的鉗子噴出水來移動。因為無法取得平衡，所以不擅長直線游動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "钳子就算在战斗中掉落也还会再长出来。钳子里的肉是在伽勒尔广受欢迎的珍奇美食。",
+        "zhHant": "鉗子就算在戰鬥中脫落，也會重新長出來。鉗子裡面的肉在伽勒爾是很有人氣的珍奇美食。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "通过引爆积蓄在右臂钳子中的气体，像发射子弹般将水喷射出去，击倒敌人。",
+        "zhHant": "右臂的鉗子能夠累積氣體，並且利用氣體爆炸噴射出像子彈般的水來打倒敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "从右侧的钳子里让气体爆炸来发射水。会狙击飞在空中的宝可梦。",
+        "zhHant": "在右臂的鉗子裡讓氣體爆炸來發射出水。會狙擊飛在空中的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "钳子即使脱落也会再长出来，里面的肉虽然可以食用，但由于味道太独特因此很挑喜好。",
+        "zhHant": "鉗子即使脫落也會再長出來。裡面的肉雖然可以食用，但味道過於獨特而喜惡分明。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "像手枪一样把压缩过的水从大大的钳子里射出，击落飞着的猎物。",
+        "zhHant": "如手槍般從巨大的鉗子裡射出壓縮過的水，擊落空中的獵物。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "铁臂枪虾",
+        "sprite": "692Clauncher",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "钢炮臂虾",
+        "sprite": "693Clawitzer",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 37,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "clauncher-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "平时无法见到的宝可梦大量出现！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年1月26日~2024年1月29日",
+      "details": null,
+      "contextLabels": [
+        "水",
+        "水",
+        "活动地点"
+      ],
+      "fields": [
+        "SV",
+        "平时无法见到的宝可梦大量出现！",
+        "帕底亚地区",
+        "2024年1月26日~2024年1月29日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "692Clauncher Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 53,
+      "defense": 62,
+      "specialAttack": 58,
+      "specialDefense": 63,
+      "speed": 44
+    },
+    "baseStatTotal": 330,
+    "abilityPool": [
+      "超级发射器"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "铁臂枪虾",
+    "sourceName": "0692-clauncher.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

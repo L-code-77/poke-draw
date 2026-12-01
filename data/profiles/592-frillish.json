@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "frillish",
+  "nationalDex": 592,
+  "pageTitle": "轻飘飘",
+  "names": {
+    "zh": "轻飘飘",
+    "ja": "プルリル",
+    "en": "Frillish"
+  },
+  "category": "漂浮宝可梦",
+  "types": [
+    "water",
+    "ghost"
+  ],
+  "typeNames": [
+    "水",
+    "幽灵"
+  ],
+  "heightM": 1.2,
+  "weightKg": 33,
+  "abilities": [
+    {
+      "name": "储水",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "诅咒之躯",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "湿气",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "不定形"
+  ],
+  "catchRate": 190,
+  "baseExperience": 67,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "轻飘飘有宽大的手臂，却没有下肢。它的头上有着类似皇冠的结构。薄纱般的手脚上有许多肉眼无法看到的毒针。轻飘飘是拥有性别差异的宝可梦。雄性的身體是藍色，睫毛在眼睛上方，有皺眉的嘴唇。雌性的身体是粉色，睫毛在眼睛下方，有微笑的嘴唇。",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 40,
+      "defense": 50,
+      "specialAttack": 65,
+      "specialDefense": 85,
+      "speed": 40
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 335
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "会用薄纱般的手臂缠住对手的身体不放，将其拖向海底。",
+        "zhHant": "會用薄紗般的手臂綁住獵物的身體不放，往海底下沉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "用毒将猎物麻痹后，将其带到据说在海下８０００米深的住所。",
+        "zhHant": "用毒使獵物麻痺，並將其帶往據說有８０００公尺深的深海居處。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "用薄纱般的手脚缠绕对手，使其麻痹后，就会拖到８０００米的深海捕杀。",
+        "zhHant": "用薄紗般的手腳纏住對手，讓對手麻痺之後，帶往８０００公尺深的深海加以獵殺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "用毒将猎物麻痹后，将其带到据说在海下８０００米深的住所。",
+        "zhHant": "用毒使獵物麻痺，並將其帶往據說有８０００公尺深的深海居處。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "用薄纱般的手脚缠绕对手，使其麻痹后，就会拖到８０００米的深海捕杀。",
+        "zhHant": "用薄紗般的手腳纏住對手，讓對手麻痺之後，帶往８０００公尺深的深海中殺死。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "用毒将猎物麻痹后，将其带到据说在海下８０００米深的住所。",
+        "zhHant": "用毒使獵物麻痺，並將其帶往據說有８０００公尺深的深海居處。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "用薄纱般的手脚缠绕对手，使其麻痹后，就会拖到８０００米的深海捕杀。",
+        "zhHant": "用薄紗般的手腳纏住對手，讓對手麻痺之後，帶往８０００公尺深的深海中殺死。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "会用薄纱般的手脚缠住正在游泳的猎物，将其拖入深海之中。",
+        "zhHant": "會用薄紗般的手腳纏住正在游泳的獵物，將對方拖進深海。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "为了麻痹敌人，让其溺毙，薄纱般的手脚上有许多肉眼无法看到的毒针。",
+        "zhHant": "為了讓敵人麻痺而溺斃，牠那薄紗般的手腳上長著許多肉眼看不見的毒針。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会用薄纱般的手脚缠住猎物，将对手拖进８０００米深的海中。",
+        "zhHant": "會用薄紗般的手腳纏住獵物，將對手拖進８０００公尺深的海中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "据流传至今的传说里所述，它是由沉没到海底的古代都市的居民变成的宝可梦。",
+        "zhHant": "據流傳至今的傳說所述，牠是由沉沒到海底的古代都市的居民變成的寶可夢。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "轻飘飘",
+        "sprite": "592Frillish",
+        "types": [
+          "water",
+          "ghost"
+        ],
+        "typeNames": [
+          "水",
+          "幽灵"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "胖嘟嘟",
+        "sprite": "593Jellicent",
+        "types": [
+          "water",
+          "ghost"
+        ],
+        "typeNames": [
+          "水",
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 40,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "592Frillish-Male.png",
+    "592Frillish-Female.png",
+    "592Frillish Dream.png",
+    "592Frillish-Female Dream.png",
+    "592Frillish-Male Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 40,
+      "defense": 50,
+      "specialAttack": 65,
+      "specialDefense": 85,
+      "speed": 40
+    },
+    "baseStatTotal": 335,
+    "abilityPool": [
+      "储水",
+      "诅咒之躯",
+      "湿气"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "轻飘飘",
+    "sourceName": "0592-frillish.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

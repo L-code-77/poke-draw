@@ -1,0 +1,329 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "ampharos",
+  "nationalDex": 181,
+  "pageTitle": "电龙",
+  "names": {
+    "zh": "电龙",
+    "ja": "デンリュウ",
+    "en": "Ampharos"
+  },
+  "category": "灯宝可梦",
+  "types": [
+    "electric"
+  ],
+  "typeNames": [
+    "电"
+  ],
+  "heightM": 1.4,
+  "weightKg": 61.5,
+  "abilities": [
+    {
+      "name": "静电",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "正电",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 194,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "电龙的皮肤是黄色的，尾巴和额头上有一个红色球体，腹部是白色的，牠的手是扁状的，并且只有一个脚趾，颈部耳朵与部分尾巴都有黄与黑的花纹。超级電龍长出了毛髮，尾巴上也出现了很多红色球体。",
+  "baseStats": {
+    "values": {
+      "hp": 90,
+      "attack": 75,
+      "defense": 85,
+      "specialAttack": 115,
+      "specialDefense": 90,
+      "speed": 55
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 510
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "尾巴的前端闪耀着光芒。这光能传播到很远的地方，成为迷途者的路标。",
+        "zhHant": "尾巴尖端閃耀著光輝。光輝能照射到很遠的地方，成為指引迷途者的路標。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "尾巴上的光能传到远处，因此从很早以前就被当作篝火而受到重视。",
+        "zhHant": "尾巴的亮光能傳得很遠，一直以來都被當成篝火，受到人們的重視。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "每当天色变暗，尾巴就会发出耀眼的光辉，即使是从遥远的海上也能被发现。",
+        "zhHant": "每當天色一暗，尾巴就會發出刺眼的光輝，即使是從遙遠的海上也能發現到。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "从宇宙中都能看到电龙的灯光。以前的人们会利用电龙的灯光来和远处的伙伴互相传递信号。",
+        "zhHant": "從宇宙中也能看到電龍的燈光。以前的人們會利用電龍的燈光來和遠處的夥伴互相傳遞信號。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "尾巴上的光能传到远处，因此从很早以前就被当作篝火而受到重视。",
+        "zhHant": "尾巴的亮光能傳得很遠，一直以來都被當成篝火，受到人們的重視。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "尾巴的前端闪耀着光芒。这光能传播到很远的地方，成为迷途者的路标。",
+        "zhHant": "尾巴尖端閃耀著光輝。光輝能照射到很遠的地方，成為指引迷途者的路標。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "尾巴前端闪耀着光芒。以前人们会利用这亮光来互相传递信号。",
+        "zhHant": "尾巴尖端閃耀著光輝。以前的人們會利用此亮光來互相傳遞信號。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "尾巴的前端闪耀着光芒。这光能传播到很远的地方，成为迷途者的路标。",
+        "zhHant": "尾巴尖端閃耀著光輝。光輝能照射到很遠的地方，成為指引迷途者的路標。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "尾巴上的光能传到远处，因此从很早以前就被当作篝火而受到重视。",
+        "zhHant": "尾巴的亮光能傳得很遠，一直以來都被當成篝火，受到人們的重視。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "尾巴前端闪耀着光芒。以前人们会利用这亮光来互相传递信号。",
+        "zhHant": "尾巴尖端閃耀著光輝。以前的人們會利用此亮光來互相傳遞信號。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "尾巴尖端发出的炫目光芒能够传到遥远的外国，成为海上的航标灯。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "尾巴的前端闪耀着光芒。这光能传播到很远的地方，成为迷途者的路标。",
+        "zhHant": "尾巴尖端閃耀著光輝。光輝能夠傳播到很遠的地方，成為迷途者的路標。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "尾巴的前端闪耀着光芒。这光能传播到很远的地方，成为迷途者的路标。",
+        "zhHant": "尾巴尖端閃耀著光輝。光輝能夠傳播到很遠的地方，成為迷途者的路標。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "从宇宙中都能看到电龙的灯光。以前的人们会利用电龙的灯光来和远处的伙伴互相传递信号。",
+        "zhHant": "從宇宙中也能看到電龍的燈光。以前的人們會利用電龍的燈光來和遠處的夥伴互相傳遞信號。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "尾巴上的光能传至宇宙，所以身在何处一目了然。因此它平时不会让尾巴发光。",
+        "zhHant": "尾巴發出的光能直達宇宙，讓牠的所在位置一目了然，所以牠平常不會讓尾巴發光。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "尾巴会发出很强的亮光。从以前起，它就被船员们当做路标而深受重视。",
+        "zhHant": "尾巴發出的耀眼光芒被船員們當成引路的路標，從過去就一直深受重視。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "尾巴前端闪耀着光芒。以前人们会利用这亮光来互相传递信号。",
+        "zhHant": "尾巴尖端閃耀著光輝。以前的人們會利用此亮光來互相傳遞信號。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "尾巴上的光能传到远处，因此从很早以前就被当作篝火而受到重视。",
+        "zhHant": "尾巴的亮光能傳得很遠，一直以來都被當成篝火，受到人們的重視。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "每当天色变暗，尾巴就会发出耀眼的光辉，即使是从遥远的海上也能被发现。",
+        "zhHant": "每當天色一暗，尾巴就會發出刺眼的光輝，即使是從遙遠的海上也能發現到。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "尾巴的前端闪耀着光芒。这光能传播到很远的地方，成为迷途者的路标。",
+        "zhHant": "尾巴尖端閃耀著光輝。光輝能夠傳播到很遠的地方，成為迷途者的路標。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "咩利羊",
+        "sprite": "179Mareep",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "茸茸羊",
+        "sprite": "180Flaaffy",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 15,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "电龙",
+        "sprite": "181Ampharos",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "181Ampharos.png",
+    "181Ampharos-Mega.png",
+    "181Ampharos Dream.png",
+    "181Ampharos Dream 1.png",
+    "181Ampharos Dream 2.png",
+    "181Ampharos Dream 3.png",
+    "181Ampharos Dream 4.png",
+    "181Ampharos Dream 5.png",
+    "181Ampharos Dream 6.png",
+    "181Ampharos Dream 7.png",
+    "181Ampharos Dream 8.png",
+    "181Ampharos Dream 9.png",
+    "181Ampharos Dream 10.png",
+    "181Ampharos Dream 11.png",
+    "181Ampharos Dream 12.png",
+    "181Ampharos Dream 13.png",
+    "181Ampharos Dream 14.png",
+    "181Ampharos Dream 15.png",
+    "181Ampharos Dream 16.png",
+    "181Ampharos Dream 17.png",
+    "181Ampharos Dream 18.png",
+    "181Ampharos-Mega Dream.png",
+    "181Ampharos-Mega Dream 1.png",
+    "181Ampharos-Mega Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 90,
+      "attack": 75,
+      "defense": 85,
+      "specialAttack": 115,
+      "specialDefense": 90,
+      "speed": 55
+    },
+    "baseStatTotal": 510,
+    "abilityPool": [
+      "静电",
+      "正电"
+    ],
+    "speciesTags": [
+      "mega-evolution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "电龙",
+    "sourceName": "0181-ampharos.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

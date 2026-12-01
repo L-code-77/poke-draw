@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "pansage",
+  "nationalDex": 511,
+  "pageTitle": "花椰猴",
+  "names": {
+    "zh": "花椰猴",
+    "ja": "ヤナップ",
+    "en": "Pansage"
+  },
+  "category": "草猴宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 0.6,
+  "weightKg": 10.5,
+  "abilities": [
+    {
+      "name": "贪吃鬼",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "茂盛",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 190,
+  "baseExperience": 63,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "绿",
+  "summary": "花椰猴的头顶有一个类似{{wp|花椰菜}}的茎状物，这个茎状物上面也有犹如花椰菜一般的三颗菜籽狀結構。绿色的圆臉頰兩頭是大大的扇形耳朵，下方是心形的下脸阔。淡黄色瘦小的身体延伸出一双又大又强劲的手掌。身体后方的臀部长出一条又细又长的绿色的尾巴，尾巴的末端犹如两片重叠的薄薄的小叶子，一双绿色的小脚丫撐起整個身體。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 53,
+      "defense": 48,
+      "specialAttack": 53,
+      "specialDefense": 48,
+      "speed": 64
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 316
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "栖息在森林深处的宝可梦。只要吃掉它头上长的叶子，疲劳感就会瞬间消失不见。",
+        "zhHant": "生活在蒼鬱森林中的寶可夢。吃下從牠頭上長出的葉子，疲勞就會轉眼間煙消雲散。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "会把头上的叶子分给没有精神的宝可梦。具有缓解疲劳的效果。",
+        "zhHant": "會把頭上的葉子分給沒有精神的寶可夢。葉子有消除疲勞的效果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "擅长寻找树果，有着到处搜集树果分给伙伴的善心。",
+        "zhHant": "擅長尋找樹果，有著四處收集樹果與夥伴分享的體貼之心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会把头上的叶子分给没有精神的宝可梦。具有缓解疲劳的效果。",
+        "zhHant": "會把頭上的葉子分給沒有精神的寶可夢。葉子有消除疲勞的效果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "擅长寻找树果，有着到处搜集树果分给伙伴的善心。",
+        "zhHant": "擅長尋找樹果，有著四處收集樹果與夥伴分享的體貼之心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会把头上的叶子分给没有精神的宝可梦。具有缓解疲劳的效果。",
+        "zhHant": "會把頭上的葉子分給沒有精神的寶可夢。葉子有消除疲勞的效果。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "擅长寻找树果，有着到处搜集树果分给伙伴的善心。",
+        "zhHant": "擅長尋找樹果，有著四處收集樹果與夥伴分享的體貼之心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会把头上的叶子分给没有精神的宝可梦。具有缓解疲劳的效果。",
+        "zhHant": "會把頭上的葉子分給沒有精神的寶可夢。葉子有消除疲勞的效果。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "花椰猴",
+        "sprite": "511Pansage",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "花椰猿",
+        "sprite": "512Simisage",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "pansage-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "蛋活动的花椰猴",
+      "levelText": "1",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "日美版",
+      "period": "2010年12月17日~2011年1月11日\n2011年4月27日~2011年5月31日",
+      "details": "雄性，勇敢，蛋活动赠送",
+      "contextLabels": [
+        "草"
+      ],
+      "fields": [
+        "蛋活动的花椰猴",
+        "1",
+        "主角",
+        "BW",
+        "日美版",
+        "2010年12月17日~2011年1月11日\n2011年4月27日~2011年5月31日",
+        "雄性，勇敢，蛋活动赠送"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pansage-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "发烧友俱乐部的花椰猴",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "B2W2",
+      "region": "日版",
+      "period": "2012年11月15日~2013年1月10日",
+      "details": "雄性",
+      "contextLabels": [
+        "草"
+      ],
+      "fields": [
+        "发烧友俱乐部的花椰猴",
+        "10",
+        "主角",
+        "B2W2",
+        "日版",
+        "2012年11月15日~2013年1月10日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pansage-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "天桐的花椰猴",
+      "levelText": "30",
+      "originalTrainer": "デント",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2013年8月10日~2013年9月6日",
+      "details": "雄性，认真",
+      "contextLabels": [
+        "草"
+      ],
+      "fields": [
+        "天桐的花椰猴",
+        "30",
+        "デント",
+        "BWB2W2",
+        "日版",
+        "2013年8月10日~2013年9月6日",
+        "雄性，认真"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "511Pansage Dream.png",
+    "511Pansage Dream 1.png",
+    "511Pansage Dream 2.png",
+    "511Pansage Dream 3.png",
+    "511Pansage Dream 4.png",
+    "511Pansage Dream 5.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 53,
+      "defense": 48,
+      "specialAttack": 53,
+      "specialDefense": 48,
+      "speed": 64
+    },
+    "baseStatTotal": 316,
+    "abilityPool": [
+      "贪吃鬼",
+      "茂盛"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "花椰猴",
+    "sourceName": "0511-pansage.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

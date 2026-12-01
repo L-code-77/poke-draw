@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "vanillish",
+  "nationalDex": 583,
+  "pageTitle": "多多冰",
+  "names": {
+    "zh": "多多冰",
+    "ja": "バニリッチ",
+    "en": "Vanillish"
+  },
+  "category": "冰雪宝可梦",
+  "types": [
+    "ice"
+  ],
+  "typeNames": [
+    "冰"
+  ],
+  "heightM": 1.1,
+  "weightKg": 41,
+  "abilities": [
+    {
+      "name": "冰冻之躯",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "雪隐",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "碎裂铠甲",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 120,
+  "baseExperience": 138,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "多多冰的外形类似于现实中的冰淇淋。牠的头上铺满了大量的雪，脸颊两旁都有一块冰，牠的嘴巴是呈倒半圆形的，牠身体下半部中都是蓝色的，旁边拥有两条细小的冰柱。多多冰身旁有一些寒气。",
+  "baseStats": {
+    "values": {
+      "hp": 51,
+      "attack": 65,
+      "defense": 65,
+      "specialAttack": 80,
+      "specialDefense": 75,
+      "speed": 59
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 395
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "栖息在雪山的宝可梦。在遥远过去的冰河时期迁移到了南方的土地。",
+        "zhHant": "棲息在雪山的寶可夢。在遙遠過去的冰河時期，遷徙到了南方的土地。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "製造出大量小冰粒，在敵人眼前隱藏自己的身影。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "冷却周围的空气，使之形成冰粒，冻住敌人的身体。",
+        "zhHant": "冷卻周圍的空氣並形成冰粒，凍結敵人的身體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "冷却周围的空气，使之形成冰粒，冻住敌人的身体。",
+        "zhHant": "冷卻周圍的空氣並形成冰粒，凍結敵人的身體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "栖息在雪山的宝可梦。在遥远过去的冰河时期迁移到了南方的土地。",
+        "zhHant": "棲息在雪山的寶可夢。在遙遠過去的冰河時期，遷徙到了南方的土地。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "冷却周围的空气，使之形成冰粒，冻住敌人的身体。",
+        "zhHant": "冷卻周圍的空氣並形成冰粒，凍結敵人的身體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "栖息在雪山的宝可梦。在遥远过去的冰河时期迁移到了南方的土地。",
+        "zhHant": "棲息在雪山的寶可夢。在遙遠過去的冰河時期，遷徙到了南方的土地。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "在炎热的天气里身体会融化。如果让它冻住就会恢复原状，但身体的形状会稍稍歪掉。",
+        "zhHant": "在炎熱的天氣裡身體會溶化。如果冰凍起來就會恢復原狀，但身體的形狀會稍稍歪掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "从冰河时期就已经存在了。操纵冰粒让敌人冻住后，用头锤将对方打碎。",
+        "zhHant": "從冰河時期就已經存在。操縱冰粒讓敵人凍僵後，再用頭錘將對方打碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "喷出冰粒，冻住敌人的身体。阿罗拉的多多冰整体都是小型的。",
+        "zhHant": "會噴出冰粒凍住敵人的身體。棲息在阿羅拉的多多冰整體來說體型比較小。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "从冰河时期生存下来，非常魁梧的宝可梦。特别是在炎热的地方，极受欢迎。",
+        "zhHant": "從冰河期生存下來，是非常強壯的寶可夢。在天氣炎熱的地方極受歡迎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "通过喝下干净的水来让自己的冰雪身躯成长。天气好的时候很少看到它。",
+        "zhHant": "透過喝下乾淨的水來讓自己的冰雪身軀成長。天氣好的時候很少看到牠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "性格和善，虽然会用零下１００度的冷气冻住敌人，但并不会伤及它们的性命。",
+        "zhHant": "性情和善，雖然會用零下１００度的冷氣凍住敵人，但並不會傷及牠們的性命。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "冷却周围的空气，使之形成冰粒，冻住敌人的身体。",
+        "zhHant": "冷卻周圍的空氣並形成冰粒，凍結敵人的身體。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "迷你冰",
+        "sprite": "582Vanillite",
+        "types": [
+          "ice"
+        ],
+        "typeNames": [
+          "冰"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "多多冰",
+        "sprite": "583Vanillish",
+        "types": [
+          "ice"
+        ],
+        "typeNames": [
+          "冰"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "双倍多多冰",
+        "sprite": "584Vanilluxe",
+        "types": [
+          "ice"
+        ],
+        "typeNames": [
+          "冰"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 47,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "583Vanillish Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 51,
+      "attack": 65,
+      "defense": 65,
+      "specialAttack": 80,
+      "specialDefense": 75,
+      "speed": 59
+    },
+    "baseStatTotal": 395,
+    "abilityPool": [
+      "冰冻之躯",
+      "雪隐",
+      "碎裂铠甲"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "多多冰",
+    "sourceName": "0583-vanillish.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

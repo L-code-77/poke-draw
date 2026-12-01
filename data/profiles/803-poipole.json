@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "poipole",
+  "nationalDex": 803,
+  "pageTitle": "毒贝比",
+  "names": {
+    "zh": "毒贝比",
+    "ja": "ベベノム",
+    "en": "Poipole"
+  },
+  "category": "毒针宝可梦",
+  "types": [
+    "poison"
+  ],
+  "typeNames": [
+    "毒"
+  ],
+  "heightM": 0.6,
+  "weightKg": 1.8,
+  "abilities": [
+    {
+      "name": "异兽提升",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 45,
+  "baseExperience": 189,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "紫",
+  "summary": "毒贝比存在于被奈克洛兹玛夺去了光的世界，被四颚针龙当作自己的孩子来养育。它在异世界是亲切的究极异兽，甚至能被选为踏上旅程的同伴。它会从头部的毒针朝对手喷出毒液，咯咯咯大笑。毒贝比属于感情丰富的宝可梦，据说如果与它长时间接触，它也会理解人类的语言。\n{|class=\"bd-毒 bgl-毒 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-毒 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-毒 bw-2\"|64px||class=\"bgwhite roundy bl-毒 bw-2\"|64px||class=\"bgwhite roundy bl-毒 bw-2\"|64px||class=\"bgwhite roundy bl-毒 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 67,
+      "attack": 73,
+      "defense": 67,
+      "specialAttack": 73,
+      "specialDefense": 67,
+      "speed": 73
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 420
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "在异世界是亲切的究极异兽，甚至能被选为踏上旅程的同伴。",
+        "zhHant": "在異世界是人們十分熟悉的究極異獸，有時甚至會被選為踏上旅程時的夥伴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "栖息在异世界的究极异兽。会从头部的毒针朝对手喷出毒液，咯咯咯大笑。",
+        "zhHant": "棲息在異世界的究極異獸。會從頭上的毒針朝對手噴出毒液，然後放聲大笑。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "毒贝比",
+        "sprite": "803Poipole",
+        "types": [
+          "poison"
+        ],
+        "typeNames": [
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "四颚针龙",
+        "sprite": "804Naganadel",
+        "types": [
+          "poison",
+          "dragon"
+        ],
+        "typeNames": [
+          "毒",
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Move",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "poipole-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "异色的毒贝比",
+      "levelText": "40",
+      "originalTrainer": "ウルトラ\n울트라\nUltra",
+      "games": "USUM",
+      "region": "所有版本",
+      "period": "2018年3月2日~2018年4月9日\n2018年3月31日~2018年4月2日\n2018年9月17日~2018年10月17日\n2018年9月17日~2018年10月15日",
+      "details": "异色，内敛",
+      "contextLabels": [
+        "毒"
+      ],
+      "fields": [
+        "异色的毒贝比",
+        "40",
+        "ウルトラ\n울트라\nUltra",
+        "USUM",
+        "所有版本",
+        "2018年3月2日~2018年4月9日\n2018年3月31日~2018年4月2日\n2018年9月17日~2018年10月17日\n2018年9月17日~2018年10月15日",
+        "异色，内敛"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "803Poipole Dream.png",
+    "803Poipole Dream 1.png",
+    "803Poipole Dream 2.png",
+    "803Poipole Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 67,
+      "attack": 73,
+      "defense": 67,
+      "specialAttack": 73,
+      "specialDefense": 67,
+      "speed": 73
+    },
+    "baseStatTotal": 420,
+    "abilityPool": [
+      "异兽提升"
+    ],
+    "speciesTags": [
+      "ultra-beast",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "毒贝比",
+    "sourceName": "0803-poipole.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

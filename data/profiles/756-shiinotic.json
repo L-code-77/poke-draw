@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "shiinotic",
+  "nationalDex": 756,
+  "pageTitle": "灯罩夜菇",
+  "names": {
+    "zh": "灯罩夜菇",
+    "ja": "マシェード",
+    "en": "Shiinotic"
+  },
+  "category": "发光宝可梦",
+  "types": [
+    "grass",
+    "fairy"
+  ],
+  "typeNames": [
+    "草",
+    "妖精"
+  ],
+  "heightM": 1,
+  "weightKg": 11.5,
+  "abilities": [
+    {
+      "name": "发光",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "孢子",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "雨盘",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物"
+  ],
+  "catchRate": 75,
+  "baseExperience": 142,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "灯罩夜菇是一种巨大的白色宝可梦，类似于蘑菇。牠苗条的身体和茎相似，头上有一个紫色的大蘑菇帽。牠的眼睛大而黑，外面有浅绿色半圆形的斑纹。不像牠的进化前身，牠有一个可见的嘴，牠是中型和黑色。长而细的手臂末端分成三个浅绿色的尖端，充当手指。牠的脚和圆形的下半部是粉红色的，有几个小的淡粉色肿块在中部，宛如穿着松垮的裤子。头上的蘑菇帽上有淡绿色的椭圆形斑纹和浅绿色的底面，可以照明。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 45,
+      "defense": 80,
+      "specialAttack": 90,
+      "specialDefense": 100,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 405
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "深夜前往灯罩夜菇栖息的森林是很危险的。会被怪异的光线诱惑，再也回不来了。",
+        "zhHant": "深夜前往燈罩夜菇棲息的森林是很危險的。會被怪異的光線迷惑，從此再也回不來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "喷出闪烁的孢子诱使对方睡眠。会吸取睡着了的猎物的精气。",
+        "zhHant": "會噴出閃爍的孢子讓獵物睡著，再從睡著的獵物身上吸取精氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "让猎物睡着，然后从手腕处夺走对方的生命气息。伙伴虚弱的话，就会输送生命气息给予拯救。",
+        "zhHant": "會讓獵物睡著，然後用手臂前端奪取獵物的精氣。在夥伴虛弱的時候，會輸送精氣過去拯救對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "一旦围绕着领地问题与派拉斯特展开争斗，周围就会变得到处都是孢子。",
+        "zhHant": "一旦為了爭奪地盤而與派拉斯特展開鬥爭，周圍就會變得到處都是孢子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "用孢子闪烁着的光吸引猎物，让对方睡着。会从指尖吸收精气。",
+        "zhHant": "用孢子閃爍著的光吸引獵物，讓對方睡著。會從指尖吸收精氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "如果大半夜在森林的深处看见光亮，记住千万不要接近。灯罩夜菇会让你睡着的。",
+        "zhHant": "如果半夜裡在森林的深處看見光亮，記住千萬不要接近。燈罩夜菇會讓你睡著的。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "睡睡菇",
+        "sprite": "755Morelull",
+        "types": [
+          "grass",
+          "fairy"
+        ],
+        "typeNames": [
+          "草",
+          "妖精"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "灯罩夜菇",
+        "sprite": "756Shiinotic",
+        "types": [
+          "grass",
+          "fairy"
+        ],
+        "typeNames": [
+          "草",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 24,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "756Shiinotic Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 45,
+      "defense": 80,
+      "specialAttack": 90,
+      "specialDefense": 100,
+      "speed": 30
+    },
+    "baseStatTotal": 405,
+    "abilityPool": [
+      "发光",
+      "孢子",
+      "雨盘"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "灯罩夜菇",
+    "sourceName": "0756-shiinotic.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

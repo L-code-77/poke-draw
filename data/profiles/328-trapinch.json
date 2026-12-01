@@ -1,0 +1,353 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "trapinch",
+  "nationalDex": 328,
+  "pageTitle": "大颚蚁",
+  "names": {
+    "zh": "大颚蚁",
+    "ja": "ナックラー",
+    "en": "Trapinch"
+  },
+  "category": "蚁狮宝可梦",
+  "types": [
+    "ground"
+  ],
+  "typeNames": [
+    "地面"
+  ],
+  "heightM": 0.7,
+  "weightKg": 15,
+  "abilities": [
+    {
+      "name": "怪力钳",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "沙穴",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "强行",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫",
+    "龙"
+  ],
+  "catchRate": 255,
+  "baseExperience": 73,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "大颚蚁有着大到和身体不成比例的圆圆脑袋。它有一个巨大的下颚、橙色的甲壳和四只短短的腿。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 100,
+      "defense": 45,
+      "specialAttack": 45,
+      "specialDefense": 45,
+      "speed": 10
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 290
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "会待在捣蒜钵状巢穴的底部，一动不动地持续等着猎物自己掉进来。大大的颚有着咬碎岩石的威力。",
+        "zhHant": "會待在缽狀巢穴的底部，動也不動地等著獵物自己掉進來。大大的顎有著咬碎岩石的威力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "在沙漠里建造了猎物无法逃脱的洞穴，并在洞穴里一心等着猎物的到来。即使１周不喝水，也完全没问题。",
+        "zhHant": "在沙漠裡建造了獵物無法逃脫的洞穴，並在洞穴裡不斷等待獵物的到來。即使１個星期不喝水也完全沒問題。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "牠巨大的下颚能将大岩石咬碎。由于头部很大，因此一旦颠倒的话想要再爬起来可是相当不容易的。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "栖息在干燥的沙漠里。会待在捣蒜钵状的巢穴中，一动不动地持续等着猎物出现。",
+        "zhHant": "棲息在乾燥的沙漠裡。會待在缽狀的巢穴中，動也不動地不斷等候獵物出現。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "在沙漠中筑造了捣蒜钵状的巢穴，一直在巢穴底部等待猎物陷入后掉下来。",
+        "zhHant": "會在沙漠中做出缽狀巢穴，並在巢穴底部不斷等著獵物自己陷落進來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "它在沙漠中建造的巢穴造型就像是研钵一样。一旦掉进去就再也逃不出来了。",
+        "zhHant": "牠在沙漠中建造的巢穴造型就像是研缽一樣。一旦掉進去就再也逃不出來了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "在沙漠中筑造了捣蒜钵状的巢穴，一直在巢穴底部等待猎物陷入后掉下来。",
+        "zhHant": "會在沙漠中做出缽狀巢穴，並在巢穴底部不斷等著獵物自己陷落進來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "建造了绝对无法逃脱的捣蒜钵状巢穴，并在巢穴里等着猎物自己掉进来。",
+        "zhHant": "會建造絕對無法逃脫的缽狀巢穴，並在巢穴裡等著獵物自己掉進來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "栖息在干燥的沙漠里。会待在捣蒜钵状的巢穴中，一动不动地持续等着猎物出现。",
+        "zhHant": "棲息在乾燥的沙漠裡。會待在缽狀的巢穴中，動也不動地不斷等候獵物出現。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "建造了绝对无法逃脱的捣蒜钵状巢穴，并在巢穴里等着猎物自己掉进来。",
+        "zhHant": "會建造絕對無法逃脫的缽狀巢穴，並在巢穴裡等著獵物自己掉進來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会待在捣蒜钵状巢穴的底部，一动不动地持续等着猎物自己掉进来。大大的颚有着咬碎岩石的威力。",
+        "zhHant": "會待在缽狀巢穴的底部，動也不動地等著獵物自己掉進來。大大的顎有著咬碎岩石的威力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "在沙漠里建造了猎物无法逃脱的洞穴，并在洞穴里一心等着猎物的到来。即使１周不喝水，也完全没问题。",
+        "zhHant": "在沙漠裡建造了獵物無法逃脫的洞穴，並在洞穴裡不斷等待獵物的到來。即使１個星期不喝水也完全沒問題。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "一整个星期什么都不吃也能生存。一动不动地呆在巢穴底部等待猎物的到来。",
+        "zhHant": "１整個星期什麼都不吃也能生存。總是動也不動地呆在巢穴底部等待獵物的到來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "一边用大大的颚把挡道的岩石咬碎，一边挖沙子。巢穴的形状是捣蒜钵那样的。",
+        "zhHant": "一邊用大大的顎把礙事的岩石咬碎，一邊挖沙子。巢穴的形狀就像研磨缽一樣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "颚部连岩石也能弄碎，但很重，如果翻身了，就会爬不起来。黑眼鳄会趁这个空当袭击它。",
+        "zhHant": "重量十足的下顎足以粉碎岩石，一旦身子翻過去就爬不起來，黑眼鱷會趁這個空檔襲擊牠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "制造兼有陷阱功能的巢穴，一心一意埋伏着等待猎物。到了晚上就潜回沙中睡觉。",
+        "zhHant": "會製造兼有陷阱功能的巢穴，不斷埋伏著等待獵物上門。到了夜晚就會潛進沙中睡覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "它在沙漠中建造的巢穴造型就像是研钵一样。一旦掉进去就再也逃不出来了。",
+        "zhHant": "牠在沙漠中建造的巢穴造型就像是研缽一樣。一旦掉進去就再也逃不出來了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "建造了绝对无法逃脱的捣蒜钵状巢穴，并在巢穴里等着猎物自己掉进来。",
+        "zhHant": "會建造絕對無法逃脫的缽狀巢穴，並在巢穴裡等著獵物自己掉進來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "在沙漠中筑造了捣蒜钵状的巢穴，一直在巢穴底部等待猎物陷入后掉下来。",
+        "zhHant": "會在沙漠中做出缽狀巢穴，並在巢穴底部不斷等著獵物自己陷落進來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "栖息在干燥的沙漠里。会待在捣蒜钵状的巢穴中，一动不动地持续等着猎物出现。",
+        "zhHant": "棲息在乾燥的沙漠裡。會待在缽狀的巢穴中，動也不動地不斷等候獵物出現。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "一边用大大的颚把挡道的岩石咬碎，一边挖沙子。巢穴的形状是捣蒜钵那样的。",
+        "zhHant": "一邊用大大的顎把礙事的岩石咬碎，一邊挖沙子。巢穴的形狀就像研磨缽一樣。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "大颚蚁",
+        "sprite": "328Trapinch",
+        "types": [
+          "ground"
+        ],
+        "typeNames": [
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "超音波幼虫",
+        "sprite": "329Vibrava",
+        "types": [
+          "ground",
+          "dragon"
+        ],
+        "typeNames": [
+          "地面",
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "沙漠蜻蜓",
+        "sprite": "330Flygon",
+        "types": [
+          "ground",
+          "dragon"
+        ],
+        "typeNames": [
+          "地面",
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 45,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "trapinch-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2012年龙年！蛋礼物和龙属性宝可梦 完全征服任务的宝可梦#大颚蚁|2012年龙年的大颚蚁",
+      "levelText": "1",
+      "originalTrainer": "主角",
+      "games": "BWB2W2",
+      "region": "日韩版",
+      "period": "2012年1月6日~2012年2月5日",
+      "details": "异色，蛋活动赠送",
+      "contextLabels": [
+        "地面"
+      ],
+      "fields": [
+        "2012年龙年！蛋礼物和龙属性宝可梦 完全征服任务的宝可梦#大颚蚁|2012年龙年的大颚蚁",
+        "1",
+        "主角",
+        "BWB2W2",
+        "日韩版",
+        "2012年1月6日~2012年2月5日",
+        "异色，蛋活动赠送"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "328Trapinch Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 100,
+      "defense": 45,
+      "specialAttack": 45,
+      "specialDefense": 45,
+      "speed": 10
+    },
+    "baseStatTotal": 290,
+    "abilityPool": [
+      "怪力钳",
+      "沙穴",
+      "强行"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "大颚蚁",
+    "sourceName": "0328-trapinch.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

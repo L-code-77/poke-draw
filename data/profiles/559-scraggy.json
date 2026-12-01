@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "scraggy",
+  "nationalDex": 559,
+  "pageTitle": "滑滑小子",
+  "names": {
+    "zh": "滑滑小子",
+    "ja": "ズルッグ",
+    "en": "Scraggy"
+  },
+  "category": "蜕皮宝可梦",
+  "types": [
+    "dark",
+    "fighting"
+  ],
+  "typeNames": [
+    "恶",
+    "格斗"
+  ],
+  "heightM": 0.6,
+  "weightKg": 11.8,
+  "abilities": [
+    {
+      "name": "蜕皮",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "自信过度",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "威吓",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "龙"
+  ],
+  "catchRate": 180,
+  "baseExperience": 70,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "滑滑小子是类似蜥蜴的宝可梦。牠的头部是黄色的，颈部直到腹部都是米黄色的，牠有很小的鼻子，头上有一个红色的突出物，牠腹部中有个黄色的“裤子”可以用手拉高。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 75,
+      "defense": 70,
+      "specialAttack": 35,
+      "specialDefense": 70,
+      "speed": 48
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 348
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "把皮拉到颈部，摆出防御的姿势。橡胶般有弹力的皮能减少伤害。",
+        "zhHant": "會把皮拉到頸部採取防禦姿勢。有著橡膠般彈力的皮能減少傷害。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "会突然向对上眼的对手使出头锤攻击。拥有非常坚硬的头盖骨。",
+        "zhHant": "會猛然給與牠視線交會的對手一記頭錘攻擊。擁有非常堅硬的頭蓋骨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "以结实的头盖骨自豪。会冷不防给对方一记头锤，但自己也会因为重量而站立不稳。",
+        "zhHant": "以結實的頭蓋骨為傲。有時會猛然給對方一記頭錘。但自己也會因為重量而暈頭轉向。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "把皮拉到颈部，摆出防御的姿势。橡胶般有弹力的皮能减少伤害。",
+        "zhHant": "會把皮拉到頸部採取防禦姿勢。有著橡膠般彈力的皮能減少傷害。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "以结实的头盖骨自豪。会冷不防给对方一记头锤，但自己也会因为重量而站立不稳。",
+        "zhHant": "以結實的頭蓋骨為傲。有時會猛然給對方一記頭錘。但自己也會因為重量而暈頭轉向。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "把皮拉到颈部，摆出防御的姿势。橡胶般有弹力的皮能减少伤害。",
+        "zhHant": "會把皮拉到頸部採取防禦姿勢。有著橡膠般彈力的皮能減少傷害。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "以结实的头盖骨自豪。会冷不防给对方一记头锤，但自己也会因为重量而站立不稳。",
+        "zhHant": "以結實的頭蓋骨為傲。有時會猛然給對方一記頭錘。但自己也會因為重量而暈頭轉向。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "几只为一组行动。漫无目的地到处走，会冷不丁地向视线相遇的对手施以头锤。",
+        "zhHant": "以數隻為一組來行動。會慢吞吞地走來走去，和對方視線對上時就會冷不防用頭錘撞過去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "会把松垮垮的皮使劲向上拉到脖子用来保护自己。好像皮拉得越厉害的个体，地位越高。",
+        "zhHant": "會把鬆垮垮的皮拉到脖子上來保護自己。皮越是鬆垮的滑滑小子，地位似乎就越高。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "与它视线交会是很危险的！不管对手是谁，它都会用头锤招呼，是个难搞的家伙。",
+        "zhHant": "與牠視線交會是很危險的！不管對手是誰，牠都會用頭錘招呼，是個難搞的傢伙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "用结实的皮保护身体。据说在皮伸展到极限时，它就会开始进化。",
+        "zhHant": "用結實的皮保護身體。據說在皮伸展到極限時，牠就會開始進化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会把松垮垮的皮使劲向上拉到脖子用来保护自己。好像皮拉得越厉害的个体，地位越高。",
+        "zhHant": "會把鬆垮垮的皮拉到脖子上來保護自己。皮越是鬆垮的滑滑小子，地位似乎就越高。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会突然向对上眼的对手使出头锤攻击。拥有非常坚硬的头盖骨。",
+        "zhHant": "會猛然給與牠視線交會的對手一記頭錘攻擊。擁有非常堅硬的頭蓋骨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "把皮拉到颈部，摆出防御的姿势。橡胶般有弹力的皮能减少伤害。",
+        "zhHant": "會把皮拉到頸部採取防禦姿勢。有著橡膠般彈力的皮能減少傷害。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "滑滑小子",
+        "sprite": "559Scraggy",
+        "types": [
+          "dark",
+          "fighting"
+        ],
+        "typeNames": [
+          "恶",
+          "格斗"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "头巾混混",
+        "sprite": "560Scrafty",
+        "types": [
+          "dark",
+          "fighting"
+        ],
+        "typeNames": [
+          "恶",
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 39,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "scraggy-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "小智的滑滑小子",
+      "levelText": "1",
+      "originalTrainer": "サトシ",
+      "games": "BW",
+      "region": "日版",
+      "period": "2011年1月28日~2011年2月10日",
+      "details": "雄性，固执，携带力量头带",
+      "contextLabels": [
+        "恶",
+        "格斗"
+      ],
+      "fields": [
+        "小智的滑滑小子",
+        "1",
+        "サトシ",
+        "BW",
+        "日版",
+        "2011年1月28日~2011年2月10日",
+        "雄性，固执，携带力量头带"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "559Scraggy Dream.png",
+    "559Scraggy Dream 1.png",
+    "559Scraggy Dream 2.png",
+    "559Scraggy Dream 3.png",
+    "559Scraggy Dream 4.png",
+    "559Scraggy Dream 5.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 75,
+      "defense": 70,
+      "specialAttack": 35,
+      "specialDefense": 70,
+      "speed": 48
+    },
+    "baseStatTotal": 348,
+    "abilityPool": [
+      "蜕皮",
+      "自信过度",
+      "威吓"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "滑滑小子",
+    "sourceName": "0559-scraggy.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "starly",
+  "nationalDex": 396,
+  "pageTitle": "姆克儿",
+  "names": {
+    "zh": "姆克儿",
+    "ja": "ムックル",
+    "en": "Starly"
+  },
+  "category": "椋鸟宝可梦",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "typeNames": [
+    "一般",
+    "飞行"
+  ],
+  "heightM": 0.3,
+  "weightKg": 2,
+  "abilities": [
+    {
+      "name": "锐利目光",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "捨身",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 255,
+  "baseExperience": 56,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "姆克儿外形像一只灰色的小鸟。牠的腹部是浅灰色，还有一个白色的圆形斑点，牠的前额也有一个斑点，但雌性前额的斑点更小。它的身体非常圆润，有着黑白颜色相间的尾羽。它的喙上长下短，上半部分尖端是黑色的。它有着不太锐利的爪子，头部有着翘起的羽毛。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 55,
+      "defense": 30,
+      "specialAttack": 30,
+      "specialDefense": 30,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 245
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "会很多只一起群体行动。虽然身体很小，但拍打翅膀的力量非常强。",
+        "zhHant": "會多隻一起群體行動。雖然身體很小，但拍打翅膀的力量非常強。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "平时过着群体生活，当仅有１只在的时候就会变得很不起眼。叫声非常吵闹。",
+        "zhHant": "平時都是群體生活，一旦單獨行動就會變得毫不起眼。叫聲非常吵鬧。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "会成群结队来弥补单枪匹马的弱小，然而群体一旦变大又会起争执。",
+        "zhHant": "會成群結隊來互補單獨１隻時的弱小，然而群體一旦變大卻又會起爭執。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "以庞大的群体在山野间飞来飞去，追捕虫宝可梦。叫声非常吵闹。",
+        "zhHant": "為了獵捕蟲寶可夢，以龐大的群體在山野間飛來飛去。叫聲非常吵鬧。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会成群结队来弥补单枪匹马的弱小，然而群体一旦变大又会起争执。",
+        "zhHant": "會成群結隊來互補單獨１隻時的弱小，然而群體一旦變大卻又會起爭執。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会成群结队来弥补单枪匹马的弱小，然而群体一旦变大又会起争执。",
+        "zhHant": "會成群結隊來互補單獨１隻時的弱小，然而群體一旦變大卻又會起爭執。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会很多只一起群体行动。虽然身体很小，但拍打翅膀的力量非常强。",
+        "zhHant": "會多隻一起群體行動。雖然身體很小，但拍打翅膀的力量非常強。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "以庞大的群体在山野间飞来飞去，追捕虫宝可梦。叫声非常吵闹。",
+        "zhHant": "為了獵捕蟲寶可夢，以龐大的群體在山野間飛來飛去。叫聲非常吵鬧。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会很多只一起群体行动。虽然身体很小，但拍打翅膀的力量非常强。",
+        "zhHant": "會多隻一起群體行動。雖然身體很小，但拍打翅膀的力量非常強。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "以庞大的群体在山野间飞来飞去，追捕虫宝可梦。叫声非常吵闹。",
+        "zhHant": "為了獵捕蟲寶可夢，以龐大的群體在山野間飛來飛去。叫聲非常吵鬧。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "会很多只一起群体行动。虽然身体很小，但拍打翅膀的力量非常强。",
+        "zhHant": "會多隻一起群體行動。雖然身體很小，但拍打翅膀的力量非常強。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "平时过着群体生活，当仅有１只在的时候就会变得很不起眼。叫声非常吵闹。",
+        "zhHant": "平時都是群體生活，一旦單獨行動就會變得毫不起眼。叫聲非常吵鬧。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "在山野中成群生活，叫声聒噪吵杂。身躯虽小但翅膀十分有力。要是被它的翅膀打到，会整整痛上一个星期。",
+        "zhHant": "在山野中成群生活，叫聲聒噪吵雜。身軀雖小但翅膀十分有力。要是被牠的翅膀打到，可是會整整痛上一個星期。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "以庞大的群体在山野间飞来飞去，追捕虫宝可梦。叫声非常吵闹。",
+        "zhHant": "為了獵捕蟲寶可夢，以龐大的群體在山野間飛來飛去。叫聲非常吵鬧。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会成群结队来弥补单枪匹马的弱小，然而群体一旦变大又会起争执。",
+        "zhHant": "會成群結隊來互補單獨１隻時的弱小，然而群體一旦變大卻又會起爭執。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会很多只一起群体行动。虽然身体很小，但拍打翅膀的力量非常强。",
+        "zhHant": "會多隻一起群體行動。雖然身體很小，但拍打翅膀的力量非常強。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "姆克儿",
+        "sprite": "396Starly",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "姆克鸟",
+        "sprite": "397Staravia",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 14,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "姆克鹰",
+        "sprite": "398Staraptor",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 34,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "starly-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦发烧友俱乐部的姆克儿",
+      "levelText": "1",
+      "originalTrainer": "だいすき",
+      "games": "DP",
+      "region": "日版",
+      "period": "2008年2月21日",
+      "details": "雄性",
+      "contextLabels": [
+        "一般",
+        "飞行"
+      ],
+      "fields": [
+        "宝可梦发烧友俱乐部的姆克儿",
+        "1",
+        "だいすき",
+        "DP",
+        "日版",
+        "2008年2月21日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "396Starly Dream.png",
+    "396Starly Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 55,
+      "defense": 30,
+      "specialAttack": 30,
+      "specialDefense": 30,
+      "speed": 60
+    },
+    "baseStatTotal": 245,
+    "abilityPool": [
+      "锐利目光",
+      "捨身"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "姆克儿",
+    "sourceName": "0396-starly.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

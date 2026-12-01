@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "kyogre",
+  "nationalDex": 382,
+  "pageTitle": "盖欧卡",
+  "names": {
+    "zh": "盖欧卡",
+    "ja": "カイオーガ",
+    "en": "Kyogre"
+  },
+  "category": "海底宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 4.5,
+  "weightKg": 352,
+  "abilities": [
+    {
+      "name": "降雨",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": 218,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "蓝",
+  "summary": "盖欧卡是一种类似鲸鱼的宝可梦。它长有两只巨大的胸鳍，各鳍鳍尖长有四个白色的方形结构。盖欧卡的躯体呈深蓝色，下巴白色并有两个白色的尖状物突出。在盖欧卡的双眼上方，有两个白色椭圆形的斑点。在盖欧卡的下巴、眼睛、鳍的背部和躯干上有红色的条纹。在盖欧卡能量充盈的时候，这些条纹会放出光芒。盖欧卡的尾部分裂成四条条带状的结构，内侧的条带比外侧的条带小。盖欧卡的眼睛较小，呈现黄色，眼白漆黑。原始盖欧卡身体变得半透明，从内部发出黄色的光，在其前额以及翅膀状的鳍有类似“α”的图标样式，这个图样也出现在{{i|靛蓝色宝珠}}上。",
+  "baseStats": {
+    "values": {
+      "hp": 100,
+      "attack": 100,
+      "defense": 90,
+      "specialAttack": 150,
+      "specialDefense": 140,
+      "speed": 90
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 670
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "盖欧卡拥有生成足以掩盖整个天空的庞大雨云，并引发瓢泼大雨的力量。这只宝可梦曾拯救过饱受干日照害的人们。"
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "盖欧卡在神话中被称作以瓢泼大雨和汹涌巨浪淹没陆地来扩张海洋的宝可梦。牠在和固拉多殊死战斗之后就陷入了沉睡。"
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "以海洋的创造者在神话中登场。长年以来与固拉多交战之后，便在海底的底层进入沉睡。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "据说会通过降下大雨来扩大海洋的宝可梦。具有操控水的力量。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "据说能用下大雨的能力扩张海洋。一直沉睡在海沟的底部。",
+        "zhHant": "據說會用降下大雨的能力擴張海洋。一直沉睡在海溝的底部。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "神话中的宝可梦，它用大雨和大海啸扩张海洋。曾与固拉多激烈交战。",
+        "zhHant": "用大雨和大海嘯擴張海洋的神話中的寶可夢。曾與固拉多激烈交戰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "据说能用下大雨的能力扩张海洋。一直沉睡在海沟的底部。",
+        "zhHant": "據說會用降下大雨的能力擴張海洋。一直沉睡在海溝的底部。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "据说能用下大雨的能力扩张海洋。一直沉睡在海沟的底部。",
+        "zhHant": "據說會用降下大雨的能力擴張海洋。一直沉睡在海溝的底部。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "神话中的宝可梦，它用大雨和大海啸扩张海洋。曾与固拉多激烈交战。",
+        "zhHant": "用大雨和大海嘯擴張海洋的神話中的寶可夢。曾與固拉多激烈交戰。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "据说能用下大雨的能力扩张海洋。一直沉睡在海沟的底部。",
+        "zhHant": "據說會用降下大雨的能力擴張海洋。一直沉睡在海溝的底部。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "通过自然的能量进行原始回归，恢复原本的样子。其力量可以呼风唤雨扩张海洋。",
+        "zhHant": "利用自然能量進行原始回歸，回到了原本的樣子。擁有呼風喚雨擴張海洋的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "该宝可梦据说是海洋的化身。传说，为了寻求自然的能量，它曾不断与固拉多争斗。",
+        "zhHant": "據說是海洋化身的寶可夢。傳說中為了尋求自然的能量，牠曾不斷與固拉多爭鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "据说能用下大雨的能力扩张海洋。一直沉睡在海沟的底部。",
+        "zhHant": "據說會用降下大雨的能力擴張海洋。一直沉睡在海溝的底部。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "神话中的宝可梦，它用大雨和大海啸扩张海洋。曾与固拉多激烈交战。",
+        "zhHant": "用大雨和大海嘯擴張海洋的神話中的寶可夢。曾與固拉多激烈交戰。",
+        "plain": "（原始回归）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "盖欧卡",
+        "sprite": "382Kyogre",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "kyogre-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "福冈ＰＣ中心的盖欧卡",
+      "levelText": "80",
+      "originalTrainer": "フクオカ",
+      "games": "BW",
+      "region": "日版",
+      "period": "2012年4月16日~2015年5月6日",
+      "details": "有可能异色",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "福冈ＰＣ中心的盖欧卡",
+        "80",
+        "フクオカ",
+        "BW",
+        "日版",
+        "2012年4月16日~2015年5月6日",
+        "有可能异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "kyogre-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "红宝石／蓝宝石十周年的盖欧卡",
+      "levelText": "100",
+      "originalTrainer": "サファイア",
+      "games": "W2",
+      "region": "日版",
+      "period": "2012年11月21日~2013年1月10日",
+      "details": "携带水之宝石",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "红宝石／蓝宝石十周年的盖欧卡",
+        "100",
+        "サファイア",
+        "W2",
+        "日版",
+        "2012年11月21日~2013年1月10日",
+        "携带水之宝石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "kyogre-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "电影院的盖欧卡",
+      "levelText": "100",
+      "originalTrainer": "デセルシティ\n데세르시티",
+      "games": "XYORAS",
+      "region": "日韩版",
+      "period": "日本\n韩国",
+      "details": "携带讲究围巾",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "电影院的盖欧卡",
+        "100",
+        "デセルシティ\n데세르시티",
+        "XYORAS",
+        "日韩版",
+        "日本\n韩国",
+        "携带讲究围巾"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "kyogre-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "异色的盖欧卡",
+      "levelText": "60",
+      "originalTrainer": "ウルトラ",
+      "games": "US",
+      "region": "所有版本",
+      "period": "2018年1月13日~2018年3月19日\n2018年1月27日~2018年1月28日\n2018年2月14日~2018年3月14日",
+      "details": "异色",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "异色的盖欧卡",
+        "60",
+        "ウルトラ",
+        "US",
+        "所有版本",
+        "2018年1月13日~2018年3月19日\n2018年1月27日~2018年1月28日\n2018年2月14日~2018年3月14日",
+        "异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "kyogre-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2018年传说的盖欧卡",
+      "levelText": "60S\n100US",
+      "originalTrainer": "2018 Legends\nLégendes2018\nLegenden2018\nLeggende2018\nLeyendas2018",
+      "games": "SUS",
+      "region": "所有版本",
+      "period": "2018年8月3日~2018年11月28日",
+      "details": "携带金色王冠US",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "2018年传说的盖欧卡",
+        "60S\n100US",
+        "2018 Legends\nLégendes2018\nLegenden2018\nLeggende2018\nLeyendas2018",
+        "SUS",
+        "所有版本",
+        "2018年8月3日~2018年11月28日",
+        "携带金色王冠US"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "382Kyogre.png",
+    "382Kyogre-Primal.png",
+    "382Kyogre Dream.png",
+    "382Kyogre Dream 1.png",
+    "382Kyogre Dream 2.png",
+    "382Kyogre Dream 3.png",
+    "382Kyogre Dream 4.png",
+    "382Kyogre Dream 5.png",
+    "382Kyogre-Primal Dream.png",
+    "382Kyogre-Primal Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 100,
+      "attack": 100,
+      "defense": 90,
+      "specialAttack": 150,
+      "specialDefense": 140,
+      "speed": 90
+    },
+    "baseStatTotal": 670,
+    "abilityPool": [
+      "降雨"
+    ],
+    "speciesTags": [
+      "legendary",
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "盖欧卡",
+    "sourceName": "0382-kyogre.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,747 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "dragonite",
+  "nationalDex": 149,
+  "pageTitle": "快龙",
+  "names": {
+    "zh": "快龙",
+    "ja": "カイリュー",
+    "en": "Dragonite"
+  },
+  "category": "龙宝可梦",
+  "types": [
+    "dragon",
+    "flying"
+  ],
+  "typeNames": [
+    "龙",
+    "飞行"
+  ],
+  "heightM": 2.2,
+  "weightKg": 210,
+  "abilities": [
+    {
+      "name": "精神力",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "多重鳞片",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "龙"
+  ],
+  "catchRate": 45,
+  "baseExperience": 218,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "快龙是一种双足行走的龙宝可梦，通体橘黄。快龙的眼睛大而灰，口鼻圆滑，鼻孔小。在其头部顶端有两根长而细的触角和一只小角。快龙带有条纹的腹部呈奶油色，并一直延伸到长尾的尖端。 快龙粗壮的四肢末端各有三只爪子。它的腿部与身体的结合处界限分明，但臂与身体的连接处却十分光滑。快龙的翅膀相较其躯体显得很小，长有翼膜，可以将其托上天空。",
+  "baseStats": {
+    "values": {
+      "hp": 91,
+      "attack": 134,
+      "defense": 95,
+      "specialAttack": 100,
+      "specialDefense": 100,
+      "speed": 80
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 600
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "体型很大，能在空中飞行。大约只需１６小时就能绕地球１周。",
+        "zhHant": "體型很大，能在空中飛行。只需大約１６小時就能繞地球１週。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "极为罕见的海中宝可梦。据说智力可以和人类匹敌。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "据说它生活在无垠大海的某个地方，靠飞行来移动。但这也只是一个传言罢了。",
+        "zhHant": "有人說牠棲息在廣大海洋的某處，以飛行的方式來移動，但這就只是傳聞而已。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "据说为了救助在海中溺水的人，一直在浩瀚的大海上飞来飞去。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "凭借着了不起的体格，在狂暴的海上无畏地自由飞来飞去的海之化身。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "在广阔大海的某处，似乎存在着只有快龙群居的岛。",
+        "zhHant": "在廣大海洋的某處，似乎存在著只群居著快龍的島。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "用１６小时就能绕地球１周。如果发现有在暴风雨中遇难的船只，就会将其引导到陆地边上的善良的宝可梦。",
+        "zhHant": "只需１６小時就能繞地球１圈。如果發現在暴風雨中遇難的船隻，就會將其引導到陸地的善良寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "体型很大，能在空中飞行。大约只需１６小时就能绕地球１周。",
+        "zhHant": "體型很大，能在空中飛行。只需大約１６小時就能繞地球１週。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "极为罕见的海中宝可梦。据说智力可以和人类匹敌。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "据说它的住处就在这广阔大海的某处。会将遇难的船只引导到陆地边上。",
+        "zhHant": "據說牠的住處就在廣闊大海的某處。會將遇難的船隻引導到岸邊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "据说为了救助在海中溺水的人，一直在浩瀚的大海上飞来飞去。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "凭借着了不起的体格，在狂暴的海上无畏地自由飞来飞去的海之化身。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "据说它的住处就在这广阔大海的某处。会将遇难的船只引导到陆地边上。",
+        "zhHant": "據說牠的住處就在廣闊大海的某處。會將遇難的船隻引導到岸邊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "据说它的住处就在这广阔大海的某处。会将遇难的船只引导到陆地边上。",
+        "zhHant": "據說牠的住處就在廣闊大海的某處。會將遇難的船隻引導到岸邊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "体型很大，能在空中飞行。大约只需１６小时就能绕地球１周。",
+        "zhHant": "體型很大，能在空中飛行。只需大約１６小時就能繞地球１週。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "据说它的住处就在这广阔大海的某处。会将遇难的船只引导到陆地边上。",
+        "zhHant": "據說牠的住處就在廣闊大海的某處。會將遇難的船隻引導到岸邊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "用１６小时就能绕地球１周。如果发现有在暴风雨中遇难的船只，就会将其引导到陆地边上的善良的宝可梦。",
+        "zhHant": "只需１６小時就能繞地球１圈。如果發現在暴風雨中遇難的船隻，就會將其引導到陸地的善良寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "遇难得救的男人被带去的那个孤岛，是曾属于快龙的乐园。",
+        "zhHant": "遇難的男人獲救後被帶去的孤島是只屬於快龍的樂園。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "平常都是非常稳重的，但如果触碰到了它的逆鳞，就会不毁灭一切不罢休。",
+        "zhHant": "一般都是非常穩重的，但如果觸碰到了牠的逆鱗，牠將毀滅一切才肯罷休。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "即便是狂风暴雨的海上，它也能波澜不惊地飞过。目睹过它那身姿的船长称其为大海的化身。",
+        "zhHant": "能輕描淡寫地飛越驚濤駭浪，目睹這個景象的船長稱呼牠為大海的化身。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "心地善良的宝可梦，经常能听到它救助了在海里溺水的人或宝可梦的消息。",
+        "zhHant": "心地善良的寶可夢。經常能聽見牠在海上救了溺水的人或寶可夢的消息。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "据说它生活在无垠大海的某个地方，靠飞行来移动。但这也只是一个传言罢了。",
+        "zhHant": "有人說牠棲息在廣大海洋的某處，以飛行的方式來移動，但這就只是傳聞而已。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "只要发现溺水的人和宝可梦，就忍不住要去救助。是心地善良的宝可梦。",
+        "zhHant": "心地善良的寶可夢。只要發現溺水的人或寶可夢，就會忍不住去救助對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "被称为大海的化身。很多船都会把快龙的雕像设置在船头。",
+        "zhHant": "人們稱牠為大海的化身。有許多船會在船頭設置快龍的雕像。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "据说它的住处就在这广阔大海的某处。会将遇难的船只引导到陆地边上。",
+        "zhHant": "據說牠的住處就在廣闊大海的某處。會將遇難的船隻引導到岸邊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "在广阔大海的某处，似乎存在着只有快龙群居的岛。",
+        "zhHant": "在廣大海洋的某處，似乎存在著只群居著快龍的島。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "体型很大，能在空中飞行。大约只需１６小时就能绕地球１周。",
+        "zhHant": "體型很大，能在空中飛行。只需大約１６小時就能繞地球１週。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "据说它的住处就在这广阔大海的某处。会将遇难的船只引导到陆地边上。",
+        "zhHant": "據說牠的住處就在廣闊大海的某處。會將遇難的船隻引導到岸邊。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "迷你龙",
+        "sprite": "147Dratini",
+        "types": [
+          "dragon"
+        ],
+        "typeNames": [
+          "龙"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "哈克龙",
+        "sprite": "148Dragonair",
+        "types": [
+          "dragon"
+        ],
+        "typeNames": [
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "快龙",
+        "sprite": "149Dragonite",
+        "types": [
+          "dragon",
+          "flying"
+        ],
+        "typeNames": [
+          "龙",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 55,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "dragonite-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "10周年的快龙",
+      "levelText": "70",
+      "originalTrainer": "10 ANIV",
+      "games": "RSEFRLG",
+      "region": "美版",
+      "period": "2006年2月25日~2006年6月13日\n2006年8月8日",
+      "details": null,
+      "contextLabels": [
+        "龙",
+        "飞行"
+      ],
+      "fields": [
+        "10周年的快龙",
+        "70",
+        "10 ANIV",
+        "RSEFRLG",
+        "美版",
+        "2006年2月25日~2006年6月13日\n2006年8月8日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "dragonite-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "最强宝可梦活动的快龙",
+      "levelText": "50",
+      "originalTrainer": "さいきょう",
+      "games": "DP",
+      "region": "日版",
+      "period": "2008年1月15日~2008年2月14日",
+      "details": "雄性，携带番荔果",
+      "contextLabels": [
+        "龙",
+        "飞行"
+      ],
+      "fields": [
+        "最强宝可梦活动的快龙",
+        "50",
+        "さいきょう",
+        "DP",
+        "日版",
+        "2008年1月15日~2008年2月14日",
+        "雄性，携带番荔果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "dragonite-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "玩具反斗城的快龙",
+      "levelText": "50",
+      "originalTrainer": "TRU",
+      "games": "DP",
+      "region": "美版",
+      "period": "2008年11月8日~2008年11月9日",
+      "details": "雄性，携带番荔果",
+      "contextLabels": [
+        "龙",
+        "飞行"
+      ],
+      "fields": [
+        "玩具反斗城的快龙",
+        "50",
+        "TRU",
+        "DP",
+        "美版",
+        "2008年11月8日~2008年11月9日",
+        "雄性，携带番荔果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "dragonite-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "最强宝可梦活动单打的快龙",
+      "levelText": "100",
+      "originalTrainer": "ＰＣ",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2012年9月15日~2012年10月27日",
+      "details": "雄性，携带木子果",
+      "contextLabels": [
+        "龙",
+        "飞行"
+      ],
+      "fields": [
+        "最强宝可梦活动单打的快龙",
+        "100",
+        "ＰＣ",
+        "BWB2W2",
+        "日版",
+        "2012年9月15日~2012年10月27日",
+        "雄性，携带木子果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "dragonite-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "艾莉丝的快龙",
+      "levelText": "55",
+      "originalTrainer": "主角",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2013年3月14日~2013年3月25日",
+      "details": "雄性，多重鱗片，连入之森捕捉",
+      "contextLabels": [
+        "龙",
+        "飞行"
+      ],
+      "fields": [
+        "艾莉丝的快龙",
+        "55",
+        "主角",
+        "BWB2W2",
+        "日版",
+        "2013年3月14日~2013年3月25日",
+        "雄性，多重鱗片，连入之森捕捉"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "dragonite-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦联盟雷文道馆的快龙",
+      "levelText": "55",
+      "originalTrainer": "主角",
+      "games": "BWB2W2",
+      "region": "欧美版",
+      "period": "2013年4月2日~2013年6月27日",
+      "details": "雄性，多重鱗片，连入之森捕捉",
+      "contextLabels": [
+        "龙",
+        "飞行"
+      ],
+      "fields": [
+        "宝可梦联盟雷文道馆的快龙",
+        "55",
+        "主角",
+        "BWB2W2",
+        "欧美版",
+        "2013年4月2日~2013年6月27日",
+        "雄性，多重鱗片，连入之森捕捉"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "dragonite-gift-007",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "阿渡的快龙",
+      "levelText": "50",
+      "originalTrainer": "ワタル",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2013年8月17日~2013年8月18日",
+      "details": "雄性",
+      "contextLabels": [
+        "龙",
+        "飞行"
+      ],
+      "fields": [
+        "阿渡的快龙",
+        "50",
+        "ワタル",
+        "BWB2W2",
+        "日版",
+        "2013年8月17日~2013年8月18日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "dragonite-gift-008",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "咆哮九天的快龙",
+      "levelText": "55",
+      "originalTrainer": "JUN2015",
+      "games": "ORAS",
+      "region": "美版",
+      "period": "2015年6月22日~2015年7月12日",
+      "details": "雄性，携带木子果",
+      "contextLabels": [
+        "龙",
+        "飞行"
+      ],
+      "fields": [
+        "咆哮九天的快龙",
+        "55",
+        "JUN2015",
+        "ORAS",
+        "美版",
+        "2015年6月22日~2015年7月12日",
+        "雄性，携带木子果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "dragonite-gift-009",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "阿渡的快龙",
+      "levelText": "62",
+      "originalTrainer": "ワタル\nLance\nPeter\nSiegfried\n목호",
+      "games": "ORAS",
+      "region": "所有版本",
+      "period": "2016年3月15日~2016年4月27日",
+      "details": "雄性，屏障",
+      "contextLabels": [
+        "龙",
+        "飞行"
+      ],
+      "fields": [
+        "阿渡的快龙",
+        "62",
+        "ワタル\nLance\nPeter\nSiegfried\n목호",
+        "ORAS",
+        "所有版本",
+        "2016年3月15日~2016年4月27日",
+        "雄性，屏障"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "dragonite-gift-010",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "小智的快龙",
+      "levelText": "80",
+      "originalTrainer": "サトシ",
+      "games": "SWSH",
+      "region": "所有版本",
+      "period": "2022年8月26日~2022年9月8日",
+      "details": "雌性，爽朗",
+      "contextLabels": [
+        "龙",
+        "飞行"
+      ],
+      "fields": [
+        "小智的快龙",
+        "80",
+        "サトシ",
+        "SWSH",
+        "所有版本",
+        "2022年8月26日~2022年9月8日",
+        "雌性，爽朗"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "dragonite-gift-011",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "抢先下载特典的快龙",
+      "levelText": "--",
+      "originalTrainer": "Champions",
+      "games": "所有版本",
+      "region": "2026年4月8日~2026年8月31日",
+      "period": "雄性，内敛",
+      "details": null,
+      "contextLabels": [
+        "龙",
+        "飞行"
+      ],
+      "fields": [
+        "抢先下载特典的快龙",
+        "--",
+        "Champions",
+        "所有版本",
+        "2026年4月8日~2026年8月31日",
+        "雄性，内敛"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "dragonite-event-encounter-012",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的快龙",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年8月23日~2024年9月2日\n2026年9月25日～2026年10月2日",
+      "details": "雄性，勇敢，精神力\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "龙",
+        "飞行"
+      ],
+      "fields": [
+        "SV",
+        "最强的快龙",
+        "一般",
+        "2024年8月23日~2024年9月2日\n2026年9月25日～2026年10月2日",
+        "雄性，勇敢，精神力\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "149Dragonite.png",
+    "149Dragonite-Mega.png",
+    "149Dragonite Dream.png",
+    "149Dragonite Dream 1.png",
+    "149Dragonite Dream 2.png",
+    "149Dragonite Dream 3.png",
+    "149Dragonite Dream 4.png",
+    "149Dragonite Dream 5.png",
+    "149Dragonite Dream 6.png",
+    "149Dragonite Dream 7.png",
+    "149Dragonite Dream 8.png",
+    "149Dragonite Dream 9.png",
+    "149Dragonite Dream 10.png",
+    "149Dragonite Dream 11.png",
+    "149Dragonite Dream 12.png",
+    "149Dragonite Dream 13.png",
+    "149Dragonite Dream 14.png",
+    "149Dragonite Dream 15.png",
+    "149Dragonite Dream 16.png",
+    "149Dragonite Dream 17.png",
+    "149Dragonite Dream 18.png",
+    "149Dragonite Dream 19.png",
+    "149Dragonite Dream 20.png",
+    "149Dragonite Dream 21.png",
+    "149Dragonite-Mega Dream.png",
+    "149Dragonite-Mega Dream 1.png",
+    "149Dragonite-Mega Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 91,
+      "attack": 134,
+      "defense": 95,
+      "specialAttack": 100,
+      "specialDefense": 100,
+      "speed": 80
+    },
+    "baseStatTotal": 600,
+    "abilityPool": [
+      "精神力",
+      "多重鳞片"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "pseudo-legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "快龙",
+    "sourceName": "0149-dragonite.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

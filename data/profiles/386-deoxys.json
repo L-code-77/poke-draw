@@ -1,0 +1,463 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "deoxys",
+  "nationalDex": 386,
+  "pageTitle": "代欧奇希斯",
+  "names": {
+    "zh": "代欧奇希斯",
+    "ja": "デオキシス",
+    "en": "Deoxys"
+  },
+  "category": "ＤＮＡ宝可梦",
+  "types": [
+    "psychic"
+  ],
+  "typeNames": [
+    "超能力"
+  ],
+  "heightM": 1.7,
+  "weightKg": 60.8,
+  "abilities": [
+    {
+      "name": "压迫感",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": 215,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "红",
+  "summary": "代欧奇希斯是一种长得像外星人的两足宝可梦，拥有四种形态，各自注重不同的能力。四种形态具有共同特征，其躯体主要为橘红色，面部蓝绿色，背部有三个蓝绿色的点。面部有一道紫色条纹贯穿，胸腔有结晶的气管。其矩形的黑色眼眶中长有白色的圆形眼睛。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 150,
+      "defense": 50,
+      "specialAttack": 150,
+      "specialDefense": 50,
+      "speed": 150
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 600
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "它是宇宙病毒的ＤＮＡ受到激光照射后，发生突变而生成的宝可梦。胸部的水晶体好像是它的大脑。",
+        "zhHant": "宇宙病毒的ＤＮＡ受到雷射光照射後發生突變而誕生的寶可夢。胸部的水晶體好像是牠的大腦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "诞生自宇宙病毒的宝可梦。智商很高，会操控超能力。从胸部的水晶体发射出激光。",
+        "zhHant": "誕生自宇宙病毒的寶可夢。擁有很高的智慧，會操控超能力。從胸部的水晶體發射出雷射光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "当宇宙病毒被激光照射时，发生突变而形成的宝可梦。身体的形状很适合快速移动。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "变化为攻击形态的代欧奇希斯能够变换形态来迷惑对手。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "变化形态的时候会出现极光。通过变化细胞形态来吸取攻击。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "附着在陨石上的宇宙病毒的ＤＮＡ变异后生成的宝可梦。",
+        "zhHant": "附著在隕石上的宇宙病毒的ＤＮＡ發生變異後誕生的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "宇宙病毒发生突变后变成了宝可梦。出现在极光的附近。",
+        "zhHant": "宇宙病毒發生突變後變成了寶可夢。出現在極光的附近。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "附着在陨石上的宇宙病毒的ＤＮＡ变异后生成的宝可梦。",
+        "zhHant": "附著在隕石上的宇宙病毒的ＤＮＡ發生變異後誕生的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "附着在陨石上的宇宙病毒的ＤＮＡ变异后生成的宝可梦。",
+        "zhHant": "附著在隕石上的宇宙病毒的ＤＮＡ發生變異後誕生的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "附着在陨石上的宇宙病毒的ＤＮＡ变异后生成的宝可梦。",
+        "zhHant": "附著在隕石上的宇宙病毒的ＤＮＡ發生變異後誕生的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "宇宙病毒发生突变后变成了宝可梦。出现在极光的附近。",
+        "zhHant": "宇宙病毒發生突變後變成了寶可夢。出現在極光的附近。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "它是宇宙病毒的ＤＮＡ受到激光照射后，发生突变而生成的宝可梦。胸部的水晶体好像是它的大脑。",
+        "zhHant": "宇宙病毒的ＤＮＡ受到雷射光照射後發生突變而誕生的寶可夢。胸部的水晶體好像是牠的大腦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "诞生自宇宙病毒的宝可梦。智商很高，会操控超能力。从胸部的水晶体发射出激光。",
+        "zhHant": "誕生自宇宙病毒的寶可夢。擁有很高的智慧，會操控超能力。從胸部的水晶體發射出雷射光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "附着在陨石上的宇宙病毒的ＤＮＡ变异后生成的宝可梦。",
+        "zhHant": "附著在隕石上的宇宙病毒的ＤＮＡ發生變異後誕生的寶可夢。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "代欧奇希斯",
+        "sprite": "386Deoxys",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "deoxys-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宇航中心的代欧奇希斯",
+      "levelText": "70",
+      "originalTrainer": "SPACE C",
+      "games": "RSEFRLG",
+      "region": "美版",
+      "period": "2006年3月10日~2006年3月19日",
+      "details": null,
+      "contextLabels": [
+        "超能力",
+        "超能力"
+      ],
+      "fields": [
+        "宇航中心的代欧奇希斯",
+        "70",
+        "SPACE C",
+        "RSEFRLG",
+        "美版",
+        "2006年3月10日~2006年3月19日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "deoxys-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Doel的代欧奇希斯",
+      "levelText": "70",
+      "originalTrainer": "DOEL",
+      "games": "RSEFRLG",
+      "region": "欧版",
+      "period": "2006年5月25日~2006年5月26日",
+      "details": null,
+      "contextLabels": [
+        "超能力",
+        "超能力"
+      ],
+      "fields": [
+        "Doel的代欧奇希斯",
+        "70",
+        "DOEL",
+        "RSEFRLG",
+        "欧版",
+        "2006年5月25日~2006年5月26日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "deoxys-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "剧场版的代欧奇希斯",
+      "levelText": "50",
+      "originalTrainer": "10th",
+      "games": "DP",
+      "region": "日版",
+      "period": "2007年6月23日~2007年9月2日",
+      "details": "携带不融冰",
+      "contextLabels": [
+        "超能力",
+        "超能力"
+      ],
+      "fields": [
+        "剧场版的代欧奇希斯",
+        "50",
+        "10th",
+        "DP",
+        "日版",
+        "2007年6月23日~2007年9月2日",
+        "携带不融冰"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "deoxys-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "GameStop的代欧奇希斯",
+      "levelText": "50",
+      "originalTrainer": "GameStp",
+      "games": "DP",
+      "region": "美版",
+      "period": "2008年6月20日~2008年7月29日",
+      "details": "携带不融冰",
+      "contextLabels": [
+        "超能力",
+        "超能力"
+      ],
+      "fields": [
+        "GameStop的代欧奇希斯",
+        "50",
+        "GameStp",
+        "DP",
+        "美版",
+        "2008年6月20日~2008年7月29日",
+        "携带不融冰"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "deoxys-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "巡护员网络#光的轨迹|宝可梦巡护员光的轨迹的代欧奇希斯",
+      "levelText": "50",
+      "originalTrainer": "オブリビア\nOblivia",
+      "games": "DPPtHGSS",
+      "region": "日美欧版",
+      "period": "2010年3月6日~2010年5月17日\n2010年10月4日~2011年1月11日\n2010年11月5日~2011年1月11日",
+      "details": "彗星拳，看穿",
+      "contextLabels": [
+        "超能力",
+        "超能力"
+      ],
+      "fields": [
+        "巡护员网络#光的轨迹|宝可梦巡护员光的轨迹的代欧奇希斯",
+        "50",
+        "オブリビア\nOblivia",
+        "DPPtHGSS",
+        "日美欧版",
+        "2010年3月6日~2010年5月17日\n2010年10月4日~2011年1月11日\n2010年11月5日~2011年1月11日",
+        "彗星拳，看穿"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "deoxys-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "增田顺一的代欧奇希斯",
+      "levelText": "100",
+      "originalTrainer": "マスダ",
+      "games": "B2W2",
+      "region": "日版",
+      "period": "2012年12月15日~2012年12月23日\n2013年3月20日~2013年5月6日",
+      "details": "诡计，携带生命宝珠",
+      "contextLabels": [
+        "超能力",
+        "超能力"
+      ],
+      "fields": [
+        "增田顺一的代欧奇希斯",
+        "100",
+        "マスダ",
+        "B2W2",
+        "日版",
+        "2012年12月15日~2012年12月23日\n2013年3月20日~2013年5月6日",
+        "诡计，携带生命宝珠"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "deoxys-gift-007",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "等离子的代欧奇希斯",
+      "levelText": "100",
+      "originalTrainer": "Plasma",
+      "games": "BWB2W2",
+      "region": "美版",
+      "period": "2013年5月8日~2013年5月31日",
+      "details": "诡计，恶之波动，携带生命宝珠",
+      "contextLabels": [
+        "超能力",
+        "超能力"
+      ],
+      "fields": [
+        "等离子的代欧奇希斯",
+        "100",
+        "Plasma",
+        "BWB2W2",
+        "美版",
+        "2013年5月8日~2013年5月31日",
+        "诡计，恶之波动，携带生命宝珠"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "deoxys-gift-008",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "幻之宝可梦代欧奇希斯",
+      "levelText": "50",
+      "originalTrainer": "だいさくせん\n대작전",
+      "games": "SV",
+      "region": "日韩版",
+      "period": "2024年11月22日~2025年5月30日",
+      "details": "认真",
+      "contextLabels": [
+        "超能力",
+        "超能力"
+      ],
+      "fields": [
+        "幻之宝可梦代欧奇希斯",
+        "50",
+        "だいさくせん\n대작전",
+        "SV",
+        "日韩版",
+        "2024年11月22日~2025年5月30日",
+        "认真"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "386Deoxys.png",
+    "386Deoxys-Attack.png",
+    "386Deoxys-Defense.png",
+    "386Deoxys-Speed.png",
+    "386Deoxys Dream.png",
+    "386Deoxys Dream 1.png",
+    "386Deoxys Dream 2.png",
+    "386Deoxys-Attack Dream.png",
+    "386Deoxys-Attack Dream 1.png",
+    "386Deoxys-Attack Dream 2.png",
+    "386Deoxys-Defense Dream.png",
+    "386Deoxys-Defense Dream 1.png",
+    "386Deoxys-Defense Dream 2.png",
+    "386Deoxys-Speed Dream.png",
+    "386Deoxys-Speed Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 150,
+      "defense": 50,
+      "specialAttack": 150,
+      "specialDefense": 50,
+      "speed": 150
+    },
+    "baseStatTotal": 600,
+    "abilityPool": [
+      "压迫感"
+    ],
+    "speciesTags": [
+      "mythical",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "代欧奇希斯",
+    "sourceName": "0386-deoxys.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

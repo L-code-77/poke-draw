@@ -1,0 +1,386 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "ludicolo",
+  "nationalDex": 272,
+  "pageTitle": "乐天河童",
+  "names": {
+    "zh": "乐天河童",
+    "ja": "ルンパッパ",
+    "en": "Ludicolo"
+  },
+  "category": "乐天宝可梦",
+  "types": [
+    "water",
+    "grass"
+  ],
+  "typeNames": [
+    "水",
+    "草"
+  ],
+  "heightM": 1.5,
+  "weightKg": 55,
+  "abilities": [
+    {
+      "name": "悠游自如",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "雨盘",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "我行我素",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "植物"
+  ],
+  "catchRate": 45,
+  "baseExperience": 181,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "乐天河童的身体是绿色的，身上覆盖着黄色的毛发。它有黑色的眼睛和橙色的大大的喙。牠头上有一片大大的莲叶，就像一顶宽檐帽一样，其顶上有一个棕色的短茎，上面有一簇黄色的毛。牠的身体上有两条棕色的锯齿形条纹，雌性乐天河童身上的條紋更細。它的四肢都是绿色的，手掌上有两条黑线样的标记，脚底有黑色环形斑点图案。",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 70,
+      "defense": 70,
+      "specialAttack": 90,
+      "specialDefense": 100,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 480
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "如果听到欢快的音乐就会开始跳舞。据说会被郊游的孩子们的合唱吸引从而现身。",
+        "zhHant": "如果聽到歡樂的音樂就會開始跳舞。據說會被郊遊的孩子們的合唱吸引而現身。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "它有着听到欢快的节奏，身上的细胞就会活跃起来的体质。这让它在战斗时也能发挥出强大的力量。",
+        "zhHant": "有著聽到歡樂的節奏時身上的細胞就會活躍起來的體質。在戰鬥時也能發揮出強大的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "只要一听到欢乐的音乐，身体内的细胞就会跃动，随着节奏摇摆。即使在面对强敌时也不会畏缩。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "快乐的音乐节奏会让乐天河童的细胞活性化，使其发挥出强大的力量。",
+        "zhHant": "快樂的音樂節奏會讓樂天河童的細胞活性化，使牠發揮出強大的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "如果听到欢快的音乐，体内就会充满力量，会情不自禁地跳起舞来。",
+        "zhHant": "如果聽到歡快的音樂，體內就會充滿力量，會情不自禁地跳起舞來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "乐天河童会跟着欢快的音乐摇摆身体，从而增强自己的力量。",
+        "zhHant": "樂天河童會跟著歡快的音樂搖擺身體，藉而增強自己的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "如果听到欢快的音乐，体内就会充满力量，会情不自禁地跳起舞来。",
+        "zhHant": "如果聽到歡快的音樂，體內就會充滿力量，會情不自禁地跳起舞來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "如果听到欢快的音乐，体内就会充满力量，会情不自禁地跳起舞来。",
+        "zhHant": "如果聽到歡快的音樂，體內就會充滿力量，會情不自禁地跳起舞來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "如果听到欢快的音乐，体内就会充满力量，会情不自禁地跳起舞来。",
+        "zhHant": "如果聽到歡快的音樂，體內就會充滿力量，會情不自禁地跳起舞來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "快乐的音乐节奏会让乐天河童的细胞活性化，使其发挥出强大的力量。",
+        "zhHant": "快樂的音樂節奏會讓樂天河童的細胞活性化，使牠發揮出強大的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "如果听到欢快的音乐就会开始跳舞。据说会被郊游的孩子们的合唱吸引从而现身。",
+        "zhHant": "如果聽到歡樂的音樂就會開始跳舞。據說會被郊遊的孩子們的合唱吸引而現身。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "它有着听到欢快的节奏，身上的细胞就会活跃起来的体质。这让它在战斗时也能发挥出强大的力量。",
+        "zhHant": "有著聽到歡樂的節奏時身上的細胞就會活躍起來的體質。在戰鬥時也能發揮出強大的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "快乐的音乐节奏会让乐天河童的细胞活性化，使其发挥出强大的力量。",
+        "zhHant": "快樂的音樂節奏會讓樂天河童的細胞活性化，使牠發揮出強大的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "乐天河童会跟着欢快的音乐摇摆身体，从而增强自己的力量。",
+        "zhHant": "樂天河童會跟著歡快的音樂搖擺身體，藉而增強自己的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "如果听到欢快的音乐，体内就会充满力量，会情不自禁地跳起舞来。",
+        "zhHant": "如果聽到歡快的音樂，體內就會充滿力量，會情不自禁地跳起舞來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "全身都有着接收到节奏欢快的音波便能制作出能量的结构。",
+        "zhHant": "全身都有著獨特的結構，讓牠一接收歡樂節奏的音波就會製造出能量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "以欢快的节奏跳起舞来，就能让情绪高昂，变成无惧敌人的精神状态。",
+        "zhHant": "只要跳著節奏歡樂的舞蹈，情緒就會高昂起來，變成毫不畏敵的精神狀態。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "莲叶童子",
+        "sprite": "270Lotad",
+        "types": [
+          "water",
+          "grass"
+        ],
+        "typeNames": [
+          "水",
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "莲帽小童",
+        "sprite": "271Lombre",
+        "types": [
+          "water",
+          "grass"
+        ],
+        "typeNames": [
+          "水",
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 14,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "乐天河童",
+        "sprite": "272Ludicolo",
+        "types": [
+          "water",
+          "grass"
+        ],
+        "typeNames": [
+          "水",
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "ludicolo-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "交换&自然之力周活动#周期活动的乐天河童|周期活动的乐天河童",
+      "levelText": "20",
+      "originalTrainer": "PCNYc\nPCNYd",
+      "games": "RS",
+      "region": "美版",
+      "period": "2004年8月21日~2004年8月27日",
+      "details": null,
+      "contextLabels": [
+        "水",
+        "草"
+      ],
+      "fields": [
+        "交换&自然之力周活动#周期活动的乐天河童|周期活动的乐天河童",
+        "20",
+        "PCNYc\nPCNYd",
+        "RS",
+        "美版",
+        "2004年8月21日~2004年8月27日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "ludicolo-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "九州列车活动的乐天河童",
+      "levelText": "50",
+      "originalTrainer": "さが，こくら，ながさき，くまもと，\nさせぼ，べっぷ，みやざき，かごしま",
+      "games": "BW",
+      "region": "日版",
+      "period": "2012年4月2日~2012年4月22日",
+      "details": "有可能异色",
+      "contextLabels": [
+        "水",
+        "草"
+      ],
+      "fields": [
+        "九州列车活动的乐天河童",
+        "50",
+        "さが，こくら，ながさき，くまもと，\nさせぼ，べっぷ，みやざき，かごしま",
+        "BW",
+        "日版",
+        "2012年4月2日~2012年4月22日",
+        "有可能异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "ludicolo-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "VGC春季地区赛的乐天河童",
+      "levelText": "30",
+      "originalTrainer": "Toler",
+      "games": "BW",
+      "region": "日版",
+      "period": "2013年4月14日",
+      "details": "雄性，携带文柚果",
+      "contextLabels": [
+        "水",
+        "草"
+      ],
+      "fields": [
+        "VGC春季地区赛的乐天河童",
+        "30",
+        "Toler",
+        "BW",
+        "日版",
+        "2013年4月14日",
+        "雄性，携带文柚果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "272Ludicolo Dream.png",
+    "272Ludicolo Dream 1.png",
+    "272Ludicolo Dream 2.png",
+    "272Ludicolo Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 70,
+      "defense": 70,
+      "specialAttack": 90,
+      "specialDefense": 100,
+      "speed": 70
+    },
+    "baseStatTotal": 480,
+    "abilityPool": [
+      "悠游自如",
+      "雨盘",
+      "我行我素"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "乐天河童",
+    "sourceName": "0272-ludicolo.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "joltik",
+  "nationalDex": 595,
+  "pageTitle": "电电虫",
+  "names": {
+    "zh": "電電蟲",
+    "ja": "バチュル",
+    "en": "Joltik"
+  },
+  "category": "吸附宝可梦",
+  "types": [
+    "bug",
+    "electric"
+  ],
+  "typeNames": [
+    "虫",
+    "电"
+  ],
+  "heightM": 0.1,
+  "weightKg": 0.6,
+  "abilities": [
+    {
+      "name": "复眼",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "紧张感",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "蟲之預感",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 190,
+  "baseExperience": 64,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "电电虫的身体是黄色的，腹部是褐色的。它有四只眼睛，两只大的长在头的两边，两只小的长在两只大眼之间，且小的眼睛中没有瞳仁。有两对蓝色的足，上面长着黄色的毛。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 47,
+      "defense": 50,
+      "specialAttack": 57,
+      "specialDefense": 50,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 319
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "生活在街上的电电虫学会了从民宅的插座吸取电力的方法。",
+        "zhHant": "在鎮裡生活的電電蟲懂得怎麼從民宅的插座吸取電力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "会附在体型大的宝可梦身上吸取静电，然后把电储存在蓄电袋里。",
+        "zhHant": "會附在體型大的寶可夢身上吸取靜電，並將吸取到的電能儲存在蓄電囊中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "因为自己不能制造电，所以会附在其它大型宝可梦身上吸取静电。",
+        "zhHant": "自己無法製造電力，會附在其他大型寶可夢身上吸取靜電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "因为自己不能制造电，所以会附在其它大型宝可梦身上吸取静电。",
+        "zhHant": "自己無法製造電力，會附在其他大型寶可夢身上吸取靜電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会附在体型大的宝可梦身上吸取静电，然后把电储存在蓄电袋里。",
+        "zhHant": "會附在體型大的寶可夢身上吸取靜電，並將吸取到的電能儲存在蓄電囊中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "因为自己不能制造电，所以会附在其它大型宝可梦身上吸取静电。",
+        "zhHant": "自己無法製造電力，會附在其他大型寶可夢身上吸取靜電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会附在体型大的宝可梦身上吸取静电，然后把电储存在蓄电袋里。",
+        "zhHant": "會附在體型大的寶可夢身上吸取靜電，並將吸取到的電能儲存在蓄電囊中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会附在宝可梦的身上吸取静电。自身并没有制造电的能力。",
+        "zhHant": "會附在寶可夢的身上吸收靜電。自身並沒有製造電的能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会附在其他宝可梦身上吸取静电。经常会把自己贴在来电汪的屁股上。",
+        "zhHant": "會附在其他寶可夢身上吸取靜電。經常會把自己貼在來電汪的屁股上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "生活在街上的电电虫学会了从民宅的插座吸取电力的方法。",
+        "zhHant": "在鎮裡生活的電電蟲懂得怎麼從民宅的插座吸取電力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "因为自己不能制造电，所以会附在其它大型宝可梦身上吸取静电。",
+        "zhHant": "自己無法製造電力，會附在其他大型寶可夢身上吸取靜電。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "电电虫",
+        "sprite": "595Joltik",
+        "types": [
+          "bug",
+          "electric"
+        ],
+        "typeNames": [
+          "虫",
+          "电"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "电蜘蛛",
+        "sprite": "596Galvantula",
+        "types": [
+          "bug",
+          "electric"
+        ],
+        "typeNames": [
+          "虫",
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "595Joltik Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 47,
+      "defense": 50,
+      "specialAttack": 57,
+      "specialDefense": 50,
+      "speed": 65
+    },
+    "baseStatTotal": 319,
+    "abilityPool": [
+      "复眼",
+      "紧张感",
+      "蟲之預感"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "电电虫",
+    "sourceName": "0595-joltik.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

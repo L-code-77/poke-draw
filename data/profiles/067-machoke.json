@@ -1,0 +1,472 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "machoke",
+  "nationalDex": 67,
+  "pageTitle": "豪力",
+  "names": {
+    "zh": "豪力",
+    "ja": "ゴーリキー",
+    "en": "Machoke"
+  },
+  "category": "怪力宝可梦",
+  "types": [
+    "fighting"
+  ],
+  "typeNames": [
+    "格斗"
+  ],
+  "heightM": 1.5,
+  "weightKg": 70.5,
+  "abilities": [
+    {
+      "name": "毅力",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "无防守",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "不屈之心",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "人型"
+  ],
+  "catchRate": 90,
+  "baseExperience": 146,
+  "eggCycles": 20,
+  "genderCode": 63,
+  "color": "灰",
+  "summary": "豪力的皮肤是灰色的，浑身上下的都是健壮的肌肉。牠戴了一条用来限制力量的金色腰带，腰部有类似三角裤的黑色图案。他的手和脚都是五根指头，每边手臂上有六道红色的痕迹。牠的头部仍有三片瓦片状隆起，面部类似蜥蜴类动物，吻部较长并长有利齿。",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 100,
+      "defense": 70,
+      "specialAttack": 50,
+      "specialDefense": 60,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 405
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "有着不会疲劳的强韧肉体。会去帮助人类完成例如搬运沉重行李之类的工作。",
+        "zhHant": "有著不會疲勞的強韌肉體。會去幫助人類完成例如搬運沉重行李之類的工作。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "因为肉体非常强韧，所以戴着力量限制腰带来控制力量。",
+        "zhHant": "因為肉體非常強韌，所以戴著力量限制腰帶來控制力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "只要解开系在腰上的限制它力量的腰带，豪力就会变得势不可挡。",
+        "zhHant": "當腰上那條限制力量的腰帶解開時，豪力的氣勢將會變得無人能擋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "无论何时都全力行动。不会闲着，顽强不屈又结实的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "全身的肌肉都涌出力量。就算一动不动也会发散出很强的威压感。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "不知疲倦的健壮的宝可梦。对战中使用的肌肉会不断变粗。"
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "锻炼过的肌肉硬如钢铁。它是有着怪力，只需１根手指就能轻松举起相扑力士的宝可梦。",
+        "zhHant": "鍛鍊過的肌肉硬如鋼鐵。是一種擁有怪力，只需１根手指就能輕鬆舉起相撲力士的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "会每天帮人们干些力气活，并以此来锻炼身体的宝可梦。休息天会在山野中锻炼身体。",
+        "zhHant": "每天幫人們做些粗重工作，藉此來鍛鍊身體的寶可夢。休假的日子會在山野中鍛鍊身體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "围在腰上的腰带，是为了限制豪力多余的力量。由于太过危险，没有人把它拿下来过。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "有着不会疲劳的强韧肉体。会去帮助人类完成例如搬运沉重行李之类的工作。",
+        "zhHant": "有著不會疲勞的強韌肉體。會去幫助人類完成例如搬運沉重行李之類的工作。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "因为肉体非常强韧，所以戴着力量限制腰带来控制力量。",
+        "zhHant": "因為肉體非常強韌，所以戴著力量限制腰帶來控制力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "豪力那深不可测的力量非常危险，所以它戴着能够限制力量的腰带。",
+        "zhHant": "豪力深不可測的力量非常危險，因此牠戴著能夠限制力量的腰帶。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "会活用自己那单手举翻斗车的力量，代替并帮助人们做些力气活的宝可梦。",
+        "zhHant": "靠著能夠單手舉起大貨車的力量，幫忙人們做各種費力工作的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "为了锻炼身体，会开心地搬运沉重的货物，因此经常代替人类干体力活。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "无论何时都全力行动。不会闲着，顽强不屈又结实的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "全身的肌肉都涌出力量。就算一动不动也会发散出很强的威压感。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "为了锻炼身体，会开心地搬运沉重的货物，因此经常代替人类干体力活。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "为了锻炼身体，会开心地搬运沉重的货物，因此经常代替人类干体力活。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "因为肉体非常强韧，所以戴着力量限制腰带来控制力量。",
+        "zhHant": "因為肉體非常強韌，所以戴著力量限制腰帶來控制力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会活用自己那单手举翻斗车的力量，代替并帮助人们做些力气活的宝可梦。",
+        "zhHant": "靠著能夠單手舉起大貨車的力量，幫忙人們做各種費力工作的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "锻炼过的肌肉硬如钢铁。它是有着怪力，只需１根手指就能轻松举起相扑力士的宝可梦。",
+        "zhHant": "鍛鍊過的肌肉硬如鋼鐵。是一種擁有怪力，只需１根手指就能輕鬆舉起相撲力士的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会每天帮人们干些力气活，并以此来锻炼身体的宝可梦。休息天会在山野中锻炼身体。",
+        "zhHant": "每天幫人們做些粗重工作，藉此來鍛鍊身體的寶可夢。休假的日子會在山野中鍛鍊身體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "不断锻炼的结果就是拥有了非常惊人的力量。灵活运用这力量帮助人类工作。",
+        "zhHant": "不斷鍛煉的成果就是獲得了非常驚人的力量。會靈活運用這股力量幫助人工作。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "积极地帮忙做重体力劳动，因为知道这会成为对自己有用的肌肉锻炼。",
+        "zhHant": "會積極地幫忙做重體力勞動，因為牠知道這對自己來說是很好的肌肉鍛鍊方法。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "如果遇到了真正的强敌，就会解开腰上的力量限制腰带，并使出全力。",
+        "zhHant": "當遇上真正的強敵時，會解開限制力量的腰帶來使出全力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "作为雕刻的主题很受欢迎。锻炼到极致的肌肉俘获了很多艺术家的心。",
+        "zhHant": "是很受歡迎的雕刻主題。經過千錘百煉的肌肉讓許多藝術家為之著迷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "只要解开系在腰上的限制它力量的腰带，豪力就会变得势不可挡。",
+        "zhHant": "當腰上那條限制力量的腰帶解開時，豪力的氣勢將會變得無人能擋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "因为肉体非常强韧，所以戴着力量限制腰带来控制力量。",
+        "zhHant": "因為肉體非常強韌，所以戴著力量限制腰帶來控制力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "有着不会疲劳的强韧肉体。会去帮助人类完成例如搬运沉重行李之类的工作。",
+        "zhHant": "有著不會疲勞的強韌肉體。會去幫助人類完成例如搬運沉重行李之類的工作。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "豪力那深不可测的力量非常危险，所以它戴着能够限制力量的腰带。",
+        "zhHant": "豪力深不可測的力量非常危險，因此牠戴著能夠限制力量的腰帶。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "会活用自己那单手举翻斗车的力量，代替并帮助人们做些力气活的宝可梦。",
+        "zhHant": "靠著能夠單手舉起大貨車的力量，幫忙人們做各種費力工作的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "兼具强健肉体与持久耐力的强者。热爱锻炼，会主动协助进行开垦、建筑等工作。",
+        "zhHant": "兼具強健肉體與持久耐力的強者。熱愛鍛鍊，會主動協助進行開墾、建築等工作。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会活用自己那单手举翻斗车的力量，代替并帮助人们做些力气活的宝可梦。",
+        "zhHant": "靠著能夠單手舉起大貨車的力量，幫忙人們做各種費力工作的寶可夢。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "腕力",
+        "sprite": "066Machop",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "豪力",
+        "sprite": "067Machoke",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 28,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "怪力",
+        "sprite": "068Machamp",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "machoke-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "交换对战日的豪力",
+      "levelText": "38",
+      "originalTrainer": "JEREMY",
+      "games": "FRLG",
+      "region": "美版",
+      "period": "2004年9月25日",
+      "details": "雄性",
+      "contextLabels": [
+        "格斗"
+      ],
+      "fields": [
+        "交换对战日的豪力",
+        "38",
+        "JEREMY",
+        "FRLG",
+        "美版",
+        "2004年9月25日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "machoke-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "学园祭交换进化的豪力",
+      "levelText": "30",
+      "originalTrainer": "めいじろう\nおおくま\nほうせい\nめいがく\nセントポル\nせいしゃ\nこまざわ\nはくもん\nYNU\nとうかい\nミカエル\nいちだい\nまちかね\nすえかわ\nロンクー\nもみじ",
+      "games": "BW",
+      "region": "日版",
+      "period": "2010年10月10日~2010年11月28日",
+      "details": "携带格斗宝石",
+      "contextLabels": [
+        "格斗"
+      ],
+      "fields": [
+        "学园祭交换进化的豪力",
+        "30",
+        "めいじろう\nおおくま\nほうせい\nめいがく\nセントポル\nせいしゃ\nこまざわ\nはくもん\nYNU\nとうかい\nミカエル\nいちだい\nまちかね\nすえかわ\nロンクー\nもみじ",
+        "BW",
+        "日版",
+        "2010年10月10日~2010年11月28日",
+        "携带格斗宝石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "067Machoke Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 100,
+      "defense": 70,
+      "specialAttack": 50,
+      "specialDefense": 60,
+      "speed": 45
+    },
+    "baseStatTotal": 405,
+    "abilityPool": [
+      "毅力",
+      "无防守",
+      "不屈之心"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "豪力",
+    "sourceName": "0067-machoke.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "chewtle",
+  "nationalDex": 833,
+  "pageTitle": "咬咬龟",
+  "names": {
+    "zh": "咬咬龜",
+    "ja": "カムカメ",
+    "en": "Chewtle"
+  },
+  "category": "咬住宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 0.3,
+  "weightKg": 8.5,
+  "abilities": [
+    {
+      "name": "强壮之颚",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "硬壳盔甲",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "悠游自如",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "水中1"
+  ],
+  "catchRate": 255,
+  "baseExperience": 57,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "咬咬龟的外表看起来就像是一只乌龟，它有着大大的前牙，头部相对于背部的壳来说非常地大，其脸颊的周围有着圆形的咬肌，头顶则有着一只角，它的壳相对来说颜色比较暗淡，其有着四个短短的腿，以及不长不短的尾巴，眼睛上方的眉毛连成了一条线。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 64,
+      "defense": 50,
+      "specialAttack": 38,
+      "specialDefense": 38,
+      "speed": 44
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 284
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "有着不管看到什么都会咬上去的习性。这似乎是因为长门牙的时候会痒的缘故。",
+        "zhHant": "有著不管看到什麼都會咬上去的習性。這似乎是因為長門牙的時候會癢的緣故。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会用头上硬如岩石的角攻击敌人。趁其不备之时大口咬住对方，一旦咬住便再也不会松口。",
+        "zhHant": "會用頭上硬如岩石的角攻擊敵人。趁其不備之時大口咬住對方，一旦咬住便再也不會鬆口。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "大大的门牙还未长全。牙齿发痒的时候会和伙伴们大口咬住彼此的角来玩。",
+        "zhHant": "大大的門牙還未長全。牙齒癢的時候會和夥伴們大口咬住彼此的角來玩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "拿起咬咬龟咬着的树枝，比赛哪只咬咬龟咬住不放的时间最久，是种在孩童之间很流行的游戏。",
+        "zhHant": "拿起咬咬龜咬著的樹枝，比賽誰的能咬住不放最久，是種在孩童間很流行的遊戲。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "咬咬龜",
+        "sprite": "833Chewtle",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "暴噬龜",
+        "sprite": "834Drednaw",
+        "types": [
+          "water",
+          "rock"
+        ],
+        "typeNames": [
+          "水",
+          "岩石"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 22,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "chewtle-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2022年11月1日至今",
+      "details": null,
+      "contextLabels": [
+        "水",
+        "水",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2022年11月1日至今"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "833Chewtle Dream.png",
+    "833Chewtle Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 64,
+      "defense": 50,
+      "specialAttack": 38,
+      "specialDefense": 38,
+      "speed": 44
+    },
+    "baseStatTotal": 284,
+    "abilityPool": [
+      "强壮之颚",
+      "硬壳盔甲",
+      "悠游自如"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "咬咬龟",
+    "sourceName": "0833-chewtle.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

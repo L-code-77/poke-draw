@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "lillipup",
+  "nationalDex": 506,
+  "pageTitle": "小约克",
+  "names": {
+    "zh": "小約克",
+    "ja": "ヨーテリー",
+    "en": "Lillipup"
+  },
+  "category": "小狗宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 0.4,
+  "weightKg": 4.1,
+  "abilities": [
+    {
+      "name": "干劲",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "捡拾",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "逃跑",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 255,
+  "baseExperience": 55,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "小约克全身覆蓋著咖啡色的毛，脸部毛色为浅黄色，颈部有一小撮蓝毛。覆盖着脸部的长毛是高性能雷达，能敏锐地侦查周围的状况用来探索对手的样子。牠的眼睛大大的，外形类似于小狗。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 60,
+      "defense": 45,
+      "specialAttack": 25,
+      "specialDefense": 45,
+      "speed": 55
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 275
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "即使对手实力强大也会勇敢迎战，但会选择回避对自己不利的战斗，是一种智商很高的宝可梦。",
+        "zhHant": "雖然會勇敢迎戰強大的對手，但也會選擇避開不利於己的戰鬥，是智商很高的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "覆盖着脸部的长毛是高性能雷达。能敏锐地侦查周围的状况。",
+        "zhHant": "覆蓋臉部的長毛是高性能的雷達。能敏銳地察覺周圍狀況。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "虽说是勇猛的宝可梦，但也有很聪明的一面，会在认清对手的实力后避开战斗。",
+        "zhHant": "雖說是勇猛的寶可夢，但也有認清對手的實力後，選擇避開戰鬥的聰明一面。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "覆盖着脸部的长毛是高性能雷达。能敏锐地侦查周围的状况。",
+        "zhHant": "覆蓋臉部的長毛是高性能的雷達。能敏銳地察覺周圍狀況。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "虽说是勇猛的宝可梦，但也有很聪明的一面，会在认清对手的实力后避开战斗。",
+        "zhHant": "雖說是勇猛的寶可夢，但也有認清對手的實力後，選擇避開戰鬥的聰明一面。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "覆盖着脸部的长毛是高性能雷达。能敏锐地侦查周围的状况。",
+        "zhHant": "覆蓋臉部的長毛是高性能的雷達。能敏銳地察覺周圍狀況。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "虽说是勇猛的宝可梦，但也有很聪明的一面，会在认清对手的实力后避开战斗。",
+        "zhHant": "雖說是勇猛的寶可夢，但也有認清對手的實力後，選擇避開戰鬥的聰明一面。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "因为不会汪汪汪地叫个不停，所以对于住在公寓里的训练家是人气很高的宝可梦。",
+        "zhHant": "因為不會汪汪汪地叫個不停，所以很受住公寓的訓練家們的歡迎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "覆盖着脸部的毛拥有雷达的功能，用来探索战斗对手的样子。",
+        "zhHant": "覆蓋著臉部的毛擁有雷達的功能，用來探測戰鬥對手的狀況。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "是拥有优秀判断力的宝可梦。如果判断出自己无法战胜对手，就会立即夹着尾巴逃走。",
+        "zhHant": "擁有優秀判斷力的寶可夢。一旦判斷自己無法戰勝對手，就會立刻夾著尾巴逃走，",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "很聪明，会忠实地听从训练家的吩咐，所以即便是新手也很容易培育。是很受欢迎的宝可梦。",
+        "zhHant": "聰明的牠會忠實地聽從訓練家的吩咐，所以即使是新手也很容易培育。是很受歡迎的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "勇敢而慎重。用覆盖着脸部的软毛来获取周围的信息。",
+        "zhHant": "個性勇敢且慎重。會用覆蓋著臉部的軟毛獲取周遭的資訊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "比普通的小孩子还要聪明许多。对于得到的关爱和受到的伤害都不会忘怀。",
+        "zhHant": "比一般的小孩子都還要聰明。對於自己得到的關愛，或是受到的傷害牠都不會忘記。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小约克",
+        "sprite": "506Lillipup",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "哈约克",
+        "sprite": "507Herdier",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "长毛狗",
+        "sprite": "508Stoutland",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "506Lillipup Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 60,
+      "defense": 45,
+      "specialAttack": 25,
+      "specialDefense": 45,
+      "speed": 55
+    },
+    "baseStatTotal": 275,
+    "abilityPool": [
+      "干劲",
+      "捡拾",
+      "逃跑"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "小约克",
+    "sourceName": "0506-lillipup.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

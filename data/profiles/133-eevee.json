@@ -1,0 +1,833 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "eevee",
+  "nationalDex": 133,
+  "pageTitle": "伊布",
+  "names": {
+    "zh": "伊布",
+    "ja": "イーブイ",
+    "en": "Eevee"
+  },
+  "category": "进化宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 0.3,
+  "weightKg": 6.5,
+  "abilities": [
+    {
+      "name": "逃跑",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "适应力",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "危险预知",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 92,
+  "eggCycles": 35,
+  "genderCode": 31,
+  "color": "褐",
+  "summary": "伊布的外表看起來基於狐狸，全身的毛大部分为褐色。颈部周围与尾巴蓬松的奶油色的毛是它的特征。伊布的腿短而细，各长有三趾和粉色的爪垫。伊布有褐色的眼睛、像兔子一样的长耳朵和小小的黑鼻子。超极巨化之力使得伊布颈部的绒毛变得前所未有地蓬松柔软，变得更加地毛茸茸。两只耳朵跟原来的样子比起来也大了许多。在{{gen|八}}之前，一般的伊布没有性别差异。但在{{game|LPLE}}中搭档伊布拥有性别差异，雄性的伊布尾巴花纹会呈现锯齿形，雌性的伊布尾巴花纹会呈现心形。自{{gen|八}}起，普通的伊布也都有上述的性别差异。",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 55,
+      "defense": 50,
+      "specialAttack": 45,
+      "specialDefense": 65,
+      "speed": 55
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 325
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "可以进化成3种宝可梦的珍奇的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "拥有不规则的基因。石头散发出的射线会让它的身体发生突变。",
+        "zhHant": "有著不規則的基因。石頭散發出的放射線，會使牠的身體發生突變。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "由于基因不稳定，进化的可能多种多样。只是生存数量很少。"
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "伊布拥有能够为了适应周围环境而改变身体构造的能力。",
+        "zhHant": "伊布擁有著能夠為了適應周遭的環境而改變身體構造的能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "不规则形状的遗传因子容易受到周围环境的影响，环境变化时便会进化。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "为了能立刻适应环境的变化，这种宝可梦蕴含着多种进化的可能性。",
+        "zhHant": "為了能瞬即適應環境的變化，這種寶可夢蘊含著許多種進化的可能性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "有着会在生存环境中突然变异的不稳定遗传基因的宝可梦。石头发出的射线会引起进化。",
+        "zhHant": "有著會在生存環境中發生突變的不穩定基因的寶可夢。來自石頭的放射線會引起進化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "可以进化成3种宝可梦的珍奇的宝可梦。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "拥有不规则的基因。石头散发出的射线会让它的身体发生突变。",
+        "zhHant": "有著不規則的基因。石頭散發出的放射線，會使牠的身體發生突變。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "能在进化时通过改变样子和能力来对应苛刻环境的珍奇宝可梦。",
+        "zhHant": "透過在進化時改變外型與能力，讓自己能夠應付嚴酷環境的珍稀寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "由于基因不规则，在不同条件下会迅速改变身体形态。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "伊布拥有能够为了适应周围环境而改变身体构造的能力。",
+        "zhHant": "伊布擁有著能夠為了適應周遭的環境而改變身體構造的能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "不规则形状的遗传因子容易受到周围环境的影响，环境变化时便会进化。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "由于基因不规则，在不同条件下会迅速改变身体形态。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "由于不稳定的遗传基因，蕴含着各种各样进化可能性的特殊宝可梦。",
+        "zhHant": "由於不穩定的基因，蘊含著各式各樣進化可能性的特殊寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "能在进化时通过改变样子和能力来对应苛刻环境的珍奇宝可梦。",
+        "zhHant": "透過在進化時改變外型與能力，讓自己能夠應付嚴酷環境的珍稀寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "由于不稳定的遗传基因，蕴含着各种各样进化可能性的特殊宝可梦。",
+        "zhHant": "由於不穩定的基因，蘊含著各式各樣進化可能性的特殊寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "有着会在生存环境中突然变异的不稳定遗传基因的宝可梦。石头发出的射线会引起进化。",
+        "zhHant": "有著會在生存環境中發生突變的不穩定基因的寶可夢。來自石頭的放射線會引起進化。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "拥有不平衡性外加不稳定的遗传基因，因而蕴含着各种各样的进化可能性。",
+        "zhHant": "擁有不平衡且不穩定的基因，因而蘊含著十分各種各樣的進化可能性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "根据目前的调查，拥有进化为多达８种宝可梦的可能性。",
+        "zhHant": "根據目前的調查，擁有進化為多達８種寶可夢的可能性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "至今未弄清为何只有伊布携带着非常不稳定的遗传基因。",
+        "zhHant": "為何只有伊布有著極其不穩定的基因？理由至今仍然不明。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "有着易受周围影响的遗传基因。就连长相都会变得和成为它主人的训练家很像哦。",
+        "zhHant": "有著容易受到周遭影響的基因。就連長相都會變得和成為牠主人的訓練家越來越像。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "能进化成很多样子。伊布的基因也是解开进化之谜的关键。",
+        "zhHant": "能夠進化成許多樣子。伊布的基因是解開進化之謎的關鍵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "伊布拥有能够为了适应周围环境而改变身体构造的能力。",
+        "zhHant": "伊布擁有著能夠為了適應周遭的環境而改變身體構造的能力。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "由于不稳定的遗传基因，蕴含着各种各样进化可能性的特殊宝可梦。",
+        "zhHant": "由於不穩定的基因，蘊含著各式各樣進化可能性的特殊寶可夢。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "能在进化时通过改变样子和能力来对应苛刻环境的珍奇宝可梦。",
+        "zhHant": "透過在進化時改變外型與能力，讓自己能夠應付嚴酷環境的珍稀寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "拥有进化成多种姿态的可能性。本人确信解明进化秘密的关键就在此宝可梦身上。",
+        "zhHant": "擁有進化成多種姿態的可能性。吾人確信解明進化秘密的關鍵就在此寶可夢身上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "为了能立刻适应环境的变化，这种宝可梦蕴含着多种进化的可能性。",
+        "zhHant": "為了能瞬即適應環境的變化，這種寶可夢蘊含著許多種進化的可能性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "拥有不规则的基因。石头散发出的射线会让它的身体发生突变。",
+        "zhHant": "有著不規則的基因。石頭散發出的放射線，會使牠的身體發生突變。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "由于不稳定的遗传基因，蕴含着各种各样进化可能性的特殊宝可梦。",
+        "zhHant": "由於不穩定的基因，蘊含著各式各樣進化可能性的特殊寶可夢。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": null,
+  "eventDistributions": [
+    {
+      "eventId": "eevee-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦中心的伊布",
+      "levelText": "10",
+      "originalTrainer": "ブイコレ",
+      "games": "DPPt",
+      "region": "日版",
+      "period": "2008年12月6日~2009年1月12日\n2009年3月6日~2009年3月19日",
+      "details": "雌性",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "宝可梦中心的伊布",
+        "10",
+        "ブイコレ",
+        "DPPt",
+        "日版",
+        "2008年12月6日~2009年1月12日\n2009年3月6日~2009年3月19日",
+        "雌性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "eevee-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "WCS的伊布",
+      "levelText": "50",
+      "originalTrainer": "WCS",
+      "games": "HGSS",
+      "region": "日版",
+      "period": "2010年1月11日~2011年5月9日",
+      "details": "雄性，异色，携带气势披带",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "WCS的伊布",
+        "50",
+        "WCS",
+        "HGSS",
+        "日版",
+        "2010年1月11日~2011年5月9日",
+        "雄性，异色，携带气势披带"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "eevee-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "VGC10的伊布",
+      "levelText": "50",
+      "originalTrainer": "VGC10",
+      "games": "HGSS",
+      "region": "美版\n欧版",
+      "period": "2010年3月8日~2010年8月15日\n2010年5月29日~2010年6月19日",
+      "details": "雄性，异色，携带气势披带",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "VGC10的伊布",
+        "50",
+        "VGC10",
+        "HGSS",
+        "美版\n欧版",
+        "2010年3月8日~2010年8月15日\n2010年5月29日~2010年6月19日",
+        "雄性，异色，携带气势披带"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "eevee-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "盖诺赛克特剧场版的伊布",
+      "levelText": "50",
+      "originalTrainer": "キヨ",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2013年7月13日~2013年9月1日",
+      "details": "雌性，唱歌，携带丝绸围巾",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "盖诺赛克特剧场版的伊布",
+        "50",
+        "キヨ",
+        "BWB2W2",
+        "日版",
+        "2013年7月13日~2013年9月1日",
+        "雌性，唱歌，携带丝绸围巾"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "eevee-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦中心生日的伊布",
+      "levelText": "10",
+      "originalTrainer": "ポケセン♪",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2013年10月12日~2014年9月30日XY\n2014年10月1日~2015年9月30日XYORAS\n2015年10月1日~2016年9月30日XYORAS\n2016年10月1日~2016年12月31日XYORAS",
+      "details": "庆祝",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "宝可梦中心生日的伊布",
+        "10",
+        "ポケセン♪",
+        "XYORAS",
+        "日版",
+        "2013年10月12日~2014年9月30日XY\n2014年10月1日~2015年9月30日XYORAS\n2015年10月1日~2016年9月30日XYORAS\n2016年10月1日~2016年12月31日XYORAS",
+        "庆祝"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "eevee-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦回收活动的伊布",
+      "levelText": "15",
+      "originalTrainer": "Ｐスクラップ",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2016年3月1日~2016年8月31日",
+      "details": "异色，危险预知",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "宝可梦回收活动的伊布",
+        "15",
+        "Ｐスクラップ",
+        "XYORAS",
+        "日版",
+        "2016年3月1日~2016年8月31日",
+        "异色，危险预知"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "eevee-gift-007",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦中心生日的伊布",
+      "levelText": "10",
+      "originalTrainer": "ポケセン♪",
+      "games": "SM",
+      "region": "所有版本",
+      "period": "2016年11月18日~2017年10月31日",
+      "details": "开朗，庆祝",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "宝可梦中心生日的伊布",
+        "10",
+        "ポケセン♪",
+        "SM",
+        "所有版本",
+        "2016年11月18日~2017年10月31日",
+        "开朗，庆祝"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "eevee-gift-008",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦节的异色的伊布",
+      "levelText": "10",
+      "originalTrainer": "베스트프렌드",
+      "games": "LP",
+      "region": "所有版本",
+      "period": "2019年5月1日~2019年7月1日",
+      "details": "异色",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "宝可梦节的异色的伊布",
+        "10",
+        "베스트프렌드",
+        "LP",
+        "所有版本",
+        "2019年5月1日~2019年7月1日",
+        "异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "eevee-gift-009",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "《精靈寶可夢 Let's Go！皮卡丘》的伊布",
+      "levelText": "10",
+      "originalTrainer": "Bullseye",
+      "games": "LP",
+      "region": "所有版本",
+      "period": "2019年5月11日~2019年6月23日",
+      "details": "异色",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "《精靈寶可夢 Let's Go！皮卡丘》的伊布",
+        "10",
+        "Bullseye",
+        "LP",
+        "所有版本",
+        "2019年5月11日~2019年6月23日",
+        "异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "eevee-gift-010",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "生日的宝可梦（第八世代）#生日的伊布|生日的伊布（第八世代）",
+      "levelText": "5",
+      "originalTrainer": "ポケセン\nPCSG",
+      "games": "SWSH",
+      "region": "所有版本",
+      "period": "2019年11月15日~2020年10月31日\n2020年3月1日~2020年11月5日",
+      "details": "雄性，坦率，庆祝",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "生日的宝可梦（第八世代）#生日的伊布|生日的伊布（第八世代）",
+        "5",
+        "ポケセン\nPCSG",
+        "SWSH",
+        "所有版本",
+        "2019年11月15日~2020年10月31日\n2020年3月1日~2020年11月5日",
+        "雄性，坦率，庆祝"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "eevee-gift-011",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "奇迹盒子交换成功纪念的伊布",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "HOME",
+      "region": "所有版本",
+      "period": "2020年2月12日~达成条件后一个月",
+      "details": "雌性，认真",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "奇迹盒子交换成功纪念的伊布",
+        "5",
+        "主角",
+        "HOME",
+        "所有版本",
+        "2020年2月12日~达成条件后一个月",
+        "雌性，认真"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "eevee-gift-012",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦日的伊布",
+      "levelText": "25",
+      "originalTrainer": "POKEMONDAY25",
+      "games": "SV",
+      "region": "美澳",
+      "period": "2025年2月7日~2025年2月27日",
+      "details": "雄性，爽朗",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "宝可梦日的伊布",
+        "25",
+        "POKEMONDAY25",
+        "SV",
+        "美澳",
+        "2025年2月7日~2025年2月27日",
+        "雄性，爽朗"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "eevee-event-encounter-013",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年5月19日~2020年5月25日",
+      "details": null,
+      "contextLabels": [
+        "一般",
+        "一般",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "是",
+        "2020年5月19日~2020年5月25日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "eevee-event-encounter-014",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "伊布大集合！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2022年11月25日~2022年11月27日",
+      "details": null,
+      "contextLabels": [
+        "一般",
+        "一般"
+      ],
+      "fields": [
+        "SV",
+        "伊布大集合！",
+        "随机",
+        "2022年11月25日~2022年11月27日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "eevee-event-encounter-015",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的伊布",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年11月17日~2023年11月21日",
+      "details": "雌性，勤奋，危险预知\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "一般",
+        "一般"
+      ],
+      "fields": [
+        "SV",
+        "最强的伊布",
+        "一般",
+        "2023年11月17日~2023年11月21日",
+        "雌性，勤奋，危险预知\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "eevee-event-encounter-016",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "伊布大量出现！寻找各种各样的伊布吧！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年11月17日~2023年11月21日",
+      "details": null,
+      "contextLabels": [
+        "一般",
+        "一般",
+        "活动地点"
+      ],
+      "fields": [
+        "SV",
+        "伊布大量出现！寻找各种各样的伊布吧！",
+        "帕底亚地区\n北上乡",
+        "2023年11月17日~2023年11月21日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "133Eevee.png",
+    "133Eevee Partner.png",
+    "133Eevee-Gigantamax.png",
+    "133Eevee-Female LE.png",
+    "133Eevee Dream.png",
+    "133Eevee Dream 1.png",
+    "133Eevee Dream 2.png",
+    "133Eevee Dream 3.png",
+    "133Eevee Dream 4.png",
+    "133Eevee Dream 5.png",
+    "133Eevee Dream 6.png",
+    "133Eevee Dream 7.png",
+    "133Eevee Dream 8.png",
+    "133Eevee Dream 9.png",
+    "133Eevee Dream 10.png",
+    "133Eevee Dream 11.png",
+    "133Eevee Dream 12.png",
+    "133Eevee Dream 13.png",
+    "133Eevee Dream 14.png",
+    "133Eevee Dream 15.png",
+    "133Eevee Dream 16.png",
+    "133Eevee Dream 17.png",
+    "133Eevee Dream 18.png",
+    "133Eevee Dream 19.png",
+    "133Eevee Dream 20.png",
+    "133Eevee Dream 21.png",
+    "133Eevee Dream 22.png",
+    "133Eevee Dream 23.png",
+    "133Eevee Dream 24.png",
+    "133Eevee Dream 25.png",
+    "133Eevee Dream 26.png",
+    "133Eevee Dream 27.png",
+    "133Eevee Dream 28.png",
+    "133Eevee Dream 29.png",
+    "133Eevee Dream 30.png",
+    "133Eevee Dream 31.png",
+    "133Eevee Dream 32.png",
+    "133Eevee Dream 33.png",
+    "133Eevee Dream 34.png",
+    "133Eevee Dream 35.png",
+    "133Eevee Dream 36.png",
+    "133Eevee Dream 37.png",
+    "133Eevee-Gigantamax Dream.png",
+    "133Eevee-Gigantamax Dream 1.png",
+    "133Eevee-Female Dream.png",
+    "133Eevee-Male Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 55,
+      "defense": 50,
+      "specialAttack": 45,
+      "specialDefense": 65,
+      "speed": 55
+    },
+    "baseStatTotal": 325,
+    "abilityPool": [
+      "逃跑",
+      "适应力",
+      "危险预知"
+    ],
+    "speciesTags": [
+      "exclusive-z-move",
+      "gigantamax",
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "伊布",
+    "sourceName": "0133-eevee.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

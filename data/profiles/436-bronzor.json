@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "bronzor",
+  "nationalDex": 436,
+  "pageTitle": "铜镜怪",
+  "names": {
+    "zh": "铜镜怪",
+    "ja": "ドーミラー",
+    "en": "Bronzor"
+  },
+  "category": "青铜宝可梦",
+  "types": [
+    "steel",
+    "psychic"
+  ],
+  "typeNames": [
+    "钢",
+    "超能力"
+  ],
+  "heightM": 0.5,
+  "weightKg": 60.5,
+  "abilities": [
+    {
+      "name": "飘浮",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "耐热",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "重金属",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 255,
+  "baseExperience": 72,
+  "eggCycles": 20,
+  "genderCode": 255,
+  "color": "绿",
+  "summary": "铜镜怪像是一个古代铜镜，呈青铜色。周围镶有六个铜珠，中间有同心圆图案，圆心两侧有一双黄色的眼睛。牠的背部有一个类似树的图案，有五片树叶，一片在上方，两旁各有两片。",
+  "baseStats": {
+    "values": {
+      "hp": 57,
+      "attack": 24,
+      "defense": 86,
+      "specialAttack": 24,
+      "specialDefense": 86,
+      "speed": 23
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 300
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "从古墓里挖掘出了与铜镜怪一模一样的道具，但两者之间的关系还未知。",
+        "zhHant": "從古墓裡挖掘出了與銅鏡怪一模一樣的道具，但兩者之間的關係還未知。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "为了调查它的身体构造而用Ｘ光拍摄了照片，但照片上却空无一物。",
+        "zhHant": "為了調查牠的身體構造而用Ｘ光拍了照片，結果卻什麼都拍不出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "有研究者认为这种寶可夢在过去会像镜子一样反射。"
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "过去的人们相信，铜镜怪背上的花纹里蕴藏着神秘的力量。",
+        "zhHant": "過去的人們相信，銅鏡怪背上的花紋裡蘊藏著神秘的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "有研究者认为这种寶可夢在过去会像镜子一样反射。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "能在古墓找到它。据说它背上的花纹蕴藏着神秘的力量。",
+        "zhHant": "能在古墓發現到牠。據說牠背上的花紋寄宿著神秘的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "过去的人们相信，铜镜怪背上的花纹里蕴藏着神秘的力量。",
+        "zhHant": "過去的人們相信，銅鏡怪背上的花紋裡蘊藏著神秘的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "从古墓里挖掘出了与铜镜怪一模一样的道具，但两者之间的关系还未知。",
+        "zhHant": "從古墓裡挖掘出了與銅鏡怪一模一樣的道具，但兩者之間的關係還未知。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "过去的人们相信，铜镜怪背上的花纹里蕴藏着神秘的力量。",
+        "zhHant": "過去的人們相信，銅鏡怪背上的花紋裡蘊藏著神秘的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "从古墓里挖掘出了与铜镜怪一模一样的道具，但两者之间的关系还未知。",
+        "zhHant": "從古墓裡挖掘出了與銅鏡怪一模一樣的道具，但兩者之間的關係還未知。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会在古老的遗迹出现。身上的纹路不属于伽勒尔文化，因此至今仍然谜团重重。",
+        "zhHant": "會在古老的遺跡出現。身上的紋路不屬於伽勒爾文化，因此至今仍然謎團重重。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "虽然人们说把铜镜怪打磨到发光，它就能映照出真相，但其实它非常讨厌被打磨。",
+        "zhHant": "雖然人們說把銅鏡怪打磨到發光，牠就能映照出真相，但其實牠非常討厭被打磨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "从古墓里挖掘出了与铜镜怪一模一样的道具，但两者之间的关系还未知。",
+        "zhHant": "從古墓裡挖掘出了與銅鏡怪一模一樣的道具，但兩者之間的關係還未知。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "为了调查它的身体构造而用Ｘ光拍摄了照片，但照片上却空无一物。",
+        "zhHant": "為了調查牠的身體構造而用Ｘ光拍了照片，結果卻什麼都拍不出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "靠着不可思议的能量漂浮在半空。人们将其背上所刻的纹路视为神圣，相同纹路有时会被刻在古时的坟墓等地。",
+        "zhHant": "靠著不可思議的能量飄浮在半空。人們將其背上所刻的紋路視為神聖，相同紋路有時會被刻在古時的墳墓等地。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "过去的人们相信，铜镜怪背上的花纹里蕴藏着神秘的力量。",
+        "zhHant": "過去的人們相信，銅鏡怪背上的花紋裡蘊藏著神秘的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "能在古墓找到它。据说它背上的花纹蕴藏着神秘的力量。",
+        "zhHant": "能在古墓發現到牠。據說牠背上的花紋寄宿著神秘的力量。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "铜镜怪",
+        "sprite": "436Bronzor",
+        "types": [
+          "steel",
+          "psychic"
+        ],
+        "typeNames": [
+          "钢",
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "青铜钟",
+        "sprite": "437Bronzong",
+        "types": [
+          "steel",
+          "psychic"
+        ],
+        "typeNames": [
+          "钢",
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 33,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "436Bronzor Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 57,
+      "attack": 24,
+      "defense": 86,
+      "specialAttack": 24,
+      "specialDefense": 86,
+      "speed": 23
+    },
+    "baseStatTotal": 300,
+    "abilityPool": [
+      "飘浮",
+      "耐热",
+      "重金属"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "铜镜怪",
+    "sourceName": "0436-bronzor.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

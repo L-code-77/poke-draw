@@ -1,0 +1,691 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "pichu",
+  "nationalDex": 172,
+  "pageTitle": "皮丘",
+  "names": {
+    "zh": "皮丘",
+    "ja": "ピチュー",
+    "en": "Pichu"
+  },
+  "category": "小鼠宝可梦",
+  "types": [
+    "electric"
+  ],
+  "typeNames": [
+    "电"
+  ],
+  "heightM": 0.3,
+  "weightKg": 2,
+  "abilities": [
+    {
+      "name": "静电",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "避雷针",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 190,
+  "baseExperience": 42,
+  "eggCycles": 10,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "皮丘的身体是浅黄色的，有一对形状近似菱形的黑色耳朵，耳朵内部为浅黄色。它的脖子周围有黑色花纹，脸颊中有粉红色的蓄电囊。它有一对短小的前爪，一对圆圆的后爪和一个黑色尾巴。",
+  "baseStats": {
+    "values": {
+      "hp": 20,
+      "attack": 40,
+      "defense": 15,
+      "specialAttack": 35,
+      "specialDefense": 35,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 205
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "仍然不擅长蓄电。惊讶或者发笑时，就会立刻进行放电。",
+        "zhHant": "還不擅長蓄電。驚訝或是發笑的時候就會不由自主地放電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "身体小巧，却能够释放出足以让成年人麻痹的电击，但是连它自己也会吓一跳。",
+        "zhHant": "身形小巧，卻能夠釋放出足以讓成年人麻痺的電擊，但是連牠自己也會嚇一跳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "不擅长存储电力。只要受到什么惊吓，就会立马放电。",
+        "zhHant": "很不擅長蓄電。只要受到什麼驚嚇，就會馬上開始放電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "在有雷云出现的时候或空气干燥的日子里比较容易蓄电。会发出噼里啪啦的静电声音哦。",
+        "zhHant": "在有雷雲出現時或空氣乾燥的日子裡比較容易蓄電。會發出劈哩啪啦的靜電聲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "和伙伴玩的时候，彼此之间的电会发生短路并迸出火花。被火花吓到后就会开始哭泣哦。",
+        "zhHant": "和夥伴玩的時候，彼此的電流有時會發生短路並迸出火花。被火花嚇到後就會開始哭泣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "对于蓄电这件事很笨拙。受到惊吓的话就会不自主放电，成长之后就会变得越来越熟练。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "身体小巧，却能够释放出足以让成年人麻痹的电击，但是连它自己也会吓一跳。",
+        "zhHant": "身形小巧，卻能夠釋放出足以讓成年人麻痺的電擊，但是連牠自己也會嚇一跳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "仍然不擅长蓄电。惊讶或者发笑时，就会立刻进行放电。",
+        "zhHant": "還不擅長蓄電。驚訝或是發笑的時候就會不由自主地放電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "因为脸颊上的电囊还很小，所以还无法积蓄太多的电力。",
+        "zhHant": "因為臉頰上的電囊還很小，所以沒辦法儲存太多的電力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "会和伙伴将尾巴前端排成一排玩射火花的游戏。好像是在比试胆量。",
+        "zhHant": "會和夥伴一起玩把尾巴前端碰在一起迸射出火花的遊戲。好像是在比試膽量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "脸颊上的电囊还很小，如果囊里的电太多了，就会漏出来电到自己。",
+        "zhHant": "臉頰上的電囊還很小，如果囊裡的電太多了，就會漏出來電到自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "仍然不擅长蓄电。惊讶或者发笑时，就会立刻进行放电。",
+        "zhHant": "還不擅長蓄電。驚訝或是發笑的時候就會不由自主地放電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "身体小巧，却能够释放出足以让成年人麻痹的电击，但是连它自己也会吓一跳。",
+        "zhHant": "身形小巧，卻能夠釋放出足以讓成年人麻痺的電擊，但是連牠自己也會嚇一跳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "脸颊上的电囊还很小，如果囊里的电太多了，就会漏出来电到自己。",
+        "zhHant": "臉頰上的電囊還很小，如果囊裡的電太多了，就會漏出來電到自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "脸颊上的电囊还很小，如果囊里的电太多了，就会漏出来电到自己。",
+        "zhHant": "臉頰上的電囊還很小，如果囊裡的電太多了，就會漏出來電到自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会和伙伴将尾巴前端排成一排玩射火花的游戏。好像是在比试胆量。",
+        "zhHant": "會和夥伴一起玩把尾巴前端碰在一起迸射出火花的遊戲。好像是在比試膽量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "仍然不擅长蓄电。惊讶或者发笑时，就会立刻进行放电。",
+        "zhHant": "還不擅長蓄電。驚訝或是發笑的時候就會不由自主地放電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "在有雷云出现的时候或空气干燥的日子里比较容易蓄电。会发出噼里啪啦的静电声音哦。",
+        "zhHant": "在有雷雲出現時或空氣乾燥的日子裡比較容易蓄電。會發出劈哩啪啦的靜電聲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "和伙伴玩的时候，彼此之间的电会发生短路并迸出火花。被火花吓到后就会开始哭泣哦。",
+        "zhHant": "和夥伴玩的時候，彼此的電流有時會發生短路並迸出火花。被火花嚇到後就會開始哭泣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "运用电的水平还不够。稍不留神就被自己的电麻到也时有发生。",
+        "zhHant": "還未能熟練地操縱電力。有時候稍不留神就會被自己的電麻痺到。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "虽然很可爱，但如果一起生活的话，就必须有被电击电得麻麻的觉悟。",
+        "zhHant": "雖然很可愛，但如果一起生活的話，就必須有隨時被電擊電得麻麻的覺悟。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "仍旧很不擅长使用电力。一旦吃惊或是情绪高涨，就会立刻开始放电。",
+        "zhHant": "還不擅長運用電力，一旦吃驚或是情緒高漲就會馬上開始放電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "脸颊上有电力袋。充满电时就会精神十足地四处玩耍。",
+        "zhHant": "臉頰上有電力囊。當電力充飽的時候，會活力十足地四處玩耍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "身体小巧，却能够释放出足以让成年人麻痹的电击，但是连它自己也会吓一跳。",
+        "zhHant": "身形小巧，卻能夠釋放出足以讓成年人麻痺的電擊，但是連牠自己也會嚇一跳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "脸颊上的电囊还很小，如果囊里的电太多了，就会漏出来电到自己。",
+        "zhHant": "臉頰上的電囊還很小，如果囊裡的電太多了，就會漏出來電到自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "因为脸颊上的电囊还很小，所以还无法积蓄太多的电力。",
+        "zhHant": "因為臉頰上的電囊還很小，所以沒辦法儲存太多的電力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "会和伙伴将尾巴前端排成一排玩射火花的游戏。好像是在比试胆量。",
+        "zhHant": "會和夥伴一起玩把尾巴前端碰在一起迸射出火花的遊戲。好像是在比試膽量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "颊囊中蓄有电能，当情绪激昂时便会放电。由于年龄尚幼，对电力的运用还不熟练。",
+        "zhHant": "頰囊中蓄有電能，當情緒激昂時便會放電。由於年齡尚幼，對電力的運用還不熟練。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "不擅长存储电力。只要受到什么惊吓，就会立马放电。",
+        "zhHant": "很不擅長蓄電。只要受到什麼驚嚇，就會馬上開始放電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "虽然很可爱，但如果一起生活的话，就必须有被电击电得麻麻的觉悟。",
+        "zhHant": "雖然很可愛，但如果一起生活的話，就必須有隨時被電擊電得麻麻的覺悟。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "仍然不擅长蓄电。惊讶或者发笑时，就会立刻进行放电。",
+        "zhHant": "還不擅長蓄電。驚訝或是發笑的時候就會不由自主地放電。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Baby",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "皮丘",
+        "sprite": "172Pichu",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "皮卡丘",
+        "sprite": "025Pikachu",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "雷丘",
+        "sprite": "026Raichu",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "pichu-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ＰＣ5周年的皮丘|ＰＣ5周年的摇晃舞皮丘",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "RS",
+      "region": "日版",
+      "period": "2003年4月25日~2003年5月18日",
+      "details": "蛋活动赠送，摇晃舞",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "ＰＣ5周年的皮丘|ＰＣ5周年的摇晃舞皮丘",
+        "5",
+        "主角",
+        "RS",
+        "日版",
+        "2003年4月25日~2003年5月18日",
+        "蛋活动赠送，摇晃舞"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pichu-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ＰＣ5周年的皮丘|ＰＣ5周年的祈愿皮丘",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "RS",
+      "region": "日版",
+      "period": "2003年4月25日~2003年5月18日",
+      "details": "蛋活动赠送",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "ＰＣ5周年的皮丘|ＰＣ5周年的祈愿皮丘",
+        "5",
+        "主角",
+        "RS",
+        "日版",
+        "2003年4月25日~2003年5月18日",
+        "蛋活动赠送"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pichu-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦盒子的皮丘",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "RSEFRLG",
+      "region": "日欧美澳版",
+      "period": "2003年5月30日~至今\n2004年5月14日~至今\n2004年7月12日~至今\n2004年7月16日~至今",
+      "details": "蛋活动赠送，冲浪",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "宝可梦盒子的皮丘",
+        "5",
+        "主角",
+        "RSEFRLG",
+        "日欧美澳版",
+        "2003年5月30日~至今\n2004年5月14日~至今\n2004年7月12日~至今\n2004年7月16日~至今",
+        "蛋活动赠送，冲浪"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pichu-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦乐园的皮丘",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2005年3月18日~2005年5月8日",
+      "details": "蛋活动赠送，看我嘛",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "宝可梦乐园的皮丘",
+        "5",
+        "主角",
+        "RSEFRLG",
+        "日版",
+        "2005年3月18日~2005年5月8日",
+        "蛋活动赠送，看我嘛"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pichu-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦中心的皮丘",
+      "levelText": "1",
+      "originalTrainer": "主角",
+      "games": "DP",
+      "region": "日版",
+      "period": "2008年2月27日",
+      "details": "蛋活动赠送，伏特攻击",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "宝可梦中心的皮丘",
+        "1",
+        "主角",
+        "DP",
+        "日版",
+        "2008年2月27日",
+        "蛋活动赠送，伏特攻击"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pichu-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "皮卡丘色皮丘",
+      "levelText": "30",
+      "originalTrainer": "しょこたん",
+      "games": "DPPt",
+      "region": "日版",
+      "period": "2009年6月19日~2009年8月31日",
+      "details": "雄性，异色，伏特攻击、蛮干，携带不变之石",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "皮卡丘色皮丘",
+        "30",
+        "しょこたん",
+        "DPPt",
+        "日版",
+        "2009年6月19日~2009年8月31日",
+        "雄性，异色，伏特攻击、蛮干，携带不变之石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pichu-gift-007",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2010年春天的皮丘",
+      "levelText": "30",
+      "originalTrainer": "SPR2010\nPRI2010\nFRü2010\nGAMESTOP",
+      "games": "DPPt",
+      "region": "所有版本",
+      "period": "2010年1月30日~2010年2月14日\n2010年3月5日~2010年3月25日",
+      "details": "雄性，异色，伏特攻击、蛮干，携带不变之石",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "2010年春天的皮丘",
+        "30",
+        "SPR2010\nPRI2010\nFRü2010\nGAMESTOP",
+        "DPPt",
+        "所有版本",
+        "2010年1月30日~2010年2月14日\n2010年3月5日~2010年3月25日",
+        "雄性，异色，伏特攻击、蛮干，携带不变之石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pichu-gift-008",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "贴纸簿制作纪念的皮丘",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "HOME",
+      "region": "所有版本",
+      "period": "2020年2月12日~达成条件后一个月",
+      "details": "雄性，勤奋",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "贴纸簿制作纪念的皮丘",
+        "5",
+        "主角",
+        "HOME",
+        "所有版本",
+        "2020年2月12日~达成条件后一个月",
+        "雄性，勤奋"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pichu-gift-009",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "皮卡丘色皮丘#第九世代|异色的皮丘",
+      "levelText": "30",
+      "originalTrainer": "미케나",
+      "games": "SV",
+      "region": "韩版",
+      "period": "2023年5月31日～2023年7月31日",
+      "details": "雄性，异色，携带不变之石",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "皮卡丘色皮丘#第九世代|异色的皮丘",
+        "30",
+        "미케나",
+        "SV",
+        "韩版",
+        "2023年5月31日～2023年7月31日",
+        "雄性，异色，携带不变之石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "pichu-event-encounter-010",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "夏日活动第1弹！寻找皮卡丘与伙伴们吧！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年7月12日~2024年7月26日",
+      "details": null,
+      "contextLabels": [
+        "电",
+        "电",
+        "活动地点"
+      ],
+      "fields": [
+        "SV",
+        "夏日活动第1弹！寻找皮卡丘与伙伴们吧！",
+        "帕底亚地区",
+        "2024年7月12日~2024年7月26日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "172Pichu Dream.png",
+    "172Pichu Dream 1.png",
+    "172Pichu Dream 2.png",
+    "172Pichu Dream 3.png",
+    "172Pichu Dream 4.png",
+    "172Pichu Dream 5.png",
+    "172Pichu Dream 6.png",
+    "172Pichu Dream 7.png",
+    "172Pichu Dream 8.png",
+    "172Pichu Dream 9.png",
+    "172Pichu Dream 10.png",
+    "172Pichu Dream 11.png",
+    "172Pichu Dream 12.png",
+    "172Pichu Dream 13.png",
+    "172Pichu Dream 14.png",
+    "172Pichu Dream 15.png",
+    "172Pichu Dream 16.png",
+    "172Pichu Dream 17.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 20,
+      "attack": 40,
+      "defense": 15,
+      "specialAttack": 35,
+      "specialDefense": 35,
+      "speed": 60
+    },
+    "baseStatTotal": 205,
+    "abilityPool": [
+      "静电",
+      "避雷针"
+    ],
+    "speciesTags": [
+      "electric-cheek-pouch",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "皮丘",
+    "sourceName": "0172-pichu.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

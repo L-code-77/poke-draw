@@ -1,0 +1,301 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "minun",
+  "nationalDex": 312,
+  "pageTitle": "负电拍拍",
+  "names": {
+    "zh": "负电拍拍",
+    "ja": "マイナン",
+    "en": "Minun"
+  },
+  "category": "加油宝可梦",
+  "types": [
+    "electric"
+  ],
+  "typeNames": [
+    "电"
+  ],
+  "heightM": 0.4,
+  "weightKg": 4.2,
+  "abilities": [
+    {
+      "name": "负电",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "蓄電",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "妖精"
+  ],
+  "catchRate": 200,
+  "baseExperience": 120,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "负电拍拍身体是淡黄色的，耳朵、手的前端和尾巴是蓝色的。牠的脸颊上有两个蓝色的圆形电气囊，上面各有一个淡黄色的负号。牠的尾巴是负号的形状。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 40,
+      "defense": 50,
+      "specialAttack": 75,
+      "specialDefense": 85,
+      "speed": 95
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 405
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "比起自己来，给伙伴加油更重要。会通过让体内发出的电流短路，一边放出华丽的火花，一边给伙伴加油。",
+        "zhHant": "比起自己來，為夥伴加油更重要。會讓體內發出的電流短路，一邊發出華麗的火花一邊為夥伴加油。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "非常喜欢给伙伴加油的宝可梦。如果伙伴快要输掉的话，体内迸发出的火花数量就会不断增多哦。",
+        "zhHant": "最喜歡幫夥伴加油的寶可夢。如果夥伴快要輸掉的話，體內迸發出的火花就會不斷增多。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "据宝可梦學会研究，当同时处于正电拍拍与负电拍拍的电流之下，血液循环会改善而变得更有活力。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "有给伙伴加油的习性。如果伙伴快要输掉的话，体内迸发出的火花数量就会不断增多。",
+        "zhHant": "有著為夥伴加油的習性。當夥伴快要輸掉的時候，體內迸發出的火花數量會不斷增多。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "有给伙伴加油的习性。如果伙伴快要输掉的话，体内迸发出的火花数量就会不断增多。",
+        "zhHant": "有著為夥伴加油的習性。當夥伴快要輸掉的時候，體內迸發出的火花數量會不斷增多。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "负电拍拍和正电拍拍放出的电流有促进血液流动，缓解酸痛的功效。",
+        "zhHant": "負電拍拍和正電拍拍放出的電流有促進血液流動，緩解酸痛的功效。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "很讨厌水，一旦下起雨来就会躲到屋檐下避雨。会用火花拉拉球给伙伴加油。",
+        "zhHant": "討厭碰到水，一旦下起雨就會到屋簷下避雨。會用火花彩球幫夥伴加油。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "有给伙伴加油的习性。如果伙伴快要输掉的话，体内迸发出的火花数量就会不断增多。",
+        "zhHant": "有著為夥伴加油的習性。當夥伴快要輸掉的時候，體內迸發出的火花數量會不斷增多。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "负电拍拍和正电拍拍放出的电流有促进血液流动，缓解酸痛的功效。",
+        "zhHant": "負電拍拍和正電拍拍放出的電流有促進血液流動，緩解酸痛的功效。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "有给伙伴加油的习性。如果伙伴快要输掉的话，体内迸发出的火花数量就会不断增多。",
+        "zhHant": "有著為夥伴加油的習性。當夥伴快要輸掉的時候，體內迸發出的火花數量會不斷增多。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "比起自己来，给伙伴加油更重要。会通过让体内发出的电流短路，一边放出华丽的火花，一边给伙伴加油。",
+        "zhHant": "比起自己來，為夥伴加油更重要。會讓體內發出的電流短路，一邊發出華麗的火花一邊為夥伴加油。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "非常喜欢给伙伴加油的宝可梦。如果伙伴快要输掉的话，体内迸发出的火花数量就会不断增多哦。",
+        "zhHant": "最喜歡幫夥伴加油的寶可夢。如果夥伴快要輸掉的話，體內迸發出的火花就會不斷增多。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "有给伙伴加油的习性。如果伙伴快要输掉的话，体内迸发出的火花数量就会不断增多。",
+        "zhHant": "有著為夥伴加油的習性。當夥伴快要輸掉的時候，體內迸發出的火花數量會不斷增多。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "负电拍拍和正电拍拍放出的电流有促进血液流动，缓解酸痛的功效。",
+        "zhHant": "負電拍拍和正電拍拍放出的電流有促進血液流動，緩解酸痛的功效。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "很讨厌水，一旦下起雨来就会躲到屋檐下避雨。会用火花拉拉球给伙伴加油。",
+        "zhHant": "討厭碰到水，一旦下起雨就會到屋簷下避雨。會用火花彩球幫夥伴加油。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "负电拍拍",
+        "sprite": "312Minun",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "minun-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的负电拍拍",
+      "levelText": "10",
+      "originalTrainer": "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年3月21日~2006年4月9日",
+      "details": "雄性",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的负电拍拍",
+        "10",
+        "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年3月21日~2006年4月9日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "minun-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可公园的负电拍拍",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2005年3月18日~2005年5月8日",
+      "details": "蛋活动赠送，玩泥巴",
+      "contextLabels": [
+        "电"
+      ],
+      "fields": [
+        "宝可公园的负电拍拍",
+        "10",
+        "主角",
+        "RSEFRLG",
+        "日版",
+        "2005年3月18日~2005年5月8日",
+        "蛋活动赠送，玩泥巴"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "312Minun Dream.png",
+    "312Minun Dream 1.png",
+    "312Minun Dream 2.png",
+    "312Minun Dream 3.png",
+    "312Minun Dream 4.png",
+    "312Minun Dream 5.png",
+    "312Minun Dream 6.png",
+    "312Minun Dream 7.png",
+    "312Minun Dream 8.png",
+    "312Minun Dream 9.png",
+    "312Minun Dream 10.png",
+    "312Minun Dream 11.png",
+    "312Minun Dream 12.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 40,
+      "defense": 50,
+      "specialAttack": 75,
+      "specialDefense": 85,
+      "speed": 95
+    },
+    "baseStatTotal": 405,
+    "abilityPool": [
+      "负电",
+      "蓄電"
+    ],
+    "speciesTags": [
+      "electric-cheek-pouch",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "负电拍拍",
+    "sourceName": "0312-minun.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

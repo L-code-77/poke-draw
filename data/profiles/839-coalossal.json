@@ -1,0 +1,357 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "coalossal",
+  "nationalDex": 839,
+  "pageTitle": "巨炭山",
+  "names": {
+    "zh": "巨炭山",
+    "ja": "セキタンザン",
+    "en": "Coalossal"
+  },
+  "category": "煤炭宝可梦",
+  "types": [
+    "rock",
+    "fire"
+  ],
+  "typeNames": [
+    "岩石",
+    "火"
+  ],
+  "heightM": 2.8,
+  "weightKg": 310.5,
+  "abilities": [
+    {
+      "name": "蒸汽机",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "火焰之躯",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "引火",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 45,
+  "baseExperience": 255,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "黑",
+  "summary": "从大炭车进化成为巨炭山之后，巨炭山改为双脚站立，原本背上驮着的煤炭，变成了头顶上驮着煤炭，巨炭山有一个大大的嘴巴，嘴巴里面看起来充满着热能，它的全身看起来就像是由岩石构成，而双肩的岩石还有凸出的部位，巨炭山头上的煤炭也有红色的光芒，就如同煤炭正在燃烧一样，它的双手双脚都比较短。超极巨化之后的巨炭山，个子变得高大，其身上的煤炭数量变得更加多，而且渐渐与身体融为一体，身体腹部出现了岩石裂开的迹象，里面可以看到正在燃烧的火焰。",
+  "baseStats": {
+    "values": {
+      "hp": 110,
+      "attack": 80,
+      "defense": 120,
+      "specialAttack": 80,
+      "specialDefense": 90,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 510
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "平时性情温和，但在人类破坏矿山时会大发雷霆，用１５００度的大火将他们烧尽。",
+        "zhHant": "平時性情溫和，但在人類破壞礦山時會大發雷霆，用１５００度的大火將他們燒盡。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "进入战斗状态后，它会把煤炭山燃烧得通红，飞撒火花来烧焦四周。",
+        "zhHant": "進入戰鬥狀態後，牠會把煤炭山燃燒得通紅，飛撒火花來燒焦四周。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "大幅晃动身体，让煤炭从它那熊熊燃烧的背上向四周喷洒，以此来威吓对手。",
+        "zhHant": "會大幅晃動身體，好讓自己可以從熊熊燃燒的背部往四處噴灑煤炭來威嚇對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "性情温厚，发怒时却十分可怕。它会用燃烧到１５００度的躯体压住对手，将其烧成灰烬。",
+        "zhHant": "性情溫馴，發怒時卻十分可怕。牠會用燃燒到１５００度的軀體壓住對手，將其燒得只剩灰燼。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小炭仔",
+        "sprite": "837Rolycoly",
+        "types": [
+          "rock"
+        ],
+        "typeNames": [
+          "岩石"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "大炭车",
+        "sprite": "838Carkol",
+        "types": [
+          "rock",
+          "fire"
+        ],
+        "typeNames": [
+          "岩石",
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 18,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "巨炭山",
+        "sprite": "839Coalossal",
+        "types": [
+          "rock",
+          "fire"
+        ],
+        "typeNames": [
+          "岩石",
+          "火"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 34,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "coalossal-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "WHF2020冬季博览会的超极巨化宝可梦活动#超极巨化的巨炭山|WHF2020冬季博览会的超极巨化的巨炭山",
+      "levelText": "50",
+      "originalTrainer": "主角",
+      "games": "SWSH",
+      "region": "日版",
+      "period": "2020年1月19日~2020年2月9日",
+      "details": "可超极巨化",
+      "contextLabels": [
+        "火",
+        "岩石"
+      ],
+      "fields": [
+        "WHF2020冬季博览会的超极巨化宝可梦活动#超极巨化的巨炭山|WHF2020冬季博览会的超极巨化的巨炭山",
+        "50",
+        "主角",
+        "SWSH",
+        "日版",
+        "2020年1月19日~2020年2月9日",
+        "可超极巨化"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "coalossal-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦玩家杯邀请赛的巨炭山",
+      "levelText": "50",
+      "originalTrainer": "Wolfe",
+      "games": "SWSH",
+      "region": "所有版本",
+      "period": "2021年8月14日~2021年8月16日",
+      "details": "雌性，内敛，蒸汽机，可超极巨化，携带弱点保险",
+      "contextLabels": [
+        "火",
+        "岩石"
+      ],
+      "fields": [
+        "宝可梦玩家杯邀请赛的巨炭山",
+        "50",
+        "Wolfe",
+        "SWSH",
+        "所有版本",
+        "2021年8月14日~2021年8月16日",
+        "雌性，内敛，蒸汽机，可超极巨化，携带弱点保险"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "coalossal-event-encounter-003",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年6月30日~2020年7月31日\n2022年11月1日至今",
+      "details": null,
+      "contextLabels": [
+        "岩石",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "是",
+        "2020年6月30日~2020年7月31日\n2022年11月1日至今"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "coalossal-event-encounter-004",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SW",
+      "region": null,
+      "period": "2020年1月9日~2020年1月31日\n2020年1月31日~2020年2月6日",
+      "details": null,
+      "contextLabels": [
+        "岩石",
+        "超极巨化"
+      ],
+      "fields": [
+        "SW",
+        "旷野地带新闻",
+        "是",
+        "2020年1月9日~2020年1月31日\n2020年1月31日~2020年2月6日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "coalossal-event-encounter-005",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SW",
+      "region": null,
+      "period": "2020年1月9日~2020年1月31日",
+      "details": null,
+      "contextLabels": [
+        "岩石",
+        "超极巨化"
+      ],
+      "fields": [
+        "SW",
+        "旷野地带新闻",
+        "否",
+        "2020年1月9日~2020年1月31日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "coalossal-event-encounter-006",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SH",
+      "region": null,
+      "period": "2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日",
+      "details": null,
+      "contextLabels": [
+        "岩石",
+        "超极巨化"
+      ],
+      "fields": [
+        "SH",
+        "旷野地带新闻",
+        "是",
+        "2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "839Coalossal.png",
+    "839Coalossal-Gigantamax.png",
+    "839Coalossal Dream.png",
+    "839Coalossal Dream 1.png",
+    "839Coalossal-Gigantamax Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 110,
+      "attack": 80,
+      "defense": 120,
+      "specialAttack": 80,
+      "specialDefense": 90,
+      "speed": 30
+    },
+    "baseStatTotal": 510,
+    "abilityPool": [
+      "蒸汽机",
+      "火焰之躯",
+      "引火"
+    ],
+    "speciesTags": [
+      "gigantamax",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "巨炭山",
+    "sourceName": "0839-coalossal.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,384 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "cloyster",
+  "nationalDex": 91,
+  "pageTitle": "刺甲贝",
+  "names": {
+    "zh": "刺甲貝",
+    "ja": "パルシェン",
+    "en": "Cloyster"
+  },
+  "category": "双壳贝宝可梦",
+  "types": [
+    "water",
+    "ice"
+  ],
+  "typeNames": [
+    "水",
+    "冰"
+  ],
+  "heightM": 1.5,
+  "weightKg": 132.5,
+  "abilities": [
+    {
+      "name": "硬壳盔甲",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "连续攻击",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "防尘",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中3"
+  ],
+  "catchRate": 60,
+  "baseExperience": 203,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "刺甲貝被双重贝壳保护，本体上面有一个突出来的角，最外边的壳也有一些突出来的角。它的嘴巴显露了出来，但内部的真面目无人知晓。它拥有非常坚硬的外壳，连燃烧弹都无法破坏。用于刺穿对手的刺远比用凝固汽油弹都炸不坏的壳还要硬。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 95,
+      "defense": 180,
+      "specialAttack": 85,
+      "specialDefense": 45,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 525
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "贝壳非常坚硬，连燃烧弹都无法破坏。只有攻击的时候才会张开。",
+        "zhHant": "貝殼非常堅硬，連凝固汽油彈都無法破壞。只有攻擊的時候才會張開。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "一旦遭受攻击，外壳的刺就会接二连三地飞出来，内部的真面目无人知晓。",
+        "zhHant": "只要受到攻擊，表面的刺就會一根接一根地飛過來。殼裡的真面目無人知曉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "不但有比钻石还要坚硬的外壳保护着，还能发射壳上的刺，不太好对付。",
+        "zhHant": "不但會用比鑽石還硬的外殼保護自己，還會發射殼上的尖刺來進行攻擊，很不好對付。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "一旦它把壳闭上，无论是拥有什么样怪力的人都无法将其打开。",
+        "zhHant": "一旦牠把殼閉上，無論是擁有什麼樣怪力的人都無法將其打開。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "刺甲贝栖息在激流涌动的海里，它壳上的刺又大又尖锐。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "用于刺穿对手的刺远比用凝固汽油弹都炸不坏的壳还要硬。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "会通过把吞入的海水一鼓作气向后喷射出去这样的方法在海里游泳。这和发射刺的原理也是相同的。",
+        "zhHant": "會把吞入的海水一口氣向後噴射，藉此在海裡游泳。發射尖刺時也是利用相同的原理。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "贝壳非常坚硬，连燃烧弹都无法破坏。只有攻击的时候才会张开。",
+        "zhHant": "貝殼非常堅硬，連凝固汽油彈都無法破壞。只有攻擊的時候才會張開。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "一旦遭受攻击，外壳的刺就会接二连三地飞出来，内部的真面目无人知晓。",
+        "zhHant": "只要受到攻擊，表面的刺就會一根接一根地飛過來。殼裡的真面目無人知曉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "会使用一边紧闭外壳保护自身，一边发射尖刺击退敌人的战法。",
+        "zhHant": "緊閉外殼保護自己，同時發射尖刺擊退敵人。這就是牠的戰法。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "一旦它把壳闭上，无论是拥有什么样怪力的人都无法将其打开。",
+        "zhHant": "一旦牠把殼閉上，無論是擁有什麼樣怪力的人都無法將其打開。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "刺甲贝栖息在激流涌动的海里，它壳上的刺又大又尖锐。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会使用一边紧闭外壳保护自身，一边发射尖刺击退敌人的战法。",
+        "zhHant": "緊閉外殼保護自己，同時發射尖刺擊退敵人。這就是牠的戰法。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会使用一边紧闭外壳保护自身，一边发射尖刺击退敌人的战法。",
+        "zhHant": "緊閉外殼保護自己，同時發射尖刺擊退敵人。這就是牠的戰法。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "刺甲贝栖息在激流涌动的海里，它壳上的刺又大又尖锐。",
+        "zhHant": "刺甲貝棲息在潮流湍急的海裡，殼上的刺又大又尖銳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "贝壳非常坚硬，连燃烧弹都无法破坏。只有攻击的时候才会张开。",
+        "zhHant": "貝殼非常堅硬，連凝固汽油彈都無法破壞。只有攻擊的時候才會張開。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "会通过把吞入的海水一鼓作气向后喷射出去这样的方法在海里游泳。这和发射刺的原理也是相同的。",
+        "zhHant": "會把吞入的海水一口氣向後噴射，藉此在海裡游泳。發射尖刺時也是利用相同的原理。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "坚硬的外壳连燃烧弹也无法击碎。壳中的正身至今不明。",
+        "zhHant": "堅硬的外殼連凝固汽油彈也無法擊碎。殼裡的真面目至今仍然不得而知。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "从狩猎民族的古墓中大量出土了使用壳上拔下的尖刺制造而成的长矛。",
+        "zhHant": "從狩獵民族的古墓中大量出土了使用殼上拔下的尖刺製造而成的長矛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "拥有非常坚硬的外壳。外壳上的伤痕会逐渐隆起，长成大大的尖刺。",
+        "zhHant": "擁有極為堅硬的外殼。外殼上的傷痕會逐漸隆起，最後變成巨大的尖刺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "非常喜欢吃呆呆兽的尾巴。有时甚至会爬到陆地上来寻找呆呆兽。",
+        "zhHant": "最愛吃呆呆獸的尾巴。有時甚至會爬到陸地上來尋找呆呆獸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "不但有比钻石还要坚硬的外壳保护着，还能发射壳上的刺，不太好对付。",
+        "zhHant": "不但會用比鑽石還硬的外殼保護自己，還會發射殼上的尖刺來進行攻擊，很不好對付。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "贝壳非常坚硬，连燃烧弹都无法破坏。只有攻击的时候才会张开。",
+        "zhHant": "貝殼非常堅硬，連凝固汽油彈都無法破壞。只有攻擊的時候才會張開。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "一旦它把壳闭上，无论是拥有什么样怪力的人都无法将其打开。",
+        "zhHant": "一旦牠把殼閉上，無論是擁有什麼樣怪力的人都無法將其打開。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会使用一边紧闭外壳保护自身，一边发射尖刺击退敌人的战法。",
+        "zhHant": "緊閉外殼保護自己，同時發射尖刺擊退敵人。這就是牠的戰法。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "刺甲贝栖息在激流涌动的海里，它壳上的刺又大又尖锐。",
+        "zhHant": "刺甲貝棲息在潮流湍急的海裡，殼上的刺又大又尖銳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "一旦遭受攻击，外壳的刺就会接二连三地飞出来，内部的真面目无人知晓。",
+        "zhHant": "只要受到攻擊，表面的刺就會一根接一根地飛過來。殼裡的真面目無人知曉。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "大舌贝",
+        "sprite": "090Shellder",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "刺甲贝",
+        "sprite": "091Cloyster",
+        "types": [
+          "water",
+          "ice"
+        ],
+        "typeNames": [
+          "水",
+          "冰"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "cloyster-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "冬季锦标赛的刺甲贝",
+      "levelText": "30",
+      "originalTrainer": "Abram",
+      "games": "BWB2W2",
+      "region": "美版",
+      "period": "2013年1月20日",
+      "details": "雄性，携带讲究围巾",
+      "contextLabels": [
+        "水",
+        "冰"
+      ],
+      "fields": [
+        "冬季锦标赛的刺甲贝",
+        "30",
+        "Abram",
+        "BWB2W2",
+        "美版",
+        "2013年1月20日",
+        "雄性，携带讲究围巾"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "091Cloyster Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 95,
+      "defense": 180,
+      "specialAttack": 85,
+      "specialDefense": 45,
+      "speed": 70
+    },
+    "baseStatTotal": 525,
+    "abilityPool": [
+      "硬壳盔甲",
+      "连续攻击",
+      "防尘"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "刺甲贝",
+    "sourceName": "0091-cloyster.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

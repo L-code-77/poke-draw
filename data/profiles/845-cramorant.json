@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "cramorant",
+  "nationalDex": 845,
+  "pageTitle": "古月鸟",
+  "names": {
+    "zh": "古月鸟",
+    "ja": "ウッウ",
+    "en": "Cramorant"
+  },
+  "category": "一口吞宝可梦",
+  "types": [
+    "flying",
+    "water"
+  ],
+  "typeNames": [
+    "飞行",
+    "水"
+  ],
+  "heightM": 0.8,
+  "weightKg": 18,
+  "abilities": [
+    {
+      "name": "一口导弹",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "飞行"
+  ],
+  "catchRate": 45,
+  "baseExperience": 166,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "古月鸟非常贪吃，拥有将什么东西都一口吞下的习性，会一直在河边觅食。只要是大小适合吞进肚子的东西，它什么都会往嘴里放，越是为喉咙卡住过大猎物而烦恼的古月鸟就越难对付。它的记性相当差，会把大部分能量分配在战斗上，只留最低限度的能量给大脑。虽然拥有一击定胜负的威力，由于记性实在太差，对战还没结束就会忘记对手是谁。虽然古月鸟非常容易忘事，却绝不会忘记与自己建立起信任关系的训练家。但如果自己的食物遭到抢夺的话，就算对手是训练家，也会毫不留情地发起攻击。当它发现爱吃的刺梭鱼时，就会不假思索地一口吞下。它会把肉滚滚的刺梭鱼整只吞进嘴里，结果却被卡在了喉咙里。它会利用卡在喉咙中的刺梭鱼活蹦乱跳的力量将其高速吐出，有时也会因为很小的冲击就把卡在喉咙里的刺梭鱼猛然吐出来。有时候它也会不小心吞下了皮卡丘，虽然卡住了喉咙不太舒服，但它并不是特别在意。想想它喉咙的大小就能知道它是不可能吞得下皮卡丘的，但它就是叼着不肯放。它会借助卡在喉咙中的皮卡丘酥酥麻麻的电力让对手触电。即将被吞进肚的皮卡丘虽然因为受到惊吓而没有挣扎，但其实正在等待反击的时机。它偶尔也会搞错对象去咬其他的宝可梦，把猎物之外的东西也吞进去，发现不对劲之后就会慌慌张张地吐出来。\n{|class=\"bd-水 bgl-飛行 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-飛行 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-飛行 bw-2\"|64px||class=\"bgwhite roundy bl-飛行 bw-2\"|64px||class=\"bgwhite roundy bl-飛行 bw-2\"|64px||class=\"bgwhite roundy bl-飛行 bw-2\"|64px\n|-\n|colspan=10|\n|-\n|class=\"bgwhite roundy bl-飛行 bw-2\"|64px\n|-\n|colspan=10|\n|-\n|class=\"bgwhite roundy bl-飛行 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 85,
+      "defense": 55,
+      "specialAttack": 85,
+      "specialDefense": 95,
+      "speed": 85
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 475
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "虽然拥有一击定胜负的威力，由于记性实在太差，对战还没结束就会忘记对手是谁。",
+        "zhHant": "雖然擁有一擊定勝負的威力，但因為記性實在太差，對戰還沒結束就會忘記對手是誰。",
+        "plain": "（一口吞的样子）（大口吞的样子）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "非常贪吃，会把刺梭鱼整只吞进嘴里。偶尔也会搞错对象去咬其他的宝可梦。",
+        "zhHant": "非常貪吃，會把刺梭魚整隻吞進嘴裡。偶爾也會搞錯對象去咬其他的寶可夢。",
+        "plain": "（一口吞的样子）（大口吞的样子）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "拥有将什么东西都一口吞下的习性。越是为喉咙卡住过大猎物而烦恼的古月鸟就越难对付。",
+        "zhHant": "擁有大口吞下任何東西的習性。越是為著喉嚨卡的過大獵物而煩惱的古月鳥，越是難以對付。",
+        "plain": "（一口吞的样子）（大口吞的样子）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "记性相当差，会把大部分能量分配在战斗上，只留最低限度的能量给大脑。",
+        "zhHant": "記性差到不行，但其實是只留了最低限度的能量給大腦，把大部分能量都用在戰鬥上。",
+        "plain": "（一口吞的样子）（大口吞的样子）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "古月鸟",
+        "sprite": "845Cramorant",
+        "types": [
+          "flying",
+          "water"
+        ],
+        "typeNames": [
+          "飞行",
+          "水"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "cramorant-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "平时无法见到的宝可梦大量出现！（第2弹）",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年10月18日~2024年10月21日",
+      "details": null,
+      "contextLabels": [
+        "飞行",
+        "水",
+        "活动地点"
+      ],
+      "fields": [
+        "SV",
+        "平时无法见到的宝可梦大量出现！（第2弹）",
+        "北上乡",
+        "2024年10月18日~2024年10月21日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "845Cramorant.png",
+    "845Cramorant-Gulping Form Dream.png",
+    "845Cramorant-Gorging Form Dream.png",
+    "845Cramorant Dream.png",
+    "845Cramorant Dream 1.png",
+    "845Cramorant Dream 2.png",
+    "845Cramorant Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 85,
+      "defense": 55,
+      "specialAttack": 85,
+      "specialDefense": 95,
+      "speed": 85
+    },
+    "baseStatTotal": 475,
+    "abilityPool": [
+      "一口导弹"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "古月鸟",
+    "sourceName": "0845-cramorant.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

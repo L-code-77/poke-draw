@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "watchog",
+  "nationalDex": 505,
+  "pageTitle": "步哨鼠",
+  "names": {
+    "zh": "步哨鼠",
+    "ja": "ミルホッグ",
+    "en": "Watchog"
+  },
+  "category": "警戒宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 1.1,
+  "weightKg": 27,
+  "abilities": [
+    {
+      "name": "发光",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "锐利目光",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "分析",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 255,
+  "baseExperience": 147,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "步哨鼠有着细长的身躯，比起进化前的探探鼠，步哨鼠有着更深一点的褐色毛皮。牠的毛皮上还有着黄色的类似于荧光背心的花纹，在尾巴接近末端处也有一圈黄色的花纹。它有着尖锐的門牙，细长的脖子和白色的小脚。它的目光近乎可以用凶神惡煞來形容。步哨鼠的尾巴十分的长，甚至高于自己的身高。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 85,
+      "defense": 69,
+      "specialAttack": 60,
+      "specialDefense": 69,
+      "speed": 77
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 420
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "射出藏在颊囊里的树果种子进行攻击。一旦发现敌人，尾巴会竖起来。",
+        "zhHant": "射出儲存在頰囊的樹果種子攻擊。發現敵人時，尾巴會豎起。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "步哨鼠会让身上的纹路发光，借以威吓敌人。拥有在黑暗中也能看得很清楚的眼睛。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "用体内的发光物质让眼珠和身体闪闪发光，使来袭的敌人畏缩。",
+        "zhHant": "透過體內的發光物質讓眼珠或身體變得閃閃發亮，使來襲的敵人畏縮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "用体内的发光物质让眼珠和身体闪闪发光，使来袭的敌人畏缩。",
+        "zhHant": "透過體內的發光物質讓眼珠或身體變得閃閃發亮，使來襲的敵人畏縮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "射出藏在颊囊里的树果种子进行攻击。一旦发现敌人，尾巴会竖起来。",
+        "zhHant": "射出儲存在頰囊的樹果種子攻擊。發現敵人時，尾巴會豎起。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "用体内的发光物质让眼珠和身体闪闪发光，使来袭的敌人畏缩。",
+        "zhHant": "透過體內的發光物質讓眼珠或身體變得閃閃發亮，使來襲的敵人畏縮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "射出藏在颊囊里的树果种子进行攻击。一旦发现敌人，尾巴会竖起来。",
+        "zhHant": "射出儲存在頰囊的樹果種子攻擊。發現敵人時，尾巴會豎起。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "用体内的发光物质让眼珠和身体闪闪发光，使来袭的敌人畏缩。",
+        "zhHant": "透過體內的發光物質讓眼珠或身體變得閃閃發亮，使來襲的敵人畏縮。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "探探鼠",
+        "sprite": "504Patrat",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "步哨鼠",
+        "sprite": "505Watchog",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "505Watchog Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 85,
+      "defense": 69,
+      "specialAttack": 60,
+      "specialDefense": 69,
+      "speed": 77
+    },
+    "baseStatTotal": 420,
+    "abilityPool": [
+      "发光",
+      "锐利目光",
+      "分析"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "步哨鼠",
+    "sourceName": "0505-watchog.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

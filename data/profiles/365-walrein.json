@@ -1,0 +1,318 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "walrein",
+  "nationalDex": 365,
+  "pageTitle": "帝牙海狮",
+  "names": {
+    "zh": "帝牙海狮",
+    "ja": "トドゼルガ",
+    "en": "Walrein"
+  },
+  "category": "破冰宝可梦",
+  "types": [
+    "ice",
+    "water"
+  ],
+  "typeNames": [
+    "冰",
+    "水"
+  ],
+  "heightM": 1.4,
+  "weightKg": 150.6,
+  "abilities": [
+    {
+      "name": "厚脂肪",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "冰冻之躯",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "迟钝",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 192,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "帝牙海狮的身体是藍色的，脖子上有两圈白色圆环，扇形尾鳍上也有两条白色条纹。它有兩個長長的象牙，有一個圓形的鼻子和黃色的眼睛，臉上和脖子上有一大簇白色的皮毛。",
+  "baseStats": {
+    "values": {
+      "hp": 110,
+      "attack": 80,
+      "defense": 90,
+      "specialAttack": 95,
+      "specialDefense": 90,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 530
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "２根发达的獠牙连１０吨重的冰山也能一击粉碎。脂肪丰厚，即使在冰点下也很淡定。",
+        "zhHant": "２根發達的獠牙連１０噸重的冰山也能一擊粉碎。脂肪很厚，即使在冰點下也不怕。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "一边用巨大的獠牙咬碎冰山，一边在冰点下的海里游来游去。丰厚的脂肪可以反弹攻击。",
+        "zhHant": "一邊用巨大的獠牙咬碎冰山，一邊在冰點下的海裡游來游去。厚厚的脂肪可以反彈攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "保护群体的首领，对于侵入其地盘的敌人会拼命打倒。有时牙齿会在对战中折断。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "用巨大的牙齿击碎浮冰，在海中游水。厚厚的脂肪保护着身体。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "能用獠牙咬碎巨大的冰块。厚厚的脂肪不仅能抵御严寒，还能反弹敌人的攻击。",
+        "zhHant": "能用獠牙咬碎巨大的冰塊。厚厚的脂肪不僅能抵禦嚴寒，還能反彈敵人的攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "用强壮的獠牙粉碎浮冰。丰厚的脂肪可以反弹敌人的攻击。",
+        "zhHant": "用強壯的獠牙粉碎浮冰。厚厚的脂肪可以反彈敵人的攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "能用獠牙咬碎巨大的冰块。厚厚的脂肪不仅能抵御严寒，还能反弹敌人的攻击。",
+        "zhHant": "能用獠牙咬碎巨大的冰塊。厚厚的脂肪不僅能抵禦嚴寒，還能反彈敵人的攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "厚厚的脂肪除了可以抵御严寒，也可以阻挡敌人的攻击。用引以为豪的巨大尖牙粉碎冰块。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "能用獠牙咬碎巨大的冰块。厚厚的脂肪不仅能抵御严寒，还能反弹敌人的攻击。",
+        "zhHant": "能用獠牙咬碎巨大的冰塊。厚厚的脂肪不僅能抵禦嚴寒，還能反彈敵人的攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "用强壮的獠牙粉碎浮冰。丰厚的脂肪可以反弹敌人的攻击。",
+        "zhHant": "用強壯的獠牙粉碎浮冰。厚厚的脂肪可以反彈敵人的攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "２根发达的獠牙连１０吨重的冰山也能一击粉碎。脂肪丰厚，即使在冰点下也很淡定。",
+        "zhHant": "２根發達的獠牙連１０噸重的冰山也能一擊粉碎。脂肪很厚，即使在冰點下也不怕。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "一边用巨大的獠牙咬碎冰山，一边在冰点下的海里游来游去。丰厚的脂肪可以反弹攻击。",
+        "zhHant": "一邊用巨大的獠牙咬碎冰山，一邊在冰點下的海裡游來游去。厚厚的脂肪可以反彈攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "２、３０只一起群居。受到敌人袭击时，首领会拼命保护族群。",
+        "zhHant": "會由２、３０隻群居生活。受到敵人攻擊時，首領會奮不顧身地保護群體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "它的獠牙一生都会持续生长。即使在战斗中被折断也能逐渐恢复，只需要１年的时间便能完好如初。",
+        "zhHant": "獠牙會一輩子不停地成長。即使在戰鬥中折斷，也只需要１年的時間就又能長得巨大如初。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "能用獠牙咬碎巨大的冰块。厚厚的脂肪不仅能抵御严寒，还能反弹敌人的攻击。",
+        "zhHant": "能用獠牙咬碎巨大的冰塊。厚厚的脂肪不僅能抵禦嚴寒，還能反彈敵人的攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "粗大的獠牙虽有足以咬碎流冰的强度，但有时仍会折断。獠牙折断后会在隔年重新长出，断掉的獠牙则成了洗翠的特产。",
+        "zhHant": "粗大的獠牙雖有足以咬碎流冰的強度，但有時仍會折斷。獠牙折斷後會在隔年重新長回，斷掉的獠牙則成了洗翠名產。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "海豹球",
+        "sprite": "363Spheal",
+        "types": [
+          "ice",
+          "water"
+        ],
+        "typeNames": [
+          "冰",
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "海魔狮",
+        "sprite": "364Sealeo",
+        "types": [
+          "ice",
+          "water"
+        ],
+        "typeNames": [
+          "冰",
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "帝牙海狮",
+        "sprite": "365Walrein",
+        "types": [
+          "ice",
+          "water"
+        ],
+        "typeNames": [
+          "冰",
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 44,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "walrein-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "九州列车活动的帝牙海狮",
+      "levelText": "50",
+      "originalTrainer": "さが，こくら，ながさき\nくまもと，させぼ，べっぷ\nみやざき，かごしま",
+      "games": "BW",
+      "region": "日版",
+      "period": "2012年4月2日~2012年4月22日",
+      "details": "有可能异色",
+      "contextLabels": [
+        "冰",
+        "水"
+      ],
+      "fields": [
+        "九州列车活动的帝牙海狮",
+        "50",
+        "さが，こくら，ながさき\nくまもと，させぼ，べっぷ\nみやざき，かごしま",
+        "BW",
+        "日版",
+        "2012年4月2日~2012年4月22日",
+        "有可能异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "365Walrein Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 110,
+      "attack": 80,
+      "defense": 90,
+      "specialAttack": 95,
+      "specialDefense": 90,
+      "speed": 65
+    },
+    "baseStatTotal": 530,
+    "abilityPool": [
+      "厚脂肪",
+      "冰冻之躯",
+      "迟钝"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "帝牙海狮",
+    "sourceName": "0365-walrein.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

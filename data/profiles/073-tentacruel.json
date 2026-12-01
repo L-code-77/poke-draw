@@ -1,0 +1,410 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "tentacruel",
+  "nationalDex": 73,
+  "pageTitle": "毒刺水母",
+  "names": {
+    "zh": "毒刺水母",
+    "ja": "ドククラゲ",
+    "en": "Tentacruel"
+  },
+  "category": "水母宝可梦",
+  "types": [
+    "water",
+    "poison"
+  ],
+  "typeNames": [
+    "水",
+    "毒"
+  ],
+  "heightM": 1.6,
+  "weightKg": 55,
+  "abilities": [
+    {
+      "name": "恒净之躯",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "污泥浆",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "雨盘",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中3"
+  ],
+  "catchRate": 60,
+  "baseExperience": 205,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "毒刺水母的头部为蓝色，头上有两块大一块小的红色玛瑙状物体。它的眼睛在下部的黑色部分上，并且生长出了蓝色的类似钳子的物体。有毒的触手通常是80根。活得越久，触手的数量就越会减少。虽然陆地水母看起来像毒刺水母，其实是截然不同的种类。",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 70,
+      "defense": 65,
+      "specialAttack": 80,
+      "specialDefense": 120,
+      "speed": 100
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 515
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "能随意摆动８０只触手。被蜇到的话，毒液就会侵入体内，并产生尖锐的疼痛感。",
+        "zhHant": "能自由擺動８０條觸手。被刺到時毒液會侵入體內，產生尖銳的疼痛感。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "触手平时很短，但在蛰刺猎物时会伸长并缠住对手。",
+        "zhHant": "觸手平時很短，但在刺擊獵物時會伸長並纏住對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "它能让80条触手自由伸缩，靠缠住猎物后注入毒素来让其变弱。",
+        "zhHant": "能夠自由伸縮身上的80根觸手，纏住獵物並讓獵物中毒，使對手失去抵抗力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "80只触手含有水分，可以伸长到任何地方并缠绕。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "战斗时会将８０根触手全部伸出，制成有毒的包围网。",
+        "zhHant": "戰鬥時會將身上的８０根觸手全都伸出，做成帶毒的包圍網。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "80只触手充满水分后不断伸长，把猎物包住，变得像网一样。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "能随意摆动８０只触手。被蜇到的话，毒液就会侵入体内，并产生尖锐的疼痛感。",
+        "zhHant": "能自由擺動８０條觸手。被刺到時毒液會侵入體內，產生尖銳的疼痛感。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "触手平时很短，但在蛰刺猎物时会伸长并缠住对手。",
+        "zhHant": "觸手平時很短，但在刺擊獵物時會伸長並纏住對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "头上的红色珠子发光时，会向周围发射强烈的超音波。据说那时海面就会掀起巨大的波浪。",
+        "zhHant": "頭上的紅色珠子發光時，會向周圍發射強烈的超音波。據說那時海面會掀起巨大的波浪。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "会利用能自由伸缩的触手缠住猎物并注入剧毒使其变弱。一次可以抓住８０只猎物。",
+        "zhHant": "會用能自由伸縮的觸手纏住獵物，並注入劇毒讓對手變得虛弱。一次可以捉住８０隻獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "居住在错综复杂的海底岩石区里。用80只触手来捕捉猎物。一旦兴奋的话红宝石的部分会发光。"
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "用８０只触手缠住猎物，在对方因中毒而衰弱之前，它绝不会放开猎物。",
+        "zhHant": "擁有８０根觸手。纏住獵物後，直到對手因中毒而失去抵抗力前，牠絕不會鬆綁。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "通过快速闪烁头上的红色珠子来向伙伴传递危险信号。",
+        "zhHant": "會急速閃爍頭上的紅色珠子來通知夥伴注意危險。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "伸长80只触手做出毒之包围网。被抓住的话很难逃脱。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "80只触手含有水分，可以伸长到任何地方并缠绕。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "战斗时会将８０根触手全部伸出，制成有毒的包围网。",
+        "zhHant": "戰鬥時會將身上的８０根觸手全都伸出，做成帶毒的包圍網。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "伸长80只触手做出毒之包围网。被抓住的话很难逃脱。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "伸长80只触手做出毒之包围网。被抓住的话很难逃脱。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "触手平时很短，但在蛰刺猎物时会伸长并缠住对手。",
+        "zhHant": "觸手平時很短，但在刺擊獵物時會伸長並纏住對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "能随意摆动８０只触手。被蜇到的话，毒液就会侵入体内，并产生尖锐的疼痛感。",
+        "zhHant": "能自由擺動８０條觸手。被刺到時毒液會侵入體內，產生尖銳的疼痛感。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "头上的红色珠子发光时，会向周围发射强烈的超音波。据说那时海面就会掀起巨大的波浪。",
+        "zhHant": "頭上的紅色珠子發光時，會向周圍發射強烈的超音波。據說那時海面會掀起巨大的波浪。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会利用能自由伸缩的触手缠住猎物并注入剧毒使其变弱。一次可以抓住８０只猎物。",
+        "zhHant": "會用能自由伸縮的觸手纏住獵物，並注入劇毒讓對手變得虛弱。一次可以捉住８０隻獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "有毒的触手通常是８０根。活得越久，触手的数量就越会减少。",
+        "zhHant": "有毒的觸手通常有８０根。活得越久，觸手的數量就越少。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "很罕见地大量出现时，周围海域的鱼宝可梦会变得一只都不剩。",
+        "zhHant": "罕見地大量出現時，周圍海域的魚寶可夢會一隻不剩地全部消失。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "从红色珠子中发出超音波使猎物变得虚弱后，就会用８０根触手缠住对手。",
+        "zhHant": "會從紅色珠子中發出超音波，使獵物變得虛弱，然後用８０根觸手纏住獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "能让红色珠子发光来与伙伴交流。忽明忽暗的闪光是用来告知要保持警惕的信号。",
+        "zhHant": "透過讓紅色珠子發光來與夥伴交流。閃爍的光芒是用來通知警戒狀況的信號。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "它能让８０条触手自由伸缩，靠缠住猎物后注入毒素来让其变弱。",
+        "zhHant": "能夠自由伸縮身上的80根觸手，纏住獵物並讓獵物中毒，使對手失去抵抗力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "如果看到它头上红色珠子发出的光变强了，就需要提高警惕。那是它即将释放超音波的前兆。",
+        "zhHant": "當牠頭上紅色珠子的光芒變強時，就得提高警覺了。那是牠發射超音波的前兆。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "８０根触手伸缩自如。会像撒网那样伸开触手抓住猎物并刺入毒针。",
+        "zhHant": "能夠自由伸縮身上的８０根觸手。會像撒網般張開觸手捕捉獵物，並用毒針注入劇毒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "用８０只触手缠住猎物，在对方因中毒而衰弱之前，它绝不会放开猎物。",
+        "zhHant": "擁有８０根觸手。纏住獵物後，直到對手因中毒而失去抵抗力前，牠絕不會鬆綁。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "通过快速闪烁头上的红色珠子来向伙伴传递危险信号。",
+        "zhHant": "會急速閃爍頭上的紅色珠子來通知夥伴注意危險。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "身上触手共８０根。触手前端有毒，在捕捉猎物时会伸得比平时更长，遇见时务必得小心。",
+        "zhHant": "身上觸手共８０根。觸手前端有毒，在捕捉獵物時會伸得比平時更長，遇見時務必得小心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "很罕见地大量出现时，周围海域的鱼宝可梦会变得一只都不剩。",
+        "zhHant": "罕見地大量出現時，周圍海域的魚寶可夢會一隻不剩地全部消失。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "战斗时会将８０根触手全部伸出，制成有毒的包围网。",
+        "zhHant": "戰鬥時會將身上的８０根觸手全都伸出，做成帶毒的包圍網。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "玛瑙水母",
+        "sprite": "072Tentacool",
+        "types": [
+          "water",
+          "poison"
+        ],
+        "typeNames": [
+          "水",
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "毒刺水母",
+        "sprite": "073Tentacruel",
+        "types": [
+          "water",
+          "poison"
+        ],
+        "typeNames": [
+          "水",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "073Tentacruel Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 70,
+      "defense": 65,
+      "specialAttack": 80,
+      "specialDefense": 120,
+      "speed": 100
+    },
+    "baseStatTotal": 515,
+    "abilityPool": [
+      "恒净之躯",
+      "污泥浆",
+      "雨盘"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "毒刺水母",
+    "sourceName": "0073-tentacruel.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

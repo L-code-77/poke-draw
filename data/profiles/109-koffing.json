@@ -1,0 +1,340 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "koffing",
+  "nationalDex": 109,
+  "pageTitle": "瓦斯弹",
+  "names": {
+    "zh": "瓦斯弹",
+    "ja": "ドガース",
+    "en": "Koffing"
+  },
+  "category": "毒气宝可梦",
+  "types": [
+    "poison"
+  ],
+  "typeNames": [
+    "毒"
+  ],
+  "heightM": 0.6,
+  "weightKg": 1,
+  "abilities": [
+    {
+      "name": "飘浮",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "化学变化气体",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "恶臭",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "不定形"
+  ],
+  "catchRate": 190,
+  "baseExperience": 114,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "瓦斯弹全身为紫色，有着薄薄的气球状身体。它的身上有凸起，部分凸起会散发出毒气。它的嘴里有两颗向下的尖牙，腹部有一个骷髅形的图案。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 65,
+      "defense": 95,
+      "specialAttack": 60,
+      "specialDefense": 45,
+      "speed": 35
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 340
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "薄薄的气球状身体里贮满了剧毒的瓦斯。它靠过来的话，会感觉很臭。",
+        "zhHant": "薄薄的氣球狀身體裡儲滿了劇毒的瓦斯。牠來到附近時會聞到臭味。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "体内储存了数种有毒气体，很容易在无预警之下爆炸。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "在炎热的地方，它体内的气体会由于膨胀而产生爆炸的危险，需要注意。",
+        "zhHant": "在高溫的地方，牠體內的氣體會膨脹而有爆炸的危險，要特別小心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "薄膜状的身体内部充满了让人忍不住眼泪、咳嗽和鼻涕的瓦斯。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "体内的毒瓦斯的成分比空气要轻一点，因此总是能够稍微飘在空中。",
+        "zhHant": "體內的毒瓦斯成分比空氣來得輕一點，所以總是微微浮在空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "如果接近喷出剧毒的瓦斯弹可以看到体内的瓦斯在打转的样子。"
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "刺激它的话，瓦斯的毒素就会变强，并会从身体各处猛烈喷出。胀成一个圆圆的球后会发生大爆炸。",
+        "zhHant": "若是刺激牠，瓦斯的毒性就會變強，並從身體各處猛烈噴出。膨脹成圓滾滾的球形後會發生大爆炸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "通过让湿垃圾和体内的毒素产生化学反应来制造剧毒的瓦斯。气温越高，可以生成的瓦斯就越多。",
+        "zhHant": "會讓垃圾廚餘和體內的毒素起化學反應來製造劇毒的瓦斯。氣溫越高，製造出的瓦斯就越多。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "接近瓦斯弹的话可以透过薄薄的皮肤观察到毒瓦斯在打旋的样子。会因为一点刺激就引发大爆炸。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "薄薄的气球状身体里贮满了剧毒的瓦斯。它靠过来的话，会感觉很臭。",
+        "zhHant": "薄薄的氣球狀身體裡儲滿了劇毒的瓦斯。牠來到附近時會聞到臭味。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "体内储存了数种有毒气体，很容易在无预警之下爆炸。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "会通过往体内储存比空气还轻的瓦斯浮在空中。瓦斯不但很臭还会爆炸。",
+        "zhHant": "在體內儲存比空氣還輕的瓦斯，藉此浮在空中。瓦斯不但很臭而且會爆炸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "薄膜状的身体内部充满了让人忍不住眼泪、咳嗽和鼻涕的瓦斯。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "体内的毒瓦斯的成分比空气要轻一点，因此总是能够稍微飘在空中。",
+        "zhHant": "體內的毒瓦斯成分比空氣來得輕一點，所以總是微微浮在空中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会通过往体内储存比空气还轻的瓦斯浮在空中。瓦斯不但很臭还会爆炸。",
+        "zhHant": "在體內儲存比空氣還輕的瓦斯，藉此浮在空中。瓦斯不但很臭而且會爆炸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "薄薄的气球状身体里贮满了剧毒的瓦斯，因此有时会发生大爆炸。",
+        "zhHant": "薄薄的氣球狀身體裡儲滿了劇毒的瓦斯，所以有時會發生大爆炸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "薄薄的气球状身体里贮满了剧毒的瓦斯。它靠过来的话，会感觉很臭。",
+        "zhHant": "薄薄的氣球狀身體裡儲滿了劇毒的瓦斯。牠來到附近時會聞到臭味。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会通过往体内储存比空气还轻的瓦斯浮在空中。瓦斯不但很臭还会爆炸。",
+        "zhHant": "在體內儲存比空氣還輕的瓦斯，藉此浮在空中。瓦斯不但很臭而且會爆炸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "刺激它的话，瓦斯的毒素就会变强，并会从身体各处猛烈喷出。胀成一个圆圆的球后会发生大爆炸。",
+        "zhHant": "若是刺激牠，瓦斯的毒性就會變強，並從身體各處猛烈噴出。膨脹成圓滾滾的球形後會發生大爆炸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "通过让湿垃圾和体内的毒素产生化学反应来制造剧毒的瓦斯。气温越高，可以生成的瓦斯就越多。",
+        "zhHant": "會讓垃圾廚餘和體內的毒素起化學反應來製造劇毒的瓦斯。氣溫越高，製造出的瓦斯就越多。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "在炎热的地方，它体内的气体会由于膨胀而产生爆炸的危险，需要注意。",
+        "zhHant": "在高溫的地方，牠體內的氣體會膨脹而有爆炸的危險，要特別小心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "身体里充满了毒气。会为了寻求湿垃圾腐烂的气味而来到垃圾场。",
+        "zhHant": "身體裡充滿了毒氣。會為了尋求廚餘垃圾的腐敗氣味而來到垃圾場。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "污浊的空气是它的美味大餐。据说在昔日的伽勒尔地区曾经存在着更多的瓦斯弹。",
+        "zhHant": "污濁的空氣是牠的美味大餐。據說在昔日的伽勒爾地區曾經存在著更多的瓦斯彈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会通过往体内储存比空气还轻的瓦斯浮在空中。瓦斯不但很臭还会爆炸。",
+        "zhHant": "在體內儲存比空氣還輕的瓦斯，藉此浮在空中。瓦斯不但很臭而且會爆炸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "薄薄的气球状身体里贮满了剧毒的瓦斯，因此有时会发生大爆炸。",
+        "zhHant": "薄薄的氣球狀身體裡儲滿了劇毒的瓦斯，所以有時會發生大爆炸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "体内的毒瓦斯的成分比空气要轻一点，因此总是能够稍微飘在空中。",
+        "zhHant": "體內的毒瓦斯成分比空氣來得輕一點，所以總是微微浮在空中。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "瓦斯弹",
+        "sprite": "109Koffing",
+        "types": [
+          "poison"
+        ],
+        "typeNames": [
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "双弹瓦斯",
+        "sprite": "110Weezing",
+        "types": [
+          "poison"
+        ],
+        "typeNames": [
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "109Koffing Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 65,
+      "defense": 95,
+      "specialAttack": 60,
+      "specialDefense": 45,
+      "speed": 35
+    },
+    "baseStatTotal": 340,
+    "abilityPool": [
+      "飘浮",
+      "化学变化气体",
+      "恶臭"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "瓦斯弹",
+    "sourceName": "0109-koffing.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

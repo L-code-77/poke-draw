@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "guzzlord",
+  "nationalDex": 799,
+  "pageTitle": "恶食大王",
+  "names": {
+    "zh": "惡食大王",
+    "ja": "アクジキング",
+    "en": "Guzzlord"
+  },
+  "category": "异食宝可梦",
+  "types": [
+    "dark",
+    "dragon"
+  ],
+  "typeNames": [
+    "惡",
+    "龍"
+  ],
+  "heightM": 5.5,
+  "weightKg": 888,
+  "abilities": [
+    {
+      "name": "异兽提升",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 45,
+  "baseExperience": 114,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "黑",
+  "summary": "恶食大王是究极异兽的一种，代号为“ＵＢ０５：大胃王”。 它主体呈黑色的球形，由一对粗壮的腿支撑，膝盖上有黄色的锯齿状斑纹，每个有三个爪子。它的身体中间有一张黄色的大嘴巴。嘴的顶部和底部生长着前黄后黑的两排牙齿。在上颚的后排有两颗弯曲露出的长牙。上颚的上方有两只闪着光的蓝色眼睛，而眼睛上方又有一对边缘为黄色的蝙蝠翅膀，额头则镶嵌着一个黄色的菱形宝石。在它的身体两侧还有其他类似蝙蝠的小翅膀。它的嘴里面是亮蓝色的，喉咙里和黑色的大舌头上都长有小刺。两条钳状的粗大分舌从下颚延伸而出，也可以视作除了爪子以外的第二对手臂。它的主体顶部另有一个圆锥形的小脑袋，以及一对更小的蓝眼睛。四个短小的尖角在它的头上形成一个环，两边长有一对更大的弯角。它的尾巴从背部中央伸出，形似中世纪的狼牙棒。",
+  "baseStats": {
+    "values": {
+      "hp": 223,
+      "attack": 101,
+      "defense": 53,
+      "specialAttack": 97,
+      "specialDefense": 53,
+      "speed": 43
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 570
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "有人报告过它啃噬山体，以及吞掉大楼的模样。是究极异兽的一种。",
+        "zhHant": "報告指出有人見過牠削山吞樓的模樣。是究極異獸的一種。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "危险生物，究极异兽的一种。好像一直都在吃着什么，但不知为何从没发现过粪便。",
+        "zhHant": "危險生物，是究極異獸的一種。好像一直都在吃著什麼，但不知為何從未發現過糞便。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "在这个世界是异类，很危险，但在它原本栖息的世界，好像只是寻常能见的生物。",
+        "zhHant": "在這個世界是危險的異類，但在原本棲息的世界裡，牠似乎是常見的普通生物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "被称为究极异兽的未知生命。不知是不是经常觉得肚子饿，一直都在吃着什么东西。",
+        "zhHant": "被稱為究極異獸的未知生命。不知是否總覺得肚子餓，牠隨時都在吃東西。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "恶食大王",
+        "sprite": "799Guzzlord",
+        "types": [
+          "dark",
+          "dragon"
+        ],
+        "typeNames": [
+          "惡",
+          "龍"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "799Guzzlord Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 223,
+      "attack": 101,
+      "defense": 53,
+      "specialAttack": 97,
+      "specialDefense": 53,
+      "speed": 43
+    },
+    "baseStatTotal": 570,
+    "abilityPool": [
+      "异兽提升"
+    ],
+    "speciesTags": [
+      "ultra-beast"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "恶食大王",
+    "sourceName": "0799-guzzlord.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

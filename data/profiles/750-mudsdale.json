@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "mudsdale",
+  "nationalDex": 750,
+  "pageTitle": "重泥挽马",
+  "names": {
+    "zh": "重泥挽馬",
+    "ja": "バンバドロ",
+    "en": "Mudsdale"
+  },
+  "category": "挽马宝可梦",
+  "types": [
+    "ground"
+  ],
+  "typeNames": [
+    "地面"
+  ],
+  "heightM": 2.5,
+  "weightKg": 920,
+  "abilities": [
+    {
+      "name": "我行我素",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "持久力",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "精神力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 60,
+  "baseExperience": 175,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "重泥挽马体型较大，体毛为棕色，头上有大量黑色头发，头部毛发的中间有橙色花纹。它的脚上有类似厚靴子的泥制护具。",
+  "baseStats": {
+    "values": {
+      "hp": 100,
+      "attack": 125,
+      "defense": 100,
+      "specialAttack": 55,
+      "specialDefense": 85,
+      "speed": 35
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 500
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "从嘴里吐出的泥凝固后，即便是风雨也能经得住，所以常被涂在以前家里的外墙上。",
+        "zhHant": "從嘴裡吐出的泥凝固後，即使是風雨也能擋得住，所以過去常被塗在家屋的外牆上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "它拿手的攻击方式是用沾满了泥的沉重的脚踢对手。即使是大型卡车也能轻松踢成废铁。",
+        "zhHant": "牠擅長利用沾滿了泥的沉重腳踢來進行攻擊。即使是大型貨車也能輕鬆踢成廢鐵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "无论发生什么都不会动，非常好静。把嘴里含着的土和唾液混合，制作成特殊的泥。",
+        "zhHant": "無論發生什麼事都能不動如山。會把含進嘴裡的土與唾液混合，製造出特殊的泥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "可以拉着１０吨重的货物连续三天三夜不眠不休，在山路上持续行走。",
+        "zhHant": "能夠拉著重達１０噸的貨物連續三天三夜不眠不休地在山路上持續行走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "泥巴使它的蹄子变得比岩石还要坚硬，只要一击就能产生能够破坏卡车的威力。",
+        "zhHant": "泥巴使牠的蹄變得比岩石還要堅硬，只要一擊就能產生足以破壞卡車的威力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "拥有很强的耐力，可以不眠不休地拉着１０吨重的货物纵贯伽勒尔地区。",
+        "zhHant": "擁有很強的耐力，可以不眠不休地拉著１０噸重的貨物縱貫伽勒爾地區。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "不仅能胜任力气活，还能制造出陶器材料的优质泥土，因此一直以来都很受到重视。",
+        "zhHant": "除了能勝任粗重的工作，還能製造出陶器材料的優質泥土，所以一直以來都很受到珍視。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "泥巴使它的蹄子变得比岩石还要坚硬，只要一记踢击就能让大型卡车变成废铁。",
+        "zhHant": "泥巴使牠的蹄變得比岩石還要堅硬，只需一記腳踢就能讓大卡車變成廢鐵。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "泥驴仔",
+        "sprite": "749Mudbray",
+        "types": [
+          "ground"
+        ],
+        "typeNames": [
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "重泥挽马",
+        "sprite": "750Mudsdale",
+        "types": [
+          "ground"
+        ],
+        "typeNames": [
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "750Mudsdale Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 100,
+      "attack": 125,
+      "defense": 100,
+      "specialAttack": 55,
+      "specialDefense": 85,
+      "speed": 35
+    },
+    "baseStatTotal": 500,
+    "abilityPool": [
+      "我行我素",
+      "持久力",
+      "精神力"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "重泥挽马",
+    "sourceName": "0750-mudsdale.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

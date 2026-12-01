@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "corvisquire",
+  "nationalDex": 822,
+  "pageTitle": "蓝鸦",
+  "names": {
+    "zh": "藍鴉",
+    "ja": "アオガラス",
+    "en": "Corvisquire"
+  },
+  "category": "乌鸦宝可梦",
+  "types": [
+    "flying"
+  ],
+  "typeNames": [
+    "飞行"
+  ],
+  "heightM": 0.8,
+  "weightKg": 16,
+  "abilities": [
+    {
+      "name": "锐利目光",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "紧张感",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "健壮胸肌",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 120,
+  "baseExperience": 128,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "蓝鸦看起来就像是一只乌鸦，就如同它的名字一样，蓝鸦有着通体的蓝色羽毛，但是颈部以上的羽毛还是以黑色为主，这让蓝鸦看起来就像是戴着一个黑色的面具。其黑色的羽毛部分高出了头部。比起稚山雀，蓝鸦的体型更大，而且也更趋于现实的成年鸟类，其眼睛部位依然有拟态的花纹，只不过不再是白色。蓝鸦眼睛附近的白色部分是花纹而不是巩膜。",
+  "baseStats": {
+    "values": {
+      "hp": 68,
+      "attack": 67,
+      "defense": 55,
+      "specialAttack": 43,
+      "specialDefense": 55,
+      "speed": 77
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 365
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "头脑聪明，懂得使用工具。会用爪子抓起小石头投向敌人，或是用绳子把敌人捆住。",
+        "zhHant": "頭腦聰明，懂得使用工具。會用爪子抓起小石頭投向敵人，或是用繩子把敵人綑住。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "经历无数次艰难的战斗后，它学会了该如何正确地判断敌人的力量。",
+        "zhHant": "歷經無數次艱難的戰鬥後，牠學會了該如何正確地判斷敵人的力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "据说它拥有高级的智慧，是因为相较于其他鸟宝可梦，它的大脑体积更大。",
+        "zhHant": "人們認為牠會擁有高度智慧，是因為相較於其他鳥寶可夢，牠的腦子是比較大的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "头脑聪明，凡是靠鸟嘴和爪子能够操控的工具，它都可以轻易地学会用法。",
+        "zhHant": "頭腦聰明，凡是靠鳥嘴和爪子能夠操控的工具，牠都可以輕易地學會用法。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "头脑聪明，懂得使用工具。会用爪子抓起小石头投向敌人，或是用绳子把敌人捆住。",
+        "zhHant": "頭腦聰明，懂得使用工具。會用爪子抓起小石頭投向敵人，或是用繩子把敵人綑住。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "稚山雀",
+        "sprite": "821Rookidee",
+        "types": [
+          "flying"
+        ],
+        "typeNames": [
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "蓝鸦",
+        "sprite": "822Corvisquire",
+        "types": [
+          "flying"
+        ],
+        "typeNames": [
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 18,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "钢铠鸦",
+        "sprite": "823Corviknight",
+        "types": [
+          "flying",
+          "steel"
+        ],
+        "typeNames": [
+          "飞行",
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 38,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "822Corvisquire Dream.png",
+    "822Corvisquire Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 68,
+      "attack": 67,
+      "defense": 55,
+      "specialAttack": 43,
+      "specialDefense": 55,
+      "speed": 77
+    },
+    "baseStatTotal": 365,
+    "abilityPool": [
+      "锐利目光",
+      "紧张感",
+      "健壮胸肌"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "蓝鸦",
+    "sourceName": "0822-corvisquire.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

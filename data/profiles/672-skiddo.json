@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "skiddo",
+  "nationalDex": 672,
+  "pageTitle": "坐骑小羊",
+  "names": {
+    "zh": "坐骑小羊",
+    "ja": "メェークル",
+    "en": "Skiddo"
+  },
+  "category": "坐骑宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 0.9,
+  "weightKg": 31,
+  "abilities": [
+    {
+      "name": "食草",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "草之毛皮",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 200,
+  "baseExperience": 70,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "坐骑小羊的外貌就如同一只山羊，牠們长满毛茸茸的深棕色皮毛。牠有一个白色的脸，而脸部中间有一个棕色的毛，牠有一个圆形的黑色鼻子和黑色的眼睛。头顶上有一对尖尖的黑角。牠的每条腿上都有白色的毛和橙色的蹄。脖子上有一片叶状的绿色鬃毛，尾部由三片短叶组成。",
+  "baseStats": {
+    "values": {
+      "hp": 66,
+      "attack": 65,
+      "defense": 48,
+      "specialAttack": 62,
+      "specialDefense": 57,
+      "speed": 52
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 350
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "据说是最早能够和人一起生活的宝可梦。性格很温和。",
+        "zhHant": "據說是最早與人類一同生活的寶可夢。性情溫和。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "如果有水和阳光，就能用背上的叶子制造能量，所以即使不吃食物也没事。",
+        "zhHant": "只要有水與陽光，就能以背上的葉子產生能量，即使不吃東西也沒問題。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "据说是最早能够和人一起生活的宝可梦。性格很温和。",
+        "zhHant": "據說是最早與人類一同生活的寶可夢。性情溫和。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "如果有水和阳光，就能用背上的叶子制造能量，所以即使不吃食物也没事。",
+        "zhHant": "只要有水與陽光，就能以背上的葉子產生能量，即使不吃東西也沒問題。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "直到最近为止都还有山岳的居民乘坐在坐骑小羊的背上，在山路上移动。",
+        "zhHant": "一直到最近為止，都還有山岳的住民乘在坐騎小羊的背上，在山路上移動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "如果有太阳和水，就能用身上的叶子制造能量，因此在没有食粮的岩山也能生存。",
+        "zhHant": "有陽光和水就能用身上的葉子製造能量，因此在沒有糧食的岩山也能生存下去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "如果有水和阳光，就能用背上的叶子制造能量，所以即使不吃食物也没事。",
+        "zhHant": "只要有水與陽光，就能以背上的葉子產生能量，即使不吃東西也沒問題。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "坐骑小羊",
+        "sprite": "672Skiddo",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "坐骑山羊",
+        "sprite": "673Gogoat",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "672Skiddo Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 66,
+      "attack": 65,
+      "defense": 48,
+      "specialAttack": 62,
+      "specialDefense": 57,
+      "speed": 52
+    },
+    "baseStatTotal": 350,
+    "abilityPool": [
+      "食草",
+      "草之毛皮"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "坐骑小羊",
+    "sourceName": "0672-skiddo.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

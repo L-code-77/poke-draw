@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "brionne",
+  "nationalDex": 729,
+  "pageTitle": "花漾海狮",
+  "names": {
+    "zh": "花漾海獅",
+    "ja": "オシャマリ",
+    "en": "Brionne"
+  },
+  "category": "偶像宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 0.6,
+  "weightKg": 17.5,
+  "abilities": [
+    {
+      "name": "激流",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "湿润之声",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 147,
+  "eggCycles": 15,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "花漾海狮通过模仿群体的伙伴学习舞蹈，有时也会得到人类的教导。如果看到没见过的舞蹈就会很兴奋，努力的它会拼命练习直到学会为止。它能与即使是初遇见的伙伴一起跳出默契十足的舞蹈。在月亮高挂之夜，可以见到大量的花漾海狮在同一时间跳舞的样子。到了风平浪静的夜晚，它也会配合领队西狮海壬的歌声和伙伴们一起跳舞。在对战中，它会通过舞蹈一边扰乱对手躲避敌人的攻击，一边一个接一个地制作水做的气球扔向敌人，使气球爆炸给予对手伤害。花漾海狮常常保持开朗及积极的态度，即使自己感到悲伤时也不会表露出来。它只会在真正交心的训练家和宝可梦面前才会露出悲伤的表情。它非常关心自己的伙伴，训练家如果情绪低落，就会跳舞给予鼓励。\n{|class=\"bd-水 bgl-水 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-水 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-水 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 69,
+      "defense": 69,
+      "specialAttack": 91,
+      "specialDefense": 81,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 420
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "擅长跳舞，能够边跳舞，边一个接一个地制作水做的气球扔向敌人。",
+        "zhHant": "很擅長跳舞，會邊跳舞邊一個接一個地製造水氣球扔向敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "非常关心自己的伙伴。训练家如果情绪低落，就会跳舞给予鼓励。",
+        "zhHant": "非常關心自己的夥伴。訓練家如果情緒低落，就會跳舞給予鼓勵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "如果看到没见过的舞蹈，就会很兴奋。会拼命练习直到自己也会跳为止。是个很努力的家伙哦。",
+        "zhHant": "個性勤奮，只要看見自己不知道的舞蹈，就會很興奮。會拚命練習直到自己也會跳為止。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "用手脚将自己吹起的水做的气球弹出去砸向敌人，让气球爆炸攻击对方。",
+        "zhHant": "會用手腳將自己吹起來的水球彈出去砸向敵人，再讓水球爆開進行攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "一边利用舞步躲避敌人的攻击，一边连续制作出气球，接连不断地攻击对方。",
+        "zhHant": "一邊用舞步躲避敵人的攻擊，一邊連續製造出氣球，接連不斷地攻擊對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "到了风平浪静的夜晚，会配合领队西狮海壬的歌声和伙伴们一起跳舞。",
+        "zhHant": "到了風平浪靜的夜晚，會配合領隊西獅海壬的歌聲和夥伴們一起跳舞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "擅长跳舞，能够边跳舞，边一个接一个地制作水做的气球扔向敌人。",
+        "zhHant": "很擅長跳舞，會邊跳舞邊一個接一個地製造水氣球扔向敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "非常关心自己的伙伴。训练家如果情绪低落，就会跳舞给予鼓励。",
+        "zhHant": "非常關心自己的夥伴。訓練家如果情緒低落，就會跳舞給予鼓勵。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "球球海獅",
+        "sprite": "728Popplio",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "花漾海狮",
+        "sprite": "729Brionne",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 17,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "西狮海壬",
+        "sprite": "730Primarina",
+        "types": [
+          "water",
+          "fairy"
+        ],
+        "typeNames": [
+          "水",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 34,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "729Brionne Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 69,
+      "defense": 69,
+      "specialAttack": 91,
+      "specialDefense": 81,
+      "speed": 50
+    },
+    "baseStatTotal": 420,
+    "abilityPool": [
+      "激流",
+      "湿润之声"
+    ],
+    "speciesTags": [
+      "starter"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "花漾海狮",
+    "sourceName": "0729-brionne.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

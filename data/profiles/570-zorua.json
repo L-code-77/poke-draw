@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "zorua",
+  "nationalDex": 570,
+  "pageTitle": "索罗亚",
+  "names": {
+    "zh": "索罗亚",
+    "ja": "ゾロア",
+    "en": "Zorua"
+  },
+  "category": "恶狐宝可梦",
+  "types": [
+    "dark"
+  ],
+  "typeNames": [
+    "恶"
+  ],
+  "heightM": 0.7,
+  "weightKg": 12.5,
+  "abilities": [
+    {
+      "name": "幻觉",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 75,
+  "baseExperience": 66,
+  "eggCycles": 25,
+  "genderCode": 31,
+  "color": "灰",
+  "summary": "索罗亚是一只外形类似狐狸崽的宝可梦。牠的身体呈灰黑色，瞳孔呈淡蓝色，脖子上的毛为黑色，四肢、眼睛周围以及头上突起的如同火焰般形状的毛发上均为暗红色。洗翠索罗亚的身体呈灰白色，瞳孔呈淡橙色，脖子和头上的毛和尾巴为红白相间，额上有红色的两个圆。与至今被发现的样子不同，它们头部、颈部和尾部的长毛所散发出的怨恨能量会显现出像是对方亡灵的模样。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 65,
+      "defense": 40,
+      "specialAttack": 80,
+      "specialDefense": 40,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 330
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "会幻化成对手的外表来使其受到惊吓。似乎经常幻化成沉默寡言的小孩。",
+        "zhHant": "會幻化成對手的樣子嚇唬對方。似乎經常幻化成沉默寡言的小孩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "会幻化成人类或其他宝可梦。通过隐藏自己的本来面貌来保护自己不受危险侵害。",
+        "zhHant": "會化為人類或其他的寶可夢。透過隱藏自己原本的面貌，保護自己不遇危險。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "经常幻化成和对手一模一样的外表，趁对方受骗惊吓的空当逃之夭夭。",
+        "zhHant": "常化身成和對手一樣的外表，趁對方驚嚇上當時逃之夭夭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "经常幻化成和对手一模一样的外表，趁对方受骗惊吓的空当逃之夭夭。",
+        "zhHant": "常化身成和對手一樣的外表，趁對方驚嚇上當時逃之夭夭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会幻化成人类或其他宝可梦。通过隐藏自己的本来面貌来保护自己不受危险侵害。",
+        "zhHant": "會化為人類或其他的寶可夢。透過隱藏自己原本的面貌，保護自己不遇危險。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "经常幻化成和对手一模一样的外表，趁对方受骗惊吓的空当逃之夭夭。",
+        "zhHant": "常化身成和對手一樣的外表，趁對方驚嚇上當時逃之夭夭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会幻化成人类或其他宝可梦。通过隐藏自己的本来面貌来保护自己不受危险侵害。",
+        "zhHant": "會化為人類或其他的寶可夢。透過隱藏自己原本的面貌，保護自己不遇危險。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "性格胆小的宝可梦，不和伙伴呆在一起的时候，通常都会幻化成其他东西。",
+        "zhHant": "性情膽小的寶可夢。除了和夥伴待在一起的時候之外，通常都會幻化成其他東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "平时很爱说话的孩子如果突然不说话了，或许是被索罗亚替换了哦。",
+        "zhHant": "平常很愛說話的孩子如果突然變得很沉默，就有可能是索羅亞假扮的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "之所以学会了幻化成其他东西的能力，似乎是因为它的性格比较胆小。",
+        "zhHant": "似乎是因為性情膽小，因此學會了幻化成其他模樣的能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "为了寻找食物，有时甚至会幻化成人类出现在城镇里。多数情况下会幻化成小孩。",
+        "zhHant": "為了尋找食物，有時還會幻化成人類出現在城鎮裡。通常都會變成小孩子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "死后灵魂在洗翠地区复苏。怨恨化为力量，从其头部冉冉飘升。会化成对手的样貌去洗刷仇恨。",
+        "zhHant": "死後靈魂在洗翠地區復甦。怨恨化為力量，從其頭部冉冉飄升。會化成對手的樣貌去洗刷仇恨。",
+        "plain": "（洗翠的样子）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会幻化成对手的外表来使其受到惊吓。似乎经常幻化成沉默寡言的小孩。",
+        "zhHant": "會幻化成對手的樣子嚇唬對方。似乎經常幻化成沉默寡言的小孩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会幻化成人类或其他宝可梦。通过隐藏自己的本来面貌来保护自己不受危险侵害。",
+        "zhHant": "會化為人類或其他的寶可夢。透過隱藏自己原本的面貌，保護自己不遇危險。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "索罗亚",
+        "sprite": "570Zorua",
+        "types": [
+          "dark"
+        ],
+        "typeNames": [
+          "恶"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "索罗亚克",
+        "sprite": "571Zoroark",
+        "types": [
+          "dark"
+        ],
+        "typeNames": [
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "570Zorua.png",
+    "570Zorua-Hisui.png",
+    "570Zorua Dream.png",
+    "570Zorua Dream 1.png",
+    "570Zorua Dream 2.png",
+    "570Zorua Dream 3.png",
+    "570Zorua Dream 4.png",
+    "570Zorua Dream 5.png",
+    "570Zorua-Hisui Dream.png",
+    "570Zorua-Hisui Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 65,
+      "defense": 40,
+      "specialAttack": 80,
+      "specialDefense": 40,
+      "speed": 65
+    },
+    "baseStatTotal": 330,
+    "abilityPool": [
+      "幻觉"
+    ],
+    "speciesTags": [
+      "regional-form"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "索罗亚",
+    "sourceName": "0570-zorua.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

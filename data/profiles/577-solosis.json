@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "solosis",
+  "nationalDex": 577,
+  "pageTitle": "单卵细胞球",
+  "names": {
+    "zh": "單卵細胞球",
+    "ja": "ユニラン",
+    "en": "Solosis"
+  },
+  "category": "细胞宝可梦",
+  "types": [
+    "psychic"
+  ],
+  "typeNames": [
+    "超能力"
+  ],
+  "heightM": 0.3,
+  "weightKg": 1,
+  "abilities": [
+    {
+      "name": "防尘",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "魔法防守",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "再生力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "不定形"
+  ],
+  "catchRate": 200,
+  "baseExperience": 58,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "单卵细胞球身体类似一个球体细胞，如细胞膜般的外模包裹着的充盈特殊绿色液体的身體，浮在中心的是淡黃色的类似于细胞核的頭部，细胞核中的四边形的結構形成嘴巴。头上有一个类似于细胞器的黄色小螺旋。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 30,
+      "defense": 40,
+      "specialAttack": 105,
+      "specialDefense": 50,
+      "speed": 20
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 290
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "放出精神力量击退来袭的敌人。用心灵感应和伙伴对话。",
+        "zhHant": "放出精神力量以擊退來襲的敵人。會用心靈感應與夥伴交談。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "身体被特殊的液体包裹着，因此在任何环境下都能生存下去。",
+        "zhHant": "身體被特殊的液體包裹著，因此無論處於任何環境都能存活下去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "身体被特殊的液体包裹着，所以无论多么严峻的情况都能平安无事。",
+        "zhHant": "身體被特殊的液體包裹。無論處於任何的極限環境之下都沒有問題。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "身体被特殊的液体包裹着，所以无论多么严峻的情况都能平安无事。",
+        "zhHant": "身體被特殊的液體包裹。無論處於任何的極限環境之下都沒有問題。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "放出精神力量击退来袭的敌人。用心灵感应和伙伴对话。",
+        "zhHant": "放出精神力量以擊退來襲的敵人。會用心靈感應與夥伴交談。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "身体被特殊的液体包裹着，所以无论多么严峻的情况都能平安无事。",
+        "zhHant": "身體被特殊的液體包裹。無論處於任何的極限環境之下都沒有問題。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "放出精神力量击退来袭的敌人。用心灵感应和伙伴对话。",
+        "zhHant": "放出精神力量以擊退來襲的敵人。會用心靈感應與夥伴交談。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "通过心灵感应来与伙伴交流。如果受到了强烈的冲击，包裹着身体的液体就会漏出来。",
+        "zhHant": "透過心靈感應來與夥伴交流。如果受到了強烈的衝擊，包裹著身體的液體就會漏出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "身体被特殊的液体包裹着，许多人因此认为它即使在宇宙中也能存活。",
+        "zhHant": "身體被特殊的液體包裹著，許多人因此認為牠即使在宇宙中也能存活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "身体被特殊的液体包裹着，因此在任何环境下都能生存下去。",
+        "zhHant": "身體被特殊的液體包裹著，因此無論處於任何環境都能存活下去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "放出精神力量击退来袭的敌人。用心灵感应和伙伴对话。",
+        "zhHant": "放出精神力量以擊退來襲的敵人。會用心靈感應與夥伴交談。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "单卵细胞球",
+        "sprite": "577Solosis",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "双卵细胞球",
+        "sprite": "578Duosion",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "人造细胞卵",
+        "sprite": "579Reuniclus",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 41,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "577Solosis Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 30,
+      "defense": 40,
+      "specialAttack": 105,
+      "specialDefense": 50,
+      "speed": 20
+    },
+    "baseStatTotal": 290,
+    "abilityPool": [
+      "防尘",
+      "魔法防守",
+      "再生力"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "单卵细胞球",
+    "sourceName": "0577-solosis.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

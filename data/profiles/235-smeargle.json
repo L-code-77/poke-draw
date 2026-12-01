@@ -1,0 +1,376 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "smeargle",
+  "nationalDex": 235,
+  "pageTitle": "图图犬",
+  "names": {
+    "zh": "图图犬",
+    "ja": "ドーブル",
+    "en": "Smeargle"
+  },
+  "category": "画画宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 1.2,
+  "weightKg": 58,
+  "abilities": [
+    {
+      "name": "我行我素",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "技术高手",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "心情不定",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 106,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "圖圖犬是個外表白色、部分為咖啡色可以兩腳站立的狗。牠有個長長的尾巴，尾巴末端類似於畫筆。从尾巴前端渗出的体液会随着图图犬情绪的变化而呈现不同的颜色。牠的頭頂上有個角，頭的形狀很像藝術家的帽子。",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 20,
+      "defense": 35,
+      "specialAttack": 20,
+      "specialDefense": 45,
+      "speed": 75
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 250
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "把尾巴末端分泌的液体涂在各处以此来宣示自己的势力范围。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "有着成年后让伙伴在自己背上画下脚印标记的习性。",
+        "zhHant": "有著成年後讓夥伴在自己背上印下腳印標記的習性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "每只图图犬从尾巴前端渗出的神秘体液都有自己固定的颜色。",
+        "zhHant": "每隻圖圖犬從尾巴尖端分泌出的神秘液體，都有自己固定的顏色。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "会用尾巴前端渗出的体液在领地周围画上自己的标记。至今已发现了５０００种标记。",
+        "zhHant": "會用尾巴前端滲出的體液在地盤四周畫上自己的標記。至今已發現了５０００種標記。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "有着成年后让伙伴在自己背上画下脚印标记的习性。",
+        "zhHant": "有著成年後讓夥伴在自己背上印下腳印標記的習性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "把尾巴末端分泌的液体涂在各处以此来宣示自己的势力范围。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "会把尾巴当做笔来使用，在领地上画上标记。标记的种类有５０００种以上。",
+        "zhHant": "會把尾巴當成筆來使用，在地盤上畫下標記。標記的種類有５０００種以上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "把尾巴末端分泌的液体涂在各处以此来宣示自己的势力范围。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "有着成年后让伙伴在自己背上画下脚印标记的习性。",
+        "zhHant": "有著成年後讓夥伴在自己背上印下腳印標記的習性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会把尾巴当做笔来使用，在领地上画上标记。标记的种类有５０００种以上。",
+        "zhHant": "會把尾巴當成筆來使用，在地盤上畫下標記。標記的種類有５０００種以上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会把尾巴当做笔来使用，在领地上画上标记。标记的种类有５０００种以上。",
+        "zhHant": "會把尾巴當成筆來使用，在地盤上畫下標記。標記的種類有５０００種以上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会把尾巴当做笔来使用，在领地上画上标记。标记的种类有５０００种以上。",
+        "zhHant": "會把尾巴當成筆來使用，在地盤上畫下標記。標記的種類有５０００種以上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "有着成年后让伙伴在自己背上画下脚印标记的习性。",
+        "zhHant": "有著成年後讓夥伴在自己背上印下腳印標記的習性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "会用尾巴前端渗出的体液在领地周围画上自己的标记。至今已发现了５０００种标记。",
+        "zhHant": "會用尾巴前端滲出的體液在地盤四周畫上自己的標記。至今已發現了５０００種標記。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "用从尾巴尖尖慢慢渗出的体液绘出独有的标记，宣告自己的领地。",
+        "zhHant": "用從尾巴尖端慢慢滲出的體液繪出獨有的標記，用以宣告自己的地盤。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "到处描绘昭示自己领地的标记，所以在图图犬多的街边墙壁上全都是这些乱涂乱画的。",
+        "zhHant": "會到處畫下展示自己地盤的標記，所以在圖圖犬比較多的城市，路邊牆上到處都是這些塗鴉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "从尾巴前端渗出的体液会随着图图犬情绪的变化而呈现不同的颜色。",
+        "zhHant": "從尾巴尖端滲出的體液會隨著圖圖犬的情緒變化而出現不同的顏色。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "会用尾巴前端渗出的体液画下标记。对于有些标记，爱好者会以高价买卖。",
+        "zhHant": "會用尾巴前端分泌出的液體畫下標記。其中有些標記會吸引愛好者以高價買賣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会把尾巴当做笔来使用，在领地上画上标记。标记的种类有５０００种以上。",
+        "zhHant": "會把尾巴當成筆來使用，在地盤上畫下標記。標記的種類有５０００種以上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "有着成年后让伙伴在自己背上画下脚印标记的习性。",
+        "zhHant": "有著成年後讓夥伴在自己背上印下腳印標記的習性。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "每只图图犬从尾巴前端渗出的神秘体液都有自己固定的颜色。",
+        "zhHant": "每隻圖圖犬從尾巴尖端分泌出的神秘液體，都有自己固定的顏色。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "图图犬",
+        "sprite": "235Smeargle",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "smeargle-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Gotta Catch 'Em All第六期的图图犬",
+      "levelText": "10",
+      "originalTrainer": "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年4月22日~2006年5月7日",
+      "details": "雄性",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "Gotta Catch 'Em All第六期的图图犬",
+        "10",
+        "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年4月22日~2006年5月7日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "smeargle-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2013美国VGC的图图犬",
+      "levelText": "50",
+      "originalTrainer": "WORLD13",
+      "games": "BWB2W2",
+      "region": "美版",
+      "period": "2013年8月10日~2013年8月11日",
+      "details": "雌性，爽朗，携带丝绸围巾",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "2013美国VGC的图图犬",
+        "50",
+        "WORLD13",
+        "BWB2W2",
+        "美版",
+        "2013年8月10日~2013年8月11日",
+        "雌性，爽朗，携带丝绸围巾"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "smeargle-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "EXPO道館的圖圖犬",
+      "levelText": "40",
+      "originalTrainer": "ＡＤサカイ",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2015年11月19日~2015年12月7日",
+      "details": "爽朗，亂抓、噴射火焰、地球上投，携带丝绸围巾",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "EXPO道館的圖圖犬",
+        "40",
+        "ＡＤサカイ",
+        "XYORAS",
+        "日版",
+        "2015年11月19日~2015年12月7日",
+        "爽朗，亂抓、噴射火焰、地球上投，携带丝绸围巾"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "235Smeargle Dream.png",
+    "235Smeargle Dream 1.png",
+    "235Smeargle Dream 2.png",
+    "235Smeargle Dream 3.png",
+    "235Smeargle Dream 4.png",
+    "235Smeargle Dream 5.png",
+    "235Smeargle Dream 6.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 20,
+      "defense": 35,
+      "specialAttack": 20,
+      "specialDefense": 45,
+      "speed": 75
+    },
+    "baseStatTotal": 250,
+    "abilityPool": [
+      "我行我素",
+      "技术高手",
+      "心情不定"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "图图犬",
+    "sourceName": "0235-smeargle.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

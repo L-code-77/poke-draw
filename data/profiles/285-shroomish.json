@@ -1,0 +1,255 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "shroomish",
+  "nationalDex": 285,
+  "pageTitle": "蘑蘑菇",
+  "names": {
+    "zh": "蘑蘑菇",
+    "ja": "キノココ",
+    "en": "Shroomish"
+  },
+  "category": "蘑菇宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 0.4,
+  "weightKg": 4.5,
+  "abilities": [
+    {
+      "name": "孢子",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "毒疗",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "飞毛腿",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "妖精",
+    "植物"
+  ],
+  "catchRate": 255,
+  "baseExperience": 65,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "蘑蘑菇是一种蘑菇状的小型宝可梦。牠的上半身为米色，且长有绿色的斑点，下半身为绿色。牠的头顶有一个小开口，腰部有一圈褶皱，底部还有两只小小的圆脚，但没有可见的上肢。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 40,
+      "defense": 60,
+      "specialAttack": 40,
+      "specialDefense": 60,
+      "speed": 35
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 295
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "栖息在森林深处潮湿的地面上。经常会一动不动地待在落叶下面。会以落叶堆积起来后形成的腐叶土为食。",
+        "zhHant": "棲息在森林深處潮濕的地面上。經常一動不動地待在落葉下面。以落葉堆積起來後形成的腐葉土為食。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "感觉到了危险后，它就会摇动身体，从头顶上撒出能让草木都枯萎的剧毒孢子。",
+        "zhHant": "感覺到危險時會振動身體，從頭頂上撒出能讓草木都枯萎的劇毒孢子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "森林里潮湿的腐叶土壤是牠最爱吃的。只要在下过长时间大雨后进入森林，就会看到许多蘑蘑菇聚集在吃腐叶土壤哦。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "喜欢潮湿的地方，白天会呆在森林的树荫里一动不动。会从头上放出毒粉。",
+        "zhHant": "喜歡潮濕的地方，白天會動也不動地待在森林的樹蔭下。會從頭上放出毒粉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "会从头顶上喷出毒孢子。如果不小心吸入了孢子，身上的每处关节都会开始疼痛。",
+        "zhHant": "會從頭頂上噴出毒孢子。如果不小心吸入了孢子，身上的每處關節都會開始疼痛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "只要感知到了危险，就会从头顶撒出毒孢子来保护自身安全的宝可梦。",
+        "zhHant": "一察覺到危險，就會從頭頂散播出毒孢子來保護自身安全的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会从头顶上喷出毒孢子。如果不小心吸入了孢子，身上的每处关节都会开始疼痛。",
+        "zhHant": "會從頭頂上噴出毒孢子。如果不小心吸入了孢子，身上的每處關節都會開始疼痛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会从头顶上喷出毒孢子。如果不小心吸入了孢子，身上的每处关节都会开始疼痛。",
+        "zhHant": "會從頭頂上噴出毒孢子。如果不小心吸入了孢子，身上的每處關節都會開始疼痛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "喜欢潮湿的地方，白天会呆在森林的树荫里一动不动。会从头上放出毒粉。",
+        "zhHant": "喜歡潮濕的地方，白天會動也不動地待在森林的樹蔭下。會從頭上放出毒粉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会从头顶上喷出毒孢子。如果不小心吸入了孢子，身上的每处关节都会开始疼痛。",
+        "zhHant": "會從頭頂上噴出毒孢子。如果不小心吸入了孢子，身上的每處關節都會開始疼痛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "栖息在森林深处潮湿的地面上。经常会一动不动地待在落叶下面。会以落叶堆积起来后形成的腐叶土为食。",
+        "zhHant": "棲息在森林深處潮濕的地面上。經常一動不動地待在落葉下面。以落葉堆積起來後形成的腐葉土為食。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "感觉到了危险后，它就会摇动身体，从头顶上撒出能让草木都枯萎的剧毒孢子。",
+        "zhHant": "感覺到危險時會振動身體，從頭頂上撒出能讓草木都枯萎的劇毒孢子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会从头顶上喷出毒孢子。如果不小心吸入了孢子，身上的每处关节都会开始疼痛。",
+        "zhHant": "會從頭頂上噴出毒孢子。如果不小心吸入了孢子，身上的每處關節都會開始疼痛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "喜欢潮湿的地方，白天会呆在森林的树荫里一动不动。会从头上放出毒粉。",
+        "zhHant": "喜歡潮濕的地方，白天會動也不動地待在森林的樹蔭下。會從頭上放出毒粉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "只要感知到了危险，就会从头顶撒出毒孢子来保护自身安全的宝可梦。",
+        "zhHant": "一察覺到危險，就會從頭頂散播出毒孢子來保護自身安全的寶可夢。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "蘑蘑菇",
+        "sprite": "285Shroomish",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "斗笠菇",
+        "sprite": "286Breloom",
+        "types": [
+          "grass",
+          "fighting"
+        ],
+        "typeNames": [
+          "草",
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 23,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "285Shroomish Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 40,
+      "defense": 60,
+      "specialAttack": 40,
+      "specialDefense": 60,
+      "speed": 35
+    },
+    "baseStatTotal": 295,
+    "abilityPool": [
+      "孢子",
+      "毒疗",
+      "飞毛腿"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "蘑蘑菇",
+    "sourceName": "0285-shroomish.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

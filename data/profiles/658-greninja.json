@@ -1,0 +1,370 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "greninja",
+  "nationalDex": 658,
+  "pageTitle": "甲贺忍蛙",
+  "names": {
+    "zh": "甲賀忍蛙",
+    "ja": "ゲッコウガ",
+    "en": "Greninja"
+  },
+  "category": "忍者宝可梦",
+  "types": [
+    "water",
+    "dark"
+  ],
+  "typeNames": [
+    "水",
+    "惡"
+  ],
+  "heightM": 1.5,
+  "weightKg": 40,
+  "abilities": [
+    {
+      "name": "激流",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "变幻自如",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1"
+  ],
+  "catchRate": 45,
+  "baseExperience": 239,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "甲賀忍蛙是形態為雙足大蛙的寶可夢；身體及雙腿為深藍色，胸部為黃色；四肢各有大白泡，腿上各有一個四角星型標記，看起來像{{wp|手裏劍}}；前肢有三指，後肢有兩指，腳上有蹼；面孔下部和尖尖耳朵為淺黃色；眼睛上方有白斑，眼睛裡有白鞏膜、紅虹膜和白瞳孔；圍着頸子的粉紅「圍巾」是牠的舌頭。小智版甲贺忍蛙跟普通甲贺忍蛙外形大致一样，不一样的是头部出现了红色花纹，头部两侧的发型很像{{an|小智}}，背后有个巨大的水手里剑，再结合本来深蓝色的身躯，整体形象变得跟小智在{{XY}}中的形象更为相像。",
+  "baseStats": {
+    "values": {
+      "hp": 72,
+      "attack": 95,
+      "defense": 67,
+      "specialAttack": 103,
+      "specialDefense": 71,
+      "speed": 122
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 530
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "压缩水，制造出手里剑。让它高速旋转后飞出的话，连金属也能一劈两半。",
+        "zhHant": "將水壓縮，做出手裡劍。高速旋轉射出的手裡劍，就連金屬也能一分為二。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "像忍者般神出鬼没。以敏捷的动作玩弄对手，再用水之手里剑将对方劈开。",
+        "zhHant": "如忍者般神出鬼沒。以敏捷的動作戲弄對手，再用水之手裡劍將其劈裂。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "压缩水，制造出手里剑。让它高速旋转后飞出的话，连金属也能一劈两半。",
+        "zhHant": "將水壓縮，做出手裡劍。高速旋轉射出的手裡劍，就連金屬也能一分為二。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "像忍者般神出鬼没。以敏捷的动作玩弄对手，再用水之手里剑将对方劈开。",
+        "zhHant": "如忍者般神出鬼沒。以敏捷的動作戲弄對手，再用水之手裡劍將其劈裂。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "能通过卷在脖子上的长～舌头所接触到的空气流动来察觉看不见身影的敌人的动静。",
+        "zhHant": "即使是看不見身影的敵人，牠也能透過繞在脖子上的長～舌頭所接觸的空氣流動來察覺其動靜。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "用大腿渗出的粘液所制成的手里剑能利落地切断钢丝。",
+        "zhHant": "由大腿滲出的黏液做成的手裡劍能俐落地切斷鋼絲。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "压缩水，制造出手里剑。让它高速旋转后飞出的话，连金属也能一劈两半。",
+        "zhHant": "將水壓縮，做出手裡劍。高速旋轉射出的手裡劍，就連金屬也能一分為二。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "呱呱泡蛙",
+        "sprite": "656Froakie",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "呱头蛙",
+        "sprite": "657Frogadier",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "甲贺忍蛙",
+        "sprite": "658Greninja",
+        "types": [
+          "water",
+          "dark"
+        ],
+        "typeNames": [
+          "水",
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "greninja-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "任天堂明星大乱斗的甲贺忍蛙",
+      "levelText": "36",
+      "originalTrainer": "スマブラ",
+      "games": "ORAS",
+      "region": "日版",
+      "period": "2014年12月9日~2015年1月29日",
+      "details": "雄性，水炮Lv. 36",
+      "contextLabels": [
+        "水",
+        "恶"
+      ],
+      "fields": [
+        "任天堂明星大乱斗的甲贺忍蛙",
+        "36",
+        "スマブラ",
+        "ORAS",
+        "日版",
+        "2014年12月9日~2015年1月29日",
+        "雄性，水炮Lv. 36"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "greninja-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦总选举720的甲贺忍蛙",
+      "levelText": "100",
+      "originalTrainer": "そうせんきょ",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2016年7月3日\n2016年7月16日~2016年9月30日",
+      "details": "雄性，欢乐时光，携带大师球",
+      "contextLabels": [
+        "水",
+        "恶"
+      ],
+      "fields": [
+        "宝可梦总选举720的甲贺忍蛙",
+        "100",
+        "そうせんきょ",
+        "XYORAS",
+        "日版",
+        "2016年7月3日\n2016年7月16日~2016年9月30日",
+        "雄性，欢乐时光，携带大师球"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "greninja-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "小智的甲贺忍蛙",
+      "levelText": "36",
+      "originalTrainer": "サトシ\nAsh\nSacha\n지우\nSatoshi",
+      "games": "SM",
+      "region": "所有版本",
+      "period": "2016年10月18日至今",
+      "details": "雄性，牵绊变身",
+      "contextLabels": [
+        "水",
+        "恶"
+      ],
+      "fields": [
+        "小智的甲贺忍蛙",
+        "36",
+        "サトシ\nAsh\nSacha\n지우\nSatoshi",
+        "SM",
+        "所有版本",
+        "2016年10月18日至今",
+        "雄性，牵绊变身"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "greninja-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦世界锦标赛的甲贺忍蛙",
+      "levelText": "50",
+      "originalTrainer": "WCS26\nWorlds26",
+      "games": "ZA",
+      "region": "美版",
+      "period": "2026年8月28日~2026年8月30日",
+      "details": "变幻自如",
+      "contextLabels": [
+        "水",
+        "恶"
+      ],
+      "fields": [
+        "宝可梦世界锦标赛的甲贺忍蛙",
+        "50",
+        "WCS26\nWorlds26",
+        "ZA",
+        "美版",
+        "2026年8月28日~2026年8月30日",
+        "变幻自如"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "greninja-event-encounter-005",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的甲贺忍蛙",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2023年1月27日~2023年1月29日\n2023年2月10日~2023年2月12日\n2026年5月8日～2026年5月15日",
+      "details": "雄性，自大，变幻自如\n最强之证，只能捕捉1只",
+      "contextLabels": [
+        "水",
+        "恶"
+      ],
+      "fields": [
+        "SV",
+        "最强的甲贺忍蛙",
+        "毒",
+        "2023年1月27日~2023年1月29日\n2023年2月10日~2023年2月12日\n2026年5月8日～2026年5月15日",
+        "雄性，自大，变幻自如\n最强之证，只能捕捉1只"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "658Greninja.png",
+    "658Greninja-Ash.png",
+    "658Greninja-Mega.png",
+    "658Greninja Dream.png",
+    "658Greninja Dream 1.png",
+    "658Greninja Dream 2.png",
+    "658Greninja Dream 3.png",
+    "658Greninja Dream 4.png",
+    "658Greninja Dream 5.png",
+    "658Greninja Dream 6.png",
+    "658Greninja Dream 7.png",
+    "658Greninja Dream 8.png",
+    "658Greninja Dream 9.png",
+    "658Greninja Dream 10.png",
+    "658Greninja Dream 11.png",
+    "658Greninja Dream 12.png",
+    "658Greninja-Mega Dream.png",
+    "658Greninja-Mega Dream 1.png",
+    "658Greninja-Mega Dream 2.png",
+    "658Greninja-Ash Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 72,
+      "attack": 95,
+      "defense": 67,
+      "specialAttack": 103,
+      "specialDefense": 71,
+      "speed": 122
+    },
+    "baseStatTotal": 530,
+    "abilityPool": [
+      "激流",
+      "变幻自如"
+    ],
+    "speciesTags": [
+      "starter",
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "甲贺忍蛙",
+    "sourceName": "0658-greninja.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "gible",
+  "nationalDex": 443,
+  "pageTitle": "圆陆鲨",
+  "names": {
+    "zh": "圆陆鲨",
+    "ja": "フカマル",
+    "en": "Gible"
+  },
+  "category": "陆鲨宝可梦",
+  "types": [
+    "dragon",
+    "ground"
+  ],
+  "typeNames": [
+    "龙",
+    "地面"
+  ],
+  "heightM": 0.7,
+  "weightKg": 20.5,
+  "abilities": [
+    {
+      "name": "沙隐",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "粗糙皮肤",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "龙"
+  ],
+  "catchRate": 45,
+  "baseExperience": 67,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "圆陆鲨形似一只幼小的鲨鱼，头顶有一个巨大的鳍，头部两侧头上长着两个突起物。牠全身底色深蓝，下颚到腹部呈红色，背部和头部两个突起物上都有一道浅蓝色的条纹。牠有一张巨大的嘴，嘴里长着尖利的牙齿，四肢短小粗壮，且分为三趾。雄性圆陆鲨的背鳍有缺口。",
+  "baseStats": {
+    "values": {
+      "hp": 58,
+      "attack": 70,
+      "defense": 45,
+      "specialAttack": 40,
+      "specialDefense": 45,
+      "speed": 42
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 300
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "把洞窟里的小横洞作为住所。如果有猎物靠近，就会迅速扑出来捕捉。",
+        "zhHant": "把洞窟裡的小洞當成住所。如果有獵物靠近，就會迅速地撲出來捕捉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "曾经居住在热带地区。为了躲避寒冷而在有地热的温暖洞窟里生活。",
+        "zhHant": "過去居住在熱帶地區。為了避寒而生活在充滿地熱的溫暖洞窟裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "用巨大的嘴发动攻击威力十足，但是还不能很灵活地战斗，也会伤到自己。"
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "生活在被地热加温的横洞里。如果有敌人靠近，就会从洞里扑出来，大口咬住。",
+        "zhHant": "生活在被地熱加溫的洞窟裡。如果有敵人靠近，就會從洞裡撲出來大口咬住。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "用巨大的嘴发动攻击威力十足，但是还不能很灵活地战斗，也会伤到自己。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "用巨大的嘴发动攻击威力十足，但是还不能很灵活地战斗，也会伤到自己。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "生活在被地热加温的横洞里。如果有敌人靠近，就会从洞里扑出来，大口咬住。",
+        "zhHant": "生活在被地熱加溫的洞窟裡。如果有敵人靠近，就會從洞裡撲出來大口咬住。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "把洞窟里的小横洞作为住所。如果有猎物靠近，就会迅速扑出来捕捉。",
+        "zhHant": "把洞窟裡的小洞當成住所。如果有獵物靠近，就會迅速地撲出來捕捉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "生活在被地热加温的横洞里。如果有敌人靠近，就会从洞里扑出来，大口咬住。",
+        "zhHant": "生活在被地熱加溫的洞窟裡。如果有敵人靠近，就會從洞裡撲出來大口咬住。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "把洞窟里的小横洞作为住所。如果有猎物靠近，就会迅速扑出来捕捉。",
+        "zhHant": "把洞窟裡的小洞當成住所。如果有獵物靠近，就會迅速地撲出來捕捉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "生活在因地热而温暖的洞窟里。即便如此，一旦变冷就会和伙伴们紧紧挨在一起。",
+        "zhHant": "生活在充滿地熱的溫暖洞窟裡。即便如此，一旦變冷就會和夥伴們緊緊靠在一起。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "潜伏在地洞内，如果有猎物或敌人经过，就会扑出来咬住。有时会用力过猛牙齿豁掉。",
+        "zhHant": "潛伏在地洞內，如果有獵物或敵人經過，就會撲出來咬住。有時會用力過猛而咬壞牙齒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "会对动的东西发生反应，飞扑过去咬住。有时候会伤到自己，但也不太在意。",
+        "zhHant": "會對動的東西產生反應並撲過去咬住。有時會因此傷到自己，但牠並不怎麼在意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "原本栖息在比阿罗拉更热的地方。一起住的话，要花很多暖气费。",
+        "zhHant": "原本棲息在比阿羅拉更熱的地方。如果想和牠住在一起，暖氣費的開銷會很大。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "喜欢因地热而温暖的狭窄横洞，这样一来就算外面刮暴风雪也不会冻着了。",
+        "zhHant": "喜歡住在被地熱加溫的洞窟的小窄洞。這樣即使外面刮著暴風雪，牠也不會受凍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "遇到会动的东西就会扑上去将其拉回到自己住的横洞内。虽然嘴很大，但胃口却比较小。",
+        "zhHant": "會不分青紅皂白地襲擊會動的東西，將對方拖進自己睡覺的小洞裡。雖然嘴巴很大，但胃卻算是小的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "把洞窟里的小横洞作为住所。如果有猎物靠近，就会迅速扑出来捕捉。",
+        "zhHant": "把洞窟裡的小洞當成住所。如果有獵物靠近，就會迅速地撲出來捕捉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "曾经居住在热带地区。为了躲避寒冷而在有地热的温暖洞窟里生活。",
+        "zhHant": "過去居住在熱帶地區。為了避寒而生活在充滿地熱的溫暖洞窟裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "以日光照不到的洞穴为巢。锐利的牙齿即使因磨损或冲击而脱落，也能在数天内重新长出。",
+        "zhHant": "以日光照不到的洞穴為巢。銳利的牙齒即使因磨損或衝擊而脫落，也能在數天內重新長出。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "潜伏在地洞内，如果有猎物或敌人经过，就会扑出来咬住。有时会用力过猛牙齿豁掉。",
+        "zhHant": "潛伏在地洞內，如果有獵物或敵人經過，就會撲出來咬住。有時會用力過猛而咬壞牙齒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "生活在被地热加温的横洞里。如果有敌人靠近，就会从洞里扑出来，大口咬住。",
+        "zhHant": "生活在被地熱加溫的洞窟裡。如果有敵人靠近，就會從洞裡撲出來大口咬住。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "把洞窟里的小横洞作为住所。如果有猎物靠近，就会迅速扑出来捕捉。",
+        "zhHant": "把洞窟裡的小洞當成住所。如果有獵物靠近，就會迅速地撲出來捕捉。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "圆陆鲨",
+        "sprite": "443Gible",
+        "types": [
+          "dragon",
+          "ground"
+        ],
+        "typeNames": [
+          "龙",
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "尖牙陆鲨",
+        "sprite": "444Gabite",
+        "types": [
+          "dragon",
+          "ground"
+        ],
+        "typeNames": [
+          "龙",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 24,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "烈咬陆鲨",
+        "sprite": "445Garchomp",
+        "types": [
+          "dragon",
+          "ground"
+        ],
+        "typeNames": [
+          "龙",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 48,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "443Gible Dream.png",
+    "443Gible Dream 1.png",
+    "443Gible Dream 2.png",
+    "443Gible Dream 3.png",
+    "443Gible Dream 4.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 58,
+      "attack": 70,
+      "defense": 45,
+      "specialAttack": 40,
+      "specialDefense": 45,
+      "speed": 42
+    },
+    "baseStatTotal": 300,
+    "abilityPool": [
+      "沙隐",
+      "粗糙皮肤"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "圆陆鲨",
+    "sourceName": "0443-gible.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

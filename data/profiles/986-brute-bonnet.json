@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "brute-bonnet",
+  "nationalDex": 986,
+  "pageTitle": "猛恶菇",
+  "names": {
+    "zh": "猛惡菇",
+    "ja": "アラブルタケ",
+    "en": "Brute Bonnet"
+  },
+  "category": "悖谬宝可梦",
+  "types": [
+    "grass",
+    "dark"
+  ],
+  "typeNames": [
+    "草",
+    "恶"
+  ],
+  "heightM": 1.2,
+  "weightKg": 21,
+  "abilities": [
+    {
+      "name": "古代活性",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 50,
+  "baseExperience": null,
+  "eggCycles": 50,
+  "genderCode": 255,
+  "color": "灰",
+  "summary": "猛恶菇的身体比通常的败露球菇要巨大得多。",
+  "baseStats": {
+    "values": {
+      "hp": 111,
+      "attack": 127,
+      "defense": 99,
+      "specialAttack": 79,
+      "specialDefense": 99,
+      "speed": 55
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 570
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "某本书中记载的一种叫做猛恶菇的生物有可能就是这只宝可梦。",
+        "zhHant": "某本書裡記載的一種叫做猛惡菇的生物，有可能就是這隻寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "可疑的杂志曾介绍过某种恐龙与蘑菇合成的宝可梦，该宝可梦与它有些相似。",
+        "zhHant": "與可疑的雜誌裡被介紹成由恐龍與蘑菇融合而成的寶可夢有點相似。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "猛恶菇",
+        "sprite": "986Brute Bonnet",
+        "types": [
+          "grass",
+          "dark"
+        ],
+        "typeNames": [
+          "草",
+          "恶"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "brute-bonnet-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "COROCORO的猛恶菇",
+      "levelText": "75",
+      "originalTrainer": "コロコロ",
+      "games": "SV",
+      "region": "日本",
+      "period": "2024年1月15日~2024年3月14日",
+      "details": null,
+      "contextLabels": [
+        "草",
+        "恶"
+      ],
+      "fields": [
+        "COROCORO的猛恶菇",
+        "75",
+        "コロコロ",
+        "SV",
+        "日本",
+        "2024年1月15日~2024年3月14日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "brute-bonnet-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "精选特辑！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "S",
+      "region": null,
+      "period": "2024年3月22日~2024年3月25日",
+      "details": null,
+      "contextLabels": [
+        "草",
+        "恶"
+      ],
+      "fields": [
+        "S",
+        "精选特辑！",
+        "随机",
+        "2024年3月22日~2024年3月25日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "986Brute Bonnet Dream.png",
+    "986Brute Bonnet Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 111,
+      "attack": 127,
+      "defense": 99,
+      "specialAttack": 79,
+      "specialDefense": 99,
+      "speed": 55
+    },
+    "baseStatTotal": 570,
+    "abilityPool": [
+      "古代活性"
+    ],
+    "speciesTags": [
+      "paradox",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "猛恶菇",
+    "sourceName": "0986-brute-bonnet.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

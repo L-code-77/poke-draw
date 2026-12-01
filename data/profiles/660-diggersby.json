@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "diggersby",
+  "nationalDex": 660,
+  "pageTitle": "掘地兔",
+  "names": {
+    "zh": "掘地兔",
+    "ja": "ホルード",
+    "en": "Diggersby"
+  },
+  "category": "挖洞宝可梦",
+  "types": [
+    "normal",
+    "ground"
+  ],
+  "typeNames": [
+    "一般",
+    "地面"
+  ],
+  "heightM": 1,
+  "weightKg": 42.4,
+  "abilities": [
+    {
+      "name": "捡拾",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "颊囊",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "大力士",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 127,
+  "baseExperience": 148,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "掘地兔的身体比较臃肿，耳朵更加粗壮。它的腰部两侧有棕色的毛，中间部分则是黄色的。",
+  "baseStats": {
+    "values": {
+      "hp": 85,
+      "attack": 56,
+      "defense": 77,
+      "specialAttack": 50,
+      "specialDefense": 77,
+      "speed": 78
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 423
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "大大的耳朵拥有轻松举起超过１吨重的岩石的力量。在施工现场非常活跃。",
+        "zhHant": "大大的耳朵有著能輕易舉起超過１噸重的岩石的力量。在工地能幫上大忙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "耳朵的力量可以媲美铲车，连坚硬的岩盘也能被它粉碎。挖洞结束后，就会悠哉地生活。",
+        "zhHant": "力量足以媲美挖土機的耳朵，即使是堅硬的岩層也能粉碎。挖完洞後就會悠閒地生活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "大大的耳朵拥有轻松举起超过１吨重的岩石的力量。在施工现场非常活跃。",
+        "zhHant": "大大的耳朵有著能輕易舉起超過１噸重的岩石的力量。在工地能幫上大忙。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "耳朵的力量可以媲美铲车，连坚硬的岩盘也能被它粉碎。挖洞结束后，就会悠哉地生活。",
+        "zhHant": "力量足以媲美挖土機的耳朵，即使是堅硬的岩層也能粉碎。挖完洞後就會悠閒地生活。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "力量不亚于挖掘机，连坚硬的岩盘也能挖掘。在隧道建设工程中十分活跃。",
+        "zhHant": "力量不亞於挖掘機，連堅硬的岩盤也能挖掘。在隧道建設工程中十分活躍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "肚子上的体毛保温性能优秀。在过去，人们会用它的落毛来制作保暖服装。",
+        "zhHant": "肚子上的體毛保溫性能優秀。在過去，人們會用牠掉落的毛來製作保暖服裝。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "大大的耳朵拥有轻松举起超过１吨重的岩石的力量。在施工现场非常活跃。",
+        "zhHant": "大大的耳朵有著能輕易舉起超過１噸重的岩石的力量。在工地能幫上大忙。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "掘掘兔",
+        "sprite": "659Bunnelby",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "掘地兔",
+        "sprite": "660Diggersby",
+        "types": [
+          "normal",
+          "ground"
+        ],
+        "typeNames": [
+          "一般",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "660Diggersby Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 85,
+      "attack": 56,
+      "defense": 77,
+      "specialAttack": 50,
+      "specialDefense": 77,
+      "speed": 78
+    },
+    "baseStatTotal": 423,
+    "abilityPool": [
+      "捡拾",
+      "颊囊",
+      "大力士"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "掘地兔",
+    "sourceName": "0660-diggersby.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

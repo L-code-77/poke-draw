@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "kleavor",
+  "nationalDex": 900,
+  "pageTitle": "劈斧螳螂",
+  "names": {
+    "zh": "劈斧螳螂",
+    "ja": "バサギリ",
+    "en": "Kleavor"
+  },
+  "category": "斧钺宝可梦",
+  "types": [
+    "bug",
+    "rock"
+  ],
+  "typeNames": [
+    "虫",
+    "岩石"
+  ],
+  "heightM": 1.8,
+  "weightKg": 89,
+  "abilities": [
+    {
+      "name": "蟲之預感",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "强行",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "锋锐",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 15,
+  "baseExperience": null,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "飞天螳螂在洗翠地区特殊的矿石作用下进化后的样子，其身体的一部分变得像岩石一样。劈斧螳螂身体的一部分为黄色岩石，手上的斧子、脚爪、肩膀以及脸部的“毛发”为棕色岩石，后背有两对非常短小的翅膀，其余部分为白色，好似日本武士。岩石的部分在激烈的战斗下常有破损，经历越多战斗的劈斧螳螂，岩石的破损就越严重。不过，破损的部分反而会变得尖锐，锋利的程度也会提升。据说洗翠地区的人们会将破损掉落的碎片当作石器使用。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 135,
+      "defense": 95,
+      "specialAttack": 45,
+      "specialDefense": 70,
+      "speed": 85
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 500
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "用坚硬的岩石守护自身，以粗犷的斧头砍倒大树。性情暴躁易怒。要是在荒野遇见它，逃跑将是唯一选择。",
+        "zhHant": "用堅硬的岩石守護己身，以粗獷的斧頭砍倒大樹。性情暴躁易怒。要是在荒野遇見牠，逃跑將是唯一選擇。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "在火山地带能以极低概率发现的矿石让它实现了部分身体变为岩石的进化。",
+        "zhHant": "在火山地帶能以極低機率發現的礦石，使牠在進化時身體的一部份變成了岩石。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "野蛮、粗鲁又狂暴的家伙。通过挥舞巨大沉重的岩石斧头来干掉猎物。",
+        "zhHant": "野蠻粗魯又凶暴的寶可夢。會揮舞巨大沉重的岩斧給予獵物致命一擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "岩石斧头会在激烈的战斗中到处出现缺损，但也因此变得愈发锋利。",
+        "zhHant": "岩斧會因為激烈的戰鬥而開始到處出現破損，但也因此變得越來越鋒利。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "飞天螳螂",
+        "sprite": "123Scyther",
+        "types": [
+          "bug",
+          "flying"
+        ],
+        "typeNames": [
+          "虫",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "劈斧螳螂",
+        "sprite": "900Kleavor",
+        "types": [
+          "bug",
+          "rock"
+        ],
+        "typeNames": [
+          "虫",
+          "岩石"
+        ],
+        "evolutionMethod": {
+          "type": "Item",
+          "level": null,
+          "item": "黑奇石",
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "900Kleavor Dream.png",
+    "900Kleavor Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 135,
+      "defense": 95,
+      "specialAttack": 45,
+      "specialDefense": 70,
+      "speed": 85
+    },
+    "baseStatTotal": 500,
+    "abilityPool": [
+      "蟲之預感",
+      "强行",
+      "锋锐"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "劈斧螳螂",
+    "sourceName": "0900-kleavor.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

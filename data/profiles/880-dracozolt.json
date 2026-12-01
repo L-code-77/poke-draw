@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "dracozolt",
+  "nationalDex": 880,
+  "pageTitle": "雷鸟龙",
+  "names": {
+    "zh": "雷鳥龍",
+    "ja": "パッチラゴン",
+    "en": "Dracozolt"
+  },
+  "category": "化石宝可梦",
+  "types": [
+    "electric",
+    "dragon"
+  ],
+  "typeNames": [
+    "电",
+    "龙"
+  ],
+  "heightM": 1.8,
+  "weightKg": 190,
+  "abilities": [
+    {
+      "name": "蓄电",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "活力",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "拨沙",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 45,
+  "baseExperience": 177,
+  "eggCycles": 35,
+  "genderCode": 255,
+  "color": "绿",
+  "summary": "雷鸟龙的头与身躯有着很大的差异，与下半身相比，上半身真的太小了。它的头部外围是淡黄色毛发，而内部毛发与它的脸庞和嘴是黄色的。它的脸颊上有一小块腮红。它的脖子很细，连接着黄色的上半身，上半身的两只爪子也很小，臂膀处长着一对淡黄色闪电状的翅。上半身的腹部位置是淡黄色的。雷鸟龙的下半身就完全是一只墨绿的带有红色条纹的霸王龙的样子。粗壮的腿和尾巴，尾巴上长了红色的尖刺。",
+  "baseStats": {
+    "values": {
+      "hp": 90,
+      "attack": 100,
+      "defense": 90,
+      "specialAttack": 80,
+      "specialDefense": 70,
+      "speed": 75
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 505
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "在远古时代曾凭借自己强大的下半身而所向无敌，但因吃光了赖以为生的植物而灭绝了。",
+        "zhHant": "在遠古時代曾憑藉自己強大的下半身而所向無敵，但因吃光了賴以為生的植物而滅絕了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会用尾部结实的肌肉发电。与下半身相比，上半身真的太小了。",
+        "zhHant": "會用尾部結實的肌肉發電。與下半身相比，上半身真的太小了。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "雷鸟龙",
+        "sprite": "880Dracozolt",
+        "types": [
+          "electric",
+          "dragon"
+        ],
+        "typeNames": [
+          "电",
+          "龙"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "880Dracozolt Dream.png",
+    "880Dracozolt Dream 1.png",
+    "880Dracozolt Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 90,
+      "attack": 100,
+      "defense": 90,
+      "specialAttack": 80,
+      "specialDefense": 70,
+      "speed": 75
+    },
+    "baseStatTotal": 505,
+    "abilityPool": [
+      "蓄电",
+      "活力",
+      "拨沙"
+    ],
+    "speciesTags": [
+      "fossil"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "雷鸟龙",
+    "sourceName": "0880-dracozolt.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

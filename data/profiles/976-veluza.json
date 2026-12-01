@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "veluza",
+  "nationalDex": 976,
+  "pageTitle": "轻身鳕",
+  "names": {
+    "zh": "輕身鱈",
+    "ja": "ミガルーサ",
+    "en": "Veluza"
+  },
+  "category": "卸除宝可梦",
+  "types": [
+    "water",
+    "psychic"
+  ],
+  "typeNames": [
+    "水",
+    "超能力"
+  ],
+  "heightM": 2.5,
+  "weightKg": 90,
+  "abilities": [
+    {
+      "name": "破格",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "锋锐",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中2"
+  ],
+  "catchRate": 100,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "轻身鳕拥有强大的再生能力，会丢弃身上的赘肉来让自己变得轻盈后再去突击猎物。舍弃不必要的肉，能让心灵得以磨砺，精神力量得以提升。赘肉口味清淡，却十分美味。不过就算身处20米之外，海地鼠也能嗅出轻身鳕散发出的气味。",
+  "baseStats": {
+    "values": {
+      "hp": 90,
+      "attack": 102,
+      "defense": 73,
+      "specialAttack": 78,
+      "specialDefense": 65,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 478
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "舍弃不必要的肉，能让心灵得以磨砺，精神力量得以提升。赘肉口味清淡，却十分美味。",
+        "zhHant": "捨棄不必要的肉，能使其心靈受到磨練，精神力量得以提升。贅肉滋味清淡，但卻相當可口。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "拥有强大的再生能力。会丢弃身上的赘肉来让自己变得轻盈后再去突击猎物。",
+        "zhHant": "擁有強大的再生能力。會丟棄身上的贅肉讓自己變得輕盈後突擊獵物。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "轻身鳕",
+        "sprite": "976Veluza",
+        "types": [
+          "water",
+          "psychic"
+        ],
+        "typeNames": [
+          "水",
+          "超能力"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "veluza-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "满满当当！？在大锅湖有宝可梦大量出现中！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2026年7月17日~2026年8月7日",
+      "details": null,
+      "contextLabels": [
+        "水",
+        "超能力"
+      ],
+      "fields": [
+        "SV",
+        "满满当当！？在大锅湖有宝可梦大量出现中！",
+        "大锅湖",
+        "2026年7月17日~2026年8月7日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "976Veluza Dream.png",
+    "976Veluza Dream 1.png",
+    "976Veluza Dream 2.png",
+    "976Veluza Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 90,
+      "attack": 102,
+      "defense": 73,
+      "specialAttack": 78,
+      "specialDefense": 65,
+      "speed": 70
+    },
+    "baseStatTotal": 478,
+    "abilityPool": [
+      "破格",
+      "锋锐"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "轻身鳕",
+    "sourceName": "0976-veluza.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

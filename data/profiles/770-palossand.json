@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "palossand",
+  "nationalDex": 770,
+  "pageTitle": "噬沙堡爷",
+  "names": {
+    "zh": "噬沙堡爷",
+    "ja": "シロデスナ",
+    "en": "Palossand"
+  },
+  "category": "沙堡宝可梦",
+  "types": [
+    "ghost",
+    "ground"
+  ],
+  "typeNames": [
+    "幽灵",
+    "地面"
+  ],
+  "heightM": 1.3,
+  "weightKg": 250,
+  "abilities": [
+    {
+      "name": "遇水凝固",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "沙隐",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "不定形"
+  ],
+  "catchRate": 60,
+  "baseExperience": 168,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "噬沙堡爷是一座橙黄色的城堡，由三部分组成，中间的是主体，两边的是手。它的嘴巴上方和头部都有粉色和蓝色的石块，嘴巴直通背后。它的头顶有一把倒插的红色铲子。",
+  "baseStats": {
+    "values": {
+      "hp": 85,
+      "attack": 75,
+      "defense": 110,
+      "specialAttack": 100,
+      "specialDefense": 75,
+      "speed": 35
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 480
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "操纵人们，让沙丘进化为沙堡。诅咒的力量也得到了提升。",
+        "zhHant": "操縱人們，讓沙山進化為沙堡。詛咒的力量也得到了提升。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "在城堡的下面埋藏着大量被吸干了精气者的骸骨。",
+        "zhHant": "在城堡的下面埋藏著大量被吸乾了精氣者的骸骨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "即使是一粒沙子也有思想。会吞下小型的宝可梦，活生生地夺走对方的生命气息。",
+        "zhHant": "每一粒沙子都有意識。會活生生吞下小型寶可夢，奪走對方的精氣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "会卷起沙暴，封住对手的行动后再夺走其生命气息，是恐怖的宝可梦。",
+        "zhHant": "會捲起沙暴封住對手的行動，然後奪走對手的精氣，是一種很可怕的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "也被称为沙滩的噩梦。会操控沙子让猎物陷入沙中，然后吸取其灵魂。",
+        "zhHant": "也被稱為「海灘惡夢」。會操控沙子淹沒獵物，然後吸取對方的靈魂。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "虽然住在沙滩上，但是讨厌水。要是淋了大雨，就无法维持城堡的造型。",
+        "zhHant": "雖然住在海灘上，但很討厭水。要是被激烈的大雨淋到，就沒辦法維持城堡的形狀。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "把小型宝可梦吸进由沙子构成的身体里，然后任意吸取对方的精气，是非常恐怖的宝可梦。",
+        "zhHant": "會把小型寶可夢吸進沙子構成的身體裡，任憑自己吸取精氣的恐怖寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会把对手的生命能量吸个精光。然后从手臂的凹陷处把骸骨发射出去。",
+        "zhHant": "會把對手的生命能量吸得精光，然後把骨骸從臂上的凹洞發射出去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "在城堡的下面埋藏着大量被吸干了精气者的骸骨。",
+        "zhHant": "在城堡的下面埋藏著大量被吸乾了精氣者的骸骨。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "沙丘娃",
+        "sprite": "769Sandygast",
+        "types": [
+          "ghost",
+          "ground"
+        ],
+        "typeNames": [
+          "幽靈",
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "噬沙堡爷",
+        "sprite": "770Palossand",
+        "types": [
+          "ghost",
+          "ground"
+        ],
+        "typeNames": [
+          "幽靈",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 42,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "770Palossand Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 85,
+      "attack": 75,
+      "defense": 110,
+      "specialAttack": 100,
+      "specialDefense": 75,
+      "speed": 35
+    },
+    "baseStatTotal": 480,
+    "abilityPool": [
+      "遇水凝固",
+      "沙隐"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "噬沙堡爷",
+    "sourceName": "0770-palossand.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

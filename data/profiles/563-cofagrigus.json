@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "cofagrigus",
+  "nationalDex": 563,
+  "pageTitle": "死神棺",
+  "names": {
+    "zh": "死神棺",
+    "ja": "デスカーン",
+    "en": "Cofagrigus"
+  },
+  "category": "棺木宝可梦",
+  "types": [
+    "ghost"
+  ],
+  "typeNames": [
+    "幽灵"
+  ],
+  "heightM": 1.7,
+  "weightKg": 76.5,
+  "abilities": [
+    {
+      "name": "木乃伊",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物",
+    "不定形"
+  ],
+  "catchRate": 90,
+  "baseExperience": 169,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "死神棺是外形类似棺材的宝可梦。它拥有闪亮亮的黄金之躯，身上覆盖的是纯金。它的眼睛是红色的，上方有一个面具。有四只如影子般灰色的手。",
+  "baseStats": {
+    "values": {
+      "hp": 58,
+      "attack": 50,
+      "defense": 145,
+      "specialAttack": 95,
+      "specialDefense": 105,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 483
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "有传言说，它会吞掉接近它的人类，做成木乃伊。喜欢吃金块。",
+        "zhHant": "傳說牠會把靠近自己的人類吞下，做成木乃伊。喜歡吃金塊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "假装成漂亮的棺材惩罚盗墓贼。身上覆盖的是纯金。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会把将它误认为是真正的棺材而接近的盗墓贼关在自己体内。",
+        "zhHant": "會把誤認自己是真正的棺材而靠近的盜墓賊關在體內。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "有传言说，它会吞掉接近它的人类，做成木乃伊。喜欢吃金块。",
+        "zhHant": "傳說牠會把靠近自己的人類吞下，做成木乃伊。喜歡吃金塊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会把将它误认为是真正的棺材而接近的盗墓贼关在自己体内。",
+        "zhHant": "會把誤認自己是真正的棺材而靠近的盜墓賊關在體內。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "有传言说，它会吞掉接近它的人类，做成木乃伊。喜欢吃金块。",
+        "zhHant": "傳說牠會把靠近自己的人類吞下，做成木乃伊。喜歡吃金塊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会把将它误认为是真正的棺材而接近的盗墓贼关在自己体内。",
+        "zhHant": "會把誤認自己是真正的棺材而靠近的盜墓賊關在體內。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "拥有闪亮亮的黄金之躯。据说它已再也无法记起自己曾是人类。",
+        "zhHant": "擁有閃亮亮的黃金身軀。據說牠已再也無法記起自己曾經是人類。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "迭失棺象征着国王的财富，因此许多古墓里都有它的壁画。",
+        "zhHant": "死神棺象徵著國王的財富，因此許多古墓裡都有牠的壁畫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会把将它误认为是真正的棺材而接近的盗墓贼关在自己体内。",
+        "zhHant": "會把誤認自己是真正的棺材而靠近的盜墓賊關在體內。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "哭哭面具",
+        "sprite": "562Yamask",
+        "types": [
+          "ghost"
+        ],
+        "typeNames": [
+          "幽灵"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "迭失棺",
+        "sprite": "563Cofagrigus",
+        "types": [
+          "ghost"
+        ],
+        "typeNames": [
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 34,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "cofagrigus-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "魁奇思的死神棺#活动赠送宝可梦|魁奇思的死神棺",
+      "levelText": "66",
+      "originalTrainer": "ゲーチス",
+      "games": "USUM",
+      "region": "所有版本",
+      "period": "2018年1月20日~2018年3月11日",
+      "details": "雄性",
+      "contextLabels": [
+        "幽灵"
+      ],
+      "fields": [
+        "魁奇思的死神棺#活动赠送宝可梦|魁奇思的死神棺",
+        "66",
+        "ゲーチス",
+        "USUM",
+        "所有版本",
+        "2018年1月20日~2018年3月11日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "563Cofagrigus Dream.png",
+    "563Cofagrigus Dream 1.png",
+    "563Cofagrigus Dream 2.png",
+    "563Cofagrigus Dream 3.png",
+    "563Cofagrigus Dream 4.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 58,
+      "attack": 50,
+      "defense": 145,
+      "specialAttack": 95,
+      "specialDefense": 105,
+      "speed": 30
+    },
+    "baseStatTotal": 483,
+    "abilityPool": [
+      "木乃伊"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "死神棺",
+    "sourceName": "0563-cofagrigus.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

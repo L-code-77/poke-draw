@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "drilbur",
+  "nationalDex": 529,
+  "pageTitle": "螺钉地鼠",
+  "names": {
+    "zh": "螺釘地鼠",
+    "ja": "モグリュー",
+    "en": "Drilbur"
+  },
+  "category": "鼹鼠宝可梦",
+  "types": [
+    "ground"
+  ],
+  "typeNames": [
+    "地面"
+  ],
+  "heightM": 0.3,
+  "weightKg": 8.5,
+  "abilities": [
+    {
+      "name": "拨沙",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "沙之力",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "破格",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 120,
+  "baseExperience": 66,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "螺钉地鼠是全身覆盖黑色皮毛，上面带有藏青色斜纹的宝可梦。牠的面部呈白色，而高翘的鼻子末端呈粉红色。牠拥有一双比脚掌还大的手掌，其末端由外向内成弧状，分成三只尖锐的白色利爪。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 85,
+      "defense": 40,
+      "specialAttack": 30,
+      "specialDefense": 45,
+      "speed": 68
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 328
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "在地底挖掘前进的速度高达时速５０公里以上，能和在地上行驶的汽车一决高下。",
+        "zhHant": "在地底挖掘前進的速度能達時速５０公里以上，足以和在地上行駛的車子並駕齊驅。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "将双掌上的爪子并拢，并让身体高速旋转的话，就会以迅猛的速度在地里前进。",
+        "zhHant": "只要將兩手的爪子疊在一起，並高速旋轉身體，便能以驚人的速度在地底前進。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "通过让身体旋转，就能保持５０公里的时速笔直地掘入地面前进。",
+        "zhHant": "透過讓身體旋轉，能夠維持時速５０公里的速度，筆直挖掘地面前進。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "将双掌上的爪子并拢，并让身体高速旋转的话，就会以迅猛的速度在地里前进。",
+        "zhHant": "只要將兩手的爪子疊在一起，並高速旋轉身體，便能以驚人的速度在地底前進。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "通过让身体旋转，就能保持５０公里的时速笔直地掘入地面前进。",
+        "zhHant": "透過讓身體旋轉，能夠維持時速５０公里的速度，筆直挖掘地面前進。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "将双掌上的爪子并拢，并让身体高速旋转的话，就会以迅猛的速度在地里前进。",
+        "zhHant": "只要將兩手的爪子疊在一起，並高速旋轉身體，便能以驚人的速度在地底前進。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "通过让身体旋转，就能保持５０公里的时速笔直地掘入地面前进。",
+        "zhHant": "透過讓身體旋轉，能夠維持時速５０公里的速度，筆直挖掘地面前進。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会将双掌上的爪子并拢，并让身体高速旋转，瞄准猎物冲过去。",
+        "zhHant": "會將雙掌上的爪子併攏，並讓身體高速旋轉，瞄準獵物衝過去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会用爪子在地底挖掘前进。一些农民因为担心它会因此糟蹋蔬菜而讨厌它。",
+        "zhHant": "會用爪子在地底挖掘前進。一些農民因為擔心牠會因此糟蹋蔬菜而討厭牠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "在地底挖掘前进的速度高达时速５０公里以上，能和在地上行驶的汽车一决高下。",
+        "zhHant": "在地底挖掘前進的速度能達時速５０公里以上，足以和在地上行駛的車子並駕齊驅。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "将双掌上的爪子并拢，并让身体高速旋转的话，就会以迅猛的速度在地里前进。",
+        "zhHant": "只要將兩手的爪子疊在一起，並高速旋轉身體，便能以驚人的速度在地底前進。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "通过让身体旋转，就能保持５０公里的时速笔直地掘入地面前进。",
+        "zhHant": "透過讓身體旋轉，能夠維持時速５０公里的速度，筆直挖掘地面前進。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "螺钉地鼠",
+        "sprite": "529Drilbur",
+        "types": [
+          "ground"
+        ],
+        "typeNames": [
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "龙头地鼠",
+        "sprite": "530Excadrill",
+        "types": [
+          "ground",
+          "steel"
+        ],
+        "typeNames": [
+          "地面",
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 31,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "529Drilbur Dream.png",
+    "529Drilbur Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 85,
+      "defense": 40,
+      "specialAttack": 30,
+      "specialDefense": 45,
+      "speed": 68
+    },
+    "baseStatTotal": 328,
+    "abilityPool": [
+      "拨沙",
+      "沙之力",
+      "破格"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "螺钉地鼠",
+    "sourceName": "0529-drilbur.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

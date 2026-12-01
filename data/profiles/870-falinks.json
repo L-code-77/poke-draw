@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "falinks",
+  "nationalDex": 870,
+  "pageTitle": "列阵兵",
+  "names": {
+    "zh": "列陣兵",
+    "ja": "タイレーツ",
+    "en": "Falinks"
+  },
+  "category": "阵形宝可梦",
+  "types": [
+    "fighting"
+  ],
+  "typeNames": [
+    "格斗"
+  ],
+  "heightM": 3,
+  "weightKg": 62,
+  "abilities": [
+    {
+      "name": "战斗盔甲",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "不服输",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "妖精",
+    "矿物"
+  ],
+  "catchRate": 45,
+  "baseExperience": 165,
+  "eggCycles": 25,
+  "genderCode": 255,
+  "color": "黄",
+  "summary": "列阵兵是6只为一体的宝可梦。单独的列阵兵身体为黑色球形，有两条粗壮的腿。它们身上覆盖着金色铠甲，外形类似古罗马头盔。它们双手持有两个小圆盾，头头的圆盾上有缺角且额前多一个金色尖角。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 100,
+      "defense": 100,
+      "specialAttack": 70,
+      "specialDefense": 60,
+      "speed": 75
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 470
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "列阵兵由１个头头和５个跟班组成。头头的命令不可违抗。",
+        "zhHant": "列陣兵由１個頭頭和５個跟班組成。頭頭的命令不可違抗。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "６只为一体的宝可梦。惯于团队行动，会一边变换阵形一边战斗。",
+        "zhHant": "６隻為一體的寶可夢。慣於團隊行動，會一邊變換陣形一邊戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "站在最前方下达指令的头头是６只里边最强最聪明的。",
+        "zhHant": "站在最前面下達指示的頭頭是６隻裡面最強最聰明的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "被称为头头的队长会用可伸缩的角做出变换阵型的指令。",
+        "zhHant": "被稱為頭頭的隊長會用可伸縮的角做出變換陣形的指令。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "列阵兵由１个头头和５个跟班组成。头头的命令不可违抗。",
+        "zhHant": "列陣兵由１個頭頭和５個跟班組成。頭頭的命令不可違抗。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "列阵兵",
+        "sprite": "870Falinks",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "870Falinks.png",
+    "870Falinks-Mega.png",
+    "870Falinks Dream.png",
+    "870Falinks Dream 1.png",
+    "870Falinks Dream 2.png",
+    "870Falinks Dream 3.png",
+    "870Falinks Dream 4.png",
+    "870Falinks Dream 5.png",
+    "870Falinks Dream 6.png",
+    "870Falinks-Mega Dream.png",
+    "870Falinks-Mega Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 100,
+      "defense": 100,
+      "specialAttack": 70,
+      "specialDefense": 60,
+      "speed": 75
+    },
+    "baseStatTotal": 470,
+    "abilityPool": [
+      "战斗盔甲",
+      "不服输"
+    ],
+    "speciesTags": [
+      "mega-evolution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "列阵兵",
+    "sourceName": "0870-falinks.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "archeops",
+  "nationalDex": 567,
+  "pageTitle": "始祖大鸟",
+  "names": {
+    "zh": "始祖大鳥",
+    "ja": "アーケオス",
+    "en": "Archeops"
+  },
+  "category": "远古鸟宝可梦",
+  "types": [
+    "rock",
+    "flying"
+  ],
+  "typeNames": [
+    "岩石",
+    "飞行"
+  ],
+  "heightM": 1.4,
+  "weightKg": 32,
+  "abilities": [
+    {
+      "name": "软弱",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行",
+    "水中3"
+  ],
+  "catchRate": 45,
+  "baseExperience": 177,
+  "eggCycles": 30,
+  "genderCode": 31,
+  "color": "黄",
+  "summary": "始祖大鸟身体主要以红、黄、蓝和少许的青色组成。牠从头背部直到颈背部都有青色的条状皮肤，正面则面是红色的，牠的颈部有一撮尖尖的黄色羽毛。牠的腹部是黄色的，巨大的翅膀是由黄色与末端的蓝色组成的。牠四肢都有三个锐利的爪子，在他腿部的位置的羽毛分别有青色与蓝色。牠也拥有一条长长的、红色的条状尾巴，尾巴末端的蓝色羽毛排列成五角星的样子。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 140,
+      "defense": 65,
+      "specialAttack": 112,
+      "specialDefense": 65,
+      "speed": 110
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 567
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "在地面上助跑一阵后就会飞起来。拥有与伙伴合作捕猎的智商。",
+        "zhHant": "在地面助跑後起飛。有著與夥伴合作打獵的智商。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "比起飞行，跑步更在行。以不输给汽车的速度四处奔走捕捉猎物。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "比起飞行，更擅长奔跑。以时速４０公里飞奔的势头朝着天空展翅飞翔。",
+        "zhHant": "比起飛行更擅於奔跑。以時速４０公里奔跑，然後趁勢向天空展翅飛翔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "在地面上助跑一阵后就会飞起来。拥有与伙伴合作捕猎的智商。",
+        "zhHant": "在地面助跑後起飛。有著與夥伴合作打獵的智商。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "比起飞行，更擅长奔跑。以时速４０公里飞奔的势头朝着天空展翅飞翔。",
+        "zhHant": "比起飛行更擅於奔跑。以時速４０公里奔跑，然後趁勢向天空展翅飛翔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "在地面上助跑一阵后就会飞起来。拥有与伙伴合作捕猎的智商。",
+        "zhHant": "在地面助跑後起飛。有著與夥伴合作打獵的智商。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "比起飞行，更擅长奔跑。以时速４０公里飞奔的势头朝着天空展翅飞翔。",
+        "zhHant": "比起飛行更擅於奔跑。以時速４０公里奔跑，然後趁勢向天空展翅飛翔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "好像也会飞行，但主要是在地上四处飞奔。平均时速达到４０公里。",
+        "zhHant": "好像也懂得飛行，但主要是在地上四處飛奔。平均時速達到４０公里。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "成群结队进行捕猎。将猎物追到无路可逃时，其他伙伴就会从空中发动突袭。",
+        "zhHant": "會成群結隊進行捕獵。將獵物追到無路可逃時，其他夥伴便會從空中突然發動襲擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "古代的宝可梦。因为羽毛很细，所以如果不是熟练的匠人，就会复原失败。",
+        "zhHant": "古代的寶可夢。因為羽毛很細，若不是由熟練的師傅來動手，就無法成功復原。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "据说是鸟宝可梦的祖先。挥动翅膀的肌肉还很弱，必须助跑才能飞起来。",
+        "zhHant": "據說是鳥寶可夢的祖先。用來振翅的肌肉還很弱，必須靠助跑才能飛起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会为了飞翔而助跑。助跑的距离大约为４公里，跑步的速度为每小时４０公里。",
+        "zhHant": "必須靠助跑才能飛起來。助跑的距離大約是４公里，奔跑的速度是時速４０公里。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "虽然也会飞行，但是似乎更擅长在地面上捕捉猎物。",
+        "zhHant": "雖然能夠飛行，但牠似乎更擅於在地上捕捉獵物。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "始祖小鸟",
+        "sprite": "566Archen",
+        "types": [
+          "rock",
+          "flying"
+        ],
+        "typeNames": [
+          "岩石",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "始祖大鸟",
+        "sprite": "567Archeops",
+        "types": [
+          "rock",
+          "flying"
+        ],
+        "typeNames": [
+          "岩石",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 37,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "567Archeops Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 140,
+      "defense": 65,
+      "specialAttack": 112,
+      "specialDefense": 65,
+      "speed": 110
+    },
+    "baseStatTotal": 567,
+    "abilityPool": [
+      "软弱"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "始祖大鸟",
+    "sourceName": "0567-archeops.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

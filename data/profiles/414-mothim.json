@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "mothim",
+  "nationalDex": 414,
+  "pageTitle": "绅士蛾",
+  "names": {
+    "zh": "绅士蛾",
+    "ja": "ガーメイル",
+    "en": "Mothim"
+  },
+  "category": "蓑衣蛾宝可梦",
+  "types": [
+    "bug",
+    "flying"
+  ],
+  "typeNames": [
+    "虫",
+    "飞行"
+  ],
+  "heightM": 0.9,
+  "weightKg": 23.3,
+  "abilities": [
+    {
+      "name": "虫之预感",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "有色眼镜",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 45,
+  "baseExperience": 159,
+  "eggCycles": 15,
+  "genderCode": 0,
+  "color": "黄",
+  "summary": "绅士蛾身體基本上是黑色的，腹部有一條橙色的間條。它的眼睛是橙色的，兩只眼睛中間由細到粗延伸出一條白色的觸角，触角顶端也是橙色的。它擁有一對翅膀，上面一半的翅膀有三條突出的東西，下面一半的翅膀則有兩條突出的東西。绅士蛾只有雄性，与它对应的雌性宝可梦是结草贵妇。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 94,
+      "defense": 50,
+      "specialAttack": 94,
+      "specialDefense": 50,
+      "speed": 66
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 424
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "非常喜欢吃花蜜。会抢夺三蜜蜂采集到的蜜，然后自己吃掉。",
+        "zhHant": "非常愛吃花蜜。會搶奪三蜜蜂採集到的花蜜，然後自己吃掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "没有固定的住处。为了寻找爱吃的花蜜，它会不停地飞过山野。",
+        "zhHant": "沒有固定的巢穴。為了尋找最愛吃的花蜜，會在山野中不斷飛行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "很喜欢花蜜，但是从不自己采集，而老是想着从三蜜蜂那里夺取。"
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "深夜里很活跃地飞来飞去，从睡着的三蜜蜂的巢穴里抢夺蜂蜜后逃走。",
+        "zhHant": "夜裡會活躍地飛來飛去，從睡著的三蜜蜂的巢穴裡搶奪蜂蜜後逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "很喜欢花蜜，但是从不自己采集，而老是想着从三蜜蜂那里夺取。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "很喜欢花蜜，但是从不自己采集，而老是想着从三蜜蜂那里夺取。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "非常喜欢吃花蜜。会抢夺三蜜蜂采集到的蜜，然后自己吃掉。",
+        "zhHant": "非常愛吃花蜜。會搶奪三蜜蜂採集到的花蜜，然後自己吃掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "深夜里很活跃地飞来飞去，从睡着的三蜜蜂的巢穴里抢夺蜂蜜后逃走。",
+        "zhHant": "夜裡會活躍地飛來飛去，從睡著的三蜜蜂的巢穴裡搶奪蜂蜜後逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "非常喜欢吃花蜜。会抢夺三蜜蜂采集到的蜜，然后自己吃掉。",
+        "zhHant": "非常愛吃花蜜。會搶奪三蜜蜂採集到的花蜜，然後自己吃掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "深夜里很活跃地飞来飞去，从睡着的三蜜蜂的巢穴里抢夺蜂蜜后逃走。",
+        "zhHant": "夜裡會活躍地飛來飛去，從睡著的三蜜蜂的巢穴裡搶奪蜂蜜後逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "非常喜欢吃花蜜。会抢夺三蜜蜂采集到的蜜，然后自己吃掉。",
+        "zhHant": "非常愛吃花蜜。會搶奪三蜜蜂採集到的花蜜，然後自己吃掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "没有固定的住处。为了寻找爱吃的花蜜，它会不停地飞过山野。",
+        "zhHant": "沒有固定的巢穴。為了尋找最愛吃的花蜜，會在山野中不斷飛行。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "拍动翅膀时会洒下银灰色的鳞粉。虽然观察结果显示其主食是花蜜，但却很少在花田看见它们。",
+        "zhHant": "拍動翅膀時會灑下銀灰色的鱗粉。雖然觀察結果顯示其主食是花蜜，但卻很少在花田看見牠們。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "结草儿",
+        "sprite": "412Burmy",
+        "types": [
+          "bug"
+        ],
+        "typeNames": [
+          "虫"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "绅士蛾",
+        "sprite": "414Mothim",
+        "types": [
+          "bug",
+          "flying"
+        ],
+        "typeNames": [
+          "虫",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "414Mothim Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 94,
+      "defense": 50,
+      "specialAttack": 94,
+      "specialDefense": 50,
+      "speed": 66
+    },
+    "baseStatTotal": 424,
+    "abilityPool": [
+      "虫之预感",
+      "有色眼镜"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "绅士蛾",
+    "sourceName": "0414-mothim.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

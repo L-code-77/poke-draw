@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "gothitelle",
+  "nationalDex": 576,
+  "pageTitle": "哥德小姐",
+  "names": {
+    "zh": "哥德小姐",
+    "ja": "ゴチルゼル",
+    "en": "Gothitelle"
+  },
+  "category": "天体宝可梦",
+  "types": [
+    "psychic"
+  ],
+  "typeNames": [
+    "超能力"
+  ],
+  "heightM": 1.5,
+  "weightKg": 44,
+  "abilities": [
+    {
+      "name": "察觉",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "好勝",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "踩影",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "人型"
+  ],
+  "catchRate": 50,
+  "baseExperience": 221,
+  "eggCycles": 20,
+  "genderCode": 191,
+  "color": "紫",
+  "summary": "哥德小姐身体大部分由黑色组成，蓝色的瞳孔，紅色的嘴巴，紫色的臉頰，头两旁扩张出了八个圆盘状如髮髻的結構。牠头上突出的角后有一个白色的蝴蝶结，身上穿着黑色的类似圣诞树的裙子，裙子上分别有四个白色的蝴蝶结。牠的手掌和脸一样呈紫色，并且戴有白色的手镯。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 55,
+      "defense": 95,
+      "specialAttack": 95,
+      "specialDefense": 110,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 490
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "受强大的精神力量的影响，哥德小姐周围的空间会扭曲，数万光年之外的星空也能映照出来。",
+        "zhHant": "由於強烈精神力量的影響，歌德小姐周圍的空間會扭曲，映照出幾萬光年遠的星空。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "拥有根据星星的分布和动向来预知未来的能力。训练家的寿命也能看见。",
+        "zhHant": "有著透過星星的分布及動向預知未來的能力。也能看見訓練家的壽命。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "从星星的运动中预知未来。知道了训练家的寿命时会发出悲痛的叫声。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "受强大的精神力量的影响，哥德小姐周围的空间会扭曲，数万光年之外的星空也能映照出来。",
+        "zhHant": "由於強烈精神力量的影響，哥德小姐周圍的空間會扭曲，映照出幾萬光年遠的星空。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "拥有根据星星的分布和动向来预知未来的能力。训练家的寿命也能看见。",
+        "zhHant": "有著透過星星的分布及動向預知未來的能力。也能看見訓練家的壽命。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "受强大的精神力量的影响，哥德小姐周围的空间会扭曲，数万光年之外的星空也能映照出来。",
+        "zhHant": "由於強烈精神力量的影響，哥德小姐周圍的空間會扭曲，映照出幾萬光年遠的星空。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "拥有根据星星的分布和动向来预知未来的能力。训练家的寿命也能看见。",
+        "zhHant": "有著透過星星的分布及動向預知未來的能力。也能看見訓練家的壽命。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "根据星星的动向预知未来。虽然拥有强大的精神力量，但生性并不喜好纷争。",
+        "zhHant": "根據星星的動向預知未來。雖然擁有強大的精神力量，但生性並不喜好紛爭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "从哥德小姐那里看到了自己下场的恶人在那之后便销声匿迹了。",
+        "zhHant": "從哥德小姐那裡看到了自己下場的惡人在那之後便銷聲匿跡了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "释放强大的精神力量，让对手陷入宇宙终结的梦境。内容似乎既虚幻又美丽。",
+        "zhHant": "會釋放出精神力量，讓對手夢見宇宙終結的夢。內容似乎既虛幻又美麗。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会眺望星星来预知未来。总是摆出看似冷淡的态度，是因为它知道万物的终结。",
+        "zhHant": "會凝望星星預知未來。總是擺著看似冷淡的態度，是因為牠知道萬物的結局。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "哥德宝宝",
+        "sprite": "574Gothita",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "哥德小童",
+        "sprite": "575Gothorita",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "哥德小姐",
+        "sprite": "576Gothitelle",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 41,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "576Gothitelle Dream.png",
+    "576Gothitelle Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 55,
+      "defense": 95,
+      "specialAttack": 95,
+      "specialDefense": 110,
+      "speed": 65
+    },
+    "baseStatTotal": 490,
+    "abilityPool": [
+      "察觉",
+      "好勝",
+      "踩影"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "哥德小姐",
+    "sourceName": "0576-gothitelle.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

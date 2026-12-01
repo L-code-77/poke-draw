@@ -1,0 +1,318 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "hitmonchan",
+  "nationalDex": 107,
+  "pageTitle": "快拳郎",
+  "names": {
+    "zh": "快拳郎",
+    "ja": "エビワラー",
+    "en": "Hitmonchan"
+  },
+  "category": "拳击宝可梦",
+  "types": [
+    "fighting"
+  ],
+  "typeNames": [
+    "格斗"
+  ],
+  "heightM": 1.4,
+  "weightKg": 50.2,
+  "abilities": [
+    {
+      "name": "锐利目光",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "铁拳",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "精神力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "人型"
+  ],
+  "catchRate": 45,
+  "baseExperience": 140,
+  "eggCycles": 25,
+  "genderCode": 0,
+  "color": "褐",
+  "summary": "快拳郎穿着淡紫色的武士盔甲，身体是褐色的，头部生出了片状的头发。它还戴着拳击比赛的红色拳套，脚则是淡紫色的。快拳郎只有雄性，没有与它对应的雌性宝可梦。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 105,
+      "defense": 79,
+      "specialAttack": 35,
+      "specialDefense": 110,
+      "speed": 76
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 455
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "身上附有职业拳击手之魂。拳速比高铁还快。",
+        "zhHant": "身上附著職業拳擊手的靈魂。出拳的速度比高鐵還快。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "你以为它站着不动，是因为它闪电般的拳头快到令人看不清。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "它的拳击好似钻头一般！在它的攻击之下，哪怕是水泥墙也会被钻出洞来。",
+        "zhHant": "牠的拳擊就像是鑽頭！在牠的攻擊之下，即使是水泥牆也會被鑽出洞來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "打出的拳击甚至能劈开空气。但攻击３分钟后，它似乎就会想休息一下。",
+        "zhHant": "打出的拳擊甚至能劈開空氣。但連續攻擊３分鐘後，牠似乎就會想休息一下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "使出的拳击能劈开空气。出拳的速度极为迅速，即使只是擦过都会造成灼伤。",
+        "zhHant": "使出的拳擊能劈開空氣。出拳的速度極為迅速，即便只是擦過都會造成灼傷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "为了可以把任何种类的拳都提高威力，一边旋转着一边出拳。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "快拳郎有着不屈之心，永远不会气馁。据说在它体内寄宿着以世界冠军为目标的拳击手的灵魂。",
+        "zhHant": "快拳郎身上據說寄宿著以成為世界冠軍為目標的拳擊手的靈魂。不屈不撓的牠永遠不會認輸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "身上附有职业拳击手之魂。拳速比高铁还快。",
+        "zhHant": "身上附著職業拳擊手的靈魂。出拳的速度比高鐵還快。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "你以为它站着不动，是因为它闪电般的拳头快到令人看不清。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "会扭转着手臂出拳，就连混凝土也能打碎。每战斗３分钟就要休息一下。",
+        "zhHant": "會扭轉著手臂出拳，拳擊威力連水泥也能粉碎。每戰鬥３分鐘就要休息一下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "打出的拳击甚至能劈开空气。但攻击３分钟后，它似乎就会想休息一下。",
+        "zhHant": "打出的拳擊甚至能劈開空氣。但連續攻擊３分鐘後，牠似乎就會想休息一下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "使出的拳击能劈开空气。出拳的速度极为迅速，即使只是擦过都会造成灼伤。",
+        "zhHant": "使出的拳擊能劈開空氣。出拳的速度極為迅速，即便只是擦過都會造成灼傷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会扭转着手臂出拳，就连混凝土也能打碎。每战斗３分钟就要休息一下。",
+        "zhHant": "會扭轉著手臂出拳，拳擊威力連水泥也能粉碎。每戰鬥３分鐘就要休息一下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会扭转着手臂出拳，就连混凝土也能打碎。每战斗３分钟就要休息一下。",
+        "zhHant": "會扭轉著手臂出拳，拳擊威力連水泥也能粉碎。每戰鬥３分鐘就要休息一下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会扭转着手臂出拳，就连混凝土也能打碎。每战斗３分钟就要休息一下。",
+        "zhHant": "會扭轉著手臂出拳，拳擊威力連水泥也能粉碎。每戰鬥３分鐘就要休息一下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "身上附有职业拳击手之魂。拳速比高铁还快。",
+        "zhHant": "身上附著職業拳擊手的靈魂。出拳的速度比高鐵還快。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "快拳郎有着不屈之心，永远不会气馁。据说在它体内寄宿着以世界冠军为目标的拳击手的灵魂。",
+        "zhHant": "快拳郎身上據說寄宿著以成為世界冠軍為目標的拳擊手的靈魂。不屈不撓的牠永遠不會認輸。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "它的拳击好似钻头一般！在它的攻击之下，哪怕是水泥墙也会被钻出洞来。",
+        "zhHant": "牠的拳擊就像是鑽頭！在牠的攻擊之下，即使是水泥牆也會被鑽出洞來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "使出的拳击能劈开空气。出拳的速度极为迅速，即使只是擦过都会造成灼伤。",
+        "zhHant": "使出的拳擊能劈開空氣。出拳的速度極為迅速，即便只是擦過都會造成灼傷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "打出的拳击甚至能劈开空气。但攻击３分钟后，它似乎就会想休息一下。",
+        "zhHant": "打出的拳擊甚至能劈開空氣。但連續攻擊３分鐘後，牠似乎就會想休息一下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会扭转着手臂出拳，就连混凝土也能打碎。每战斗３分钟就要休息一下。",
+        "zhHant": "會扭轉著手臂出拳，拳擊威力連水泥也能粉碎。每戰鬥３分鐘就要休息一下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会用左右组合拳把敌人逼入绝境，再使出时速５００公里的直拳一口气打败对手。",
+        "zhHant": "會左右使出組合拳把敵手逼入絕境，再以時速高達５００公里的直拳一口氣打倒對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "整个拳头都是肌肉。每隔３分钟就要休息一下来调整呼吸和情绪。",
+        "zhHant": "整個拳頭都是肌肉。每隔３分鐘就會休息一下，調整自己的呼吸與心情。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Baby",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "无畏小子",
+        "sprite": "236Tyrogue",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "快拳郎",
+        "sprite": "107Hitmonchan",
+        "types": [
+          "fighting"
+        ],
+        "typeNames": [
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "107Hitmonchan Dream.png",
+    "107Hitmonchan Dream 2.png",
+    "107Hitmonchan Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 105,
+      "defense": 79,
+      "specialAttack": 35,
+      "specialDefense": 110,
+      "speed": 76
+    },
+    "baseStatTotal": 455,
+    "abilityPool": [
+      "锐利目光",
+      "铁拳",
+      "精神力"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "快拳郎",
+    "sourceName": "0107-hitmonchan.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

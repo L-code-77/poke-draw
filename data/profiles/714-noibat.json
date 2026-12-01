@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "noibat",
+  "nationalDex": 714,
+  "pageTitle": "嗡蝠",
+  "names": {
+    "zh": "嗡蝠",
+    "ja": "オンバット",
+    "en": "Noibat"
+  },
+  "category": "音波宝可梦",
+  "types": [
+    "flying",
+    "dragon"
+  ],
+  "typeNames": [
+    "飛行",
+    "龍"
+  ],
+  "heightM": 0.5,
+  "weightKg": 8,
+  "abilities": [
+    {
+      "name": "察觉",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "穿透",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "心灵感应",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行",
+    "龙"
+  ],
+  "catchRate": 190,
+  "baseExperience": 49,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "嗡蝠类似紫色的蝙蝠，它有着蝙蝠一样的翅膀，也有着比较灵敏的耳朵，不过嗡蝠有类似一些爬行类的特征，它头上的耳朵甚至比头还要大，且耳朵分为很多层结构，眼睛中间有着显眼的花纹。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 30,
+      "defense": 35,
+      "specialAttack": 45,
+      "specialDefense": 40,
+      "speed": 55
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 245
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "在一片漆黑的洞窟里生活。从大大的耳朵里发射出２０万赫兹的超音波。",
+        "zhHant": "生活在漆黑的洞窟。從大大的耳朵裡發出２０萬赫茲的超音波。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "如果被２０万赫兹的超音波照到，连强壮的摔角手也会头晕目眩，无法站立。",
+        "zhHant": "在２０萬赫茲的超音波下，就連強壯的摔角手也會頭昏眼花，沒辦法好好站著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "在一片漆黑的洞窟里生活。从大大的耳朵里发射出２０万赫兹的超音波。",
+        "zhHant": "生活在漆黑的洞窟。從大大的耳朵裡發出２０萬赫茲的超音波。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "如果被２０万赫兹的超音波照到，连强壮的摔角手也会头晕目眩，无法站立。",
+        "zhHant": "在２０萬赫茲的超音波下，就連強壯的摔角手也會頭昏眼花，沒辦法好好站著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "喜欢吃水果。会用超音波击中水果，然后只挑选出已成熟的来食用，是个美食家。",
+        "zhHant": "喜歡吃水果。是個美食家，會對水果發射超音波，從中挑選出成熟的果實來吃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "寻找作为食物的水果，四处飞翔。能用超音波判断水果熟了没有。",
+        "zhHant": "為了尋找能當食物的水果而四處飛翔。能用超音波判斷水果是否已成熟。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "到了太阳落山时，它便会离开居住的洞窟四处飞行，用超音波寻找熟透的果实。",
+        "zhHant": "每到太陽下山時，牠便會離開居住的洞窟四處飛行，用超音波尋找熟透的果實。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "可以控制所有频率的音波。就算是体型巨大的宝可梦，也对它的超音波束手无策。",
+        "zhHant": "可以控制所有頻率的音波。就算是體型巨大的寶可夢，也對牠的超音波束手無策。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "从大大的耳朵发出超音波，寻找水果来填饱肚子。会把啃果虫错认为食物。",
+        "zhHant": "從大大的耳朵發出超音波，尋找水果來填飽肚子。會把啃果蟲誤認成食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "可以自由自在地改变音波的频率。最高能够发出２０万赫兹的超音波。",
+        "zhHant": "可以自由自在地改變音波的頻率。最高能夠發出２０萬赫茲的超音波。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "如果被２０万赫兹的超音波照到，连强壮的摔角手也会头晕目眩，无法站立。",
+        "zhHant": "在２０萬赫茲的超音波下，就連強壯的摔角手也會頭昏眼花，沒辦法好好站著。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "嗡蝠",
+        "sprite": "714Noibat",
+        "types": [
+          "flying",
+          "dragon"
+        ],
+        "typeNames": [
+          "飞行",
+          "龙"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "音波龙",
+        "sprite": "715Noivern",
+        "types": [
+          "flying",
+          "dragon"
+        ],
+        "typeNames": [
+          "飞行",
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 48,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "714Noibat Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 30,
+      "defense": 35,
+      "specialAttack": 45,
+      "specialDefense": 40,
+      "speed": 55
+    },
+    "baseStatTotal": 245,
+    "abilityPool": [
+      "察觉",
+      "穿透",
+      "心灵感应"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "嗡蝠",
+    "sourceName": "0714-noibat.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

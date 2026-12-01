@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "iron-boulder",
+  "nationalDex": 1022,
+  "pageTitle": "铁磐岩",
+  "names": {
+    "zh": "鐵磐岩",
+    "ja": "テツノイワオ",
+    "en": "Iron Boulder"
+  },
+  "category": "悖谬宝可梦",
+  "types": [
+    "rock",
+    "psychic"
+  ],
+  "typeNames": [
+    "岩石",
+    "超能力"
+  ],
+  "heightM": 1.5,
+  "weightKg": 162.5,
+  "abilities": [
+    {
+      "name": "夸克充能",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 10,
+  "baseExperience": null,
+  "eggCycles": null,
+  "genderCode": 255,
+  "color": "灰",
+  "summary": "被认为是金属质地的身体是这种宝可梦的特征。长在头上的角的发光部分形状大变，就像是左右相连的圆形刃器。它与可疑的杂志中提到的由邪恶组织改造代拉基翁而成的宝可梦很相似，而真相并没有定论。",
+  "baseStats": {
+    "values": {
+      "hp": 90,
+      "attack": 120,
+      "defense": 80,
+      "specialAttack": 68,
+      "specialDefense": 108,
+      "speed": 124
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 590
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "与可疑杂志中提到的由邪恶组织改造代拉基翁而成的宝可梦长得很相似。",
+        "zhHant": "與可疑的雜誌當成被邪惡組織改造的代拉基翁來報導的寶可夢很相似。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "身体似乎是金属质地。名字来自古书中所记载的神秘物体。",
+        "zhHant": "身體似乎是由金屬構成。牠的名字來自記載於古老書籍裡的神秘物體。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "铁磐岩",
+        "sprite": "1022Iron Boulder",
+        "types": [
+          "rock",
+          "psychic"
+        ],
+        "typeNames": [
+          "岩石",
+          "超能力"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "1022Iron Boulder Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 90,
+      "attack": 120,
+      "defense": 80,
+      "specialAttack": 68,
+      "specialDefense": 108,
+      "speed": 124
+    },
+    "baseStatTotal": 590,
+    "abilityPool": [
+      "夸克充能"
+    ],
+    "speciesTags": [
+      "paradox"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "铁磐岩",
+    "sourceName": "1022-iron-boulder.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

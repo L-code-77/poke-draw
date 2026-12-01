@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "electrike",
+  "nationalDex": 309,
+  "pageTitle": "落雷兽",
+  "names": {
+    "zh": "落雷兽",
+    "ja": "ラクライ",
+    "en": "Electrike"
+  },
+  "category": "闪电宝可梦",
+  "types": [
+    "electric"
+  ],
+  "typeNames": [
+    "电"
+  ],
+  "heightM": 0.6,
+  "weightKg": 15.2,
+  "abilities": [
+    {
+      "name": "静电",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "避雷针",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "负电",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 120,
+  "baseExperience": 104,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "落雷兽看起来就像是一只小型的犬类。牠身上有黄色的花纹，头部较宽大，有三片凸出的冠部部位，它有着四个尖锐的牙齿。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 40,
+      "specialAttack": 65,
+      "specialDefense": 40,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 295
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "长长的体毛中积蓄着电。会用电流刺激脚部的肌肉，以此产生强大的瞬间爆发力。",
+        "zhHant": "長長的體毛中積蓄著電力。會用電流刺激腿部的肌肉，藉此產生強大的瞬間爆發力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "能以眼睛无法看清的速度奔跑的宝可梦。会通过摩擦空气产生电，并将其储存在全身的体毛中。",
+        "zhHant": "能以肉眼無法看清的速度奔跑的寶可夢。會透過空氣的摩擦產生電流，並積蓄在全身的體毛中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "能籍由与空气摩擦来产生电力。尤其是在空气干燥的季节里，全身更会激烈地散发出火花。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "会使用体毛中积蓄的电来刺激肌肉，并以此来提高自己的瞬间爆发力。",
+        "zhHant": "會用積蓄在體毛中的電力來刺激自己的肌肉，藉此提高瞬間爆發力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "会在体毛中储存静电。在空气干燥的季节会从全身散发出火花。",
+        "zhHant": "會在體毛中儲存靜電。在空氣乾燥的季節會從全身散發出火花。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会使用体毛中积蓄的电来刺激肌肉，并以此来提高自己的瞬间爆发力。",
+        "zhHant": "會用積蓄在體毛中的電力來刺激自己的肌肉，藉此提高瞬間爆發力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "会将静电储存在体毛中进行放电。暴风雨临近时，会从全身散发出火花。",
+        "zhHant": "會將靜電積蓄在體毛中後放電。當暴風雨來臨前，會從全身冒出火花。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会使用体毛中积蓄的电来刺激肌肉，并以此来提高自己的瞬间爆发力。",
+        "zhHant": "會用積蓄在體毛中的電力來刺激自己的肌肉，藉此提高瞬間爆發力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会使用体毛中积蓄的电来刺激肌肉，并以此来提高自己的瞬间爆发力。",
+        "zhHant": "會用積蓄在體毛中的電力來刺激自己的肌肉，藉此提高瞬間爆發力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会将静电储存在体毛中进行放电。暴风雨临近时，会从全身散发出火花。",
+        "zhHant": "會將靜電積蓄在體毛中後放電。當暴風雨來臨前，會從全身冒出火花。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "长长的体毛中积蓄着电。会用电流刺激脚部的肌肉，以此产生强大的瞬间爆发力。",
+        "zhHant": "長長的體毛中積蓄著電力。會用電流刺激腿部的肌肉，藉此產生強大的瞬間爆發力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "能以眼睛无法看清的速度奔跑的宝可梦。会通过摩擦空气产生电，并将其储存在全身的体毛中。",
+        "zhHant": "能以肉眼無法看清的速度奔跑的寶可夢。會透過空氣的摩擦產生電流，並積蓄在全身的體毛中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "通过空气与体毛的摩擦产生静电。落雷兽如果奔跑，会发出噼里啪啦的声音。",
+        "zhHant": "會透過空氣和體毛的摩擦來產生靜電。落雷獸奔跑時會發出劈哩啪啦的聲音。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "长长的体毛，通过摩擦在全身储存静电。是以速度为傲的宝可梦。",
+        "zhHant": "會讓長長的體毛互相摩擦，藉此在全身儲存靜電。是種以速度為傲的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会将静电储存在体毛中进行放电。暴风雨临近时，会从全身散发出火花。",
+        "zhHant": "會將靜電積蓄在體毛中後放電。當暴風雨來臨前，會從全身冒出火花。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会在体毛中储存静电。在空气干燥的季节会从全身散发出火花。",
+        "zhHant": "會在體毛中儲存靜電。在空氣乾燥的季節會從全身散發出火花。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会使用体毛中积蓄的电来刺激肌肉，并以此来提高自己的瞬间爆发力。",
+        "zhHant": "會用積蓄在體毛中的電力來刺激自己的肌肉，藉此提高瞬間爆發力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会将静电储存在体毛中进行放电。暴风雨临近时，会从全身散发出火花。",
+        "zhHant": "會將靜電積蓄在體毛中後放電。當暴風雨來臨前，會從全身冒出火花。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "落雷兽",
+        "sprite": "309Electrike",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "雷电兽",
+        "sprite": "310Manectric",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 26,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "309Electrike Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 40,
+      "specialAttack": 65,
+      "specialDefense": 40,
+      "speed": 65
+    },
+    "baseStatTotal": 295,
+    "abilityPool": [
+      "静电",
+      "避雷针",
+      "负电"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "落雷兽",
+    "sourceName": "0309-electrike.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

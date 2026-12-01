@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "mr-rime",
+  "nationalDex": 866,
+  "pageTitle": "踏冰人偶",
+  "names": {
+    "zh": "踏冰人偶",
+    "ja": "バリコオル",
+    "en": "Mr. Rime"
+  },
+  "category": "喜剧演员宝可梦",
+  "types": [
+    "ice",
+    "psychic"
+  ],
+  "typeNames": [
+    "冰",
+    "超能力"
+  ],
+  "heightM": 1.5,
+  "weightKg": 58.2,
+  "abilities": [
+    {
+      "name": "蹒跚",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "除障",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "冰冻之躯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "人型"
+  ],
+  "catchRate": 45,
+  "baseExperience": 182,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "踏冰人偶造型如同身穿礼服的绅士，礼帽上的延伸物形似雪花一角，嘴被八字胡盖住，戴着连指手套的手中握着一根冰制成的文明棍，鞋子类似踢踏舞鞋。",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 85,
+      "defense": 75,
+      "specialAttack": 110,
+      "specialDefense": 100,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 520
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "踢踏舞的达人。会挥动手中的冰杖，向观众表演轻快的舞步。",
+        "zhHant": "踢踏舞的達人。會揮動手中的冰杖，向觀眾表演輕快的舞步。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "幽默的动作使它获得了众人的喜爱。能从腹部的图案释放出精神力量。",
+        "zhHant": "幽默的動作使牠獲得了眾人的喜愛。能從腹部的圖案釋放出精神力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "滑稽的舞步是它的绝学。会趁着敌方大笑之际，施以零下２００度的冷气。",
+        "zhHant": "滑稽的舞步是牠的獨門絕活。會趁著敵方在笑的時候，施以零下２００度的寒氣。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Incense",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "魔尼尼",
+        "sprite": "439Mime Jr.",
+        "types": [
+          "psychic",
+          "fairy"
+        ],
+        "typeNames": [
+          "超能力",
+          "妖精"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "魔牆人偶",
+        "sprite": "122Mr. Mime-Galar",
+        "types": [
+          "ice",
+          "psychic"
+        ],
+        "typeNames": [
+          "冰",
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Move",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "踏冰人偶",
+        "sprite": "866Mr. Rime",
+        "types": [
+          "ice",
+          "psychic"
+        ],
+        "typeNames": [
+          "冰",
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 42,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "866Mr. Rime Dream.png",
+    "866Mr. Rime Dream 1.png",
+    "866Mr. Rime Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 85,
+      "defense": 75,
+      "specialAttack": 110,
+      "specialDefense": 100,
+      "speed": 70
+    },
+    "baseStatTotal": 520,
+    "abilityPool": [
+      "蹒跚",
+      "除障",
+      "冰冻之躯"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "踏冰人偶",
+    "sourceName": "0866-mr-rime.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

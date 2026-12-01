@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "clodsire",
+  "nationalDex": 980,
+  "pageTitle": "土王",
+  "names": {
+    "zh": "土王",
+    "ja": "ドオー",
+    "en": "Clodsire"
+  },
+  "category": "刺鱼宝可梦",
+  "types": [
+    "poison",
+    "ground"
+  ],
+  "typeNames": [
+    "毒",
+    "地面"
+  ],
+  "heightM": 1.8,
+  "weightKg": 223,
+  "abilities": [
+    {
+      "name": "毒刺",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "储水",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "纯朴",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "陆上"
+  ],
+  "catchRate": 90,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "土王有肥胖的深褐色身躯，背部的顏色比腹部還深。它有两个黑点一样的眼睛和一张大嘴。它的背部有六個白色的斑點。",
+  "baseStats": {
+    "values": {
+      "hp": 130,
+      "attack": 75,
+      "defense": 60,
+      "specialAttack": 45,
+      "specialDefense": 100,
+      "speed": 20
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 430
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "一旦遭到敌人袭击，就会从躯体伸出粗粗的刺来反击。此招式很危险，需有切断身体的觉悟。",
+        "zhHant": "一旦遭到敵人襲擊，就會從胴體伸出粗壯的刺來反擊。是需有覺悟承受劇痛的危險招式。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "栖息在池塘或沼泽的底部。会让乌波坐在自己背上，然后游着泳把它送到对岸去。",
+        "zhHant": "棲息在池塘和沼澤底部。會讓烏波坐在自己背上，然後游泳送到對岸去。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "乌波",
+        "sprite": "194Wooper-Paldea",
+        "types": [
+          "poison",
+          "ground"
+        ],
+        "typeNames": [
+          "毒",
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "土王",
+        "sprite": "980Clodsire",
+        "types": [
+          "poison",
+          "ground"
+        ],
+        "typeNames": [
+          "毒",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "980Clodsire Dream.png",
+    "980Clodsire Dream 1.png",
+    "980Clodsire Dream 2.png",
+    "980Clodsire Dream 3.png",
+    "980Clodsire Dream 4.png",
+    "980Clodsire Dream 5.png",
+    "980Clodsire Dream 6.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 130,
+      "attack": 75,
+      "defense": 60,
+      "specialAttack": 45,
+      "specialDefense": 100,
+      "speed": 20
+    },
+    "baseStatTotal": 430,
+    "abilityPool": [
+      "毒刺",
+      "储水",
+      "纯朴"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "土王",
+    "sourceName": "0980-clodsire.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

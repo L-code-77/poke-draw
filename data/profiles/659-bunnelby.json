@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "bunnelby",
+  "nationalDex": 659,
+  "pageTitle": "掘掘兔",
+  "names": {
+    "zh": "掘掘兔",
+    "ja": "ホルビー",
+    "en": "Bunnelby"
+  },
+  "category": "挖洞宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 0.4,
+  "weightKg": 5,
+  "abilities": [
+    {
+      "name": "捡拾",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "颊囊",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "大力士",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 255,
+  "baseExperience": 47,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "掘掘兔拥有一双有神的大眼睛和标志性的大门牙。灰色的毛发占身体的大部分，褐色的纹路分布在耳朵、后腿及脖子处。它的外观就像是现实的兔子，其耳朵的长度与身子相当，耳朵从尾端岔开，远看就像是有着三个手指的巨大手臂。",
+  "baseStats": {
+    "values": {
+      "hp": 38,
+      "attack": 36,
+      "defense": 38,
+      "specialAttack": 32,
+      "specialDefense": 36,
+      "speed": 57
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 237
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "用大大的耳朵挖掘地面制造巢穴。可以整晚不休息连续不停地挖。",
+        "zhHant": "用大大的耳朵挖掘地面做出巢穴。能整晚不眠不休地持續挖掘。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "拥有铁锹一样的耳朵。因挖洞而锻炼过的耳朵威力大得可以切断粗粗的树根。",
+        "zhHant": "有著鏟子般的耳朵。透過挖洞鍛鍊的耳朵，威力能夠切斷粗粗的樹根。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "用大大的耳朵挖掘地面制造巢穴。可以整晚不休息连续不停地挖。",
+        "zhHant": "用大大的耳朵挖掘地面做出巢穴。能整晚不眠不休地持續挖掘。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "拥有铁锹一样的耳朵。因挖洞而锻炼过的耳朵威力大得可以切断粗粗的树根。",
+        "zhHant": "有著鏟子般的耳朵。透過挖洞鍛鍊的耳朵，威力能夠切斷粗粗的樹根。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "擅长用耳朵挖洞。只需一个晚上就能挖出深至地下１０米的巢穴。",
+        "zhHant": "擅長用耳朵挖洞。只需一個晚上就能挖出深至地下１０公尺的巢穴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "对危险很敏感。只要听到钢铠鸦拍打翅膀的声音，就会马上挖洞钻进地下藏身。",
+        "zhHant": "對危險很敏感。只要聽到鋼鎧鴉拍打翅膀的聲音，就會馬上挖洞鑽進地下藏身。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "用大大的耳朵挖掘地面制造巢穴。可以整晚不休息连续不停地挖。",
+        "zhHant": "用大大的耳朵挖掘地面做出巢穴。能整晚不眠不休地持續挖掘。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "掘掘兔",
+        "sprite": "659Bunnelby",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "掘地兔",
+        "sprite": "660Diggersby",
+        "types": [
+          "normal",
+          "ground"
+        ],
+        "typeNames": [
+          "一般",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "659Bunnelby Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 38,
+      "attack": 36,
+      "defense": 38,
+      "specialAttack": 32,
+      "specialDefense": 36,
+      "speed": 57
+    },
+    "baseStatTotal": 237,
+    "abilityPool": [
+      "捡拾",
+      "颊囊",
+      "大力士"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "掘掘兔",
+    "sourceName": "0659-bunnelby.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

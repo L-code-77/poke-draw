@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "gloom",
+  "nationalDex": 44,
+  "pageTitle": "臭臭花",
+  "names": {
+    "zh": "臭臭花",
+    "ja": "クサイハナ",
+    "en": "Gloom"
+  },
+  "category": "杂草宝可梦",
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "typeNames": [
+    "草",
+    "毒"
+  ],
+  "heightM": 0.8,
+  "weightKg": 8.6,
+  "abilities": [
+    {
+      "name": "叶绿素",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "恶臭",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物"
+  ],
+  "catchRate": 120,
+  "baseExperience": 132,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "臭臭花有蓝色的类似植物球根的身体，一双手臂和一对足。牠头顶上有一朵红褐色有白色斑点的花朵，花有四个球型花瓣以及四片浅褐色的花萼。臭臭花的眼睛似乎一直是闭着的，有着紫色的嘴唇，看起来一直在流着口水。雌性臭臭花的每一个花苞上都只有一个斑点，而且比雄性的斑点更大。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 65,
+      "defense": 70,
+      "specialAttack": 85,
+      "specialDefense": 75,
+      "speed": 40
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 395
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "雌蕊会散发一种极其强烈的恶臭，能让２公里远的人昏倒。",
+        "zhHant": "雌蕊會散發一種極其強烈的惡臭，能讓２公里外的人昏倒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "从口中渐渐渗出的不是口水，而是像蜜一样的汁液，被它用来引诱猎物接近。",
+        "zhHant": "從口中緩緩滲出的不是口水，而是類似花蜜的汁液，被牠用來引誘獵物接近。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "奇臭无比！即使如此，一千个人里总会出现一个人喜欢闻这种味道。",
+        "zhHant": "味道奇臭無比！然而每1000人裡總會有１個人喜歡聞這個味道。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "看似口水的东西其实是甜甜的蜜。非常黏稠，只要碰到就会一直黏住。",
+        "zhHant": "看似口水的東西其實是甜甜的蜜。非常黏稠，只要碰到就會一直黏住。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "黏稠如口水的蜜非常甜，但气味异常地臭，让人难以靠近。",
+        "zhHant": "猶如口水般的黏稠花蜜非常甜，但氣味異常地臭，任誰都難以靠近牠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "无论是从花中溢出的花粉，还是像口水一样垂下的蜜，都有着让人昏厥的味道。"
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "感到危险的时候，雌蕊放出的臭味会变得更加强烈，但心平气和的时候就不会放出臭味。",
+        "zhHant": "感到危險的時候，雌蕊放出的臭味會變得更加強烈，但心平氣和的時候不會放出臭味。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "臭臭花好像特别喜欢从嘴里流出的强烈臭味。闻到那味道后会分泌出更多的花蜜。",
+        "zhHant": "臭臭花好像特別喜歡從嘴裡流出的強烈臭味。聞到那味道時會分泌出更多的花蜜。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "似乎一闻从嘴里流出来的蜜的气味，就会被臭到失忆。不过反倒有喜欢这种气味的狂热爱好者存在。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "雌蕊会散发一种极其强烈的恶臭，能让２公里远的人昏倒。",
+        "zhHant": "雌蕊會散發一種極其強烈的惡臭，能讓２公里外的人昏倒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "从口中渐渐渗出的不是口水，而是像蜜一样的汁液，被它用来引诱猎物接近。",
+        "zhHant": "從口中緩緩滲出的不是口水，而是類似花蜜的汁液，被牠用來引誘獵物接近。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "从嘴里流出来的蜜有着就算在２公里外也能把鼻子熏歪的强烈臭味。",
+        "zhHant": "從口中流出來的花蜜散發著讓２公里外的人也忍不住掩鼻的強烈臭味。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "看似口水的东西其实是甜甜的蜜。非常黏稠，只要碰到就会一直黏住。",
+        "zhHant": "看似口水的東西其實是甜甜的蜜。非常黏稠，只要碰到就會一直黏住。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "黏稠如口水的蜜非常甜，但气味异常地臭，让人难以靠近。",
+        "zhHant": "猶如口水般的黏稠花蜜非常甜，但氣味異常地臭，任誰都難以靠近牠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "从嘴里流出来的蜜有着就算在２公里外也能把鼻子熏歪的强烈臭味。",
+        "zhHant": "從口中流出來的花蜜散發著讓２公里外的人也忍不住掩鼻的強烈臭味。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "从嘴里流出来的蜜有着就算在２公里外也能把鼻子熏歪的强烈臭味。",
+        "zhHant": "從口中流出來的花蜜散發著讓２公里外的人也忍不住掩鼻的強烈臭味。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "奇臭无比！即使这样，１０００人中差不多仍有１人会喜欢闻这味道。",
+        "zhHant": "味道奇臭無比！然而大約每１０００人之中還是會有１個人喜歡聞這味道。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "从嘴里流出来的蜜有着就算在２公里外也能把鼻子熏歪的强烈臭味。",
+        "zhHant": "從口中流出來的花蜜散發著讓２公里外的人也忍不住掩鼻的強烈臭味。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "感到危险的时候，雌蕊放出的臭味会变得更加强烈，但心平气和的时候就不会放出臭味。",
+        "zhHant": "感到危險的時候，雌蕊放出的臭味會變得更加強烈，但心平氣和的時候不會放出臭味。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "臭臭花好像特别喜欢从嘴里流出的强烈臭味。闻到那味道后会分泌出更多的花蜜。",
+        "zhHant": "臭臭花好像特別喜歡從嘴裡流出的強烈臭味。聞到那味道時會分泌出更多的花蜜。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "奇臭无比！即使如此，一千个人里总会出现一个人喜欢闻这种味道。",
+        "zhHant": "味道奇臭無比！然而每1000人裡總會有１個人喜歡聞這個味道。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "雌蕊会散发一种极其强烈的恶臭，能让２公里远的人昏倒。",
+        "zhHant": "雌蕊會散發一種極其強烈的惡臭，能讓２公里外的人昏倒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "看似口水的东西其实是甜甜的蜜。非常黏稠，只要碰到就会一直黏住。",
+        "zhHant": "看似口水的東西其實是甜甜的蜜。非常黏稠，只要碰到就會一直黏住。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "从嘴里流出来的蜜有着就算在２公里外也能把鼻子熏歪的强烈臭味。",
+        "zhHant": "從口中流出來的花蜜散發著讓２公里外的人也忍不住掩鼻的強烈臭味。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "从口中渐渐渗出的不是口水，而是像蜜一样的汁液，被它用来引诱猎物接近。",
+        "zhHant": "從口中緩緩滲出的不是口水，而是類似花蜜的汁液，被牠用來引誘獵物接近。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "黏稠如口水的蜜非常甜，但气味异常地臭，让人难以靠近。",
+        "zhHant": "猶如口水般的黏稠花蜜非常甜，但氣味異常地臭，任誰都難以靠近牠。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "走路草",
+        "sprite": "043Oddish",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "臭臭花",
+        "sprite": "044Gloom",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 21,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "霸王花",
+        "sprite": "045Vileplume",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "gloom-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "进化之石推广活动#周期活动的臭臭花|周期活动的臭臭花",
+      "levelText": "50",
+      "originalTrainer": "PCNYb\nPCNYc",
+      "games": "RS",
+      "region": "美版",
+      "period": "2003年8月30日~2003年9月4日",
+      "details": "携带叶之石或日之石",
+      "contextLabels": [
+        "草",
+        "毒"
+      ],
+      "fields": [
+        "进化之石推广活动#周期活动的臭臭花|周期活动的臭臭花",
+        "50",
+        "PCNYb\nPCNYc",
+        "RS",
+        "美版",
+        "2003年8月30日~2003年9月4日",
+        "携带叶之石或日之石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "044Gloom Dream.png",
+    "044Gloom Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 65,
+      "defense": 70,
+      "specialAttack": 85,
+      "specialDefense": 75,
+      "speed": 40
+    },
+    "baseStatTotal": 395,
+    "abilityPool": [
+      "叶绿素",
+      "恶臭"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "臭臭花",
+    "sourceName": "0044-gloom.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

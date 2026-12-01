@@ -1,0 +1,386 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "bellsprout",
+  "nationalDex": 69,
+  "pageTitle": "喇叭芽",
+  "names": {
+    "zh": "喇叭芽",
+    "ja": "マダツボミ",
+    "en": "Bellsprout"
+  },
+  "category": "花宝可梦",
+  "types": [
+    "grass",
+    "poison"
+  ],
+  "typeNames": [
+    "草",
+    "毒"
+  ],
+  "heightM": 0.7,
+  "weightKg": 4,
+  "abilities": [
+    {
+      "name": "叶绿素",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "贪吃鬼",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "植物"
+  ],
+  "catchRate": 255,
+  "baseExperience": 84,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "喇叭芽黄色的头部就像喇叭一样。因为花苞长得像人脸，所以私底下它被说成是某种传说中的风茄。它长着黑色的小眼睛，嘴巴有一圈粉红色的边缘。它的手是小片绿色的叶子，腿是褐色的根部，身体则是根部会聚成的稍粗一点的茎。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 75,
+      "defense": 35,
+      "specialAttack": 70,
+      "specialDefense": 30,
+      "speed": 40
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 300
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "因为花苞长得像人脸，所以私底下它被说成是某种传说中的风茄。",
+        "zhHant": "因為花苞長得像人臉，所以私底下有些人說牠是傳說生物曼德拉草的一種。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "会捕捉小虫来吃。据说有时还会用脚的根部补充水分。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "喜欢温度高，有一定湿度的地方。它会用身上的藤蔓抓小虫来吃。",
+        "zhHant": "喜歡高溫多濕的環境。會利用藤蔓捕捉小蟲當成自己的食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "虽然体型瘦弱，但捕捉猎物时的动作却快到肉眼无法看清。",
+        "zhHant": "雖然體格瘦弱，但捕捉獵物時的動作卻快到肉眼無法看清。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "会把脚伸到地下深处补充水分，但若在此时遭到袭击就会无法逃脱。",
+        "zhHant": "會把腳伸到地面深處補充水分，但若在此時遭到襲擊就會無法逃脫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "只要周围有会动的东西，它随时都会马上作出反应，将细细的藤蔓伸过去。",
+        "zhHant": "只要周圍有會動的東西，不論何時都會立即作出反應，將細細的藤蔓伸往該處去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "无论多强的攻击，都可以通过弯曲纤细柔软的身体来回避。会从嘴里吐出连铁都能溶化的液体。",
+        "zhHant": "無論多強的攻擊都能靠著彎曲纖細柔軟的身體來迴避。會從口中吐出連鐵都能融化的液體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "因为花苞长得像人脸，所以私底下它被说成是某种传说中的风茄。",
+        "zhHant": "因為花苞長得像人臉，所以私底下有些人說牠是傳說生物曼德拉草的一種。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "会捕捉小虫来吃。据说有时还会用脚的根部补充水分。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "喜欢高温多湿的土地。伸长藤蔓捕捉猎物时的动作非常迅速。",
+        "zhHant": "喜歡高溫多濕的土地。伸長藤蔓捕捉獵物時的動作非常迅速。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "虽然体型瘦弱，但捕捉猎物时的动作却快到肉眼无法看清。",
+        "zhHant": "雖然體格瘦弱，但捕捉獵物時的動作卻快到肉眼無法看清。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "会把脚伸到地下深处补充水分，但若在此时遭到袭击就会无法逃脱。",
+        "zhHant": "會把腳伸到地面深處補充水分，但若在此時遭到襲擊就會無法逃脫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "喜欢高温多湿的土地。伸长藤蔓捕捉猎物时的动作非常迅速。",
+        "zhHant": "喜歡高溫多濕的土地。伸長藤蔓捕捉獵物時的動作非常迅速。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "喜欢高温多湿的土地。伸长藤蔓捕捉猎物时的动作非常迅速。",
+        "zhHant": "喜歡高溫多濕的土地。伸長藤蔓捕捉獵物時的動作非常迅速。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "虽然体型瘦弱，但捕捉猎物时的动作却快到肉眼无法看清。",
+        "zhHant": "雖然體格瘦弱，但捕捉獵物時的動作卻快到肉眼無法看清。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "因为花苞长得像人脸，所以私底下它被说成是某种传说中的风茄。",
+        "zhHant": "因為花苞長得像人臉，所以私底下有些人說牠是傳說生物曼德拉草的一種。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "无论多强的攻击，都可以通过弯曲纤细柔软的身体来回避。会从嘴里吐出连铁都能溶化的液体。",
+        "zhHant": "無論多強的攻擊都能靠著彎曲纖細柔軟的身體來迴避。會從口中吐出連鐵都能融化的液體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "喜欢温度高，有一定湿度的地方。它会用身上的藤蔓抓小虫来吃。",
+        "zhHant": "喜歡高溫多濕的環境。會利用藤蔓捕捉小蟲當成自己的食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "喜欢高温多湿的土地。伸长藤蔓捕捉猎物时的动作非常迅速。",
+        "zhHant": "喜歡高溫多濕的土地。伸長藤蔓捕捉獵物時的動作非常迅速。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "只要周围有会动的东西，它随时都会马上作出反应，将细细的藤蔓伸过去。",
+        "zhHant": "只要周圍有會動的東西，不論何時都會立即作出反應，將細細的藤蔓伸往該處去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会把脚伸到地下深处补充水分，但若在此时遭到袭击就会无法逃脱。",
+        "zhHant": "會把腳伸到地面深處補充水分，但若在此時遭到襲擊就會無法逃脫。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "虽然体型瘦弱，但捕捉猎物时的动作却快到肉眼无法看清。",
+        "zhHant": "雖然體格瘦弱，但捕捉獵物時的動作卻快到肉眼無法看清。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "喇叭芽",
+        "sprite": "069Bellsprout",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "口呆花",
+        "sprite": "070Weepinbell",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 21,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "大食花",
+        "sprite": "071Victreebel",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "typeNames": [
+          "草",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "bellsprout-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的喇叭芽",
+      "levelText": "5",
+      "originalTrainer": "主角\nトウキョー\nオーサカ\nナゴヤ\nフクオカ\nヨコハマ\nサッポロ",
+      "games": "GSC\nRSEFRLG",
+      "region": "美日版",
+      "period": "2002年2月1日~2002年2月14日\n2003年2月7日~2003年2月13日\n2006年1月14日~2006年1月29日",
+      "details": "蛋GSC，恶魔之吻GSC/天使之吻GSC",
+      "contextLabels": [
+        "草"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的喇叭芽",
+        "5",
+        "主角\nトウキョー\nオーサカ\nナゴヤ\nフクオカ\nヨコハマ\nサッポロ",
+        "GSC\nRSEFRLG",
+        "美日版",
+        "2002年2月1日~2002年2月14日\n2003年2月7日~2003年2月13日\n2006年1月14日~2006年1月29日",
+        "蛋GSC，恶魔之吻GSC/天使之吻GSC"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "bellsprout-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "对战之旅的喇叭芽",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2004年3月21日~2004年4月4日",
+      "details": "蛋，摇晃舞",
+      "contextLabels": [
+        "草"
+      ],
+      "fields": [
+        "对战之旅的喇叭芽",
+        "5",
+        "主角",
+        "RSEFRLG",
+        "日版",
+        "2004年3月21日~2004年4月4日",
+        "蛋，摇晃舞"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "069Bellsprout Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 75,
+      "defense": 35,
+      "specialAttack": 70,
+      "specialDefense": 30,
+      "speed": 40
+    },
+    "baseStatTotal": 300,
+    "abilityPool": [
+      "叶绿素",
+      "贪吃鬼"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "喇叭芽",
+    "sourceName": "0069-bellsprout.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

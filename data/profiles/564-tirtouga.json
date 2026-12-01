@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "tirtouga",
+  "nationalDex": 564,
+  "pageTitle": "原盖海龟",
+  "names": {
+    "zh": "原蓋海龜",
+    "ja": "プロトーガ",
+    "en": "Tirtouga"
+  },
+  "category": "古代龟宝可梦",
+  "types": [
+    "water",
+    "rock"
+  ],
+  "typeNames": [
+    "水",
+    "岩石"
+  ],
+  "heightM": 0.7,
+  "weightKg": 16.5,
+  "abilities": [
+    {
+      "name": "坚硬岩石",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "结实",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "悠游自如",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "水中3"
+  ],
+  "catchRate": 45,
+  "baseExperience": 71,
+  "eggCycles": 30,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "原盖海龟是类似海龟的宝可梦。牠的身体主要由深蓝色组成，脸部则是呈黑蓝色的。牠拥有保护身体的壳，壳上有六个凹洞，前肢上各有一个黑蓝色的骨块。它的嘴部很尖。",
+  "baseStats": {
+    "values": {
+      "hp": 54,
+      "attack": 78,
+      "defense": 103,
+      "specialAttack": 53,
+      "specialDefense": 45,
+      "speed": 22
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 355
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "由古代的化石复活而来。能潜水到１０００米的深度。",
+        "zhHant": "從古代的化石裡復活的寶可夢。能潛到水深１０００公尺處。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "在大约１亿年前的海里游动。有时候会爬上陆地袭击猎物。",
+        "zhHant": "在距今約１億年的海裡暢泳。有時候會爬到陸地上襲擊獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "从化石中复活。能够借助熟练的游泳能力下潜到１０００米深处。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "在大约１亿年前的海里游动。有时候会爬上陆地袭击猎物。",
+        "zhHant": "在距今約１億年的海裡暢泳。有時候會爬到陸地上襲擊獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "由古代的化石复活而来。能潜水到１０００米的深度。",
+        "zhHant": "從古代的化石裡復活的寶可夢。能潛到水深１０００公尺處。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "在大约１亿年前的海里游动。有时候会爬上陆地袭击猎物。",
+        "zhHant": "在距今約１億年的海裡暢泳。有時候會爬到陸地上襲擊獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "由古代的化石复活而来。能潜水到１０００米的深度。",
+        "zhHant": "從古代的化石裡復活的寶可夢。能潛到水深１０００公尺處。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "根据对其骨骼的调查结果，它似乎能潜到大约１０００米的深海之中。",
+        "zhHant": "根據對其骨骼的調查結果，牠好像能潛水到大約１０００米的深海之中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "据说是大部分龟宝可梦的祖先。曾经生活在大约１亿年前的温暖大海里。",
+        "zhHant": "據說是大部分龜寶可夢的祖先。曾經生活在大約１億年前的溫暖大海裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "由古代的化石复活而来。曾生活在海里，但也会到陆地上来寻找猎物。",
+        "zhHant": "從古代的化石復活而來。當時是生活在海裡，但也會到陸地上來尋找獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "从１０００米深的深海到陆地，这样广阔的范围曾经都是它的狩猎场。",
+        "zhHant": "從１０００公尺深的深海一直到陸地上的廣大範圍都曾經是牠的獵場。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "曾经栖息于古代的海洋。虽然只会爬着走，但为了寻找猎物也会到陆地上来。",
+        "zhHant": "曾經棲息在古代的海洋裡。雖然只能爬行，但是為了尋找獵物也會到陸地上來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "由化石复活的宝可梦。人们认为它是很多龟宝可梦的祖先。",
+        "zhHant": "從化石復原的寶可夢。被認為是許多的龜寶可夢的祖先。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "原盖海龟",
+        "sprite": "564Tirtouga",
+        "types": [
+          "water",
+          "rock"
+        ],
+        "typeNames": [
+          "水",
+          "岩石"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "肋骨海龟",
+        "sprite": "565Carracosta",
+        "types": [
+          "water",
+          "rock"
+        ],
+        "typeNames": [
+          "水",
+          "岩石"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 37,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "tirtouga-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦探险营地的圆盖海龟",
+      "levelText": "15",
+      "originalTrainer": "キャンプ",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2012年7月21日",
+      "details": "雄性，携带烛木果",
+      "contextLabels": [
+        "水",
+        "岩石"
+      ],
+      "fields": [
+        "宝可梦探险营地的圆盖海龟",
+        "15",
+        "キャンプ",
+        "BWB2W2",
+        "日版",
+        "2012年7月21日",
+        "雄性，携带烛木果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "564Tirtouga Dream.png",
+    "564Tirtouga Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 54,
+      "attack": 78,
+      "defense": 103,
+      "specialAttack": 53,
+      "specialDefense": 45,
+      "speed": 22
+    },
+    "baseStatTotal": 355,
+    "abilityPool": [
+      "坚硬岩石",
+      "结实",
+      "悠游自如"
+    ],
+    "speciesTags": [
+      "fossil",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "原盖海龟",
+    "sourceName": "0564-tirtouga.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

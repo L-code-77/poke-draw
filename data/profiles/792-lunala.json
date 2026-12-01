@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "lunala",
+  "nationalDex": 792,
+  "pageTitle": "露奈雅拉",
+  "names": {
+    "zh": "露奈雅拉",
+    "ja": "ルナアーラ",
+    "en": "Lunala"
+  },
+  "category": "月轮宝可梦",
+  "types": [
+    "psychic",
+    "ghost"
+  ],
+  "typeNames": [
+    "超能力",
+    "幽灵"
+  ],
+  "heightM": 4,
+  "weightKg": 120,
+  "abilities": [
+    {
+      "name": "幻影防守",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 3,
+  "baseExperience": 136,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "紫",
+  "summary": "露奈雅拉有着蝙蝠类的外形，双翼镶嵌有金色的月弧，其余的分叉点则有悬挂着同一色泽的十字星。头颅较小，被类似吸血鬼的披风立领托举。牠的头顶上有一个深蓝色的区域，上面显示着不断变化的星象。身躯的中心存在某种光源。当露奈雅拉进入满月形态时，牠的前额会出现浅红色的第三只眼睛，同时星象变成了一条条纵向的光。牠张开翅膀，使镶嵌在翅膀边缘的金色月弧围成圆形，原本的十字星朝外的角在变换中消失。露奈雅拉没有性别，但据说是科斯莫古进化后的雌性。",
+  "baseStats": {
+    "values": {
+      "hp": 137,
+      "attack": 113,
+      "defense": 89,
+      "specialAttack": 137,
+      "specialDefense": 107,
+      "speed": 97
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 680
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "据说是科斯莫古进化后的♀。当第３只眼浮现时，就会飞去其他世界。",
+        "zhHant": "據說是科斯莫古進化後的♀。當第３隻眼浮現時，就會飛去另一個世界。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "据说是栖息在其他世界的。不断吞食光线，会令白昼也昏暗得好像午夜一般。",
+        "zhHant": "據說是棲息在其他世界。不斷吞食光線，令白晝也昏暗得好像午夜一樣。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "在遥远过去的文献里，以邀引月亮之兽为名留下了记录。",
+        "zhHant": "在遙遠過去的文獻裡，牠被人們以邀引月亮之獸的名字記錄了下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "有时候会从通往异世界的洞穴里把未知的力量和生命召唤到这个世界来。",
+        "zhHant": "有時會從通往異世界的洞穴裡把未知的力量和生命召喚到這個世界來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "被称为邀引月亮之兽。通过将一切的光转化为能量来维持生命。",
+        "zhHant": "被稱為邀引月亮之獸。透過將一切的光轉化為能量來維持生命。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "夺走四周所有的光，自己则变身为满月的模样，在黑夜中散发出光芒。",
+        "zhHant": "奪走四周所有的光，自己則變身為滿月的模樣，在黑夜中散發出光芒。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "科斯莫古",
+        "sprite": "789Cosmog",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "科斯莫姆",
+        "sprite": "790Cosmoem",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 43,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "露奈雅拉",
+        "sprite": "792Lunala",
+        "types": [
+          "psychic",
+          "ghost"
+        ],
+        "typeNames": [
+          "超能力",
+          "幽靈"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 53,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "lunala-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "异色的传说的宇宙宝可梦#异色的露奈雅拉|异色的露奈雅拉",
+      "levelText": "60",
+      "originalTrainer": "Eclipse\n이클립스\nげっしょく",
+      "games": "SMUSUM*\nSUS*",
+      "region": "所有版本",
+      "period": "2019年10月1日~2019年11月15日\n2019年10月21日~2020年1月15日\n2019年11月15日~2019年12月31日\n2019年12月19日~2020年2月3日",
+      "details": "异色，携带金色王冠",
+      "contextLabels": [
+        "超能力",
+        "幽靈"
+      ],
+      "fields": [
+        "异色的传说的宇宙宝可梦#异色的露奈雅拉|异色的露奈雅拉",
+        "60",
+        "Eclipse\n이클립스\nげっしょく",
+        "SMUSUM*\nSUS*",
+        "所有版本",
+        "2019年10月1日~2019年11月15日\n2019年10月21日~2020年1月15日\n2019年11月15日~2019年12月31日\n2019年12月19日~2020年2月3日",
+        "异色，携带金色王冠"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "792Lunala.png",
+    "792Lunala-FullMoonPhase.png",
+    "792Lunala Dream.png",
+    "792Lunala Dream 1.png",
+    "792Lunala Dream 2.png",
+    "792Lunala Dream 3.png",
+    "792Lunala-Full Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 137,
+      "attack": 113,
+      "defense": 89,
+      "specialAttack": 137,
+      "specialDefense": 107,
+      "speed": 97
+    },
+    "baseStatTotal": 680,
+    "abilityPool": [
+      "幻影防守"
+    ],
+    "speciesTags": [
+      "exclusive-z-move",
+      "legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "露奈雅拉",
+    "sourceName": "0792-lunala.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

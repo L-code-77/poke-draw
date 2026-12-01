@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "spheal",
+  "nationalDex": 363,
+  "pageTitle": "海豹球",
+  "names": {
+    "zh": "海豹球",
+    "ja": "タマザラシ",
+    "en": "Spheal"
+  },
+  "category": "拍手宝可梦",
+  "types": [
+    "ice",
+    "water"
+  ],
+  "typeNames": [
+    "冰",
+    "水"
+  ],
+  "heightM": 0.8,
+  "weightKg": 39.5,
+  "abilities": [
+    {
+      "name": "厚脂肪",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "冰冻之躯",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "迟钝",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "陆上"
+  ],
+  "catchRate": 255,
+  "baseExperience": 75,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "海豹球的身体是蓝色，有几個白色的点，圆溜溜的身体被厚厚的脂肪包裹着。它的头上有两个小耳朵，肚皮是米黄色，嘴边露出了两颗牙齿。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 40,
+      "defense": 50,
+      "specialAttack": 55,
+      "specialDefense": 50,
+      "speed": 25
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 290
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "翻滚的话会比走路快很多。吃饭的时候会大家一起高兴地拍手，所以会相当的吵。",
+        "zhHant": "翻滾的速度比走路快得多。吃飯的時候會大家一起開心地拍手，所以會相當的吵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "该宝可梦总是翻滚着移动。在有浮冰的季节，可以看到它在冰上翻滚着渡海的样子。",
+        "zhHant": "總是翻滾著移動的寶可夢。在有浮冰的季節，可以看到牠在冰上翻滾著渡海的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "由于身体被蓬松的毛皮所覆盖，因此就算在浮冰上翻滚，或是在海上游泳也完全不会感到寒冷。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "身体上覆盖着成簇的体毛，即使在冰上翻滚也不会觉得冷。",
+        "zhHant": "身體被蓬鬆的體毛覆蓋著，因此即使在冰上翻滾也不會覺得冷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "会在浮冰上一直骨碌骨碌地翻滚到海岸边。它的体型不是很适合游泳。",
+        "zhHant": "會在浮冰上滾啊滾的，一直翻滾到海岸邊。體型不太適合游泳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在浮冰上打滚渡海。蓬松的皮毛可以抵御零度以下的寒冷。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会在浮冰上一直骨碌骨碌地翻滚到海岸边。它的体型不是很适合游泳。",
+        "zhHant": "會在浮冰上滾啊滾的，一直翻滾到海岸邊。體型不太適合游泳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "游泳还不是很熟练，用翻滚会移动得更快。高兴时大家会一起拍手。",
+        "zhHant": "游泳的技巧還不熟練，用滾的方式會移動得更快。高興的時候會大家一起拍手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "游泳还不是很熟练，用翻滚会移动得更快。高兴时大家会一起拍手。",
+        "zhHant": "游泳的技巧還不熟練，用滾的方式會移動得更快。高興的時候會大家一起拍手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "身体上覆盖着成簇的体毛，即使在冰上翻滚也不会觉得冷。",
+        "zhHant": "身體被蓬鬆的體毛覆蓋著，因此即使在冰上翻滾也不會覺得冷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "翻滚的话会比走路快很多。吃饭的时候会大家一起高兴地拍手，所以会相当的吵。",
+        "zhHant": "翻滾的速度比走路快得多。吃飯的時候會大家一起開心地拍手，所以會相當的吵。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "该宝可梦总是翻滚着移动。在有浮冰的季节，可以看到它在冰上翻滚着渡海的样子。",
+        "zhHant": "總是翻滾著移動的寶可夢。在有浮冰的季節，可以看到牠在冰上翻滾著渡海的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "圆溜溜的身体被厚厚的脂肪包裹着，滚起来比走路要快。",
+        "zhHant": "身體被厚厚的脂肪包裹著，圓得令人讚嘆。用翻滾的方式移動反而比走路還要快。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会漂浮在波浪当中观察大海的状况。一旦发现猎物，就会通知群体里的帝牙海狮。",
+        "zhHant": "會漂浮在波浪間探查周圍的狀況。一旦發現獵物，就會通知群體的帝牙海獅。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会在浮冰上一直骨碌骨碌地翻滚到海岸边。它的体型不是很适合游泳。",
+        "zhHant": "會在浮冰上滾啊滾的，一直翻滾到海岸邊。體型不太適合游泳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "在流冰靠岸的季节里，比起陆地更喜欢生活在天敌较少的冰上。体毛的保温效果极佳，能耐严寒。",
+        "zhHant": "在流冰靠岸的季節裡，比起陸地更喜歡生活在天敵較少的冰上。體毛的保溫效果極佳，能耐酷寒。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "海豹球",
+        "sprite": "363Spheal",
+        "types": [
+          "ice",
+          "water"
+        ],
+        "typeNames": [
+          "冰",
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "海魔狮",
+        "sprite": "364Sealeo",
+        "types": [
+          "ice",
+          "water"
+        ],
+        "typeNames": [
+          "冰",
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "帝牙海狮",
+        "sprite": "365Walrein",
+        "types": [
+          "ice",
+          "water"
+        ],
+        "typeNames": [
+          "冰",
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 44,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "363Spheal Dream.png",
+    "363Spheal Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 40,
+      "defense": 50,
+      "specialAttack": 55,
+      "specialDefense": 50,
+      "speed": 25
+    },
+    "baseStatTotal": 290,
+    "abilityPool": [
+      "厚脂肪",
+      "冰冻之躯",
+      "迟钝"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "海豹球",
+    "sourceName": "0363-spheal.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

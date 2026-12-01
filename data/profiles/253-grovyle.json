@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "grovyle",
+  "nationalDex": 253,
+  "pageTitle": "森林蜥蜴",
+  "names": {
+    "zh": "森林蜥蜴",
+    "ja": "ジュプトル",
+    "en": "Grovyle"
+  },
+  "category": "林蜥宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 0.9,
+  "weightKg": 21.6,
+  "abilities": [
+    {
+      "name": "茂盛",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "轻装",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "龙"
+  ],
+  "catchRate": 45,
+  "baseExperience": 141,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "绿",
+  "summary": "森林蜥蜴有着草绿色的身体，眼睛是黄色的，腹部颜色为玫瑰红，肚皮上有道带状的草绿色纹路。它的手上各有两根手指，脚上长着两根脚趾，看起来都像爪子一样。它的手腕处有三片的叶子，头上有一片很长的叶子，都是深绿色的。它的深绿色的尾巴看着像两片长长的叶子。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 65,
+      "defense": 45,
+      "specialAttack": 85,
+      "specialDefense": 65,
+      "speed": 95
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 405
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "靠着体内长出的叶子，可以方便地在森林里隐藏身形躲避敌人。是生活在密林里的爬树高手。",
+        "zhHant": "靠著身上長出的葉子，可以方便地在森林裡隱藏身形躲避敵人。是生活在密林裡的爬樹高手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "能在枝头间轻巧地跳来跳去。不管是多快的宝可梦，都无法在森林中捉住森林蜥蜴。",
+        "zhHant": "能在枝頭間輕巧地跳來跳去。不管是多快的寶可夢，也無法在森林中捉住森林蜥蜴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在繁盛茂密的丛林里时，从身体里长出来的叶子，能让森林蜥蜴的身形躲过敌人的视线。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "发达的大腿肌肉会产生出惊人的爆发力和弹跳力。",
+        "zhHant": "發達的大腿肌肉會產生出驚人的爆發力和跳躍力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "栖息在密林里。会在枝头间跳跃移动着接近猎物。",
+        "zhHant": "棲息在密林裡。會在枝頭間跳躍移動以接近獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "会轻巧地在大树的树枝之间跳跃移动。爆发力十分惊人。",
+        "zhHant": "會在大樹的枝頭間輕巧地跳躍移動。爆發力十分驚人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "栖息在密林里。会在枝头间跳跃移动着接近猎物。",
+        "zhHant": "棲息在密林裡。會在枝頭間跳躍移動以接近獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "栖息在密林里。会在枝头间跳跃移动着接近猎物。",
+        "zhHant": "棲息在密林裡。會在枝頭間跳躍移動以接近獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "发达的大腿肌肉会产生出惊人的爆发力和弹跳力。",
+        "zhHant": "發達的大腿肌肉會產生出驚人的爆發力和跳躍力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "栖息在密林里。会在枝头间跳跃移动着接近猎物。",
+        "zhHant": "棲息在密林裡。會在枝頭間跳躍移動以接近獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "靠着体内长出的叶子，可以方便地在森林里隐藏身形躲避敌人。是生活在密林里的爬树高手。",
+        "zhHant": "靠著身上長出的葉子，可以方便地在森林裡隱藏身形躲避敵人。是生活在密林裡的爬樹高手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "能在枝头间轻巧地跳来跳去。不管是多快的宝可梦，都无法在森林中捉住森林蜥蜴。",
+        "zhHant": "能在枝頭間輕巧地跳來跳去。不管是多快的寶可夢，也無法在森林中捉住森林蜥蜴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "栖息在密林里。会在枝头间跳跃移动着接近猎物。",
+        "zhHant": "棲息在密林裡。會在枝頭間跳躍移動以接近獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "发达的大腿肌肉会产生出惊人的爆发力和弹跳力。",
+        "zhHant": "發達的大腿肌肉會產生出驚人的爆發力和跳躍力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会轻巧地在大树的树枝之间跳跃移动。爆发力十分惊人。",
+        "zhHant": "會在大樹的枝頭間輕巧地跳躍移動。爆發力十分驚人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "发达的大腿肌肉会产生出惊人的爆发力和弹跳力。",
+        "zhHant": "發達的大腿肌肉會產生出驚人的爆發力和跳躍力。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "木守宫",
+        "sprite": "252Treecko",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "森林蜥蜴",
+        "sprite": "253Grovyle",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "蜥蜴王",
+        "sprite": "254Sceptile",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "253Grovyle Dream.png",
+    "253Grovyle Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 65,
+      "defense": 45,
+      "specialAttack": 85,
+      "specialDefense": 65,
+      "speed": 95
+    },
+    "baseStatTotal": 405,
+    "abilityPool": [
+      "茂盛",
+      "轻装"
+    ],
+    "speciesTags": [
+      "starter"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "森林蜥蜴",
+    "sourceName": "0253-grovyle.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

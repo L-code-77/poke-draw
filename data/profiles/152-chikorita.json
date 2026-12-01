@@ -1,0 +1,397 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "chikorita",
+  "nationalDex": 152,
+  "pageTitle": "菊草叶",
+  "names": {
+    "zh": "菊草叶",
+    "ja": "チコリータ",
+    "en": "Chikorita"
+  },
+  "category": "叶子宝可梦",
+  "types": [
+    "grass"
+  ],
+  "typeNames": [
+    "草"
+  ],
+  "heightM": 0.9,
+  "weightKg": 6.4,
+  "abilities": [
+    {
+      "name": "茂盛",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "叶子防守",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "植物"
+  ],
+  "catchRate": 45,
+  "baseExperience": 64,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "绿",
+  "summary": "菊草葉的身体是淡綠色的，頭上有一片深綠色的葉子，脖子長著一圈芽。它的头跟身體上的其他部位相比相當的大，有着紅色的大眼睛。它的四隻短腳分別有一根帶指甲的腳趾，牠還有一條小小的尾巴。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 49,
+      "defense": 65,
+      "specialAttack": 49,
+      "specialDefense": 65,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 318
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "从头上的叶子那里会飘散出淡淡的甜香。性情温和，非常喜欢沐浴阳光。",
+        "zhHant": "從頭上的葉子飄散出淡淡的清甜香氣。性情溫和，最愛沐浴在陽光下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "带有香味的叶子拥有能感知周围的湿度和温度的能力。",
+        "zhHant": "帶有香氣的葉子具有能夠感知周圍濕度與溫度的能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "非常喜欢沐浴阳光。会用头上的叶子来寻找温暖的地方。",
+        "zhHant": "最喜歡沐浴在陽光下。會用頭上的葉子尋找溫暖的地方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "虽然会挥舞叶子威吓对手，但由于叶子上会飘散出甜甜的香气，所以双方都会变得心平气和下来哦。",
+        "zhHant": "雖然會揮舞葉子威嚇對手，但因為葉子上會飄散出甜甜的香氣，所以雙方都會變得心平氣和下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "带有香味的叶子拥有能感知周围的湿度和温度的能力。",
+        "zhHant": "帶有香氣的葉子具有能夠感知周圍濕度與溫度的能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "从头上的叶子那里会飘散出淡淡的甜香。性情温和，非常喜欢沐浴阳光。",
+        "zhHant": "從頭上的葉子飄散出淡淡的清甜香氣。性情溫和，最愛沐浴在陽光下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "会用头上的叶子来感知周围的温度和湿度。非常喜欢沐浴阳光。",
+        "zhHant": "會用頭上的葉子來感知周圍的溫度和濕度。最喜歡沐浴在陽光下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "从头上的叶子那里会飘散出淡淡的甜香。性情温和，非常喜欢沐浴阳光。",
+        "zhHant": "從頭上的葉子飄散出淡淡的清甜香氣。性情溫和，最愛沐浴在陽光下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "带有香味的叶子拥有能感知周围的湿度和温度的能力。",
+        "zhHant": "帶有香氣的葉子具有能夠感知周圍濕度與溫度的能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会用头上的叶子来感知周围的温度和湿度。非常喜欢沐浴阳光。",
+        "zhHant": "會用頭上的葉子來感知周圍的溫度和濕度。最喜歡沐浴在陽光下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会用头上的叶子来感知周围的温度和湿度。非常喜欢沐浴阳光。",
+        "zhHant": "會用頭上的葉子來感知周圍的溫度和濕度。最喜歡沐浴在陽光下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "从头上的叶子那里会飘散出淡淡的甜香。性情温和，非常喜欢沐浴阳光。",
+        "zhHant": "從頭上的葉子飄散出淡淡的清甜香氣。性情溫和，最愛沐浴在陽光下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会用头上的叶子来感知周围的温度和湿度。非常喜欢沐浴阳光。",
+        "zhHant": "會用頭上的葉子來感知周圍的溫度和濕度。最喜歡沐浴在陽光下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "虽然会挥舞叶子威吓对手，但由于叶子上会飘散出甜甜的香气，所以双方都会变得心平气和下来哦。",
+        "zhHant": "雖然會揮舞葉子威嚇對手，但因為葉子上會飄散出甜甜的香氣，所以雙方都會變得心平氣和下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会用头上的叶子来感知周围的温度和湿度。非常喜欢沐浴阳光。",
+        "zhHant": "會用頭上的葉子來感知周圍的溫度和濕度。最喜歡沐浴在陽光下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "非常喜欢沐浴阳光。会用头上的叶子来寻找温暖的地方。",
+        "zhHant": "最喜歡沐浴在陽光下。會用頭上的葉子尋找溫暖的地方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "带有香味的叶子拥有能感知周围的湿度和温度的能力。",
+        "zhHant": "帶有香氣的葉子具有能夠感知周圍濕度與溫度的能力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "从头上的叶子那里会飘散出淡淡的甜香。性情温和，非常喜欢沐浴阳光。",
+        "zhHant": "從頭上的葉子飄散出淡淡的清甜香氣。性情溫和，最愛沐浴在陽光下。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "菊草叶",
+        "sprite": "152Chikorita",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "月桂叶",
+        "sprite": "153Bayleef",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "大竺葵",
+        "sprite": "154Meganium",
+        "types": [
+          "grass"
+        ],
+        "typeNames": [
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "chikorita-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的菊草叶",
+      "levelText": "10",
+      "originalTrainer": "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2005年12月17日~2005年12月31日",
+      "details": "雄性",
+      "contextLabels": [
+        "草"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的菊草叶",
+        "10",
+        "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2005年12月17日~2005年12月31日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "chikorita-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦研究所的菊草叶",
+      "levelText": "5",
+      "originalTrainer": "ポケモンラボ",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2015年12月23日~2016年3月6日",
+      "details": null,
+      "contextLabels": [
+        "草"
+      ],
+      "fields": [
+        "宝可梦研究所的菊草叶",
+        "5",
+        "ポケモンラボ",
+        "XYORAS",
+        "日版",
+        "2015年12月23日~2016年3月6日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "chikorita-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "《宝可梦传说 Z-A》关联纪念的菊草叶",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "HOME",
+      "region": "所有版本",
+      "period": "2026年4月2日至今",
+      "details": "雄性，头目，冷静，叶子防守",
+      "contextLabels": [
+        "草"
+      ],
+      "fields": [
+        "《宝可梦传说 Z-A》关联纪念的菊草叶",
+        "5",
+        "主角",
+        "HOME",
+        "所有版本",
+        "2026年4月2日至今",
+        "雄性，头目，冷静，叶子防守"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "152Chikorita Dream.png",
+    "152Chikorita Dream 1.png",
+    "152Chikorita Dream 2.png",
+    "152Chikorita Dream 3.png",
+    "152Chikorita Dream 4.png",
+    "152Chikorita Dream 5.png",
+    "152Chikorita Dream 6.png",
+    "152Chikorita Dream 7.png",
+    "152Chikorita Dream 8.png",
+    "152Chikorita Dream 9.png",
+    "152Chikorita Dream 10.png",
+    "152Chikorita Dream 11.png",
+    "152Chikorita Dream 12.png",
+    "152Chikorita Dream 13.png",
+    "152Chikorita Dream 14.png",
+    "152Chikorita Dream 15.png",
+    "152Chikorita Dream 16.png",
+    "152Chikorita Dream 17.png",
+    "152Chikorita Dream 18.png",
+    "152Chikorita Dream 19.png",
+    "152Chikorita Dream 20.png",
+    "152Chikorita Dream 21.png",
+    "152Chikorita Dream 22.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 49,
+      "defense": 65,
+      "specialAttack": 49,
+      "specialDefense": 65,
+      "speed": 45
+    },
+    "baseStatTotal": 318,
+    "abilityPool": [
+      "茂盛",
+      "叶子防守"
+    ],
+    "speciesTags": [
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "菊草叶",
+    "sourceName": "0152-chikorita.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

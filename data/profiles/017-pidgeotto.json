@@ -1,0 +1,318 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "pidgeotto",
+  "nationalDex": 17,
+  "pageTitle": "比比鸟",
+  "names": {
+    "zh": "比比鸟",
+    "ja": "ピジョン",
+    "en": "Pidgeotto"
+  },
+  "category": "鸟宝可梦",
+  "types": [
+    "normal",
+    "flying"
+  ],
+  "typeNames": [
+    "一般",
+    "飞行"
+  ],
+  "heightM": 1.1,
+  "weightKg": 30,
+  "abilities": [
+    {
+      "name": "锐利目光",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "蹒跚",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "健壮胸肌",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 120,
+  "baseExperience": 113,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "比比鸟的羽毛主要是褐色的，脸部、翅膀内部、翅膀外部前端和腹部的羽毛则是乳白色的。它的头顶有几簇很长的粉红色的羽毛，眼周的羽毛是黑色的，尾羽红黄相间，三根红色，两根黄色。牠的眼珠呈黑色，目光锐利。巨大的粉色爪子有三根脚趾。",
+  "baseStats": {
+    "values": {
+      "hp": 63,
+      "attack": 60,
+      "defense": 55,
+      "specialAttack": 50,
+      "specialDefense": 50,
+      "speed": 71
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 349
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "脚爪非常发达。会一把抓起猎物蛋蛋，带回１００公里外的巢穴。",
+        "zhHant": "腳爪非常發達。會一把抓住獵物蛋蛋，帶回１００公里外的巢穴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "有着广阔的领地。要是有哪个讨厌鬼胆敢入侵，就会被它狠狠地啄击。",
+        "zhHant": "擁有著廣闊的地盤。要是有哪個討厭鬼膽敢入侵，就會遭到牠的瘋狂啄擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "拥有超群的体力，而且飞翔范围广，经常飞到很远的地方寻找食物。",
+        "zhHant": "擁有著超乎尋常的體力，會在廣大的地盤裡四處飛行，到遠處去尋找食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "視力相當的好，無論是從多高的地方，也能清楚觀察到獵物的一舉一動。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "腳爪的機能發達，能讓獵物逃脫不易、動彈不得，就算离家100公里也可带回。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在空中用翅膀盘旋，仔细寻找食物。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "会飞在空中巡视自己广阔的领地。要是有谁胆敢侵犯它的领地，它就会毫不留情地用利爪狠狠惩治一番。",
+        "zhHant": "會飛在空中巡視自己廣大的地盤。要是有誰膽敢侵犯牠的地盤，牠會毫不留情地用利爪狠狠教訓一番。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "脚爪非常发达。会一把抓起猎物蛋蛋，带回１００公里外的巢穴。",
+        "zhHant": "腳爪非常發達。會一把抓住獵物蛋蛋，帶回１００公里外的巢穴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "有着广阔的领地。要是有哪个讨厌鬼胆敢入侵，就会被它狠狠地啄击。",
+        "zhHant": "擁有著廣闊的地盤。要是有哪個討厭鬼膽敢入侵，就會遭到牠的瘋狂啄擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "在自己广阔的领地上空四处飞翔并寻找猎物，然后用发达的脚爪将其解决。",
+        "zhHant": "在自己廣大的地盤上空四處飛翔並尋找獵物。會用發達的腳爪來解決獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "視力相當的好，無論是從多高的地方，也能清楚觀察到獵物的一舉一動。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "腳爪的機能發達，能讓獵物逃脫不易、動彈不得，就算离家100公里也可带回。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "在自己广阔的领地上空四处飞翔并寻找猎物，然后用发达的脚爪将其解决。",
+        "zhHant": "在自己廣大的地盤上空四處飛翔並尋找獵物。會用發達的腳爪來解決獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "在自己广阔的领地上空四处飞翔并寻找猎物，然后用发达的脚爪将其解决。",
+        "zhHant": "在自己廣大的地盤上空四處飛翔並尋找獵物。會用發達的腳爪來解決獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "有着广阔的领地。要是有哪个讨厌鬼胆敢入侵，就会被它狠狠地啄击。",
+        "zhHant": "擁有著廣闊的地盤。要是有哪個討厭鬼膽敢入侵，就會遭到牠的瘋狂啄擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "脚爪非常发达。会一把抓起猎物蛋蛋，带回１００公里外的巢穴。",
+        "zhHant": "腳爪非常發達。會一把抓住獵物蛋蛋，帶回１００公里外的巢穴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "会飞在空中巡视自己广阔的领地。要是有谁胆敢侵犯它的领地，它就会毫不留情地用利爪狠狠惩治一番。",
+        "zhHant": "會飛在空中巡視自己廣大的地盤。要是有誰膽敢侵犯牠的地盤，牠會毫不留情地用利爪狠狠教訓一番。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "拥有超群的体力，而且飞翔范围广，经常飞到很远的地方寻找食物。",
+        "zhHant": "擁有著超乎尋常的體力，會在廣大的地盤裡四處飛行，到遠處去尋找食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "在自己广阔的领地上空四处飞翔并寻找猎物，然后用发达的脚爪将其解决。",
+        "zhHant": "在自己廣大的地盤上空四處飛翔並尋找獵物。會用發達的腳爪來解決獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "有着广阔的领地。要是有哪个讨厌鬼胆敢入侵，就会被它狠狠地啄击。",
+        "zhHant": "擁有著廣闊的地盤。要是有哪個討厭鬼膽敢入侵，就會遭到牠的瘋狂啄擊。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "波波",
+        "sprite": "016Pidgey",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "比比鸟",
+        "sprite": "017Pidgeotto",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 18,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "大比鸟",
+        "sprite": "018Pidgeot",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "typeNames": [
+          "一般",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "017Pidgeotto Dream.png",
+    "017Pidgeotto Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 63,
+      "attack": 60,
+      "defense": 55,
+      "specialAttack": 50,
+      "specialDefense": 50,
+      "speed": 71
+    },
+    "baseStatTotal": 349,
+    "abilityPool": [
+      "锐利目光",
+      "蹒跚",
+      "健壮胸肌"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "比比鸟",
+    "sourceName": "0017-pidgeotto.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

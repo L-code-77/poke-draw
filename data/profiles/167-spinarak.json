@@ -1,0 +1,315 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "spinarak",
+  "nationalDex": 167,
+  "pageTitle": "圆丝蛛",
+  "names": {
+    "zh": "圆丝蛛",
+    "ja": "イトマル",
+    "en": "Spinarak"
+  },
+  "category": "吐丝宝可梦",
+  "types": [
+    "bug",
+    "poison"
+  ],
+  "typeNames": [
+    "虫",
+    "毒"
+  ],
+  "heightM": 0.5,
+  "weightKg": 8.5,
+  "abilities": [
+    {
+      "name": "蟲之預感",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "不眠",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "狙击手",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 255,
+  "baseExperience": 54,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "圆丝蛛的头部与腹部是浅青色的，头上长有一条白色的角。牠的牙齿是红色的，眼瞳是黑色的。牠有三对足，足部上有黄色与深青色花纹。牠的腹部上有两个深青色的圆点和一个半月形的印记。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 60,
+      "defense": 40,
+      "specialAttack": 40,
+      "specialDefense": 40,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 250
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "在猎物上门之前，会在自己的巢穴中好几天保持同一姿势，一动不动地持续等待。",
+        "zhHant": "在獵物上門之前，會在自己的巢穴中連續好幾天保持同一姿勢，一動不動地持續等待。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "在用又细又结实的丝布满陷阱后，就会一直等着猎物落网。",
+        "zhHant": "會用又細又結實的絲線佈下陷阱，然後靜靜等待獵物落網。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "即使有猎物被困在它用丝做成的巢里，它也会一动不动地等待到天黑。",
+        "zhHant": "就算有獵物落入了牠用絲布置的巢裡，牠也會一動也不動地等待到天黑才行動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "用丝做成的陷阱是它的第２条神经网络。据说仅凭丝上传来的细微振动，它就能判断出猎物的种类。",
+        "zhHant": "用絲做成的陷阱是牠的第２個神經網路。據說單憑絲上傳來的細微振動，牠就能判斷出獵物的種類。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "在用又细又结实的丝布满陷阱后，就会一直等着猎物落网。",
+        "zhHant": "會用又細又結實的絲線佈下陷阱，然後靜靜等待獵物落網。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "在猎物上门之前，会在自己的巢穴中好几天保持同一姿势，一动不动地持续等待。",
+        "zhHant": "在獵物上門之前，會在自己的巢穴中連續好幾天保持同一姿勢，一動不動地持續等待。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "用又细又结实的丝布下陷阱后，会一动不动地等待猎物落网。",
+        "zhHant": "會用又細又結實的絲線布下陷阱，一動也不動地等待獵物落網。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "在猎物上门之前，会在自己的巢穴中好几天保持同一姿势，一动不动地持续等待。",
+        "zhHant": "在獵物上門之前，會在自己的巢穴中連續好幾天保持同一姿勢，一動不動地持續等待。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "在用又细又结实的丝布满陷阱后，就会一直等着猎物落网。",
+        "zhHant": "會用又細又結實的絲線佈下陷阱，然後靜靜等待獵物落網。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "用又细又结实的丝布下陷阱后，会一动不动地等待猎物落网。",
+        "zhHant": "會用又細又結實的絲線布下陷阱，一動也不動地等待獵物落網。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "用又细又结实的丝布下陷阱后，会一动不动地等待猎物落网。",
+        "zhHant": "會用又細又結實的絲線布下陷阱，一動也不動地等待獵物落網。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "在用又细又结实的丝布满陷阱后，就会一直等着猎物落网。",
+        "zhHant": "會用又細又結實的絲線佈下陷阱，然後靜靜等待獵物落網。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "在猎物上门之前，会在自己的巢穴中好几天保持同一姿势，一动不动地持续等待。",
+        "zhHant": "在獵物上門之前，會在自己的巢穴中連續好幾天保持同一姿勢，一動不動地持續等待。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "用丝做成的陷阱是它的第２条神经网络。据说仅凭丝上传来的细微振动，它就能判断出猎物的种类。",
+        "zhHant": "用絲做成的陷阱是牠的第２個神經網路。據說單憑絲上傳來的細微振動，牠就能判斷出獵物的種類。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "一心一意地等着，直到爱吃的萌虻落入巢中。实在是有耐心的宝可梦。",
+        "zhHant": "總是一心一意地等待，直到愛吃的萌虻落入巢中。實在是很有耐心的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "有些渔夫会用其坚韧的丝，编织制作成可以捕捉鱼宝可梦的网。",
+        "zhHant": "也有漁夫會將堅韌的絲編織起來，製作成可以捕捉魚寶可夢的網。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "由它吐丝制成的巢穴非常坚固。即便放上１０公斤重的岩石也不会破掉。",
+        "zhHant": "吐絲製成的巢穴相當堅固，即使放上１０公斤重的岩石也不會破掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "牙齿上的毒并不强烈，但用来削弱那些挂在网上无法动弹的猎物是绰绰有余了。",
+        "zhHant": "牙齒的毒性並不強烈，但用來削弱那些掛在蛛網上無法動彈的獵物是綽綽有餘。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "用又细又结实的丝布下陷阱后，会一动不动地等待猎物落网。",
+        "zhHant": "會用又細又結實的絲線布下陷阱，一動也不動地等待獵物落網。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "即使有猎物被困在它用丝做成的巢里，它也会一动不动地等待到天黑。",
+        "zhHant": "就算有獵物落入了牠用絲布置的巢裡，牠也會一動也不動地等待到天黑才行動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "有些渔夫会用其坚韧的丝，编织制作成可以捕捉鱼宝可梦的网。",
+        "zhHant": "也有漁夫會將堅韌的絲編織起來，製作成可以捕捉魚寶可夢的網。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "在用又细又结实的丝布满陷阱后，就会一直等着猎物落网。",
+        "zhHant": "會用又細又結實的絲線佈下陷阱，然後靜靜等待獵物落網。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "圆丝蛛",
+        "sprite": "167Spinarak",
+        "types": [
+          "bug",
+          "poison"
+        ],
+        "typeNames": [
+          "虫",
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "阿利多斯",
+        "sprite": "168Ariados",
+        "types": [
+          "bug",
+          "poison"
+        ],
+        "typeNames": [
+          "虫",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 22,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "167Spinarak Dream.png",
+    "167Spinarak Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 60,
+      "defense": 40,
+      "specialAttack": 40,
+      "specialDefense": 40,
+      "speed": 30
+    },
+    "baseStatTotal": 250,
+    "abilityPool": [
+      "蟲之預感",
+      "不眠",
+      "狙击手"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "圆丝蛛",
+    "sourceName": "0167-spinarak.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

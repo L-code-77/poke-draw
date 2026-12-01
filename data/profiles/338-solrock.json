@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "solrock",
+  "nationalDex": 338,
+  "pageTitle": "太阳岩",
+  "names": {
+    "zh": "太阳岩",
+    "ja": "ソルロック",
+    "en": "Solrock"
+  },
+  "category": "陨石宝可梦",
+  "types": [
+    "rock",
+    "psychic"
+  ],
+  "typeNames": [
+    "岩石",
+    "超能力"
+  ],
+  "heightM": 1.2,
+  "weightKg": 154,
+  "abilities": [
+    {
+      "name": "飘浮",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 45,
+  "baseExperience": 150,
+  "eggCycles": 25,
+  "genderCode": 255,
+  "color": "红",
+  "summary": "太阳岩的圆形身体是橙色的，有八只黄色的岩石刺从身体侧面伸出来，身体前后有由许多小的黄色石头形成的图案。太阳岩的眼睛大而特别，有很厚的半圆形眼睑，中间黑色的缝隙能看到红色的瞳仁。牠每只眼睛上、下方都有一个环形的图案和三个黑色的花纹。",
+  "baseStats": {
+    "values": {
+      "hp": 90,
+      "attack": 95,
+      "defense": 85,
+      "specialAttack": 55,
+      "specialDefense": 65,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 460
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "据说是从宇宙中落下来的新品种。会飘浮在空中无声无息地移动。在战斗中会放出强光。",
+        "zhHant": "據說是從宇宙落下的新品種。能飄浮在空中無聲無息地移動。戰鬥時會發出強光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "太阳光线是其力量之源。据说可以读取对方的心声。会通过旋转身体放出高热。",
+        "zhHant": "太陽能量是力量的來源，據說可以讀取對手的心思。會旋轉身體放出高熱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "太阳的能量是其力量的来源。在晴天时面对太阳一字排开的太阳岩就是籍此来吸取阳光。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "会在白天积蓄太阳能量。总是一副面无表情的样子。会读取对方的想法。",
+        "zhHant": "會在白天裡儲存太陽能量。總是一副面無表情的樣子。會讀取對手的想法。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "据传是太阳分身的新品种宝可梦。会通过旋转身体放出光芒。",
+        "zhHant": "有傳言說牠是太陽分身的新品種寶可夢。會旋轉身體發出光芒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "当它旋转自己的身体时，会发出太阳般的光芒，让敌人的眼睛暂时失明。",
+        "zhHant": "當牠旋轉自己的身體時，會發出太陽般的光芒，讓敵人的眼睛暫時失明。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "据传是太阳分身的新品种宝可梦。会通过旋转身体放出光芒。",
+        "zhHant": "有傳言說牠是太陽分身的新品種寶可夢。會旋轉身體發出光芒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "太阳能量是其力量之源，所以白天会很强。旋转时身体会发光。",
+        "zhHant": "太陽能量是力量的來源，所以在白天裡很強。旋轉時身體會發光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "太阳能量是其力量之源，所以白天会很强。旋转时身体会发光。",
+        "zhHant": "太陽能量是力量的來源，所以在白天裡很強。旋轉時身體會發光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会在白天积蓄太阳能量。总是一副面无表情的样子。会读取对方的想法。",
+        "zhHant": "會在白天裡儲存太陽能量。總是一副面無表情的樣子。會讀取對手的想法。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "据说是从宇宙中落下来的新品种。会飘浮在空中无声无息地移动。在战斗中会放出强光。",
+        "zhHant": "據說是從宇宙落下的新品種。能飄浮在空中無聲無息地移動。戰鬥時會發出強光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "太阳光线是其力量之源。据说可以读取对方的心声。会通过旋转身体放出高热。",
+        "zhHant": "太陽能量是力量的來源，據說可以讀取對手的心思。會旋轉身體放出高熱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "当它旋转自己的身体时，会发出太阳般的光芒，让敌人的眼睛暂时失明。",
+        "zhHant": "當牠旋轉自己的身體時，會發出太陽般的光芒，讓敵人的眼睛暫時失明。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "太阳能量是其力量之源，所以白天会很强。旋转时身体会发光。",
+        "zhHant": "太陽能量是力量的來源，所以在白天裡很強。旋轉時身體會發光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "据传是太阳分身的新品种宝可梦。会通过旋转身体放出光芒。",
+        "zhHant": "有傳言說牠是太陽分身的新品種寶可夢。會旋轉身體發出光芒。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "太阳岩",
+        "sprite": "338Solrock",
+        "types": [
+          "rock",
+          "psychic"
+        ],
+        "typeNames": [
+          "岩石",
+          "超能力"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "solrock-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的太阳岩",
+      "levelText": "10",
+      "originalTrainer": "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年3月21日~2006年4月9日",
+      "details": "雄性",
+      "contextLabels": [
+        "岩石",
+        "超能力"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的太阳岩",
+        "10",
+        "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年3月21日~2006年4月9日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "solrock-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦发烧友俱乐部的太阳岩",
+      "levelText": "30",
+      "originalTrainer": "サクジ",
+      "games": "S",
+      "region": "日版",
+      "period": "2017年7月26日~2017年10月31日",
+      "details": "携带彗星碎片",
+      "contextLabels": [
+        "岩石",
+        "超能力"
+      ],
+      "fields": [
+        "宝可梦发烧友俱乐部的太阳岩",
+        "30",
+        "サクジ",
+        "S",
+        "日版",
+        "2017年7月26日~2017年10月31日",
+        "携带彗星碎片"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "338Solrock Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 90,
+      "attack": 95,
+      "defense": 85,
+      "specialAttack": 55,
+      "specialDefense": 65,
+      "speed": 70
+    },
+    "baseStatTotal": 460,
+    "abilityPool": [
+      "飘浮"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "太阳岩",
+    "sourceName": "0338-solrock.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

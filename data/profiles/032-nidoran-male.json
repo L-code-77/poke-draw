@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "nidoran-male",
+  "nationalDex": 32,
+  "pageTitle": "尼多朗",
+  "names": {
+    "zh": "尼多朗",
+    "ja": "ニドラン♂",
+    "en": "Nidoran♂"
+  },
+  "category": "毒针宝可梦",
+  "types": [
+    "poison"
+  ],
+  "typeNames": [
+    "毒"
+  ],
+  "heightM": 0.5,
+  "weightKg": 9,
+  "abilities": [
+    {
+      "name": "毒刺",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "斗争心",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "活力",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "陆上"
+  ],
+  "catchRate": 235,
+  "baseExperience": 60,
+  "eggCycles": 20,
+  "genderCode": 0,
+  "color": "紫",
+  "summary": "尼多朗身体为紫色，带有深紫色的斑块。它长着内部为青色的大耳朵，小门牙和小红眼睛。它的头顶长着毒角，后背也长有三排毒刺，其中中间一排较长一些。四肢较短且为两趾。尼多朗只有雄性，与牠对应的雌性宝可梦是尼多兰。",
+  "baseStats": {
+    "values": {
+      "hp": 46,
+      "attack": 57,
+      "defense": 40,
+      "specialAttack": 40,
+      "specialDefense": 40,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 273
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "耳朵很大，在听远处的声音时，耳朵会像翅膀一样拍动。生气时会放出毒针。",
+        "zhHant": "耳朵很大，在聽遠處的聲音時會像振翅一樣拍動耳朵。生氣時會放出毒針。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "它会竖起耳朵倾听危险，大而强力的角中隐藏毒液。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "一直竖起它的大耳朵感知周围的情形。当它察觉到危险便会使用毒针。",
+        "zhHant": "總是豎起大大的耳朵，探查著周遭的狀況。察覺到危險時會用毒針來應付。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "儘管體型較小，頭部的犄角中充滿了毒液，可以全身跳起，用角穿刺對方并注入毒液。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "會豎起巨大的耳朵，探測週遭的情形，若有危險逼近，全身便會處於戰鬥狀態。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "无论什么时候都震动着大耳朵，可以在最快的时间里察觉到危险。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "牵动耳朵的肌肉十分发达，可以随意将耳朵转动至任何方向。是无论多小的声音也不会听漏的宝可梦。",
+        "zhHant": "牽動耳朵的肌肉十分發達，可以隨意將耳朵轉動到任何方向。是無論多小的聲音也不會漏聽的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "耳朵很大，在听远处的声音时，耳朵会像翅膀一样拍动。生气时会放出毒针。",
+        "zhHant": "耳朵很大，在聽遠處的聲音時會像振翅一樣拍動耳朵。生氣時會放出毒針。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "它会竖起耳朵倾听危险，大而强力的角中隐藏毒液。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "会躲在草丛里只露出耳朵来探察周围的情况。能用有剧毒的角来保护自己。",
+        "zhHant": "會從草叢裡伸出耳朵來探查周圍的狀況。用帶有劇毒的角來保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "儘管體型較小，頭部的犄角中充滿了毒液，可以全身跳起，用角穿刺對方并注入毒液。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "會豎起巨大的耳朵，探測週遭的情形，若有危險逼近，全身便會處於戰鬥狀態。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会躲在草丛里只露出耳朵来探察周围的情况。能用有剧毒的角来保护自己。",
+        "zhHant": "會從草叢裡伸出耳朵來探查周圍的狀況。用帶有劇毒的角來保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会躲在草丛里只露出耳朵来探察周围的情况。能用有剧毒的角来保护自己。",
+        "zhHant": "會從草叢裡伸出耳朵來探查周圍的狀況。用帶有劇毒的角來保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会躲在草丛里只露出耳朵来探察周围的情况。能用有剧毒的角来保护自己。",
+        "zhHant": "會從草叢裡伸出耳朵來探查周圍的狀況。用帶有劇毒的角來保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "耳朵很大，在听远处的声音时，耳朵会像翅膀一样拍动。生气时会放出毒针。",
+        "zhHant": "耳朵很大，在聽遠處的聲音時會像振翅一樣拍動耳朵。生氣時會放出毒針。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "牵动耳朵的肌肉十分发达，可以随意将耳朵转动至任何方向。是无论多小的声音也不会听漏的宝可梦。",
+        "zhHant": "牽動耳朵的肌肉十分發達，可以隨意將耳朵轉動到任何方向。是無論多小的聲音也不會漏聽的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "一直竖起它的大耳朵感知周围的情形。当它察觉到危险便会使用毒针。",
+        "zhHant": "總是豎起大大的耳朵，探查著周遭的狀況。察覺到危險時會用毒針來應付。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "额头上的角含有剧毒。警戒心强，无论何时都竖着自己大大的耳朵。",
+        "zhHant": "額頭的角有劇毒。警戒心強，隨時都豎著大耳朵戒備著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "身材虽小，却性格勇敢。为了保护相好的雌性，会不顾生命果敢地战斗。",
+        "zhHant": "體型嬌小，但性情勇猛。為了保護感情好的雌性，會奮不顧身地勇敢戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会躲在草丛里只露出耳朵来探察周围的情况。能用有剧毒的角来保护自己。",
+        "zhHant": "會從草叢裡伸出耳朵來探查周圍的狀況。用帶有劇毒的角來保護自己。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "尼多朗",
+        "sprite": "032Nidoran♂",
+        "types": [
+          "poison"
+        ],
+        "typeNames": [
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "尼多力诺",
+        "sprite": "033Nidorino",
+        "types": [
+          "poison"
+        ],
+        "typeNames": [
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "尼多王",
+        "sprite": "034Nidoking",
+        "types": [
+          "poison",
+          "ground"
+        ],
+        "typeNames": [
+          "毒",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Stone",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "nidoran-male-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的尼多朗",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "GSC",
+      "region": "美版",
+      "period": "2002年2月1日~2002年2月14日\n2002年8月9日~2002年8月29日",
+      "details": "天使之吻/恶魔之吻/晨光",
+      "contextLabels": [
+        "毒"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的尼多朗",
+        "5",
+        "主角",
+        "GSC",
+        "美版",
+        "2002年2月1日~2002年2月14日\n2002年8月9日~2002年8月29日",
+        "天使之吻/恶魔之吻/晨光"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "032Nidoran♂ Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 46,
+      "attack": 57,
+      "defense": 40,
+      "specialAttack": 40,
+      "specialDefense": 40,
+      "speed": 50
+    },
+    "baseStatTotal": 273,
+    "abilityPool": [
+      "毒刺",
+      "斗争心",
+      "活力"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "尼多朗",
+    "sourceName": "0032-nidoran-male.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

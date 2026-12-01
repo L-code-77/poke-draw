@@ -1,0 +1,323 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "quagsire",
+  "nationalDex": 195,
+  "pageTitle": "沼王",
+  "names": {
+    "zh": "沼王",
+    "ja": "ヌオー",
+    "en": "Quagsire"
+  },
+  "category": "水鱼宝可梦",
+  "types": [
+    "water",
+    "ground"
+  ],
+  "typeNames": [
+    "水",
+    "地面"
+  ],
+  "heightM": 1.4,
+  "weightKg": 75,
+  "abilities": [
+    {
+      "name": "湿气",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "储水",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "纯朴",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "陆上"
+  ],
+  "catchRate": 90,
+  "baseExperience": 137,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "沼王有肥胖的淡蓝色身躯。它有两个黑点一样的眼睛和一张大嘴。它的背部和尾部有紫色和深绿色的条纹，身体总是滑溜溜的。和雄性相比，雌性沼王背面的鰭更小。",
+  "baseStats": {
+    "values": {
+      "hp": 95,
+      "attack": 85,
+      "defense": 85,
+      "specialAttack": 65,
+      "specialDefense": 65,
+      "speed": 35
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 430
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "性格悠闲自得。随心所欲游动时，头总会撞到船底。",
+        "zhHant": "性格悠閒自得。漫無目的地隨意游動時，頭總會撞到船底。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "性格悠闲自得。游动时头总会撞到河底的岩石或船底。",
+        "zhHant": "性格悠閒自得，游泳時腦袋會撞到河底的岩石或船底。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "身体总是滑溜溜的。虽然游泳时头总会撞到河底，但它自己毫不在意。",
+        "zhHant": "身體總是滑溜溜的。雖然游泳時頭總會撞到河底，但牠自己毫不在意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "会在水里张开嘴巴，然后就只是静静地等着食物自己碰巧跳进来。因为不会动，所以肚子也不怎么会饿。",
+        "zhHant": "會在水中張開嘴巴，然後什麼都不做靜靜等著食物自己碰巧跳進來。因為不會動，所以肚子也不怎麼會餓。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "性格悠闲自得。随心所欲游动时，头总会撞到船底。",
+        "zhHant": "性格悠閒自得。漫無目的地隨意游動時，頭總會撞到船底。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "性格悠闲自得。游动时头总会撞到河底的岩石或船底。",
+        "zhHant": "性格悠閒自得，游泳時腦袋會撞到河底的岩石或船底。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "性格悠闲自得。会在河底张开嘴巴静静地等着食物自己跳进来。",
+        "zhHant": "性格悠閒自得。會在河底張開嘴巴，靜靜等著食物自己跳進來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "感觉迟钝的宝可梦。就算在游泳时头撞到了岩石或船底也毫不在意。",
+        "zhHant": "反應遲鈍的寶可夢。游泳時就算頭撞到了岩石或船底，也完全不會去在意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "就算脑袋撞上船底或河里的岩石，也完全不会去在意，悠然自在地游泳的悠闲宝可梦。",
+        "zhHant": "就算腦袋撞上船底或河裡的岩石，也完全不會去在意，悠然自在地游泳的悠閒寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "性格悠闲自得。随心所欲游动时，头总会撞到船底。",
+        "zhHant": "性格悠閒自得。漫無目的地隨意游動時，頭總會撞到船底。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "性格悠闲自得。游动时头总会撞到河底的岩石或船底。",
+        "zhHant": "性格悠閒自得，游泳時腦袋會撞到河底的岩石或船底。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "就算脑袋撞上船底或河里的岩石，也完全不会去在意，悠然自在地游泳的悠闲宝可梦。",
+        "zhHant": "就算腦袋撞上船底或河裡的岩石，也完全不會去在意，悠然自在地游泳的悠閒寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "就算脑袋撞上船底或河里的岩石，也完全不会去在意，悠然自在地游泳的悠闲宝可梦。",
+        "zhHant": "就算腦袋撞上船底或河裡的岩石，也完全不會去在意，悠然自在地游泳的悠閒寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "性格悠闲自得。会在河底张开嘴巴静静地等着食物自己跳进来。",
+        "zhHant": "性格悠閒自得。會在河底張開嘴巴，靜靜等著食物自己跳進來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "性格悠闲自得。随心所欲游动时，头总会撞到船底。",
+        "zhHant": "性格悠閒自得。漫無目的地隨意游動時，頭總會撞到船底。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "会在水里张开嘴巴，然后就只是静静地等着食物自己碰巧跳进来。因为不会动，所以肚子也不怎么会饿。",
+        "zhHant": "會在水中張開嘴巴，然後什麼都不做靜靜等著食物自己碰巧跳進來。因為不會動，所以肚子也不怎麼會餓。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "就算脑袋撞上船底或河里的岩石，也完全不会去在意，悠然自在地游泳的悠闲宝可梦。",
+        "zhHant": "就算腦袋撞上船底或河裡的岩石，也完全不會去在意，悠然自在地游泳的悠閒寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "身体总是滑溜溜的。虽然游泳时头总会撞到河底，但它自己毫不在意。",
+        "zhHant": "身體總是滑溜溜的。雖然游泳時頭總會撞到河底，但牠自己毫不在意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "性格悠闲自得。会在河底张开嘴巴静静地等着食物自己跳进来。",
+        "zhHant": "性格悠閒自得。會在河底張開嘴巴，靜靜等著食物自己跳進來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "感觉迟钝的宝可梦。就算在游泳时头撞到了岩石或船底也毫不在意。",
+        "zhHant": "反應遲鈍的寶可夢。游泳時就算頭撞到了岩石或船底，也完全不會去在意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "性格悠闲自得。随心所欲游动时，头总会撞到船底。",
+        "zhHant": "性格悠閒自得。漫無目的地隨意游動時，頭總會撞到船底。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "性格悠闲自得。游动时头总会撞到河底的岩石或船底。",
+        "zhHant": "性格悠閒自得，游泳時腦袋會撞到河底的岩石或船底。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "乌波",
+        "sprite": "194Wooper",
+        "types": [
+          "water",
+          "ground"
+        ],
+        "typeNames": [
+          "水",
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "沼王",
+        "sprite": "195Quagsire",
+        "types": [
+          "water",
+          "ground"
+        ],
+        "typeNames": [
+          "水",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 20,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "195Quagsire Dream.png",
+    "195Quagsire Dream 1.png",
+    "195Quagsire Dream 2.png",
+    "195Quagsire Dream 3.png",
+    "195Quagsire Dream 4.png",
+    "195Quagsire Dream 5.png",
+    "195Quagsire Dream 6.png",
+    "195Quagsire Dream 7.png",
+    "195Quagsire Dream 8.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 95,
+      "attack": 85,
+      "defense": 85,
+      "specialAttack": 65,
+      "specialDefense": 65,
+      "speed": 35
+    },
+    "baseStatTotal": 430,
+    "abilityPool": [
+      "湿气",
+      "储水",
+      "纯朴"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "沼王",
+    "sourceName": "0195-quagsire.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

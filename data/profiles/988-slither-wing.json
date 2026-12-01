@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "slither-wing",
+  "nationalDex": 988,
+  "pageTitle": "爬地翅",
+  "names": {
+    "zh": "爬地翅",
+    "ja": "チヲハウハネ",
+    "en": "Slither Wing"
+  },
+  "category": "悖谬宝可梦",
+  "types": [
+    "bug",
+    "fighting"
+  ],
+  "typeNames": [
+    "虫",
+    "格斗"
+  ],
+  "heightM": 3.2,
+  "weightKg": 92,
+  "abilities": [
+    {
+      "name": "古代活性",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 30,
+  "baseExperience": null,
+  "eggCycles": 50,
+  "genderCode": 255,
+  "color": "白",
+  "summary": "尚未被解读的生物爬地翅，罕有目击消息，笼罩在谜团之中。它与原始时代的火神蛾其有着共同的特征。因此，或可推测它是从火神蛾的化石复原而来。然而，目前并没有火神蛾化石被发现的记录。它的名字取自广为人知的《朱之书》中所记载的神秘生物。<!--",
+  "baseStats": {
+    "values": {
+      "hp": 85,
+      "attack": 135,
+      "defense": 79,
+      "specialAttack": 85,
+      "specialDefense": 105,
+      "speed": 81
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 570
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "这只神秘的宝可梦与古老的书中介绍的名为爬地翅的生物有相似点。",
+        "zhHant": "與古老書籍裡介紹的一種叫做爬地翅的生物有著相似點的神秘寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "这只宝可梦与可疑的杂志曾介绍的火神蛾太古时代的样子长得有点像。",
+        "zhHant": "與可疑的雜誌介紹的火神蛾太古時代的樣子長得有點像的寶可夢。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "爬地翅",
+        "sprite": "988Slither Wing",
+        "types": [
+          "bug",
+          "fighting"
+        ],
+        "typeNames": [
+          "虫",
+          "格斗"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "slither-wing-event-encounter-001",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "精选特辑！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "S",
+      "region": null,
+      "period": "2023年9月22日~2023年9月25日",
+      "details": null,
+      "contextLabels": [
+        "虫",
+        "格斗"
+      ],
+      "fields": [
+        "S",
+        "精选特辑！",
+        "随机，火*",
+        "2023年9月22日~2023年9月25日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "988Slither Wing Dream.png",
+    "988Slither Wing Dream 1.png",
+    "988Slither Wing Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 85,
+      "attack": 135,
+      "defense": 79,
+      "specialAttack": 85,
+      "specialDefense": 105,
+      "speed": 81
+    },
+    "baseStatTotal": 570,
+    "abilityPool": [
+      "古代活性"
+    ],
+    "speciesTags": [
+      "paradox",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "爬地翅",
+    "sourceName": "0988-slither-wing.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

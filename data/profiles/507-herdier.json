@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "herdier",
+  "nationalDex": 507,
+  "pageTitle": "哈约克",
+  "names": {
+    "zh": "哈約克",
+    "ja": "ハーデリア",
+    "en": "Herdier"
+  },
+  "category": "忠犬宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 0.9,
+  "weightKg": 14.7,
+  "abilities": [
+    {
+      "name": "威吓",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "拨沙",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "胆量",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 120,
+  "baseExperience": 130,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "哈约克体形中等，眼睛的目光炯炯有神。它面部的毛发变为“大”字的形状，毛色大部分还是咖啡色。像斗篷一样覆盖在身上的黑色体毛会不断长出，又厚又有弹性。這厚厚的體毛连爪子和牙齿也不能轻易穿透，由此减少它受到的伤害。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 80,
+      "defense": 65,
+      "specialAttack": 35,
+      "specialDefense": 65,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 370
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "像斗篷一样覆盖在身上的黑色体毛非常坚硬。可以让它减少受到的伤害。",
+        "zhHant": "像斗篷般覆蓋身體的黑色體毛非常堅硬。可以減輕受到的傷害。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "对训练家的指示十分忠实。很久以前便开始给予养育宝可梦的训练家帮助。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "帮助训练家的同时，也照料其他的宝可梦，是非常忠诚的宝可梦。",
+        "zhHant": "在協助訓練家的同時，也會照顧其他的寶可夢，是非常忠心的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "帮助训练家的同时，也照料其他的宝可梦，是非常忠诚的宝可梦。",
+        "zhHant": "在協助訓練家的同時，也會照顧其他的寶可夢，是非常忠心的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "像斗篷一样覆盖在身上的黑色体毛非常坚硬。可以让它减少受到的伤害。",
+        "zhHant": "像斗篷般覆蓋身體的黑色體毛非常堅硬。可以減輕受到的傷害。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "帮助训练家的同时，也照料其他的宝可梦，是非常忠诚的宝可梦。",
+        "zhHant": "在協助訓練家的同時，也會照顧其他的寶可夢，是非常忠心的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "像斗篷一样覆盖在身上的黑色体毛非常坚硬。可以让它减少受到的伤害。",
+        "zhHant": "像斗篷般覆蓋身體的黑色體毛非常堅硬。可以減輕受到的傷害。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "黑色的体毛非常坚硬，会不断长出。是要花修剪费，很费事的宝可梦。",
+        "zhHant": "黑色的體毛非常堅硬，且會不斷長出，需要花錢修剪，是很費事的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "对主人的命令绝对服从。但绝对不会听看起来地位不如它的对手所说的话。",
+        "zhHant": "會忠實地聽從主人的命令。但絕對不聽自己看不起的人所說的話。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "黑色的体毛会随着成长而变得坚硬结实，连爪子和牙齿也不能轻易穿透。",
+        "zhHant": "黑色的體毛會隨著成長變得越來越堅硬結實，連爪子和牙齒也無法輕易穿透。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "与人类共同生活了很长时间，久远到连古代的壁画上都描绘着它的样子。",
+        "zhHant": "長久以來一直與人類共同生活。就連遠古時代的壁畫上都留有牠的身影。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "十分聪明，容易亲近。也有人认为它是第一种成为人类同伴的宝可梦。",
+        "zhHant": "非常聰明，容易與人親近。甚至有人說，牠是最先成為人類同伴的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "覆盖在身上的黑色体毛既厚又有弹性，甚至能把尖锐的牙齿也反弹回去。",
+        "zhHant": "覆蓋身體的黑色體毛既厚實又有彈性，就連銳利的獠牙也會被反彈。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小约克",
+        "sprite": "506Lillipup",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "哈约克",
+        "sprite": "507Herdier",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "长毛狗",
+        "sprite": "508Stoutland",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "507Herdier Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 80,
+      "defense": 65,
+      "specialAttack": 35,
+      "specialDefense": 65,
+      "speed": 60
+    },
+    "baseStatTotal": 370,
+    "abilityPool": [
+      "威吓",
+      "拨沙",
+      "胆量"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "哈约克",
+    "sourceName": "0507-herdier.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

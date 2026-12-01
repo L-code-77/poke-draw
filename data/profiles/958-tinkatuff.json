@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "tinkatuff",
+  "nationalDex": 958,
+  "pageTitle": "巧锻匠",
+  "names": {
+    "zh": "巧鍛匠",
+    "ja": "ナカヌチャン",
+    "en": "Tinkatuff"
+  },
+  "category": "锤子宝可梦",
+  "types": [
+    "fairy",
+    "steel"
+  ],
+  "typeNames": [
+    "妖精",
+    "钢"
+  ],
+  "heightM": 0.7,
+  "weightKg": 59.1,
+  "abilities": [
+    {
+      "name": "破格",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "我行我素",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "顺手牵羊",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "妖精"
+  ],
+  "catchRate": 90,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 254,
+  "color": "粉红",
+  "summary": "巧锻匠只有雌性，也没有与它对应的雄性宝可梦。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 55,
+      "defense": 55,
+      "specialAttack": 45,
+      "specialDefense": 82,
+      "speed": 78
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 380
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "为了制造又大又坚固的锤子，会去袭击劈斩司令的群体然后收集金属。",
+        "zhHant": "為了製作又大又堅固的錘子，會去襲擊劈斬司令的群體，藉以收集金屬。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "栖息在堆满破铜烂铁的地方。为了测试锤子的强度，会和伙伴们激烈地敲打彼此。",
+        "zhHant": "棲息在堆滿破銅爛鐵的地方。為了測試錘子的強度，會和夥伴們激烈地敲打彼此。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "有时会为了收集金属而来到人类居住的地方，在工厂和仓库四处翻找。",
+        "zhHant": "有時會為了收集金屬而來到人類居住的地方，在工廠或倉庫物色東西。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小锻匠",
+        "sprite": "957Tinkatink",
+        "types": [
+          "fairy",
+          "steel"
+        ],
+        "typeNames": [
+          "妖精",
+          "钢"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "巧锻匠",
+        "sprite": "958Tinkatuff",
+        "types": [
+          "fairy",
+          "steel"
+        ],
+        "typeNames": [
+          "妖精",
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 24,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "巨锻匠",
+        "sprite": "959Tinkaton",
+        "types": [
+          "fairy",
+          "steel"
+        ],
+        "typeNames": [
+          "妖精",
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 38,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "958Tinkatuff Dream.png",
+    "958Tinkatuff Dream 1.png",
+    "958Tinkatuff Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 55,
+      "defense": 55,
+      "specialAttack": 45,
+      "specialDefense": 82,
+      "speed": 78
+    },
+    "baseStatTotal": 380,
+    "abilityPool": [
+      "破格",
+      "我行我素",
+      "顺手牵羊"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "巧锻匠",
+    "sourceName": "0958-tinkatuff.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,391 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "seadra",
+  "nationalDex": 117,
+  "pageTitle": "海刺龙",
+  "names": {
+    "zh": "海刺龙",
+    "ja": "シードラ",
+    "en": "Seadra"
+  },
+  "category": "龙宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 1.2,
+  "weightKg": 25,
+  "abilities": [
+    {
+      "name": "毒刺",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "狙击手",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "湿气",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "龙"
+  ],
+  "catchRate": 75,
+  "baseExperience": 155,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "海刺龙身上长满了角或尖刺，尾巴呈卷形。它的身上的颜色有米色，蓝色。嘴巴由圆柱状变为了三棱柱状。",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 65,
+      "defense": 95,
+      "specialAttack": 95,
+      "specialDefense": 45,
+      "speed": 85
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 440
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "如果糊里糊涂想去摸它的话，有时就会被它长在身体上的刺扎到而陷入昏厥。",
+        "zhHant": "如果冒冒失失地想去摸牠，有時會被牠長滿全身的刺刺中而陷入昏迷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "此宝可梦甚至可以通过快速摆动翅膀和尾巴倒着游动。",
+        "zhHant": "這種寶可夢可以藉著快速擺動翅膀和尾巴，在面向前方的情況下向後游動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "摸它的背鳍会导致麻痹。为了避免在睡觉时被水冲走，它会用尾巴缠住珊瑚。",
+        "zhHant": "碰到牠的背鰭會導致麻痺。睡覺時會用尾巴纏住珊瑚，以免被水流沖走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "调查细胞后发现了墨海马所没有的新基因而成为话题。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "能从鳍的前端分泌出毒。鳍和骨头是好用的中药材。",
+        "zhHant": "會從鰭的前端分泌毒。牠的鰭和骨頭很適合拿來當作中藥材。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "由雄性负责抚养孩子。育儿期间会用带剧毒的刺赶走靠近它们的东西。",
+        "zhHant": "是由雄性來養育孩子。育兒時會用帶有劇毒的刺趕走靠近牠們的對象。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "如果糊里糊涂想去摸它的话，有时就会被它长在身体上的刺扎到而陷入昏厥。",
+        "zhHant": "如果冒冒失失地想去摸牠，有時會被牠長滿全身的刺刺中而陷入昏迷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "此宝可梦甚至可以通过快速摆动翅膀和尾巴倒着游动。",
+        "zhHant": "這種寶可夢可以藉著快速擺動翅膀和尾巴，在面向前方的情況下向後游動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "该宝可梦会潜入珊瑚枝的缝隙中睡觉。有些时候，人在采珊瑚时会因没有发现海刺龙而被毒刺扎伤。",
+        "zhHant": "會潛伏在珊瑚枝的縫隙中睡覺。有時會發生採珊瑚時沒注意到海刺龍而被毒刺扎到的事件。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "会通过旋转身体制造漩涡。在用强到连渔船都会被卷入的激流让猎物变弱后，会将其整个吞掉。",
+        "zhHant": "會旋轉身體製造出漩渦，用足以將漁船吞噬的激流削弱獵物的體力，然後一口吞掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "包覆住全身的剧毒尖刺，可作为中药的材料，所以很珍贵。对于接近其栖息地的敌人绝不宽容。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "身上的刺能够帮它抵御外敌。鳍和骨头是好用的中药材。",
+        "zhHant": "身上的刺能保護牠不被敵人攻擊。鰭和骨頭很適合拿來當作中藥材。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "调查细胞后发现了墨海马所没有的新基因而成为话题。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "能从鳍的前端分泌出毒。鳍和骨头是好用的中药材。",
+        "zhHant": "會從鰭的前端分泌毒。牠的鰭和骨頭很適合拿來當作中藥材。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "身上的刺能够帮它抵御外敌。鳍和骨头是好用的中药材。",
+        "zhHant": "身上的刺能保護牠不被敵人攻擊。鰭和骨頭很適合拿來當作中藥材。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "身上的刺能够帮它抵御外敌。鳍和骨头是好用的中药材。",
+        "zhHant": "身上的刺能保護牠不被敵人攻擊。鰭和骨頭很適合拿來當作中藥材。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "如果糊里糊涂想去摸它的话，有时就会被它长在身体上的刺扎到而陷入昏厥。",
+        "zhHant": "如果冒冒失失地想去摸牠，有時會被牠長滿全身的刺刺中而陷入昏迷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "此宝可梦甚至可以通过快速摆动翅膀和尾巴倒着游动。",
+        "zhHant": "這種寶可夢可以藉著快速擺動翅膀和尾巴，在面向前方的情況下向後游動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "该宝可梦会潜入珊瑚枝的缝隙中睡觉。有些时候，人在采珊瑚时会因没有发现海刺龙而被毒刺扎伤。",
+        "zhHant": "會潛伏在珊瑚枝的縫隙中睡覺。有時會發生採珊瑚時沒注意到海刺龍而被毒刺扎到的事件。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会通过旋转身体制造漩涡。在用强到连渔船都会被卷入的激流让猎物变弱后，会将其整个吞掉。",
+        "zhHant": "會旋轉身體製造出漩渦，用足以將漁船吞噬的激流削弱獵物的體力，然後一口吞掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "摸它的背鳍会导致麻痹。为了避免在睡觉时被水冲走，它会用尾巴缠住珊瑚。",
+        "zhHant": "碰到牠的背鰭會導致麻痺。睡覺時會用尾巴纏住珊瑚，以免被水流沖走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "由雄性来抚育孩子。育儿时，背上刺的毒素浓度会增加，变得更烈。",
+        "zhHant": "是由雄性來養育孩子。在育兒時，背上刺的毒素會變得更強更濃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "嘴巴虽然细，吸引力却很强。就算是比嘴巴还大的猎物，也能一瞬间吸进嘴里吃掉。",
+        "zhHant": "嘴部雖然細，但吸力卻很強。就算是比嘴還要大的食物，也都能瞬間吸進口裡吃掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "身上的刺能够帮它抵御外敌。鳍和骨头是好用的中药材。",
+        "zhHant": "身上的刺能保護牠不被敵人攻擊。鰭和骨頭很適合拿來當作中藥材。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "由雄性负责抚养孩子。育儿期间会用带剧毒的刺赶走靠近它们的东西。",
+        "zhHant": "是由雄性來養育孩子。育兒時會用帶有劇毒的刺趕走靠近牠們的對象。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "能从鳍的前端分泌出毒。鳍和骨头是好用的中药材。",
+        "zhHant": "會從鰭的前端分泌毒。牠的鰭和骨頭很適合拿來當作中藥材。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "墨海马",
+        "sprite": "116Horsea",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "海刺龙",
+        "sprite": "117Seadra",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "刺龙王",
+        "sprite": "230Kingdra",
+        "types": [
+          "water",
+          "dragon"
+        ],
+        "typeNames": [
+          "水",
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "seadra-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "龙之周活动",
+      "levelText": "45",
+      "originalTrainer": "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+      "games": "RS",
+      "region": "美版",
+      "period": "2003年9月29日~2003年10月3日",
+      "details": "携带龙之鳞片",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "龙之周活动",
+        "45",
+        "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+        "RS",
+        "美版",
+        "2003年9月29日~2003年10月3日",
+        "携带龙之鳞片"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "117Seadra Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 65,
+      "defense": 95,
+      "specialAttack": 95,
+      "specialDefense": 45,
+      "speed": 85
+    },
+    "baseStatTotal": 440,
+    "abilityPool": [
+      "毒刺",
+      "狙击手",
+      "湿气"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "海刺龙",
+    "sourceName": "0117-seadra.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

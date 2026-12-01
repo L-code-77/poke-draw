@@ -1,0 +1,463 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "bagon",
+  "nationalDex": 371,
+  "pageTitle": "宝贝龙",
+  "names": {
+    "zh": "宝贝龙",
+    "ja": "タツベイ",
+    "en": "Bagon"
+  },
+  "category": "坚硬脑袋宝可梦",
+  "types": [
+    "dragon"
+  ],
+  "typeNames": [
+    "龙"
+  ],
+  "heightM": 0.6,
+  "weightKg": 42.1,
+  "abilities": [
+    {
+      "name": "坚硬脑袋",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "强行",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "龙"
+  ],
+  "catchRate": 45,
+  "baseExperience": 89,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "宝贝龙身体为蓝色，牙齿露在外面，有着坚硬的头骨和两个小小的手臂。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 75,
+      "defense": 60,
+      "specialAttack": 40,
+      "specialDefense": 30,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 300
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "梦想着在天空翱翔，反复练习从悬崖上跳下来，在此过程中头部被锻炼得如钢铁般坚硬。",
+        "zhHant": "夢想著在天空翱翔，在不斷從懸崖上跳下來的過程中，頭部被鍛鍊得像鋼鐵般堅硬。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "梦想着在天空翱翔的宝可梦。仿佛是为了扫除无法飞行的懊恼，不停用坚硬的脑袋把巨大的岩石撞得粉碎。",
+        "zhHant": "夢想著在天空翱翔的寶可夢。也許是為了掃除無法飛行的懊惱，不停用堅硬的腦袋把巨大的岩石撞得粉碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "虽然体格娇小，但是全身都是肌肉，是力量非常强大的宝可梦。会以宛如钢铁般的头部使出头锤。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "如钢铁般坚硬的脑袋连岩石也能撞得粉碎。一直在等待长出翅膀的那一刻。",
+        "zhHant": "腦袋有如鋼鐵般堅硬，就連岩石都能撞得粉碎。會一直等待長出翅膀的那一刻。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "梦想着在天空翱翔，每天为了练习飞行而从悬崖上跳下来。",
+        "zhHant": "夢想著在天空翱翔，每天為了練習飛行而從懸崖上跳下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "用经过锻炼的颈部肌肉和铁一般坚硬的头把巨大的岩石撞得粉碎。",
+        "zhHant": "會用經過鍛鍊的頸部肌肉和鐵一般堅硬的頭顱把巨大的岩石撞得粉碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "梦想着在天空翱翔，每天为了练习飞行而从悬崖上跳下来。",
+        "zhHant": "夢想著在天空翱翔，每天為了練習飛行而從懸崖上跳下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "梦想着在天空翱翔，每天为了练习飞行而从悬崖上跳下来。",
+        "zhHant": "夢想著在天空翱翔，每天為了練習飛行而從懸崖上跳下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "用经过锻炼的颈部肌肉和铁一般坚硬的头把巨大的岩石撞得粉碎。",
+        "zhHant": "會用經過鍛鍊的頸部肌肉和鐵一般堅硬的頭顱把巨大的岩石撞得粉碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "梦想着在天空翱翔，每天为了练习飞行而从悬崖上跳下来。",
+        "zhHant": "夢想著在天空翱翔，每天為了練習飛行而從懸崖上跳下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "梦想着在天空翱翔，反复练习从悬崖上跳下来，在此过程中头部被锻炼得如钢铁般坚硬。",
+        "zhHant": "夢想著在天空翱翔，在不斷從懸崖上跳下來的過程中，頭部被鍛鍊得像鋼鐵般堅硬。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "梦想着在天空翱翔的宝可梦。仿佛是为了扫除无法飞行的懊恼，不停用坚硬的脑袋把巨大的岩石撞得粉碎。",
+        "zhHant": "夢想著在天空翱翔的寶可夢。也許是為了掃除無法飛行的懊惱，不停用堅硬的腦袋把巨大的岩石撞得粉碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "它相信自己早晚能飞，听说是因为受到遗传基因中信息的影响。",
+        "zhHant": "牠之所以深信自己總有一天能飛，據說是因為受到基因中的資訊影響。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "用钢铁般坚硬的脑袋胡乱地头锤攻击。这是无法飞到空中的精神压力造成的。",
+        "zhHant": "用鋼鐵般堅硬的腦袋胡亂地作出頭錘攻擊。這是無法飛到空中的精神壓力造成的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "每次见到在空中飞行的鸟宝可梦，就会变得非常羡慕，而用头锤把周围的东西砸得粉碎。",
+        "zhHant": "每當見到飛在天空上的鳥寶可夢，牠就會羨慕到用頭錘把周圍的東西砸得粉碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "也有说法，说它通过重重地敲打脑袋来刺激影响进化的细胞。",
+        "zhHant": "也有說法是，牠會藉由用力地撞擊頭部來刺激影響進化的細胞。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "为了有一天能翱翔天空，每天都从悬崖上跳下来，坚持训练锻炼身体。",
+        "zhHant": "為了有朝一日能在天空翱翔，牠每天都會從懸崖上跳下來，藉此不斷地鍛鍊自己的身體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "不会成群结队，喜欢单独生活。脑袋很硬，只要猛地一撞，就能把坚硬的岩石一分为二。",
+        "zhHant": "不集結成群，而是單獨生活。擁有硬得不得了的頭部，能夠一擊就把堅硬的岩石撞成兩半。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "梦想着在天空翱翔，每天为了练习飞行而从悬崖上跳下来。",
+        "zhHant": "夢想著在天空翱翔，每天為了練習飛行而從懸崖上跳下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "如钢铁般坚硬的脑袋连岩石也能撞得粉碎。一直在等待长出翅膀的那一刻。",
+        "zhHant": "腦袋有如鋼鐵般堅硬，就連岩石都能撞得粉碎。會一直等待長出翅膀的那一刻。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "它相信自己早晚能飞，听说是因为受到遗传基因中信息的影响。",
+        "zhHant": "牠之所以深信自己總有一天能飛，據說是因為受到基因中的資訊影響。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "用经过锻炼的颈部肌肉和铁一般坚硬的头把巨大的岩石撞得粉碎。",
+        "zhHant": "會用經過鍛鍊的頸部肌肉和鐵一般堅硬的頭顱把巨大的岩石撞得粉碎。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "宝贝龙",
+        "sprite": "371Bagon",
+        "types": [
+          "dragon"
+        ],
+        "typeNames": [
+          "龙"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "甲壳龙",
+        "sprite": "372Shelgon",
+        "types": [
+          "dragon"
+        ],
+        "typeNames": [
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "暴飞龙",
+        "sprite": "373Salamence",
+        "types": [
+          "dragon",
+          "flying"
+        ],
+        "typeNames": [
+          "龙",
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 50,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "bagon-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ＰＣ5周年的宝贝龙",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "RS",
+      "region": "日版",
+      "period": "2003年4月25日~2003年5月18日",
+      "details": "蛋活动赠送，铁壁／祈愿",
+      "contextLabels": [
+        "龙"
+      ],
+      "fields": [
+        "ＰＣ5周年的宝贝龙",
+        "5",
+        "主角",
+        "RS",
+        "日版",
+        "2003年4月25日~2003年5月18日",
+        "蛋活动赠送，铁壁／祈愿"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "bagon-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2012年龙年！蛋礼物和龙属性宝可梦 完全征服任务的宝可梦#宝贝龙|2012年龙年的宝贝龙",
+      "levelText": "1",
+      "originalTrainer": "主角",
+      "games": "BWB2W2",
+      "region": "日韩版",
+      "period": "2012年1月6日~2012年2月5日",
+      "details": "异色，蛋活动赠送",
+      "contextLabels": [
+        "龙"
+      ],
+      "fields": [
+        "2012年龙年！蛋礼物和龙属性宝可梦 完全征服任务的宝可梦#宝贝龙|2012年龙年的宝贝龙",
+        "1",
+        "主角",
+        "BWB2W2",
+        "日韩版",
+        "2012年1月6日~2012年2月5日",
+        "异色，蛋活动赠送"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "bagon-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "超级东京宝可梦中心的宝贝龙",
+      "levelText": "1",
+      "originalTrainer": "主角",
+      "games": "ORAS",
+      "region": "日版",
+      "period": "2015年1月17日~2015年3月1日",
+      "details": "蛋，活动赠送坚硬脑袋",
+      "contextLabels": [
+        "龙"
+      ],
+      "fields": [
+        "超级东京宝可梦中心的宝贝龙",
+        "1",
+        "主角",
+        "ORAS",
+        "日版",
+        "2015年1月17日~2015年3月1日",
+        "蛋，活动赠送坚硬脑袋"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "bagon-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "广岛ＰＣ的宝贝龙",
+      "levelText": "1",
+      "originalTrainer": "主角",
+      "games": "ORAS",
+      "region": "日版",
+      "period": "2016年4月1日~2016年4月30日",
+      "details": "蛋，活动赠送坚硬脑袋",
+      "contextLabels": [
+        "龙"
+      ],
+      "fields": [
+        "广岛ＰＣ的宝贝龙",
+        "1",
+        "主角",
+        "ORAS",
+        "日版",
+        "2016年4月1日~2016年4月30日",
+        "蛋，活动赠送坚硬脑袋"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "bagon-event-encounter-005",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "夏日活动第4弹！迎战强力的宝可梦！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年8月23日~2024年9月2日",
+      "details": null,
+      "contextLabels": [
+        "龙",
+        "龙",
+        "活动地点"
+      ],
+      "fields": [
+        "SV",
+        "夏日活动第4弹！迎战强力的宝可梦！",
+        "帕底亚地区",
+        "2024年8月23日~2024年9月2日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "371Bagon Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 75,
+      "defense": 60,
+      "specialAttack": 40,
+      "specialDefense": 30,
+      "speed": 50
+    },
+    "baseStatTotal": 300,
+    "abilityPool": [
+      "坚硬脑袋",
+      "强行"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "宝贝龙",
+    "sourceName": "0371-bagon.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

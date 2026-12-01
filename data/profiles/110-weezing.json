@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "weezing",
+  "nationalDex": 110,
+  "pageTitle": "双弹瓦斯",
+  "names": {
+    "zh": "双弹瓦斯",
+    "ja": "マタドガス",
+    "en": "Weezing"
+  },
+  "category": "毒气宝可梦",
+  "types": [
+    "poison"
+  ],
+  "typeNames": [
+    "毒"
+  ],
+  "heightM": 1.2,
+  "weightKg": 9.5,
+  "abilities": [
+    {
+      "name": "飘浮",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "化学变化气体",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "恶臭",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "不定形"
+  ],
+  "catchRate": 60,
+  "baseExperience": 173,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "双弹瓦斯是由两个瓦斯弹组成的，中间有一个连接点连接着牠们两个，全身的凸起向外界泄露着毒气。其中前面的长相更加凶恶，且有一个骷髅头的标志，后面的瓦斯弹只有圆环的标志。是一方膨胀另一方就会收缩的双胞胎瓦斯弹。有时会因为非常罕见的突变，出现两个连接在一起的双胞胎小瓦斯弹。在极罕见的状况下可以发现三胞胎双弹瓦斯。伽勒尔的样子的双弹瓦斯变得更高、更重、偏黑，顶部像烟囱，又像高礼帽，毒气在嘴边变成了胡子，就像个绅士。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 90,
+      "defense": 120,
+      "specialAttack": 85,
+      "specialDefense": 70,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 490
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "有时会因为非常罕见的突变，出现２个连接在一起的双胞胎小瓦斯弹。",
+        "zhHant": "有時會因為非常罕見的突變，出現２個連在一起的雙胞胎小瓦斯彈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在２种毒气成分长时间积聚的地方，据说会出现双胞胎瓦斯弹。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "它要靠吸收垃圾里的毒气、细菌和灰尘来维持生命。",
+        "zhHant": "牠是靠著吸收垃圾中含有的毒氣、細菌和灰塵來維持生命。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "这是一方膨胀另一方就会收缩的双胞胎瓦斯弹。它一直在体内混合着毒瓦斯。",
+        "zhHant": "一方膨脹另一方就會洩氣縮水的雙胞胎瓦斯彈。總是在體內混合著毒瓦斯。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "将它体内所含的毒瓦斯稀释到极限，就能做出最高级的香水。",
+        "zhHant": "若將牠體內所含的毒瓦斯稀釋到極限，就能做出最高級的香水。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "每当它吸收从垃圾产生的毒瓦斯时，身体就会膨胀，体内的味道也会变得更臭。",
+        "zhHant": "每當牠吸收從垃圾散發出的毒瓦斯時，身體就會膨脹，體內也會變得越來越臭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "非常喜欢腐烂的湿垃圾所产生的瓦斯。会定居在不打扫卫生的人家中，并在夜深人静时去垃圾箱中寻找瓦斯。",
+        "zhHant": "非常喜歡腐爛的垃圾廚餘產生的瓦斯。會定居在不打掃的人家中，趁夜深人靜的時候去翻找垃圾箱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "会通过让双胞胎之身依次收缩膨胀来混合毒瓦斯。越混合毒素就会越强越臭。",
+        "zhHant": "透過讓雙胞胎的身體輪流收縮膨脹來混合毒瓦斯。越是混合毒性越強，味道也越臭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "将毒瓦斯用特别的方法稀释后可以制成最高级的香水。最喜欢吃从垃圾里出来的瓦斯。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "有时会因为非常罕见的突变，出现２个连接在一起的双胞胎小瓦斯弹。",
+        "zhHant": "有時會因為非常罕見的突變，出現２個連在一起的雙胞胎小瓦斯彈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在２种毒气成分长时间积聚的地方，据说会出现双胞胎瓦斯弹。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "靠吃垃圾产生的瓦斯成长。在极罕见的状况下可以发现三胞胎双弹瓦斯。",
+        "zhHant": "靠吃垃圾產生的氣體成長。在極少數情況下會發現三胞胎的雙彈瓦斯。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "这是一方膨胀另一方就会收缩的双胞胎瓦斯弹。它一直在体内混合着毒瓦斯。",
+        "zhHant": "一方膨脹另一方就會洩氣縮水的雙胞胎瓦斯彈。總是在體內混合著毒瓦斯。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "将它体内所含的毒瓦斯稀释到极限，就能做出最高级的香水。",
+        "zhHant": "若將牠體內所含的毒瓦斯稀釋到極限，就能做出最高級的香水。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "靠吃垃圾产生的瓦斯成长。在极罕见的状况下可以发现三胞胎双弹瓦斯。",
+        "zhHant": "靠吃垃圾產生的氣體成長。在極少數情況下會發現三胞胎的雙彈瓦斯。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "吸入从垃圾中产生的毒瓦斯在体内混合，把臭味变得更强烈后撒播出去。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "这是一方膨胀另一方就会收缩的双胞胎瓦斯弹。它一直在体内混合着毒瓦斯。",
+        "zhHant": "一方膨脹另一方就會洩氣縮水的雙胞胎瓦斯彈。總是在體內混合著毒瓦斯。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "有时会因为非常罕见的突变，出现２个连接在一起的双胞胎小瓦斯弹。",
+        "zhHant": "有時會因為非常罕見的突變，出現２個連在一起的雙胞胎小瓦斯彈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "非常喜欢腐烂的湿垃圾所产生的瓦斯。会定居在不打扫卫生的人家中，并在夜深人静时去垃圾箱中寻找瓦斯。",
+        "zhHant": "非常喜歡腐爛的垃圾廚餘產生的瓦斯。會定居在不打掃的人家中，趁夜深人靜的時候去翻找垃圾箱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会通过让双胞胎之身依次收缩膨胀来混合毒瓦斯。越混合毒素就会越强越臭。",
+        "zhHant": "透過讓雙胞胎的身體輪流收縮膨脹來混合毒瓦斯。越是混合毒性越強，味道也越臭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "它要靠吸收垃圾里的毒气、细菌和灰尘来维持生命。",
+        "zhHant": "牠是靠著吸收垃圾中含有的毒氣、細菌和灰塵來維持生命。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "用２个身体来混合瓦斯。在往昔的伽勒尔似乎到处都能见到它们的身影。",
+        "zhHant": "用２個身體來混合瓦斯。在往昔的伽勒爾似乎到處都能見到牠們的身影。",
+        "plain": "（伽勒尔的样子）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "虽然吸入空气的力量稍弱于伽勒尔的双弹瓦斯，制造出的毒素却更加强力。",
+        "zhHant": "雖然吸入空氣的力量稍弱於伽勒爾的雙彈瓦斯，製造出的毒素卻更加強力。",
+        "plain": "（伽勒尔的样子）"
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "靠吃垃圾产生的瓦斯成长。在极罕见的状况下可以发现三胞胎双弹瓦斯。",
+        "zhHant": "靠吃垃圾產生的氣體成長。在極少數情況下會發現三胞胎的雙彈瓦斯。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "将它体内所含的毒瓦斯稀释到极限，就能做出最高级的香水。",
+        "zhHant": "若將牠體內所含的毒瓦斯稀釋到極限，就能做出最高級的香水。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "每当它吸收从垃圾产生的毒瓦斯时，身体就会膨胀，体内的味道也会变得更臭。",
+        "zhHant": "每當牠吸收從垃圾散發出的毒瓦斯時，身體就會膨脹，體內也會變得越來越臭。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "瓦斯弹",
+        "sprite": "109Koffing",
+        "types": [
+          "poison"
+        ],
+        "typeNames": [
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "双弹瓦斯",
+        "sprite": "110Weezing",
+        "types": [
+          "poison"
+        ],
+        "typeNames": [
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "110Weezing.png",
+    "110Weezing-Galar.png",
+    "110Weezing Dream.png",
+    "110Weezing-Galar Dream.png",
+    "110Weezing-Galar Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 90,
+      "defense": 120,
+      "specialAttack": 85,
+      "specialDefense": 70,
+      "speed": 60
+    },
+    "baseStatTotal": 490,
+    "abilityPool": [
+      "飘浮",
+      "化学变化气体",
+      "恶臭"
+    ],
+    "speciesTags": [
+      "regional-form"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "双弹瓦斯",
+    "sourceName": "0110-weezing.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

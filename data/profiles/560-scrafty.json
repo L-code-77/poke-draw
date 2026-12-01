@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "scrafty",
+  "nationalDex": 560,
+  "pageTitle": "头巾混混",
+  "names": {
+    "zh": "頭巾混混",
+    "ja": "ズルズキン",
+    "en": "Scrafty"
+  },
+  "category": "恶党宝可梦",
+  "types": [
+    "dark",
+    "fighting"
+  ],
+  "typeNames": [
+    "恶",
+    "格斗"
+  ],
+  "heightM": 1.1,
+  "weightKg": 30,
+  "abilities": [
+    {
+      "name": "蜕皮",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "自信过度",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "威吓",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "龙"
+  ],
+  "catchRate": 90,
+  "baseExperience": 171,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "头巾混混是蜥蜴宝可梦。牠的身体由橙色组成，头上有着红色的类似鸡冠的头发。牠的脸部似乎显得很憔悴，牠的鼻子很小，从外表来看只有一小点。牠有着一对大大的眼睛，不过只睁开了一半。手有三个手指，腹部中间是被分段的黑色斑纹，头部和颈部蜕下的皮像围巾和兜帽一样在脖子上，下半身蜕下的皮像裤子一样用手提着。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 90,
+      "defense": 115,
+      "specialAttack": 45,
+      "specialDefense": 115,
+      "speed": 58
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 488
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "会成群结队地打倒进入自己地盘的对手。能从口中喷出酸性的体液。"
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "按头上冠的大小来决定团队领袖。用脚踢攻击破坏混凝土块。",
+        "zhHant": "以頭冠的大小決定誰是首領。會用踢擊破壞水泥磚。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "把蜕下来的皮往上提，减少伤害的同时使出脚踢！头上的冠越大，似乎地位越高。",
+        "zhHant": "拉起蛻下的皮，在減少傷害的同時使出腳踢！似乎頭上的冠越大，地位越高。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "把蜕下来的皮往上提，减少伤害的同时使出脚踢！头上的冠越大，似乎地位越高。",
+        "zhHant": "拉起蛻下的皮，在減少傷害的同時使出腳踢！似乎頭上的冠越大，地位越高。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "按头上冠的大小来决定团队领袖。用脚踢攻击破坏混凝土块。",
+        "zhHant": "以頭冠的大小決定誰是首領。會用踢擊破壞水泥磚。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "把蜕下来的皮往上提，减少伤害的同时使出脚踢！头上的冠越大，似乎地位越高。",
+        "zhHant": "拉起蛻下的皮，在減少傷害的同時使出腳踢！似乎頭上的冠越大，地位越高。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "按头上冠的大小来决定团队领袖。用脚踢攻击破坏混凝土块。",
+        "zhHant": "以頭冠的大小決定誰是首領。會用踢擊破壞水泥磚。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "性格粗鲁，但是对于自己的家族、群体的伙伴和领地，非常重视。",
+        "zhHant": "性情很粗暴，但牠是一種對自己的家族、群體的夥伴以及地盤十分重視的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "吐出唾沫挑衅对手。有着固定的领地，会在那儿度过一生，永不离开。",
+        "zhHant": "會吐口水來挑釁對手。有著固定的地盤，會待在裡頭度過一生，永不離開。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "它看似无精打采的踢击其实拥有足以击碎修建老匠手中混凝土的破坏力。",
+        "zhHant": "牠看似無精打采的踢擊其實擁有足以擊碎修建老匠手中混凝土的破壞力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "虽然性格非常粗鲁，但也有重视家族、伙伴和领地的另一面。",
+        "zhHant": "雖然性情非常粗魯，但也有重視家族、夥伴和地盤的一面。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会成群结队地击垮进入自己地盘的对手。能从口中喷出酸性的体液。",
+        "zhHant": "會成群結隊去擊垮進到地盤裡的對手。能從口中吐出酸性的體液。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "性格粗鲁，但是对于自己的家族、群体的伙伴和领地，非常重视。",
+        "zhHant": "性情很粗暴，但牠是一種對自己的家族、群體的夥伴以及地盤十分重視的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "把蜕下来的皮往上提，减少伤害的同时使出脚踢！头上的冠越大，似乎地位越高。",
+        "zhHant": "拉起蛻下的皮，在減少傷害的同時使出腳踢！似乎頭上的冠越大，地位越高。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "滑滑小子",
+        "sprite": "559Scraggy",
+        "types": [
+          "dark",
+          "fighting"
+        ],
+        "typeNames": [
+          "恶",
+          "格斗"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "头巾混混",
+        "sprite": "560Scrafty",
+        "types": [
+          "dark",
+          "fighting"
+        ],
+        "typeNames": [
+          "恶",
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 39,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "scrafty-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "世界冠军的头巾混混",
+      "levelText": "50",
+      "originalTrainer": "WORLD11",
+      "games": "BW",
+      "region": "美版",
+      "period": "2011年8月14日",
+      "details": "雄性，勇敢，携带吃剩的东西",
+      "contextLabels": [
+        "恶",
+        "格斗"
+      ],
+      "fields": [
+        "世界冠军的头巾混混",
+        "50",
+        "WORLD11",
+        "BW",
+        "美版",
+        "2011年8月14日",
+        "雄性，勇敢，携带吃剩的东西"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "560Scrafty.png",
+    "560Scrafty-Mega.png",
+    "560Scrafty Dream.png",
+    "560Scrafty-Mega Dream.png",
+    "560Scrafty-Mega Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 90,
+      "defense": 115,
+      "specialAttack": 45,
+      "specialDefense": 115,
+      "speed": 58
+    },
+    "baseStatTotal": 488,
+    "abilityPool": [
+      "蜕皮",
+      "自信过度",
+      "威吓"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "头巾混混",
+    "sourceName": "0560-scrafty.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

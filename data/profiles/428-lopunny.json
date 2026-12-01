@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "lopunny",
+  "nationalDex": 428,
+  "pageTitle": "长耳兔",
+  "names": {
+    "zh": "长耳兔",
+    "ja": "ミミロップ",
+    "en": "Lopunny"
+  },
+  "category": "兔子宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 1.2,
+  "weightKg": 33.3,
+  "abilities": [
+    {
+      "name": "迷人之躯",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "笨拙",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "柔软",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "人型"
+  ],
+  "catchRate": 60,
+  "baseExperience": 178,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "長耳兔形似一只兔子，全身是棕色的，脚和团状毛是奶油色的。牠有粉紅色的眼睛和一個粉紅色的小鼻子。牠的耳朵是折叠起来的。超级长耳兔的耳朵发生了变化，腿部的皮肤也变为黑色。它耳朵的毛发变得少了很多。",
+  "baseStats": {
+    "values": {
+      "hp": 65,
+      "attack": 76,
+      "defense": 84,
+      "specialAttack": 54,
+      "specialDefense": 96,
+      "speed": 105
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 480
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "警戒心很强的宝可梦。一旦感知到危险，就会用耳朵尖上蓬松柔软的毛包住身体。",
+        "zhHant": "警戒心很強的寶可夢。一旦感知到危險，就會用耳尖上毛茸茸的毛皮裹住身體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "很爱干净，常常会梳理耳朵尖的毛，从不疏于保养自己。会轻盈地蹦跳着奔跑。",
+        "zhHant": "愛乾淨，對保養自己從不懈怠，時不時都在梳理耳朵前端的毛。會輕盈地跳躍奔跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "耳朵似乎非常敏感，触摸时要温柔小心，否则会被它用柔软的脚狠踹。",
+        "zhHant": "耳朵似乎非常敏感，如果不溫柔小心地觸摸，就會被牠用柔韌的腳狠踹。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "一年里换两次体毛，寒冷季节的毛非常柔软，品质上乘。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "耳朵似乎非常敏感，触摸时要温柔小心，否则会被它用柔软的脚狠踹。",
+        "zhHant": "耳朵似乎非常敏感，如果不溫柔小心地觸摸，就會被牠用柔韌的腳狠踹。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "戒备心很强。一旦感知到危险，就会轻巧地跳起来逃之夭夭。",
+        "zhHant": "警戒心很強。一旦感知到危險，就會輕盈地跳起來逃之夭夭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "戒备心很强。一旦感知到危险，就会轻巧地跳起来逃之夭夭。",
+        "zhHant": "警戒心很強。一旦感知到危險，就會輕盈地跳起來逃之夭夭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "耳朵似乎非常敏感，触摸时要温柔小心，否则会被它用柔软的脚狠踹。",
+        "zhHant": "耳朵似乎非常敏感，如果不溫柔小心地觸摸，就會被牠用柔韌的腳狠踹。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "戒备心很强。一旦感知到危险，就会轻巧地跳起来逃之夭夭。",
+        "zhHant": "警戒心很強。一旦感知到危險，就會輕盈地跳起來逃之夭夭。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "耳朵似乎非常敏感，触摸时要温柔小心，否则会被它用柔软的脚狠踹。",
+        "zhHant": "耳朵似乎非常敏感，如果不溫柔小心地觸摸，就會被牠用柔韌的腳狠踹。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "一年会换２次毛。用这个毛制作的围巾和帽子非常温暖。",
+        "zhHant": "每年會換２次毛。用這種毛製成的圍巾和帽子非常保暖。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "警戒心很强，不喜欢战斗，但能够用柔软的脚使出有力的脚踢。",
+        "zhHant": "警戒心很強。雖然不喜歡戰鬥，但牠能夠用柔韌的雙腳使出強而有力的踢腿。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "一直注意着周围的状况，遇到危险时便会施展破坏力超群的踢击。",
+        "zhHant": "總是注意著周圍的狀況。危險逼近時，就會給對手奉上破壞力十足的踢腿。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "当高温的季节结束后，就会换上富含空气的体毛，准备抵御寒冷。",
+        "zhHant": "炎熱的季節結束後，就會換上富含空氣的體毛以備寒天來臨。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "警戒心很强的宝可梦。一旦感知到危险，就会用耳朵尖上蓬松柔软的毛包住身体。",
+        "zhHant": "警戒心很強的寶可夢。一旦感知到危險，就會用耳尖上毛茸茸的毛皮裹住身體。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "很爱干净，常常会梳理耳朵尖的毛，从不疏于保养自己。会轻盈地蹦跳着奔跑。",
+        "zhHant": "愛乾淨，對保養自己從不懈怠，時不時都在梳理耳朵前端的毛。會輕盈地跳躍奔跑。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "体毛保暖力十足且极为轻盈。能够使出彷如空手道大师般的踢击，将来犯的对手轻松击退。",
+        "zhHant": "體毛保暖力十足且極為輕盈。能夠使出彷如空手道大師般的踢擊，將來犯的對手輕鬆擊退。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "耳朵似乎非常敏感，触摸时要温柔小心，否则会被它用柔软的脚狠踹。",
+        "zhHant": "耳朵似乎非常敏感，如果不溫柔小心地觸摸，就會被牠用柔韌的腳狠踹。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "卷卷耳",
+        "sprite": "427Buneary",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "长耳兔",
+        "sprite": "428Lopunny",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": {
+          "type": "Happiness",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "428Lopunny.png",
+    "428Lopunny-Mega.png",
+    "428Lopunny Dream.png",
+    "428Lopunny-Mega Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 65,
+      "attack": 76,
+      "defense": 84,
+      "specialAttack": 54,
+      "specialDefense": 96,
+      "speed": 105
+    },
+    "baseStatTotal": 480,
+    "abilityPool": [
+      "迷人之躯",
+      "笨拙",
+      "柔软"
+    ],
+    "speciesTags": [
+      "mega-evolution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "长耳兔",
+    "sourceName": "0428-lopunny.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

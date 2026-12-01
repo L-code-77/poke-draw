@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "pecharunt",
+  "nationalDex": 1025,
+  "pageTitle": "桃歹郎",
+  "names": {
+    "zh": "桃歹郎",
+    "ja": "モモワロウ",
+    "en": "Pecharunt"
+  },
+  "category": "支配宝可梦",
+  "types": [
+    "poison",
+    "ghost"
+  ],
+  "typeNames": [
+    "毒",
+    "幽灵"
+  ],
+  "heightM": 0.3,
+  "weightKg": 0.3,
+  "abilities": [
+    {
+      "name": "毒傀儡",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": null,
+  "eggCycles": null,
+  "genderCode": 255,
+  "color": "紫",
+  "summary": "桃歹郎桃形的壳是剧毒的储存库。它会将从壳分泌出的毒揉成“锁链粘糕”供人类和宝可梦享用，待对方吃下后再用锁链操控对方。“锁链粘糕”不仅非常美味，似乎还有会激发出食用者藏在深处的愿望和能力的效果。另外，桃歹郎还有狡猾的一面，它会通过用假哭骗取同情等手段，表现得像个柔弱的婴儿一样。有种说法认为，它为了得到在很久以前和自己一起生活的老夫妇想要的面具，而用“锁链粘糕”让宝伴随从自己，并动身前往了北上乡。在和厄诡椪争夺面具的战斗中落败后，它把自己关在了壳内。不知从什么时候起，人们开始将其称为“不腐之桃”。乍看之下它就像是摆在店铺前的饰品，但其实它似乎随时都在迫不及待地盼望着复活的时机。\n{|class=\"bd-幽靈 bgl-毒 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-毒 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-毒 bw-2\"|64px||class=\"bgwhite roundy bl-毒 bw-2\"|64px||class=\"bgwhite roundy bl-毒 bw-2\"|64px||class=\"bgwhite roundy bl-毒 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 88,
+      "attack": 88,
+      "defense": 160,
+      "specialAttack": 88,
+      "specialDefense": 88,
+      "speed": 88
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 600
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会让对手吃下能提升欲望和能力的毒粘糕，然后通过锁链控制对手。",
+        "zhHant": "會讓對手吃下能激發慾望與能力的毒素麻糬，然後用鎖鏈來操控對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "桃形的壳是剧毒的储存库。会制作毒粘糕来款待人和宝可梦。",
+        "zhHant": "桃形的殼是劇毒的儲藏庫。會製作帶毒的麻糬送給人和寶可夢吃。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "桃歹郎",
+        "sprite": "1025Pecharunt",
+        "types": [
+          "poison",
+          "ghost"
+        ],
+        "typeNames": [
+          "毒",
+          "幽灵"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "1025Pecharunt Dream.png",
+    "1025Pecharunt Dream 1.png",
+    "1025Pecharunt Dream 2.png",
+    "1025Pecharunt Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 88,
+      "attack": 88,
+      "defense": 160,
+      "specialAttack": 88,
+      "specialDefense": 88,
+      "speed": 88
+    },
+    "baseStatTotal": 600,
+    "abilityPool": [
+      "毒傀儡"
+    ],
+    "speciesTags": [
+      "mythical"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "桃歹郎",
+    "sourceName": "1025-pecharunt.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

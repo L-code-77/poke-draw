@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "necrozma",
+  "nationalDex": 800,
+  "pageTitle": "奈克洛兹玛",
+  "names": {
+    "zh": "奈克洛兹瑪",
+    "ja": "ネクロズマ",
+    "en": "Necrozma"
+  },
+  "category": "棱镜宝可梦",
+  "types": [
+    "psychic"
+  ],
+  "typeNames": [
+    "超能力"
+  ],
+  "heightM": 2.4,
+  "weightKg": 230,
+  "abilities": [
+    {
+      "name": "棱镜装甲",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 3,
+  "baseExperience": 120,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "黑",
+  "summary": "奈克洛兹玛的身体似乎由黑色的晶体材料构成。牠巨大的双手末端各长着三根爪子，手背突出一根白色渐变至黑色的三棱台状晶体，手臂是细长的四棱镜，手肘上有一对向前弯折的钩状晶体。牠双腿细小，小腿尤甚，足部是比腿部稍大的四棱镜，各有三根向前弯折的脚趾。牠的身体左右两侧前方带有锯齿边缘，双肩各有两个向上突起的三棱锥，手臂就连接在两个棱锥的夹缝中。背部是双肩棱锥的延伸，连接着下方的V字形晶体，这块晶体为两个四棱锥拼接，根部延伸至奈克洛兹玛的前面，向前突出。牠的胸部向前突起，包裹头部的三棱镜状脑核棱镜。奈克洛兹玛还拥有巨大的四棱锥尾巴，尖端缺半角，覆盖脑核上部，与脑核呈直角，上方的棱线突出三个四棱锥尖刺。在吸收光的时候，尾巴末端深灰色的八芒星符号就会发光。奈克洛兹玛的脑核仅在尾巴和身体夹缝处露出一部分，看起来就像牠的脸，脑核里的彩色物质在露出的角度看来就像眼睛和牙齿一样。尽管奈克洛兹玛的身体是漆黑的，牠却能像棱镜一样折射光线。",
+  "baseStats": {
+    "values": {
+      "hp": 97,
+      "attack": 107,
+      "defense": 101,
+      "specialAttack": 127,
+      "specialDefense": 89,
+      "speed": 79
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 600
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "好像一直都沉睡在地下。被认为是太古时代从其他世界来到此地的类似究极异兽的生物。",
+        "zhHant": "好像一直都沉睡在地底下。被認為是在太古時代從另一個世界來到此地，是種類似ＵＢ的生物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "光似乎是它的能量源。一个劲儿地发射激光，性格非常粗暴。",
+        "zhHant": "光似乎是牠的能量來源。毫無節制地不停發射雷射，性格非常凶暴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "为了寻找作为能量的光而发狂的样子看上去有些痛苦。好像存在于其他世界。",
+        "zhHant": "為了尋求作為能量的光而發狂的牠看起來有些痛苦。似乎是來自於其他世界。",
+        "plain": "（黃昏之鬃）（拂曉之翼）（究極奈克洛茲瑪）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "光是它的能量源。如果不吃光的话，杂质会慢慢积聚，它就会发黑而变得不能动弹。",
+        "zhHant": "光是牠的能量來源。如果一段時間沒吃到光，雜質就會逐漸累積，使得牠身體發黑且變得無法動彈。",
+        "plain": "（黃昏之鬃）（拂曉之翼）（究極奈克洛茲瑪）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "光芒是它维持生命的能量。由于一直沉睡于地下，身体因积存在体内的杂质而发黑。",
+        "zhHant": "光芒是牠維持生命的能量。由於一直沉睡在地下，身體因積存在體內的雜質而發黑。",
+        "plain": "（黃昏之鬃）（拂曉之翼）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "为生存而发狂般地寻找着光。会发射出激光，将所有东西切成碎片。",
+        "zhHant": "為生存而發狂般地尋找著光。會發射出雷射光，將所有東西切成碎片。",
+        "plain": "（黃昏之鬃）（拂曉之翼）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "奈克洛兹玛",
+        "sprite": "800Necrozma",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "necrozma-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "异色的奈克洛兹玛",
+      "levelText": "75",
+      "originalTrainer": "ひみつ\n이클립스",
+      "games": "SMUSUM",
+      "region": "日韩版",
+      "period": "2019年9月6日~2019年11月14日\n2019年9月27日~2019年11月14日",
+      "details": "异色",
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "异色的奈克洛兹玛",
+        "75",
+        "ひみつ\n이클립스",
+        "SMUSUM",
+        "日韩版",
+        "2019年9月6日~2019年11月14日\n2019年9月27日~2019年11月14日",
+        "异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "800Necrozma.png",
+    "800Necrozma-Dusk Mane.png",
+    "800Necrozma-Dawn Wings.png",
+    "800Necrozma-Ultra.png",
+    "800Necrozma Dream.png",
+    "800Necrozma Dream 1.png",
+    "800Necrozma-Dawn Wing Dream.png",
+    "800Necrozma-Dawn Wing Dream 1.png",
+    "800Necrozma-Dawn Wing Dream 2.png",
+    "800Necrozma-Dawn Wing Dream 3.png",
+    "800Necrozma-Dusk Mane Dream.png",
+    "800Necrozma-Dusk Mane Dream 1.png",
+    "800Necrozma-Dusk Mane Dream 2.png",
+    "800Necrozma-Dusk Mane Dream 3.png",
+    "800Necrozma-Ultra Dream.png",
+    "800Necrozma-Ultra Dream 1.png",
+    "800Necrozma-Ultra Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 97,
+      "attack": 107,
+      "defense": 101,
+      "specialAttack": 127,
+      "specialDefense": 89,
+      "speed": 79
+    },
+    "baseStatTotal": 600,
+    "abilityPool": [
+      "棱镜装甲"
+    ],
+    "speciesTags": [
+      "exclusive-z-move",
+      "legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "奈克洛兹玛",
+    "sourceName": "0800-necrozma.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

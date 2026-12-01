@@ -1,0 +1,660 @@
+from __future__ import annotations
+
+import json
+import random
+import unittest
+from pathlib import Path
+
+from scripts.card_rules import (
+    HIGH_IV_SPECIMEN_POLICY,
+    RARITY_BANDS,
+    calculate_rarity,
+    calculate_final_stats,
+    find_nature,
+    generate_high_iv_specimen,
+    generate_random_specimen,
+)
+from scripts.build_card_pool import MYTHICAL_VARIANTS, mythical_policies
+from scripts.build_mega_evolutions import parse_mega_manifest
+from scripts.build_pokemon_images import home_shiny_titles
+from scripts.evolution_rules import evolution_constraints_for_species
+from scripts.scrape_pokemon import (
+    build_event_index,
+    parse_event_page,
+    parse_event_distributions,
+    parse_profile,
+    parse_species_index,
+    split_top_level,
+)
+
+
+class WikitextParserTests(unittest.TestCase):
+    def test_home_shiny_titles_cover_regional_and_breed_forms(self) -> None:
+        self.assertEqual(home_shiny_titles(25, "default"), ["HOME_025_s.png"])
+        self.assertEqual(
+            home_shiny_titles(26, "alola"),
+            ["HOME_026A_s.png", "HOME_026_s.png"],
+        )
+        self.assertEqual(
+            home_shiny_titles(128, "combat-breed"),
+            ["HOME_128PA_s.png", "HOME_128_s.png"],
+        )
+        self.assertEqual(
+            home_shiny_titles(6, "mega-x", "MX"),
+            ["HOME_006MX_s.png"],
+        )
+
+    def test_mega_manifest_keeps_each_branch_and_ignores_base_artwork(self) -> None:
+        text = """
+== 超级进化列表 ==
+|[[File:006Charizard-Mega X.png]]
+|[[File:006Charizard-Mega Y.png]]
+|[[File:154Meganium.png]]
+|[[File:154Meganium-Mega.png]]
+==超级进化后的变化==
+"""
+        forms = parse_mega_manifest(text)
+        self.assertEqual(
+            [form["artworkTitle"] for form in forms],
+            [
+                "006Charizard-Mega X.png",
+                "006Charizard-Mega Y.png",
+                "154Meganium-Mega.png",
+            ],
+        )
+        self.assertEqual(forms[0]["formSlug"], "mega-x")
+
+    def test_split_top_level_preserves_nested_values(self) -> None:
+        value = "a|{{tt|b|c}}|[[Page|Label]]|d"
+        self.assertEqual(
+            split_top_level(value, "|"),
+            ["a", "{{tt|b|c}}", "[[Page|Label]]", "d"],
+        )
+
+    def test_species_index_parses_forms_and_tags(self) -> None:
+        text = """
+==第一世代宝可梦==
+{{Rdexn|1|妙蛙种子|フシギダネ|Bulbasaur|草|毒|filter=初}}
+{{Rdexn|19|小拉达|コラッタ|Rattata|一般|filter=地}}
+{{Rdexn|19|小拉达|コラッタ|Rattata|恶|一般|形态=阿罗拉|filter=地}}
+"""
+        result = parse_species_index(text, "sample.txt")
+        self.assertEqual(result["counts"]["records"], 3)
+        self.assertEqual(result["counts"]["baseSpecies"], 2)
+        self.assertEqual(result["counts"]["forms"], 1)
+        self.assertEqual(result["species"][2]["speciesId"], "rattata-alola")
+        self.assertEqual(result["species"][2]["types"], ["dark", "normal"])
+        self.assertIn("starter", result["species"][0]["tagCodes"])
+
+    def test_profile_normalizes_stats_and_fixed_event(self) -> None:
+        text = """
+{{寶可夢信息框
+|name=妙蛙种子
+|jname=フシギダネ
+|enname=Bulbasaur
+|species=种子
+|type1=草
+|type2=毒
+|ability1=茂盛
+|abilityd=叶绿素
+|ndex=001
+|height=0.7
+|weight=6.9
+}}
+{{种族值
+|type=草
+|type2=毒
+|HP=45
+|攻击=49
+|防御=49
+|特攻=65
+|特防=65
+|速度=45
+|特殊=65
+}}
+{{图鉴
+|redgreendex=-{zh-hans:测试图鉴;zh-hant:測試圖鑑}-
+}}
+{{活动赠送列表/main|测试礼物|5|主角|SV|日版|2026年1月1日|{{male}}}}
+"""
+        index_record = {
+            "nationalDex": 1,
+            "baseSpeciesId": "bulbasaur",
+            "names": {
+                "zh": "妙蛙种子",
+                "ja": "フシギダネ",
+                "en": "Bulbasaur",
+            },
+            "types": ["grass", "poison"],
+            "typeNames": ["草", "毒"],
+            "tagCodes": ["starter"],
+        }
+        profile = parse_profile(text, "妙蛙种子", index_record, {})
+        self.assertEqual(profile["baseStats"]["total"], 318)
+        self.assertNotIn("special", profile["baseStats"]["values"])
+        self.assertEqual(profile["flavorTexts"][0]["text"]["zhHans"], "测试图鉴")
+        self.assertEqual(profile["eventDistributions"][0]["kind"], "gift")
+        self.assertEqual(profile["eventDistributions"][0]["title"], "测试礼物")
+
+    def test_event_parser_keeps_event_encounter_separate(self) -> None:
+        text = """
+{{活动获得/header|草|毒|[[超极巨化]]}}
+{{活动获得/main|{{GameIconzh/8|SWSH}}|旷野地带新闻|否|2020年2月27日~2020年3月1日}}
+{{活动获得/footer|草|毒}}
+"""
+        events = parse_event_distributions(text, "bulbasaur")
+        self.assertEqual(len(events), 1)
+        self.assertEqual(events[0]["kind"], "event-encounter")
+        self.assertEqual(events[0]["title"], "旷野地带新闻")
+        self.assertIn("超极巨化", events[0]["contextLabels"])
+
+    def test_champions_event_page_parses_fixed_stats(self) -> None:
+        text = """
+'''宝可梦运动日2026的暴鲤龙'''是活动赠送宝可梦。
+{{活动赠送宝可梦/Champ
+|gen=9
+|game=Champions
+|ndex=130
+|pokemon=暴鲤龙
+|gender=m
+|type1=水
+|type2=飞行
+|ability=威吓
+|pokeball=贵重球
+|time=2026年5月24日～2026年5月31日
+|inhand=密语
+|性格=爽朗
+|STHP=2|STAtk=32|STDef=0|STSpA=0|STSpD=0|STSp=32
+|move1=攀瀑|move1type=水|move1cat=物理
+|move2=地震|move2type=地面|move2cat=物理
+|ribbonname=活动奖章
+|lang=owner
+}}
+"""
+        index_record = {
+            "nationalDex": 130,
+            "baseSpeciesId": "gyarados",
+            "names": {"zh": "暴鲤龙", "ja": "ギャラドス", "en": "Gyarados"},
+            "types": ["water", "flying"],
+            "typeNames": ["水", "飞行"],
+            "generation": 1,
+            "primaryRegion": "关都",
+            "primaryRegionId": "kanto",
+        }
+        event = parse_event_page(text, "sample.wikitext", {130: index_record})
+        self.assertEqual(event["title"], "宝可梦运动日2026的暴鲤龙")
+        self.assertEqual(event["fixedStats"]["values"]["attack"], 32)
+        self.assertEqual(event["fixedStats"]["total"], 66)
+        self.assertEqual(event["nature"], "爽朗")
+        self.assertEqual(event["moves"][0]["type"], "water")
+        self.assertEqual(event["rewards"][0]["name"], "活动奖章")
+
+    def test_event_detail_enriches_existing_distribution(self) -> None:
+        profile = {
+            "speciesId": "gyarados",
+            "nationalDex": 130,
+            "names": {"zh": "暴鲤龙", "ja": "ギャラドス", "en": "Gyarados"},
+            "types": ["water", "flying"],
+            "typeNames": ["水", "飞行"],
+            "pageTitle": "暴鲤龙",
+            "eventDistributions": [
+                {
+                    "eventId": "gyarados-gift-006",
+                    "kind": "gift",
+                    "kindName": "活动赠送",
+                    "title": "宝可梦运动日2026的暴鲤龙",
+                    "fields": [],
+                }
+            ],
+        }
+        detail = {
+            "eventId": "gyarados-gift-detail-001",
+            "speciesId": "gyarados",
+            "title": "宝可梦运动日2026的暴鲤龙",
+            "kind": "gift",
+            "kindName": "活动赠送",
+            "fixedStats": {"values": {"attack": 32}},
+            "source": {"page": "宝可梦运动日2026的暴鲤龙"},
+        }
+        result = build_event_index([profile], None, [detail])
+        self.assertEqual(len(result["events"]), 1)
+        self.assertEqual(result["events"][0]["eventId"], "gyarados-gift-006")
+        self.assertEqual(result["events"][0]["fixedStats"]["values"]["attack"], 32)
+        self.assertEqual(result["counts"]["withFixedStats"], 1)
+
+    def test_generic_event_template_parses_iv_ev_and_level(self) -> None:
+        text = """
+'''测试幻兽'''是活动赠送宝可梦。
+{{活动赠送宝可梦
+|gen=9
+|game=SV
+|receivegame=朱／紫
+|ndex=151
+|pokemon=梦幻
+|level=50
+|parent=测试训练家
+|type1=超能力
+|ability=同步
+|性格=胆小
+|IVHP=31|IVAtk=20|IVDef=21|IVSpA=31|IVSpD=22|IVSp=31
+|EVHP=4|EVAtk=0|EVDef=0|EVSpA=252|EVSpD=0|EVSp=252
+}}
+"""
+        index_record = {
+            "nationalDex": 151,
+            "baseSpeciesId": "mew",
+            "names": {"zh": "梦幻", "ja": "ミュウ", "en": "Mew"},
+            "types": ["psychic"],
+            "typeNames": ["超能力"],
+            "generation": 1,
+            "primaryRegion": "关都",
+            "primaryRegionId": "kanto",
+        }
+        event = parse_event_page(text, "mew.wikitext", {151: index_record})
+        self.assertEqual(event["levelText"], "50")
+        self.assertEqual(event["fixedIVs"]["specialAttack"], 31)
+        self.assertEqual(event["fixedEVs"]["speed"], 252)
+        self.assertEqual(event["originalTrainer"], "测试训练家")
+
+    def test_mythical_has_three_different_fixed_variants(self) -> None:
+        base_stats = {
+            "hp": 100,
+            "attack": 100,
+            "defense": 100,
+            "specialAttack": 100,
+            "specialDefense": 100,
+            "speed": 100,
+        }
+        policies = mythical_policies(base_stats)
+        self.assertEqual(len(MYTHICAL_VARIANTS), 3)
+        self.assertEqual(
+            [policy["code"] for policy in policies],
+            ["origin", "vanguard", "guardian"],
+        )
+        self.assertEqual(len({policy["nature"] for policy in policies}), 3)
+        self.assertEqual(
+            len({tuple(policy["individualValues"].values()) for policy in policies}),
+            3,
+        )
+
+    def test_final_stats_use_level_iv_ev_and_nature(self) -> None:
+        base_stats = {
+            "hp": 45,
+            "attack": 49,
+            "defense": 49,
+            "specialAttack": 65,
+            "specialDefense": 65,
+            "speed": 45,
+        }
+        ivs = {key: 31 for key in base_stats}
+        evs = {key: 0 for key in base_stats}
+        stats = calculate_final_stats(
+            base_stats,
+            level=50,
+            ivs=ivs,
+            evs=evs,
+            nature=find_nature("认真"),
+        )
+        self.assertEqual(
+            stats,
+            {
+                "hp": 120,
+                "attack": 69,
+                "defense": 69,
+                "specialAttack": 85,
+                "specialDefense": 85,
+                "speed": 65,
+            },
+        )
+
+    def test_random_specimen_obeys_game_ranges(self) -> None:
+        base_stats = {
+            "hp": 45,
+            "attack": 49,
+            "defense": 49,
+            "specialAttack": 65,
+            "specialDefense": 65,
+            "speed": 45,
+        }
+        specimen = generate_random_specimen(
+            base_stats,
+            random.Random(2026),
+            level_min=36,
+            ability_pool=[
+                {"name": "茂盛", "slot": "first", "slotName": "第一特性"},
+                {"name": "叶绿素", "slot": "hidden", "slotName": "隐藏特性"},
+            ],
+        )
+        self.assertGreaterEqual(specimen["level"], 36)
+        self.assertLessEqual(specimen["level"], 100)
+        self.assertTrue(all(0 <= value <= 31 for value in specimen["ivs"].values()))
+        self.assertLessEqual(sum(specimen["evs"].values()), 510)
+        self.assertTrue(all(value % 4 == 0 for value in specimen["evs"].values()))
+        self.assertIn(specimen["rarity"], {band["code"] for band in RARITY_BANDS})
+        self.assertEqual(
+            specimen["finalStatTotal"],
+            sum(specimen["finalStats"].values()),
+        )
+        self.assertIn(specimen["ability"]["name"], {"茂盛", "叶绿素"})
+        self.assertIn(specimen["nature"]["name"], {
+            nature["name"]
+            for nature in __import__("scripts.card_rules", fromlist=["NATURES"]).NATURES
+        })
+        self.assertIsInstance(specimen["shiny"], bool)
+        self.assertIsInstance(specimen["foil"], bool)
+
+    def test_shiny_and_foil_are_independent_rarity_variants(self) -> None:
+        base_stats = {
+            "hp": 45,
+            "attack": 49,
+            "defense": 49,
+            "specialAttack": 65,
+            "specialDefense": 65,
+            "speed": 45,
+        }
+        specimen = generate_random_specimen(
+            base_stats,
+            random.Random(2026),
+            shiny_rate=1,
+            foil_rate=1,
+            ability_pool=[{"name": "茂盛", "slot": "first", "slotName": "第一特性"}],
+        )
+        self.assertTrue(specimen["shiny"])
+        self.assertTrue(specimen["foil"])
+        self.assertGreaterEqual(
+            ["C", "R", "SR", "SSR", "UR", "XR", "PR"].index(
+                specimen["rarity"]
+            ),
+            2,
+        )
+        self.assertGreater(specimen["rarityBreakdown"]["shiny"], 0)
+        self.assertGreater(specimen["rarityBreakdown"]["foil"], 0)
+
+    def test_high_iv_specimen_varies_between_four_and_six_perfect_stats(self) -> None:
+        base_stats = {
+            "hp": 95,
+            "attack": 115,
+            "defense": 90,
+            "specialAttack": 80,
+            "specialDefense": 95,
+            "speed": 100,
+        }
+        evs = {key: 0 for key in base_stats}
+        perfect_counts = set()
+        for seed in range(80):
+            specimen = generate_high_iv_specimen(
+                base_stats,
+                random.Random(seed),
+                level=70,
+                evs=evs,
+                nature=find_nature("爽朗"),
+            )
+            perfect_counts.add(specimen["perfectIVCount"])
+            self.assertIn(specimen["perfectIVCount"], {4, 5, 6})
+            self.assertTrue(all(
+                HIGH_IV_SPECIMEN_POLICY["minimumPerStat"] <= value <= 31
+                for value in specimen["ivs"].values()
+            ))
+            self.assertIn(
+                specimen["rarity"],
+                {band["code"] for band in RARITY_BANDS},
+            )
+        self.assertNotEqual(perfect_counts, {6})
+        self.assertTrue({4, 5}.intersection(perfect_counts))
+
+    def test_elite_rarity_allowance_lets_five_v_reach_pr(self) -> None:
+        stats = {
+            "hp": 341,
+            "attack": 350,
+            "defense": 320,
+            "specialAttack": 320,
+            "specialDefense": 320,
+            "speed": 350,
+        }
+        ivs = {
+            "hp": 31,
+            "attack": 31,
+            "defense": 31,
+            "specialAttack": 31,
+            "specialDefense": 31,
+            "speed": 24,
+        }
+        evs = {
+            "hp": 252,
+            "attack": 252,
+            "defense": 0,
+            "specialAttack": 0,
+            "specialDefense": 0,
+            "speed": 6,
+        }
+        score, normal_rarity = calculate_rarity(100, ivs, evs, stats)
+        _, elite_rarity = calculate_rarity(
+            100,
+            ivs,
+            evs,
+            stats,
+            perfect_iv_allowance=1,
+        )
+        self.assertGreaterEqual(score, RARITY_BANDS[-1]["minimumScore"])
+        self.assertEqual(normal_rarity["code"], "XR")
+        self.assertEqual(elite_rarity["code"], "PR")
+
+    def test_evolution_chain_sets_absolute_level_floor(self) -> None:
+        species = {
+            "speciesId": "blastoise",
+            "baseSpeciesId": "blastoise",
+            "nationalDex": 9,
+        }
+        profile = {
+            "evolution": {
+                "stages": [
+                    {
+                        "stage": 1,
+                        "name": "杰尼龟",
+                        "sprite": "007Squirtle",
+                        "evolutionMethod": None,
+                    },
+                    {
+                        "stage": 2,
+                        "name": "卡咪龟",
+                        "sprite": "008Wartortle",
+                        "evolutionMethod": {
+                            "type": "Level",
+                            "level": 16,
+                            "item": None,
+                            "condition": None,
+                        },
+                    },
+                    {
+                        "stage": 3,
+                        "name": "水箭龟",
+                        "sprite": "009Blastoise",
+                        "evolutionMethod": {
+                            "type": "Level",
+                            "level": 36,
+                            "item": None,
+                            "condition": None,
+                        },
+                    },
+                ]
+            }
+        }
+        constraints = evolution_constraints_for_species(species, profile)
+        self.assertEqual(constraints["levelMin"], 36)
+        self.assertEqual(constraints["levelMax"], 100)
+        self.assertEqual(constraints["evolutionStage"], 3)
+        self.assertEqual(constraints["evolutionStageCount"], 3)
+        self.assertEqual(
+            [
+                method["minimumLevelRule"]
+                for method in constraints["evolutionMethods"]
+            ],
+            ["absolute-level", "absolute-level"],
+        )
+
+    def test_non_level_evolution_stays_above_previous_stage(self) -> None:
+        species = {
+            "speciesId": "golem-alola",
+            "baseSpeciesId": "golem",
+            "nationalDex": 76,
+        }
+        profile = {
+            "evolution": {
+                "stages": [
+                    {
+                        "stage": 1,
+                        "name": "小拳石",
+                        "sprite": "074Geodude",
+                        "evolutionMethod": None,
+                    },
+                    {
+                        "stage": 2,
+                        "name": "隆隆石",
+                        "sprite": "075Graveler",
+                        "evolutionMethod": {
+                            "type": "Level",
+                            "level": 25,
+                            "item": None,
+                            "condition": None,
+                        },
+                    },
+                    {
+                        "stage": 3,
+                        "name": "隆隆岩",
+                        "sprite": "076Golem",
+                        "evolutionMethod": {
+                            "type": "Trade",
+                            "level": None,
+                            "item": None,
+                            "condition": None,
+                        },
+                    },
+                ]
+            }
+        }
+        constraints = evolution_constraints_for_species(species, profile)
+        self.assertEqual(constraints["levelMin"], 26)
+        self.assertEqual(
+            constraints["evolutionMethods"][-1]["minimumLevelRule"],
+            "previous-stage-plus-one",
+        )
+
+    def test_random_specimen_rejects_inverted_level_range(self) -> None:
+        base_stats = {
+            "hp": 45,
+            "attack": 49,
+            "defense": 49,
+            "specialAttack": 65,
+            "specialDefense": 65,
+            "speed": 45,
+        }
+        with self.assertRaises(ValueError):
+            generate_random_specimen(
+                base_stats,
+                random.Random(2026),
+                level_min=50,
+                level_max=49,
+            )
+
+    def test_rarity_policy_has_seven_bands(self) -> None:
+        self.assertEqual(
+            [band["code"] for band in RARITY_BANDS],
+            ["C", "R", "SR", "SSR", "UR", "XR", "PR"],
+        )
+
+    def test_perfect_iv_count_caps_rarity(self) -> None:
+        final_stats = {
+            "hp": 400,
+            "attack": 350,
+            "defense": 300,
+            "specialAttack": 300,
+            "specialDefense": 300,
+            "speed": 350,
+        }
+        low_ivs = {
+            "hp": 30,
+            "attack": 30,
+            "defense": 30,
+            "specialAttack": 30,
+            "specialDefense": 30,
+            "speed": 30,
+        }
+        evs = {key: 84 for key in final_stats}
+        _, low_rarity = calculate_rarity(100, low_ivs, evs, final_stats)
+        self.assertEqual(low_rarity["code"], "C")
+
+        five_perfect = {**low_ivs, "hp": 31, "attack": 31, "defense": 31, "specialAttack": 31, "specialDefense": 31}
+        _, capped_rarity = calculate_rarity(100, five_perfect, evs, final_stats)
+        self.assertEqual(capped_rarity["code"], "XR")
+
+        perfect_ivs = {key: 31 for key in final_stats}
+        _, perfect_rarity = calculate_rarity(100, perfect_ivs, evs, final_stats)
+        self.assertEqual(perfect_rarity["code"], "PR")
+
+        _, shiny_rarity = calculate_rarity(
+            100,
+            low_ivs,
+            evs,
+            final_stats,
+            shiny=True,
+        )
+        _, shiny_foil_rarity = calculate_rarity(
+            100,
+            low_ivs,
+            evs,
+            final_stats,
+            shiny=True,
+            foil=True,
+        )
+        self.assertEqual(shiny_rarity["code"], "R")
+        self.assertEqual(shiny_foil_rarity["code"], "SR")
+
+
+class MegaEvolutionDataTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls) -> None:
+        root = Path(__file__).resolve().parent.parent
+        cls.mega = json.loads(
+            (root / "data" / "mega-evolutions.json").read_text(
+                encoding="utf-8"
+            )
+        )
+        cls.index = json.loads(
+            (root / "data" / "species-index.json").read_text(
+                encoding="utf-8"
+            )
+        )
+
+    def test_mega_data_contains_all_scraped_branches(self) -> None:
+        forms = self.mega["forms"]
+        self.assertEqual(len(forms), 96)
+        self.assertEqual(len({form["speciesId"] for form in forms}), 96)
+        by_id = {form["speciesId"]: form for form in forms}
+        self.assertEqual(by_id["charizard-mega-x"]["types"], ["fire", "dragon"])
+        self.assertEqual(by_id["charizard-mega-x"]["baseStats"]["total"], 634)
+        self.assertEqual(by_id["charizard-mega-y"]["baseStats"]["total"], 634)
+        self.assertEqual(by_id["mewtwo-mega-x"]["baseStats"]["total"], 780)
+        self.assertEqual(by_id["magearna-mega"]["abilities"][0]["name"], "未知")
+        self.assertEqual(
+            len([
+                form
+                for form in forms
+                if form["baseSpeciesId"] == "tatsugiri"
+            ]),
+            3,
+        )
+
+    def test_mega_forms_are_independent_index_records(self) -> None:
+        mega_records = [
+            record
+            for record in self.index["species"]
+            if record.get("isMegaEvolution")
+        ]
+        self.assertEqual(len(mega_records), 96)
+        self.assertEqual(self.index["counts"]["baseSpecies"], 1025)
+        self.assertEqual(self.index["counts"]["megaForms"], 96)
+        self.assertTrue(all(not record["isDefaultForm"] for record in mega_records))
+
+
+if __name__ == "__main__":
+    unittest.main()

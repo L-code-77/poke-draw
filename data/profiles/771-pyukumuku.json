@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "pyukumuku",
+  "nationalDex": 771,
+  "pageTitle": "拳海参",
+  "names": {
+    "zh": "拳海参",
+    "ja": "ナマコブシ",
+    "en": "Pyukumuku"
+  },
+  "category": "海参宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 0.3,
+  "weightKg": 1.2,
+  "abilities": [
+    {
+      "name": "飞出的内在物",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "纯朴",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1"
+  ],
+  "catchRate": 60,
+  "baseExperience": 144,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "黑",
+  "summary": "拳海参是一只黑色的海参。它的身上均匀排列着六个玫红色锥形，眼睛也是玫红色的，嘴巴则是像个白色的“大”字。它的背后有一团白色物体。拳海参被有保湿效果的滑溜溜的黏液覆盖着，即使是在陆上一星期内也不会变得干燥。包裹着身体的黏糊糊液体对于日晒后的护肤非常有用，阿罗拉的人会利用这种黏液作护肤用途。",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 60,
+      "defense": 130,
+      "specialAttack": 30,
+      "specialDefense": 130,
+      "speed": 5
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 410
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "栖息在沙滩等浅海地区。从身体里飞出体内器官，捕捉食物，或是与敌人战斗。",
+        "zhHant": "棲息在沙灘等淺海地區。會從身體裡彈出體內器官，藉此捕捉食物或是與敵人戰鬥。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "大量生活在沙滩上。包裹着身体的黏糊糊液体对于日晒后的护肤非常有用。",
+        "zhHant": "在沙灘隨處可見。包裹著身體的黏糊糊液體對日曬後的護膚非常有用。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "扔拳海参的文化始于将冲上岸的拳海参扔回海里这个习俗。",
+        "zhHant": "扔拳海參的文化最早是始於將被沖上海岸的拳海參扔回海裡的習俗。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "全身因体液而滑溜溜的。如果不小心踩上去就会摔倒，而且还会被生气的它殴打。",
+        "zhHant": "全身因體液而滑溜溜的。如果不小心踩到牠就會跌倒，然後被生氣的牠痛打。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "栖息于温暖的浅滩。遇到敌人时，会从嘴里吐出内脏来攻击对方。",
+        "zhHant": "棲息在溫暖的淺灘。遇到敵人時，會從嘴裡吐出內臟來攻擊對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "覆盖着皮肤的粘液具有出众的保湿效果，即使在陆地上待好几天也不会干掉。",
+        "zhHant": "覆蓋著皮膚的黏液具有出眾的保濕效果，即使在陸地上待好幾天也不會乾掉。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "拳海参",
+        "sprite": "771Pyukumuku",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "771Pyukumuku Dream.png",
+    "771Pyukumuku Dream 1.png",
+    "771Pyukumuku Dream 2.png",
+    "771Pyukumuku Dream 3.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 60,
+      "defense": 130,
+      "specialAttack": 30,
+      "specialDefense": 130,
+      "speed": 5
+    },
+    "baseStatTotal": 410,
+    "abilityPool": [
+      "飞出的内在物",
+      "纯朴"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "拳海参",
+    "sourceName": "0771-pyukumuku.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

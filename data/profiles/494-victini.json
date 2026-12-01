@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "victini",
+  "nationalDex": 494,
+  "pageTitle": "比克提尼",
+  "names": {
+    "zh": "比克提尼",
+    "ja": "ビクティニ",
+    "en": "Victini"
+  },
+  "category": "胜利宝可梦",
+  "types": [
+    "psychic",
+    "fire"
+  ],
+  "typeNames": [
+    "超能力",
+    "火"
+  ],
+  "heightM": 0.4,
+  "weightKg": 4,
+  "abilities": [
+    {
+      "name": "胜利之星",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": 270,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "黄",
+  "summary": "比克提尼是一种长得有点小，有些像老鼠的宝可梦。牠巨大而又尖锐的耳朵构成了字母V的样子。比克提尼有着蓝色的大眼睛，占据了头部很多的空间。与身体不相衬的大脑袋使牠的身体看起来要比正常的更小一些。牠的身体颜色与奶油十分相近，耳朵顶部、头顶和四肢都是橙色。牠的四肢末端是圆形的，但是在末端稍上的位置上長出类似于“爪子”的三指小手。比克提尼的两个像翅膀一样的尾巴使牠拥有了飞翔的能力。",
+  "baseStats": {
+    "values": {
+      "hp": 100,
+      "attack": 100,
+      "defense": 100,
+      "specialAttack": 100,
+      "specialDefense": 100,
+      "speed": 100
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 600
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "是会带来胜利的宝可梦。据说带着比克提尼的训练家会赢得任何对战。",
+        "zhHant": "帶來勝利的寶可夢。據說帶著比克提尼的訓練家，不論任何比賽必能取得勝利。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "体内制造出无限的能量。能将能量分给碰触到的事物。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "如果获得了比克提尼所分享的无限生成的能量，就会全身充满力量。",
+        "zhHant": "如果分享到比克提尼產出的無限能量，全身就會充滿力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "是会带来胜利的宝可梦。据说带着比克提尼的训练家会赢得任何对战。",
+        "zhHant": "帶來勝利的寶可夢。據說帶著比克提尼的訓練家，不論任何比賽必能取得勝利。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "如果获得了比克提尼所分享的无限生成的能量，就会全身充满力量。",
+        "zhHant": "如果分享到比克提尼產出的無限能量，全身就會充滿力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "是会带来胜利的宝可梦。据说带着比克提尼的训练家会赢得任何对战。",
+        "zhHant": "帶來勝利的寶可夢。據說帶著比克提尼的訓練家，不論任何比賽必能取得勝利。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "如果获得了比克提尼所分享的无限生成的能量，就会全身充满力量。",
+        "zhHant": "如果分享到比克提尼產出的無限能量，全身就會充滿力量。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "比克提尼",
+        "sprite": "494Victini",
+        "types": [
+          "psychic",
+          "fire"
+        ],
+        "typeNames": [
+          "超能力",
+          "火"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "victini-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "电影院的比克提尼",
+      "levelText": "50",
+      "originalTrainer": "アイント\nMovie14\nFILM14\nPELI14",
+      "games": "BW",
+      "region": "所有版本",
+      "period": "2011年4月16日~2011年8月31日\n2011年12月3日~2011年12月31日\n2012年4月10日~2012年4月30日\n2012年5月31日~2012年6月30日\n2012年6月12日~2012年6月26日",
+      "details": "Ｖ热焰、交错闪电、交错火焰，携带火之宝石",
+      "contextLabels": [
+        "超能力",
+        "火"
+      ],
+      "fields": [
+        "电影院的比克提尼",
+        "50",
+        "アイント\nMovie14\nFILM14\nPELI14",
+        "BW",
+        "所有版本",
+        "2011年4月16日~2011年8月31日\n2011年12月3日~2011年12月31日\n2012年4月10日~2012年4月30日\n2012年5月31日~2012年6月30日\n2012年6月12日~2012年6月26日",
+        "Ｖ热焰、交错闪电、交错火焰，携带火之宝石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "victini-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "东北的比克提尼",
+      "levelText": "100",
+      "originalTrainer": "トウホク",
+      "games": "BWB2W2",
+      "region": "日版",
+      "period": "2012年11月25日~2013年1月3日",
+      "details": "Ｖ热焰、青焰、雷击、冰封世界，携带安抚之铃",
+      "contextLabels": [
+        "超能力",
+        "火"
+      ],
+      "fields": [
+        "东北的比克提尼",
+        "100",
+        "トウホク",
+        "BWB2W2",
+        "日版",
+        "2012年11月25日~2013年1月3日",
+        "Ｖ热焰、青焰、雷击、冰封世界，携带安抚之铃"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "victini-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "Ｐスクラップ的比克提尼",
+      "levelText": "15",
+      "originalTrainer": "Ｐスクラップ",
+      "games": "ORAS",
+      "region": "日版",
+      "period": "2014年12月1日~2015年4月30日",
+      "details": "Ｖ热焰",
+      "contextLabels": [
+        "超能力",
+        "火"
+      ],
+      "fields": [
+        "Ｐスクラップ的比克提尼",
+        "15",
+        "Ｐスクラップ",
+        "ORAS",
+        "日版",
+        "2014年12月1日~2015年4月30日",
+        "Ｖ热焰"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "victini-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "20周年的比克提尼",
+      "levelText": "100",
+      "originalTrainer": "GF",
+      "games": "XYORAS",
+      "region": "美欧澳版",
+      "period": "2016年9月1日~2016年9月24日",
+      "details": null,
+      "contextLabels": [
+        "超能力",
+        "火"
+      ],
+      "fields": [
+        "20周年的比克提尼",
+        "100",
+        "GF",
+        "XYORAS",
+        "美欧澳版",
+        "2016年9月1日~2016年9月24日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "victini-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "预订精灵宝可梦 太阳／月亮的比克提尼|预订SM的比克提尼",
+      "levelText": "15",
+      "originalTrainer": "비크티니",
+      "games": "XYORAS",
+      "region": "韩版",
+      "period": "2016年10月1日~2016年11月30日",
+      "details": "Ｖ热焰，携带谜芝果",
+      "contextLabels": [
+        "超能力",
+        "火"
+      ],
+      "fields": [
+        "预订精灵宝可梦 太阳／月亮的比克提尼|预订SM的比克提尼",
+        "15",
+        "비크티니",
+        "XYORAS",
+        "韩版",
+        "2016年10月1日~2016年11月30日",
+        "Ｖ热焰，携带谜芝果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "victini-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "东北ＰＣ的比克提尼",
+      "levelText": "15",
+      "originalTrainer": "トウホク",
+      "games": "SM",
+      "region": "所有版本",
+      "period": "2017年6月30日~2017年9月3日",
+      "details": "Ｖ热焰、起死回生Lv. 15、辅助力量Lv. 15、庆祝",
+      "contextLabels": [
+        "超能力",
+        "火"
+      ],
+      "fields": [
+        "东北ＰＣ的比克提尼",
+        "15",
+        "トウホク",
+        "SM",
+        "所有版本",
+        "2017年6月30日~2017年9月3日",
+        "Ｖ热焰、起死回生Lv. 15、辅助力量Lv. 15、庆祝"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "victini-gift-007",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦世界锦标赛2022活动赠送#宝可梦世界锦标赛的比克提尼|宝可梦世界锦标赛的比克提尼",
+      "levelText": "50",
+      "originalTrainer": "勝利",
+      "games": "SWSH",
+      "region": "所有版本",
+      "period": "2022年8月18日~2022年8月22日",
+      "details": "勇敢，携带星桃果",
+      "contextLabels": [
+        "超能力",
+        "火"
+      ],
+      "fields": [
+        "宝可梦世界锦标赛2022活动赠送#宝可梦世界锦标赛的比克提尼|宝可梦世界锦标赛的比克提尼",
+        "50",
+        "勝利",
+        "SWSH",
+        "所有版本",
+        "2022年8月18日~2022年8月22日",
+        "勇敢，携带星桃果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "494Victini Dream.png",
+    "494Victini Dream 1.png",
+    "494Victini Dream 2.png",
+    "494Victini Dream 3.png",
+    "494Victini Dream 4.png",
+    "494Victini Dream 5.png",
+    "494Victini Dream 6.png",
+    "494Victini Dream 7.png",
+    "494Victini Dream 8.png",
+    "494Victini Dream 9.png",
+    "494Victini Dream 10.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 100,
+      "attack": 100,
+      "defense": 100,
+      "specialAttack": 100,
+      "specialDefense": 100,
+      "speed": 100
+    },
+    "baseStatTotal": 600,
+    "abilityPool": [
+      "胜利之星"
+    ],
+    "speciesTags": [
+      "mythical",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "比克提尼",
+    "sourceName": "0494-victini.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "tatsugiri",
+  "nationalDex": 978,
+  "pageTitle": "米立龙",
+  "names": {
+    "zh": "米立龍",
+    "ja": "シャリタツ",
+    "en": "Tatsugiri"
+  },
+  "category": "拟态宝可梦",
+  "types": [
+    "dragon",
+    "water"
+  ],
+  "typeNames": [
+    "龙",
+    "水"
+  ],
+  "heightM": 0.3,
+  "weightKg": 8,
+  "abilities": [
+    {
+      "name": "发号施令",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "引水",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中2"
+  ],
+  "catchRate": 100,
+  "baseExperience": null,
+  "eggCycles": 35,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "米立龙是非常狡猾奸诈的宝可梦，会膨胀喉囊来拟态。虽然体型小又没力气，却懂得运用智慧来求生。即使在龙宝可梦当中，它的智商也是名列前茅。它会住在吃吼霸嘴里，保护自己免于外敌袭击。为了争夺作为搭档的吃吼霸，米立龙之间会展开激烈的战斗。吃吼霸会和它联手捕捉猎物，把它当作头领般敬重。鸟宝可梦是米立龙主要的猎物，它会假装虚弱来吸引猎物接近，接着让自己同伙的宝可梦发动攻击。就算被敌人整个吞下，也会尝试用鼓起喉囊之类的方法脱身。它会凭借高智商判断情况，只要发现没有胜算，就会一溜烟地逃跑。它对自己的弱小心知肚明，因此会和伙伴结伴狩猎。身体的颜色和花纹会有差异，似乎是为了便于引诱猎物，而配合其喜好产生的变化。",
+  "baseStats": {
+    "values": {
+      "hp": 68,
+      "attack": 50,
+      "defense": 60,
+      "specialAttack": 120,
+      "specialDefense": 95,
+      "speed": 82
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 475
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "小型的龙宝可梦。会住在吃吼霸嘴里，保护自己免于外敌袭击。",
+        "zhHant": "小型的龍寶可夢。會住在吃吼霸嘴裡，保護自己免於外敵襲擊。",
+        "plain": "（上弓姿势）（下垂姿势）（平挺姿势）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "非常狡猾奸诈的宝可梦。会假装虚弱来吸引猎物接近，接着让自己同伙的宝可梦发动攻击。",
+        "zhHant": "極為奸詐狡猾的寶可夢。會假裝虛弱來吸引獵物接近，接著讓同夥的寶可夢發動攻擊。",
+        "plain": "（上弓姿势）（下垂姿势）（平挺姿势）"
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "为了争夺作为搭档的吃吼霸，米立龙之间会展开激烈的战斗。",
+        "zhHant": "為了爭奪自己搭檔的吃吼霸，米立龍會彼此展開激烈的戰鬥。",
+        "plain": "（上弓姿势）（下垂姿势）（平挺姿势）（超级进化、上弓姿势）（超级进化、下垂姿势）（超级进化、平挺姿势）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "米立龙",
+        "sprite": "978Tatsugiri",
+        "types": [
+          "dragon",
+          "water"
+        ],
+        "typeNames": [
+          "龙",
+          "水"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "tatsugiri-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "平挺姿势的米立龙",
+      "levelText": "25",
+      "originalTrainer": "WCS23\nWorlds23",
+      "games": "SV",
+      "region": "美日版",
+      "period": "2023年8月3日\n2023年8月8日~2023年8月14日",
+      "details": "平挺姿势，庆祝，携带巨大金珠",
+      "contextLabels": [
+        "龙",
+        "水"
+      ],
+      "fields": [
+        "平挺姿势的米立龙",
+        "25",
+        "WCS23\nWorlds23",
+        "SV",
+        "美日版",
+        "2023年8月3日\n2023年8月8日~2023年8月14日",
+        "平挺姿势，庆祝，携带巨大金珠"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "tatsugiri-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "夏日活动第2弹！驱使“上菜”的宝可梦们！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年7月26日~2024年8月9日",
+      "details": null,
+      "contextLabels": [
+        "龙",
+        "水",
+        "活动地点"
+      ],
+      "fields": [
+        "SV",
+        "夏日活动第2弹！驱使“上菜”的宝可梦们！",
+        "帕底亚地区\n北上乡\n蓝莓学园",
+        "2024年7月26日~2024年8月9日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "tatsugiri-event-encounter-003",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "满满当当！？在大锅湖有宝可梦大量出现中！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2026年7月17日~2026年8月7日",
+      "details": null,
+      "contextLabels": [
+        "龙",
+        "水",
+        "活动地点"
+      ],
+      "fields": [
+        "SV",
+        "满满当当！？在大锅湖有宝可梦大量出现中！",
+        "帕底亚地区大锅湖",
+        "2026年7月17日~2026年8月7日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "978Tatsugiri-Curly.png",
+    "978Tatsugiri-Droopy.png",
+    "978Tatsugiri-Stretchy.png",
+    "978Tatsugiri-Curly Mega.png",
+    "978Tatsugiri-Droopy Mega.png",
+    "978Tatsugiri-Stretchy Mega.png",
+    "978Tatsugiri-Curly Dream.png",
+    "978Tatsugiri-Curly Dream 1.png",
+    "978Tatsugiri-Curly Dream 2.png",
+    "978Tatsugiri-Curly Dream 3.png",
+    "978Tatsugiri-Curly Dream 4.png",
+    "978Tatsugiri-Curly Dream 5.png",
+    "978Tatsugiri-Droopy Dream.png",
+    "978Tatsugiri-Droopy Dream 1.png",
+    "978Tatsugiri-Droopy Dream 2.png",
+    "978Tatsugiri-Droopy Dream 3.png",
+    "978Tatsugiri-Droopy Dream 4.png",
+    "978Tatsugiri-Droopy Dream 5.png",
+    "978Tatsugiri-Stretchy Dream.png",
+    "978Tatsugiri-Stretchy Dream 1.png",
+    "978Tatsugiri-Stretchy Dream 2.png",
+    "978Tatsugiri-Stretchy Dream 3.png",
+    "978Tatsugiri-Stretchy Dream 4.png",
+    "978Tatsugiri-Stretchy Dream 5.png",
+    "978Tatsugiri-Stretchy Dream 6.png",
+    "978Tatsugiri-Stretchy Dream 7.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 68,
+      "attack": 50,
+      "defense": 60,
+      "specialAttack": 120,
+      "specialDefense": 95,
+      "speed": 82
+    },
+    "baseStatTotal": 475,
+    "abilityPool": [
+      "发号施令",
+      "引水"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "米立龙",
+    "sourceName": "0978-tatsugiri.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

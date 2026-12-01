@@ -1,0 +1,292 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "deino",
+  "nationalDex": 633,
+  "pageTitle": "单首龙",
+  "names": {
+    "zh": "單首龍",
+    "ja": "モノズ",
+    "en": "Deino"
+  },
+  "category": "粗鲁宝可梦",
+  "types": [
+    "dark",
+    "dragon"
+  ],
+  "typeNames": [
+    "恶",
+    "龙"
+  ],
+  "heightM": 0.8,
+  "weightKg": 17.3,
+  "abilities": [
+    {
+      "name": "活力",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "龙"
+  ],
+  "catchRate": 45,
+  "baseExperience": 60,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "单首龙的身体为蓝色，黑色的毛将牠们的眼睛遮住，一直延伸到它颈部接近四肢的位置。单首龙呈现四肢站立，它的尾部很小，它的头顶毛发有尖尖的部位凸起。",
+  "baseStats": {
+    "values": {
+      "hp": 52,
+      "attack": 65,
+      "defense": 50,
+      "specialAttack": 45,
+      "specialDefense": 50,
+      "speed": 38
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 300
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "不管遇到什么都习惯先咬再说。只要是能吃的东西什么都会吃。如果贸然靠近会很危险。",
+        "zhHant": "不管遇到什麼都習慣一口咬上。只要是能吃的東西什麼都吃。貿然靠近的話可十分危險。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "因为眼睛看不见，所以会又撞又咬地来探索周围。浑身新伤不断。",
+        "zhHant": "由於眼睛看不見，所以會又撞又咬地探索四周。全身新傷不斷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "因为不了解周围的情形，所以会不断地到处乱撞，撞到活物时就咬住吃。",
+        "zhHant": "由於不清楚周圍的情況，因此會四處亂撞，撞到會動的東西時就咬住狂吃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "因为眼睛看不见，所以会又撞又咬地来探索周围。浑身新伤不断。",
+        "zhHant": "由於眼睛看不見，所以會又撞又咬地探索四周。全身新傷不斷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "因为不了解周围的情形，所以会不断地到处乱撞，撞到活物时就咬住吃。",
+        "zhHant": "由於不清楚周圍的情況，因此會四處亂撞，撞到會動的東西時就咬住狂吃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "因为眼睛看不见，所以会又撞又咬地来探索周围。浑身新伤不断。",
+        "zhHant": "由於眼睛看不見，所以會又撞又咬地探索四周。全身新傷不斷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "因为不了解周围的情形，所以会不断地到处乱撞，撞到活物时就咬住吃。",
+        "zhHant": "由於不清楚周圍的情況，因此會四處亂撞，撞到會動的東西時就咬住狂吃。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "不管遇到什么都习惯先咬再说。据说如果咬起来味道不错，它就会牢牢记住那种气味。",
+        "zhHant": "不管遇到什麼都習慣先咬再說。據說如果咬起來味道不錯，牠就會牢牢記住那種氣味。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "因为眼睛看不见，所以会又撞又咬，来判断四周的状况。",
+        "zhHant": "因為眼睛看不見，所以會又撞又咬，來判斷四周的狀況。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "因为它的眼睛看不见，所以无论确认什么都是用咬的。在和它变亲密之前会浑身是伤。",
+        "zhHant": "因為眼睛看不見，所以不管要確認什麼都是先咬再說。和牠變親密前會滿身是傷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "它的栖息之处在洞窟深处。那里缺少食物，因此只要有会动的东西，它都想去咬来吃掉。",
+        "zhHant": "棲息的洞窟深處缺乏食糧，因此只要是會動的東西，牠都會想去咬住吃掉。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "单首龙",
+        "sprite": "633Deino",
+        "types": [
+          "dark",
+          "dragon"
+        ],
+        "typeNames": [
+          "恶",
+          "龙"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "双首暴龙",
+        "sprite": "634Zweilous",
+        "types": [
+          "dark",
+          "dragon"
+        ],
+        "typeNames": [
+          "恶",
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 50,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "三首恶龙",
+        "sprite": "635Hydreigon",
+        "types": [
+          "dark",
+          "dragon"
+        ],
+        "typeNames": [
+          "恶",
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 64,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "deino-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2012年龙年！蛋礼物和龙属性宝可梦 完全征服任务的宝可梦#单首龙|2012年龙年的单首龙",
+      "levelText": "1",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "日版",
+      "period": "2012年1月6日~2012年2月5日",
+      "details": "蛋活动赠送，异色",
+      "contextLabels": [
+        "恶",
+        "龙"
+      ],
+      "fields": [
+        "2012年龙年！蛋礼物和龙属性宝可梦 完全征服任务的宝可梦#单首龙|2012年龙年的单首龙",
+        "1",
+        "主角",
+        "BW",
+        "日版",
+        "2012年1月6日~2012年2月5日",
+        "蛋活动赠送，异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "deino-event-encounter-002",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年10月1日~2020年10月31日",
+      "details": null,
+      "contextLabels": [
+        "恶",
+        "龙",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年10月1日~2020年10月31日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "633Deino Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 52,
+      "attack": 65,
+      "defense": 50,
+      "specialAttack": 45,
+      "specialDefense": 50,
+      "speed": 38
+    },
+    "baseStatTotal": 300,
+    "abilityPool": [
+      "活力"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "单首龙",
+    "sourceName": "0633-deino.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

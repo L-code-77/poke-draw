@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "skorupi",
+  "nationalDex": 451,
+  "pageTitle": "钳尾蝎",
+  "names": {
+    "zh": "钳尾蝎",
+    "ja": "スコルピ",
+    "en": "Skorupi"
+  },
+  "category": "蝎子宝可梦",
+  "types": [
+    "poison",
+    "bug"
+  ],
+  "typeNames": [
+    "毒",
+    "虫"
+  ],
+  "heightM": 0.8,
+  "weightKg": 12,
+  "abilities": [
+    {
+      "name": "战斗盔甲",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "狙击手",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "锐利目光",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "虫",
+    "水中3"
+  ],
+  "catchRate": 120,
+  "baseExperience": 114,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "钳尾蝎全身蓝紫相间，尾巴末端有一个钳子，前肢尖端有白色钩子。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 50,
+      "defense": 90,
+      "specialAttack": 30,
+      "specialDefense": 55,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 330
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "用尾巴上的钩爪夹住猎物并注入毒素。很执着，毒不发作就绝不松开。",
+        "zhHant": "會用尾巴上的鉤爪夾住獵物並注入毒素。性情執著，在毒發作之前絕不會鬆開。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "栖息在干燥的土地上。会在沙地里挖洞，然后潜藏在里面等待猎物上门。",
+        "zhHant": "棲息在乾燥的土地上。會在沙地上挖洞，並埋伏在裡面等待獵物上門。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "当尾巴上的钳子闭合后，会从针尖渗出毒素。可以不吃东西存活１年。"
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "躲藏在沙子中伏击猎物。从尾巴上的钩爪放出毒素，了结猎物。",
+        "zhHant": "埋伏在沙中等待獵物。會從尾巴上的鉤爪放出毒素來解決獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "当尾巴上的钳子闭合后，会从针尖渗出毒素。可以不吃东西存活１年。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "生活在干燥的土地上，可以一年到头什么都不吃地伏击猎物。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "用尾巴上的钩爪夹住猎物并注入毒素。很执着，毒不发作就绝不松开。",
+        "zhHant": "會用尾巴上的鉤爪夾住獵物並注入毒素。性情執著，在毒發作之前絕不會鬆開。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "躲藏在沙子中伏击猎物。从尾巴上的钩爪放出毒素，了结猎物。",
+        "zhHant": "埋伏在沙中等待獵物。會從尾巴上的鉤爪放出毒素來解決獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "用尾巴上的钩爪夹住猎物并注入毒素。很执着，毒不发作就绝不松开。",
+        "zhHant": "會用尾巴上的鉤爪夾住獵物並注入毒素。性情執著，在毒發作之前絕不會鬆開。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "躲藏在沙子中伏击猎物。从尾巴上的钩爪放出毒素，了结猎物。",
+        "zhHant": "埋伏在沙中等待獵物。會從尾巴上的鉤爪放出毒素來解決獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "将自己的身体埋在沙子里，一声不响地等待猎物。祖先和烧火蚣的祖先是近亲。",
+        "zhHant": "將自己的身體埋在沙子裡，一聲不響地等待獵物。祖先和燒火蚣的祖先是近親。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "用尾巴上带毒的钩爪袭击对手。一旦被夹住，毒素就会扩散开来，导致全身无法动弹。",
+        "zhHant": "用尾巴上帶毒的鉤爪襲擊對手。一旦被夾住，毒素就會擴散開來，導致全身無法動彈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "用尾巴上的钩爪夹住猎物并注入毒素。很执着，毒不发作就绝不松开。",
+        "zhHant": "會用尾巴上的鉤爪夾住獵物並注入毒素。性情執著，在毒發作之前絕不會鬆開。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "栖息在干燥的土地上。会在沙地里挖洞，然后潜藏在里面等待猎物上门。",
+        "zhHant": "棲息在乾燥的土地上。會在沙地上挖洞，並埋伏在裡面等待獵物上門。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "钳子不但锐利而且带毒，毫无疑问是种危险的宝可梦。但对于寒冷似乎缺乏抵抗力。",
+        "zhHant": "尾上鉗子不但銳利而且帶毒，毫無疑問是種危險的寶可夢。但對於寒冷似乎缺乏抵抗力。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "钳尾蝎",
+        "sprite": "451Skorupi",
+        "types": [
+          "poison",
+          "bug"
+        ],
+        "typeNames": [
+          "毒",
+          "虫"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "龙王蝎",
+        "sprite": "452Drapion",
+        "types": [
+          "poison",
+          "dark"
+        ],
+        "typeNames": [
+          "毒",
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 40,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "451Skorupi Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 50,
+      "defense": 90,
+      "specialAttack": 30,
+      "specialDefense": 55,
+      "speed": 65
+    },
+    "baseStatTotal": 330,
+    "abilityPool": [
+      "战斗盔甲",
+      "狙击手",
+      "锐利目光"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "钳尾蝎",
+    "sourceName": "0451-skorupi.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

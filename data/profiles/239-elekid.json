@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "elekid",
+  "nationalDex": 239,
+  "pageTitle": "电击怪",
+  "names": {
+    "zh": "电击怪",
+    "ja": "エレキッド",
+    "en": "Elekid"
+  },
+  "category": "电气宝可梦",
+  "types": [
+    "electric"
+  ],
+  "typeNames": [
+    "电"
+  ],
+  "heightM": 0.6,
+  "weightKg": 23.5,
+  "abilities": [
+    {
+      "name": "静电",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "干劲",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 45,
+  "baseExperience": 106,
+  "eggCycles": 25,
+  "genderCode": 63,
+  "color": "黄",
+  "summary": "电击怪头上有类似插头的角，身上有黄色和黑色的图案。它的身体呈椭圆形，手臂上也有着两圈黑色的条纹，电击怪的腿很短，肚子中间有一道闪电花纹。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 63,
+      "defense": 37,
+      "specialAttack": 65,
+      "specialDefense": 55,
+      "speed": 95
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 360
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "会一圈圈抡动双臂产生电力，但很快就会感到疲惫，因此只能储存少量电力。",
+        "zhHant": "會一圈圈轉動雙臂製造電力，但沒兩三下就會感到疲累，因此只能儲存少量的電力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "不论是多么强烈的暴风雨，只要有打雷的话，就会高兴地到处去玩。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "非常喜欢暴雷。将电力储存到身体里时，角与角之间会发出青白色的光。",
+        "zhHant": "非常喜歡激烈的雷電。在將電力儲存到身體裡時，兩隻角中間會發出藍白色的亮光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "如果体内储存的电力在碰触到金属后被放电放光的话，就会一圈圈抡动双臂再次充电。",
+        "zhHant": "如果體內儲存的電力在碰觸到金屬後放電放光的話，就會一圈圈轉動雙臂再次充電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "不论是多么强烈的暴风雨，只要有打雷的话，就会高兴地到处去玩。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "会一圈圈抡动双臂产生电力，但很快就会感到疲惫，因此只能储存少量电力。",
+        "zhHant": "會一圈圈轉動雙臂製造電力，但沒兩三下就會感到疲累，因此只能儲存少量的電力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpdex",
+      "text": {
+        "zhHans": "会一圈圈抡动双臂产生电力。不过无法储存产生的电力。",
+        "zhHant": "會一圈圈轉動雙臂製造電力。不過無法儲存產生出的電力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "两角之间有微弱的电流，如果不小心把手伸过去，就会被电麻。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "会一圈圈抡动双臂产生电力，但很快就会感到疲惫，因此只能储存少量电力。",
+        "zhHant": "會一圈圈轉動雙臂製造電力，但沒兩三下就會感到疲累，因此只能儲存少量的電力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "不论是多么强烈的暴风雨，只要有打雷的话，就会高兴地到处去玩。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "两角之间有微弱的电流，如果不小心把手伸过去，就会被电麻。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "如果一圈圈抡动双臂产生电力的话，两角中间就会发出蓝白色的光。",
+        "zhHant": "如果一圈圈轉動雙臂產生電力的話，兩隻角中間就會發出藍白色的亮光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会一圈圈抡动双臂产生电力。不过无法储存产生的电力。",
+        "zhHant": "會一圈圈轉動雙臂製造電力。不過無法儲存產生出的電力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "如果一圈圈抡动双臂产生电力的话，两角中间就会发出蓝白色的光。",
+        "zhHant": "如果一圈圈轉動雙臂產生電力的話，兩隻角中間就會發出藍白色的亮光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "如果体内储存的电力在碰触到金属后被放电放光的话，就会一圈圈抡动双臂再次充电。",
+        "zhHant": "如果體內儲存的電力在碰觸到金屬後放電放光的話，就會一圈圈轉動雙臂再次充電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "在家的时候，插座就相当于奶瓶。可以从中滋滋地吸取电力哦。",
+        "zhHant": "在家的時候，插座就相當於奶瓶。會啜啜地吸取電力哦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "与过来抢夺电的托戈德玛尔经常发生斗殴。胜负大体上可以说是不相上下。",
+        "zhHant": "常常跟來搶奪電力的托戈德瑪爾打架。結果通常是不分上下。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "听到打雷的声音会很高兴。如果事先将打雷的声音录下来，那么在它消沉的时候就能很方便地放给它听了哦。",
+        "zhHant": "聽到打雷的聲音就會很高興。如果能先把打雷的聲音錄下來，當牠心情低落的時候會很好用。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "当角发出青白色亮光时，就表示充电已经完成了。如果去摸，就会被电得麻麻的。",
+        "zhHant": "當角發出青白色亮光時，就代表充電已經完成了。如果去摸就會被電到麻痺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "一旦暴风雨将至就会变得非常浮躁。听到雷鸣便会难掩兴奋。",
+        "zhHant": "暴風雨靠近時就會變得坐立難安。一聽到打雷聲，就會按捺不住地吵鬧起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "储存电力的本领还不到家。为了吸取电力，会偷偷潜入民宅寻找插座。",
+        "zhHant": "還不擅長儲存電力。為了吸食電力，會偷偷潛入民宅尋找插座。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会一圈圈抡动双臂产生电力。不过无法储存产生的电力。",
+        "zhHant": "會一圈圈轉動雙臂製造電力。不過無法儲存產生出的電力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "会转动双臂来发电。当在雷雨中听见山中传来孩童嬉闹的声音，那便是由电击怪所发出的。",
+        "zhHant": "會轉動雙臂來發電。當在雷雨中聽見山中傳來孩童嬉鬧的聲音，那便是由電擊怪所發出的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "非常喜欢暴雷。将电力储存到身体里时，角与角之间会发出青白色的光。",
+        "zhHant": "非常喜歡激烈的雷電。在將電力儲存到身體裡時，兩隻角中間會發出藍白色的亮光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会一圈圈抡动双臂产生电力，但很快就会感到疲惫，因此只能储存少量电力。",
+        "zhHant": "會一圈圈轉動雙臂製造電力，但沒兩三下就會感到疲累，因此只能儲存少量的電力。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Baby",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "电击怪",
+        "sprite": "239Elekid",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "电击兽",
+        "sprite": "125Electabuzz",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "电击魔兽",
+        "sprite": "466Electivire",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "239Elekid Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 63,
+      "defense": 37,
+      "specialAttack": 65,
+      "specialDefense": 55,
+      "speed": 95
+    },
+    "baseStatTotal": 360,
+    "abilityPool": [
+      "静电",
+      "干劲"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "电击怪",
+    "sourceName": "0239-elekid.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

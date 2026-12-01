@@ -1,0 +1,353 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "carvanha",
+  "nationalDex": 318,
+  "pageTitle": "利牙鱼",
+  "names": {
+    "zh": "利牙鱼",
+    "ja": "キバニア",
+    "en": "Carvanha"
+  },
+  "category": "凶猛宝可梦",
+  "types": [
+    "water",
+    "dark"
+  ],
+  "typeNames": [
+    "水",
+    "恶"
+  ],
+  "heightM": 0.8,
+  "weightKg": 20.8,
+  "abilities": [
+    {
+      "name": "粗糙皮肤",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "加速",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中2"
+  ],
+  "catchRate": 225,
+  "baseExperience": 88,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "利牙鱼的背部是蓝色的，腹部是红色的。牠的鳍除尾鳍外基本是黄色的，腹部上有星形图案。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 90,
+      "defense": 20,
+      "specialAttack": 65,
+      "specialDefense": 20,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 305
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "发达的颚与尖锐的牙齿有着能咬碎船底的破坏力。有很多船只因遭到利牙鱼的袭击而沉没。",
+        "zhHant": "發達的雙顎與尖銳的牙齒有著能咬碎船底的破壞力。有許多船隻因遭到利牙魚的襲擊而沉沒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "会成群结队袭击那些在自己领地上胡闹的家伙，并用尖牙将其咬碎。一旦落单了，就会变得十分胆小。",
+        "zhHant": "會成群結隊襲擊那些在自己地盤裡胡鬧的傢伙，並用尖牙咬碎對手。一旦落單就會變得很膽小。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "会集体袭击船只使船沉没。虽然被称为非常凶暴的宝可梦，不过一旦剩下一只时就会马上逃掉。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "栖息于流经丛林的大河中。会成群结队袭击进入自己领地的猎物。",
+        "zhHant": "棲息在流經叢林的大河中。會成群結隊襲擊混進自己地盤的獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "会成群结队攻击进入自己领地的对手。尖锐的牙齿连船的底部也能咬穿。",
+        "zhHant": "會成群結隊襲擊進入自己地盤裡的對手。銳利的牙齒就連船隻的底部都能咬碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "会成群结队袭击船只，咬穿船底，并让船只沉入水中。栖息于丛林里的河流中。",
+        "zhHant": "會成群結隊襲擊船隻，咬穿船底讓船隻沉沒。棲息在叢林裡的河流中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会成群结队攻击进入自己领地的对手。尖锐的牙齿连船的底部也能咬穿。",
+        "zhHant": "會成群結隊襲擊進入自己地盤裡的對手。銳利的牙齒就連船隻的底部都能咬碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会成群结队攻击进入自己领地的对手。尖锐的牙齿连船的底部也能咬穿。",
+        "zhHant": "會成群結隊襲擊進入自己地盤裡的對手。銳利的牙齒就連船隻的底部都能咬碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会成群结队袭击船只，咬穿船底，并让船只沉入水中。栖息于丛林里的河流中。",
+        "zhHant": "會成群結隊襲擊船隻，咬穿船底讓船隻沉沒。棲息在叢林裡的河流中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "栖息于流经丛林的大河中。会成群结队袭击进入自己领地的猎物。",
+        "zhHant": "棲息在流經叢林的大河中。會成群結隊襲擊混進自己地盤的獵物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "发达的颚与尖锐的牙齿有着能咬碎船底的破坏力。有很多船只因遭到利牙鱼的袭击而沉没。",
+        "zhHant": "發達的雙顎與尖銳的牙齒有著能咬碎船底的破壞力。有許多船隻因遭到利牙魚的襲擊而沉沒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "会成群结队袭击那些在自己领地上胡闹的家伙，并用尖牙将其咬碎。一旦落单了，就会变得十分胆小。",
+        "zhHant": "會成群結隊襲擊那些在自己地盤裡胡鬧的傢伙，並用尖牙咬碎對手。一旦落單就會變得很膽小。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "每个群体都拥有自己的领地。对于入侵者，会毫不留情地露出牙齿发动袭击。",
+        "zhHant": "每個群體都擁有自己的地盤。對於入侵者，會毫不留情地露出牙齒發動攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "即使一丝丝血的味道也能闻到，并以集群形式袭击猎物。但只有１只的话，就相当胆小。",
+        "zhHant": "能聞出些微的鮮血氣味，集體攻擊獵物。只有１隻的時候相當膽小。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "非常胆小，１只的话不会去狩猎。如果聚集了５只左右的话，就会一下子变得很粗暴。",
+        "zhHant": "個性膽小，只有１隻的話連狩獵也不敢去，但如果聚集了５隻左右就會一下子變得兇暴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "结实的颚部和牙齿，如果是木头造的船，轻易就可以咬碎。围绕食物的问题，和野蛮鲈鱼争斗。",
+        "zhHant": "結實的下巴和牙齒能夠輕易地咬碎木造的船隻。與野蠻鱸魚互相爭奪著食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "即使发现猎物也不会单独发起攻击。会等待伙伴的到来，发动集体攻击。",
+        "zhHant": "只有１隻時即使發現了獵物也不會發動攻擊。會等到夥伴來之後，再結隊襲擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "拥有锋利的牙齿和结实的下颚。水手们绝不会主动靠近利牙鱼的栖息地。",
+        "zhHant": "擁有銳利的牙齒和結實的下巴。船員們絕對不會去靠近利牙魚棲息的地方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会成群结队攻击进入自己领地的对手。尖锐的牙齿连船的底部也能咬穿。",
+        "zhHant": "會成群結隊襲擊進入自己地盤裡的對手。銳利的牙齒就連船隻的底部都能咬碎。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "栖息于流经丛林的大河中。会成群结队袭击进入自己领地的猎物。",
+        "zhHant": "棲息在流經叢林的大河中。會成群結隊襲擊混進自己地盤的獵物。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "利牙鱼",
+        "sprite": "318Carvanha",
+        "types": [
+          "water",
+          "dark"
+        ],
+        "typeNames": [
+          "水",
+          "恶"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "巨牙鲨",
+        "sprite": "319Sharpedo",
+        "types": [
+          "water",
+          "dark"
+        ],
+        "typeNames": [
+          "水",
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "carvanha-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "超级东京宝可梦中心的利牙鱼",
+      "levelText": "1",
+      "originalTrainer": "主角",
+      "games": "ORAS",
+      "region": "日版",
+      "period": "2015年1月17日~2015年3月1日",
+      "details": "加速，宝可梦的蛋",
+      "contextLabels": [
+        "水",
+        "恶"
+      ],
+      "fields": [
+        "超级东京宝可梦中心的利牙鱼",
+        "1",
+        "主角",
+        "ORAS",
+        "日版",
+        "2015年1月17日~2015年3月1日",
+        "加速，宝可梦的蛋"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "carvanha-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "广岛ＰＣ的利牙鱼",
+      "levelText": "1",
+      "originalTrainer": "主角",
+      "games": "ORAS",
+      "region": "日版",
+      "period": "2016年4月1日~2016年4月30日",
+      "details": "加速，宝可梦的蛋",
+      "contextLabels": [
+        "水",
+        "恶"
+      ],
+      "fields": [
+        "广岛ＰＣ的利牙鱼",
+        "1",
+        "主角",
+        "ORAS",
+        "日版",
+        "2016年4月1日~2016年4月30日",
+        "加速，宝可梦的蛋"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "318Carvanha Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 90,
+      "defense": 20,
+      "specialAttack": 65,
+      "specialDefense": 20,
+      "speed": 65
+    },
+    "baseStatTotal": 305,
+    "abilityPool": [
+      "粗糙皮肤",
+      "加速"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "利牙鱼",
+    "sourceName": "0318-carvanha.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

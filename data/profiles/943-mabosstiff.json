@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "mabosstiff",
+  "nationalDex": 943,
+  "pageTitle": "獒教父",
+  "names": {
+    "zh": "獒教父",
+    "ja": "マフィティフ",
+    "en": "Mabosstiff"
+  },
+  "category": "大佬宝可梦",
+  "types": [
+    "dark"
+  ],
+  "typeNames": [
+    "恶"
+  ],
+  "heightM": 1.1,
+  "weightKg": 61,
+  "abilities": [
+    {
+      "name": "威吓",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "看门犬",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "蹲守",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 75,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "獒教父拥有和外表不相称的好心肠。它平时性情温和，非常喜欢和小孩玩耍，但在保护家人时表情会发生改变。但如果家人受到对手威胁，则会无情地追击并了结对手。它大大的喉囊里可以储存能量，会一口气释放能量将敌人轰飞。<!--",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 120,
+      "defense": 90,
+      "specialAttack": 60,
+      "specialDefense": 70,
+      "speed": 85
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 505
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "大大的喉囊里可以储存能量。会一口气释放能量将敌人轰飞。",
+        "zhHant": "大大的喉囊裡可以儲存能量。會一口氣釋放出去把敵人轟飛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "非常喜欢和小孩玩耍。平时性情温和，但在保护家人时表情会发生改变。",
+        "zhHant": "非常喜歡和小孩玩耍。平時性情溫和，但在保護家族時表情會為之一變。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "拥有和外表不相称的好心肠。但如果家人受到对手威胁，则会无情地追击并了结对手。",
+        "zhHant": "有著與外表不相稱的善良性格，但在面對威脅家族安危的對手時，就會不留情地窮追到底並加以收拾。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "偶叫獒",
+        "sprite": "942Maschiff",
+        "types": [
+          "dark"
+        ],
+        "typeNames": [
+          "恶"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "獒教父",
+        "sprite": "943Mabosstiff",
+        "types": [
+          "dark"
+        ],
+        "typeNames": [
+          "恶"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 30,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "943Mabosstiff Dream.png",
+    "943Mabosstiff Dream 1.png",
+    "943Mabosstiff Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 120,
+      "defense": 90,
+      "specialAttack": 60,
+      "specialDefense": 70,
+      "speed": 85
+    },
+    "baseStatTotal": 505,
+    "abilityPool": [
+      "威吓",
+      "看门犬",
+      "蹲守"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "獒教父",
+    "sourceName": "0943-mabosstiff.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,305 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "kakuna",
+  "nationalDex": 14,
+  "pageTitle": "铁壳蛹",
+  "names": {
+    "zh": "鐵殼蛹",
+    "ja": "コクーン",
+    "en": "Kakuna"
+  },
+  "category": "蛹宝可梦",
+  "types": [
+    "bug",
+    "poison"
+  ],
+  "typeNames": [
+    "虫",
+    "毒"
+  ],
+  "heightM": 0.6,
+  "weightKg": 10,
+  "abilities": [
+    {
+      "name": "蜕皮",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "虫"
+  ],
+  "catchRate": 120,
+  "baseExperience": 71,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "黄",
+  "summary": "铁壳蛹是淡黄色的虫蛹外形宝可梦。铁壳蛹有圆形的头顶和黑色的三角形眼睛。在牠身体中间有镰刀状的手臂。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 25,
+      "defense": 50,
+      "specialAttack": 25,
+      "specialDefense": 25,
+      "speed": 35
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 205
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "為了進化為成蟲所形成的蛹狀態，本身倒是動也不動。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "虽然只靠自己几乎无法行动，但在遇到危险的时候，好像会让外壳变硬并以此来保护自己。",
+        "zhHant": "雖然只靠自己幾乎無法行動，但在遇到危險的時候好像會讓外殼變硬來保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "虽然几乎动也动不了，但是如果遇到了危险，有时似乎会竖起毒刺来反抗。",
+        "zhHant": "雖然幾乎動也動不了，但如果遭遇到了危險，有時似乎會豎起毒刺來反抗。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "儘管是個蛹，但還是能輕微活動身體，若敵人來襲，就會伸出毒針攻擊。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "身體會逐漸長成成熟的狀態，雖然內部十分柔軟，但外殼會越變越硬。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "隐藏在巨大的树上等待着进化。自己本身几乎不动。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "為了進化為成蟲所形成的蛹狀態，本身倒是動也不動。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "虽然只靠自己几乎无法行动，但在遇到危险的时候，好像会让外壳变硬并以此来保护自己。",
+        "zhHant": "雖然只靠自己幾乎無法行動，但在遇到危險的時候好像會讓外殼變硬來保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "虽然挂在树上几乎一动不动，但体内却在为进化而忙碌地准备着。那证据就是它的身体会变得很热。",
+        "zhHant": "雖然掛在樹上幾乎一動也不動，但體內正為了進化而忙碌準備著。證據就是牠的身體會變得很熱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "为了不被天敌发现，会躲在叶子的背后或树枝的间隙中，等待进化时刻的到来。",
+        "zhHant": "為了不被天敵發現，會躲在葉子背面或樹枝的間隙中，等待進化的時刻到來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "儘管是個蛹，但還是能輕微活動身體，若敵人來襲，就會伸出毒針攻擊。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "身體會逐漸長成成熟的狀態，雖然內部十分柔軟，但外殼會越變越硬。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "为了不被天敌发现，会躲在叶子的背后或树枝的间隙中，等待进化时刻的到来。",
+        "zhHant": "為了不被天敵發現，會躲在葉子背面或樹枝的間隙中，等待進化的時刻到來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "为了不被天敌发现，会躲在叶子的背后或树枝的间隙中，等待进化时刻的到来。",
+        "zhHant": "為了不被天敵發現，會躲在葉子背面或樹枝的間隙中，等待進化的時刻到來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "虽然只靠自己几乎无法行动，但在遇到危险的时候，好像会让外壳变硬并以此来保护自己。",
+        "zhHant": "雖然只靠自己幾乎無法行動，但在遇到危險的時候好像會讓外殼變硬來保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "为了不被天敌发现，会躲在叶子的背后或树枝的间隙中，等待进化时刻的到来。",
+        "zhHant": "為了不被天敵發現，會躲在葉子背面或樹枝的間隙中，等待進化的時刻到來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "虽然挂在树上几乎一动不动，但体内却在为进化而忙碌地准备着。那证据就是它的身体会变得很热。",
+        "zhHant": "雖然掛在樹上幾乎一動也不動，但體內正為了進化而忙碌準備著。證據就是牠的身體會變得很熱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "虽然几乎动也动不了，但是如果遇到了危险，有时似乎会竖起毒刺来反抗。",
+        "zhHant": "雖然幾乎動也動不了，但如果遭遇到了危險，有時似乎會豎起毒刺來反抗。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "为了不被天敌发现，会躲在叶子的背后或树枝的间隙中，等待进化时刻的到来。",
+        "zhHant": "為了不被天敵發現，會躲在葉子背面或樹枝的間隙中，等待進化的時刻到來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "虽然只靠自己几乎无法行动，但在遇到危险的时候，好像会让外壳变硬并以此来保护自己。",
+        "zhHant": "雖然只靠自己幾乎無法行動，但在遇到危險的時候好像會讓外殼變硬來保護自己。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "独角虫",
+        "sprite": "013Weedle",
+        "types": [
+          "bug",
+          "poison"
+        ],
+        "typeNames": [
+          "虫",
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "铁壳蛹",
+        "sprite": "014Kakuna",
+        "types": [
+          "bug",
+          "poison"
+        ],
+        "typeNames": [
+          "虫",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 7,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "大针蜂",
+        "sprite": "015Beedrill",
+        "types": [
+          "bug",
+          "poison"
+        ],
+        "typeNames": [
+          "虫",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 10,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "014Kakuna Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 25,
+      "defense": 50,
+      "specialAttack": 25,
+      "specialDefense": 25,
+      "speed": 35
+    },
+    "baseStatTotal": 205,
+    "abilityPool": [
+      "蜕皮"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "铁壳蛹",
+    "sourceName": "0014-kakuna.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

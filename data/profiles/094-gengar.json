@@ -1,0 +1,816 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "gengar",
+  "nationalDex": 94,
+  "pageTitle": "耿鬼",
+  "names": {
+    "zh": "耿鬼",
+    "ja": "ゲンガー",
+    "en": "Gengar"
+  },
+  "category": "影子宝可梦",
+  "types": [
+    "ghost",
+    "poison"
+  ],
+  "typeNames": [
+    "幽灵",
+    "毒"
+  ],
+  "heightM": 1.5,
+  "weightKg": 40.5,
+  "abilities": [
+    {
+      "name": "诅咒之躯",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "不定形"
+  ],
+  "catchRate": 45,
+  "baseExperience": 190,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "紫",
+  "summary": "耿鬼是深紫色的宝可梦，牠有一双腿和一个短而尖的尾巴。耿鬼的眼睛是红色的，背后有些刺状的突起，牠的嘴角弯弯翘起，带着一丝微笑。超级耿鬼全身各部分均有尖刺，身体的下半部分为紫红色。原本的尾巴生出了尖刺。额头正中有一个黄色的类似金币的物体，中间有空洞。超极巨耿鬼的嘴巴变得很大，张开的大嘴巴里吐出了长长的舌头，无法看到嘴巴里面的具体情况，它的两个手臂相较于嘴巴来说要小得多。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 65,
+      "defense": 60,
+      "specialAttack": 130,
+      "specialDefense": 75,
+      "speed": 110
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 500
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "据说它会为了夺取山中遇难者的生命而从黑暗中出现。",
+        "zhHant": "據說牠會為了奪取山中遇難者的生命而從黑暗中出現。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "满月的夜晚，如果影子自己动起来并露出笑容，那肯定是耿鬼搞的鬼。",
+        "zhHant": "滿月的夜晚，如果影子自己動起來並露出笑容，那肯定是耿鬼搞的鬼。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "如果你突然感到寒气逼近，就说明耿鬼在你身边，或许它已经在你身上下了诅咒。",
+        "zhHant": "如果突然感覺到一陣惡寒，代表耿鬼就在附近。也許牠正在對你下詛咒也說不定。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "夺走周围的热量，突然感觉到冷就是因为耿鬼出现了。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "会藏进猎物的影子里，然后悄悄地等待夺取性命的机会到来。",
+        "zhHant": "會潛進獵物的影子裡，然後靜靜地等待奪取性命的機會到來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "会在半夜潜入人的影子，一点点地夺走人的体温。如果被它盯上，就会全身不停地发冷。",
+        "zhHant": "會在半夜潛入人的影子，一點點地奪走人的體溫。如果被牠盯上，全身就會不停發冷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "半夜里路灯下的影子之所以会超过自己，是因为耿鬼化作那影子跑了过去。",
+        "zhHant": "半夜裡路燈下的影子之所以會超過自己，是因為耿鬼化作影子跑了過去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "据说它会为了夺取山中遇难者的生命而从黑暗中出现。",
+        "zhHant": "據說牠會為了奪取山中遇難者的生命而從黑暗中出現。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "满月的夜晚，如果影子自己动起来并露出笑容，那肯定是耿鬼搞的鬼。",
+        "zhHant": "滿月的夜晚，如果影子自己動起來並露出笑容，那肯定是耿鬼搞的鬼。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "会隐藏在物体的阴影里。据说躲着耿鬼的房间温度会下降５度。",
+        "zhHant": "會隱藏在陰暗之處。據說在耿鬼躲著的房間溫度會下降５度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "它会潜藏在房屋角落的阴暗处，悄悄地窥探着夺取性命的时机。",
+        "zhHant": "牠會靜靜地潛伏在房屋角落的陰暗處，伺機奪走生命。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在黑暗里浮现出的笑脸的真面目是因为在诅咒人而开心的耿鬼。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "夺走周围的热量，突然感觉到冷就是因为耿鬼出现了。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "会藏进猎物的影子里，然后悄悄地等待夺取性命的机会到来。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在黑暗里浮现出的笑脸的真面目是因为在诅咒人而开心的耿鬼。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在黑暗里浮现出的笑脸的真面目是因为在诅咒人而开心的耿鬼。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会隐藏在物体的阴影里。据说躲着耿鬼的房间温度会下降５度。",
+        "zhHant": "會隱藏在陰暗之處。據說在耿鬼躲著的房間溫度會下降５度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会在半夜潜入人的影子，一点点地夺走人的体温。如果被它盯上，就会全身不停地发冷。",
+        "zhHant": "會在半夜潛入人的影子，一點點地奪走人的體溫。如果被牠盯上，全身就會不停發冷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "半夜里路灯下的影子之所以会超过自己，是因为耿鬼化作那影子跑了过去。",
+        "zhHant": "半夜裡路燈下的影子之所以會超過自己，是因為耿鬼化作影子跑了過去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "如果突然被寒气侵袭，那就是被耿鬼袭击的证据。没有可逃之法，所以死心吧。",
+        "zhHant": "如果突然被寒氣侵襲，那就是被耿鬼盯上的證據。沒有逃脫之法，所以死心吧。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "耿鬼之所以要夺取人类的性命，好像因为它是人类最终的下场，所以要找个同伴。",
+        "zhHant": "據說耿鬼之所以要人類的命，是因為牠就是人類的末路，想要增加旅伴的緣故。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "在世界各地都能听到耿鬼会去找坏孩子这样的传说。",
+        "zhHant": "在世界各地都能聽到孩子如果不乖的話就會被耿鬼找上門的傳說。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "即使待在自己家里也很危险。因为它会潜伏在房屋角落里仅有的一点阴暗处伺机捕捉猎物。",
+        "zhHant": "即使待在自己家裡也很危險。牠會潛伏在房屋角落僅有的一丁點陰暗處，伺機捕捉獵物。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "如果你突然感到寒气逼近，就说明耿鬼在你身边，或许它已经在你身上下了诅咒。",
+        "zhHant": "如果突然感覺到一陣惡寒，代表耿鬼就在附近。也許牠正在對你下詛咒也說不定。",
+        "plain": "（超級進化）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "满月的夜晚，如果影子自己动起来并露出笑容，那肯定是耿鬼搞的鬼。",
+        "zhHant": "滿月的夜晚，如果影子自己動起來並露出笑容，那肯定是耿鬼搞的鬼。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "据说它会为了夺取山中遇难者的生命而从黑暗中出现。",
+        "zhHant": "據說牠會為了奪取山中遇難者的生命而從黑暗中出現。",
+        "plain": "（超极巨化）"
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "会隐藏在物体的阴影里。据说躲着耿鬼的房间温度会下降５度。",
+        "zhHant": "會隱藏在陰暗之處。據說在耿鬼躲著的房間溫度會下降５度。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "它会潜藏在房屋角落的阴暗处，悄悄地窥探着夺取性命的时机。",
+        "zhHant": "牠會靜靜地潛伏在房屋角落的陰暗處，伺機奪走生命。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "附在影子里伺机取人性命的宝可梦。要是发现脚下的影子自己在笑，最好赶紧握住护身符来驱邪。",
+        "zhHant": "附在影子裡伺機取人性命的寶可夢。要是發現腳下的影子自己在笑，最好趕緊握住護身符來驅邪。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "会藏进猎物的影子里，然后悄悄地等待夺取性命的机会到来。",
+        "zhHant": "會潛進獵物的影子裡，然後靜靜地等待奪取性命的機會到來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会在半夜潜入人的影子，一点点地夺走人的体温。如果被它盯上，就会全身不停地发冷。",
+        "zhHant": "會在半夜潛入人的影子，一點點地奪走人的體溫。如果被牠盯上，全身就會不停發冷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会隐藏在物体的阴影里。据说躲着耿鬼的房间温度会下降５度。",
+        "zhHant": "會隱藏在陰暗之處。據說在耿鬼躲著的房間溫度會下降５度。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "鬼斯",
+        "sprite": "092Gastly",
+        "types": [
+          "ghost",
+          "poison"
+        ],
+        "typeNames": [
+          "幽灵",
+          "毒"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "鬼斯通",
+        "sprite": "093Haunter",
+        "types": [
+          "ghost",
+          "poison"
+        ],
+        "typeNames": [
+          "幽灵",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 25,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "耿鬼",
+        "sprite": "094Gengar",
+        "types": [
+          "ghost",
+          "poison"
+        ],
+        "typeNames": [
+          "幽灵",
+          "毒"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "gengar-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "《宝可梦 Ｘ／Ｙ》圣诞交换会和交换节的宝可梦#耿鬼|《宝可梦 Ｘ／Ｙ》圣诞交换会和交换节的耿鬼",
+      "levelText": "25",
+      "originalTrainer": "ポケセン",
+      "games": "XY",
+      "region": "日版",
+      "period": "2014年2月1日~2014年2月28日",
+      "details": "胆小，飘浮",
+      "contextLabels": [
+        "幽灵",
+        "毒"
+      ],
+      "fields": [
+        "《宝可梦 Ｘ／Ｙ》圣诞交换会和交换节的宝可梦#耿鬼|《宝可梦 Ｘ／Ｙ》圣诞交换会和交换节的耿鬼",
+        "25",
+        "ポケセン",
+        "XY",
+        "日版",
+        "2014年2月1日~2014年2月28日",
+        "胆小，飘浮"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "gengar-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "超级进化的宝可梦#超级进化的宝可梦的耿鬼|超级进化的宝可梦的耿鬼",
+      "levelText": "50",
+      "originalTrainer": "ポケセン",
+      "games": "XY",
+      "region": "日版",
+      "period": "2014年6月2日~2014年6月8日\n2014年7月7日~2014年7月21日",
+      "details": "飘浮，携带耿鬼进化石",
+      "contextLabels": [
+        "幽灵",
+        "毒"
+      ],
+      "fields": [
+        "超级进化的宝可梦#超级进化的宝可梦的耿鬼|超级进化的宝可梦的耿鬼",
+        "50",
+        "ポケセン",
+        "XY",
+        "日版",
+        "2014年6月2日~2014年6月8日\n2014年7月7日~2014年7月21日",
+        "飘浮，携带耿鬼进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "gengar-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "万圣节的耿鬼",
+      "levelText": "25",
+      "originalTrainer": "ハロウィン",
+      "games": "XY",
+      "region": "日版",
+      "period": "2014年9月13日~2014年10月14日XY\n2016年3月1日~2016年3月31日ORAS",
+      "details": "异色，污泥波、惊吓，飘浮\n携带耿鬼进化石",
+      "contextLabels": [
+        "幽灵",
+        "毒"
+      ],
+      "fields": [
+        "万圣节的耿鬼",
+        "25",
+        "ハロウィン",
+        "XY",
+        "日版",
+        "2014年9月13日~2014年10月14日XY\n2016年3月1日~2016年3月31日ORAS",
+        "异色，污泥波、惊吓，飘浮\n携带耿鬼进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "gengar-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "预购《欧米伽红宝石／阿尔法蓝宝石》的耿鬼",
+      "levelText": "25",
+      "originalTrainer": "팬텀",
+      "games": "XY",
+      "region": "韩版",
+      "period": "2014年10月11日~2014年11月27日",
+      "details": "异色，污泥波、惊吓，飘浮\n携带耿鬼进化石",
+      "contextLabels": [
+        "幽灵",
+        "毒"
+      ],
+      "fields": [
+        "预购《欧米伽红宝石／阿尔法蓝宝石》的耿鬼",
+        "25",
+        "팬텀",
+        "XY",
+        "韩版",
+        "2014年10月11日~2014年11月27日",
+        "异色，污泥波、惊吓，飘浮\n携带耿鬼进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "gengar-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "幻影之力的耿鬼",
+      "levelText": "25",
+      "originalTrainer": "OCT2014\nOCTUBRE 2014",
+      "games": "XY",
+      "region": "欧美版",
+      "period": "2014年10月13日~2014年10月26日",
+      "details": "异色，污泥波、惊吓，飘浮\n携带耿鬼进化石",
+      "contextLabels": [
+        "幽灵",
+        "毒"
+      ],
+      "fields": [
+        "幻影之力的耿鬼",
+        "25",
+        "OCT2014\nOCTUBRE 2014",
+        "XY",
+        "欧美版",
+        "2014年10月13日~2014年10月26日",
+        "异色，污泥波、惊吓，飘浮\n携带耿鬼进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "gengar-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦日的耿鬼",
+      "levelText": "25",
+      "originalTrainer": "XY",
+      "games": "XY",
+      "region": "美日版",
+      "period": "2014年10月24日~2014年10月31日",
+      "details": "异色，污泥波、惊吓，飘浮\n携带耿鬼进化石",
+      "contextLabels": [
+        "幽灵",
+        "毒"
+      ],
+      "fields": [
+        "宝可梦日的耿鬼",
+        "25",
+        "XY",
+        "XY",
+        "美日版",
+        "2014年10月24日~2014年10月31日",
+        "异色，污泥波、惊吓，飘浮\n携带耿鬼进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "gengar-gift-007",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "贾维斯#活动赠送宝可梦|贾维斯的耿鬼",
+      "levelText": "50",
+      "originalTrainer": "ジャービス",
+      "games": "XYORAS",
+      "region": "日版",
+      "period": "2016年7月9日~2016年8月15日\n2016年7月30日~2016年8月31日",
+      "details": "雄性，异色，飘浮\n携带耿鬼进化石",
+      "contextLabels": [
+        "幽灵",
+        "毒"
+      ],
+      "fields": [
+        "贾维斯#活动赠送宝可梦|贾维斯的耿鬼",
+        "50",
+        "ジャービス",
+        "XYORAS",
+        "日版",
+        "2016年7月9日~2016年8月15日\n2016年7月30日~2016年8月31日",
+        "雄性，异色，飘浮\n携带耿鬼进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "gengar-gift-008",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "电视台的耿鬼",
+      "levelText": "100",
+      "originalTrainer": "XY&Z",
+      "games": "XYORAS",
+      "region": "韩版",
+      "period": "2016年10月19日~2016年11月15日",
+      "details": "飘浮",
+      "contextLabels": [
+        "幽灵",
+        "毒"
+      ],
+      "fields": [
+        "电视台的耿鬼",
+        "100",
+        "XY&Z",
+        "XYORAS",
+        "韩版",
+        "2016年10月19日~2016年11月15日",
+        "飘浮"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "gengar-gift-009",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "小智的耿鬼#游戏中|小智的耿鬼",
+      "levelText": "80",
+      "originalTrainer": "サトシ",
+      "games": "SWSH",
+      "region": "所有版本",
+      "period": "2022年9月2日~2022年9月15日",
+      "details": "雄性，顽皮，超极巨化",
+      "contextLabels": [
+        "幽灵",
+        "毒"
+      ],
+      "fields": [
+        "小智的耿鬼#游戏中|小智的耿鬼",
+        "80",
+        "サトシ",
+        "SWSH",
+        "所有版本",
+        "2022年9月2日~2022年9月15日",
+        "雄性，顽皮，超极巨化"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "gengar-event-encounter-010",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年3月9日~2020年3月18日\n2020年3月19日~2020年3月25日\n2020年10月1日~2020年10月31日\n2022年11月1日至今",
+      "details": null,
+      "contextLabels": [
+        "幽灵",
+        "毒",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "是",
+        "2020年3月9日~2020年3月18日\n2020年3月19日~2020年3月25日\n2020年10月1日~2020年10月31日\n2022年11月1日至今"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "gengar-event-encounter-011",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SWSH",
+      "region": null,
+      "period": "2020年3月9日~2020年3月18日",
+      "details": null,
+      "contextLabels": [
+        "幽灵",
+        "毒",
+        "超极巨化"
+      ],
+      "fields": [
+        "SWSH",
+        "旷野地带新闻",
+        "否",
+        "2020年3月9日~2020年3月18日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "gengar-event-encounter-012",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "旷野地带新闻",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SW",
+      "region": null,
+      "period": "2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日",
+      "details": null,
+      "contextLabels": [
+        "幽灵",
+        "毒",
+        "超极巨化"
+      ],
+      "fields": [
+        "SW",
+        "旷野地带新闻",
+        "是",
+        "2020年6月2日~2020年6月29日\n2020年6月17日~2020年6月28日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "gengar-event-encounter-013",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "最强的闪焰王牌",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2022年12月30日~2023年1月1日\n2023年1月13日~2023年1月15日",
+      "details": null,
+      "contextLabels": [
+        "幽灵",
+        "毒"
+      ],
+      "fields": [
+        "SV",
+        "最强的闪焰王牌",
+        "随机，超能力*",
+        "2022年12月30日~2023年1月1日\n2023年1月13日~2023年1月15日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    },
+    {
+      "eventId": "gengar-event-encounter-014",
+      "kind": "event-encounter",
+      "kindName": "活动遭遇",
+      "title": "万圣节快乐！",
+      "levelText": null,
+      "originalTrainer": null,
+      "games": "SV",
+      "region": null,
+      "period": "2024年10月28日~2024年11月1日",
+      "details": null,
+      "contextLabels": [
+        "幽灵",
+        "毒"
+      ],
+      "fields": [
+        "SV",
+        "万圣节快乐！",
+        "幽灵",
+        "2024年10月28日~2024年11月1日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-encounter"
+      ]
+    }
+  ],
+  "artworks": [
+    "094Gengar.png",
+    "094Gengar-Mega.png",
+    "094Gengar-Gigantamax.png",
+    "094Gengar Dream.png",
+    "094Gengar Dream 1.png",
+    "094Gengar Dream 2.png",
+    "094Gengar Dream 3.png",
+    "094Gengar Dream 4.png",
+    "094Gengar Dream 5.png",
+    "094Gengar Dream 6.png",
+    "094Gengar Dream 7.png",
+    "094Gengar Dream 8.png",
+    "094Gengar Dream 9.png",
+    "094Gengar-Mega Dream.png",
+    "094Gengar-Mega Dream 1.png",
+    "094Gengar-Mega Dream 2.png",
+    "094Gengar-Gigantamax Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 65,
+      "defense": 60,
+      "specialAttack": 130,
+      "specialDefense": 75,
+      "speed": 110
+    },
+    "baseStatTotal": 500,
+    "abilityPool": [
+      "诅咒之躯"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "gigantamax",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "耿鬼",
+    "sourceName": "0094-gengar.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

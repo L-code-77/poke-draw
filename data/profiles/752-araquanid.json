@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "araquanid",
+  "nationalDex": 752,
+  "pageTitle": "滴蛛霸",
+  "names": {
+    "zh": "滴蛛霸",
+    "ja": "オニシズクモ",
+    "en": "Araquanid"
+  },
+  "category": "水泡宝可梦",
+  "types": [
+    "water",
+    "bug"
+  ],
+  "typeNames": [
+    "水",
+    "蟲"
+  ],
+  "heightM": 1.8,
+  "weightKg": 82,
+  "abilities": [
+    {
+      "name": "水泡",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "储水",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "虫"
+  ],
+  "catchRate": 100,
+  "baseExperience": 159,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "滴蛛霸的头部为蓝色，腿为黄绿色，腿的先端为黑色，腿的关节部是蓝色，为球状，身体是黑色，有褐色条纹。眼睛较大，有浅蓝色条纹。头部被水泡包围，有三个蓝色突起物。",
+  "baseStats": {
+    "values": {
+      "hp": 68,
+      "attack": 70,
+      "defense": 92,
+      "specialAttack": 50,
+      "specialDefense": 132,
+      "speed": 42
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 454
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "用头部的水泡来进行撞头攻击。如果是弱小的宝可梦，就会被吸进水泡溺死。",
+        "zhHant": "用頭部的水泡來進行頭錘攻擊。如果是弱小的寶可夢，會被裹進水泡溺死。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "与外表不同，非常体贴。发现弱小的伙伴后，会让对方进入水泡，保护它。",
+        "zhHant": "與外表不同，性格非常體貼。當發現弱小的夥伴時，會讓對方進入水泡來保護牠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "平常就是水里生活。肚子饱的时候，会把抓获的猎物收纳在头部的水泡里。",
+        "zhHant": "平常在水中生活。肚子不餓的時候會把捉到的獵物收在頭部的水泡裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "有着把重要的东西收纳在水泡里的习性。如果不注意，连训练家都会被放进去。",
+        "zhHant": "有著把重要的東西收在水泡裡的習性。要是不注意的話，連訓練家都會被收進去。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会用脚发射水泡，包住猎物让其溺水，然后花时间慢慢品尝。",
+        "zhHant": "會用腳發射水泡，包住獵物讓其溺水，然後花時間慢慢品嚐。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "把滴蛛放进头上的水泡里，一边喂它吃剩的食物，一边照顾它。",
+        "zhHant": "把滴蛛放進頭上的水泡裡，一邊餵牠吃剩的食物，一邊照顧牠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "性格体贴。除了食物之外，出于保护也会将滴蛛放进水泡，同时到处走来走去。",
+        "zhHant": "性格非常體貼。四處走動時不只會把食物放進水泡，還會把滴蛛也放進去保護。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会发射黏糊糊的水泡。当被它困住的敌人昏掉后，它就会用大颚将其咬碎。",
+        "zhHant": "會發射黏答答的水泡。等被困在水泡中的敵人失去意識後，牠就會用大顎將其咬成碎片。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "滴蛛",
+        "sprite": "751Dewpider",
+        "types": [
+          "water",
+          "bug"
+        ],
+        "typeNames": [
+          "水",
+          "蟲"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "滴蛛霸",
+        "sprite": "752Araquanid",
+        "types": [
+          "water",
+          "bug"
+        ],
+        "typeNames": [
+          "水",
+          "蟲"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 22,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "752Araquanid Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 68,
+      "attack": 70,
+      "defense": 92,
+      "specialAttack": 50,
+      "specialDefense": 132,
+      "speed": 42
+    },
+    "baseStatTotal": 454,
+    "abilityPool": [
+      "水泡",
+      "储水"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "滴蛛霸",
+    "sourceName": "0752-araquanid.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.git/
+.env
+.playwright-cli/
+output/
+dist/
+*.zip
+data/.session-secret
+data/poke-draw.sqlite3
+data/poke-draw.sqlite3-shm
+data/poke-draw.sqlite3-wal
+data/raw/
+data/image-cache/

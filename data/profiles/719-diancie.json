@@ -1,0 +1,330 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "diancie",
+  "nationalDex": 719,
+  "pageTitle": "蒂安希",
+  "names": {
+    "zh": "蒂安希",
+    "ja": "ディアンシー",
+    "en": "Diancie"
+  },
+  "category": "宝石宝可梦",
+  "types": [
+    "rock",
+    "fairy"
+  ],
+  "typeNames": [
+    "岩石",
+    "妖精"
+  ],
+  "heightM": 0.7,
+  "weightKg": 8.8,
+  "abilities": [
+    {
+      "name": "恆淨之軀",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 3,
+  "baseExperience": 270,
+  "eggCycles": 26,
+  "genderCode": 255,
+  "color": "粉红",
+  "summary": "蒂安希頭上有一顆粉紅色的圆形鑽石，并且有着一个由4块八面体金刚石和2块长条状金刚石组成的头冠。脖子上有一個金色优弧环镶嵌着一颗八面体金刚石，身体上部是白色的裙摆状，身体下部与小碎钻类似，是露出部分钻石的钻石原矿。超級進化蒂安希头上的鑽石变为心形，并且从头冠开始垂下两条白色纱带，弧环增加为三个，分别位于脖子、腰部和裙摆状結構的下方；身体下部被大块钻石取代，并围绕着多根长条状金刚石，纱带和长条状金刚石末端有一至二颗微小的八面体金刚石。蒂安希沒有性別。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 100,
+      "defense": 150,
+      "specialAttack": 100,
+      "specialDefense": 150,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 600
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "小碎钻的突变体。闪着粉红色光辉的身体被赞为全世界最美。",
+        "zhHant": "小碎鑽的突變種。散發著粉紅光輝的身體被譽為世界第一美麗。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "将空气中的碳元素压缩在两手之间，一瞬间制造出许多的钻石。",
+        "zhHant": "在雙手的間隙中壓縮空氣中的碳元素，轉瞬間變出許多鑽石。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "小碎钻的突变体。闪着粉红色光辉的身体被赞为全世界最美。",
+        "zhHant": "小碎鑽的突變種。散發著粉紅光輝的身體被譽為世界第一美麗。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "将空气中的碳元素压缩在两手之间，一瞬间制造出许多的钻石。",
+        "zhHant": "在雙手的間隙中壓縮空氣中的碳元素，轉瞬間變出許多鑽石。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "小碎钻的突变体。闪着粉红色光辉的身体被赞为全世界最美。",
+        "zhHant": "小碎鑽的突變種。散發著粉紅光輝的身體被譽為世界第一美麗。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "蒂安希",
+        "sprite": "719Diancie",
+        "types": [
+          "rock",
+          "fairy"
+        ],
+        "typeNames": [
+          "岩石",
+          "妖精"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "diancie-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "电影院的蒂安希",
+      "levelText": "50",
+      "originalTrainer": "えいがかん\nMovieTheater\n영화관",
+      "games": "XY",
+      "region": "台湾·香港版",
+      "period": "2014年7月19日~2014年9月30日\n2014年8月29日~2014年10月15日\n2015年1月6日~2015年3月31日",
+      "details": null,
+      "contextLabels": [
+        "岩石",
+        "妖精"
+      ],
+      "fields": [
+        "电影院的蒂安希",
+        "50",
+        "えいがかん\nMovieTheater\n영화관",
+        "XY",
+        "台湾·香港版",
+        "2014年7月19日~2014年9月30日\n2014年8月29日~2014年10月15日\n2015年1月6日~2015年3月31日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "diancie-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2014年的蒂安希",
+      "levelText": "50",
+      "originalTrainer": "OCT2014\nOCTUBRE 2014\nNOV2014\nNOV. 2014",
+      "games": "XY",
+      "region": "美欧澳版",
+      "period": "2014年10月27日~2014年11月16日\n2014年11月6日~2014年11月28日",
+      "details": null,
+      "contextLabels": [
+        "岩石",
+        "妖精"
+      ],
+      "fields": [
+        "2014年的蒂安希",
+        "50",
+        "OCT2014\nOCTUBRE 2014\nNOV2014\nNOV. 2014",
+        "XY",
+        "美欧澳版",
+        "2014年10月27日~2014年11月16日\n2014年11月6日~2014年11月28日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "diancie-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "希望的蒂安希",
+      "levelText": "50",
+      "originalTrainer": "Hope",
+      "games": "ORAS",
+      "region": "美欧台湾·香港版",
+      "period": "2015年7月24日~2015年7月27日",
+      "details": null,
+      "contextLabels": [
+        "岩石",
+        "妖精"
+      ],
+      "fields": [
+        "希望的蒂安希",
+        "50",
+        "Hope",
+        "ORAS",
+        "美欧台湾·香港版",
+        "2015年7月24日~2015年7月27日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "diancie-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "寰宇的蒂安希",
+      "levelText": "50",
+      "originalTrainer": "Universe",
+      "games": "XYORAS",
+      "region": "港台日版",
+      "period": "2015年10月15日~2015年11月30日\n2015年10月15日~2015年11月22日",
+      "details": null,
+      "contextLabels": [
+        "岩石",
+        "妖精"
+      ],
+      "fields": [
+        "寰宇的蒂安希",
+        "50",
+        "Universe",
+        "XYORAS",
+        "港台日版",
+        "2015年10月15日~2015年11月30日\n2015年10月15日~2015年11月22日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "diancie-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ＰＣ的蒂安希",
+      "levelText": "50",
+      "originalTrainer": "ポケセン",
+      "games": "ORAS",
+      "region": "日版",
+      "period": "2015年12月12日~2015年12月31日",
+      "details": "异色",
+      "contextLabels": [
+        "岩石",
+        "妖精"
+      ],
+      "fields": [
+        "ＰＣ的蒂安希",
+        "50",
+        "ポケセン",
+        "ORAS",
+        "日版",
+        "2015年12月12日~2015年12月31日",
+        "异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "diancie-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "全明星对战的蒂安希",
+      "levelText": "50",
+      "originalTrainer": "올스타",
+      "games": "ORAS",
+      "region": "韩版",
+      "period": "2016年8月13日~2016年8月14日",
+      "details": "异色",
+      "contextLabels": [
+        "岩石",
+        "妖精"
+      ],
+      "fields": [
+        "全明星对战的蒂安希",
+        "50",
+        "올스타",
+        "ORAS",
+        "韩版",
+        "2016年8月13日~2016年8月14日",
+        "异色"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "719Diancie.png",
+    "719Diancie-Mega.png",
+    "719Diancie Dream.png",
+    "719Diancie Dream 1.png",
+    "719Diancie Dream 2.png",
+    "719Diancie Dream 3.png",
+    "719Diancie Dream 4.png",
+    "719Diancie Dream 5.png",
+    "719Diancie Dream 6.png",
+    "719Diancie-Mega Dream.png",
+    "719Diancie-Mega Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 100,
+      "defense": 150,
+      "specialAttack": 100,
+      "specialDefense": 150,
+      "speed": 50
+    },
+    "baseStatTotal": 600,
+    "abilityPool": [
+      "恆淨之軀"
+    ],
+    "speciesTags": [
+      "mythical",
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "蒂安希",
+    "sourceName": "0719-diancie.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

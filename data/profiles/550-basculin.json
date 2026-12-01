@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "basculin",
+  "nationalDex": 550,
+  "pageTitle": "野蛮鲈鱼",
+  "names": {
+    "zh": "野蠻鱸魚",
+    "ja": "バスラオ",
+    "en": "Basculin"
+  },
+  "category": "粗暴宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 1,
+  "weightKg": 18,
+  "abilities": [
+    {
+      "name": "舍身",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "適應力",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "破格",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中2"
+  ],
+  "catchRate": 190,
+  "baseExperience": 161,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "綠",
+  "summary": "野蛮鲈鱼身体呈深绿色，在胸鳍旁有三个黑点，并且头部上有条黑色的斑纹延伸到尾鳍。红条纹野蛮鲈鱼的瞳孔以及在其头部与瞳孔之间的线条是红色的，而牠的第一背鳍、第二背鳍、臂鳍、胸鳍呈皇冠状尖刺形。蓝条纹野蛮鲈鱼的瞳孔以及在其头部与瞳孔之间的线条是蓝色的，牠的第一背鳍呈皇冠状尖刺形，而牠的第二背鳍、臂鳍、胸鳍形似一把利刃。白条纹野蛮鲈鱼的瞳孔以及在其头部与瞳孔之间的线条是白色的，牠的第一背鳍与第二背鳍呈皇冠状尖刺形，而牠的背鳍与胸鳍形似一把利刃。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 92,
+      "defense": 65,
+      "specialAttack": 80,
+      "specialDefense": 55,
+      "speed": 98
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 460
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "红色和蓝色的野蛮鲈鱼的关系恶劣到一见面就会打起架来。是性格非常粗暴的宝可梦。",
+        "zhHant": "紅色與藍色的野蠻鱸魚感情不好，時不時就會打起架來。是非常凶暴的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "红色和蓝色的野蛮鲈鱼关系恶劣，但不知为何，不同颜色的个体会混杂在一个群体里。",
+        "zhHant": "紅色與藍色的野蠻鱸魚感情不好。但不知為何會有顏色不同的個體混在群體之中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "性格非常粗暴，红色和蓝色的野蛮鲈鱼一直都在争斗。吃起来好像出乎意料的鲜美。",
+        "zhHant": "性情粗暴。紅色和藍色的野蠻鱸魚總是不停爭鬥。嚐起來似乎出人意料地美味。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "性格非常粗暴，红色和蓝色的野蛮鲈鱼一直都在争斗。吃起来好像出乎意料的鲜美。",
+        "zhHant": "性情粗暴。紅色和藍色的野蠻鱸魚總是不停爭鬥。嚐起來似乎出人意料地美味。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "红色和蓝色的野蛮鲈鱼关系恶劣，但不知为何，不同颜色的个体会混杂在一个群体里。",
+        "zhHant": "紅色與藍色的野蠻鱸魚感情不好。但不知為何會有顏色不同的個體混在群體之中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "性格非常粗暴，红色和蓝色的野蛮鲈鱼一直都在争斗。吃起来好像出乎意料的鲜美。",
+        "zhHant": "性情粗暴。紅色和藍色的野蠻鱸魚總是不停爭鬥。嚐起來似乎出人意料地美味。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "红色和蓝色的野蛮鲈鱼关系恶劣，但不知为何，不同颜色的个体会混杂在一个群体里。",
+        "zhHant": "紅色與藍色的野蠻鱸魚感情不好。但不知為何會有顏色不同的個體混在群體之中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "是性格粗暴又凶猛的宝可梦。红色和蓝色的野蛮鲈鱼总是为了领地问题打架。",
+        "zhHant": "性情粗暴且凶猛的寶可夢。紅色和藍色的野蠻鱸魚總是為了爭奪地盤而打架。",
+        "plain": "（紅條紋的樣子）（藍條紋的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "因为性格粗暴，在野蛮鲈鱼群出现的湖里，就只有龙虾小兵和铁螯龙虾之类的能留下来。",
+        "zhHant": "因為性情粗暴，在野蠻鱸魚群出沒的湖裡，就只有龍蝦小兵或鐵螯龍蝦之類的能夠留下來。",
+        "plain": "（紅條紋的樣子）（藍條紋的樣子）"
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "它上钩时顽强的抵抗深受垂钓者的喜爱。由于人们擅自把它们放生到池塘里，数量越来越多。",
+        "zhHant": "牠上鉤時頑強的抵抗深受釣魚者喜愛。由於人們擅自把牠們放生到池塘裡，數量越來越多。",
+        "plain": "（紅條紋的樣子）（藍條紋的樣子）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "从前也曾经登上餐桌。红条纹野蛮鲈鱼的肉脂肪含量高，适合年轻人食用。",
+        "zhHant": "從前也曾經登上餐桌。紅條紋野蠻鱸魚的肉脂肪含量高，適合年輕人食用。",
+        "plain": "（紅條紋的樣子）（藍條紋的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "此宝可梦具有多项野蛮鲈鱼的特征，虽然有性情温驯等不同点存在，本人仍将其定义为野蛮鲈鱼的地区形态。",
+        "zhHant": "此寶可夢具有多項野蠻鱸魚的特徵，雖然有性情溫馴等不同點存在，吾人仍將其定義為野蠻鱸魚的地區形態。",
+        "plain": "（白条纹的样子）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "性情狂暴，充满攻击性。并且拥有顽强的生命力，会在不知不觉间数量增多。",
+        "zhHant": "性情暴躁，極具攻擊性。同時還擁有極高的生命力，數量會在不知不覺間增多。",
+        "plain": "（红条纹的样子）（蓝条纹的样子）（白条纹的样子）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "性情凶恶，甚至被称为河里的小混混，其实它是吃吼霸和下石鸟等的袭击目标。",
+        "zhHant": "猙獰凶猛，甚至被稱為河裡的小混混，然而卻是吃吼霸和下石鳥的襲擊對象。",
+        "plain": "（红条纹的样子）（蓝条纹的样子）（白条纹的样子）"
+      }
+    }
+  ],
+  "evolution": null,
+  "eventDistributions": [],
+  "artworks": [
+    "550Basculin-Red.png",
+    "550Basculin-Blue.png",
+    "550Basculin-White.png",
+    "550Basculin blue Dream.png",
+    "550Basculin Dream.png",
+    "550Basculin red Dream.png",
+    "550Basculin-White Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 92,
+      "defense": 65,
+      "specialAttack": 80,
+      "specialDefense": 55,
+      "speed": 98
+    },
+    "baseStatTotal": 460,
+    "abilityPool": [
+      "舍身",
+      "適應力",
+      "破格"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "野蛮鲈鱼",
+    "sourceName": "0550-basculin.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

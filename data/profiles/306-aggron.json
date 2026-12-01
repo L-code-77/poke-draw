@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "aggron",
+  "nationalDex": 306,
+  "pageTitle": "波士可多拉",
+  "names": {
+    "zh": "波士可多拉",
+    "ja": "ボスゴドラ",
+    "en": "Aggron"
+  },
+  "category": "铁铠宝可梦",
+  "types": [
+    "steel",
+    "rock"
+  ],
+  "typeNames": [
+    "钢",
+    "岩石"
+  ],
+  "heightM": 2.1,
+  "weightKg": 360,
+  "abilities": [
+    {
+      "name": "结实",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "坚硬脑袋",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "重金属",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽"
+  ],
+  "catchRate": 45,
+  "baseExperience": 205,
+  "eggCycles": 35,
+  "genderCode": 127,
+  "color": "灰",
+  "summary": "波士可多拉是一种大型怪兽类宝可梦，全身被坚硬的铠甲所包裹。牠的头部覆盖着银色的铠甲，最上面一片顺着前额向外延伸出一个尖角，额头上有两组成对的洞，两根长长的尖角从前面的两个洞中伸出。牠的双眼呈天蓝色，上颚尖端有两个鼻孔，嘴边有几个尖锐的牙齿状突起。牠的颈背和背脊覆盖着银色铠甲，双肩长有凸起，四肢也也套着银色的钢环。牠的手脚均为三趾，背后有一根又粗又长的黑色尾巴。超级波士可多拉额头上的尖角变短了，鼻子上长出了一根利刃般的角，下颚出现了一根朝下的尖刺。牠肩部的凸起变长，朝向其头部弯曲，四肢的钢环明显加长，双臂的钢环有洞，新的尖刺从其中伸出。牠的尾巴也变得更加粗壮，并套上了三个银色钢环。",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 110,
+      "defense": 180,
+      "specialAttack": 60,
+      "specialDefense": 60,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 530
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "会把一座山当做自己的领地，要是谁敢来胡闹，它就会毫不留情地将其痛揍一顿。总是在山间巡逻。",
+        "zhHant": "會把整座山當成自己的地盤。要是誰敢來胡鬧，牠就會毫不留情地狠狠教訓對方。總是在山中四處巡邏。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "当山体因滑坡或山火而变得荒芜起来时，它就会不断地运土、种上树苗，将自己的领地打扫得漂漂亮亮的。",
+        "zhHant": "如果因土石流或山林火災導致山變得荒蕪，牠就會不斷運來土壤，種上樹苗，把自己的地盤打掃得漂漂亮亮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "由于头上铁制的角会一点一点变长，因此从角的长度可以得知波士可多拉的年龄。铠甲上的伤痕可说是牠战斗的奖牌。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "占据大山的一处作为自己的地盘。对于擅自进入的外来者绝对不会放过，直接击倒。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "会一边用钢角撞毁坚硬的岩盘，一边挖隧道寻找铁矿来作为自己的食物。",
+        "zhHant": "會一邊用鋼角撞塌堅硬的岩盤，一邊挖掘隧道尋找鐵礦，用來作為自己的食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "根据钢角的长度可以判断牠的年龄。将整座山据为自己的地盘。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会一边用钢角撞毁坚硬的岩盘，一边挖隧道寻找铁矿来作为自己的食物。",
+        "zhHant": "會一邊用鋼角撞塌堅硬的岩盤，一邊挖掘隧道尋找鐵礦，用來作為自己的食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "会把一整座山都当做自己领地。伤痕越多的波士可多拉经历的战斗就越多，所以不能轻视。",
+        "zhHant": "把整座山當成自己的地盤。身上傷痕越多的波士可多拉經歷的戰鬥就越多，所以不能輕視。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会把一整座山都当做自己领地。伤痕越多的波士可多拉经历的战斗就越多，所以不能轻视。",
+        "zhHant": "把整座山當成自己的地盤。身上傷痕越多的波士可多拉經歷的戰鬥就越多，所以不能輕視。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会一边用钢角撞毁坚硬的岩盘，一边挖隧道寻找铁矿来作为自己的食物。",
+        "zhHant": "會一邊用鋼角撞塌堅硬的岩盤，一邊挖掘隧道尋找鐵礦，用來作為自己的食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会把一座山当做自己的领地，要是谁敢来胡闹，它就会毫不留情地将其痛揍一顿。总是在山间巡逻。",
+        "zhHant": "會把整座山當成自己的地盤。要是誰敢來胡鬧，牠就會毫不留情地狠狠教訓對方。總是在山中四處巡邏。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "当山体因滑坡或山火而变得荒芜起来时，它就会不断地运土、种上树苗，将自己的领地打扫得漂漂亮亮的。",
+        "zhHant": "如果因土石流或山林火災導致山變得荒蕪，牠就會不斷運來土壤，種上樹苗，把自己的地盤打掃得漂漂亮亮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会用能够刺穿铁板的锐利尖角在撞击敌人的同时攻击对方。",
+        "zhHant": "在撞擊敵人的同時，會用能刺穿厚鐵板的銳利尖角給予對方致命的一擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "很久以前，有位国王由于希望像波士可多拉一样强大而戴上了模仿它的头部制成的头盔。",
+        "zhHant": "古時候有位國王將自己的頭盔製作成波士可多拉頭部的樣子，期盼為自己帶來像牠的強大力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会一边用钢角撞毁坚硬的岩盘，一边挖隧道寻找铁矿来作为自己的食物。",
+        "zhHant": "會一邊用鋼角撞塌堅硬的岩盤，一邊挖掘隧道尋找鐵礦，用來作為自己的食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会把一整座山都当做自己领地。伤痕越多的波士可多拉经历的战斗就越多，所以不能轻视。",
+        "zhHant": "把整座山當成自己的地盤。身上傷痕越多的波士可多拉經歷的戰鬥就越多，所以不能輕視。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "可可多拉",
+        "sprite": "304Aron",
+        "types": [
+          "steel",
+          "rock"
+        ],
+        "typeNames": [
+          "钢",
+          "岩石"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "可多拉",
+        "sprite": "305Lairon",
+        "types": [
+          "steel",
+          "rock"
+        ],
+        "typeNames": [
+          "钢",
+          "岩石"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "波士可多拉",
+        "sprite": "306Aggron",
+        "types": [
+          "steel",
+          "rock"
+        ],
+        "typeNames": [
+          "钢",
+          "岩石"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 42,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "aggron-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2003年纽约ＰＣ的波士可多拉",
+      "levelText": "100",
+      "originalTrainer": "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+      "games": "RS",
+      "region": "美版",
+      "period": "2003年10月25日~2003年10月31日",
+      "details": null,
+      "contextLabels": [
+        "钢",
+        "岩石"
+      ],
+      "fields": [
+        "2003年纽约ＰＣ的波士可多拉",
+        "100",
+        "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+        "RS",
+        "美版",
+        "2003年10月25日~2003年10月31日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "aggron-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2003年纽约ＰＣ的波士可多拉",
+      "levelText": "50",
+      "originalTrainer": "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+      "games": "RS",
+      "region": "美版",
+      "period": "2003年10月25日~2003年10月31日",
+      "details": null,
+      "contextLabels": [
+        "钢",
+        "岩石"
+      ],
+      "fields": [
+        "2003年纽约ＰＣ的波士可多拉",
+        "50",
+        "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+        "RS",
+        "美版",
+        "2003年10月25日~2003年10月31日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "aggron-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "世锦赛选拔赛的波士可多拉",
+      "levelText": "50",
+      "originalTrainer": "WCSK14",
+      "games": "X",
+      "region": "韩版",
+      "period": "2014年7月6日",
+      "details": "携带波士可多拉进化石",
+      "contextLabels": [
+        "钢",
+        "岩石"
+      ],
+      "fields": [
+        "世锦赛选拔赛的波士可多拉",
+        "50",
+        "WCSK14",
+        "X",
+        "韩版",
+        "2014年7月6日",
+        "携带波士可多拉进化石"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "306Aggron.png",
+    "306Aggron-Mega.png",
+    "306Aggron Dream.png",
+    "306Aggron-Mega Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 110,
+      "defense": 180,
+      "specialAttack": 60,
+      "specialDefense": 60,
+      "speed": 50
+    },
+    "baseStatTotal": 530,
+    "abilityPool": [
+      "结实",
+      "坚硬脑袋",
+      "重金属"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "波士可多拉",
+    "sourceName": "0306-aggron.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

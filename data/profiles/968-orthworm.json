@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "orthworm",
+  "nationalDex": 968,
+  "pageTitle": "拖拖蚓",
+  "names": {
+    "zh": "拖拖蚓",
+    "ja": "ミミズズ",
+    "en": "Orthworm"
+  },
+  "category": "蚯蚓宝可梦",
+  "types": [
+    "steel"
+  ],
+  "typeNames": [
+    "钢"
+  ],
+  "heightM": 2.5,
+  "weightKg": 310,
+  "abilities": [
+    {
+      "name": "食土",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "沙隐",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 25,
+  "baseExperience": null,
+  "eggCycles": 35,
+  "genderCode": 127,
+  "color": "粉红",
+  "summary": "拖拖蚓栖息在干燥的沙地上。会以土中铁质为食，来维持由金属构成的身体。遭到敌人攻击时，它会把体毛当做拳头使用，朝着敌人大秀拳头风暴。\n{|class=\"bd-鋼 bgl-鋼 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-鋼 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-鋼 bw-2\"|64px||class=\"bgwhite roundy bl-鋼 bw-2\"|64px||class=\"bgwhite roundy bl-鋼 bw-2\"|64px||class=\"bgwhite roundy bl-鋼 bw-2\"|64px||class=\"bgwhite roundy bl-鋼 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 85,
+      "defense": 145,
+      "specialAttack": 60,
+      "specialDefense": 55,
+      "speed": 65
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 480
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "遭到敌人攻击时，会把体毛当做拳头使用，朝着敌人大秀拳头风暴。",
+        "zhHant": "遭到攻擊的時候，會把體毛如拳頭般地使用，朝著敵人奉上拳擊風暴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "栖息在干燥的沙地上。会以土中铁质为食，来维持由金属构成的身体。",
+        "zhHant": "棲息在乾燥的沙地上。會以土中的鐵質為食，來維持由金屬構成的身體。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "拖拖蚓",
+        "sprite": "968Orthworm",
+        "types": [
+          "steel"
+        ],
+        "typeNames": [
+          "钢"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "968Orthworm Dream.png",
+    "968Orthworm Dream 1.png",
+    "968Orthworm Dream 2.png",
+    "968Orthworm Dream 3.png",
+    "968Orthworm Dream 4.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 85,
+      "defense": 145,
+      "specialAttack": 60,
+      "specialDefense": 55,
+      "speed": 65
+    },
+    "baseStatTotal": 480,
+    "abilityPool": [
+      "食土",
+      "沙隐"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "拖拖蚓",
+    "sourceName": "0968-orthworm.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

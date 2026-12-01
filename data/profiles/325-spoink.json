@@ -1,0 +1,292 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "spoink",
+  "nationalDex": 325,
+  "pageTitle": "跳跳猪",
+  "names": {
+    "zh": "跳跳猪",
+    "ja": "バネブー",
+    "en": "Spoink"
+  },
+  "category": "弹跳宝可梦",
+  "types": [
+    "psychic"
+  ],
+  "typeNames": [
+    "超能力"
+  ],
+  "heightM": 0.7,
+  "weightKg": 30.6,
+  "abilities": [
+    {
+      "name": "厚脂肪",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "我行我素",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "贪吃鬼",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 255,
+  "baseExperience": 89,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黑",
+  "summary": "跳跳猪的身体是灰色的，有暗色的圆形眼睛、短而粗的手臂、一个大大的灰色鼻子和小小的耳朵。它没有后腿，有着弹簧似的尾巴。",
+  "baseStats": {
+    "values": {
+      "hp": 60,
+      "attack": 25,
+      "defense": 35,
+      "specialAttack": 70,
+      "specialDefense": 80,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 330
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "会用尾巴蹦来蹦去弹跳的宝可梦。靠着跳跃的震动来使心脏跳动，所以不能停止弹跳。",
+        "zhHant": "會用尾巴蹦來蹦去彈跳的寶可夢。因為是靠跳躍時的震動來使心臟跳動，所以不能停止彈跳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "戴在头上的珍珠有提高跳跳猪精神力量的功效。一直在寻找大珍珠。",
+        "zhHant": "戴在頭上的珍珠有提高跳跳豬精神力量的功效。一直在尋找大珍珠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "能自由自在地操纵超能力的宝可梦。即使在睡觉的时候也不断弹跳着。从地底长出来的香菇是牠的最爱。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "总是在不停跳动着，好像不跳动就会死掉。头上顶着珍珠贝做的珍珠。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "会用尾巴代替弹簧，一直在跳来跳去。靠跳跃时的震动来使心脏跳动。",
+        "zhHant": "會用尾巴代替彈簧，一直不斷跳來跳去，靠跳躍時的震動來使心臟跳動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "靠尾巴跳来跳去并以此让心脏跳动。会把珍珠贝产出的珍珠戴在头上。",
+        "zhHant": "用尾巴跳來跳去，藉此讓自己的心臟搏動。會把珍珠貝產出的珍珠戴在頭上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "会用尾巴代替弹簧，一直在跳来跳去。靠跳跃时的震动来使心脏跳动。",
+        "zhHant": "會用尾巴代替彈簧，一直不斷跳來跳去，靠跳躍時的震動來使心臟跳動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "用尾巴代替弹簧，通过弹跳来让心脏跳动。一旦停下来就会死亡。",
+        "zhHant": "用尾巴代替彈簧，藉著彈跳讓自己的心臟搏動，一旦停下來就會死亡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会用尾巴代替弹簧，一直在跳来跳去。靠跳跃时的震动来使心脏跳动。",
+        "zhHant": "會用尾巴代替彈簧，一直不斷跳來跳去，靠跳躍時的震動來使心臟跳動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "靠尾巴跳来跳去并以此让心脏跳动。会把珍珠贝产出的珍珠戴在头上。",
+        "zhHant": "用尾巴跳來跳去，藉此讓自己的心臟搏動。會把珍珠貝產出的珍珠戴在頭上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "会用尾巴蹦来蹦去弹跳的宝可梦。靠着跳跃的震动来使心脏跳动，所以不能停止弹跳。",
+        "zhHant": "會用尾巴蹦來蹦去彈跳的寶可夢。因為是靠跳躍時的震動來使心臟跳動，所以不能停止彈跳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "戴在头上的珍珠有提高跳跳猪精神力量的功效。一直在寻找大珍珠。",
+        "zhHant": "戴在頭上的珍珠有提高跳跳豬精神力量的功效。一直在尋找大珍珠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "会用尾巴代替弹簧，一直在跳来跳去。靠跳跃时的震动来使心脏跳动。",
+        "zhHant": "會用尾巴代替彈簧，一直不斷跳來跳去，靠跳躍時的震動來使心臟跳動。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "如果不保持跳动就会死亡。头上戴着的珍珠能让自己的精神力量增强。",
+        "zhHant": "如果不保持跳動就會死亡。戴在頭上的珍珠能讓自己的精神力量增強。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "用尾巴代替弹簧，通过弹跳来让心脏跳动。一旦停下来就会死亡。",
+        "zhHant": "用尾巴代替彈簧，藉著彈跳讓自己的心臟搏動，一旦停下來就會死亡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "会用尾巴代替弹簧，一直在跳来跳去。靠跳跃时的震动来使心脏跳动。",
+        "zhHant": "會用尾巴代替彈簧，一直不斷跳來跳去，靠跳躍時的震動來使心臟跳動。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "跳跳猪",
+        "sprite": "325Spoink",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "噗噗猪",
+        "sprite": "326Grumpig",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 32,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "spoink-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可公园的跳跳猪",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2005年3月18日~2005年5月8日",
+      "details": "蛋活动赠送，吵闹",
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "宝可公园的跳跳猪",
+        "10",
+        "主角",
+        "RSEFRLG",
+        "日版",
+        "2005年3月18日~2005年5月8日",
+        "蛋活动赠送，吵闹"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "325Spoink Dream.png",
+    "325Spoink Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 60,
+      "attack": 25,
+      "defense": 35,
+      "specialAttack": 70,
+      "specialDefense": 80,
+      "speed": 60
+    },
+    "baseStatTotal": 330,
+    "abilityPool": [
+      "厚脂肪",
+      "我行我素",
+      "贪吃鬼"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "跳跳猪",
+    "sourceName": "0325-spoink.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "bouffalant",
+  "nationalDex": 626,
+  "pageTitle": "爆炸头水牛",
+  "names": {
+    "zh": "爆炸頭水牛",
+    "ja": "バッフロン",
+    "en": "Bouffalant"
+  },
+  "category": "头锤牛宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 1.6,
+  "weightKg": 94.6,
+  "abilities": [
+    {
+      "name": "舍身",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "食草",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "隔音",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 172,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "爆炸头水头部的鬃毛像爆炸头一般。牠还有一对硕大的角，角上有黄色条纹。此外，爆炸头水牛有褐色的身体和黄色的眼睛。",
+  "baseStats": {
+    "values": {
+      "hp": 95,
+      "attack": 110,
+      "defense": 95,
+      "specialAttack": 40,
+      "specialDefense": 95,
+      "speed": 55
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 490
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "即使使出猛烈的头锤，蓬松的体毛也会将伤害都吸收掉。",
+        "zhHant": "就算使出猛烈的頭錘，蓬鬆的體毛也能將傷害都吸收掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "一往无前地猛冲，使出头锤。拥有让奔跑的列车脱轨的破坏力。",
+        "zhHant": "不分青紅皂白地向前猛衝，使出頭錘。有著能讓前進中的列車脫軌的破壞力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "不顾一切地突进，连闯入牠们领地的列车都会被撞飞。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "一往无前地猛冲，使出头锤。拥有让奔跑的列车脱轨的破坏力。",
+        "zhHant": "不分青紅皂白地向前猛衝，使出頭錘。有著能讓前進中的列車脫軌的破壞力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "即使使出猛烈的头锤，蓬松的体毛也会将伤害都吸收掉。",
+        "zhHant": "就算使出猛烈的頭錘，蓬鬆的體毛也能將傷害都吸收掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "一往无前地猛冲，使出头锤。拥有让奔跑的列车脱轨的破坏力。",
+        "zhHant": "不分青紅皂白地向前猛衝，使出頭錘。有著能讓前進中的列車脫軌的破壞力。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "即使使出猛烈的头锤，蓬松的体毛也会将伤害都吸收掉。",
+        "zhHant": "就算使出猛烈的頭錘，蓬鬆的體毛也能將傷害都吸收掉。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "仅凭头锤就能把汽车撞个粉碎。头上那团毛的体积越大，在族群中的地位就会越高。",
+        "zhHant": "只用頭錘就能壓扁汽車。頭部的那團毛越大一團，在群體裡的地位就會越高。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "会以约２０只的规模群居。不知为何，背叛了族群的爆炸头水牛脑袋上的毛会脱落。",
+        "zhHant": "會組成約２０隻的群體一起生活。不知為何，背叛了群體的爆炸頭水牛頭上的毛會脫落。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "none",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "爆炸头水牛",
+        "sprite": "626Bouffalant",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "bouffalant-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "森本茂树的爆炸头水牛",
+      "levelText": "50",
+      "originalTrainer": "Shigeshige",
+      "games": "AS",
+      "region": "欧版",
+      "period": "2015年8月5日~2015年9月8日\n2015年10月23~2015年10月25日",
+      "details": "固执，携带讲究头带",
+      "contextLabels": [
+        "一般",
+        "一般"
+      ],
+      "fields": [
+        "森本茂树的爆炸头水牛",
+        "50",
+        "Shigeshige",
+        "AS",
+        "欧版",
+        "2015年8月5日~2015年9月8日\n2015年10月23~2015年10月25日",
+        "固执，携带讲究头带"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "626Bouffalant Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 95,
+      "attack": 110,
+      "defense": 95,
+      "specialAttack": 40,
+      "specialDefense": 95,
+      "speed": 55
+    },
+    "baseStatTotal": 490,
+    "abilityPool": [
+      "舍身",
+      "食草",
+      "隔音"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "爆炸头水牛",
+    "sourceName": "0626-bouffalant.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

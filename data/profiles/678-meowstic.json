@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "meowstic",
+  "nationalDex": 678,
+  "pageTitle": "超能妙喵",
+  "names": {
+    "zh": "超能妙喵",
+    "ja": "ニャオニクス",
+    "en": "Meowstic"
+  },
+  "category": "抑制宝可梦",
+  "types": [
+    "psychic"
+  ],
+  "typeNames": [
+    "超能力"
+  ],
+  "heightM": 0.6,
+  "weightKg": 8.5,
+  "abilities": [
+    {
+      "name": "锐利目光",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "穿透",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "恶作剧之心",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 75,
+  "baseExperience": 163,
+  "eggCycles": 20,
+  "genderCode": 0,
+  "color": "蓝",
+  "summary": "超能妙喵是雄性與雌性外貌不同的寶可夢。雖然也有其他雄性與雌性外貌不同的寶可夢，但超能妙喵依照雄性與雌性的不同，學會的招式也會不同。雄性擅长辅助类招式，雌性擅长攻击类招式。雄性超能妙喵的身體主要以靛蓝色为主，部分有白色；雌性的颜色则刚好相反。另外雌性的耳朵、领毛、尾巴是卷曲的，雄性则是直的。雄性的眼白是蓝色，眼珠是绿色，眼睛形状是橄榄型；雌性的眼白是黄色，眼珠是红色，眼睛形状是半圆形。异色的超能妙喵身体靛蓝色的部分则变成了淡黄色。",
+  "baseStats": {
+    "values": {
+      "hp": 74,
+      "attack": 48,
+      "defense": 76,
+      "specialAttack": 83,
+      "specialDefense": 81,
+      "speed": 104
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 466
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "如果危险逼近，就会竖起耳朵，释放出能拧碎１０吨重卡车的精神力量。",
+        "zhHant": "危險逼近時，會豎起耳朵，釋放出能夠碾碎１０噸重卡車的精神力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "从耳朵内侧眼珠花纹的地方释放出精神力量。但因为太强力而一直堵住耳朵。",
+        "zhHant": "由於耳朵內側的眼珠花紋釋放出的精神力量實在太過強烈，因此總是將耳朵掩住。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "如果危险逼近，就会竖起耳朵，释放出能拧碎１０吨重卡车的精神力量。",
+        "zhHant": "危險逼近時，會豎起耳朵，釋放出能夠碾碎１０噸重卡車的精神力量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "从耳朵内侧眼珠花纹的地方释放出精神力量。但因为太强力而一直堵住耳朵。",
+        "zhHant": "由於耳朵內側的眼珠花紋釋放出的精神力量實在太過強烈，因此總是將耳朵掩住。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "会从耳朵内侧眼珠花纹的地方释放出精神力量，但平时会将那种力量隐藏起来。",
+        "zhHant": "會從耳朵內側眼珠花紋的地方釋放出精神力量，但平時會將那種力量隱藏起來。",
+        "plain": "（雄性的样子）（雌性的样子）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "雄性的防卫本能很强，在保护自己和伙伴时能发挥最大的威力。",
+        "zhHant": "雄性的防衛本能很強，在保護自己和夥伴時能發揮最大的威力。",
+        "plain": "（雄性的样子）（雌性的样子）"
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "拥有能击飞任何对手的精神力量，但比起攻击敌人，它更愿意用于守护伙伴。",
+        "zhHant": "擁有能擊飛任何對手的精神力量，但比起用在攻擊，牠更樂意將它用在守護夥伴上。",
+        "plain": "（雄性的样子）（雌性的样子）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "如果持续释放强大的精神力量，那么超能妙喵自身的肉体也会受到伤害。",
+        "zhHant": "如果持續不斷釋放強大的精神力量，超能妙喵的肉體也會受到傷害。",
+        "plain": "（雄性的样子）（雌性的样子）"
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "如果危险逼近，就会竖起耳朵，释放出能拧碎１０吨重卡车的精神力量。",
+        "zhHant": "危險逼近時，會豎起耳朵，釋放出能夠碾碎１０噸重卡車的精神力量。",
+        "plain": "（雄性的样子）（雌性的样子）（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "妙喵",
+        "sprite": "677Espurr",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "超能妙喵",
+        "sprite": "678Meowstic-Male",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 25,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "678Meowstic-Male.png",
+    "678Meowstic-Female.png",
+    "678Meowstic-Mega.png",
+    "678Meowstic Dream.png",
+    "678Meowstic-Mega Dream.png",
+    "678Meowstic-Female Dream.png",
+    "678Meowstic-Male Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 74,
+      "attack": 48,
+      "defense": 76,
+      "specialAttack": 83,
+      "specialDefense": 81,
+      "speed": 104
+    },
+    "baseStatTotal": 466,
+    "abilityPool": [
+      "锐利目光",
+      "穿透",
+      "恶作剧之心"
+    ],
+    "speciesTags": [
+      "mega-evolution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "超能妙喵",
+    "sourceName": "0678-meowstic.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

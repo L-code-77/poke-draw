@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "golett",
+  "nationalDex": 622,
+  "pageTitle": "泥偶小人",
+  "names": {
+    "zh": "泥偶小人",
+    "ja": "ゴビット",
+    "en": "Golett"
+  },
+  "category": "魔像宝可梦",
+  "types": [
+    "ground",
+    "ghost"
+  ],
+  "typeNames": [
+    "地面",
+    "幽灵"
+  ],
+  "heightM": 1,
+  "weightKg": 92,
+  "abilities": [
+    {
+      "name": "铁拳",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "笨拙",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "无防守",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 190,
+  "baseExperience": 61,
+  "eggCycles": 25,
+  "genderCode": 255,
+  "color": "绿",
+  "summary": "泥偶小人外表看起来就像是用泥土捏出来的小人，它有两个不规则的眼睛，身体由不同规则结构的石头链接而成，腹部的岩石看起来像是绑着一块石板，而石板的中间有着螺旋状但意义不明的图案。",
+  "baseStats": {
+    "values": {
+      "hp": 59,
+      "attack": 74,
+      "defense": 50,
+      "specialAttack": 35,
+      "specialDefense": 50,
+      "speed": 35
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 303
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "因体内燃烧的能量而活动着。但究竟是何种能量尚且不明。",
+        "zhHant": "用體內燃燒的能量活動。但是究竟是什麼樣的能量，目前仍不清楚。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "被认为是由神秘的古代文明科学所创造出来的宝可梦。",
+        "zhHant": "人們認為牠是由飄幻的古代文明科學所創造出的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "根据古代的科学力量由黏土制成的宝可梦。能持续活动数千年。",
+        "zhHant": "用古代的科學力量，自黏土做出的寶可夢。能持續活動數千年。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "因体内燃烧的能量而活动着。但究竟是何种能量尚且不明。",
+        "zhHant": "用體內燃燒的能量活動。但是究竟是什麼樣的能量，目前仍不清楚。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "根据古代的科学力量由黏土制成的宝可梦。能持续活动数千年。",
+        "zhHant": "用古代的科學力量，自黏土做出的寶可夢。能持續活動數千年。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "因体内燃烧的能量而活动着。但究竟是何种能量尚且不明。",
+        "zhHant": "用體內燃燒的能量活動。但是究竟是什麼樣的能量，目前仍不清楚。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "根据古代的科学力量由黏土制成的宝可梦。能持续活动数千年。",
+        "zhHant": "用古代的科學力量，自黏土做出的寶可夢。能持續活動數千年。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "因谜一般的能量而活动。因为从古代开始就持续活动，说不定很快就会用尽力量。",
+        "zhHant": "靠著神秘的能量來活動。因為從古代開始就持續活動，有可能就快要耗盡力量了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "古代人捏制黏土制作它好像是为了让其当仆人。但它的能量源尚不明确。",
+        "zhHant": "古代人之所以捏黏土製造牠，似乎是為了當成僕人使喚。能量來源至今不明。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "诞生自黏土的古代宝可梦。不知为何，有一些泥偶小人会不断地把大石头排列起来。",
+        "zhHant": "誕生自黏土的古代寶可夢。不知為何，有一些泥偶小人會不斷地把大石頭排列起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "用黏土制成的宝可梦。即使现在也一直遵循着数千年前主人的命令。",
+        "zhHant": "用黏土製成的寶可夢。即使現在也一直遵循著數千年前主人的命令。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "被认为是由神秘的古代文明科学所创造出来的宝可梦。",
+        "zhHant": "人們認為牠是由飄幻的古代文明科學所創造出的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "因谜一般的能量而活动。因为从古代开始就持续活动，说不定很快就会用尽力量。",
+        "zhHant": "靠著神秘的能量來活動。因為從古代開始就持續活動，有可能就快要耗盡力量了。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "古代人捏制黏土制作它好像是为了让其当仆人。但它的能量源尚不明确。",
+        "zhHant": "古代人之所以捏黏土製造牠，似乎是為了當成僕人使喚。能量來源至今不明。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "泥偶小人",
+        "sprite": "622Golett",
+        "types": [
+          "ground",
+          "ghost"
+        ],
+        "typeNames": [
+          "地面",
+          "幽灵"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "泥偶巨人",
+        "sprite": "623Golurk",
+        "types": [
+          "ground",
+          "ghost"
+        ],
+        "typeNames": [
+          "地面",
+          "幽灵"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 43,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "622Golett Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 59,
+      "attack": 74,
+      "defense": 50,
+      "specialAttack": 35,
+      "specialDefense": 50,
+      "speed": 35
+    },
+    "baseStatTotal": 303,
+    "abilityPool": [
+      "铁拳",
+      "笨拙",
+      "无防守"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "泥偶小人",
+    "sourceName": "0622-golett.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

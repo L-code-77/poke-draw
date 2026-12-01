@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "enamorus",
+  "nationalDex": 905,
+  "pageTitle": "眷恋云",
+  "names": {
+    "zh": "眷恋云",
+    "ja": "ラブトロス",
+    "en": "Enamorus"
+  },
+  "category": "爱憎宝可梦",
+  "types": [
+    "fairy",
+    "flying"
+  ],
+  "typeNames": [
+    "妖精",
+    "飞行"
+  ],
+  "heightM": 1.6,
+  "weightKg": 48,
+  "abilities": [
+    {
+      "name": "迷人之躯",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "唱反调",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": null,
+  "eggCycles": 120,
+  "genderCode": 254,
+  "color": "粉红",
+  "summary": "眷恋云有化身形态和灵兽形态两种样子。和其他只有雄性的化身不同，眷恋云只有雌性。",
+  "baseStats": {
+    "values": {
+      "hp": 74,
+      "attack": 115,
+      "defense": 70,
+      "specialAttack": 135,
+      "specialDefense": 80,
+      "speed": 106
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 580
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "当它越过大海飞来，便代表严寒的冬季即将终结。传说中其慈爱将使新的生命在洗翠大地上萌芽。",
+        "zhHant": "當牠越過大海飛來，便代表嚴寒的冬季即將終結。傳說中其慈愛將使新的生命在洗翠大地上萌芽。",
+        "plain": "（化身形态）（灵兽形态）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "眷恋云",
+        "sprite": "905Enamorus",
+        "types": [
+          "fairy",
+          "flying"
+        ],
+        "typeNames": [
+          "妖精",
+          "飞行"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "enamorus-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "软件图鉴完成纪念的眷恋云",
+      "levelText": "50",
+      "originalTrainer": "HOME",
+      "games": "HOME",
+      "region": "所有版本",
+      "period": "2025年1月28日至今",
+      "details": "异色，天真",
+      "contextLabels": [
+        "妖精",
+        "飞行"
+      ],
+      "fields": [
+        "软件图鉴完成纪念的眷恋云",
+        "50",
+        "HOME",
+        "HOME",
+        "所有版本",
+        "2025年1月28日至今",
+        "异色，天真"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "905Enamorus.png",
+    "905Enamorus-Therian.png",
+    "905Enamorus Dream.png",
+    "905Enamorus Dream 1.png",
+    "905Enamorus Dream 2.png",
+    "905Enamorus-Therian Dream.png",
+    "905Enamorus-Therian Dream 1.png",
+    "905Enamorus-Therian Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 74,
+      "attack": 115,
+      "defense": 70,
+      "specialAttack": 135,
+      "specialDefense": 80,
+      "speed": 106
+    },
+    "baseStatTotal": 580,
+    "abilityPool": [
+      "迷人之躯",
+      "唱反调"
+    ],
+    "speciesTags": [
+      "legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "眷恋云",
+    "sourceName": "0905-enamorus.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

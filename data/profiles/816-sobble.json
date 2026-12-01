@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "sobble",
+  "nationalDex": 816,
+  "pageTitle": "泪眼蜥",
+  "names": {
+    "zh": "泪眼蜥",
+    "ja": "メッソン",
+    "en": "Sobble"
+  },
+  "category": "水蜥宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 0.3,
+  "weightKg": 4,
+  "abilities": [
+    {
+      "name": "激流",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "狙击手",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中1",
+    "陆上"
+  ],
+  "catchRate": 45,
+  "baseExperience": 62,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "蓝",
+  "summary": "泪眼蜥拥有水蓝色的皮肤，细长的四肢，水汪汪的大眼及一个卷曲的尾巴。泪眼蜥的爪上只有两只爪，其头顶有着一个类似羽毛的黄色鳍。",
+  "baseStats": {
+    "values": {
+      "hp": 50,
+      "attack": 40,
+      "defense": 40,
+      "specialAttack": 70,
+      "specialDefense": 40,
+      "speed": 70
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 310
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "害怕时流下的泪水中含有相当于１００颗洋葱的催泪成分，能让对手泪流不止。",
+        "zhHant": "害怕時流下的淚水中含有相當於１００顆洋蔥的催淚成分，能讓對手淚流不止。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "皮肤在湿掉时会变色，仿佛像是隐身了一样，谁都看不见它的身影。",
+        "zhHant": "皮膚在濕掉時會變色，彷彿像是隱身了一樣，誰都看不見牠的身影。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "利用从口中喷出的水弹击落树果来吃。能够做到百发百中。",
+        "zhHant": "會利用口中噴出的水彈擊落樹果來吃。彈無虛發，百發百中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "警戒心十分强，当实在不得不战斗时，会先隐藏身影再进行攻击。",
+        "zhHant": "警戒心十分強，遇到無論如何都得戰鬥時，會先讓身影消失再發動攻擊。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "泪眼蜥",
+        "sprite": "816Sobble",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "变涩蜥",
+        "sprite": "817Drizzile",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 16,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "千面避役",
+        "sprite": "818Inteleon",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "sobble-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "《宝可梦 剑／盾》连动纪念的泪眼蜥",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "HOME",
+      "region": "所有版本",
+      "period": "2020年6月2日~至今",
+      "details": "雄性，内敛，狙击手",
+      "contextLabels": [
+        "水"
+      ],
+      "fields": [
+        "《宝可梦 剑／盾》连动纪念的泪眼蜥",
+        "5",
+        "主角",
+        "HOME",
+        "所有版本",
+        "2020年6月2日~至今",
+        "雄性，内敛，狙击手"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "816Sobble Dream.png",
+    "816Sobble Dream 1.png",
+    "816Sobble Dream 2.png",
+    "816Sobble Dream 3.png",
+    "816Sobble Dream 4.png",
+    "816Sobble Dream 5.png",
+    "816Sobble Dream 6.png",
+    "816Sobble Dream 7.png",
+    "816Sobble Dream 8.png",
+    "816Sobble Dream 9.png",
+    "816Sobble Dream 10.png",
+    "816Sobble Dream 11.png",
+    "816Sobble Dream 12.png",
+    "816Sobble Dream 13.png",
+    "816Sobble Dream 14.png",
+    "816Sobble Dream 15.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 50,
+      "attack": 40,
+      "defense": 40,
+      "specialAttack": 70,
+      "specialDefense": 40,
+      "speed": 70
+    },
+    "baseStatTotal": 310,
+    "abilityPool": [
+      "激流",
+      "狙击手"
+    ],
+    "speciesTags": [
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "泪眼蜥",
+    "sourceName": "0816-sobble.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

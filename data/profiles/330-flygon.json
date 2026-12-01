@@ -1,0 +1,403 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "flygon",
+  "nationalDex": 330,
+  "pageTitle": "沙漠蜻蜓",
+  "names": {
+    "zh": "沙漠蜻蜓",
+    "ja": "フライゴン",
+    "en": "Flygon"
+  },
+  "category": "神秘宝可梦",
+  "types": [
+    "ground",
+    "dragon"
+  ],
+  "typeNames": [
+    "地面",
+    "龙"
+  ],
+  "heightM": 2,
+  "weightKg": 82,
+  "abilities": [
+    {
+      "name": "飘浮",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "虫",
+    "龙"
+  ],
+  "catchRate": 45,
+  "baseExperience": 197,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "绿",
+  "summary": "沙漠蜻蜓通體大致是綠色，头上有着两条绿色的触角。他有着两片绿色的翅膀，翅膀边缘则是红色的。尾巴有八节，由浅绿色和绿色交替构成。它的眼睛上还附有紅色的半球體構造，红色的罩子可以保护眼睛不受沙子伤害。",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 100,
+      "defense": 80,
+      "specialAttack": 80,
+      "specialDefense": 80,
+      "speed": 100
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 520
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "被称为沙漠精灵的宝可梦。挥动翅膀就会扬起沙尘，所以飞行时总是处在沙暴之中。",
+        "zhHant": "被稱為沙漠精靈的寶可夢。拍動翅膀就會揚起沙塵，所以飛行時總是處於沙暴之中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "由于从挥动翅膀掀起的沙暴中只传来了像歌声一样的振翅声，因此沙漠蜻蜓被称为沙漠精灵。",
+        "zhHant": "從翅膀拍動掀起的沙暴中，傳來的只有牠那有如歌聲的振翅聲，因此沙漠蜻蜓也被稱為沙漠精靈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "牠拍动翅膀的声音听起来就像在唱歌。为了不被敌人发现，会利用拍动翅膀将沙漠的沙子给卷起来以隐藏身形。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "会挥动翅膀掀起沙漠中的沙子来隐藏身形。红色的罩子可以保护眼睛不受沙子伤害。",
+        "zhHant": "會拍動翅膀掀起沙漠裡的沙子來隱藏身體。紅色的護罩可以保護眼睛不受沙子傷害。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "翅膀挥动起来强劲有力，会以此卷起沙暴。被称为沙漠精灵。",
+        "zhHant": "會拍動牠那強勁有力的翅膀來引發沙暴。被稱為沙漠精靈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "由于它挥动翅膀的声音好似女性优美的歌声，因此被称为沙漠精灵。",
+        "zhHant": "由於牠揮動翅膀的聲音好似女性優美的歌聲，因此被稱為沙漠精靈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "翅膀挥动起来强劲有力，会以此卷起沙暴。被称为沙漠精灵。",
+        "zhHant": "會拍動牠那強勁有力的翅膀來引發沙暴。被稱為沙漠精靈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "被称为沙漠精灵。隐藏在挥动翅膀掀起的沙暴中。",
+        "zhHant": "被稱為沙漠精靈。會躲在拍動翅膀掀起的沙暴中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "会挥动翅膀掀起沙漠中的沙子来隐藏身形。红色的罩子可以保护眼睛不受沙子伤害。",
+        "zhHant": "會拍動翅膀掀起沙漠裡的沙子來隱藏身體。紅色的護罩可以保護眼睛不受沙子傷害。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "被称为沙漠精灵。隐藏在挥动翅膀掀起的沙暴中。",
+        "zhHant": "被稱為沙漠精靈。會躲在拍動翅膀掀起的沙暴中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "被称为沙漠精灵的宝可梦。挥动翅膀就会扬起沙尘，所以飞行时总是处在沙暴之中。",
+        "zhHant": "被稱為沙漠精靈的寶可夢。拍動翅膀就會揚起沙塵，所以飛行時總是處於沙暴之中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "由于从挥动翅膀掀起的沙暴中只传来了像歌声一样的振翅声，因此沙漠蜻蜓被称为沙漠精灵。",
+        "zhHant": "從翅膀拍動掀起的沙暴中，傳來的只有牠那有如歌聲的振翅聲，因此沙漠蜻蜓也被稱為沙漠精靈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "挥动翅膀的声音简直就是歌声。凡是被这声音迷惑的，最终会被卷入沙暴成为沙漠蜻蜓的食物。",
+        "zhHant": "揮動翅膀的振翅聲簡直有如歌聲。凡是被這聲音迷惑的，最終會被捲入沙暴成為沙漠蜻蜓的食物。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "因为位于自己卷起的沙暴中心，所以是很少现身于人前的宝可梦。",
+        "zhHant": "因為總是位於自己引發的沙暴中心，所以是極少現身於人前的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "挥动翅膀卷起沙暴，让流氓鳄潜伏在那里。捉到的猎物会一起分享。",
+        "zhHant": "會拍動翅膀捲起沙暴，讓流氓鱷潛伏在裡面。捉到的獵物會一起分享。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "由于会被美丽歌声般的振翅声夺走心神，因此沙漠中不断有人遇难。",
+        "zhHant": "不斷有人被牠如同美麗歌聲般的振翅聲迷住，因而在沙漠中遇難。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "因为位于自己卷起的沙暴中心，所以是很少现身于人前的宝可梦。",
+        "zhHant": "因為總是位於自己引發的沙暴中心，所以是極少現身於人前的寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "由于它挥动翅膀的声音好似女性优美的歌声，因此被称为沙漠精灵。",
+        "zhHant": "由於牠揮動翅膀的聲音好似女性優美的歌聲，因此被稱為沙漠精靈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "翅膀挥动起来强劲有力，会以此卷起沙暴。被称为沙漠精灵。",
+        "zhHant": "會拍動牠那強勁有力的翅膀來引發沙暴。被稱為沙漠精靈。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "被称为沙漠精灵。隐藏在挥动翅膀掀起的沙暴中。",
+        "zhHant": "被稱為沙漠精靈。會躲在拍動翅膀掀起的沙暴中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "振翅声宛如歌声。若被声音夺走心神，便会被卷进沙暴，成为沙漠蜻蜓的食物。",
+        "zhHant": "振翅聲簡直有如歌聲。凡是被這聲音迷惑的，最終會被捲入沙暴成為沙漠蜻蜓的食物。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "大颚蚁",
+        "sprite": "328Trapinch",
+        "types": [
+          "ground"
+        ],
+        "typeNames": [
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "超音波幼虫",
+        "sprite": "329Vibrava",
+        "types": [
+          "ground",
+          "dragon"
+        ],
+        "typeNames": [
+          "地面",
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 35,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "沙漠蜻蜓",
+        "sprite": "330Flygon",
+        "types": [
+          "ground",
+          "dragon"
+        ],
+        "typeNames": [
+          "地面",
+          "龙"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 45,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "flygon-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2003年纽约ＰＣ的沙漠蜻蜓",
+      "levelText": "45",
+      "originalTrainer": "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+      "games": "RS",
+      "region": "美版",
+      "period": "2003年9月29日~2003年10月3日",
+      "details": "携带龙之牙或龙之鳞片",
+      "contextLabels": [
+        "地面",
+        "龙"
+      ],
+      "fields": [
+        "2003年纽约ＰＣ的沙漠蜻蜓",
+        "45",
+        "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+        "RS",
+        "美版",
+        "2003年9月29日~2003年10月3日",
+        "携带龙之牙或龙之鳞片"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "flygon-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2004年纽约ＰＣ的沙漠蜻蜓",
+      "levelText": "45",
+      "originalTrainer": "PCNYc\nPCNYd",
+      "games": "RS",
+      "region": "美版",
+      "period": "2004年7月10日",
+      "details": null,
+      "contextLabels": [
+        "地面",
+        "龙"
+      ],
+      "fields": [
+        "2004年纽约ＰＣ的沙漠蜻蜓",
+        "45",
+        "PCNYc\nPCNYd",
+        "RS",
+        "美版",
+        "2004年7月10日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "flygon-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦牧场的沙漠蜻蜓",
+      "levelText": "50",
+      "originalTrainer": "ばば",
+      "games": "DP",
+      "region": "日版",
+      "period": "2008年7月1日~2008年7月14日",
+      "details": "雄性，携带番荔果",
+      "contextLabels": [
+        "地面",
+        "龙"
+      ],
+      "fields": [
+        "宝可梦牧场的沙漠蜻蜓",
+        "50",
+        "ばば",
+        "DP",
+        "日版",
+        "2008年7月1日~2008年7月14日",
+        "雄性，携带番荔果"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "330Flygon Dream.png",
+    "330Flygon Dream 1.png",
+    "330Flygon Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 100,
+      "defense": 80,
+      "specialAttack": 80,
+      "specialDefense": 80,
+      "speed": 100
+    },
+    "baseStatTotal": 520,
+    "abilityPool": [
+      "飘浮"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "沙漠蜻蜓",
+    "sourceName": "0330-flygon.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

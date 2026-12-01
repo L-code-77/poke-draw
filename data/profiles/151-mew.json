@@ -1,0 +1,697 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "mew",
+  "nationalDex": 151,
+  "pageTitle": "梦幻",
+  "names": {
+    "zh": "梦幻",
+    "ja": "ミュウ",
+    "en": "Mew"
+  },
+  "category": "新种宝可梦",
+  "types": [
+    "psychic"
+  ],
+  "typeNames": [
+    "超能力"
+  ],
+  "heightM": 0.4,
+  "weightKg": 4,
+  "abilities": [
+    {
+      "name": "同步",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 45,
+  "baseExperience": 64,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "粉红",
+  "summary": "梦幻外表像一只粉紅色小猫，尾长约为身高的两倍，尾尖为橄榄形。蓝色的大眼睛呈三角形。",
+  "baseStats": {
+    "values": {
+      "hp": 100,
+      "attack": 100,
+      "defense": 100,
+      "specialAttack": 100,
+      "specialDefense": 100,
+      "speed": 100
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 600
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "生活在南美的本应已经灭绝的宝可梦，智商非常高，什么都能记住。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "至今仍被人称为幻之宝可梦。就算是在全国范围内也几乎没有几个人目睹过它的身姿。",
+        "zhHant": "現在仍然被稱作幻之寶可夢。在全國各地也幾乎沒有看過他身影的人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "用显微镜可以看到它身上极短极细且密集的体毛。",
+        "zhHant": "用顯微鏡觀察就會發現，牠的身上長著又細又短，十分細緻的體毛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "似乎只有抱有纯洁的心灵和想与之见面的强烈感情，才能让梦幻现身。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "遗传基因中含有所有宝可梦的信息，因此据说它能使用所有的招式。",
+        "zhHant": "基因中含有所有寶可夢的資訊，因此據說牠能使用所有的招式。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "因为能记住所有的招式，也有人开始研究牠是不是宝可梦的先祖。"
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "据说它有着所有宝可梦的遗传基因。因为可以随心所欲地隐形，所以就算接近人类也完全不会被察觉。",
+        "zhHant": "據說牠有著所有寶可夢的基因。因為可以隨心所欲地隱形，所以就算接近人類也完全不會被察覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "生活在南美的本应已经灭绝的宝可梦，智商非常高，什么都能记住。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "直到现在仍被称为幻之宝可梦，见过其身影的人就算在全国也没几个。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "因为能使用所有的招式，所以有很多学者认为它是宝可梦的祖先。",
+        "zhHant": "因為能使用所有的招式，所以有很多學者認為牠是寶可夢的祖先。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "因为能使用所有的招式，所以有很多学者认为它是宝可梦的祖先。",
+        "zhHant": "因為能使用所有的招式，所以有很多學者認為牠是寶可夢的祖先。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "似乎只有抱有纯洁的心灵和想与之见面的强烈感情，才能让梦幻现身。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "遗传基因中含有所有宝可梦的信息，因此据说它能使用所有的招式。",
+        "zhHant": "基因中含有所有寶可夢的資訊，因此據說牠能使用所有的招式。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "因为能使用所有的招式，所以有很多学者认为它是宝可梦的祖先。",
+        "zhHant": "因為能使用所有的招式，所以有很多學者認為牠是寶可夢的祖先。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "因为能使用所有的招式，所以有很多学者认为它是宝可梦的祖先。",
+        "zhHant": "因為能使用所有的招式，所以有很多學者認為牠是寶可夢的祖先。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "遗传基因中含有所有宝可梦的信息，因此据说它能使用所有的招式。",
+        "zhHant": "基因中含有所有寶可夢的資訊，因此據說牠能使用所有的招式。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "据说它有着所有宝可梦的遗传基因。因为可以随心所欲地隐形，所以就算接近人类也完全不会被察觉。",
+        "zhHant": "據說牠有著所有寶可夢的基因。因為可以隨心所欲地隱形，所以就算接近人類也完全不會被察覺。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "用显微镜可以看到它身上极短极细且密集的体毛。",
+        "zhHant": "用顯微鏡觀察就會發現，牠的身上長著又細又短，十分細緻的體毛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "许多人认为它是所有宝可梦的祖先。有着很高的智力，能够使用一切的招式。",
+        "zhHant": "許多人認為牠是所有寶可夢的祖先。有著很高的智力，能夠使用一切的招式。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "虽然被人们视为已经灭绝，目击到这只幻之宝可梦的传闻依然接连不断。",
+        "zhHant": "雖然被人們認為已經滅絕，目擊到這隻幻之寶可夢的傳聞依然接連不斷。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "因为能使用所有的招式，所以有很多学者认为它是宝可梦的祖先。",
+        "zhHant": "因為能使用所有的招式，所以有很多學者認為牠是寶可夢的祖先。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "梦幻",
+        "sprite": "151Mew",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "mew-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "电影的梦幻",
+      "levelText": "10",
+      "originalTrainer": "ハドウ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2005年4月16日~2005年5月8日",
+      "details": null,
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "电影的梦幻",
+        "10",
+        "ハドウ",
+        "RSEFRLG",
+        "日版",
+        "2005年4月16日~2005年5月8日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "mew-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦庆典的梦幻",
+      "levelText": "10",
+      "originalTrainer": "ハドウ",
+      "games": "E",
+      "region": "日版",
+      "period": "2005年7月18日~2005年8月21日",
+      "details": null,
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "宝可梦庆典的梦幻",
+        "10",
+        "ハドウ",
+        "E",
+        "日版",
+        "2005年7月18日~2005年8月21日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "mew-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦乐园的梦幻",
+      "levelText": "30",
+      "originalTrainer": "ポケパ－ク",
+      "games": "RSEFRLG",
+      "region": "台版",
+      "period": "2006年5月10日~2006年9月24日",
+      "details": null,
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "宝可梦乐园的梦幻",
+        "30",
+        "ポケパ－ク",
+        "RSEFRLG",
+        "台版",
+        "2006年5月10日~2006年9月24日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "mew-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "玩具反斗城的梦幻",
+      "levelText": "10",
+      "originalTrainer": "MYSTRY",
+      "games": "RSEFRLG",
+      "region": "美版",
+      "period": "2006年9月30日",
+      "details": null,
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "玩具反斗城的梦幻",
+        "10",
+        "MYSTRY",
+        "RSEFRLG",
+        "美版",
+        "2006年9月30日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "mew-gift-005",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦节的梦幻",
+      "levelText": "50",
+      "originalTrainer": "パルシティ",
+      "games": "DPPt",
+      "region": "日版",
+      "period": "2007年7月15日~2007年9月2日",
+      "details": null,
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "宝可梦节的梦幻",
+        "50",
+        "パルシティ",
+        "DPPt",
+        "日版",
+        "2007年7月15日~2007年9月2日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "mew-gift-006",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "玩具反斗城的梦幻",
+      "levelText": "10",
+      "originalTrainer": "Aura",
+      "games": "RSEFRLG",
+      "region": "英版",
+      "period": "2007年8月2日~2007年8月26日",
+      "details": null,
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "玩具反斗城的梦幻",
+        "10",
+        "Aura",
+        "RSEFRLG",
+        "英版",
+        "2007年8月2日~2007年8月26日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "mew-gift-007",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦牧场的梦幻",
+      "levelText": "50",
+      "originalTrainer": "日版\n美国、英国\n欧版",
+      "games": "DPPt",
+      "region": "美欧日版",
+      "period": "日版\n美版\n欧版",
+      "details": null,
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "宝可梦牧场的梦幻",
+        "50",
+        "日版\n美国、英国\n欧版",
+        "DPPt",
+        "美欧日版",
+        "日版\n美版\n欧版"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "mew-gift-008",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "《金/银》10周年的梦幻",
+      "levelText": "5",
+      "originalTrainer": "日版\n美国、英国、澳大利亚\n欧版",
+      "games": "DPPtHGSS",
+      "region": "所有版本",
+      "period": "日版\n美国、欧洲、澳大利亚",
+      "details": null,
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "《金/银》10周年的梦幻",
+        "5",
+        "日版\n美国、英国、澳大利亚\n欧版",
+        "DPPtHGSS",
+        "所有版本",
+        "日版\n美国、欧洲、澳大利亚"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "mew-gift-009",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "20周年的梦幻",
+      "levelText": "100",
+      "originalTrainer": "GF",
+      "games": "XYORAS",
+      "region": "美欧澳版",
+      "period": "2016年2月1日~2016年2月24日\n2016年2月1日~2016年4月30日",
+      "details": null,
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "20周年的梦幻",
+        "100",
+        "GF",
+        "XYORAS",
+        "美欧澳版",
+        "2016年2月1日~2016年2月24日\n2016年2月1日~2016年4月30日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "mew-gift-010",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "GAME FREAK的梦幻",
+      "levelText": "5",
+      "originalTrainer": "ゲーフリ\nGF",
+      "games": "XYORAS\nRGBY",
+      "region": "港台日版",
+      "period": "2016年2月27日~2017年3月31日XYORAS\n2016年7月16日~2016年12月18日XYORAS\n2016年3月19日~2016年5月8日RGBY",
+      "details": "通过RGBY贈送序列号获得XYORAS\n通过SM預購特典获得XYORAS\n通过购买RGBY的虚拟机版在商店现场获得RGBY",
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "GAME FREAK的梦幻",
+        "5",
+        "ゲーフリ\nGF",
+        "XYORAS\nRGBY",
+        "港台日版",
+        "2016年2月27日~2017年3月31日XYORAS\n2016年7月16日~2016年12月18日XYORAS\n2016年3月19日~2016年5月8日RGBY",
+        "通过RGBY贈送序列号获得XYORAS\n通过SM預購特典获得XYORAS\n通过购买RGBY的虚拟机版在商店现场获得RGBY"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "mew-gift-011",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "2017韓國世錦賽的夢幻",
+      "levelText": "5",
+      "originalTrainer": "WCSK 17",
+      "games": "SM",
+      "region": "所有版本",
+      "period": "2017年5月5日~2017年5月7日\n2017年8月19日~2017年8月20日",
+      "details": null,
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "2017韓國世錦賽的夢幻",
+        "5",
+        "WCSK 17",
+        "SM",
+        "所有版本",
+        "2017年5月5日~2017年5月7日\n2017年8月19日~2017年8月20日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "mew-gift-012",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦拉力赛2017的梦幻",
+      "levelText": "50",
+      "originalTrainer": "２０ＴＨ★\n２０ＴＨ",
+      "games": "SM",
+      "region": "日版",
+      "period": "2017年7月11日~2017年8月7日\n2017年9月4日~2017年9月18日",
+      "details": null,
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "宝可梦拉力赛2017的梦幻",
+        "50",
+        "２０ＴＨ★\n２０ＴＨ",
+        "SM",
+        "日版",
+        "2017年7月11日~2017年8月7日\n2017年9月4日~2017年9月18日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "mew-gift-013",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "精灵球 Plus的梦幻#国际版|精灵球 Plus的梦幻",
+      "levelText": "1",
+      "originalTrainer": "主角",
+      "games": "LPLE\nSWSH",
+      "region": "所有版本",
+      "period": "2018年11月16日~至今LPLE\n2019年11月15日~至今SWSH",
+      "details": "通过购买精灵球 Plus获得，限领一次",
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "精灵球 Plus的梦幻#国际版|精灵球 Plus的梦幻",
+        "1",
+        "主角",
+        "LPLE\nSWSH",
+        "所有版本",
+        "2018年11月16日~至今LPLE\n2019年11月15日~至今SWSH",
+        "通过购买精灵球 Plus获得，限领一次"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "mew-gift-014",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "幻之宝可梦梦幻",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "SV",
+      "region": "所有版本",
+      "period": "2023年8月8日~2023年9月18日",
+      "details": null,
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "幻之宝可梦梦幻",
+        "5",
+        "主角",
+        "SV",
+        "所有版本",
+        "2023年8月8日~2023年9月18日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "mew-gift-015",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "精灵球 Plus的梦幻#中国大陆版|精灵球 Plus的梦幻",
+      "levelText": "1",
+      "originalTrainer": "主角",
+      "games": "LPtnLEtn",
+      "region": "中国大陆",
+      "period": "2024年9月26日~2026年5月15日",
+      "details": "通过购买精灵球 Plus获得，限领一次",
+      "contextLabels": [
+        "超能力"
+      ],
+      "fields": [
+        "精灵球 Plus的梦幻#中国大陆版|精灵球 Plus的梦幻",
+        "1",
+        "主角",
+        "LPtnLEtn",
+        "中国大陆",
+        "2024年9月26日~2026年5月15日",
+        "通过购买精灵球 Plus获得，限领一次"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "151Mew Dream.png",
+    "151Mew Dream 1.png",
+    "151Mew Dream 2.png",
+    "151Mew Dream 3.png",
+    "151Mew Dream 4.png",
+    "151Mew Dream 5.png",
+    "151Mew Dream 6.png",
+    "151Mew Dream 7.png",
+    "151Mew Dream 8.png",
+    "151Mew Dream 9.png",
+    "151Mew Dream 10.png",
+    "151Mew Dream 11.png",
+    "151Mew Dream 12.png",
+    "151Mew Dream 13.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 100,
+      "attack": 100,
+      "defense": 100,
+      "specialAttack": 100,
+      "specialDefense": 100,
+      "speed": 100
+    },
+    "baseStatTotal": 600,
+    "abilityPool": [
+      "同步"
+    ],
+    "speciesTags": [
+      "exclusive-z-move",
+      "mythical",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "梦幻",
+    "sourceName": "0151-mew.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,1433 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "featured",
+      "name": "精选"
+    },
+    {
+      "id": "region",
+      "name": "地区"
+    },
+    {
+      "id": "type",
+      "name": "属性"
+    },
+    {
+      "id": "theme",
+      "name": "主题"
+    }
+  ],
+  "regionNames": {
+    "kanto": "关都",
+    "johto": "城都",
+    "hoenn": "丰缘",
+    "sinnoh": "神奥",
+    "unova": "合众",
+    "kalos": "卡洛斯",
+    "alola": "阿罗拉",
+    "galar": "伽勒尔",
+    "paldea": "帕底亚"
+  },
+  "packs": [
+    {
+      "id": "archive-starlight",
+      "name": "宝可梦卡包",
+      "series": "POKÉMON CARD PACKS",
+      "edition": "NO. 01",
+      "kicker": "POKÉMON CARD PACKS",
+      "tagline": "从关都到帕底亚",
+      "description": "跨越九个地区的基础卡包，随机生成等级、个体值与努力值。",
+      "category": "精选卡包",
+      "kind": "all",
+      "price": 160,
+      "initialInventory": 0,
+      "accent": "#d5a748",
+      "accentDeep": "#6f501b",
+      "glow": "#ffe69a",
+      "symbol": "✦",
+      "filters": {},
+      "sourceWeights": {
+        "random-species": 1.0,
+        "random-event-encounter": 0.32,
+        "fixed-legendary": 0.16,
+        "fixed-mythical": 0.08,
+        "fixed-event-gift": 0.035
+      },
+      "featured": true,
+      "coverSpeciesId": "pikachu",
+      "packTier": "poke",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": null,
+      "unlock": {
+        "level": 1
+      }
+    },
+    {
+      "id": "archive-daily",
+      "name": "每日星辉",
+      "series": "DAILY ENCOUNTER",
+      "edition": "DAILY",
+      "kicker": "ONE FREE CARD PACK",
+      "tagline": "今天也有一束光",
+      "description": "每日补给专用卡包，至少出现 R 或更高稀有度。",
+      "category": "每日补给",
+      "kind": "daily",
+      "price": 0,
+      "initialInventory": 0,
+      "accent": "#65a8cc",
+      "accentDeep": "#245166",
+      "glow": "#bcecff",
+      "symbol": "☼",
+      "filters": {},
+      "sourceWeights": {
+        "random-species": 1.0,
+        "random-event-encounter": 0.32,
+        "fixed-legendary": 0.16,
+        "fixed-mythical": 0.08,
+        "fixed-event-gift": 0.035
+      },
+      "featured": false,
+      "coverSpeciesId": "eevee",
+      "packTier": "great",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": "R",
+      "unlock": {
+        "level": 1
+      }
+    },
+    {
+      "id": "region-kanto",
+      "name": "关都卡包",
+      "series": "KANTO PACKS",
+      "edition": "NO. 02",
+      "kicker": "关都 · REGIONAL PACK",
+      "tagline": "重新走过关都的旅途",
+      "description": "收录关都地区宝可梦、地区形态与活动记录。",
+      "category": "地区卡包",
+      "kind": "region",
+      "price": 180,
+      "initialInventory": 0,
+      "accent": "#d87358",
+      "accentDeep": "#6e2c22",
+      "glow": "#ffb49a",
+      "symbol": "◒",
+      "filters": {
+        "regions": [
+          "kanto"
+        ]
+      },
+      "sourceWeights": {
+        "random-species": 1.0,
+        "random-event-encounter": 0.32,
+        "fixed-legendary": 0.16,
+        "fixed-mythical": 0.08,
+        "fixed-event-gift": 0.035
+      },
+      "featured": true,
+      "coverSpeciesId": "charizard",
+      "packTier": "great",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": null,
+      "unlock": {
+        "level": 1
+      }
+    },
+    {
+      "id": "region-johto",
+      "name": "城都卡包",
+      "series": "JOHTO PACKS",
+      "edition": "NO. 03",
+      "kicker": "城都 · REGIONAL PACK",
+      "tagline": "重新走过城都的旅途",
+      "description": "收录城都地区宝可梦、地区形态与活动记录。",
+      "category": "地区卡包",
+      "kind": "region",
+      "price": 240,
+      "initialInventory": 0,
+      "accent": "#b98a4d",
+      "accentDeep": "#65451f",
+      "glow": "#efd08a",
+      "symbol": "✦",
+      "filters": {
+        "regions": [
+          "johto"
+        ]
+      },
+      "sourceWeights": {
+        "random-species": 1.0,
+        "random-event-encounter": 0.32,
+        "fixed-legendary": 0.16,
+        "fixed-mythical": 0.08,
+        "fixed-event-gift": 0.035
+      },
+      "featured": false,
+      "coverSpeciesId": "typhlosion",
+      "packTier": "great",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": null,
+      "unlock": {
+        "level": 1
+      }
+    },
+    {
+      "id": "region-hoenn",
+      "name": "丰缘卡包",
+      "series": "HOENN PACKS",
+      "edition": "NO. 04",
+      "kicker": "丰缘 · REGIONAL PACK",
+      "tagline": "重新走过丰缘的旅途",
+      "description": "收录丰缘地区宝可梦、地区形态与活动记录。",
+      "category": "地区卡包",
+      "kind": "region",
+      "price": 300,
+      "initialInventory": 0,
+      "accent": "#4e9a81",
+      "accentDeep": "#1e4f42",
+      "glow": "#98dec4",
+      "symbol": "◇",
+      "filters": {
+        "regions": [
+          "hoenn"
+        ]
+      },
+      "sourceWeights": {
+        "random-species": 1.0,
+        "random-event-encounter": 0.32,
+        "fixed-legendary": 0.16,
+        "fixed-mythical": 0.08,
+        "fixed-event-gift": 0.035
+      },
+      "featured": false,
+      "coverSpeciesId": "rayquaza",
+      "packTier": "great",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": null,
+      "unlock": {
+        "level": 1
+      }
+    },
+    {
+      "id": "region-sinnoh",
+      "name": "神奥卡包",
+      "series": "SINNOH PACKS",
+      "edition": "NO. 05",
+      "kicker": "神奥 · REGIONAL PACK",
+      "tagline": "重新走过神奥的旅途",
+      "description": "收录神奥地区宝可梦、地区形态与活动记录。",
+      "category": "地区卡包",
+      "kind": "region",
+      "price": 360,
+      "initialInventory": 0,
+      "accent": "#7182b8",
+      "accentDeep": "#303b6e",
+      "glow": "#bcc9ff",
+      "symbol": "✧",
+      "filters": {
+        "regions": [
+          "sinnoh"
+        ]
+      },
+      "sourceWeights": {
+        "random-species": 1.0,
+        "random-event-encounter": 0.32,
+        "fixed-legendary": 0.16,
+        "fixed-mythical": 0.08,
+        "fixed-event-gift": 0.035
+      },
+      "featured": false,
+      "coverSpeciesId": "garchomp",
+      "packTier": "great",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": null,
+      "unlock": {
+        "level": 1
+      }
+    },
+    {
+      "id": "region-unova",
+      "name": "合众卡包",
+      "series": "UNOVA PACKS",
+      "edition": "NO. 06",
+      "kicker": "合众 · REGIONAL PACK",
+      "tagline": "重新走过合众的旅途",
+      "description": "收录合众地区宝可梦、地区形态与活动记录。",
+      "category": "地区卡包",
+      "kind": "region",
+      "price": 420,
+      "initialInventory": 0,
+      "accent": "#8b6ea8",
+      "accentDeep": "#422e5b",
+      "glow": "#d6baf0",
+      "symbol": "✺",
+      "filters": {
+        "regions": [
+          "unova"
+        ]
+      },
+      "sourceWeights": {
+        "random-species": 1.0,
+        "random-event-encounter": 0.32,
+        "fixed-legendary": 0.16,
+        "fixed-mythical": 0.08,
+        "fixed-event-gift": 0.035
+      },
+      "featured": false,
+      "coverSpeciesId": "zekrom",
+      "packTier": "great",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": null,
+      "unlock": {
+        "level": 1
+      }
+    },
+    {
+      "id": "region-kalos",
+      "name": "卡洛斯卡包",
+      "series": "KALOS PACKS",
+      "edition": "NO. 07",
+      "kicker": "卡洛斯 · REGIONAL PACK",
+      "tagline": "重新走过卡洛斯的旅途",
+      "description": "收录卡洛斯地区宝可梦、地区形态与活动记录。",
+      "category": "地区卡包",
+      "kind": "region",
+      "price": 480,
+      "initialInventory": 0,
+      "accent": "#bd6f91",
+      "accentDeep": "#5c2940",
+      "glow": "#f1b5cb",
+      "symbol": "❖",
+      "filters": {
+        "regions": [
+          "kalos"
+        ]
+      },
+      "sourceWeights": {
+        "random-species": 1.0,
+        "random-event-encounter": 0.32,
+        "fixed-legendary": 0.16,
+        "fixed-mythical": 0.08,
+        "fixed-event-gift": 0.035
+      },
+      "featured": false,
+      "coverSpeciesId": "greninja",
+      "packTier": "great",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": null,
+      "unlock": {
+        "level": 1
+      }
+    },
+    {
+      "id": "region-alola",
+      "name": "阿罗拉卡包",
+      "series": "ALOLA PACKS",
+      "edition": "NO. 08",
+      "kicker": "阿罗拉 · REGIONAL PACK",
+      "tagline": "重新走过阿罗拉的旅途",
+      "description": "收录阿罗拉地区宝可梦、地区形态与活动记录。",
+      "category": "地区卡包",
+      "kind": "region",
+      "price": 540,
+      "initialInventory": 0,
+      "accent": "#d59648",
+      "accentDeep": "#6e4217",
+      "glow": "#ffd38a",
+      "symbol": "☼",
+      "filters": {
+        "regions": [
+          "alola"
+        ]
+      },
+      "sourceWeights": {
+        "random-species": 1.0,
+        "random-event-encounter": 0.32,
+        "fixed-legendary": 0.16,
+        "fixed-mythical": 0.08,
+        "fixed-event-gift": 0.035
+      },
+      "featured": false,
+      "coverSpeciesId": "mimikyu",
+      "packTier": "great",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": null,
+      "unlock": {
+        "level": 1
+      }
+    },
+    {
+      "id": "region-galar",
+      "name": "伽勒尔卡包",
+      "series": "GALAR PACKS",
+      "edition": "NO. 09",
+      "kicker": "伽勒尔 · REGIONAL PACK",
+      "tagline": "重新走过伽勒尔的旅途",
+      "description": "收录伽勒尔地区宝可梦、地区形态与活动记录。",
+      "category": "地区卡包",
+      "kind": "region",
+      "price": 600,
+      "initialInventory": 0,
+      "accent": "#69718a",
+      "accentDeep": "#2f354a",
+      "glow": "#c8d1e6",
+      "symbol": "◆",
+      "filters": {
+        "regions": [
+          "galar"
+        ]
+      },
+      "sourceWeights": {
+        "random-species": 1.0,
+        "random-event-encounter": 0.32,
+        "fixed-legendary": 0.16,
+        "fixed-mythical": 0.08,
+        "fixed-event-gift": 0.035
+      },
+      "featured": false,
+      "coverSpeciesId": "dragapult",
+      "packTier": "great",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": null,
+      "unlock": {
+        "level": 1
+      }
+    },
+    {
+      "id": "region-paldea",
+      "name": "帕底亚卡包",
+      "series": "PALDEA PACKS",
+      "edition": "NO. 10",
+      "kicker": "帕底亚 · REGIONAL PACK",
+      "tagline": "重新走过帕底亚的旅途",
+      "description": "收录帕底亚地区宝可梦、地区形态与活动记录。",
+      "category": "地区卡包",
+      "kind": "region",
+      "price": 660,
+      "initialInventory": 0,
+      "accent": "#b85a63",
+      "accentDeep": "#561f29",
+      "glow": "#f3aab3",
+      "symbol": "✹",
+      "filters": {
+        "regions": [
+          "paldea"
+        ]
+      },
+      "sourceWeights": {
+        "random-species": 1.0,
+        "random-event-encounter": 0.32,
+        "fixed-legendary": 0.16,
+        "fixed-mythical": 0.08,
+        "fixed-event-gift": 0.035
+      },
+      "featured": false,
+      "coverSpeciesId": "ceruledge",
+      "packTier": "great",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": null,
+      "unlock": {
+        "level": 1
+      }
+    },
+    {
+      "id": "type-normal",
+      "name": "一般属性卡包",
+      "series": "NORMAL ELEMENT",
+      "edition": "TYPE · NORMAL",
+      "kicker": "一般属性 · ELEMENTAL PACK",
+      "tagline": "寻找属于一般属性的光",
+      "description": "收录主属性或副属性包含一般的宝可梦与活动记录。",
+      "category": "属性卡包",
+      "kind": "type",
+      "price": 220,
+      "initialInventory": 0,
+      "accent": "#9d947f",
+      "accentDeep": "#474237",
+      "glow": "#e0d6bc",
+      "symbol": "◈",
+      "filters": {
+        "types": [
+          "normal"
+        ]
+      },
+      "sourceWeights": {
+        "random-species": 1.0,
+        "random-event-encounter": 0.32,
+        "fixed-legendary": 0.16,
+        "fixed-mythical": 0.08,
+        "fixed-event-gift": 0.035
+      },
+      "featured": false,
+      "coverSpeciesId": null,
+      "packTier": "great",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": null,
+      "unlock": {
+        "level": 1
+      }
+    },
+    {
+      "id": "type-fire",
+      "name": "火属性卡包",
+      "series": "FIRE ELEMENT",
+      "edition": "TYPE · FIRE",
+      "kicker": "火属性 · ELEMENTAL PACK",
+      "tagline": "寻找属于火属性的光",
+      "description": "收录主属性或副属性包含火的宝可梦与活动记录。",
+      "category": "属性卡包",
+      "kind": "type",
+      "price": 320,
+      "initialInventory": 0,
+      "accent": "#e36943",
+      "accentDeep": "#6f2418",
+      "glow": "#ffc086",
+      "symbol": "◈",
+      "filters": {
+        "types": [
+          "fire"
+        ]
+      },
+      "sourceWeights": {
+        "random-species": 1.0,
+        "random-event-encounter": 0.32,
+        "fixed-legendary": 0.16,
+        "fixed-mythical": 0.08,
+        "fixed-event-gift": 0.035
+      },
+      "featured": true,
+      "coverSpeciesId": "charizard",
+      "packTier": "great",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": null,
+      "unlock": {
+        "level": 1
+      }
+    },
+    {
+      "id": "type-water",
+      "name": "水属性卡包",
+      "series": "WATER ELEMENT",
+      "edition": "TYPE · WATER",
+      "kicker": "水属性 · ELEMENTAL PACK",
+      "tagline": "寻找属于水属性的光",
+      "description": "收录主属性或副属性包含水的宝可梦与活动记录。",
+      "category": "属性卡包",
+      "kind": "type",
+      "price": 320,
+      "initialInventory": 0,
+      "accent": "#4a91d8",
+      "accentDeep": "#173d6b",
+      "glow": "#a6dcff",
+      "symbol": "◈",
+      "filters": {
+        "types": [
+          "water"
+        ]
+      },
+      "sourceWeights": {
+        "random-species": 1.0,
+        "random-event-encounter": 0.32,
+        "fixed-legendary": 0.16,
+        "fixed-mythical": 0.08,
+        "fixed-event-gift": 0.035
+      },
+      "featured": true,
+      "coverSpeciesId": "lapras",
+      "packTier": "great",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": null,
+      "unlock": {
+        "level": 1
+      }
+    },
+    {
+      "id": "type-grass",
+      "name": "草属性卡包",
+      "series": "GRASS ELEMENT",
+      "edition": "TYPE · GRASS",
+      "kicker": "草属性 · ELEMENTAL PACK",
+      "tagline": "寻找属于草属性的光",
+      "description": "收录主属性或副属性包含草的宝可梦与活动记录。",
+      "category": "属性卡包",
+      "kind": "type",
+      "price": 320,
+      "initialInventory": 0,
+      "accent": "#529c67",
+      "accentDeep": "#1c4d2c",
+      "glow": "#b6e3a8",
+      "symbol": "◈",
+      "filters": {
+        "types": [
+          "grass"
+        ]
+      },
+      "sourceWeights": {
+        "random-species": 1.0,
+        "random-event-encounter": 0.32,
+        "fixed-legendary": 0.16,
+        "fixed-mythical": 0.08,
+        "fixed-event-gift": 0.035
+      },
+      "featured": false,
+      "coverSpeciesId": "bulbasaur",
+      "packTier": "great",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": null,
+      "unlock": {
+        "level": 1
+      }
+    },
+    {
+      "id": "type-electric",
+      "name": "电属性卡包",
+      "series": "ELECTRIC ELEMENT",
+      "edition": "TYPE · ELECTRIC",
+      "kicker": "电属性 · ELEMENTAL PACK",
+      "tagline": "寻找属于电属性的光",
+      "description": "收录主属性或副属性包含电的宝可梦与活动记录。",
+      "category": "属性卡包",
+      "kind": "type",
+      "price": 360,
+      "initialInventory": 0,
+      "accent": "#d3a930",
+      "accentDeep": "#65500d",
+      "glow": "#fff08a",
+      "symbol": "◈",
+      "filters": {
+        "types": [
+          "electric"
+        ]
+      },
+      "sourceWeights": {
+        "random-species": 1.0,
+        "random-event-encounter": 0.32,
+        "fixed-legendary": 0.16,
+        "fixed-mythical": 0.08,
+        "fixed-event-gift": 0.035
+      },
+      "featured": false,
+      "coverSpeciesId": "pikachu",
+      "packTier": "great",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": null,
+      "unlock": {
+        "level": 1
+      }
+    },
+    {
+      "id": "type-ice",
+      "name": "冰属性卡包",
+      "series": "ICE ELEMENT",
+      "edition": "TYPE · ICE",
+      "kicker": "冰属性 · ELEMENTAL PACK",
+      "tagline": "寻找属于冰属性的光",
+      "description": "收录主属性或副属性包含冰的宝可梦与活动记录。",
+      "category": "属性卡包",
+      "kind": "type",
+      "price": 360,
+      "initialInventory": 0,
+      "accent": "#68aeb9",
+      "accentDeep": "#24545f",
+      "glow": "#c7f6f8",
+      "symbol": "◈",
+      "filters": {
+        "types": [
+          "ice"
+        ]
+      },
+      "sourceWeights": {
+        "random-species": 1.0,
+        "random-event-encounter": 0.32,
+        "fixed-legendary": 0.16,
+        "fixed-mythical": 0.08,
+        "fixed-event-gift": 0.035
+      },
+      "featured": false,
+      "coverSpeciesId": null,
+      "packTier": "great",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": null,
+      "unlock": {
+        "level": 1
+      }
+    },
+    {
+      "id": "type-fighting",
+      "name": "格斗属性卡包",
+      "series": "FIGHTING ELEMENT",
+      "edition": "TYPE · FIGHTING",
+      "kicker": "格斗属性 · ELEMENTAL PACK",
+      "tagline": "寻找属于格斗属性的光",
+      "description": "收录主属性或副属性包含格斗的宝可梦与活动记录。",
+      "category": "属性卡包",
+      "kind": "type",
+      "price": 360,
+      "initialInventory": 0,
+      "accent": "#b35f49",
+      "accentDeep": "#59291e",
+      "glow": "#f3b69f",
+      "symbol": "◈",
+      "filters": {
+        "types": [
+          "fighting"
+        ]
+      },
+      "sourceWeights": {
+        "random-species": 1.0,
+        "random-event-encounter": 0.32,
+        "fixed-legendary": 0.16,
+        "fixed-mythical": 0.08,
+        "fixed-event-gift": 0.035
+      },
+      "featured": false,
+      "coverSpeciesId": null,
+      "packTier": "great",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": null,
+      "unlock": {
+        "level": 1
+      }
+    },
+    {
+      "id": "type-poison",
+      "name": "毒属性卡包",
+      "series": "POISON ELEMENT",
+      "edition": "TYPE · POISON",
+      "kicker": "毒属性 · ELEMENTAL PACK",
+      "tagline": "寻找属于毒属性的光",
+      "description": "收录主属性或副属性包含毒的宝可梦与活动记录。",
+      "category": "属性卡包",
+      "kind": "type",
+      "price": 360,
+      "initialInventory": 0,
+      "accent": "#9363aa",
+      "accentDeep": "#462858",
+      "glow": "#dcb7ed",
+      "symbol": "◈",
+      "filters": {
+        "types": [
+          "poison"
+        ]
+      },
+      "sourceWeights": {
+        "random-species": 1.0,
+        "random-event-encounter": 0.32,
+        "fixed-legendary": 0.16,
+        "fixed-mythical": 0.08,
+        "fixed-event-gift": 0.035
+      },
+      "featured": false,
+      "coverSpeciesId": null,
+      "packTier": "great",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": null,
+      "unlock": {
+        "level": 1
+      }
+    },
+    {
+      "id": "type-ground",
+      "name": "地面属性卡包",
+      "series": "GROUND ELEMENT",
+      "edition": "TYPE · GROUND",
+      "kicker": "地面属性 · ELEMENTAL PACK",
+      "tagline": "寻找属于地面属性的光",
+      "description": "收录主属性或副属性包含地面的宝可梦与活动记录。",
+      "category": "属性卡包",
+      "kind": "type",
+      "price": 360,
+      "initialInventory": 0,
+      "accent": "#b38a54",
+      "accentDeep": "#5d4327",
+      "glow": "#e8c897",
+      "symbol": "◈",
+      "filters": {
+        "types": [
+          "ground"
+        ]
+      },
+      "sourceWeights": {
+        "random-species": 1.0,
+        "random-event-encounter": 0.32,
+        "fixed-legendary": 0.16,
+        "fixed-mythical": 0.08,
+        "fixed-event-gift": 0.035
+      },
+      "featured": false,
+      "coverSpeciesId": null,
+      "packTier": "great",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": null,
+      "unlock": {
+        "level": 1
+      }
+    },
+    {
+      "id": "type-flying",
+      "name": "飞行属性卡包",
+      "series": "FLYING ELEMENT",
+      "edition": "TYPE · FLYING",
+      "kicker": "飞行属性 · ELEMENTAL PACK",
+      "tagline": "寻找属于飞行属性的光",
+      "description": "收录主属性或副属性包含飞行的宝可梦与活动记录。",
+      "category": "属性卡包",
+      "kind": "type",
+      "price": 360,
+      "initialInventory": 0,
+      "accent": "#849ac1",
+      "accentDeep": "#39496d",
+      "glow": "#d6e7ff",
+      "symbol": "◈",
+      "filters": {
+        "types": [
+          "flying"
+        ]
+      },
+      "sourceWeights": {
+        "random-species": 1.0,
+        "random-event-encounter": 0.32,
+        "fixed-legendary": 0.16,
+        "fixed-mythical": 0.08,
+        "fixed-event-gift": 0.035
+      },
+      "featured": false,
+      "coverSpeciesId": null,
+      "packTier": "great",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": null,
+      "unlock": {
+        "level": 1
+      }
+    },
+    {
+      "id": "type-psychic",
+      "name": "超能力属性卡包",
+      "series": "PSYCHIC ELEMENT",
+      "edition": "TYPE · PSYCHIC",
+      "kicker": "超能力属性 · ELEMENTAL PACK",
+      "tagline": "寻找属于超能力属性的光",
+      "description": "收录主属性或副属性包含超能力的宝可梦与活动记录。",
+      "category": "属性卡包",
+      "kind": "type",
+      "price": 420,
+      "initialInventory": 0,
+      "accent": "#cb6fa5",
+      "accentDeep": "#652b4c",
+      "glow": "#ffc2e2",
+      "symbol": "◈",
+      "filters": {
+        "types": [
+          "psychic"
+        ]
+      },
+      "sourceWeights": {
+        "random-species": 1.0,
+        "random-event-encounter": 0.32,
+        "fixed-legendary": 0.16,
+        "fixed-mythical": 0.08,
+        "fixed-event-gift": 0.035
+      },
+      "featured": false,
+      "coverSpeciesId": "mewtwo",
+      "packTier": "great",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": null,
+      "unlock": {
+        "level": 1
+      }
+    },
+    {
+      "id": "type-bug",
+      "name": "虫属性卡包",
+      "series": "BUG ELEMENT",
+      "edition": "TYPE · BUG",
+      "kicker": "虫属性 · ELEMENTAL PACK",
+      "tagline": "寻找属于虫属性的光",
+      "description": "收录主属性或副属性包含虫的宝可梦与活动记录。",
+      "category": "属性卡包",
+      "kind": "type",
+      "price": 320,
+      "initialInventory": 0,
+      "accent": "#809b43",
+      "accentDeep": "#3d4d1a",
+      "glow": "#d2e68f",
+      "symbol": "◈",
+      "filters": {
+        "types": [
+          "bug"
+        ]
+      },
+      "sourceWeights": {
+        "random-species": 1.0,
+        "random-event-encounter": 0.32,
+        "fixed-legendary": 0.16,
+        "fixed-mythical": 0.08,
+        "fixed-event-gift": 0.035
+      },
+      "featured": false,
+      "coverSpeciesId": null,
+      "packTier": "great",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": null,
+      "unlock": {
+        "level": 1
+      }
+    },
+    {
+      "id": "type-rock",
+      "name": "岩石属性卡包",
+      "series": "ROCK ELEMENT",
+      "edition": "TYPE · ROCK",
+      "kicker": "岩石属性 · ELEMENTAL PACK",
+      "tagline": "寻找属于岩石属性的光",
+      "description": "收录主属性或副属性包含岩石的宝可梦与活动记录。",
+      "category": "属性卡包",
+      "kind": "type",
+      "price": 360,
+      "initialInventory": 0,
+      "accent": "#9b805e",
+      "accentDeep": "#4d3b27",
+      "glow": "#dfc49b",
+      "symbol": "◈",
+      "filters": {
+        "types": [
+          "rock"
+        ]
+      },
+      "sourceWeights": {
+        "random-species": 1.0,
+        "random-event-encounter": 0.32,
+        "fixed-legendary": 0.16,
+        "fixed-mythical": 0.08,
+        "fixed-event-gift": 0.035
+      },
+      "featured": false,
+      "coverSpeciesId": null,
+      "packTier": "great",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": null,
+      "unlock": {
+        "level": 1
+      }
+    },
+    {
+      "id": "type-ghost",
+      "name": "幽灵属性卡包",
+      "series": "GHOST ELEMENT",
+      "edition": "TYPE · GHOST",
+      "kicker": "幽灵属性 · ELEMENTAL PACK",
+      "tagline": "寻找属于幽灵属性的光",
+      "description": "收录主属性或副属性包含幽灵的宝可梦与活动记录。",
+      "category": "属性卡包",
+      "kind": "type",
+      "price": 420,
+      "initialInventory": 0,
+      "accent": "#7858a3",
+      "accentDeep": "#34234e",
+      "glow": "#d5b7f5",
+      "symbol": "◈",
+      "filters": {
+        "types": [
+          "ghost"
+        ]
+      },
+      "sourceWeights": {
+        "random-species": 1.0,
+        "random-event-encounter": 0.32,
+        "fixed-legendary": 0.16,
+        "fixed-mythical": 0.08,
+        "fixed-event-gift": 0.035
+      },
+      "featured": true,
+      "coverSpeciesId": "gengar",
+      "packTier": "great",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": null,
+      "unlock": {
+        "level": 1
+      }
+    },
+    {
+      "id": "type-dragon",
+      "name": "龙属性卡包",
+      "series": "DRAGON ELEMENT",
+      "edition": "TYPE · DRAGON",
+      "kicker": "龙属性 · ELEMENTAL PACK",
+      "tagline": "寻找属于龙属性的光",
+      "description": "收录主属性或副属性包含龙的宝可梦与活动记录。",
+      "category": "属性卡包",
+      "kind": "type",
+      "price": 520,
+      "initialInventory": 0,
+      "accent": "#af8737",
+      "accentDeep": "#543c12",
+      "glow": "#ffe59b",
+      "symbol": "◈",
+      "filters": {
+        "types": [
+          "dragon"
+        ]
+      },
+      "sourceWeights": {
+        "random-species": 1.0,
+        "random-event-encounter": 0.32,
+        "fixed-legendary": 0.16,
+        "fixed-mythical": 0.08,
+        "fixed-event-gift": 0.035
+      },
+      "featured": false,
+      "coverSpeciesId": "dragonite",
+      "packTier": "great",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": null,
+      "unlock": {
+        "level": 1
+      }
+    },
+    {
+      "id": "type-dark",
+      "name": "恶属性卡包",
+      "series": "DARK ELEMENT",
+      "edition": "TYPE · DARK",
+      "kicker": "恶属性 · ELEMENTAL PACK",
+      "tagline": "寻找属于恶属性的光",
+      "description": "收录主属性或副属性包含恶的宝可梦与活动记录。",
+      "category": "属性卡包",
+      "kind": "type",
+      "price": 420,
+      "initialInventory": 0,
+      "accent": "#665c63",
+      "accentDeep": "#2b2529",
+      "glow": "#cbbcc4",
+      "symbol": "◈",
+      "filters": {
+        "types": [
+          "dark"
+        ]
+      },
+      "sourceWeights": {
+        "random-species": 1.0,
+        "random-event-encounter": 0.32,
+        "fixed-legendary": 0.16,
+        "fixed-mythical": 0.08,
+        "fixed-event-gift": 0.035
+      },
+      "featured": false,
+      "coverSpeciesId": null,
+      "packTier": "great",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": null,
+      "unlock": {
+        "level": 1
+      }
+    },
+    {
+      "id": "type-steel",
+      "name": "钢属性卡包",
+      "series": "STEEL ELEMENT",
+      "edition": "TYPE · STEEL",
+      "kicker": "钢属性 · ELEMENTAL PACK",
+      "tagline": "寻找属于钢属性的光",
+      "description": "收录主属性或副属性包含钢的宝可梦与活动记录。",
+      "category": "属性卡包",
+      "kind": "type",
+      "price": 420,
+      "initialInventory": 0,
+      "accent": "#7c8f9d",
+      "accentDeep": "#35454f",
+      "glow": "#d6e5ed",
+      "symbol": "◈",
+      "filters": {
+        "types": [
+          "steel"
+        ]
+      },
+      "sourceWeights": {
+        "random-species": 1.0,
+        "random-event-encounter": 0.32,
+        "fixed-legendary": 0.16,
+        "fixed-mythical": 0.08,
+        "fixed-event-gift": 0.035
+      },
+      "featured": false,
+      "coverSpeciesId": null,
+      "packTier": "great",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": null,
+      "unlock": {
+        "level": 1
+      }
+    },
+    {
+      "id": "type-fairy",
+      "name": "妖精属性卡包",
+      "series": "FAIRY ELEMENT",
+      "edition": "TYPE · FAIRY",
+      "kicker": "妖精属性 · ELEMENTAL PACK",
+      "tagline": "寻找属于妖精属性的光",
+      "description": "收录主属性或副属性包含妖精的宝可梦与活动记录。",
+      "category": "属性卡包",
+      "kind": "type",
+      "price": 420,
+      "initialInventory": 0,
+      "accent": "#d982ae",
+      "accentDeep": "#6e3150",
+      "glow": "#ffd1e8",
+      "symbol": "◈",
+      "filters": {
+        "types": [
+          "fairy"
+        ]
+      },
+      "sourceWeights": {
+        "random-species": 1.0,
+        "random-event-encounter": 0.32,
+        "fixed-legendary": 0.16,
+        "fixed-mythical": 0.08,
+        "fixed-event-gift": 0.035
+      },
+      "featured": false,
+      "coverSpeciesId": "tinkaton",
+      "packTier": "great",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": null,
+      "unlock": {
+        "level": 1
+      }
+    },
+    {
+      "id": "theme-legendary",
+      "name": "传说回响",
+      "series": "ECHOES OF LEGEND",
+      "edition": "THEME · LEGEND",
+      "kicker": "LEGENDARY PACK",
+      "tagline": "有些名字，只在天空尽头出现",
+      "description": "固定传说卡包。每只传说宝可梦使用一张确定性的满 IV 卡牌。",
+      "category": "主题卡包",
+      "kind": "theme",
+      "price": 880,
+      "initialInventory": 0,
+      "accent": "#c45d96",
+      "accentDeep": "#622342",
+      "glow": "#ffabd6",
+      "symbol": "✧",
+      "filters": {
+        "tags": [
+          "legendary"
+        ],
+        "sourceKinds": [
+          "species"
+        ],
+        "policies": [
+          "fixed-legendary"
+        ]
+      },
+      "sourceWeights": {
+        "fixed-legendary": 1.0
+      },
+      "featured": true,
+      "coverSpeciesId": "rayquaza",
+      "packTier": "ultra",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": null,
+      "unlock": {
+        "level": 1
+      }
+    },
+    {
+      "id": "theme-mythical",
+      "name": "幻之踪迹",
+      "series": "MYTHICAL TRACES",
+      "edition": "THEME · MYTH",
+      "kicker": "MYTHICAL PACK",
+      "tagline": "每一只幻兽，都留下三种不同的记录",
+      "description": "幻之宝可梦专属卡包，包含缘起、锋芒与守望三种固定卡牌。",
+      "category": "主题卡包",
+      "kind": "theme",
+      "price": 980,
+      "initialInventory": 0,
+      "accent": "#8b72c9",
+      "accentDeep": "#3f2f70",
+      "glow": "#d9c6ff",
+      "symbol": "✺",
+      "filters": {
+        "tags": [
+          "mythical"
+        ],
+        "sourceKinds": [
+          "species"
+        ],
+        "policies": [
+          "fixed-mythical"
+        ]
+      },
+      "sourceWeights": {
+        "fixed-mythical": 1.0
+      },
+      "featured": true,
+      "coverSpeciesId": "mew",
+      "packTier": "master",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": null,
+      "unlock": {
+        "level": 1
+      }
+    },
+    {
+      "id": "theme-event",
+      "name": "活动卡包",
+      "series": "EVENT DISTRIBUTIONS",
+      "edition": "THEME · EVENT",
+      "kicker": "LIMITED RECORDS",
+      "tagline": "只在某一段时间发生过的相遇",
+      "description": "收录活动赠送与活动遭遇记录；活动赠送使用来源固定数据。",
+      "category": "主题卡包",
+      "kind": "event",
+      "price": 520,
+      "initialInventory": 0,
+      "accent": "#48a6a1",
+      "accentDeep": "#1d5f5a",
+      "glow": "#a6f0e8",
+      "symbol": "❖",
+      "filters": {
+        "sourceKinds": [
+          "event"
+        ]
+      },
+      "sourceWeights": {
+        "fixed-event-gift": 1.0,
+        "random-event-encounter": 0.5
+      },
+      "featured": true,
+      "coverSpeciesId": "gyarados",
+      "packTier": "cherish",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": null,
+      "unlock": {
+        "level": 1
+      }
+    },
+    {
+      "id": "theme-ultra-beast",
+      "name": "究极异兽",
+      "series": "ULTRA SPACE",
+      "edition": "THEME · ULTRA",
+      "kicker": "ULTRA BEAST PACK",
+      "tagline": "来自另一片天空的生命",
+      "description": "究极异兽与相关活动记录。",
+      "category": "主题卡包",
+      "kind": "theme",
+      "price": 760,
+      "initialInventory": 0,
+      "accent": "#4c86b9",
+      "accentDeep": "#1d3b5e",
+      "glow": "#a6d8ff",
+      "symbol": "◎",
+      "filters": {
+        "tags": [
+          "ultra-beast"
+        ],
+        "regions": [
+          "alola"
+        ]
+      },
+      "sourceWeights": {
+        "random-species": 1.0,
+        "random-event-encounter": 0.32,
+        "fixed-legendary": 0.16,
+        "fixed-mythical": 0.08,
+        "fixed-event-gift": 0.035
+      },
+      "featured": false,
+      "coverSpeciesId": "nihilego",
+      "packTier": "beast",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": null,
+      "unlock": {
+        "level": 1
+      }
+    },
+    {
+      "id": "theme-paradox",
+      "name": "悖谬卡包",
+      "series": "PARADOX RIFT",
+      "edition": "THEME · PARADOX",
+      "kicker": "PARADOX PACK",
+      "tagline": "过去与未来在同一个名字里相遇",
+      "description": "悖谬宝可梦与帕底亚相关记录。",
+      "category": "主题卡包",
+      "kind": "theme",
+      "price": 760,
+      "initialInventory": 0,
+      "accent": "#b66b7d",
+      "accentDeep": "#542c39",
+      "glow": "#ffc6d2",
+      "symbol": "✹",
+      "filters": {
+        "tags": [
+          "paradox"
+        ],
+        "regions": [
+          "paldea"
+        ]
+      },
+      "sourceWeights": {
+        "random-species": 1.0,
+        "random-event-encounter": 0.32,
+        "fixed-legendary": 0.16,
+        "fixed-mythical": 0.08,
+        "fixed-event-gift": 0.035
+      },
+      "featured": false,
+      "coverSpeciesId": "iron-valiant",
+      "packTier": "master",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": null,
+      "unlock": {
+        "level": 1
+      }
+    },
+    {
+      "id": "theme-starter",
+      "name": "最初伙伴",
+      "series": "FIRST PARTNERS",
+      "edition": "THEME · STARTER",
+      "kicker": "STARTER PACK",
+      "tagline": "每一段旅途，都有一个起点",
+      "description": "收录各世代最初的伙伴。",
+      "category": "主题卡包",
+      "kind": "theme",
+      "price": 620,
+      "initialInventory": 0,
+      "accent": "#65a376",
+      "accentDeep": "#2d5b39",
+      "glow": "#c3efb8",
+      "symbol": "✤",
+      "filters": {
+        "tags": [
+          "starter"
+        ]
+      },
+      "sourceWeights": {
+        "random-species": 1.0,
+        "random-event-encounter": 0.32,
+        "fixed-legendary": 0.16,
+        "fixed-mythical": 0.08,
+        "fixed-event-gift": 0.035
+      },
+      "featured": false,
+      "coverSpeciesId": "sprigatito",
+      "packTier": "poke",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": null,
+      "unlock": {
+        "level": 1
+      }
+    }
+  ]
+}

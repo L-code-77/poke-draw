@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "solgaleo",
+  "nationalDex": 791,
+  "pageTitle": "索尔迦雷欧",
+  "names": {
+    "zh": "索爾迦雷歐",
+    "ja": "ソルガレオ",
+    "en": "Solgaleo"
+  },
+  "category": "日轮宝可梦",
+  "types": [
+    "psychic",
+    "steel"
+  ],
+  "typeNames": [
+    "超能力",
+    "鋼"
+  ],
+  "heightM": 3.4,
+  "weightKg": 230,
+  "abilities": [
+    {
+      "name": "金属防护",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 3,
+  "baseExperience": 136,
+  "eggCycles": 120,
+  "genderCode": 255,
+  "color": "白",
+  "summary": "索尔迦雷欧有着形似狮子、整体呈白色的外形。它有着蓝灰色的鼻子和淡蓝色的眼睛。脸的上半部分是深蓝色区域，上面显示着不断变化的星象。索尔迦雷欧头顶上的四根金色尖刺如同一顶王冠，另外两对尖刺则装饰着其下颚的两边，并且将类似于太阳形状的鬃毛大簇分开。它的脚踝上有一条深橙色的环带，足中区则镶嵌着黑色的菱形宝石。当索尔迦雷欧进入它的旭日形态时，前额会出现浅蓝色的第三只眼睛，同时星象会变成一条条纵向的光。除了鼻子和眼睛以外，身体其他非白色部位都会变成亮黄色。索尔迦雷欧没有性别，但据说是科斯莫古进化后的雄性。",
+  "baseStats": {
+    "values": {
+      "hp": 137,
+      "attack": 137,
+      "defense": 107,
+      "specialAttack": 113,
+      "specialDefense": 89,
+      "speed": 97
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 680
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "据说是栖息在其他世界的。全身放出猛烈的光芒，即使是暗夜也会照得如同白昼。",
+        "zhHant": "傳說中棲息在另一個世界裡。當全身釋放出強烈的光芒時，能將暗夜照亮如白晝。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "据说是科斯莫古进化后的♂。当第３只眼浮现时，就会奔向其他世界。",
+        "zhHant": "據說是科斯莫古進化後的♂。當第３隻眼浮現時，就會奔向其他世界。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "打开了究极之洞的结果是，把异世界的能量和生命召唤到这个世界的事也时有发生。",
+        "zhHant": "打開究極之洞的後果，是有可能把異世界的能量和生命召喚到這個世界來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "在遥远过去的文献里，以吞食太阳之兽为名留下了记录。",
+        "zhHant": "在遙遠過去的文獻中，留有牠是吞食太陽之獸的相關紀錄。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "当它全身放出猛烈的光芒，变成如同太阳一般的身姿时，便会抹去黑暗，照亮世界。",
+        "zhHant": "當牠全身放出猛烈的光芒，變成如同太陽一般的身姿時，便會抹去黑暗，照亮世界。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "曾经被称为吞食太阳之兽。能释放出无尽的光能。",
+        "zhHant": "曾經被稱為吞食太陽之獸。能釋放出無盡的光能。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "科斯莫古",
+        "sprite": "789Cosmog",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "科斯莫姆",
+        "sprite": "790Cosmoem",
+        "types": [
+          "psychic"
+        ],
+        "typeNames": [
+          "超能力"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 43,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "索尔迦雷欧",
+        "sprite": "791Solgaleo",
+        "types": [
+          "psychic",
+          "steel"
+        ],
+        "typeNames": [
+          "超能力",
+          "鋼"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 53,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "solgaleo-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "异色的传说的宇宙宝可梦#异色的索尔迦雷欧|异色的索尔迦雷欧",
+      "levelText": "60",
+      "originalTrainer": "Eclipse\n이클립스\nにっしょく",
+      "games": "SMUSUM*\nMUM*",
+      "region": "所有版本",
+      "period": "2019年10月1日~2019年11月15日\n2019年10月21日~2020年1月15日\n2019年11月15日~2019年12月31日\n2019年12月19日~2020年2月3日",
+      "details": "异色，携带金色王冠",
+      "contextLabels": [
+        "超能力",
+        "鋼"
+      ],
+      "fields": [
+        "异色的传说的宇宙宝可梦#异色的索尔迦雷欧|异色的索尔迦雷欧",
+        "60",
+        "Eclipse\n이클립스\nにっしょく",
+        "SMUSUM*\nMUM*",
+        "所有版本",
+        "2019年10月1日~2019年11月15日\n2019年10月21日~2020年1月15日\n2019年11月15日~2019年12月31日\n2019年12月19日~2020年2月3日",
+        "异色，携带金色王冠"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "791Solgaleo.png",
+    "791Solgaleo-RadiantSunPhase.png",
+    "791Solgaleo Dream.png",
+    "791Solgaleo Dream 1.png",
+    "791Solgaleo Dream 2.png",
+    "791Solgaleo Dream 3.png",
+    "791Solgaleo-Full Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 137,
+      "attack": 137,
+      "defense": 107,
+      "specialAttack": 113,
+      "specialDefense": 89,
+      "speed": 97
+    },
+    "baseStatTotal": 680,
+    "abilityPool": [
+      "金属防护"
+    ],
+    "speciesTags": [
+      "exclusive-z-move",
+      "legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "索尔迦雷欧",
+    "sourceName": "0791-solgaleo.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

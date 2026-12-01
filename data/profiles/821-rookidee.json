@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "rookidee",
+  "nationalDex": 821,
+  "pageTitle": "稚山雀",
+  "names": {
+    "zh": "稚山雀",
+    "ja": "ココガラ",
+    "en": "Rookidee"
+  },
+  "category": "小鸟宝可梦",
+  "types": [
+    "flying"
+  ],
+  "typeNames": [
+    "飞行"
+  ],
+  "heightM": 0.2,
+  "weightKg": 1.8,
+  "abilities": [
+    {
+      "name": "锐利目光",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "紧张感",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "健壮胸肌",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "飞行"
+  ],
+  "catchRate": 255,
+  "baseExperience": 49,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "稚山雀外表看起来就像是普通的一只小鸟，其身体的整体形状趋向于圆型。它通体蓝色，但是脸部以及连接胸腹部的毛发是黑色的，这让稚山雀看起来就像是套着一个黑色的面具，稚山雀的腹部是黄色的。它的个子很小，眼睛的毛发会长出来，并高出头部。稚山雀眼睛附近的白色部分是花纹而不是巩膜。",
+  "baseStats": {
+    "values": {
+      "hp": 38,
+      "attack": 47,
+      "defense": 35,
+      "specialAttack": 33,
+      "specialDefense": 35,
+      "speed": 57
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 245
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "性格勇敢，无论多强的敌人都勇于挑战。即使在敌人的反击中被打败，也能从中得到锻炼。",
+        "zhHant": "性情勇敢，無論多強的敵人都勇於挑戰。即使在敵人的反擊中被打敗，也能從中得到鍛鍊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "娇小的体型让它能敏捷地飞翔。利用攻其不备的战法将体型巨大的对手玩弄于股掌之间。",
+        "zhHant": "嬌小的體型讓牠能敏捷地飛翔。攻其不備的戰法將體型巨大的對手玩弄於股掌之間。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "性格勇敢，冒失莽撞。眼睛周围的白色花纹会让懦弱的宝可梦感到畏惧。",
+        "zhHant": "性情勇敢，魯莽衝動。眼睛周圍的白色花紋會讓懦弱的寶可夢感到畏懼。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "雌性比雄性更加神经质。一旦羽毛被弄脏了，就会怒火中烧地用鸟嘴猛啄。",
+        "zhHant": "雌性比雄性還要神經質。一旦羽毛被弄髒了，就會滿腔怒火地用鳥嘴猛啄。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "性格勇敢，无论多强的敌人都勇于挑战。即使在敌人的反击中被打败，也能从中得到锻炼。",
+        "zhHant": "性情勇敢，無論多強的敵人都勇於挑戰。即使在敵人的反擊中被打敗，也能從中得到鍛鍊。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "稚山雀",
+        "sprite": "821Rookidee",
+        "types": [
+          "flying"
+        ],
+        "typeNames": [
+          "飞行"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "蓝鸦",
+        "sprite": "822Corvisquire",
+        "types": [
+          "flying"
+        ],
+        "typeNames": [
+          "飞行"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 18,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "钢铠鸦",
+        "sprite": "823Corviknight",
+        "types": [
+          "flying",
+          "steel"
+        ],
+        "typeNames": [
+          "飞行",
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 38,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "821Rookidee Dream.png",
+    "821Rookidee Dream 1.png",
+    "821Rookidee Dream 2.png",
+    "821Rookidee Dream 3.png",
+    "821Rookidee Dream 4.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 38,
+      "attack": 47,
+      "defense": 35,
+      "specialAttack": 33,
+      "specialDefense": 35,
+      "speed": 57
+    },
+    "baseStatTotal": 245,
+    "abilityPool": [
+      "锐利目光",
+      "紧张感",
+      "健壮胸肌"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "稚山雀",
+    "sourceName": "0821-rookidee.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

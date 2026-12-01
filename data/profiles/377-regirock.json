@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "regirock",
+  "nationalDex": 377,
+  "pageTitle": "雷吉洛克",
+  "names": {
+    "zh": "雷吉洛克",
+    "ja": "レジロック",
+    "en": "Regirock"
+  },
+  "category": "岩山宝可梦",
+  "types": [
+    "rock"
+  ],
+  "typeNames": [
+    "岩石"
+  ],
+  "heightM": 1.7,
+  "weightKg": 230,
+  "abilities": [
+    {
+      "name": "恒净之躯",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "结实",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": 217,
+  "eggCycles": 80,
+  "genderCode": 255,
+  "color": "褐",
+  "summary": "雷吉洛克全身由灰色和橙色岩石构成，头部前面有由七个橙色圆点组成的“H”型图案。它有两条粗壮的岩石手臂，手部是两块巨大的灰色岩石，肩膀由巨大而高耸的橙色刺状岩石构成，用若干块碎岩连接手部。躯干为柱状岩石，表面凹凸不平，左胸和右腿上方有两块橙色。双腿短小。背部有三根橙色岩石构成的尖刺，呈竖直排列。有一根较为不起眼的灰色岩石尾巴。",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 100,
+      "defense": 200,
+      "specialAttack": 50,
+      "specialDefense": 100,
+      "speed": 50
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 580
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "过去曾被人封印的宝可梦。听说，如果身体在战斗中损坏，就会自己寻找新的岩石来修复。",
+        "zhHant": "過去曾被人封印的寶可夢。據說如果身體在戰鬥中損壞，就會自己尋找新的岩石來修復。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "最近的研究表明，构成其身体的岩石全部是从不同的土地里挖掘出来的。",
+        "zhHant": "最近的研究發現，構成牠身體的岩石全都是從不同的土地裡挖掘出來的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "全身由岩石与石头所构成的宝可梦。虽然身体的一部分会在对战中剥落，不过自己会把新的岩石修补上去。"
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "全身由岩石构成。即使在战斗中身体受损也能通过贴上岩石来治愈。",
+        "zhHant": "全身由岩石構成。即使身體在戰鬥中受損，也能透過補上岩石來治癒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "在世界上的所有地层中都能找到和构成其身体的岩石相同的石头。",
+        "zhHant": "與構成牠身體的岩石相同成分的石頭，在世界各地的地層中都能找到。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "全身由岩石构成。即使在战斗中身体受损也能通过贴上岩石来治愈。",
+        "zhHant": "全身由岩石構成。即使身體在戰鬥中受損，也能透過補上岩石來治癒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "全身都是岩石。根本找不到大脑和心脏。就算是现代最新科学也无法解释。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "全身由岩石构成。即使在战斗中身体受损也能通过贴上岩石来治愈。",
+        "zhHant": "全身由岩石構成。即使身體在戰鬥中受損，也能透過補上岩石來治癒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "全身由岩石构成。即使在战斗中身体受损也能通过贴上岩石来治愈。",
+        "zhHant": "全身由岩石構成。即使身體在戰鬥中受損，也能透過補上岩石來治癒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "在世界上的所有地层中都能找到和构成其身体的岩石相同的石头。",
+        "zhHant": "與構成牠身體的岩石相同成分的石頭，在世界各地的地層中都能找到。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "过去曾被人封印的宝可梦。听说，如果身体在战斗中损坏，就会自己寻找新的岩石来修复。",
+        "zhHant": "過去曾被人封印的寶可夢。據說如果身體在戰鬥中損壞，就會自己尋找新的岩石來修復。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "最近的研究表明，构成其身体的岩石全部是从不同的土地里挖掘出来的。",
+        "zhHant": "最近的研究發現，構成牠身體的岩石全都是從不同的土地裡挖掘出來的。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "身上任何一个部分都由岩石构成。即使身体磨损了也会自己用岩石去修补。",
+        "zhHant": "全身所有部分都是由岩石構成。即使身體有磨損，也能自己補上岩石修復。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "人们通过最新的科学技术对它的岩石身体做了调查，但是并未发现大脑和心脏。",
+        "zhHant": "有人利用最新的科學技術調查了牠的岩石身體，但卻找不到牠的大腦或心臟。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "全身由岩石构成。即使在战斗中身体受损也能通过贴上岩石来治愈。",
+        "zhHant": "全身由岩石構成。即使身體在戰鬥中受損，也能透過補上岩石來治癒。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "雷吉洛克",
+        "sprite": "377Regirock",
+        "types": [
+          "rock"
+        ],
+        "typeNames": [
+          "岩石"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "regirock-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可公园的雷吉洛克",
+      "levelText": "40",
+      "originalTrainer": "ハドウ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2005年9月1日~2005年9月25日",
+      "details": "恒净之躯",
+      "contextLabels": [
+        "岩石"
+      ],
+      "fields": [
+        "宝可公园的雷吉洛克",
+        "40",
+        "ハドウ",
+        "RSEFRLG",
+        "日版",
+        "2005年9月1日~2005年9月25日",
+        "恒净之躯"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "regirock-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦虚拟银行的雷吉洛克",
+      "levelText": "50",
+      "originalTrainer": "主角",
+      "games": "XYORAS",
+      "region": "所有版本",
+      "period": "2016年3月4日~2016年10月31日",
+      "details": "结实",
+      "contextLabels": [
+        "岩石"
+      ],
+      "fields": [
+        "宝可梦虚拟银行的雷吉洛克",
+        "50",
+        "主角",
+        "XYORAS",
+        "所有版本",
+        "2016年3月4日~2016年10月31日",
+        "结实"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "377Regirock Dream.png",
+    "377Regirock Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 100,
+      "defense": 200,
+      "specialAttack": 50,
+      "specialDefense": 100,
+      "speed": 50
+    },
+    "baseStatTotal": 580,
+    "abilityPool": [
+      "恒净之躯",
+      "结实"
+    ],
+    "speciesTags": [
+      "legendary",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "雷吉洛克",
+    "sourceName": "0377-regirock.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

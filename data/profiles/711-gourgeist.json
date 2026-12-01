@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "gourgeist",
+  "nationalDex": 711,
+  "pageTitle": "南瓜怪人",
+  "names": {
+    "zh": "南瓜怪人",
+    "ja": "パンプジン",
+    "en": "Gourgeist"
+  },
+  "category": "南瓜宝可梦",
+  "types": [
+    "ghost",
+    "grass"
+  ],
+  "typeNames": [
+    "幽灵",
+    "草"
+  ],
+  "heightM": 0.9,
+  "weightKg": 12.5,
+  "abilities": [
+    {
+      "name": "捡拾",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "察觉",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "不眠",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "不定形"
+  ],
+  "catchRate": 60,
+  "baseExperience": 173,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "南瓜怪人头上有着红色的类似头发的物体，身体变得修长，有四种不同的形态。它身上的茎叶部分得到了改变，像是褪了色一样，原本叶片状的部分伸长，看起来就像是南瓜怪人的发型。南瓜怪人肚子上类似脸的花纹其实是拟态，真正的脸长在上面位置。",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 85,
+      "defense": 122,
+      "specialAttack": 58,
+      "specialDefense": 75,
+      "speed": 99
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 494
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "在朔月的夜晚一边在街上游荡一边用诡异的声音唱歌。如果听到那歌声，就会被诅咒。",
+        "zhHant": "每到新月之夜，會一邊用詭異的聲音唱歌一邊在街上徘徊。聽到歌聲者會遭到詛咒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "用头发一样的手臂缠住猎物。一边看着对方痛苦的样子，一边愉快地唱歌。",
+        "zhHant": "用頭髮般的手臂綑綁獵物。看著獵物痛苦的樣子開心唱歌。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "在朔月的夜晚一边在街上游荡一边用诡异的声音唱歌。如果听到那歌声，就会被诅咒。",
+        "zhHant": "每到新月之夜，會一邊用詭異的聲音唱歌一邊在街上徘徊。聽到歌聲者會遭到詛咒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "用头发一样的手臂缠住猎物。一边看着对方痛苦的样子，一边愉快地唱歌。",
+        "zhHant": "用頭髮般的手臂綑綁獵物。看著獵物痛苦的樣子開心唱歌。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "深夜时分，它身体里发出的诡异叫声似乎是死者在另一个世界里的痛苦哭声。",
+        "zhHant": "深夜時分，牠身體裡發出的詭異叫聲似乎是死者在另一個世界裡的痛苦哭聲。",
+        "plain": "（普通尺寸）（小尺寸）（大尺寸）（特大尺寸）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "南瓜怪人会在朔月的夜里去别人家门口敲门。开了门的人会被它带往另一个世界。",
+        "zhHant": "南瓜怪人會在朔月的夜裡去別人家門口敲門。開了門的人會被牠帶往另一個世界。",
+        "plain": "（普通尺寸）（小尺寸）（大尺寸）（特大尺寸）"
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "在朔月的夜晚一边在街上游荡一边用诡异的声音唱歌。如果听到那歌声，就会被诅咒。",
+        "zhHant": "每到新月之夜，會一邊用詭異的聲音唱歌一邊在街上徘徊。聽到歌聲者會遭到詛咒。",
+        "plain": "（中颗种）（小颗种）（大颗种）（巨颗种）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "南瓜精",
+        "sprite": "710Pumpkaboo",
+        "types": [
+          "ghost",
+          "grass"
+        ],
+        "typeNames": [
+          "幽灵",
+          "草"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "南瓜怪人",
+        "sprite": "711Gourgeist",
+        "types": [
+          "ghost",
+          "grass"
+        ],
+        "typeNames": [
+          "幽灵",
+          "草"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "711Gourgeist.png",
+    "711Gourgeist Dream.png",
+    "711Gourgeist Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 85,
+      "defense": 122,
+      "specialAttack": 58,
+      "specialDefense": 75,
+      "speed": 99
+    },
+    "baseStatTotal": 494,
+    "abilityPool": [
+      "捡拾",
+      "察觉",
+      "不眠"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "南瓜怪人",
+    "sourceName": "0711-gourgeist.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

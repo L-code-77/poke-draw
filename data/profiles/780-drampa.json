@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "drampa",
+  "nationalDex": 780,
+  "pageTitle": "老翁龙",
+  "names": {
+    "zh": "老翁龍",
+    "ja": "ジジーロン",
+    "en": "Drampa"
+  },
+  "category": "悠游宝可梦",
+  "types": [
+    "normal",
+    "dragon"
+  ],
+  "typeNames": [
+    "一般",
+    "龙"
+  ],
+  "heightM": 3,
+  "weightKg": 185,
+  "abilities": [
+    {
+      "name": "怒火冲天",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "食草",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "无关天气",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "龙"
+  ],
+  "catchRate": 70,
+  "baseExperience": 170,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "老翁龙是一条青绿色的龙，身上有浅绿色的部分。老翁龙的头顶、下巴、腹部和尾巴都是白色的毛发，看起来像是一个老人。老翁龙有着黄色的眉毛和粉红色的眼睛。",
+  "baseStats": {
+    "values": {
+      "hp": 78,
+      "attack": 60,
+      "defense": 85,
+      "specialAttack": 135,
+      "specialDefense": 91,
+      "speed": 36
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 485
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "心地非常善良。可一旦被激怒，就会用非常猛烈的气息把周围破坏殆尽。",
+        "zhHant": "心地非常善良。一旦被激怒，就會用非常猛烈的氣息把周圍破壞殆盡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "容易和人亲近，最喜欢小孩子。为了和关系好的小孩子玩耍，会从深山里降落到城镇。",
+        "zhHant": "容易和人親近，最喜歡小孩子。為了和關係好的小孩子玩耍，會從深山裡來到城鎮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "如果和自己成为朋友的孩子被欺负，就会找到欺负他的那个孩子家，然后用火燃烧殆尽。",
+        "zhHant": "如果和自己成為朋友的孩子被欺負，牠會去找出欺負人的那個孩子家，然後把房子燒光光。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "会和出现在镇上的孩子玩耍。即使遇到危险也会保护孩子，所以妈妈们也很放心。",
+        "zhHant": "會出現在城鎮裡和孩子們玩耍。遇上危險時會保護孩子，所以媽媽們也很放心。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "住在标高超过３０００米的山上。偶尔也会来到城镇，与住在那里的孩子们一起玩耍。",
+        "zhHant": "住在海拔超過３０００公尺的山上。偶爾也會來到城鎮，與住在那裡的孩子們一起玩耍。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "心地善良爱亲近人，但只要生气就会刮起强风吹倒一切。",
+        "zhHant": "心地善良愛親近人，但只要生氣就會颳起強風吹倒一切。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "心地非常善良。可一旦被激怒，就会用非常猛烈的气息把周围破坏殆尽。",
+        "zhHant": "心地非常善良。一旦被激怒，就會用非常猛烈的氣息把周圍破壞殆盡。",
+        "plain": "（超级进化）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "老翁龙",
+        "sprite": "780Drampa",
+        "types": [
+          "normal",
+          "dragon"
+        ],
+        "typeNames": [
+          "一般",
+          "龍"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "drampa-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "ＰＣ的老翁龙",
+      "levelText": "1",
+      "originalTrainer": "主角",
+      "games": "SM",
+      "region": "日韩版",
+      "period": "2017年3月18日~2017年4月9日\n2017年4月29日~2017年5月7日",
+      "details": "寶可夢的蛋",
+      "contextLabels": [
+        "一般",
+        "龙"
+      ],
+      "fields": [
+        "ＰＣ的老翁龙",
+        "1",
+        "主角",
+        "SM",
+        "日韩版",
+        "2017年3月18日~2017年4月9日\n2017年4月29日~2017年5月7日",
+        "寶可夢的蛋"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "780Drampa.png",
+    "780Drampa-Mega.png",
+    "780Drampa Dream.png",
+    "780Drampa-Mega Dream.png",
+    "780Drampa-Mega Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 78,
+      "attack": 60,
+      "defense": 85,
+      "specialAttack": 135,
+      "specialDefense": 91,
+      "speed": 36
+    },
+    "baseStatTotal": 485,
+    "abilityPool": [
+      "怒火冲天",
+      "食草",
+      "无关天气"
+    ],
+    "speciesTags": [
+      "mega-evolution",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "老翁龙",
+    "sourceName": "0780-drampa.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

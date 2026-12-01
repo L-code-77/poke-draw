@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "finizen",
+  "nationalDex": 963,
+  "pageTitle": "波普海豚",
+  "names": {
+    "zh": "波普海豚",
+    "ja": "ナミイルカ",
+    "en": "Finizen"
+  },
+  "category": "海豚宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 1.3,
+  "weightKg": 60.2,
+  "abilities": [
+    {
+      "name": "水幕",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "水中2"
+  ],
+  "catchRate": 200,
+  "baseExperience": null,
+  "eggCycles": 40,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "波普海豚喜欢用尾鳍的水环和伙伴一起玩耍，会通过超音波来感知生物的心情。水环是由从头部的洞冒出的黏胶与海水混合之后制作而成的。由于毒藻龙游泳游不赢它，因此毒藻龙会混在碎藻里来靠近它，然后使出带毒的攻击让它动弹不得。它会为了争夺食物和戽斗尖梭的群体展开激烈的斗争。\n{|class=\"bd-水 bgl-水 bw-2 roundy textwhite mw-collapsible mw-collapsed at-c\" style=\"table-layout:fixed;margin-bottom:3px\"\n!class=\"roundy bgl-水 textblack\" colspan=10| 版权绘图\n|-\n|class=\"bgwhite roundy bl-水 bw-2\"|64px||class=\"bgwhite roundy bl-水 bw-2\"|64px||class=\"bgwhite roundy bl-水 bw-2\"|64px||class=\"bgwhite roundy bl-水 bw-2\"|64px||class=\"bgwhite roundy bl-水 bw-2\"|64px||class=\"bgwhite roundy bl-水 bw-2\"|64px\n|}",
+  "baseStats": {
+    "values": {
+      "hp": 70,
+      "attack": 45,
+      "defense": 40,
+      "specialAttack": 45,
+      "specialDefense": 40,
+      "speed": 75
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 315
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "喜欢用尾鳍的水环和伙伴一起玩耍。会通过超音波来感知生物的心情。",
+        "zhHant": "喜歡用尾鰭的水環和夥伴一起玩耍。能透過超音波察覺生物的心情。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "水环是由从头部的洞冒出的黏胶与海水混合之后制作而成的。",
+        "zhHant": "牠的水環是頭部的洞冒出來的黏膠與海水混合後製造出來的。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "波普海豚",
+        "sprite": "963Finizen",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "海豚侠",
+        "sprite": "964Palafin-Zero",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 38,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "963Finizen Dream.png",
+    "963Finizen Dream 1.png",
+    "963Finizen Dream 2.png",
+    "963Finizen Dream 3.png",
+    "963Finizen Dream 4.png",
+    "963Finizen Dream 5.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 70,
+      "attack": 45,
+      "defense": 40,
+      "specialAttack": 45,
+      "specialDefense": 40,
+      "speed": 75
+    },
+    "baseStatTotal": 315,
+    "abilityPool": [
+      "水幕"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "波普海豚",
+    "sourceName": "0963-finizen.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

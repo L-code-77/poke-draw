@@ -1,0 +1,380 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "seaking",
+  "nationalDex": 119,
+  "pageTitle": "金鱼王",
+  "names": {
+    "zh": "金鱼王",
+    "ja": "アズマオウ",
+    "en": "Seaking"
+  },
+  "category": "金鱼宝可梦",
+  "types": [
+    "water"
+  ],
+  "typeNames": [
+    "水"
+  ],
+  "heightM": 1.3,
+  "weightKg": 39,
+  "abilities": [
+    {
+      "name": "悠游自如",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "水幕",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "避雷针",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中2"
+  ],
+  "catchRate": 60,
+  "baseExperience": 170,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "红",
+  "summary": "金鱼王的身体是橙色的，嘴巴下方和身体后端为白色。它的身上有着黑色斑点，背部有长短不一的黑色花纹，眼睛下方有两条黑色条纹。它有两只大的黑眼睛和粉色的嘴唇，还有两颗小小的尖牙。牠头顶也有米黄色的角，雄性的角更大。它有着白色的尾和鳍，尾巴和胸鳍上面有黑色的斑点，背鳍则是纯白的。",
+  "baseStats": {
+    "values": {
+      "hp": 80,
+      "attack": 92,
+      "defense": 65,
+      "specialAttack": 65,
+      "specialDefense": 80,
+      "speed": 68
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 450
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "用钻头一样的角捅穿岩壁做成自己的窝。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "到了秋天，可以看到它为了产蛋逆流而上，在河里奋力游动的身姿。",
+        "zhHant": "每到秋天就能看到牠為了產卵逆流而上，在河裡奮力游動的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "雄性的职责是用头上的角打穿河里的石头筑巢。",
+        "zhHant": "雄性金魚王的職責是用頭上的角挖穿河底的石頭來建造巢穴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "到了产卵期金鱼王会从各地聚集在一起，把河水染成鲜红色。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "金鱼王之所以会用角挖穿河底的岩石来筑巢，是为了防止产下的卵被水流冲走。",
+        "zhHant": "金魚王之所以會用角挖穿河底的岩石來築巢，是為了防止產下的卵被水流沖走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "到了秋天，雄鱼会为了保护自己的巢而开始巡逻。"
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "到了秋天，可以看到为向雌鱼求偶而在河底跳舞的雄鱼。这是它们体色最为漂亮的季节。",
+        "zhHant": "每到秋天就可以看見為了向雌魚求偶而在河底跳舞的雄魚。這是牠們體色最漂亮的季節。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "为了保护蛋，雄鱼和雌鱼会轮流在巢的周围来回游动进行巡逻。这样的行为会持续一个月以上直到蛋孵化。",
+        "zhHant": "為了保護蛋，雄魚和雌魚會輪流在巢穴周圍來回游動巡邏。巡邏會持續一個月以上，直到蛋孵化為止。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在河底的岩石上用角挖洞，是为了不让卵被急流冲走，或者不被敌人袭击的巧思。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "用钻头一样的角捅穿岩壁做成自己的窝。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "到了秋天，可以看到它为了产蛋逆流而上，在河里奋力游动的身姿。",
+        "zhHant": "每到秋天就能看到牠為了產卵逆流而上，在河裡奮力游動的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "会用头上的角在河底的岩石上钻孔筑巢。为了保护蛋它会不惜性命。",
+        "zhHant": "用頭上的角在河底的岩石上鑽孔築巢。會不惜性命地保護自己的蛋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "为了保护家人，它会用钻头般锐利的角战斗。栖息在河底的岩洞里。",
+        "zhHant": "為了守護家人，牠會用如鑽頭般銳利的角戰鬥。平時生活在河底下的岩穴中。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "到了秋天，体内的脂肪会因为要去求偶而增加，颜色也会变得非常漂亮。",
+        "zhHant": "到了秋天，體內的脂肪會因為要求偶而增加，體色也會變得非常漂亮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "到了产卵期金鱼王会从各地聚集在一起，把河水染成鲜红色。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "金鱼王之所以会用角挖穿河底的岩石来筑巢，是为了防止产下的卵被水流冲走。",
+        "zhHant": "金魚王之所以會用角挖穿河底的岩石來築巢，是為了防止產下的卵被水流沖走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "到了秋天，体内的脂肪会因为要去求偶而增加，颜色也会变得非常漂亮。",
+        "zhHant": "到了秋天，體內的脂肪會因為要求偶而增加，體色也會變得非常漂亮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "到了秋天，体内的脂肪会因为要去求偶而增加，颜色也会变得非常漂亮。",
+        "zhHant": "到了秋天，體內的脂肪會因為要求偶而增加，體色也會變得非常漂亮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "到了秋天，可以看到它为了产蛋逆流而上，在河里奋力游动的身姿。",
+        "zhHant": "每到秋天就能看到牠為了產卵逆流而上，在河裡奮力游動的樣子。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "会用头上的角在河底的岩石上钻孔筑巢。为了保护蛋它会不惜性命。",
+        "zhHant": "用頭上的角在河底的岩石上鑽孔築巢。會不惜性命地保護自己的蛋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "到了秋天，可以看到为向雌鱼求偶而在河底跳舞的雄鱼。这是它们体色最为漂亮的季节。",
+        "zhHant": "每到秋天就可以看見為了向雌魚求偶而在河底跳舞的雄魚。這是牠們體色最漂亮的季節。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "为了保护蛋，雄鱼和雌鱼会轮流在巢的周围来回游动进行巡逻。这样的行为会持续一个月以上直到蛋孵化。",
+        "zhHant": "為了保護蛋，雄魚和雌魚會輪流在巢穴周圍來回游動巡邏。巡邏會持續一個月以上，直到蛋孵化為止。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "凉飕飕的时候，全身就会晕染成鲜红色。那样子正如令人感觉到秋意的风景诗。",
+        "zhHant": "天氣變涼的時候，全身就會暈染成鮮紅色。那樣子正如令人感覺到秋意的風景詩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "狂热爱好金鱼王的训练家分为角的爱好者和鱼鳍的爱好者。相互之间的关系很差。",
+        "zhHant": "狂熱愛好金魚王的訓練家分為角的愛好者和魚鰭的愛好者。兩者之間的關係很差。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "头上的角会像钻头一样旋转，即便是坚硬的岩石也能一下子贯穿。雄性有着鲜艳的颜色。",
+        "zhHant": "頭上的角會像鑽頭一樣旋轉，就連堅硬的岩石也能輕易貫穿。雄性的顏色比較鮮豔。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "雄性会在河底跳舞并以此来吸引雌性。雌性会聚集到跳得最美的雄性身边。",
+        "zhHant": "雄性會在河底跳舞，藉此吸引雌性的目光。雌性會聚集到舞跳得最美的雄性身邊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "雄性的职责是用头上的角打穿河里的石头筑巢。",
+        "zhHant": "雄性金魚王的職責是用頭上的角挖穿河底的石頭來建造巢穴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "到了秋天，体内的脂肪会因为要去求偶而增加，颜色也会变得非常漂亮。",
+        "zhHant": "到了秋天，體內的脂肪會因為要求偶而增加，體色也會變得非常漂亮。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "金鱼王之所以会用角挖穿河底的岩石来筑巢，是为了防止产下的卵被水流冲走。",
+        "zhHant": "金魚王之所以會用角挖穿河底的岩石來築巢，是為了防止產下的卵被水流沖走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "会用头上的角在河底的岩石上钻孔筑巢。为了保护蛋它会不惜性命。",
+        "zhHant": "用頭上的角在河底的岩石上鑽孔築巢。會不惜性命地保護自己的蛋。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "为了保护家人，它会用钻头般锐利的角战斗。栖息在河底的岩洞里。",
+        "zhHant": "為了守護家人，牠會用如鑽頭般銳利的角戰鬥。平時生活在河底下的岩穴中。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "角金鱼",
+        "sprite": "118Goldeen",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "金鱼王",
+        "sprite": "119Seaking",
+        "types": [
+          "water"
+        ],
+        "typeNames": [
+          "水"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 33,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "119Seaking Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 80,
+      "attack": 92,
+      "defense": 65,
+      "specialAttack": 65,
+      "specialDefense": 80,
+      "speed": 68
+    },
+    "baseStatTotal": 450,
+    "abilityPool": [
+      "悠游自如",
+      "水幕",
+      "避雷针"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "金鱼王",
+    "sourceName": "0119-seaking.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

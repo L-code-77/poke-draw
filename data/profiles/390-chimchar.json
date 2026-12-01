@@ -1,0 +1,403 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "chimchar",
+  "nationalDex": 390,
+  "pageTitle": "小火焰猴",
+  "names": {
+    "zh": "小火焰猴",
+    "ja": "ヒコザル",
+    "en": "Chimchar"
+  },
+  "category": "小猴宝可梦",
+  "types": [
+    "fire"
+  ],
+  "typeNames": [
+    "火"
+  ],
+  "heightM": 0.5,
+  "weightKg": 6.2,
+  "abilities": [
+    {
+      "name": "猛火",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "铁拳",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "人型"
+  ],
+  "catchRate": 45,
+  "baseExperience": 65,
+  "eggCycles": 20,
+  "genderCode": 31,
+  "color": "褐",
+  "summary": "小火焰猴的皮毛以橙色为主，面部、外耳、腹部、手掌及腳掌则为浅黄色。小火焰猴有一双大耳朵，內耳呈红色。牠的眼睛上方有半圈红色的花紋，胸口上有一个旋涡状的标记。牠的屁股上燃烧着一团火焰，屁股上被火焰遮挡住的地方有着红色斑块。",
+  "baseStats": {
+    "values": {
+      "hp": 44,
+      "attack": 58,
+      "defense": 44,
+      "specialAttack": 58,
+      "specialDefense": 44,
+      "speed": 61
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 309
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "在悬崖峭壁间也能穿梭自如。生活在岩山之上。睡觉时会将火焰熄灭。",
+        "zhHant": "能夠輕鬆地爬上斷崖絕壁。平時生活在岩山上。睡覺時會將火焰熄滅。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "屁屁的火焰以腹部产生的瓦斯为燃料。即使被雨淋到也不会熄灭。",
+        "zhHant": "屁股上的火焰是以肚子裡產生的瓦斯為燃料。即使被雨淋到也不會熄滅。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": "身轻如燕的宝可梦。为了不点燃附近的东西，会先灭掉屁股上的火焰再睡觉。",
+        "zhHant": "身輕如燕的寶可夢。睡覺前會先熄掉屁股上的火焰，以免讓四周起火燃燒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "腹部产生的瓦斯在屁屁燃烧着。身体状况不好的话，火焰会变弱。",
+        "zhHant": "肚子產生的瓦斯在屁股上燃燒。如果身體狀況不好的話，火焰就會變弱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "身轻如燕的宝可梦。为了不点燃附近的东西，会先灭掉屁股上的火焰再睡觉。",
+        "zhHant": "身輕如燕的寶可夢。睡覺前會先熄掉屁股上的火焰，以免讓四周起火燃燒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "身轻如燕的宝可梦。为了不点燃附近的东西，会先灭掉屁股上的火焰再睡觉。",
+        "zhHant": "身輕如燕的寶可夢。睡覺前會先熄掉屁股上的火焰，以免讓四周起火燃燒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "屁屁的火焰以腹部产生的瓦斯为燃料。即使被雨淋到也不会熄灭。",
+        "zhHant": "屁股上的火焰是以肚子裡產生的瓦斯為燃料。即使被雨淋到也不會熄滅。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "腹部产生的瓦斯在屁屁燃烧着。身体状况不好的话，火焰会变弱。",
+        "zhHant": "肚子產生的瓦斯在屁股上燃燒。如果身體狀況不好的話，火焰就會變弱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "屁屁的火焰以腹部产生的瓦斯为燃料。即使被雨淋到也不会熄灭。",
+        "zhHant": "屁股上的火焰是以肚子裡產生的瓦斯為燃料。即使被雨淋到也不會熄滅。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "腹部产生的瓦斯在屁屁燃烧着。身体状况不好的话，火焰会变弱。",
+        "zhHant": "肚子產生的瓦斯在屁股上燃燒。如果身體狀況不好的話，火焰就會變弱。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "在悬崖峭壁间也能穿梭自如。生活在岩山之上。睡觉时会将火焰熄灭。",
+        "zhHant": "能夠輕鬆地爬上斷崖絕壁。平時生活在岩山上。睡覺時會將火焰熄滅。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "屁屁的火焰以腹部产生的瓦斯为燃料。即使被雨淋到也不会熄灭。",
+        "zhHant": "屁股上的火焰是以肚子裡產生的瓦斯為燃料。即使被雨淋到也不會熄滅。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "活力十足，时常充满斗志。自古被人们称为“臀点灯”，当成鬼怪的一种恐惧着。",
+        "zhHant": "活力十足，時時刻刻都充滿鬥志。自古被人們稱為「臀點燈」，當成鬼怪的一種恐懼著。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "身轻如燕的宝可梦。为了不点燃附近的东西，会先灭掉屁股上的火焰再睡觉。",
+        "zhHant": "身輕如燕的寶可夢。睡覺前會先熄掉屁股上的火焰，以免讓四周起火燃燒。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "腹部产生的瓦斯在屁屁燃烧着。身体状况不好的话，火焰会变弱。",
+        "zhHant": "肚子產生的瓦斯在屁股上燃燒。如果身體狀況不好的話，火焰就會變弱。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小火焰猴",
+        "sprite": "390Chimchar",
+        "types": [
+          "fire"
+        ],
+        "typeNames": [
+          "火"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "猛火猴",
+        "sprite": "391Monferno",
+        "types": [
+          "fire",
+          "fighting"
+        ],
+        "typeNames": [
+          "火",
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 14,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "烈焰猴",
+        "sprite": "392Infernape",
+        "types": [
+          "fire",
+          "fighting"
+        ],
+        "typeNames": [
+          "火",
+          "格斗"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 36,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "chimchar-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "生日的小火焰猴",
+      "levelText": "40",
+      "originalTrainer": "ナゴヤ",
+      "games": "DPPtHGSS",
+      "region": "日版",
+      "period": "2009年10月29日~2010年9月11日\n2010年9月12日~2010年11月3日",
+      "details": "雄性，携带幸运蛋",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "生日的小火焰猴",
+        "40",
+        "ナゴヤ",
+        "DPPtHGSS",
+        "日版",
+        "2009年10月29日~2010年9月11日\n2010年9月12日~2010年11月3日",
+        "雄性，携带幸运蛋"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "chimchar-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "宝可梦Pia的小火焰猴",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "BW",
+      "region": "日版",
+      "period": "2010年10月29日~2011年11月30日",
+      "details": "雄性，领取后在连入之森捕捉",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "宝可梦Pia的小火焰猴",
+        "10",
+        "主角",
+        "BW",
+        "日版",
+        "2010年10月29日~2011年11月30日",
+        "雄性，领取后在连入之森捕捉"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "chimchar-gift-003",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "沃尔玛的小火焰猴",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "B2W2",
+      "region": "美版",
+      "period": "2012年12月6日~2013年7月31日",
+      "details": "雄性，领取后在连入之森捕捉",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "沃尔玛的小火焰猴",
+        "10",
+        "主角",
+        "B2W2",
+        "美版",
+        "2012年12月6日~2013年7月31日",
+        "雄性，领取后在连入之森捕捉"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "chimchar-gift-004",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "《宝可梦 晶灿钻石／明亮珍珠》关联纪念的小火焰猴",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "HOME",
+      "region": "所有版本",
+      "period": "2022年5月18日~至今",
+      "details": "雄性，急躁，铁拳",
+      "contextLabels": [
+        "火"
+      ],
+      "fields": [
+        "《宝可梦 晶灿钻石／明亮珍珠》关联纪念的小火焰猴",
+        "5",
+        "主角",
+        "HOME",
+        "所有版本",
+        "2022年5月18日~至今",
+        "雄性，急躁，铁拳"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "390Chimchar Dream.png",
+    "390Chimchar Dream 1.png",
+    "390Chimchar Dream 2.png",
+    "390Chimchar Dream 3.png",
+    "390Chimchar Dream 4.png",
+    "390Chimchar Dream 5.png",
+    "390Chimchar Dream 6.png",
+    "390Chimchar Dream 7.png",
+    "390Chimchar Dream 8.png",
+    "390Chimchar Dream 9.png",
+    "390Chimchar Dream 10.png",
+    "390Chimchar Dream 11.png",
+    "390Chimchar Dream 12.png",
+    "390Chimchar Dream 13.png",
+    "390Chimchar Dream 14.png",
+    "390Chimchar Dream 15.png",
+    "390Chimchar Dream 16.png",
+    "390Chimchar Dream 17.png",
+    "390Chimchar Dream 18.png",
+    "390Chimchar Dream 19.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 44,
+      "attack": 58,
+      "defense": 44,
+      "specialAttack": 58,
+      "specialDefense": 44,
+      "speed": 61
+    },
+    "baseStatTotal": 309,
+    "abilityPool": [
+      "猛火",
+      "铁拳"
+    ],
+    "speciesTags": [
+      "starter",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "小火焰猴",
+    "sourceName": "0390-chimchar.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "zebstrika",
+  "nationalDex": 523,
+  "pageTitle": "雷电斑马",
+  "names": {
+    "zh": "雷電斑馬",
+    "ja": "ゼブライカ",
+    "en": "Zebstrika"
+  },
+  "category": "雷电宝可梦",
+  "types": [
+    "electric"
+  ],
+  "typeNames": [
+    "电"
+  ],
+  "heightM": 1.6,
+  "weightKg": 79.5,
+  "abilities": [
+    {
+      "name": "避雷针",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "电气引擎",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "食草",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 75,
+  "baseExperience": 174,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黑",
+  "summary": "雷电斑马以黑色为皮肤的主色调，身上有很多閃電狀的白色花纹。它有著藍色的瞳仁和黃色的眼白，而其眼角延伸出三角狀如同刺一般的花纹。嘴尖有着比進化前的斑斑馬更黑的一小块皮肤，那就是牠的鼻子，鼻子上方有一条短小的白色条纹直冲额头。額頭頂上有两个猶如閃電的竖角，在角的两侧是一双黑色的耳朵，耳朵内部呈蓝色。雷电斑马背后的马鬃从头顶后部一直下来到后颈部，再一直延伸到尾部，尾巴呈电火花一般爆炸的球状。牠身上的白色条纹更加密布于全身，呈电光状。四隻健壯的長腳上有两个白色环状的花纹，脚尖是灰色的馬蹄。",
+  "baseStats": {
+    "values": {
+      "hp": 75,
+      "attack": 100,
+      "defense": 63,
+      "specialAttack": 80,
+      "specialDefense": 63,
+      "speed": 116
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 497
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "有着闪电般的瞬间爆发力。如果雷电斑马以全速奔跑，就会雷声轰鸣。",
+        "zhHant": "有著閃電般的爆發力。如果雷電斑馬全速奔馳，雷聲就會響徹雲霄。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "性子很急。发怒时电击会从鬃毛中射向四面八方，相当危险。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "性格粗暴的宝可梦。如果发脾气，就会从鬃毛里向着四面八方放电。",
+        "zhHant": "是有著粗暴性格的寶可夢。如果生氣，就會從鬃毛朝四面八方放電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "性格粗暴的宝可梦。如果发脾气，就会从鬃毛里向着四面八方放电。",
+        "zhHant": "是有著粗暴性格的寶可夢。如果生氣，就會從鬃毛朝四面八方放電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "有着闪电般的瞬间爆发力。如果雷电斑马以全速奔跑，就会雷声轰鸣。",
+        "zhHant": "有著閃電般的爆發力。如果雷電斑馬全速奔馳，雷聲就會響徹雲霄。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "性格粗暴的宝可梦。如果发脾气，就会从鬃毛里向着四面八方放电。",
+        "zhHant": "是有著粗暴性格的寶可夢。如果生氣，就會從鬃毛朝四面八方放電。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "有着闪电般的瞬间爆发力。如果雷电斑马以全速奔跑，就会雷声轰鸣。",
+        "zhHant": "有著閃電般的爆發力。如果雷電斑馬全速奔馳，雷聲就會響徹雲霄。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "性格暴躁充满攻击性。兴奋起来时，就会让鬃毛亮起黄色光芒并放出电击。",
+        "zhHant": "性情暴躁且充滿攻擊性。興奮起來時會讓鬃毛發出黃色的光芒，釋放出電擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "一旦听到雷鸣声，就会为了让群体中的斑斑马能通过雷电充电而成群地追赶雷雨云。",
+        "zhHant": "為了讓群體裡的斑斑馬能透過雷電充電，只要一聽到雷鳴聲，就會成群追趕雷雲。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "斑斑马",
+        "sprite": "522Blitzle",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "雷电斑马",
+        "sprite": "523Zebstrika",
+        "types": [
+          "electric"
+        ],
+        "typeNames": [
+          "电"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 27,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "523Zebstrika Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 75,
+      "attack": 100,
+      "defense": 63,
+      "specialAttack": 80,
+      "specialDefense": 63,
+      "speed": 116
+    },
+    "baseStatTotal": 497,
+    "abilityPool": [
+      "避雷针",
+      "电气引擎",
+      "食草"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "雷电斑马",
+    "sourceName": "0523-zebstrika.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

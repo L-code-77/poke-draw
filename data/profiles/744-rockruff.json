@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "rockruff",
+  "nationalDex": 744,
+  "pageTitle": "岩狗狗",
+  "names": {
+    "zh": "岩狗狗",
+    "ja": "イワンコ",
+    "en": "Rockruff"
+  },
+  "category": "小狗宝可梦",
+  "types": [
+    "rock"
+  ],
+  "typeNames": [
+    "岩石"
+  ],
+  "heightM": 0.5,
+  "weightKg": 9.2,
+  "abilities": [
+    {
+      "name": "锐利目光",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "干劲",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "不屈之心",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 190,
+  "baseExperience": 56,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "岩狗狗有着浅棕色的毛发，耳朵里是粉色的，耳朵的顶部是棕色的。脖子上有白色的毛发和岩石。",
+  "baseStats": {
+    "values": {
+      "hp": 45,
+      "attack": 65,
+      "defense": 40,
+      "specialAttack": 30,
+      "specialDefense": 40,
+      "speed": 60
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 280
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "非常容易亲近，因此据说是适合推荐给新手训练家的宝可梦。可一旦成长，脾气就会变粗暴。",
+        "zhHant": "非常容易親近，據說是適合推薦給新手訓練家的寶可夢。可是一旦成長，脾氣就會變得粗暴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "从一开始就一直和人类生活。当训练家悲伤的时候，它会察觉到，不会离开对方的身边。",
+        "zhHant": "從過去開始就一直和人類生活。當訓練家感到悲傷的時候，牠會察覺到，並不會離開對方身邊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "随着成长，性格也会变得粗暴而有攻击性。因难以应付而丢弃它的训练家也不少。",
+        "zhHant": "在成長的過程中，性情會漸漸變得粗暴而有攻擊性。也有不少訓練家因為應付不了而遺棄牠。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "把脖子上的岩石蹭过来是感情深厚的证明。但是岩石很锋利，相当疼。",
+        "zhHant": "會用脖子上的岩石來磨蹭，代表彼此感情深厚。但因為岩石很銳利，所以會很痛。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "虽然很容易亲近，但是因为它喜欢乱咬，所以培育起来也很伤神。",
+        "zhHant": "非常容易親近，但是卻喜歡東咬西咬，所以如果要一直培育牠的話會相當費勁。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "将脖子上的岩石向地面发射，以此威吓对手。在对方畏缩的刹那发起袭击。",
+        "zhHant": "會將脖子上的岩石射向地面來威嚇對手，趁對手畏縮的時候發起襲擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "年幼时非常容易亲近。虽然长大后脾气变得粗暴，但绝不会忘记主人的恩情。",
+        "zhHant": "年幼時期非常容易親近。雖然長大後脾氣會變得粗暴，卻絕不會忘記主人的恩情。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "在长大之前会集体行动。一旦心情变差，就会开始用脖子上的岩石敲打地面。",
+        "zhHant": "在長大前總是集體行動。心情變差時會用脖子上的岩石開始敲打地面。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": null,
+  "eventDistributions": [
+    {
+      "eventId": "rockruff-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "抢先购入特典的特殊岩狗狗",
+      "levelText": "10",
+      "originalTrainer": "主角",
+      "games": "USUM",
+      "region": "所有版本",
+      "period": "2017年11月17日~2018年1月10日",
+      "details": "我行我素，欢乐时光、火焰牙US、雷电牙UM\n携带气势头带，只可进化成鬃岩狼人黄昏的样子",
+      "contextLabels": [
+        "岩石"
+      ],
+      "fields": [
+        "抢先购入特典的特殊岩狗狗",
+        "10",
+        "主角",
+        "USUM",
+        "所有版本",
+        "2017年11月17日~2018年1月10日",
+        "我行我素，欢乐时光、火焰牙US、雷电牙UM\n携带气势头带，只可进化成鬃岩狼人黄昏的样子"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "744Rockruff.png",
+    "744Rockruff Dream.png",
+    "744Rockruff Dream 1.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 45,
+      "attack": 65,
+      "defense": 40,
+      "specialAttack": 30,
+      "specialDefense": 40,
+      "speed": 60
+    },
+    "baseStatTotal": 280,
+    "abilityPool": [
+      "锐利目光",
+      "干劲",
+      "不屈之心"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "岩狗狗",
+    "sourceName": "0744-rockruff.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

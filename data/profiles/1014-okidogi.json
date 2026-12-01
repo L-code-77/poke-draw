@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "okidogi",
+  "nationalDex": 1014,
+  "pageTitle": "够赞狗",
+  "names": {
+    "zh": "夠讚狗",
+    "ja": "イイネイヌ",
+    "en": "Okidogi"
+  },
+  "category": "随从宝可梦",
+  "types": [
+    "poison",
+    "fighting"
+  ],
+  "typeNames": [
+    "毒",
+    "格斗"
+  ],
+  "heightM": 1.8,
+  "weightKg": 92.2,
+  "abilities": [
+    {
+      "name": "毒锁链",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "看门犬",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [],
+  "catchRate": 3,
+  "baseExperience": 278,
+  "eggCycles": 120,
+  "genderCode": 0,
+  "color": "黑",
+  "summary": "够赞狗、愿增猿和吉雉鸡被当做曾经守护过北上乡的英雄而备受村民喜爱，村民为表感谢之情还为它们建了石像。",
+  "baseStats": {
+    "values": {
+      "hp": 88,
+      "attack": 128,
+      "defense": 115,
+      "specialAttack": 58,
+      "specialDefense": 86,
+      "speed": 80
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 555
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "脖子上的毒素锁链刺激了全身的肌肉，让身体变得更为强壮。",
+        "zhHant": "脖子上的毒素鎖鏈刺激了全身的肌肉，使牠的身體變得壯碩。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "很容易失去冷静的粗暴家伙。会甩动脖子上的锁链击碎一切。",
+        "zhHant": "動不動就會怒火沖天的粗暴傢伙。會揮甩脖子的鎖鏈一股腦兒地擊碎東西。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "None",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "够赞狗",
+        "sprite": "1014Okidogi",
+        "types": [
+          "poison",
+          "fighting"
+        ],
+        "typeNames": [
+          "毒",
+          "格斗"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "1014Okidogi Dream.png",
+    "1014Okidogi Dream 1.png",
+    "1014Okidogi Dream 2.png",
+    "1014Okidogi Dream 3.png",
+    "1014Okidogi Dream 4.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 88,
+      "attack": 128,
+      "defense": 115,
+      "specialAttack": 58,
+      "specialDefense": 86,
+      "speed": 80
+    },
+    "baseStatTotal": 555,
+    "abilityPool": [
+      "毒锁链",
+      "看门犬"
+    ],
+    "speciesTags": [
+      "legendary"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "够赞狗",
+    "sourceName": "1014-okidogi.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

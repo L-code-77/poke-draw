@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "virizion",
+  "nationalDex": 640,
+  "pageTitle": "毕力吉翁",
+  "names": {
+    "zh": "毕力吉翁",
+    "ja": "ビリジオン",
+    "en": "Virizion"
+  },
+  "category": "草原宝可梦",
+  "types": [
+    "grass",
+    "fighting"
+  ],
+  "typeNames": [
+    "草",
+    "格斗"
+  ],
+  "heightM": 2,
+  "weightKg": 200,
+  "abilities": [
+    {
+      "name": "正义之心",
+      "slot": "first",
+      "slotName": "第一特性"
+    }
+  ],
+  "eggGroups": [
+    "未发现"
+  ],
+  "catchRate": 3,
+  "baseExperience": 261,
+  "eggCycles": 80,
+  "genderCode": 255,
+  "color": "绿",
+  "summary": "毕力吉翁是一种与羚羊和鹿相像的四足宝可梦，身体大部分为绿色。在其头部两侧各有一只末端钝而卷曲的角。它的口鼻部尖，一道黑色的纹路自其鼻一直延伸到头部后侧，面部、后腿以及身体暗面为白色。在其颈部两侧各有一片末端呈粉色的叶子，肩部有如草般茂盛的绒毛。背部有数丛尖尖的绒毛，并最终汇成了毕力吉翁的尾。小腿类似及膝长靴，并在膝部缀有粉色花纹，蹄呈黑色。",
+  "baseStats": {
+    "values": {
+      "hp": 91,
+      "attack": 90,
+      "defense": 72,
+      "specialAttack": 90,
+      "specialDefense": 129,
+      "speed": 108
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 580
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "为了保护伙伴而向人类发起战斗的宝可梦。作为传说流传于世。",
+        "zhHant": "為了守護夥伴而向人類發起戰鬥的寶可夢。作為傳說代代流傳。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "头上的角是锋利的刀刃。用旋风般的动作戏弄敌人，迅速切斩。",
+        "zhHant": "頭上的角有如鋒利的刀刃。用旋風般的動作戲弄敵人，同時迅速斬切。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "传说中，以敏捷的身手戏弄对手，保护宝可梦。",
+        "zhHant": "傳說中，牠會以輕快的動作戲弄對手，並保護寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "头上的角是锋利的刀刃。用旋风般的动作戏弄敌人，迅速切斩。",
+        "zhHant": "頭上的角有如鋒利的刀刃。用旋風般的動作戲弄敵人，同時迅速斬切。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "传说中，以敏捷的身手戏弄对手，保护宝可梦。",
+        "zhHant": "傳說中，牠會以輕快的動作戲弄對手，並保護寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "头上的角是锋利的刀刃。用旋风般的动作戏弄敌人，迅速切斩。",
+        "zhHant": "頭上的角有如鋒利的刀刃。用旋風般的動作戲弄敵人，同時迅速斬切。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "传说中，以敏捷的身手戏弄对手，保护宝可梦。",
+        "zhHant": "傳說中，牠會以輕快的動作戲弄對手，並保護寶可夢。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "与勾帕路翁和代拉基翁并肩保护合众地区宝可梦的传说一直流传至今。",
+        "zhHant": "與勾帕路翁和代拉基翁並肩保護合眾地區寶可夢的傳說一直流傳至今。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "以敏捷的身手像旋风一般将敌人玩弄于股掌之中，会用锋利的角毫不留情地切斩对手。",
+        "zhHant": "以敏捷的身手像旋風一般將敵人玩弄於股掌之中，會用鋒利的角毫不留情地斬斷對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "以敏捷的身手像旋风一般将敌人玩弄于股掌之中，会用锋利的角毫不留情地切斩对手。",
+        "zhHant": "以敏捷的身手像旋風一般將敵人玩弄於股掌之中，會用鋒利的角毫不留情地斬斷對手。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "None",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "毕力吉翁",
+        "sprite": "640Virizion",
+        "types": [
+          "grass",
+          "fighting"
+        ],
+        "typeNames": [
+          "草",
+          "格斗"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "640Virizion Dream.png",
+    "640Virizion Dream 1.png",
+    "640Virizion Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 91,
+      "attack": 90,
+      "defense": 72,
+      "specialAttack": 90,
+      "specialDefense": 129,
+      "speed": 108
+    },
+    "baseStatTotal": 580,
+    "abilityPool": [
+      "正义之心"
+    ],
+    "speciesTags": [
+      "legendary"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "毕力吉翁",
+    "sourceName": "0640-virizion.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

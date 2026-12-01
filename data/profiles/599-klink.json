@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "klink",
+  "nationalDex": 599,
+  "pageTitle": "齿轮儿",
+  "names": {
+    "zh": "齒輪兒",
+    "ja": "ギアル",
+    "en": "Klink"
+  },
+  "category": "齿轮宝可梦",
+  "types": [
+    "steel"
+  ],
+  "typeNames": [
+    "钢"
+  ],
+  "heightM": 0.3,
+  "weightKg": 21,
+  "abilities": [
+    {
+      "name": "正电",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "负电",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "恒净之躯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 130,
+  "baseExperience": 60,
+  "eggCycles": 20,
+  "genderCode": 255,
+  "color": "灰",
+  "summary": "齿轮儿由2个齿轮组成，每个齿轮上有6个锯齿，齿轮盘上有类似眼睛和嘴巴的图案。左边的齿轮顺时针旋转，右边的则是逆时针旋转。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 55,
+      "defense": 70,
+      "specialAttack": 45,
+      "specialDefense": 60,
+      "speed": 30
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 300
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "blackdex",
+      "text": {
+        "zhHans": "２个身体的组合是定好了的。和别的身体不会咬合会分离。",
+        "zhHant": "２個身體的組合是固定的。與其他的身體會因為無法咬合而分離。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "whitedex",
+      "text": {
+        "zhHans": "通过２个身体的咬合旋转，制造出用以生存的能量。",
+        "zhHant": "透過２個身體的咬合旋轉，製造出維繫生命的能量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "只有旋转两个固定组合的身体，才能产生能量。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "通过２个身体的咬合旋转，制造出用以生存的能量。",
+        "zhHant": "透過２個身體的咬合旋轉，製造出維繫生命的能量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "２个身体的组合是定好了的。和别的身体不会咬合会分离。",
+        "zhHant": "２個身體的組合是固定的。與其他的身體會因為無法咬合而分離。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "通过２个身体的咬合旋转，制造出用以生存的能量。",
+        "zhHant": "透過２個身體的咬合旋轉，製造出維繫生命的能量。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "２个身体的组合是定好了的。和别的身体不会咬合会分离。",
+        "zhHant": "２個身體的組合是固定的。與其他的身體會因為無法咬合而分離。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "２个身体比双胞胎还要亲近。要是换成别的齿轮儿。就没有办法好好咬合。",
+        "zhHant": "２個身體比雙胞胎還要親近。要是換成別的齒輪兒，就沒有辦法好好咬合。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "据说在很久以前，是看到了齿轮儿的人发明了齿轮的构造。",
+        "zhHant": "據說在很久以前，是看到了齒輪兒的人發明了齒輪的構造。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "齿轮儿",
+        "sprite": "599Klink",
+        "types": [
+          "steel"
+        ],
+        "typeNames": [
+          "钢"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "齿轮组",
+        "sprite": "600Klang",
+        "types": [
+          "steel"
+        ],
+        "typeNames": [
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 38,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "齿轮怪",
+        "sprite": "601Klinklang",
+        "types": [
+          "steel"
+        ],
+        "typeNames": [
+          "钢"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 49,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "599Klink Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 55,
+      "defense": 70,
+      "specialAttack": 45,
+      "specialDefense": 60,
+      "speed": 30
+    },
+    "baseStatTotal": 300,
+    "abilityPool": [
+      "正电",
+      "负电",
+      "恒净之躯"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "齿轮儿",
+    "sourceName": "0599-klink.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

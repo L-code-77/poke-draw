@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "overqwil",
+  "nationalDex": 904,
+  "pageTitle": "万针鱼",
+  "names": {
+    "zh": "万针鱼",
+    "ja": "ハリーマン",
+    "en": "Overqwil"
+  },
+  "category": "剑山宝可梦",
+  "types": [
+    "dark",
+    "poison"
+  ],
+  "typeNames": [
+    "恶",
+    "毒"
+  ],
+  "heightM": 2.5,
+  "weightKg": 60.5,
+  "abilities": [
+    {
+      "name": "毒刺",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "悠游自如",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "威吓",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "水中2"
+  ],
+  "catchRate": 45,
+  "baseExperience": null,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "黑",
+  "summary": "万针鱼身体上半部分为黑色，有少量紫色斑点，针尖、眼眶和嘴唇为紫色。下半部分则都为白色。万针鱼少部分刺非常长，大部分则比较短。牠的尾巴呈扁平状，内部为一个Q图案。",
+  "baseStats": {
+    "values": {
+      "hp": 85,
+      "attack": 115,
+      "defense": 95,
+      "specialAttack": 65,
+      "specialDefense": 65,
+      "speed": 85
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 510
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "身上如同枪尖般的针以及凶暴的性情使这种宝可梦得到了海鬼的外号。会吞下毒物作为自身粮食。",
+        "zhHant": "身上如同槍尖般的針以及凶暴的性情使這種寶可夢得到了海鬼的外號。會吞下毒物作為己身糧食。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "即使在睡着的时候，只要有会动的东西接近，毒针就会无意识地作出反应刺过去。",
+        "zhHant": "即使是在睡覺的時候，只要有會動的東西靠近，毒針就會反射性地刺向對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "个性凶悍，性情粗暴。毒针尖端呈锯齿状，被刺中时无法轻易拔出。",
+        "zhHant": "凶狠且性格粗暴。毒針的前端呈鋸齒狀，被刺中就無法輕易拔出來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "强化得又粗又长的毒针能够自行针对会动的东西发起攻击。",
+        "zhHant": "強化得又粗又長的毒針會擅自對會動的東西發動攻擊。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": null,
+  "eventDistributions": [],
+  "artworks": [
+    "904Overqwil Dream.png",
+    "904Overqwil Dream 1.png",
+    "904Overqwil Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 85,
+      "attack": 115,
+      "defense": 95,
+      "specialAttack": 65,
+      "specialDefense": 65,
+      "speed": 85
+    },
+    "baseStatTotal": 510,
+    "abilityPool": [
+      "毒刺",
+      "悠游自如",
+      "威吓"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "万针鱼",
+    "sourceName": "0904-overqwil.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,434 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "mr-mime",
+  "nationalDex": 122,
+  "pageTitle": "魔墙人偶",
+  "names": {
+    "zh": "魔牆人偶",
+    "ja": "バリヤード",
+    "en": "Mr. Mime"
+  },
+  "category": "屏障宝可梦",
+  "types": [
+    "psychic",
+    "fairy"
+  ],
+  "typeNames": [
+    "超能力",
+    "妖精"
+  ],
+  "heightM": 1.3,
+  "weightKg": 54.5,
+  "abilities": [
+    {
+      "name": "隔音",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "过滤",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "技术高手",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "人型"
+  ],
+  "catchRate": 45,
+  "baseExperience": 136,
+  "eggCycles": 25,
+  "genderCode": 127,
+  "color": "粉红",
+  "summary": "魔牆人偶长得有点像人类，双手较大在牠的五根指头上都长着一个吸盘，除了战斗以外，牠还是做家务的好帮手。它的行为举止如同默剧表演，外貌则与小丑无异。有很多学者认为，它大大的手掌是因为要表演默剧而发达起来的。伽勒尔魔墙人偶脸部多了一个黑色的鼻子，耳朵的形状像冰锥，双肩的球状物体为钴蓝，手掌较小像戴着一副白色手套，胸前有形如领带的蓝色冰晶状物体，鞋子较大类似踢踏舞鞋。",
+  "baseStats": {
+    "values": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 65,
+      "specialAttack": 100,
+      "specialDefense": 120,
+      "speed": 90
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 460
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": "擅长使人信以为真。据说以默剧形式制造的墙壁会真的出现。",
+        "zhHant": "擅長使人信以為真。據說牠以默劇形式製造的牆壁會真的出現。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "据说妨碍它表演默剧的话，会突然用巨大的手掌使出连环巴掌。"
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "擅长表演哑剧，一直都在练习。即使空无一物，也能让人觉得那里真的有东西存在。",
+        "zhHant": "擅長演默劇，隨時都在練習。即使眼前空無一物，也能讓人相信有東西在那裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "生来擅长哑剧。随着成长技术越来越娴熟，似乎连看不见的东西都能创造出来。"
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "从指尖发出不可思议的波动，使空气硬化作出真实的墙壁。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "从手指发出的神秘力量可以硬化周围的空气，制造出看不见的墙壁。",
+        "zhHant": "會用從手指發出的神秘力量硬化四周的空氣，製造出看不見的牆壁。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "默剧大师，能通过肢体动作让人相信在那里存在着无法被双眼看到的东西。让人信以为真的东西会真的出现。",
+        "zhHant": "能用肢體動作去表現看不見的東西，讓人相信它真的存在的默劇高手。被人信以為真的東西會真的出現。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": "擅长使人信以为真。据说以默剧形式制造的墙壁会真的出现。",
+        "zhHant": "擅長使人信以為真。據說牠以默劇形式製造的牆壁會真的出現。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "据说妨碍它表演默剧的话，会突然用巨大的手掌使出连环巴掌。。"
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "默剧大师，通过肢体动作展现出的墙壁会渐渐变成一面真正的墙壁。",
+        "zhHant": "默劇高手。透過肢體動作做出的牆壁，最後會變成真正的牆壁。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "从指尖发出的波动可以硬化空气制造墙壁。即便是强烈的攻击也能弹开。",
+        "zhHant": "從指尖發出的波動可以硬化空氣製造牆壁。即便是猛烈的攻擊也能彈開。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "微微挥动指尖让空气中的分子停止运动，做出看不见的墙壁。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "生来擅长哑剧。随着成长技术越来越娴熟，似乎连看不见的东西都能创造出来。"
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "从指尖发出不可思议的波动，使空气硬化作出真实的墙壁。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "微微挥动指尖让空气中的分子停止运动，做出看不见的墙壁。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "微微挥动指尖让空气中的分子停止运动，做出看不见的墙壁。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "从指尖发出的波动可以硬化空气制造墙壁。即便是强烈的攻击也能弹开。",
+        "zhHant": "從指尖發出的波動可以硬化空氣製造牆壁。即便是猛烈的攻擊也能彈開。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "擅长使人信以为真。据说以默剧形式制造的墙壁会真的出现。",
+        "zhHant": "擅長使人信以為真。據說牠以默劇形式製造的牆壁會真的出現。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "默剧大师，能通过肢体动作让人相信在那里存在着无法被双眼看到的东西。让人信以为真的东西会真的出现。",
+        "zhHant": "能用肢體動作去表現看不見的東西，讓人相信它真的存在的默劇高手。被人信以為真的東西會真的出現。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "有着非凡的默剧表演实力。在你看入迷的时候，不知不觉间就会出现一面真正的墙壁。",
+        "zhHant": "實力出神入化的默劇高手。當人們看牠的表演看到入神時，不知不覺間眼前會出現真正的牆壁。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "能通过默剧生成一道看不见的墙壁。如果不赞美它的话，连环巴掌就会向你袭来。",
+        "zhHant": "會用默劇製造出看不見的牆壁。如果不讚美牠的話，連環巴掌就會向你襲來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "擅长表演哑剧，一直都在练习。即使空无一物，也能让人觉得那里真的有东西存在。",
+        "zhHant": "擅長演默劇，隨時都在練習。即使眼前空無一物，也能讓人相信有東西在那裡。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "有很多学者认为，它大大的手掌是因为要表演默剧而发达起来的。",
+        "zhHant": "有很多學者認為牠大大的手掌是因為要表演默劇而發達起來的。",
+        "plain": "（伽勒尔的樣子）"
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "擅长表演默剧。用手指放出的波动制造墙壁，保护自己免于大多数攻击。",
+        "zhHant": "擅長表演默劇。用手指放出的波動製造牆壁，保護自己免於大多數的攻擊。",
+        "plain": "（伽勒尔的樣子）"
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "默剧大师，通过肢体动作展现出的墙壁会渐渐变成一面真正的墙壁。",
+        "zhHant": "默劇高手。透過肢體動作做出的牆壁，最後會變成真正的牆壁。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "从指尖发出的波动可以硬化空气制造墙壁。即便是强烈的攻击也能弹开。",
+        "zhHant": "從指尖發出的波動可以硬化空氣製造牆壁。即便是猛烈的攻擊也能彈開。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "行为举止如同默剧表演，外貌则与小丑无异。能从指尖发出气场，造出透明的墙壁。",
+        "zhHant": "行為舉止如同默劇表演，外貌則與小丑無異。能從指尖發出氣場，造出透明的牆壁。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "从手指发出的神秘力量可以硬化周围的空气，制造出看不见的墙壁。",
+        "zhHant": "會用從手指發出的神秘力量硬化四周的空氣，製造出看不見的牆壁。",
+        "plain": "（伽勒尔的样子）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Incense",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "魔尼尼",
+        "sprite": "439Mime Jr.",
+        "types": [
+          "psychic",
+          "fairy"
+        ],
+        "typeNames": [
+          "超能力",
+          "妖精"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "魔墙人偶",
+        "sprite": "122Mr. Mime",
+        "types": [
+          "psychic",
+          "fairy"
+        ],
+        "typeNames": [
+          "超能力",
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Move",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "mr-mime-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的魔墙人偶",
+      "levelText": "5",
+      "originalTrainer": "主角",
+      "games": "GSC",
+      "region": "美版",
+      "period": "2002年11月29日~2002年12月5日",
+      "details": "蛋，心之眼",
+      "contextLabels": [
+        "冰",
+        "超能力"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的魔墙人偶",
+        "5",
+        "主角",
+        "GSC",
+        "美版",
+        "2002年11月29日~2002年12月5日",
+        "蛋，心之眼"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "mr-mime-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "隐藏特性的伽勒尔魔墙人偶",
+      "levelText": "15",
+      "originalTrainer": "主角",
+      "games": "SWSH",
+      "region": "所有版本",
+      "period": "2020年5月22日~2020年5月29日",
+      "details": "冰冻之躯，伽勒尔的样子",
+      "contextLabels": [
+        "冰",
+        "超能力"
+      ],
+      "fields": [
+        "隐藏特性的伽勒尔魔墙人偶",
+        "15",
+        "主角",
+        "SWSH",
+        "所有版本",
+        "2020年5月22日~2020年5月29日",
+        "冰冻之躯，伽勒尔的样子"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "122Mr. Mime.png",
+    "122Mr. Mime-Galar.png",
+    "122Mr. Mime Dream.png",
+    "122Mr. Mime Dream 1.png",
+    "122Mr. Mime Dream 2.png",
+    "122Mr. Mime Dream 3.png",
+    "122Mr. Mime Dream 4.png",
+    "122Mr. Mime Dream 5.png",
+    "122Mr. Mime-Galar Dream.png",
+    "122Mr. Mime-Galar Dream 1.png",
+    "122Mr. Mime-Galar Dream 2.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 65,
+      "specialAttack": 100,
+      "specialDefense": 120,
+      "speed": 90
+    },
+    "baseStatTotal": 460,
+    "abilityPool": [
+      "隔音",
+      "过滤",
+      "技术高手"
+    ],
+    "speciesTags": [
+      "regional-form",
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "魔墙人偶",
+    "sourceName": "0122-mr-mime.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "zangoose",
+  "nationalDex": 335,
+  "pageTitle": "猫鼬斩",
+  "names": {
+    "zh": "猫鼬斩",
+    "ja": "ザングース",
+    "en": "Zangoose"
+  },
+  "category": "猫鼬宝可梦",
+  "types": [
+    "normal"
+  ],
+  "typeNames": [
+    "一般"
+  ],
+  "heightM": 1.3,
+  "weightKg": 40.3,
+  "abilities": [
+    {
+      "name": "免疫",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "中毒激升",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上"
+  ],
+  "catchRate": 90,
+  "baseExperience": 165,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "白",
+  "summary": "猫鼬斩外形像一只白色的大猫，身上有红色的花纹。前爪有两根较长的黑色利爪和一个红色指头，尾巴尖端分成三份。",
+  "baseStats": {
+    "values": {
+      "hp": 73,
+      "attack": 115,
+      "defense": 60,
+      "specialAttack": 60,
+      "specialDefense": 60,
+      "speed": 90
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 458
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "与宿敌饭匙蛇战斗的记忆已被刻入它体内的细胞中。会用敏捷的身手来躲避攻击。",
+        "zhHant": "身體的細胞裡被刻進了與宿敵飯匙蛇交戰的記憶。會以敏捷的身手閃避攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "平常用４只脚行动，但是愤怒时会用后脚站立并伸出前脚的爪子。从祖辈那时开始，饭匙蛇就是它的劲敌。",
+        "zhHant": "平時以４隻腳行動，發怒時會以後腳站立並亮出前腳的爪子。與飯匙蛇是祖先時代以來的勁敵關係。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "战斗的时候会用后脚站立起来，并且以前脚的锐利之爪来攻击。一旦遇到饭匙蛇时身体的毛就会竖起。"
+      }
+    },
+    {
+      "sourceCode": "frlgdex",
+      "text": {
+        "zhHans": "一遇上饭匙蛇，体毛就会竖立起来，并摆出攻击的架势。锐利的爪子是它最大的武器。",
+        "zhHant": "遇上飯匙蛇就會豎起體毛，擺出攻擊的架勢。銳利的爪子是最大的武器。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "好几个世代以来一直在与饭匙蛇战斗。锋利的爪子是它最强的武器。",
+        "zhHant": "世世代代與飯匙蛇交戰。鋒利的爪子是最大的武器。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "hgssdex",
+      "text": {
+        "zhHans": "只要闻到饭匙蛇的气味，全身的体毛就会竖立起来。会用锋利的爪子撕裂敌人。",
+        "zhHant": "只要聞到飯匙蛇的氣味，全身的體毛就會倒豎。會用鋒利的爪子撕裂敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "好几个世代以来一直在与饭匙蛇战斗。锋利的爪子是它最强的武器。",
+        "zhHant": "世世代代與飯匙蛇交戰。鋒利的爪子是最大的武器。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "与饭匙蛇是死对头。一旦遇到，就会立刻张开前脚的爪子来威吓对方。",
+        "zhHant": "和飯匙蛇是死對頭。一旦撞見彼此，就會立刻張開前腳的爪子來威嚇對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "好几个世代以来一直在与饭匙蛇战斗。锋利的爪子是它最强的武器。",
+        "zhHant": "世世代代與飯匙蛇交戰。鋒利的爪子是最大的武器。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "只要闻到饭匙蛇的气味，全身的体毛就会竖立起来。会用锋利的爪子撕裂敌人。",
+        "zhHant": "只要聞到飯匙蛇的氣味，全身的體毛就會倒豎。會用鋒利的爪子撕裂敵人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "与宿敌饭匙蛇战斗的记忆已被刻入它体内的细胞中。会用敏捷的身手来躲避攻击。",
+        "zhHant": "身體的細胞裡被刻進了與宿敵飯匙蛇交戰的記憶。會以敏捷的身手閃避攻擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "平常用４只脚行动，但是愤怒时会用后脚站立并伸出前脚的爪子。从祖辈那时开始，饭匙蛇就是它的劲敌。",
+        "zhHant": "平時以４隻腳行動，發怒時會以後腳站立並亮出前腳的爪子。與飯匙蛇是祖先時代以來的勁敵關係。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "好几个世代以来一直在与饭匙蛇战斗。锋利的爪子是它最强的武器。",
+        "zhHant": "世世代代與飯匙蛇交戰。鋒利的爪子是最大的武器。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "与饭匙蛇是死对头。一旦遇到，就会立刻张开前脚的爪子来威吓对方。",
+        "zhHant": "和飯匙蛇是死對頭。一旦撞見彼此，就會立刻張開前腳的爪子來威嚇對方。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "一遇上饭匙蛇，体毛就会竖立起来，并摆出攻击的架势。锐利的爪子是它最大的武器。",
+        "zhHant": "遇上飯匙蛇就會豎起體毛，擺出攻擊的架勢。銳利的爪子是最大的武器。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "只要闻到饭匙蛇的气味，全身的体毛就会竖立起来。会用锋利的爪子撕裂敌人。",
+        "zhHant": "只要聞到飯匙蛇的氣味，全身的體毛就會倒豎。會用鋒利的爪子撕裂敵人。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": null,
+    "stages": [
+      {
+        "stage": 1,
+        "name": "猫鼬斩",
+        "sprite": "335Zangoose",
+        "types": [
+          "normal"
+        ],
+        "typeNames": [
+          "一般"
+        ],
+        "evolutionMethod": null
+      }
+    ]
+  },
+  "eventDistributions": [
+    {
+      "eventId": "zangoose-gift-001",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "纽约ＰＣ的猫鼬斩",
+      "levelText": "18",
+      "originalTrainer": "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+      "games": "RS",
+      "region": "美版",
+      "period": "2003年12月25日",
+      "details": null,
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "纽约ＰＣ的猫鼬斩",
+        "18",
+        "PCNYa\nPCNYb\nPCNYc\nPCNYd",
+        "RS",
+        "美版",
+        "2003年12月25日"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    },
+    {
+      "eventId": "zangoose-gift-002",
+      "kind": "gift",
+      "kindName": "活动赠送",
+      "title": "收集更多宝可梦活动的猫鼬斩",
+      "levelText": "10",
+      "originalTrainer": "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+      "games": "RSEFRLG",
+      "region": "日版",
+      "period": "2006年3月21日~2006年4月9日",
+      "details": "雄性",
+      "contextLabels": [
+        "一般"
+      ],
+      "fields": [
+        "收集更多宝可梦活动的猫鼬斩",
+        "10",
+        "トウキョー，オーサカ，ナゴヤ\nフクオカ，ヨコハマ，サッポロ",
+        "RSEFRLG",
+        "日版",
+        "2006年3月21日~2006年4月9日",
+        "雄性"
+      ],
+      "cardPoolTags": [
+        "event-distribution",
+        "event-gift"
+      ]
+    }
+  ],
+  "artworks": [
+    "335Zangoose Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 73,
+      "attack": 115,
+      "defense": 60,
+      "specialAttack": 60,
+      "specialDefense": 60,
+      "speed": 90
+    },
+    "baseStatTotal": 458,
+    "abilityPool": [
+      "免疫",
+      "中毒激升"
+    ],
+    "speciesTags": [
+      "event-distribution"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "猫鼬斩",
+    "sourceName": "0335-zangoose.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

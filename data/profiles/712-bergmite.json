@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "bergmite",
+  "nationalDex": 712,
+  "pageTitle": "冰宝",
+  "names": {
+    "zh": "冰宝",
+    "ja": "カチコール",
+    "en": "Bergmite"
+  },
+  "category": "冰块宝可梦",
+  "types": [
+    "ice"
+  ],
+  "typeNames": [
+    "冰"
+  ],
+  "heightM": 1,
+  "weightKg": 99.5,
+  "abilities": [
+    {
+      "name": "我行我素",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "冰冻之躯",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "结实",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "怪兽",
+    "矿物"
+  ],
+  "catchRate": 255,
+  "baseExperience": 61,
+  "eggCycles": 20,
+  "genderCode": 127,
+  "color": "蓝",
+  "summary": "冰宝布满棱角，眼睛是紫色加黄色的，生有四肢。它戴着将大气中的水分冷冻后形成的冰盔来保护自己。",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 69,
+      "defense": 85,
+      "specialAttack": 32,
+      "specialDefense": 35,
+      "speed": 28
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 304
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "覆盖着身体的冰可以抵御敌人的攻击。即使被打破也能立即用冷气结起冰。",
+        "zhHant": "覆蓋身體的冰可以抵禦敵人的攻擊。即使被打破也可以瞬間再用寒氣製造出冰層。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "用零下１００度的冷气把敌人冰封起来。在被万年积雪覆盖的山里集结成群。",
+        "zhHant": "用零下１００度的寒氣冰封敵人。在覆蓋萬年白雪的山裡群聚而居。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "覆盖着身体的冰可以抵御敌人的攻击。即使被打破也能立即用冷气结起冰。",
+        "zhHant": "覆蓋身體的冰可以抵禦敵人的攻擊。即使被打破也可以瞬間再用寒氣製造出冰層。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "用零下１００度的冷气把敌人冰封起来。在被万年积雪覆盖的山里集结成群。",
+        "zhHant": "用零下１００度的寒氣冰封敵人。在覆蓋萬年白雪的山裡群聚而居。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Swdex",
+      "text": {
+        "zhHans": "用零下１００度的冷气冻住空气中的水分，用冰之装甲保护自身。",
+        "zhHant": "用零下１００度的冷氣凍住空氣中的水分，用冰之裝甲保護自身。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "Shdex",
+      "text": {
+        "zhHans": "栖息在极其寒冷的地域。会把自己的脚冻在冰岩怪的背上固定起来。",
+        "zhHant": "棲息在極其寒冷的地域。會把自己的腳凍在冰岩怪的背上固定起來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "栖息在万年积雪覆盖的山区。戴着将大气中的水分冷冻后形成的冰盔，借此保护自己。",
+        "zhHant": "棲息在萬年積雪覆蓋的山區。戴著將大氣中的水分冷凍後形成的冰盔，藉此保護自己。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "栖息在严寒的山岳地带。偶尔会乘坐在冰岩怪背上越过大海，更换居处。",
+        "zhHant": "棲息在嚴寒的山岳地帶，但偶爾會坐在冰岩怪的背上越過大海，換到其他地方住。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "会用零下１００度的寒气制冰来覆盖在身上保护自己。如果遇上凉脊龙就会大打出手。",
+        "zhHant": "會用零下１００度的寒氣製冰來覆蓋在身上保護自己。如果遇上涼脊龍就會大打出手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "zadex",
+      "text": {
+        "zhHans": "覆盖着身体的冰可以抵御敌人的攻击。即使被打破也能立即用冷气结起冰。",
+        "zhHant": "覆蓋身體的冰可以抵禦敵人的攻擊。即使被打破也可以瞬間再用寒氣製造出冰層。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "冰宝",
+        "sprite": "712Bergmite",
+        "types": [
+          "ice"
+        ],
+        "typeNames": [
+          "冰"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "冰岩怪",
+        "sprite": "713Avalugg",
+        "types": [
+          "ice"
+        ],
+        "typeNames": [
+          "冰"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 37,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "712Bergmite Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 69,
+      "defense": 85,
+      "specialAttack": 32,
+      "specialDefense": 35,
+      "speed": 28
+    },
+    "baseStatTotal": 304,
+    "abilityPool": [
+      "我行我素",
+      "冰冻之躯",
+      "结实"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "冰宝",
+    "sourceName": "0712-bergmite.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "granbull",
+  "nationalDex": 210,
+  "pageTitle": "布鲁皇",
+  "names": {
+    "zh": "布鲁皇",
+    "ja": "グランブル",
+    "en": "Granbull"
+  },
+  "category": "妖精宝可梦",
+  "types": [
+    "fairy"
+  ],
+  "typeNames": [
+    "妖精"
+  ],
+  "heightM": 1.4,
+  "weightKg": 48.7,
+  "abilities": [
+    {
+      "name": "威吓",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "飞毛腿",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "胆怯",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "陆上",
+    "妖精"
+  ],
+  "catchRate": 75,
+  "baseExperience": 178,
+  "eggCycles": 20,
+  "genderCode": 191,
+  "color": "紫",
+  "summary": "布鲁皇类似于{{wp|斗牛犬}}，全身以淡紫色为主，手腕、脖子处有黑色的条纹，下颚有重而巨大的犬齿，因为牙齿太大而一直倾斜着头。",
+  "baseStats": {
+    "values": {
+      "hp": 90,
+      "attack": 120,
+      "defense": 75,
+      "specialAttack": 60,
+      "specialDefense": 60,
+      "speed": 45
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 450
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "其实既胆小又怕事。遭到袭击时会拼命挥动手脚来试图赶走敌人。",
+        "zhHant": "其實既膽小又怯懦。一旦遭到襲擊，就會拼命揮舞手腳來試圖趕走對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "因为牙齿太大而一直倾斜着头，不过啃咬的力道十分厉害。"
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": "看到它张开大嘴，露出粗大的牙齿后，大多数宝可梦都会逃走。",
+        "zhHant": "當牠張開大嘴，露出粗壯的獠牙時，大多數的寶可夢都會逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "rsedex",
+      "text": {
+        "zhHans": "下颚十分发达的宝可梦。因为牙齿太重而歪着脖子。除非受到惊吓，否则不会到处乱咬。",
+        "zhHant": "下顎十分發達的寶可夢。因為獠牙太重而歪著脖子。除非受到驚嚇，否則不會胡亂咬人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "因为牙齿太大而一直倾斜着头，不过啃咬的力道十分厉害。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "其实既胆小又怕事。遭到袭击时会拼命挥动手脚来试图赶走敌人。",
+        "zhHant": "其實既膽小又怯懦。一旦遭到襲擊，就會拼命揮舞手腳來試圖趕走對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "dpptdex",
+      "text": {
+        "zhHans": "面相虽凶，内心却很胆小。然而一旦开始发怒，就会用大牙齿来反击。",
+        "zhHant": "長相兇狠但其實很膽小。然而一旦發起怒來，就會用巨大的獠牙來反擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "其实既胆小又怕事。遭到袭击时会拼命挥动手脚来试图赶走敌人。",
+        "zhHant": "其實既膽小又怯懦。一旦遭到襲擊，就會拼命揮舞手腳來試圖趕走對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "因为牙齿太大而一直倾斜着头，不过啃咬的力道十分厉害。"
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": "面相虽凶，内心却很胆小。然而一旦开始发怒，就会用大牙齿来反击。",
+        "zhHant": "長相兇狠但其實很膽小。然而一旦發起怒來，就會用巨大的獠牙來反擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": "面相虽凶，内心却很胆小。然而一旦开始发怒，就会用大牙齿来反击。",
+        "zhHant": "長相兇狠但其實很膽小。然而一旦發起怒來，就會用巨大的獠牙來反擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "面相虽凶，内心却很胆小。然而一旦开始发怒，就会用大牙齿来反击。",
+        "zhHant": "長相兇狠但其實很膽小。然而一旦發起怒來，就會用巨大的獠牙來反擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "看到它张开大嘴，露出粗大的牙齿后，大多数宝可梦都会逃走。",
+        "zhHant": "當牠張開大嘴，露出粗壯的獠牙時，大多數的寶可夢都會逃走。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "orasdex",
+      "text": {
+        "zhHans": "下颚十分发达的宝可梦。因为牙齿太重而歪着脖子。除非受到惊吓，否则不会到处乱咬。",
+        "zhHant": "下顎十分發達的寶可夢。因為獠牙太重而歪著脖子。除非受到驚嚇，否則不會胡亂咬人。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "发达的下颚和沉重的牙齿是它的武器。只要不惹怒它，很少会被咬到哦。",
+        "zhHant": "發達的下顎和沉重的牙齒是牠的武器。只要不惹牠生氣，就不太會咬人哦。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "比布鲁更加胆小。与外表之间的反差萌很受欢迎，在年轻女性中人气很高。",
+        "zhHant": "比布魯更加膽小。與外表之間的反差萌很受歡迎，在年輕女性中人氣很高。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "颚的力量很强，但不喜欢争斗，所以很少有展露的机会。",
+        "zhHant": "下顎的力量很強，但因為生性不喜歡鬥爭，所以很少有展露的機會。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "虽然深受年轻女性的欢迎，但它胆小怕事，内心柔弱，所以无法成为一条看门犬。",
+        "zhHant": "雖然很受年輕女性歡迎，但牠不但膽小而且個性纖細，以看門狗來說一點用都沒有。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bdspdex",
+      "text": {
+        "zhHans": "面相虽凶，内心却很胆小。然而一旦开始发怒，就会用大牙齿来反击。",
+        "zhHant": "長相兇狠但其實很膽小。然而一旦發起怒來，就會用巨大的獠牙來反擊。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "其实既胆小又怕事。遭到袭击时会拼命挥动手脚来试图赶走敌人。",
+        "zhHant": "其實既膽小又怯懦。一旦遭到襲擊，就會拼命揮舞手腳來試圖趕走對手。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "看到它张开大嘴，露出粗大的牙齿后，大多数宝可梦都会逃走。",
+        "zhHant": "當牠張開大嘴，露出粗壯的獠牙時，大多數的寶可夢都會逃走。",
+        "plain": null
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "布鲁",
+        "sprite": "209Snubbull",
+        "types": [
+          "fairy"
+        ],
+        "typeNames": [
+          "妖精"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "布鲁皇",
+        "sprite": "210Granbull",
+        "types": [
+          "fairy"
+        ],
+        "typeNames": [
+          "妖精"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 23,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "210Granbull Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 90,
+      "attack": 120,
+      "defense": 75,
+      "specialAttack": 60,
+      "specialDefense": 60,
+      "speed": 45
+    },
+    "baseStatTotal": 450,
+    "abilityPool": [
+      "威吓",
+      "飞毛腿",
+      "胆怯"
+    ],
+    "speciesTags": [],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "布鲁皇",
+    "sourceName": "0210-granbull.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}

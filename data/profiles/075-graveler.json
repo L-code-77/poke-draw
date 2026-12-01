@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "speciesId": "graveler",
+  "nationalDex": 75,
+  "pageTitle": "隆隆石",
+  "names": {
+    "zh": "隆隆石",
+    "ja": "ゴローン",
+    "en": "Graveler"
+  },
+  "category": "岩石宝可梦",
+  "types": [
+    "rock",
+    "ground"
+  ],
+  "typeNames": [
+    "岩石",
+    "地面"
+  ],
+  "heightM": 1,
+  "weightKg": 105,
+  "abilities": [
+    {
+      "name": "坚硬脑袋",
+      "slot": "first",
+      "slotName": "第一特性"
+    },
+    {
+      "name": "结实",
+      "slot": "second",
+      "slotName": "第二特性"
+    },
+    {
+      "name": "沙隐",
+      "slot": "hidden",
+      "slotName": "隐藏特性"
+    }
+  ],
+  "eggGroups": [
+    "矿物"
+  ],
+  "catchRate": 120,
+  "baseExperience": 134,
+  "eggCycles": 15,
+  "genderCode": 127,
+  "color": "褐",
+  "summary": "隆隆石是拥有石头外表的球状宝可梦。牠的皮肤呈灰色，比进化前更加坚硬且凹凸不平。隆隆石有四隻手臂，每只手脚有三根手指，並主要使用比較長的兩隻去舉起東西，用比較短的兩隻去防禦攻擊。此外，牠另有两只很短的脚。不过比起用脚走路，隆隆石更常蜷缩六肢，像球一样通过滚来移动。阿罗拉隆隆石的身体内掺杂了一些金色的矿物。此外，牠的眉毛和眼角旁都都长出了黑色的铁条，较长的两只手的前臂长有不少针状的黑色铁砂，每只手脚只有两根手指。",
+  "baseStats": {
+    "values": {
+      "hp": 55,
+      "attack": 95,
+      "defense": 115,
+      "specialAttack": 45,
+      "specialDefense": 45,
+      "speed": 35
+    },
+    "labels": {
+      "hp": "HP",
+      "attack": "攻击",
+      "defense": "防御",
+      "specialAttack": "特攻",
+      "specialDefense": "特防",
+      "speed": "速度"
+    },
+    "total": 390
+  },
+  "flavorTexts": [
+    {
+      "sourceCode": "redgreendex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在山的斜坡上走的话可以碰到隆隆岩滚过来。"
+      }
+    },
+    {
+      "sourceCode": "bluedex",
+      "text": {
+        "zhHans": "在斜坡上滚着移动。会不断压碎阻碍它前进的东西。",
+        "zhHant": "在斜坡上滾著移動。前進途中會不斷碾碎阻礙牠去路的東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "yellowdex",
+      "text": {
+        "zhHans": "常在山路上滚来滚去。滚动时从来不关心前面的路上都有什么。",
+        "zhHant": "經常在山路上滾動。滾動時從不會去理會前面的路上有什麼東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "golddex",
+      "text": {
+        "zhHans": "性格豪爽。从山上滚下来时，滚得身体到处缺损也毫不在意。",
+        "zhHant": "性格豪爽。從山上滾下來時，就算身體到處缺損也毫不在意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "silverdex",
+      "text": {
+        "zhHans": "因为走路很慢，所以靠滚来移动。途中遇到什么都不会在意。",
+        "zhHant": "因為走路也走不快，所以會翻滾來移動。途中有什麼牠都不在意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "crystaldex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在山道上滚着前进。速度太快的话，就会撞向巨大的岩石而停下来。"
+      }
+    },
+    {
+      "sourceCode": "rubydex",
+      "text": {
+        "zhHans": "是靠吃岩石成长的宝可梦。好像更喜欢吃长有苔藓的岩石。１天要吃掉１吨的岩石。",
+        "zhHant": "靠著吃岩石成長的寶可夢。好像比較愛吃長著苔蘚的岩石。每天要吃掉１噸的岩石。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sapphiredex",
+      "text": {
+        "zhHans": "在从山脚爬到山顶的过程中，会嘎嘣嘎嘣地吃自己非常爱吃的岩石。到达山顶后就会再滚下来。",
+        "zhHant": "在從山腳爬到山頂的過程中，會大快朵頤地吃自己最愛的岩石。到達山頂後就會再滾下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "emeralddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "会沿着陡坡从山上滚落而下。遇到挡住去路的大树或大岩石，就会撞击把牠撞倒，十分狂暴。"
+      }
+    },
+    {
+      "sourceCode": "firereddex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在山的斜坡上走的话可以碰到隆隆岩滚过来。"
+      }
+    },
+    {
+      "sourceCode": "leafgreendex",
+      "text": {
+        "zhHans": "在斜坡上滚着移动。会不断压碎阻碍它前进的东西。",
+        "zhHant": "在斜坡上滾著移動。前進途中會不斷碾碎阻礙牠去路的東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "diamonddex",
+      "text": {
+        "zhHans": "在险峻悬崖的半山腰有时可以找到几处横洞，这些洞就是隆隆石的住处。",
+        "zhHant": "如果在險峻懸崖的半山腰發現了多處洞窟，那就是隆隆石的巢穴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "pearldex",
+      "text": {
+        "zhHans": "从高处滚下来时，就算滚得身体到处缺损也毫不在意。１天要吃１吨重的岩石。",
+        "zhHant": "從高處滾下的過程中，就算身體到處缺損也毫不在意。１天會吃掉１噸的岩石。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "platinumdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在山路上滚着移动。带着气势无论什么寶可夢都很难停下牠。"
+      }
+    },
+    {
+      "sourceCode": "heartgolddex",
+      "text": {
+        "zhHans": "性格豪爽。从山上滚下来时，滚得身体到处缺损也毫不在意。",
+        "zhHant": "性格豪爽。從山上滾下來時，就算身體到處缺損也毫不在意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "soulsilverdex",
+      "text": {
+        "zhHans": "因为走路很慢，所以靠滚来移动。途中遇到什么都不会在意。",
+        "zhHant": "因為走路也走不快，所以會翻滾來移動。途中有什麼牠都不在意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "bwdex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在山路上滚着移动。带着气势无论什么寶可夢都很难停下牠。"
+      }
+    },
+    {
+      "sourceCode": "b2w2dex",
+      "text": {
+        "zhHans": null,
+        "zhHant": null,
+        "plain": "在山路上滚着移动。带着气势无论什么寶可夢都很难停下牠。"
+      }
+    },
+    {
+      "sourceCode": "xdex",
+      "text": {
+        "zhHans": "性格豪爽。从山上滚下来时，滚得身体到处缺损也毫不在意。",
+        "zhHant": "性格豪爽。從山上滾下來時，就算身體到處缺損也毫不在意。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ydex",
+      "text": {
+        "zhHans": "在斜坡上滚着移动。会不断压碎阻碍它前进的东西。",
+        "zhHant": "在斜坡上滾著移動。前進途中會不斷碾碎阻礙牠去路的東西。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "omegarubydex",
+      "text": {
+        "zhHans": "是靠吃岩石成长的宝可梦。好像更喜欢吃长有苔藓的岩石。１天要吃掉１吨的岩石。",
+        "zhHant": "靠著吃岩石成長的寶可夢。好像比較愛吃長著苔蘚的岩石。每天要吃掉１噸的岩石。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "alphasapphiredex",
+      "text": {
+        "zhHans": "在从山脚爬到山顶的过程中，会嘎嘣嘎嘣地吃自己非常爱吃的岩石。到达山顶后就会再滚下来。",
+        "zhHant": "在從山腳爬到山頂的過程中，會大快朵頤地吃自己最愛的岩石。到達山頂後就會再滾下來。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "sundex",
+      "text": {
+        "zhHans": "非常喜欢吃长有苔藓的岩石。发着嘎吱嘎吱的声音，１天吃１吨以上。",
+        "zhHant": "最喜歡的食物是長有青苔的岩石。吃的時候會發出咯吱咯吱的聲音，每天會吃１噸以上。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "moondex",
+      "text": {
+        "zhHans": "因腿脚笨拙而把身体蜷成一团翻滚着移动。蓄势而发的话，时速能超过１００千米。",
+        "zhHant": "因腿腳笨拙而把身體蜷成一團翻滾著移動。滾出勢頭來的話，時速能超過１００公里。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultrasundex",
+      "text": {
+        "zhHans": "会爬上山崖前往山顶。到达山顶后，会立刻沿着来时的山路滚下去。",
+        "zhHant": "會爬上山崖朝山頂前進，一到達山頂就會馬上沿著來時的山路滾下去。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "ultramoondex",
+      "text": {
+        "zhHans": "会从悬崖上滚下来移动。如果不慎落入河里，就会来个大爆炸以作最后挣扎。",
+        "zhHant": "藉著從山崖上滾落來移動。如果不小心掉進河裡，就會在最後掙扎時來個大爆炸。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "letsgodex",
+      "text": {
+        "zhHans": "常在山路上滚来滚去。滚动时从来不关心前面的路上都有什么。",
+        "zhHant": "經常在山路上滾動。滾動時從不會去理會前面的路上有什麼東西。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "bddex",
+      "text": {
+        "zhHans": "在险峻悬崖的半山腰有时可以找到几处横洞，这些洞就是隆隆石的住处。",
+        "zhHant": "如果在險峻懸崖的半山腰發現了多處洞窟，那就是隆隆石的巢穴。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "spdex",
+      "text": {
+        "zhHans": "从高处滚下来时，就算滚得身体到处缺损也毫不在意。１天要吃１吨重的岩石。",
+        "zhHant": "從高處滾下的過程中，就算身體到處缺損也毫不在意。１天會吃掉１噸的岩石。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "ladex",
+      "text": {
+        "zhHans": "以悬崖峭壁上的洞穴为巢，喜欢像落石般往下滚落，因此走在山路上时一定要小心头上。",
+        "zhHant": "以懸崖峭壁上的洞穴為巢，喜歡像落石般往下滾落，因此走在山路時一定要小心頭上。",
+        "plain": null
+      }
+    },
+    {
+      "sourceCode": "scdex",
+      "text": {
+        "zhHans": "因为走路很慢，所以靠滚来移动。途中遇到什么都不会在意。",
+        "zhHant": "因為走路也走不快，所以會翻滾來移動。途中有什麼牠都不在意。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    },
+    {
+      "sourceCode": "videx",
+      "text": {
+        "zhHans": "非常喜欢吃长有苔藓的岩石。发着嘎吱嘎吱的声音，１天吃１吨以上。",
+        "zhHant": "最喜歡的食物是長滿青苔的岩石。吃的時候會發出咯吱咯吱的聲音，每天會吃１噸以上。",
+        "plain": "（阿羅拉的樣子）"
+      }
+    }
+  ],
+  "evolution": {
+    "family": "Normal",
+    "stages": [
+      {
+        "stage": 1,
+        "name": "小拳石",
+        "sprite": "074Geodude",
+        "types": [
+          "rock",
+          "ground"
+        ],
+        "typeNames": [
+          "岩石",
+          "地面"
+        ],
+        "evolutionMethod": null
+      },
+      {
+        "stage": 2,
+        "name": "隆隆石",
+        "sprite": "075Graveler",
+        "types": [
+          "rock",
+          "ground"
+        ],
+        "typeNames": [
+          "岩石",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Level",
+          "level": 25,
+          "item": null,
+          "condition": null
+        }
+      },
+      {
+        "stage": 3,
+        "name": "隆隆岩",
+        "sprite": "076Golem",
+        "types": [
+          "rock",
+          "ground"
+        ],
+        "typeNames": [
+          "岩石",
+          "地面"
+        ],
+        "evolutionMethod": {
+          "type": "Trade",
+          "level": null,
+          "item": null,
+          "condition": null
+        }
+      }
+    ]
+  },
+  "eventDistributions": [],
+  "artworks": [
+    "075Graveler.png",
+    "075Graveler-Alola.png",
+    "075Graveler Dream.png",
+    "075Graveler Dream 1.png",
+    "075Graveler-Alola Dream.png"
+  ],
+  "rarityInputs": {
+    "baseStats": {
+      "hp": 55,
+      "attack": 95,
+      "defense": 115,
+      "specialAttack": 45,
+      "specialDefense": 45,
+      "speed": 35
+    },
+    "baseStatTotal": 390,
+    "abilityPool": [
+      "坚硬脑袋",
+      "结实",
+      "沙隐"
+    ],
+    "speciesTags": [
+      "regional-form"
+    ],
+    "rule": "Final card rarity combines species base potential, generated IVs, talent grade, and card variant."
+  },
+  "warnings": [],
+  "source": {
+    "site": "52poke",
+    "page": "隆隆石",
+    "sourceName": "0075-graveler.wikitext",
+    "fetchedAt": null,
+    "revisionId": null,
+    "revisionTimestamp": null
+  }
+}
