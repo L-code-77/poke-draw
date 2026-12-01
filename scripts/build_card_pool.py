@@ -384,9 +384,10 @@ def event_card(
         "ivPolicy": "fixed-event-values",
         "nature": event.get("nature"),
         "ability": event.get("ability"),
-        "shiny": event_is_shiny(event),
+        "shiny": False,
         "foil": False,
-        "shinySource": "scraped-event-record" if event_is_shiny(event) else None,
+        "sourceShinyRecord": event_is_shiny(event),
+        "shinySource": None,
         "heldItem": event.get("heldItem"),
         "pokeball": event.get("pokeball"),
         "moves": event.get("moves", []),
@@ -619,7 +620,8 @@ def main() -> int:
             "description": (
                 "Fixed event-gift cards. Values are copied from the event source "
                 "when available. Champions STHP/STAtk/STDef/STSpA/STSpD/STSp "
-                "fields are training points, not IVs."
+                "fields are training points, not IVs. Shiny and foil finishes "
+                "are resolved per draw; event gifts only roll the foil finish."
             ),
             "counts": {
                 "fixedEventCards": len(fixed_event_cards),

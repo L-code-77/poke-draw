@@ -1602,7 +1602,7 @@ function showInfoDialog(kind) {
           <div><span>普通随机</span><strong>985</strong></div>
           <div><span>活动记录</span><strong>1,416</strong></div>
         </div>
-        <p>普通宝可梦在抽中后会随机生成等级、六项个体值、努力值、性格、种族特性、异色与闪光卡面；传说与幻兽使用每项至少 24 的精英样本，并以 4V、5V、6V 分布结算稀有度；活动赠送保留来源固定数据。</p>
+        <p>普通宝可梦在抽中后会随机生成等级、六项个体值、合计 510 的努力值、性格、种族特性、异色与闪光卡面；传说与幻兽使用每项至少 24 的精英样本，并以 4V、5V、6V 分布结算稀有度；活动赠送保留来源固定数据。</p>
         <p>基础卡包始终可以开启。其他卡包来自等级奖励、固定稀有里程碑与每 10 分钟刷新的免费补给站。</p>
         <p class="dialog-source">来源站点：${escapeHtml(store.state.bootstrap.source.site)}。宝可梦图片从百科页面解析，经本地代理按需缓存，不使用自绘替代图。</p>
       </div>
@@ -1626,8 +1626,9 @@ function showInfoDialog(kind) {
             `;
           }).join("")}
         </div>
-        <p>等级范围 ${randomPolicy.level.minimum}-${randomPolicy.level.maximum}；六项个体值各自 ${randomPolicy.individualValues.minimumPerStat}-${randomPolicy.individualValues.maximumPerStat}；努力值总量 0-510，单项最多 252；性格和特性均从该宝可梦可用数据中随机选择。</p>
-        <p>活动固定卡显示 EVENT 分类，其来源没有公开的 IV/EV 会保持未知；Champions 的 ST 字段按能力点原样保存。</p>
+        <p>等级范围 ${randomPolicy.level.minimum}-${randomPolicy.level.maximum}；六项个体值各自 ${randomPolicy.individualValues.minimumPerStat}-${randomPolicy.individualValues.maximumPerStat}；六项努力值合计 ${randomPolicy.effortValues.total}，单项最多 ${randomPolicy.effortValues.maximumPerStat}；性格和特性均从该宝可梦可用数据中随机选择。</p>
+        <p>HP 能力值 = ⌊(种族值 × 2 + 个体值 + ⌊努力值 ÷ 4⌋) × 等级 ÷ 100⌋ + 10 + 等级；其他能力值 = (⌊(种族值 × 2 + 个体值 + ⌊努力值 ÷ 4⌋) × 等级 ÷ 100⌋ + 5) × 性格修正。</p>
+        <p>活动固定卡显示 EVENT 分类，其来源没有公开的 IV/EV 会保持未知；Champions 的 ST 字段按能力点原样保存。活动赠送不生成异色，闪光卡面单独判定。</p>
         <div class="xp-rule-list">
           ${Object.entries(store.state.bootstrap.progression.xpByRarity).map(([code, xp]) => `
             <span style="--rarity:${rarityMeta(code).accent}"><b>${escapeHtml(code)}</b>+${formatNumber(xp)} XP</span>

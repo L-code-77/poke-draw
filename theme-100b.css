@@ -1635,6 +1635,29 @@ body::after {
   border-color: var(--line);
 }
 
+.trophy-overview {
+  border-color: rgba(126, 98, 48, .28);
+  background: rgba(255, 252, 244, .92);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .78);
+}
+
+.overview-stat {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, .7), rgba(246, 238, 222, .64));
+}
+
+.overview-stat span {
+  color: #5d5243;
+  font-weight: 800;
+  letter-spacing: .08em;
+}
+
+.overview-stat strong {
+  color: #211d1a;
+  font-weight: 800;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, .8);
+}
+
 .dialog {
   color: var(--ink);
 }
@@ -2365,6 +2388,11 @@ body {
     left: 12px;
     max-width: none;
     text-align: center;
+    transform: translateY(12px);
+  }
+
+  .toast.is-visible {
+    transform: translateY(0);
   }
 }
 

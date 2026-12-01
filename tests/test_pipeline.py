@@ -8,11 +8,15 @@ from pathlib import Path
 from scripts.card_rules import (
     HIGH_IV_SPECIMEN_POLICY,
     RARITY_BANDS,
+    RANDOM_SPECIMEN_POLICY,
+    VARIANT_POLICY,
     calculate_rarity,
     calculate_final_stats,
     find_nature,
     generate_high_iv_specimen,
     generate_random_specimen,
+    normalize_effort_values,
+    random_effort_values,
 )
 from scripts.build_card_pool import MYTHICAL_VARIANTS, mythical_policies
 from scripts.build_mega_evolutions import parse_mega_manifest
@@ -41,7 +45,11 @@ class WikitextParserTests(unittest.TestCase):
         )
         self.assertEqual(
             home_shiny_titles(6, "mega-x", "MX"),
-            ["HOME_006MX_s.png"],
+            ["HOME_006MX_s.png", "Spr_9l_0006MX_s.png"],
+        )
+        self.assertEqual(
+            home_shiny_titles(670, "mega", "M"),
+            ["HOME_670M_s.png", "Spr_9l_0670M_s.png"],
         )
 
     def test_mega_manifest_keeps_each_branch_and_ignores_base_artwork(self) -> None:
@@ -328,8 +336,9 @@ class WikitextParserTests(unittest.TestCase):
         self.assertGreaterEqual(specimen["level"], 36)
         self.assertLessEqual(specimen["level"], 100)
         self.assertTrue(all(0 <= value <= 31 for value in specimen["ivs"].values()))
-        self.assertLessEqual(sum(specimen["evs"].values()), 510)
-        self.assertTrue(all(value % 4 == 0 for value in specimen["evs"].values()))
+        self.assertEqual(sum(specimen["evs"].values()), 510)
+        self.assertTrue(all(0 <= value <= 252 for value in specimen["evs"].values()))
+        self.assertTrue(all(value % 4 in {0, 2} for value in specimen["evs"].values()))
         self.assertIn(specimen["rarity"], {band["code"] for band in RARITY_BANDS})
         self.assertEqual(
             specimen["finalStatTotal"],
@@ -342,6 +351,42 @@ class WikitextParserTests(unittest.TestCase):
         })
         self.assertIsInstance(specimen["shiny"], bool)
         self.assertIsInstance(specimen["foil"], bool)
+
+    def test_effort_values_always_total_exactly_510(self) -> None:
+        self.assertEqual(
+            RANDOM_SPECIMEN_POLICY["effortValues"]["total"],
+            510,
+        )
+        for seed in range(256):
+            evs = random_effort_values(random.Random(seed))
+            self.assertEqual(sum(evs.values()), 510)
+            self.assertTrue(all(0 <= value <= 252 for value in evs.values()))
+
+        legacy = {
+            "hp": 84,
+            "attack": 84,
+            "defense": 84,
+            "specialAttack": 84,
+            "specialDefense": 84,
+            "speed": 84,
+        }
+        normalized = normalize_effort_values(legacy)
+        self.assertEqual(sum(normalized.values()), 510)
+        self.assertEqual(normalized, normalize_effort_values(normalized))
+
+    def test_variant_rates_use_one_percent_and_event_gifts_skip_shiny(self) -> None:
+        self.assertEqual(
+            VARIANT_POLICY["rates"]["standard"],
+            {"shiny": 0.01, "foil": 0.01},
+        )
+        self.assertEqual(
+            VARIANT_POLICY["rates"]["elite"],
+            {"shiny": 0.01, "foil": 0.01},
+        )
+        self.assertEqual(
+            VARIANT_POLICY["rates"]["eventGift"],
+            {"shiny": 0.0, "foil": 0.01},
+        )
 
     def test_shiny_and_foil_are_independent_rarity_variants(self) -> None:
         base_stats = {

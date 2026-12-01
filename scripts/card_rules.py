@@ -109,12 +109,13 @@ RARITY_BANDS = (
 )
 
 RARITY_POLICY = {
-    "version": "potential-variant-v3",
+    "version": "potential-variant-v4",
     "description": (
         "Level, individual values, effort values, computed final stats, shiny "
         "coloring, and foil card finish produce a 0-100 potential score. "
         "Perfect IV count caps ordinary cards, while shiny and foil variants "
-        "receive rarity allowances and minimum variant floors."
+        "receive rarity allowances and minimum variant floors. Every newly "
+        "generated random specimen uses exactly 510 effort-value points."
     ),
     "scoreFormula": {
         "level": 0.30,
@@ -139,12 +140,16 @@ VARIANT_POLICY = {
     "version": "variant-finish-v1",
     "rates": {
         "standard": {
-            "shiny": 0.015,
-            "foil": 0.16,
+            "shiny": 0.01,
+            "foil": 0.01,
         },
         "elite": {
-            "shiny": 0.0625,
-            "foil": 0.42,
+            "shiny": 0.01,
+            "foil": 0.01,
+        },
+        "eventGift": {
+            "shiny": 0.0,
+            "foil": 0.01,
         },
     },
     "rarity": {
@@ -176,9 +181,9 @@ RANDOM_SPECIMEN_POLICY = {
         "distribution": "uniform-independent",
     },
     "effortValues": {
-        "minimumTotal": 0,
-        "maximumTotal": 510,
-        "step": 4,
+        "total": 510,
+        "allocationStep": 4,
+        "remainder": 2,
         "maximumPerStat": 252,
     },
     "nature": "random-from-standard-25",
@@ -333,15 +338,78 @@ def roll_finish_variants(
 
 
 def random_effort_values(rng: random.Random) -> dict[str, int]:
-    budget = rng.randrange(0, 128) * 4
+    total = int(RANDOM_SPECIMEN_POLICY["effortValues"]["total"])
+    maximum = int(RANDOM_SPECIMEN_POLICY["effortValues"]["maximumPerStat"])
+    step = int(RANDOM_SPECIMEN_POLICY["effortValues"]["allocationStep"])
     values = {key: 0 for key in STAT_KEYS}
-    units = budget // 4
-    while units > 0:
-        candidates = [key for key in STAT_KEYS if values[key] < 252]
+    remaining = total
+    while remaining >= step:
+        candidates = [
+            key for key in STAT_KEYS if values[key] + step <= maximum
+        ]
+        if not candidates:
+            break
         key = rng.choice(candidates)
-        values[key] += 4
-        units -= 1
+        values[key] += step
+        remaining -= step
+    if remaining > 0:
+        candidates = [
+            key for key in STAT_KEYS if values[key] + remaining <= maximum
+        ]
+        if not candidates:
+            raise ValueError("Unable to allocate the remaining effort values")
+        values[rng.choice(candidates)] += remaining
     return values
+
+
+def normalize_effort_values(
+    values: dict[str, Any],
+    *,
+    total: int = 510,
+) -> dict[str, int]:
+    """Preserve legal EVs where possible and normalize their total."""
+    normalized = validate_stat_map(values, "evs")
+    maximum = int(RANDOM_SPECIMEN_POLICY["effortValues"]["maximumPerStat"])
+    if not 0 <= total <= 510:
+        raise ValueError("EV total must be between 0 and 510")
+    if any(value < 0 or value > maximum for value in normalized.values()):
+        raise ValueError(f"evs values must be between 0 and {maximum}")
+
+    current = sum(normalized.values())
+    if current > total:
+        remaining = current - total
+        for key in sorted(
+            STAT_KEYS,
+            key=lambda stat: (-normalized[stat], STAT_KEYS.index(stat)),
+        ):
+            if remaining == 0:
+                break
+            reduction = min(normalized[key], remaining)
+            normalized[key] -= reduction
+            remaining -= reduction
+    elif current < total:
+        remaining = total - current
+        while remaining > 0:
+            candidates = [
+                key for key in STAT_KEYS if normalized[key] < maximum
+            ]
+            if not candidates:
+                raise ValueError("Unable to normalize effort values")
+            key = min(
+                candidates,
+                key=lambda stat: (normalized[stat], STAT_KEYS.index(stat)),
+            )
+            addition = min(
+                int(RANDOM_SPECIMEN_POLICY["effortValues"]["allocationStep"]),
+                remaining,
+                maximum - normalized[key],
+            )
+            normalized[key] += addition
+            remaining -= addition
+
+    if sum(normalized.values()) != total:
+        raise ValueError("Unable to normalize the effort-value total")
+    return normalized
 
 
 def generate_random_specimen(

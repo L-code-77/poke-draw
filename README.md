@@ -112,10 +112,10 @@ node --check icons.js
 
 预期结果：
 
-- `38 passed`
+- `43 passed`
 - 数据校验 `valid: true`、`errors: 0`
 - 普通图 `1178/1178`
-- 异色图 `1177/1178`，仅缺少 `floette-mega`
+- 异色图 `1178/1178`
 
 ## 项目结构
 

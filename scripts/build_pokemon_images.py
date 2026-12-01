@@ -165,7 +165,10 @@ def home_shiny_titles(
 ) -> list[str]:
     if home_form_code is not None:
         suffix = home_form_code.strip().upper()
-        return [f"HOME_{national_dex:03d}{suffix}_s.png"]
+        return [
+            f"HOME_{national_dex:03d}{suffix}_s.png",
+            f"Spr_9l_{national_dex:04d}{suffix}_s.png",
+        ]
     suffix = SHINY_HOME_SUFFIXES.get(form_code)
     if suffix is None:
         return []
@@ -373,13 +376,18 @@ def build_index(data_dir: Path) -> dict[str, Any]:
                 shiny = info
                 break
         if shiny:
+            shiny_source = (
+                "52poke-home-shiny"
+                if shiny["title"].startswith("HOME ")
+                else "52poke-shiny-sprite"
+            )
             record["shiny"] = {
                 "title": shiny["title"],
                 "url": shiny["url"],
                 "thumbUrl": shiny["url"],
                 "width": shiny.get("width"),
                 "height": shiny.get("height"),
-                "source": "52poke-home-shiny",
+                "source": shiny_source,
             }
         else:
             shiny_missing.append(species_id)
@@ -393,7 +401,7 @@ def build_index(data_dir: Path) -> dict[str, Any]:
             "api": API_URL,
             "note": (
                 "Standard artwork is resolved from 52poke species pages; shiny "
-                "artwork uses 52poke HOME_*_s.png media files."
+                "artwork uses 52poke HOME or Legends sprite media files."
             ),
         },
         "counts": {

@@ -34,9 +34,13 @@ from scripts.card_rules import (
     RARITY_POLICY,
     RANDOM_SPECIMEN_POLICY,
     STAT_KEYS,
+    VARIANT_POLICY,
+    calculate_final_stats,
     calculate_rarity,
     generate_high_iv_specimen,
     generate_random_specimen,
+    normalize_effort_values,
+    roll_finish_variants,
 )
 
 
@@ -702,30 +706,75 @@ class GameDatabase:
                 card = json.loads(row["card_json"])
             except (TypeError, json.JSONDecodeError):
                 continue
-            if card.get("generationPolicy") not in {
+            policy = card.get("generationPolicy")
+            if policy == "fixed-event-gift":
+                # Event gifts can roll the foil finish per draw, but never shiny art.
+                shiny_changed = bool(card.get("shiny")) or bool(card.get("shinyHue"))
+                if shiny_changed:
+                    card["shiny"] = False
+                    card["shinyHue"] = 0
+                    connection.execute(
+                        """
+                        UPDATE collection
+                        SET card_json = ?
+                        WHERE instance_id = ?
+                        """,
+                        (
+                            json.dumps(card, ensure_ascii=False),
+                            row["instance_id"],
+                        ),
+                    )
+                    updated += 1
+                continue
+            if policy not in {
                 "random-species",
                 "random-event-encounter",
             }:
                 continue
             try:
-                score, rarity = calculate_rarity(
-                    int(card["level"]),
+                level = int(card["level"])
+                evs = normalize_effort_values(card["evs"])
+                base_stats = (
+                    card.get("baseStats")
+                    or self.app_data.base_stats_for(card["speciesId"])
+                )
+                final_stats = calculate_final_stats(
+                    base_stats,
+                    level,
                     card["ivs"],
-                    card["evs"],
-                    card["finalStats"],
+                    evs,
+                    card["nature"],
+                )
+                score, rarity = calculate_rarity(
+                    level,
+                    card["ivs"],
+                    evs,
+                    final_stats,
                     shiny=bool(card.get("shiny")),
                     foil=bool(card.get("foil")),
                 )
             except (KeyError, TypeError, ValueError):
                 continue
+            specimen_changed = (
+                evs != card.get("evs")
+                or final_stats != card.get("finalStats")
+                or card.get("evTotal") != sum(evs.values())
+                or card.get("finalStatTotal") != sum(final_stats.values())
+            )
             if (
                 row["rarity"] == rarity["code"]
                 and card.get("rarity") == rarity["code"]
                 and card.get("rarityPolicyVersion") == RARITY_POLICY["version"]
+                and not specimen_changed
             ):
                 continue
             card.update(
                 {
+                    "evs": evs,
+                    "evTotal": sum(evs.values()),
+                    "finalStats": final_stats,
+                    "finalStatTotal": sum(final_stats.values()),
+                    "potentialScore": score,
                     "rarity": rarity["code"],
                     "rarityName": rarity["name"],
                     "rarityRank": rarity["rank"],
@@ -735,8 +784,6 @@ class GameDatabase:
                     "foil": bool(card.get("foil")),
                 }
             )
-            if card.get("potentialScore") is None:
-                card["potentialScore"] = score
             connection.execute(
                 """
                 UPDATE collection
@@ -1084,8 +1131,15 @@ class GameDatabase:
         rarity_counts = {code: 0 for code in [*RARITY_ORDER, "EVENT"]}
         type_counts = {code: 0 for code in TYPE_NAMES}
         region_counts: dict[str, int] = {}
+        region_ids: set[str] = set()
         species_ids: set[str] = set()
         favorites = 0
+        shiny_count = 0
+        foil_count = 0
+        legendary_count = 0
+        mythical_count = 0
+        mega_count = 0
+        perfect_iv_count = 0
         best: tuple[float, str] | None = None
         for row in rows:
             card = json.loads(row["card_json"])
@@ -1093,20 +1147,50 @@ class GameDatabase:
             rarity_counts[rarity] = rarity_counts.get(rarity, 0) + 1
             species_ids.add(row["species_id"])
             for type_id in card.get("types", []):
-                type_counts[type_id] = type_counts.get(type_id, 0) + 1
-            region = card.get("region")
+                if type_id in type_counts:
+                    type_counts[type_id] += 1
+            region = card.get("primaryRegion") or card.get("region")
+            region_id = card.get("primaryRegionId")
             if region:
                 region_counts[region] = region_counts.get(region, 0) + 1
+            if region_id:
+                region_ids.add(region_id)
             if row["favorite"]:
                 favorites += 1
+            if card.get("shiny"):
+                shiny_count += 1
+            if card.get("foil"):
+                foil_count += 1
+            if int(card.get("perfectIVCount") or 0) == 6:
+                perfect_iv_count += 1
+            tags = set(card.get("tagCodes") or card.get("tags") or [])
+            if "legendary" in tags:
+                legendary_count += 1
+            if "mythical" in tags:
+                mythical_count += 1
+            if card.get("isMegaEvolution"):
+                mega_count += 1
             rank = rarity_rank(rarity)
             if rank is not None and (best is None or rank > best[0]):
                 best = (rank, rarity)
+        user_row = connection.execute(
+            "SELECT level FROM users WHERE id = ?",
+            (user_id,),
+        ).fetchone()
         return {
             "totalPulls": int(total_pulls_row["total"]),
             "totalCards": len(rows),
             "uniqueSpecies": len(species_ids),
             "favoriteCount": favorites,
+            "shinyCount": shiny_count,
+            "foilCount": foil_count,
+            "legendaryCount": legendary_count,
+            "mythicalCount": mythical_count,
+            "megaCount": mega_count,
+            "perfectIVCount": perfect_iv_count,
+            "trainerLevel": int(user_row["level"]) if user_row else 1,
+            "typeVariety": sum(count > 0 for count in type_counts.values()),
+            "regionVariety": len(region_ids),
             "bestRarity": best[1] if best else None,
             "rarityCounts": rarity_counts,
             "typeCounts": type_counts,
@@ -1115,36 +1199,202 @@ class GameDatabase:
 
     def trophy_payload(self, stats: dict[str, Any]) -> list[dict[str, Any]]:
         definitions = [
-            ("first", "初次相遇", "打开第一包卡牌。", "spark", stats["totalPulls"]),
-            ("kanto", "关都旅人", "发现 10 只来自关都的伙伴。", "map", stats["regionCounts"].get("关都", 0)),
-            ("fire", "火之意志", "收集 5 张火属性卡牌。", "bolt", stats["typeCounts"].get("fire", 0)),
-            ("flying", "天空守望者", "收集 3 张飞行属性卡牌。", "star", stats["typeCounts"].get("flying", 0)),
-            ("shiny", "闪耀时刻", "获得任意 SR 或更高稀有度卡牌。", "star", sum(stats["rarityCounts"].get(code, 0) for code in RARITY_ORDER[2:])),
-            ("legend", "传说猎手", "获得任意 SSR 或更高稀有度卡牌。", "crown", sum(stats["rarityCounts"].get(code, 0) for code in RARITY_ORDER[3:])),
-            ("rainbow", "彩虹尽头", "获得一张 PR 完美稀有卡牌。", "rainbow", stats["rarityCounts"].get("PR", 0)),
-            ("collector", "真正的收藏家", "发现 50 种不同的伙伴。", "collection", stats["uniqueSpecies"]),
+            (
+                "first",
+                "初次相遇",
+                "开启第一包卡牌。",
+                "spark",
+                stats["totalPulls"],
+                1,
+            ),
+            (
+                "card-25",
+                "卡册新页",
+                "累计收藏 25 张卡牌。",
+                "stack",
+                stats["totalCards"],
+                25,
+            ),
+            (
+                "card-100",
+                "百卡旅人",
+                "累计收藏 100 张卡牌。",
+                "collection",
+                stats["totalCards"],
+                100,
+            ),
+            (
+                "pull-50",
+                "开包熟手",
+                "累计开启 50 次卡包。",
+                "sparkles",
+                stats["totalPulls"],
+                50,
+            ),
+            (
+                "species-50",
+                "五十种相遇",
+                "发现 50 种不同的宝可梦。",
+                "collection",
+                stats["uniqueSpecies"],
+                50,
+            ),
+            (
+                "species-250",
+                "生态调查员",
+                "发现 250 种不同的宝可梦。",
+                "map",
+                stats["uniqueSpecies"],
+                250,
+            ),
+            (
+                "type-spectrum",
+                "万色光谱",
+                "在收藏中集齐 10 种属性。",
+                "rainbow",
+                stats["typeVariety"],
+                10,
+            ),
+            (
+                "fire-10",
+                "火之意志",
+                "收集 10 张火属性卡牌。",
+                "bolt",
+                stats["typeCounts"].get("fire", 0),
+                10,
+            ),
+            (
+                "water-10",
+                "潮汐共鸣",
+                "收集 10 张水属性卡牌。",
+                "drop",
+                stats["typeCounts"].get("water", 0),
+                10,
+            ),
+            (
+                "kanto-10",
+                "关都旅人",
+                "收集 10 张来自关都的卡牌。",
+                "map",
+                stats["regionCounts"].get("关都", 0),
+                10,
+            ),
+            (
+                "region-5",
+                "九域足迹",
+                "在 5 个地区留下收藏记录。",
+                "map",
+                stats["regionVariety"],
+                5,
+            ),
+            (
+                "sr-first",
+                "闪耀时刻",
+                "获得任意 SR 或更高稀有度卡牌。",
+                "star",
+                sum(stats["rarityCounts"].get(code, 0) for code in RARITY_ORDER[2:]),
+                1,
+            ),
+            (
+                "ssr-first",
+                "传说猎手",
+                "获得任意 SSR 或更高稀有度卡牌。",
+                "crown",
+                sum(stats["rarityCounts"].get(code, 0) for code in RARITY_ORDER[3:]),
+                1,
+            ),
+            (
+                "pr-first",
+                "彩虹尽头",
+                "获得一张 PR 完美稀有卡牌。",
+                "rainbow",
+                stats["rarityCounts"].get("PR", 0),
+                1,
+            ),
+            (
+                "shiny-first",
+                "异色邂逅",
+                "获得第一张真实异色卡牌。",
+                "sparkles",
+                stats["shinyCount"],
+                1,
+            ),
+            (
+                "foil-first",
+                "镜面收藏",
+                "获得第一张闪光卡面卡牌。",
+                "star",
+                stats["foilCount"],
+                1,
+            ),
+            (
+                "legendary-first",
+                "传说见证",
+                "收藏任意传说宝可梦。",
+                "crown",
+                stats["legendaryCount"],
+                1,
+            ),
+            (
+                "mythical-first",
+                "幻之来客",
+                "收藏任意幻之宝可梦。",
+                "spark",
+                stats["mythicalCount"],
+                1,
+            ),
+            (
+                "event-first",
+                "活动来宾",
+                "收藏任意活动赠送卡牌。",
+                "gift",
+                stats["rarityCounts"].get("EVENT", 0),
+                1,
+            ),
+            (
+                "mega-first",
+                "超越进化",
+                "收藏任意超级进化卡牌。",
+                "bolt",
+                stats["megaCount"],
+                1,
+            ),
+            (
+                "six-v",
+                "六维圆满",
+                "获得一张六项个体值全满的卡牌。",
+                "star",
+                stats["perfectIVCount"],
+                1,
+            ),
+            (
+                "favorite-5",
+                "心动收藏",
+                "将 5 张卡牌加入特别收藏。",
+                "sparkles",
+                stats["favoriteCount"],
+                5,
+            ),
+            (
+                "level-10",
+                "十级训练家",
+                "将训练家等级提升到 10 级。",
+                "trophy",
+                stats["trainerLevel"],
+                10,
+            ),
         ]
-        targets = {
-            "first": 1,
-            "kanto": 10,
-            "fire": 5,
-            "flying": 3,
-            "shiny": 1,
-            "legend": 1,
-            "rainbow": 1,
-            "collector": 50,
-        }
         return [
             {
                 "id": trophy_id,
                 "name": name,
                 "description": description,
                 "icon": icon,
-                "progress": min(value, targets[trophy_id]),
-                "target": targets[trophy_id],
-                "unlocked": value >= targets[trophy_id],
+                "progress": min(value, target),
+                "target": target,
+                "unlocked": value >= target,
             }
-            for trophy_id, name, description, icon, value in definitions
+            for trophy_id, name, description, icon, value, target in definitions
         ]
 
     def collection_payload(self, row: sqlite3.Row) -> dict[str, Any]:
@@ -1268,8 +1518,9 @@ class GameDatabase:
                 payload[key] = card.get(key)
             payload["natureName"] = card.get("nature")
             payload["abilityName"] = card.get("ability")
-            payload["shiny"] = bool(card.get("shiny"))
-            payload["foil"] = bool(card.get("foil"))
+            payload["shiny"] = bool((specimen or {}).get("shiny"))
+            payload["foil"] = bool((specimen or {}).get("foil"))
+            payload["shinyHue"] = int((specimen or {}).get("shinyHue", 0))
         else:
             payload["natureName"] = (
                 specimen.get("nature", {}).get("name")
@@ -1338,6 +1589,18 @@ class GameDatabase:
                 **variant_options,
             )
             return specimen, card
+        if policy == "fixed-event-gift":
+            rates = VARIANT_POLICY["rates"]["eventGift"]
+            shiny, foil, shiny_hue = roll_finish_variants(
+                rng,
+                shiny_rate=float(rates["shiny"]),
+                foil_rate=float(rates["foil"]),
+            )
+            return {
+                "shiny": shiny,
+                "foil": foil,
+                "shinyHue": shiny_hue,
+            }, card
         return None, card
 
     def _draw_candidate(

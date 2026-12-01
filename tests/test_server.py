@@ -78,6 +78,12 @@ class ServerApiTests(unittest.TestCase):
         self.assertLessEqual(payload["shop"]["secondsUntilReset"], 600)
         self.assertEqual(payload["progression"]["xpPerLevel"], 10)
         self.assertEqual(payload["progression"]["xpByRarity"], XP_GAIN_BY_RARITY)
+        self.assertEqual(len(payload["trophies"]), 23)
+        self.assertEqual(
+            len({trophy["id"] for trophy in payload["trophies"]}),
+            len(payload["trophies"]),
+        )
+        self.assertTrue(all(trophy["target"] > 0 for trophy in payload["trophies"]))
         self.assertEqual(payload["regionNames"]["kanto"], "关都")
         kanto_pack = next(pack for pack in payload["packs"] if pack["id"] == "region-kanto")
         self.assertEqual(kanto_pack["filters"]["regions"], ["kanto"])
@@ -126,12 +132,17 @@ class ServerApiTests(unittest.TestCase):
         self.assertEqual(endpoint.status_code, 200)
         self.assertEqual(endpoint.get_json()["formCode"], "mega-x")
 
-    def test_mega_form_without_source_shiny_file_stays_standard(self) -> None:
+    def test_mega_floette_uses_real_52poke_shiny_sprite(self) -> None:
         app_data = self.app.extensions["app_data"]
         species = app_data.species_for("floette-mega")
         public = app_data.species_public(species)
         self.assertIsNotNone(public["image"])
-        self.assertIsNone(public["shinyImage"])
+        self.assertIsNotNone(public["shinyImage"])
+        self.assertTrue(
+            public["shinyImage"]["sourceUrl"].endswith(
+                "Spr_9l_0670M_s.png"
+            )
+        )
 
     def test_shiny_artwork_uses_52poke_variant_proxy(self) -> None:
         app_data = self.app.extensions["app_data"]
@@ -279,8 +290,114 @@ class ServerApiTests(unittest.TestCase):
             ).fetchone()
         self.assertEqual(migrated, 1)
         self.assertEqual(collection_row["rarity"], "C")
-        self.assertEqual(json.loads(collection_row["card_json"])["rarity"], "C")
+        migrated_card = json.loads(collection_row["card_json"])
+        self.assertEqual(migrated_card["rarity"], "C")
+        self.assertEqual(sum(migrated_card["evs"].values()), 510)
+        self.assertEqual(migrated_card["evTotal"], 510)
         self.assertEqual(draw_row["rarity"], "C")
+
+    def test_rarity_reconciliation_clears_legacy_event_gift_shiny(self) -> None:
+        self.client.get("/api/bootstrap")
+        player_id = self.player_id()
+        database = self.app.extensions["database"]
+        app_data = self.app.extensions["app_data"]
+        event_card = next(
+            card
+            for card in app_data.cards.values()
+            if card["generationPolicy"] == "fixed-event-gift"
+        )
+        snapshot = database.card_snapshot(
+            event_card,
+            specimen={"shiny": True, "foil": True, "shinyHue": 214},
+            pack_id="archive-starlight",
+            serial_no="000001",
+        )
+        instance_id = "legacy-event-shiny-instance"
+        with database.session() as connection:
+            database.ensure_user(connection, player_id)
+            connection.execute(
+                """
+                INSERT INTO collection(
+                    instance_id, user_id, card_id, species_id, rarity, favorite,
+                    pack_id, serial_no, card_json, obtained_at
+                ) VALUES (?, ?, ?, ?, ?, 0, ?, ?, ?, ?)
+                """,
+                (
+                    instance_id,
+                    player_id,
+                    event_card["cardId"],
+                    event_card["speciesId"],
+                    "EVENT",
+                    "archive-starlight",
+                    "000001",
+                    json.dumps(snapshot, ensure_ascii=False),
+                    "2026-12-01T00:00:00+00:00",
+                ),
+            )
+            migrated = database.reconcile_rarity_policy(connection)
+            collection_row = connection.execute(
+                "SELECT rarity, card_json FROM collection WHERE instance_id = ?",
+                (instance_id,),
+            ).fetchone()
+        self.assertEqual(migrated, 1)
+        migrated_card = json.loads(collection_row["card_json"])
+        self.assertEqual(collection_row["rarity"], "EVENT")
+        self.assertFalse(migrated_card["shiny"])
+        self.assertEqual(migrated_card["shinyHue"], 0)
+        self.assertTrue(migrated_card["foil"])
+
+    def test_trophy_stats_count_special_card_variants(self) -> None:
+        self.client.get("/api/bootstrap")
+        player_id = self.player_id()
+        database = self.app.extensions["database"]
+        card = {
+            "types": ["fire"],
+            "region": "关都",
+            "primaryRegionId": "kanto",
+            "tagCodes": ["legendary", "mythical"],
+            "shiny": True,
+            "foil": True,
+            "perfectIVCount": 6,
+            "isMegaEvolution": True,
+        }
+        with database.session() as connection:
+            database.ensure_user(connection, player_id)
+            connection.execute(
+                """
+                INSERT INTO collection(
+                    instance_id, user_id, card_id, species_id, rarity, favorite,
+                    pack_id, serial_no, card_json, obtained_at
+                ) VALUES (?, ?, ?, ?, ?, 1, ?, ?, ?, ?)
+                """,
+                (
+                    "trophy-special-instance",
+                    player_id,
+                    "trophy-special-card",
+                    "mew",
+                    "PR",
+                    "archive-starlight",
+                    "000001",
+                    json.dumps(card, ensure_ascii=False),
+                    "2026-12-01T00:00:00+00:00",
+                ),
+            )
+            stats = database.collection_stats(connection, player_id)
+            trophies = {
+                trophy["id"]: trophy
+                for trophy in database.trophy_payload(stats)
+            }
+        self.assertEqual(stats["legendaryCount"], 1)
+        self.assertEqual(stats["mythicalCount"], 1)
+        self.assertEqual(stats["shinyCount"], 1)
+        self.assertEqual(stats["foilCount"], 1)
+        self.assertEqual(stats["megaCount"], 1)
+        self.assertEqual(stats["perfectIVCount"], 1)
+        self.assertTrue(trophies["legendary-first"]["unlocked"])
+        self.assertTrue(trophies["mythical-first"]["unlocked"])
+        self.assertTrue(trophies["shiny-first"]["unlocked"])
+        self.assertTrue(trophies["foil-first"]["unlocked"])
+        self.assertTrue(trophies["mega-first"]["unlocked"])
+        self.assertTrue(trophies["six-v"]["unlocked"])
 
     def test_random_draw_contains_complete_specimen(self) -> None:
         response = self.client.post(
@@ -309,6 +426,8 @@ class ServerApiTests(unittest.TestCase):
             self.assertLessEqual(card["level"], card["levelMax"])
             self.assertEqual(len(card["ivs"]), 6)
             self.assertEqual(len(card["evs"]), 6)
+            self.assertEqual(sum(card["evs"].values()), 510)
+            self.assertEqual(card["evTotal"], 510)
             self.assertEqual(len(card["finalStats"]), 6)
             self.assertIn(
                 card["rarity"],
@@ -596,6 +715,26 @@ class ServerApiTests(unittest.TestCase):
         self.assertEqual(snapshot["nature"], "爽朗")
         self.assertEqual(snapshot["ability"], "威吓")
         self.assertEqual(len(snapshot["moves"]), 4)
+
+    def test_event_gift_rolls_only_foil_finish(self) -> None:
+        app_data = self.app.extensions["app_data"]
+        database = self.app.extensions["database"]
+        card = app_data.cards["event-gyarados-gift-006-fixed"]
+        specimen, selected = database._resolve_candidate(
+            card,
+            random.Random(2026),
+        )
+        self.assertIs(selected, card)
+        self.assertEqual(specimen["shiny"], False)
+        self.assertIn("foil", specimen)
+        snapshot = database.card_snapshot(
+            card,
+            specimen=specimen,
+            pack_id="theme-event",
+            serial_no="000002",
+        )
+        self.assertEqual(snapshot["shiny"], False)
+        self.assertEqual(snapshot["foil"], specimen["foil"])
 
 
 if __name__ == "__main__":

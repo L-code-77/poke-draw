@@ -1,22 +1,20 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-01T18:15:56.022708+00:00",
+  "generatedAt": "2026-12-01T21:38:56.920387+00:00",
   "source": {
     "site": "52poke",
     "api": "https://wiki.52poke.com/api.php",
-    "note": "Standard artwork is resolved from 52poke species pages; shiny artwork uses 52poke HOME_*_s.png media files."
+    "note": "Standard artwork is resolved from 52poke species pages; shiny artwork uses 52poke HOME or Legends sprite media files."
   },
   "counts": {
     "species": 1178,
     "resolved": 1178,
     "missing": 0,
-    "shinyResolved": 1177,
-    "shinyMissing": 1
+    "shinyResolved": 1178,
+    "shinyMissing": 0
   },
   "missing": [],
-  "shinyMissing": [
-    "floette-mega"
-  ],
+  "shinyMissing": [],
   "images": {
     "bulbasaur": {
       "title": "001Bulbasaur Dream.png",
@@ -15170,7 +15168,15 @@
       "thumbWidth": null,
       "thumbHeight": null,
       "formCode": "mega",
-      "homeFormCode": "M"
+      "homeFormCode": "M",
+      "shiny": {
+        "title": "Spr 9l 0670M s.png",
+        "url": "https://media.52poke.com/wiki/5/53/Spr_9l_0670M_s.png",
+        "thumbUrl": "https://media.52poke.com/wiki/5/53/Spr_9l_0670M_s.png",
+        "width": 250,
+        "height": 250,
+        "source": "52poke-shiny-sprite"
+      }
     },
     "floette": {
       "title": "670Floette.png",

@@ -367,10 +367,12 @@ def main() -> int:
                 errors.append(f"Fixed species stat keys are invalid: {card.get('cardId')}")
             if any(not 0 <= value <= 31 for value in ivs.values()):
                 errors.append(f"Fixed species IV out of range: {card.get('cardId')}")
-            if sum(evs.values()) > 510 or any(
+            if sum(evs.values()) != 510 or any(
                 not 0 <= value <= 252 for value in evs.values()
             ):
-                errors.append(f"Fixed species EV out of range: {card.get('cardId')}")
+                errors.append(
+                    f"Fixed species EV total must be 510: {card.get('cardId')}"
+                )
             if card.get("rarity") != specimen.get("rarity"):
                 errors.append(f"Fixed species rarity mismatch: {card.get('cardId')}")
         mythical_cards = [
