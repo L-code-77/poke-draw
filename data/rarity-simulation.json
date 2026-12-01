@@ -5,98 +5,94 @@
   "packName": "宝可梦卡包",
   "seed": 20261201,
   "rarityPolicy": {
-    "version": "potential-iv-cap-v2",
-    "description": "Level, individual values, effort values, and computed final stats produce a 0-100 potential score. The score selects a candidate band, while perfect IV count caps the final rarity so a 0V card cannot outrank C and a 5V card cannot outrank XR."
+    "version": "potential-base-stat-v1",
+    "description": "Level, species base-stat total, individual values, effort values, computed final stats, shiny coloring, and foil card finish produce a 0-100 potential score. Higher base-stat totals add a minimum rarity floor, perfect IV count caps ordinary cards, and shiny/foil variants receive rarity allowances and minimum variant floors. Every newly generated random specimen uses exactly 510 effort-value points."
   },
-  "cardSubjects": 2544,
+  "cardSubjects": 2324,
   "sourceWeights": {
     "random-species": 1.0,
-    "random-event-encounter": 0.32,
-    "fixed-legendary": 0.16,
-    "fixed-mythical": 0.08,
-    "fixed-event-gift": 0.035
+    "random-event-encounter": 0.08,
+    "fixed-event-gift": 0.005
   },
   "sourceWeightShare": {
-    "random-species": 86.5128,
-    "random-event-encounter": 8.5441,
-    "fixed-legendary": 1.0399,
-    "fixed-mythical": 0.4848,
-    "fixed-event-gift": 3.4184
+    "random-species": 97.8435,
+    "random-event-encounter": 1.7463,
+    "fixed-event-gift": 0.4101
   },
   "pity": {
-    "limit": 40,
+    "limit": 80,
     "minimumRarity": "SSR",
-    "guaranteeTriggers": 2062,
-    "guaranteeTriggerPercentage": 2.062
+    "guaranteeTriggers": 1864,
+    "guaranteeTriggerPercentage": 1.864
   },
   "noPity": {
     "samples": 100000,
     "counts": {
-      "C": 82508,
-      "R": 12138,
-      "SR": 763,
-      "SSR": 77,
-      "UR": 1,
-      "XR": 847,
-      "PR": 295,
-      "EVENT": 3371
+      "C": 58936,
+      "R": 35043,
+      "SR": 5251,
+      "SSR": 348,
+      "UR": 2,
+      "XR": 0,
+      "PR": 0,
+      "EVENT": 420
     },
     "percentages": {
-      "C": 82.508,
-      "R": 12.138,
-      "SR": 0.763,
-      "SSR": 0.077,
-      "UR": 0.001,
-      "XR": 0.847,
-      "PR": 0.295,
-      "EVENT": 3.371
+      "C": 58.936,
+      "R": 35.043,
+      "SR": 5.251,
+      "SSR": 0.348,
+      "UR": 0.002,
+      "XR": 0.0,
+      "PR": 0.0,
+      "EVENT": 0.42
     },
-    "averagePotentialScore": 58.85,
-    "scoredDraws": 96629
+    "averagePotentialScore": 39.92,
+    "scoredDraws": 99580
   },
   "sequential40PullPity": {
     "samples": 100000,
     "counts": {
-      "C": 81146,
-      "R": 11773,
-      "SR": 694,
-      "SSR": 196,
-      "UR": 2,
-      "XR": 2098,
-      "PR": 806,
-      "EVENT": 3285
+      "C": 58293,
+      "R": 34630,
+      "SR": 5241,
+      "SSR": 1428,
+      "UR": 9,
+      "XR": 0,
+      "PR": 0,
+      "EVENT": 399
     },
     "percentages": {
-      "C": 81.146,
-      "R": 11.773,
-      "SR": 0.694,
-      "SSR": 0.196,
-      "UR": 0.002,
-      "XR": 2.098,
-      "PR": 0.806,
-      "EVENT": 3.285
+      "C": 58.293,
+      "R": 34.63,
+      "SR": 5.241,
+      "SSR": 1.428,
+      "UR": 0.009,
+      "XR": 0.0,
+      "PR": 0.0,
+      "EVENT": 0.399
     },
-    "averagePotentialScore": 59.31,
-    "scoredDraws": 96715
+    "averagePotentialScore": 39.91,
+    "scoredDraws": 99601
   },
   "counts": {
-    "C": 82508,
-    "R": 12138,
-    "SR": 763,
-    "SSR": 77,
-    "UR": 1,
-    "XR": 847,
-    "PR": 295,
-    "EVENT": 3371
+    "C": 58936,
+    "R": 35043,
+    "SR": 5251,
+    "SSR": 348,
+    "UR": 2,
+    "XR": 0,
+    "PR": 0,
+    "EVENT": 420
   },
   "percentages": {
-    "C": 82.508,
-    "R": 12.138,
-    "SR": 0.763,
-    "SSR": 0.077,
-    "UR": 0.001,
-    "XR": 0.847,
-    "PR": 0.295,
-    "EVENT": 3.371
+    "C": 58.936,
+    "R": 35.043,
+    "SR": 5.251,
+    "SSR": 0.348,
+    "UR": 0.002,
+    "XR": 0.0,
+    "PR": 0.0,
+    "EVENT": 0.42
   }
 }

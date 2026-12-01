@@ -100,7 +100,11 @@ BASE_PACK_ID = "archive-starlight"
 SHOP_PERIOD_SECONDS = 10 * 60
 PACK_CARD_COUNTS = {
     "archive-starlight": 1,
-    "archive-daily": 1,
+    "archive-daily": 2,
+    "premium-discovery": 3,
+    "premium-radiance": 2,
+    "premium-master": 1,
+    "theme-mega": 2,
     "theme-legendary": 1,
     "theme-mythical": 1,
     "theme-paradox": 2,
@@ -109,12 +113,27 @@ PACK_CARD_COUNTS = {
     "theme-starter": 3,
 }
 RARE_LEVEL_REWARD_CYCLE = (
+    "premium-discovery",
+    "premium-radiance",
+    "theme-mega",
+    "premium-master",
     "theme-legendary",
+    "premium-radiance",
     "theme-mythical",
-    "theme-event",
-    "theme-ultra-beast",
-    "theme-paradox",
 )
+SHOP_SPECIAL_PACK_WEIGHTS = {
+    "premium-discovery": 32.0,
+    "premium-radiance": 18.0,
+    "premium-master": 4.0,
+    "theme-mega": 3.0,
+    "theme-starter": 5.0,
+    "theme-paradox": 2.0,
+    "theme-event": 2.0,
+    "theme-ultra-beast": 1.5,
+    "theme-legendary": 0.7,
+    "theme-mythical": 0.4,
+}
+CULT_PACK_IDS = {"theme-legendary", "theme-mythical"}
 
 XP_NEED = lambda level: XP_PER_LEVEL  # noqa: E731
 
@@ -246,6 +265,11 @@ class AppData:
             record["speciesId"]: record
             for record in self.species_index["species"]
         }
+        self.default_species_by_dex = {
+            record["nationalDex"]: record
+            for record in self.species_index["species"]
+            if record["isDefaultForm"]
+        }
         self.cards = {
             card["cardId"]: card for card in self.card_pool["cards"]
         }
@@ -292,6 +316,9 @@ class AppData:
             if filters.get("tags"):
                 if not any(tag in tags for tag in filters["tags"]):
                     continue
+            if filters.get("excludeTags"):
+                if tags.intersection(filters["excludeTags"]):
+                    continue
             selected.append(card)
         return selected
 
@@ -309,6 +336,30 @@ class AppData:
         stats = self.base_stats.get(profile_id)
         if not stats:
             raise RuntimeError(f"Missing base stats for {profile_id}")
+        return stats
+
+    def family_final_base_stats_for(
+        self,
+        species_id: str,
+        profile: dict[str, Any] | None = None,
+    ) -> dict[str, int]:
+        species = self.species_for(species_id)
+        profile = profile or self.profile_for(species_id)
+        stages = (profile.get("evolution") or {}).get("stages") or []
+        if not stages:
+            return self.base_stats_for(species_id)
+        sprite = str(stages[-1].get("sprite") or "")
+        match = re.match(r"^0*(\d+)", sprite)
+        final_species = (
+            self.default_species_by_dex.get(int(match.group(1)))
+            if match
+            else None
+        )
+        if not final_species:
+            return self.base_stats_for(species_id)
+        stats = self.base_stats.get(final_species["speciesId"])
+        if not stats:
+            return self.base_stats_for(species_id)
         return stats
 
     def profile_for(self, species_id: str) -> dict[str, Any]:
@@ -738,6 +789,11 @@ class GameDatabase:
                     card.get("baseStats")
                     or self.app_data.base_stats_for(card["speciesId"])
                 )
+                family_final_base_stats = (
+                    self.app_data.family_final_base_stats_for(
+                        card["speciesId"]
+                    )
+                )
                 final_stats = calculate_final_stats(
                     base_stats,
                     level,
@@ -750,6 +806,13 @@ class GameDatabase:
                     card["ivs"],
                     evs,
                     final_stats,
+                    base_stats=base_stats,
+                    family_final_base_stats=family_final_base_stats,
+                    is_mega_evolution=bool(
+                        self.app_data.species_for(
+                            card["speciesId"]
+                        ).get("isMegaEvolution")
+                    ),
                     shiny=bool(card.get("shiny")),
                     foil=bool(card.get("foil")),
                 )
@@ -774,12 +837,17 @@ class GameDatabase:
                     "evTotal": sum(evs.values()),
                     "finalStats": final_stats,
                     "finalStatTotal": sum(final_stats.values()),
+                    "familyFinalBaseStatTotal": sum(
+                        family_final_base_stats.values()
+                    ),
                     "potentialScore": score,
                     "rarity": rarity["code"],
                     "rarityName": rarity["name"],
                     "rarityRank": rarity["rank"],
                     "rarityPolicyVersion": RARITY_POLICY["version"],
                     "rarityBreakdown": rarity.get("scoreBreakdown"),
+                    "rarityFloorRank": rarity["minimumRank"],
+                    "rarityFloorCode": rarity["minimumRarity"],
                     "shiny": bool(card.get("shiny")),
                     "foil": bool(card.get("foil")),
                 }
@@ -869,23 +937,35 @@ class GameDatabase:
 
         digest = hashlib.sha256(f"shop:{period_key}".encode("ascii")).digest()
         rng = random.Random(int.from_bytes(digest[:16], "big"))
-        rare_index = int(period_key) % len(RARE_LEVEL_REWARD_CYCLE)
-        return [
+        offers = [
             (1, rng.choice(region_packs), "地区卡包补给"),
             (2, rng.choice(type_packs), "属性卡包补给"),
-            (
-                3,
-                RARE_LEVEL_REWARD_CYCLE[rare_index],
-                "稀有主题补给",
-            ),
-            (
-                4,
-                RARE_LEVEL_REWARD_CYCLE[
-                    (rare_index + 2) % len(RARE_LEVEL_REWARD_CYCLE)
-                ],
-                "稀有主题补给",
-            ),
         ]
+
+        available = [
+            (pack_id, weight)
+            for pack_id, weight in SHOP_SPECIAL_PACK_WEIGHTS.items()
+            if pack_id in self.app_data.packs and weight > 0
+        ]
+        for slot in (3, 4):
+            total = sum(weight for _, weight in available)
+            if total <= 0:
+                raise RuntimeError("补给站高级卡包池为空")
+            marker = rng.random() * total
+            selected_index = 0
+            for index, (_, weight) in enumerate(available):
+                marker -= weight
+                if marker <= 0:
+                    selected_index = index
+                    break
+            pack_id, _ = available.pop(selected_index)
+            reason = (
+                "传说稀有补给"
+                if pack_id in CULT_PACK_IDS
+                else "进阶卡包补给"
+            )
+            offers.append((slot, pack_id, reason))
+        return offers
 
     def _ensure_shop_offers(
         self,
@@ -1456,6 +1536,8 @@ class GameDatabase:
             "rarityName": rarity_meta["name"],
             "rarityRank": rarity_meta["rank"],
             "rarityPolicyVersion": RARITY_POLICY["version"],
+            "rarityFloorRank": None,
+            "rarityFloorCode": None,
             "perfectIVCount": None,
             "level": None,
             "ivs": None,
@@ -1468,6 +1550,9 @@ class GameDatabase:
             "foil": False,
             "shinyHue": 0,
             "baseStats": None,
+            "familyFinalBaseStatTotal": card.get(
+                "familyFinalBaseStatTotal"
+            ),
             "finalStats": None,
             "potentialScore": None,
             "rarityBreakdown": None,
@@ -1494,10 +1579,15 @@ class GameDatabase:
                     "foil": bool(specimen.get("foil")),
                     "shinyHue": specimen.get("shinyHue", 0),
                     "baseStats": specimen.get("baseStats"),
+                    "familyFinalBaseStatTotal": specimen.get(
+                        "familyFinalBaseStatTotal"
+                    ),
                     "finalStats": specimen.get("finalStats"),
                     "finalStatTotal": specimen.get("finalStatTotal"),
                     "potentialScore": specimen.get("potentialScore"),
                     "rarityBreakdown": specimen.get("rarityBreakdown"),
+                    "rarityFloorRank": specimen.get("rarityFloorRank"),
+                    "rarityFloorCode": specimen.get("rarityFloorCode"),
                 }
             )
         if card["generationPolicy"] == "fixed-event-gift":
@@ -1535,6 +1625,7 @@ class GameDatabase:
         candidates: list[dict[str, Any]],
         source_weights: dict[str, float],
         rng: random.Random,
+        card_weights: dict[str, Any] | None = None,
     ) -> dict[str, Any]:
         weighted: list[tuple[dict[str, Any], float]] = []
         total = 0.0
@@ -1542,6 +1633,14 @@ class GameDatabase:
             weight = float(
                 source_weights.get(card.get("generationPolicy"), 0.0)
             )
+            base_stat_total = int(card.get("baseStatTotal") or 0)
+            for band in (card_weights or {}).get(
+                "baseStatTotalBands",
+                [],
+            ):
+                if base_stat_total <= int(band["maximumTotal"]):
+                    weight *= float(band["weight"])
+                    break
             if weight > 0:
                 weighted.append((card, weight))
                 total += weight
@@ -1561,6 +1660,14 @@ class GameDatabase:
     ) -> tuple[dict[str, Any] | None, dict[str, Any]]:
         policy = card["generationPolicy"]
         profile = self.app_data.profile_for(card["speciesId"])
+        species = self.app_data.species_for(card["speciesId"])
+        is_mega_evolution = bool(species.get("isMegaEvolution"))
+        family_final_base_stats = (
+            self.app_data.family_final_base_stats_for(
+                card["speciesId"],
+                profile,
+            )
+        )
         ability_pool = profile.get("abilities", [])
         has_shiny_art = bool(
             (self.app_data.images.get(card["speciesId"]) or {}).get("shiny")
@@ -1575,6 +1682,8 @@ class GameDatabase:
                 evolution_stage=int(card.get("evolutionStage", 1)),
                 evolution_stage_count=int(card.get("evolutionStageCount", 1)),
                 ability_pool=ability_pool,
+                is_mega_evolution=is_mega_evolution,
+                family_final_base_stats=family_final_base_stats,
                 **variant_options,
             )
             return specimen, card
@@ -1589,6 +1698,8 @@ class GameDatabase:
                 evs=template["evs"],
                 nature=None,
                 ability_pool=ability_pool,
+                is_mega_evolution=is_mega_evolution,
+                family_final_base_stats=family_final_base_stats,
                 **variant_options,
             )
             return specimen, card
@@ -1622,6 +1733,7 @@ class GameDatabase:
                 candidates,
                 pack.get("sourceWeights", {}),
                 rng,
+                pack.get("cardWeights"),
             )
             specimen, selected = self._resolve_candidate(card, rng)
             candidate_rarity = (

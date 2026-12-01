@@ -64,7 +64,7 @@ def source_weight_share(simulator: BasePackSimulator) -> dict[str, float]:
     shares: dict[str, float] = {}
     for policy in simulator.source_weights:
         policy_weight = sum(
-            simulator.source_weights[card["generationPolicy"]]
+            simulator.card_weight(card)
             for card in simulator.candidates
             if card["generationPolicy"] == policy
         )
@@ -85,7 +85,7 @@ def fixed_distribution(
         policy = card["generationPolicy"]
         if policy not in allowed:
             continue
-        weighted[card_rarity(card)] += simulator.source_weights[policy]
+        weighted[card_rarity(card)] += simulator.card_weight(card)
     return {code: weighted.get(code, 0.0) for code in RARITY_IDS}
 
 
@@ -106,7 +106,7 @@ def infer_dynamic_distribution(data_dir: Path) -> dict[str, float]:
         for code in RARITY_IDS
     }
     dynamic_probability = sum(
-        base.source_weights[card["generationPolicy"]]
+        base.card_weight(card)
         for card in base.candidates
         if card["generationPolicy"] in DYNAMIC_POLICIES
     ) / base.total_weight
@@ -129,7 +129,7 @@ def raw_pack_distribution(
     weighted: dict[str, float] = defaultdict(float)
     for card in simulator.candidates:
         policy = card["generationPolicy"]
-        weight = simulator.source_weights[policy]
+        weight = simulator.card_weight(card)
         if policy in DYNAMIC_POLICIES:
             for code in RARITY_IDS:
                 weighted[code] += weight * dynamic_distribution.get(code, 0.0)

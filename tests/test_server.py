@@ -11,6 +11,7 @@ from unittest.mock import patch
 from server import (
     RARE_LEVEL_REWARD_CYCLE,
     SHOP_PERIOD_SECONDS,
+    SHOP_SPECIAL_PACK_WEIGHTS,
     XP_GAIN_BY_RARITY,
     create_app,
     shop_period,
@@ -57,6 +58,50 @@ class ServerApiTests(unittest.TestCase):
         base_pack = next(pack for pack in payload["packs"] if pack["id"] == "archive-starlight")
         self.assertEqual(base_pack["packTier"], "poke")
         self.assertTrue(base_pack["unlimited"])
+        self.assertIsNone(base_pack["minimumRarity"])
+        self.assertEqual(base_pack["cardCount"], 1)
+        app_data = self.app.extensions["app_data"]
+        self.assertNotIn(
+            "fixed-legendary",
+            app_data.packs["archive-starlight"]["sourceWeights"],
+        )
+        self.assertNotIn(
+            "fixed-mythical",
+            app_data.packs["archive-starlight"]["sourceWeights"],
+        )
+        self.assertEqual(
+            app_data.cards["species-random-0001-bulbasaur"][
+                "familyFinalBaseStatTotal"
+            ],
+            525,
+        )
+        premium_packs = {
+            pack_id: next(
+                pack for pack in payload["packs"] if pack["id"] == pack_id
+            )
+            for pack_id in (
+                "premium-discovery",
+                "premium-radiance",
+                "premium-master",
+                "theme-mega",
+            )
+        }
+        self.assertEqual(
+            premium_packs["premium-discovery"]["minimumRarity"],
+            "R",
+        )
+        self.assertEqual(
+            premium_packs["premium-radiance"]["minimumRarity"],
+            "SR",
+        )
+        self.assertEqual(
+            premium_packs["premium-master"]["minimumRarity"],
+            "SSR",
+        )
+        self.assertEqual(
+            premium_packs["theme-mega"]["minimumRarity"],
+            "SSR",
+        )
         self.assertEqual(
             [
                 pack["id"]
@@ -289,12 +334,16 @@ class ServerApiTests(unittest.TestCase):
                 (instance_id,),
             ).fetchone()
         self.assertEqual(migrated, 1)
-        self.assertEqual(collection_row["rarity"], "C")
+        self.assertEqual(collection_row["rarity"], "R")
         migrated_card = json.loads(collection_row["card_json"])
-        self.assertEqual(migrated_card["rarity"], "C")
+        self.assertEqual(migrated_card["rarity"], "R")
+        self.assertEqual(
+            migrated_card["familyFinalBaseStatTotal"],
+            525,
+        )
         self.assertEqual(sum(migrated_card["evs"].values()), 510)
         self.assertEqual(migrated_card["evTotal"], 510)
-        self.assertEqual(draw_row["rarity"], "C")
+        self.assertEqual(draw_row["rarity"], "R")
 
     def test_rarity_reconciliation_clears_legacy_event_gift_shiny(self) -> None:
         self.client.get("/api/bootstrap")
@@ -526,6 +575,28 @@ class ServerApiTests(unittest.TestCase):
         self.assertEqual(snapshot["evolutionStage"], 3)
         self.assertEqual(snapshot["evolutionStageCount"], 3)
 
+    def test_server_keeps_mega_specimens_at_ssr_or_higher(self) -> None:
+        app_data = self.app.extensions["app_data"]
+        database = self.app.extensions["database"]
+        card = app_data.cards["species-random-0006-charizard-mega-x"]
+        rng = random.Random(20261202)
+        for _ in range(60):
+            specimen, selected = database._resolve_candidate(card, rng)
+            self.assertEqual(selected["cardId"], card["cardId"])
+            self.assertGreaterEqual(
+                ["C", "R", "SR", "SSR", "UR", "XR", "PR"].index(
+                    specimen["rarity"]
+                ),
+                3,
+            )
+            self.assertEqual(specimen["rarityFloorCode"], "SSR")
+            self.assertEqual(
+                specimen["baseStats"]["attack"],
+                app_data.mega_forms[card["speciesId"]]["baseStats"]["values"][
+                    "attack"
+                ],
+            )
+
     def test_draw_pipeline_applies_stage_weighted_levels(self) -> None:
         app_data = self.app.extensions["app_data"]
         database = self.app.extensions["database"]
@@ -641,7 +712,7 @@ class ServerApiTests(unittest.TestCase):
         self.assertEqual(len(progression["rewards"]), 1)
         reward = progression["rewards"][0]
         self.assertEqual(reward["level"], 5)
-        self.assertEqual(reward["packId"], "theme-legendary")
+        self.assertEqual(reward["packId"], "premium-discovery")
         self.assertTrue(reward["guaranteed"])
         self.assertGreaterEqual(reward["inventory"], 1)
 
@@ -654,7 +725,7 @@ class ServerApiTests(unittest.TestCase):
                 (player_id,),
             ).fetchone()
         self.assertIsNotNone(stored)
-        self.assertEqual(stored["pack_id"], "theme-legendary")
+        self.assertEqual(stored["pack_id"], "premium-discovery")
 
     def test_multi_card_pack_uses_one_inventory_and_returns_same_cards_idempotently(self) -> None:
         self.client.get("/api/bootstrap")
@@ -752,6 +823,29 @@ class ServerApiTests(unittest.TestCase):
                 pack_id,
                 RARE_LEVEL_REWARD_CYCLE[index % len(RARE_LEVEL_REWARD_CYCLE)],
             )
+
+    def test_shop_special_packs_are_weighted_and_cult_packs_are_rare(self) -> None:
+        database = self.app.extensions["database"]
+        counts: dict[str, int] = {}
+        total_offers = 0
+        cult_offers = 0
+        for period in range(1_800_000_000, 1_800_004_000):
+            for _, pack_id, _ in database._shop_offer_plan(str(period)):
+                counts[pack_id] = counts.get(pack_id, 0) + 1
+                total_offers += 1
+                if pack_id in {"theme-legendary", "theme-mythical"}:
+                    cult_offers += 1
+
+        self.assertLess(cult_offers / total_offers, 0.05)
+        self.assertGreater(cult_offers, 0)
+        for pack_id in (
+            "premium-discovery",
+            "premium-radiance",
+            "premium-master",
+            "theme-mega",
+        ):
+            self.assertIn(pack_id, SHOP_SPECIAL_PACK_WEIGHTS)
+            self.assertGreater(counts.get(pack_id, 0), 0)
 
     def test_shop_period_refreshes_every_ten_minutes(self) -> None:
         moment = datetime(2026, 12, 1, 0, 3, tzinfo=timezone.utc)

@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from collections import Counter
 from pathlib import Path
@@ -178,6 +179,43 @@ def base_stats_for_species(
     return validate_stat_map(values, f"baseStats:{species['speciesId']}")
 
 
+def family_final_base_stats_for_species(
+    species: dict[str, Any],
+    profile: dict[str, Any],
+    base_stats_index: dict[str, dict[str, int]],
+    default_species_by_dex: dict[int, dict[str, Any]],
+) -> dict[str, int]:
+    stages = (profile.get("evolution") or {}).get("stages") or []
+    if not stages:
+        return base_stats_for_species(species, {
+            species["speciesId"]: profile,
+            species["baseSpeciesId"]: profile,
+        })
+    sprite = str(stages[-1].get("sprite") or "")
+    match = re.match(r"^0*(\d+)", sprite)
+    if not match:
+        return base_stats_for_species(species, {
+            species["speciesId"]: profile,
+            species["baseSpeciesId"]: profile,
+        })
+    final_species = default_species_by_dex.get(int(match.group(1)))
+    if not final_species:
+        return base_stats_for_species(species, {
+            species["speciesId"]: profile,
+            species["baseSpeciesId"]: profile,
+        })
+    values = base_stats_index.get(final_species["speciesId"])
+    if not values:
+        return base_stats_for_species(species, {
+            species["speciesId"]: profile,
+            species["baseSpeciesId"]: profile,
+        })
+    return validate_stat_map(
+        values,
+        f"familyFinalBaseStats:{species['speciesId']}",
+    )
+
+
 def mythical_policies(base_stats: dict[str, int]) -> list[dict[str, Any]]:
     offensive_nature = (
         "内敛"
@@ -209,10 +247,18 @@ def mythical_policies(base_stats: dict[str, int]) -> list[dict[str, Any]]:
 def species_cards(
     species: dict[str, Any],
     profiles_by_species: dict[str, dict[str, Any]],
+    base_stats_index: dict[str, dict[str, int]],
+    default_species_by_dex: dict[int, dict[str, Any]],
 ) -> list[dict[str, Any]]:
     fixed_policy = species_policy(species)
     profile = profile_for_species(species, profiles_by_species)
     base_stats = base_stats_for_species(species, profiles_by_species)
+    family_final_base_stats = family_final_base_stats_for_species(
+        species,
+        profile,
+        base_stats_index,
+        default_species_by_dex,
+    )
     common = {
         "cardId": None,
         "sourceKind": "species",
@@ -224,6 +270,7 @@ def species_cards(
         "generation": species["generation"],
         "primaryRegionId": species["primaryRegionId"],
         "baseStatTotal": sum(base_stats.values()),
+        "familyFinalBaseStatTotal": sum(family_final_base_stats.values()),
         "rarityPolicyVersion": RARITY_POLICY["version"],
         "packTags": base_pack_tags(species, source_kind="species"),
     }
@@ -231,7 +278,12 @@ def species_cards(
     if fixed_policy and fixed_policy["policy"] == "fixed-mythical":
         cards = []
         for index, policy in enumerate(mythical_policies(base_stats), start=1):
-            specimen = generate_fixed_specimen(base_stats, policy=policy)
+            specimen = generate_fixed_specimen(
+                base_stats,
+                policy=policy,
+                is_mega_evolution=bool(species.get("isMegaEvolution")),
+                family_final_base_stats=family_final_base_stats,
+            )
             cards.append(
                 {
                     **common,
@@ -259,7 +311,11 @@ def species_cards(
         return cards
 
     if fixed_policy:
-        specimen = generate_fixed_specimen(base_stats)
+        specimen = generate_fixed_specimen(
+            base_stats,
+            is_mega_evolution=bool(species.get("isMegaEvolution")),
+            family_final_base_stats=family_final_base_stats,
+        )
         return [
             {
                 **common,
@@ -309,7 +365,19 @@ def event_card(
     event: dict[str, Any],
     species: dict[str, Any],
     profile: dict[str, Any],
+    base_stats_index: dict[str, dict[str, int]],
+    default_species_by_dex: dict[int, dict[str, Any]],
 ) -> dict[str, Any]:
+    base_stats = base_stats_for_species(species, {
+        species["speciesId"]: profile,
+        species["baseSpeciesId"]: profile,
+    })
+    family_final_base_stats = family_final_base_stats_for_species(
+        species,
+        profile,
+        base_stats_index,
+        default_species_by_dex,
+    )
     is_gift = event["kind"] == "gift"
     tags = unique_tags(
         [
@@ -344,6 +412,8 @@ def event_card(
         "formCode": species["formCode"],
         "generation": species["generation"],
         "primaryRegionId": species["primaryRegionId"],
+        "baseStatTotal": sum(base_stats.values()),
+        "familyFinalBaseStatTotal": sum(family_final_base_stats.values()),
         "rarityPolicyVersion": RARITY_POLICY["version"],
         "packTags": tags,
     }
@@ -438,12 +508,23 @@ def main() -> int:
         for record in species_records
         if record["isDefaultForm"]
     }
+    default_species_by_dex = {
+        record["nationalDex"]: record
+        for record in species_records
+        if record["isDefaultForm"]
+    }
+    base_stats_index = load_json(data_dir / "base-stats.json")["values"]
     events = event_index["events"]
 
     cards = [
         card
         for species in species_records
-        for card in species_cards(species, profiles_by_species)
+        for card in species_cards(
+            species,
+            profiles_by_species,
+            base_stats_index,
+            default_species_by_dex,
+        )
     ]
 
     for event in events:
@@ -455,6 +536,8 @@ def main() -> int:
                 event,
                 species,
                 profile_for_species(species, profiles_by_species),
+                base_stats_index,
+                default_species_by_dex,
             )
         )
 

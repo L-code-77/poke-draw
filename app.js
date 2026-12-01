@@ -137,6 +137,55 @@ function playSfx(kind, options = {}) {
       type: ["XR", "PR"].includes(rarity) ? "sine" : "triangle"
     });
   });
+
+  const highRarityFx = {
+    SSR: { impact: 92.5, bells: [1046.5, 1318.51, 1568], volume: 0.026 },
+    UR: { impact: 98, bells: [1174.66, 1396.91, 1760, 2093], volume: 0.029 },
+    XR: { impact: 103.83, bells: [1318.51, 1567.98, 1975.53, 2349.32], volume: 0.032 },
+    PR: { impact: 110, bells: [1396.91, 1760, 2093, 2637.02, 3135.96], volume: 0.034 }
+  }[rarity];
+
+  if (highRarityFx) {
+    scheduleTone(context, {
+      frequency: 246.94,
+      endFrequency: 987.77,
+      start: 0.16,
+      duration: 0.48,
+      volume: 0.012,
+      type: "sawtooth"
+    });
+    scheduleTone(context, {
+      frequency: highRarityFx.impact,
+      endFrequency: highRarityFx.impact * 0.5,
+      start: 0.62,
+      duration: 0.62,
+      volume: 0.048,
+      type: "sine"
+    });
+    highRarityFx.bells.forEach((frequency, index) => {
+      scheduleTone(context, {
+        frequency,
+        start: 0.64 + index * 0.085,
+        duration: 0.48 - index * 0.025,
+        volume: highRarityFx.volume + index * 0.0015,
+        type: "sine"
+      });
+    });
+
+    const sparkle = context.createBufferSource();
+    const sparkleFilter = context.createBiquadFilter();
+    const sparkleGain = context.createGain();
+    const sparkleAt = context.currentTime + 0.61;
+    sparkle.buffer = noiseBuffer(context);
+    sparkleFilter.type = "highpass";
+    sparkleFilter.frequency.setValueAtTime(2300, sparkleAt);
+    sparkleGain.gain.setValueAtTime(0.0001, sparkleAt);
+    sparkleGain.gain.exponentialRampToValueAtTime(0.026, sparkleAt + 0.035);
+    sparkleGain.gain.exponentialRampToValueAtTime(0.0001, sparkleAt + 0.56);
+    sparkle.connect(sparkleFilter).connect(sparkleGain).connect(context.destination);
+    sparkle.start(sparkleAt);
+    sparkle.stop(sparkleAt + 0.58);
+  }
 }
 
 const ui = {
@@ -1017,7 +1066,7 @@ function detailSection(card, options = {}) {
         <section class="detail-table-block detail-base-stats">
           <div class="detail-block-head">
             <h4>种族能力</h4>
-            <span>总计 ${formatNumber(baseStatTotal)}</span>
+            <span>当前 ${formatNumber(baseStatTotal)} · 家族最终 ${formatNumber(card.familyFinalBaseStatTotal || baseStatTotal)}</span>
           </div>
           <div class="base-stat-grid">
             ${STAT_KEYS.map((key) => {
@@ -1123,19 +1172,32 @@ function resultBriefMarkup(card) {
       <div><span>等级</span><strong>${escapeHtml(levelCopy)}</strong></div>
       <div><span>个体值</span><strong>${escapeHtml(ivCopy)}</strong></div>
       <div><span>潜力</span><strong>${escapeHtml(card.potentialScore ?? "—")}</strong></div>
-      <div><span>来源</span><strong>${escapeHtml(sourceCopy)}</strong></div>
       <div><span>性格</span><strong>${escapeHtml(cardNatureName(card))}</strong></div>
       <div><span>特性</span><strong>${escapeHtml(cardAbilityName(card))}</strong></div>
       <div><span>卡面</span><strong>${escapeHtml(finishCopy)}</strong></div>
+      <div class="result-brief__source"><span>来源</span><strong>${escapeHtml(sourceCopy)}</strong></div>
     </div>
   `;
 }
 
-function ivRadarMarkup(card) {
-  const values = STAT_KEYS.map((key) => Number(card.ivs?.[key]));
-  const hasIV = values.every(Number.isFinite);
+function statRadarMarkup({
+  sectionId,
+  eyebrow,
+  title,
+  values,
+  scaleMax,
+  summary,
+  emptySummary,
+  emptyCopy,
+  ariaSummary,
+  accent,
+  highlight = () => false,
+  highlightClass = ""
+}) {
+  const hasData = values.every(Number.isFinite);
+  const chartMax = hasData ? Math.max(1, Number(scaleMax) || 0) : 1;
   const safeValues = values.map((value) => (
-    hasIV ? Math.max(0, Math.min(31, value)) : 0
+    hasData ? Math.max(0, Math.min(chartMax, value)) : 0
   ));
   const centerX = 160;
   const centerY = 130;
@@ -1160,7 +1222,7 @@ function ivRadarMarkup(card) {
     return `<line class="iv-radar__axis" x1="${centerX}" y1="${centerY}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}"></line>`;
   }).join("");
   const dataPoints = safeValues.map((value, index) => (
-    pointAt(index, hasIV ? value / 31 : 0)
+    pointAt(index, hasData ? value / chartMax : 0)
   ));
   const points = dataPoints.map(([x, y]) => (
     `<circle class="iv-radar__point" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="3.4"></circle>`
@@ -1172,56 +1234,45 @@ function ivRadarMarkup(card) {
     const anchor = x < centerX - 4 ? "end" : x > centerX + 4 ? "start" : "middle";
     return `<text class="iv-radar__axis-label" x="${x.toFixed(1)}" y="${(y + 3.5).toFixed(1)}" text-anchor="${anchor}">${escapeHtml(STAT_NAMES[key])}</text>`;
   }).join("");
-  const perfectCount = hasIV
-    ? safeValues.filter((value) => value === 31).length
-    : Number(card.perfectIVCount || 0);
-  const ivTotal = hasIV
-    ? safeValues.reduce((total, value) => total + value, 0)
-    : Number(card.ivTotal || 0);
-  const summary = hasIV
-    ? `${perfectCount}V · ${ivTotal} / 186`
-    : "未公开";
-  const statItems = hasIV
+  const statItems = hasData
     ? `
       <div class="iv-stat-grid">
         ${STAT_KEYS.map((key, index) => `
-          <span class="iv-stat ${safeValues[index] === 31 ? "is-perfect" : ""}">
+          <span class="iv-stat ${highlight(safeValues[index]) ? highlightClass : ""}">
             <small>${escapeHtml(STAT_NAMES[key])}</small>
             <strong>${safeValues[index]}</strong>
-            <i style="--iv-fill:${(safeValues[index] / 31) * 100}%"></i>
+            <i style="--iv-fill:${(safeValues[index] / chartMax) * 100}%"></i>
           </span>
         `).join("")}
       </div>
     `
     : `
       <p class="iv-radar__empty-copy">
-        ${card.fixedStats
-          ? "此活动卡记录的是固定能力数据，原始个体值未公开。"
-          : "该卡牌的个体值数据未公开，未使用随机值补齐。"}
+        ${escapeHtml(emptyCopy)}
       </p>
     `;
-  const ariaSummary = hasIV
-    ? STAT_KEYS.map((key, index) => `${STAT_NAMES[key]} ${safeValues[index]}`).join("，")
-    : "个体值未公开";
 
   return `
-    <section class="iv-radar ${hasIV ? "" : "iv-radar--empty"}"
-      style="--radar-accent:${escapeHtml(rarityMeta(card.rarity).accent)}"
-      aria-labelledby="ivRadarTitle">
+    <section class="iv-radar ${hasData ? "" : "iv-radar--empty"}"
+      id="${escapeHtml(sectionId)}"
+      style="--radar-accent:${escapeHtml(accent)}"
+      aria-labelledby="${escapeHtml(sectionId)}Title">
       <div class="iv-radar__head">
         <div>
-          <span>IV DISTRIBUTION</span>
-          <strong id="ivRadarTitle">个体值六维分布</strong>
+          <span>${escapeHtml(eyebrow)}</span>
+          <strong id="${escapeHtml(sectionId)}Title">${escapeHtml(title)}</strong>
         </div>
-        <em>${escapeHtml(summary)}</em>
+        <em>${escapeHtml(hasData ? summary : emptySummary)}</em>
       </div>
       <div class="iv-radar__chart-wrap">
         <svg class="iv-radar__chart" viewBox="0 0 320 260" role="img"
-          aria-label="${escapeHtml(ariaSummary)}">
+          aria-label="${escapeHtml(hasData
+            ? ariaSummary
+            : `${title}${emptySummary}`)}">
           <g aria-hidden="true">
             ${rings}
             ${axes}
-            ${hasIV ? `
+            ${hasData ? `
               <polygon class="iv-radar__shape" points="${formatPoints(dataPoints)}"></polygon>
               ${points}
             ` : `
@@ -1234,6 +1285,72 @@ function ivRadarMarkup(card) {
       </div>
       ${statItems}
     </section>
+  `;
+}
+
+function ivRadarMarkup(card) {
+  const values = STAT_KEYS.map((key) => Number(card.ivs?.[key]));
+  const hasIV = values.every(Number.isFinite);
+  const perfectCount = hasIV
+    ? values.filter((value) => value === 31).length
+    : Number(card.perfectIVCount || 0);
+  const ivTotal = hasIV
+    ? values.reduce((total, value) => total + value, 0)
+    : Number(card.ivTotal || 0);
+  return statRadarMarkup({
+    sectionId: "ivRadar",
+    eyebrow: "IV DISTRIBUTION",
+    title: "个体值六维分布",
+    values,
+    scaleMax: 31,
+    summary: `${perfectCount}V · ${ivTotal} / 186`,
+    emptySummary: "未公开",
+    emptyCopy: card.fixedStats
+      ? "此活动卡记录的是固定能力数据，原始个体值未公开。"
+      : "该卡牌的个体值数据未公开，未使用随机值补齐。",
+    ariaSummary: hasIV
+      ? STAT_KEYS.map((key, index) => `${STAT_NAMES[key]} ${values[index]}`).join("，")
+      : "个体值未公开",
+    accent: rarityMeta(card.rarity).accent,
+    highlight: (value) => value === 31,
+    highlightClass: "is-perfect"
+  });
+}
+
+function abilityRadarMarkup(card) {
+  const values = STAT_KEYS.map((key) => Number(card.finalStats?.[key]));
+  const hasAbilityStats = values.every(Number.isFinite);
+  const total = hasAbilityStats
+    ? values.reduce((sum, value) => sum + value, 0)
+    : Number(card.finalStatTotal || 0);
+  const peak = hasAbilityStats ? Math.max(...values) : 0;
+  const type = typeMeta(card.types?.[0] || card.type);
+  return statRadarMarkup({
+    sectionId: "abilityRadar",
+    eyebrow: "STAT DISTRIBUTION",
+    title: "能力值六维分布",
+    values,
+    scaleMax: peak,
+    summary: `${formatNumber(total)} 总值 · 峰值 ${formatNumber(peak)}`,
+    emptySummary: "未公开",
+    emptyCopy: card.fixedStats
+      ? "固定能力点已单独记录，来源未公开最终六维能力值。"
+      : "该卡牌的最终能力值数据未公开。",
+    ariaSummary: hasAbilityStats
+      ? STAT_KEYS.map((key, index) => `${STAT_NAMES[key]} ${values[index]}`).join("，")
+      : "最终能力值未公开",
+    accent: type.color,
+    highlight: (value) => value === peak,
+    highlightClass: "is-peak"
+  });
+}
+
+function resultStatRadarsMarkup(card) {
+  return `
+    <div class="result-stat-radars">
+      ${ivRadarMarkup(card)}
+      ${abilityRadarMarkup(card)}
+    </div>
   `;
 }
 
@@ -1379,11 +1496,14 @@ function renderResultCard(index, { animate = true } = {}) {
   $("#resultCardMount").innerHTML =
     `${cardMarkup(card)}${resultCeremonyCardMarkup(card.rarity)}`;
   $("#resultCardMount").className =
-    `card-mount reveal-${revealTier(card.rarity)}${ceremonyMeta ? " is-awaiting-ceremony" : ""}`;
+    `card-mount reveal-${revealTier(card.rarity)}`
+    + `${ceremonyMeta ? " is-awaiting-ceremony" : ""}`
+    + `${card.foil ? " is-foil-variant" : ""}`
+    + `${card.shiny ? " is-shiny-variant" : ""}`;
   $("#resultCardStage").className =
     `result-card-stage rarity-tier-${revealTier(card.rarity)} rarity-${card.rarity}`;
   $("#resultCardStage").style.setProperty("--result-rarity", rarityMeta(card.rarity).accent);
-  $("#resultIvPanel").innerHTML = ivRadarMarkup(card);
+  $("#resultIvPanel").innerHTML = resultStatRadarsMarkup(card);
   $("#favoriteButton").classList.toggle("is-active", Boolean(card.favorite));
   $("#favoriteButton").setAttribute("aria-pressed", String(Boolean(card.favorite)));
   $("#favoriteButton").setAttribute(

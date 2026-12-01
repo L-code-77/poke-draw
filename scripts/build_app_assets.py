@@ -43,10 +43,16 @@ TYPE_PACKS = (
 
 SOURCE_WEIGHTS = {
     "random-species": 1.0,
-    "random-event-encounter": 0.32,
-    "fixed-legendary": 0.16,
-    "fixed-mythical": 0.08,
-    "fixed-event-gift": 0.035,
+    "random-event-encounter": 0.14,
+    "fixed-legendary": 0.025,
+    "fixed-mythical": 0.012,
+    "fixed-event-gift": 0.01,
+}
+
+BASIC_SOURCE_WEIGHTS = {
+    "random-species": 1.0,
+    "random-event-encounter": 0.08,
+    "fixed-event-gift": 0.005,
 }
 
 
@@ -83,8 +89,12 @@ def base_pack(
     cover_species_id: str | None = None,
     minimum_rarity: str | None = None,
     pack_tier: str = "poke",
+    card_count: int | None = None,
+    pity_limit: int = 40,
+    pity_minimum: str = "SSR",
+    card_weights: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
-    return {
+    pack = {
         "id": pack_id,
         "name": name,
         "series": series,
@@ -105,10 +115,15 @@ def base_pack(
         "featured": featured,
         "coverSpeciesId": cover_species_id,
         "packTier": pack_tier,
-        "pity": {"limit": 40, "minimumRarity": "SSR"},
+        "pity": {"limit": pity_limit, "minimumRarity": pity_minimum},
         "minimumRarity": minimum_rarity,
         "unlock": {"level": 1},
     }
+    if card_count is not None:
+        pack["cardCount"] = card_count
+    if card_weights:
+        pack["cardWeights"] = card_weights
+    return pack
 
 
 def build_packs() -> dict[str, Any]:
@@ -127,10 +142,22 @@ def build_packs() -> dict[str, Any]:
             accent_deep="#6f501b",
             glow="#ffe69a",
             symbol="✦",
-            filters={},
+            filters={"excludeTags": ["mega-evolution"]},
             edition="NO. 01",
             featured=True,
             cover_species_id="pikachu",
+            source_weights=BASIC_SOURCE_WEIGHTS,
+            pity_limit=80,
+            card_weights={
+                "baseStatTotalBands": [
+                    {"maximumTotal": 349, "weight": 3.0},
+                    {"maximumTotal": 449, "weight": 1.8},
+                    {"maximumTotal": 519, "weight": 0.7},
+                    {"maximumTotal": 599, "weight": 0.25},
+                    {"maximumTotal": 669, "weight": 0.07},
+                    {"maximumTotal": 9999, "weight": 0.02},
+                ],
+            },
         ),
         base_pack(
             pack_id="archive-daily",
@@ -152,6 +179,7 @@ def build_packs() -> dict[str, Any]:
             minimum_rarity="R",
             cover_species_id="eevee",
             pack_tier="great",
+            card_count=2,
         ),
     ]
 
@@ -222,6 +250,117 @@ def build_packs() -> dict[str, Any]:
                 }.get(type_id),
             )
         )
+
+    packs.extend(
+        [
+            base_pack(
+                pack_id="premium-discovery",
+                name="稀有发掘",
+                series="RARE DISCOVERY",
+                kicker="RARE PACK · R+",
+                tagline="普通卡包之外，第一次看见更亮的光",
+                description="每次开启至少获得 R 稀有度，适合稳定积累进阶收藏。",
+                category="进阶卡包",
+                kind="premium",
+                price=460,
+                accent="#5f9dc5",
+                accent_deep="#234d69",
+                glow="#b9ebff",
+                symbol="✦",
+                filters={},
+                edition="PREMIUM · R",
+                source_weights={
+                    "random-species": 1.0,
+                    "random-event-encounter": 0.18,
+                    "fixed-legendary": 0.04,
+                    "fixed-mythical": 0.02,
+                    "fixed-event-gift": 0.005,
+                },
+                minimum_rarity="R",
+                pack_tier="great",
+                card_count=3,
+            ),
+            base_pack(
+                pack_id="premium-radiance",
+                name="璀璨珍藏",
+                series="RADIANT COLLECTION",
+                kicker="RARE PACK · SR+",
+                tagline="每一张，都值得放进单独的卡册",
+                description="每次开启至少获得 SR 稀有度，并提高传说与幻兽出现机会。",
+                category="进阶卡包",
+                kind="premium",
+                price=760,
+                accent="#a06fd1",
+                accent_deep="#46266a",
+                glow="#e4c6ff",
+                symbol="✧",
+                filters={},
+                edition="PREMIUM · SR",
+                source_weights={
+                    "random-species": 1.0,
+                    "random-event-encounter": 0.2,
+                    "fixed-legendary": 0.3,
+                    "fixed-mythical": 0.15,
+                    "fixed-event-gift": 0.01,
+                },
+                minimum_rarity="SR",
+                pack_tier="ultra",
+                card_count=2,
+            ),
+            base_pack(
+                pack_id="premium-master",
+                name="星耀秘藏",
+                series="MASTER VAULT",
+                kicker="RARE PACK · SSR+",
+                tagline="只留下真正耀眼的记录",
+                description="稀有度下限为 SSR 的高阶卡包，传说与幻兽拥有更高抽取权重。",
+                category="进阶卡包",
+                kind="premium",
+                price=1080,
+                accent="#d7aa39",
+                accent_deep="#6a4a08",
+                glow="#fff0a8",
+                symbol="✺",
+                filters={},
+                edition="PREMIUM · SSR",
+                source_weights={
+                    "random-species": 1.0,
+                    "random-event-encounter": 0.15,
+                    "fixed-legendary": 0.5,
+                    "fixed-mythical": 0.25,
+                },
+                minimum_rarity="SSR",
+                pack_tier="master",
+                card_count=1,
+                pity_limit=20,
+            ),
+            base_pack(
+                pack_id="theme-mega",
+                name="超级进化",
+                series="MEGA EVOLUTION",
+                kicker="MEGA PACK · SSR+",
+                tagline="突破原本形态的力量",
+                description="收录全部超级进化形态，并使每次开启至少出现 SSR 稀有度。",
+                category="主题卡包",
+                kind="premium",
+                price=920,
+                accent="#c7863f",
+                accent_deep="#613711",
+                glow="#ffd99a",
+                symbol="◆",
+                filters={"tags": ["mega-evolution"]},
+                edition="THEME · MEGA",
+                source_weights={
+                    "random-species": 1.0,
+                    "fixed-legendary": 0.35,
+                    "fixed-mythical": 0.15,
+                },
+                minimum_rarity="SSR",
+                pack_tier="master",
+                card_count=2,
+            ),
+        ]
+    )
 
     packs.extend(
         [
@@ -352,6 +491,7 @@ def build_packs() -> dict[str, Any]:
         "schemaVersion": 1,
         "categories": [
             {"id": "featured", "name": "精选"},
+            {"id": "premium", "name": "进阶"},
             {"id": "region", "name": "地区"},
             {"id": "type", "name": "属性"},
             {"id": "theme", "name": "主题"},

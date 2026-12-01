@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
   "method": "live-weights-analytic-rarity-blend",
-  "rarityPolicyVersion": "potential-iv-cap-v2",
+  "rarityPolicyVersion": "potential-base-stat-v1",
   "dynamicDistribution": {
-    "C": 86.3962,
-    "R": 12.76,
-    "SR": 0.7799,
-    "SSR": 0.0292,
-    "UR": 0.0011,
-    "XR": 0.0336,
+    "C": 59.1787,
+    "R": 35.1873,
+    "SR": 5.2726,
+    "SSR": 0.3494,
+    "UR": 0.002,
+    "XR": 0.0,
     "PR": 0.0,
-    "EVENT": 0.0
+    "EVENT": 0.0099
   },
   "packs": [
     {
@@ -18,37 +18,35 @@
       "packName": "宝可梦卡包",
       "category": "精选卡包",
       "edition": "NO. 01",
-      "poolSize": 2544,
+      "poolSize": 2324,
       "minimumRarity": null,
-      "pityLimit": 40,
+      "pityLimit": 80,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.9394,
+      "guaranteeStatePercentage": 1.0848,
       "sourceWeightShare": {
-        "random-species": 86.5128,
-        "random-event-encounter": 8.5441,
-        "fixed-legendary": 1.0399,
-        "fixed-mythical": 0.4848,
-        "fixed-event-gift": 3.4184
+        "random-species": 97.8435,
+        "random-event-encounter": 1.7463,
+        "fixed-event-gift": 0.4101
       },
       "noPityPercentages": {
-        "C": 82.4488,
-        "R": 12.1293,
-        "SR": 0.7625,
-        "SSR": 0.077,
-        "UR": 0.001,
-        "XR": 0.847,
-        "PR": 0.3162,
-        "EVENT": 3.4184
+        "C": 58.936,
+        "R": 35.043,
+        "SR": 5.251,
+        "SSR": 0.348,
+        "UR": 0.002,
+        "XR": 0.0,
+        "PR": 0.0,
+        "EVENT": 0.42
       },
       "withPityPercentages": {
-        "C": 80.8498,
-        "R": 11.894,
-        "SR": 0.7477,
-        "SSR": 0.1958,
-        "UR": 0.0025,
-        "XR": 2.154,
-        "PR": 0.8041,
-        "EVENT": 3.3521
+        "C": 58.2967,
+        "R": 34.6629,
+        "SR": 5.194,
+        "SSR": 1.4228,
+        "UR": 0.0082,
+        "XR": 0.0,
+        "PR": 0.0,
+        "EVENT": 0.4154
       }
     },
     {
@@ -56,37 +54,37 @@
       "packName": "每日星辉",
       "category": "每日补给",
       "edition": "DAILY",
-      "poolSize": 2544,
+      "poolSize": 2650,
       "minimumRarity": "R",
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 0.4276,
+      "guaranteeStatePercentage": 1.8553,
       "sourceWeightShare": {
-        "random-species": 86.5128,
-        "random-event-encounter": 8.5441,
-        "fixed-legendary": 1.0399,
-        "fixed-mythical": 0.4848,
-        "fixed-event-gift": 3.4184
+        "random-species": 94.962,
+        "random-event-encounter": 3.7807,
+        "fixed-legendary": 0.1799,
+        "fixed-mythical": 0.0895,
+        "fixed-event-gift": 0.9878
       },
       "noPityPercentages": {
         "C": 0.0,
-        "R": 69.1078,
-        "SR": 4.3442,
-        "SSR": 0.4386,
-        "UR": 0.0057,
-        "XR": 4.8257,
-        "PR": 1.8015,
-        "EVENT": 19.4764
+        "R": 83.6018,
+        "SR": 12.5515,
+        "SSR": 1.2407,
+        "UR": 0.0304,
+        "XR": 0.1755,
+        "PR": 0.0,
+        "EVENT": 2.4001
       },
       "withPityPercentages": {
         "C": 0.0,
-        "R": 68.8122,
-        "SR": 4.3257,
-        "SSR": 0.4632,
-        "UR": 0.006,
-        "XR": 5.0969,
-        "PR": 1.9028,
-        "EVENT": 19.3932
+        "R": 82.0507,
+        "SR": 12.3187,
+        "SSR": 2.8089,
+        "UR": 0.0689,
+        "XR": 0.3973,
+        "PR": 0.0,
+        "EVENT": 2.3556
       }
     },
     {
@@ -94,37 +92,37 @@
       "packName": "关都卡包",
       "category": "地区卡包",
       "edition": "NO. 02",
-      "poolSize": 580,
+      "poolSize": 601,
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 2.2061,
+      "guaranteeStatePercentage": 2.2774,
       "sourceWeightShare": {
-        "random-species": 84.434,
-        "random-event-encounter": 9.5094,
-        "fixed-legendary": 0.5283,
-        "fixed-mythical": 0.1132,
-        "fixed-event-gift": 5.4151
+        "random-species": 94.1239,
+        "random-event-encounter": 4.1928,
+        "fixed-legendary": 0.107,
+        "fixed-mythical": 0.0171,
+        "fixed-event-gift": 1.5592
       },
       "noPityPercentages": {
-        "C": 81.239,
-        "R": 11.9872,
-        "SR": 0.7327,
-        "SSR": 0.0275,
-        "UR": 0.001,
-        "XR": 0.5221,
-        "PR": 0.0755,
-        "EVENT": 5.4151
+        "C": 58.1826,
+        "R": 34.595,
+        "SR": 5.1839,
+        "SSR": 0.432,
+        "UR": 0.002,
+        "XR": 0.0357,
+        "PR": 0.0,
+        "EVENT": 1.569
       },
       "withPityPercentages": {
-        "C": 79.4468,
-        "R": 11.7227,
-        "SR": 0.7165,
-        "SSR": 0.1237,
-        "UR": 0.0044,
-        "XR": 2.3504,
-        "PR": 0.3398,
-        "EVENT": 5.2956
+        "C": 56.8575,
+        "R": 33.8071,
+        "SR": 5.0658,
+        "SSR": 2.517,
+        "UR": 0.0115,
+        "XR": 0.2077,
+        "PR": 0.0,
+        "EVENT": 1.5332
       }
     },
     {
@@ -132,37 +130,37 @@
       "packName": "城都卡包",
       "category": "地区卡包",
       "edition": "NO. 03",
-      "poolSize": 291,
+      "poolSize": 300,
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 2.1192,
+      "guaranteeStatePercentage": 2.2696,
       "sourceWeightShare": {
-        "random-species": 86.423,
-        "random-event-encounter": 8.0201,
-        "fixed-legendary": 0.6914,
-        "fixed-mythical": 0.2074,
-        "fixed-event-gift": 4.6582
+        "random-species": 94.98,
+        "random-event-encounter": 3.5378,
+        "fixed-legendary": 0.1089,
+        "fixed-mythical": 0.0314,
+        "fixed-event-gift": 1.3419
       },
       "noPityPercentages": {
-        "C": 81.7334,
-        "R": 12.0509,
-        "SR": 0.7366,
-        "SSR": 0.0276,
-        "UR": 0.001,
-        "XR": 0.5157,
-        "PR": 0.2766,
-        "EVENT": 4.6582
+        "C": 58.3016,
+        "R": 34.6658,
+        "SR": 5.1945,
+        "SSR": 0.441,
+        "UR": 0.002,
+        "XR": 0.0436,
+        "PR": 0.0,
+        "EVENT": 1.3517
       },
       "withPityPercentages": {
-        "C": 80.0013,
-        "R": 11.7955,
-        "SR": 0.721,
-        "SSR": 0.0983,
-        "UR": 0.0035,
-        "XR": 1.8361,
-        "PR": 0.9847,
-        "EVENT": 4.5595
+        "C": 56.9783,
+        "R": 33.879,
+        "SR": 5.0766,
+        "SSR": 2.4881,
+        "UR": 0.0112,
+        "XR": 0.2458,
+        "PR": 0.0,
+        "EVENT": 1.321
       }
     },
     {
@@ -170,37 +168,37 @@
       "packName": "丰缘卡包",
       "category": "地区卡包",
       "edition": "NO. 04",
-      "poolSize": 364,
+      "poolSize": 386,
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 2.0036,
+      "guaranteeStatePercentage": 2.2283,
       "sourceWeightShare": {
-        "random-species": 90.724,
-        "random-event-encounter": 2.7432,
-        "fixed-legendary": 0.9144,
-        "fixed-mythical": 0.3429,
-        "fixed-event-gift": 5.2756
+        "random-species": 97.2445,
+        "random-event-encounter": 1.119,
+        "fixed-legendary": 0.1832,
+        "fixed-mythical": 0.048,
+        "fixed-event-gift": 1.4054
       },
       "noPityPercentages": {
-        "C": 80.9807,
-        "R": 11.9264,
-        "SR": 0.729,
-        "SSR": 0.0273,
-        "UR": 0.001,
-        "XR": 0.7172,
-        "PR": 0.3429,
-        "EVENT": 5.2756
+        "C": 58.2102,
+        "R": 34.6115,
+        "SR": 5.1863,
+        "SSR": 0.4749,
+        "UR": 0.002,
+        "XR": 0.0999,
+        "PR": 0.0,
+        "EVENT": 1.4151
       },
       "withPityPercentages": {
-        "C": 79.3582,
-        "R": 11.6874,
-        "SR": 0.7144,
-        "SSR": 0.0771,
-        "UR": 0.0028,
-        "XR": 2.023,
-        "PR": 0.9673,
-        "EVENT": 5.1699
+        "C": 56.9131,
+        "R": 33.8402,
+        "SR": 5.0708,
+        "SSR": 2.2991,
+        "UR": 0.0096,
+        "XR": 0.4837,
+        "PR": 0.0,
+        "EVENT": 1.3836
       }
     },
     {
@@ -208,37 +206,37 @@
       "packName": "神奥卡包",
       "category": "地区卡包",
       "edition": "NO. 05",
-      "poolSize": 282,
+      "poolSize": 295,
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.7199,
+      "guaranteeStatePercentage": 2.1508,
       "sourceWeightShare": {
-        "random-species": 87.5212,
-        "random-event-encounter": 5.1195,
-        "fixed-legendary": 1.3552,
-        "fixed-mythical": 1.1293,
-        "fixed-event-gift": 4.8748
+        "random-species": 95.9314,
+        "random-event-encounter": 2.2384,
+        "fixed-legendary": 0.2351,
+        "fixed-mythical": 0.2031,
+        "fixed-event-gift": 1.3919
       },
       "noPityPercentages": {
-        "C": 80.7909,
-        "R": 11.8209,
-        "SR": 0.7225,
-        "SSR": 0.1024,
-        "UR": 0.001,
-        "XR": 1.0098,
-        "PR": 0.6776,
-        "EVENT": 4.8748
+        "C": 58.0956,
+        "R": 34.5433,
+        "SR": 5.21,
+        "SSR": 0.5622,
+        "UR": 0.0245,
+        "XR": 0.1627,
+        "PR": 0.0,
+        "EVENT": 1.4017
       },
       "withPityPercentages": {
-        "C": 79.4014,
-        "R": 11.6176,
-        "SR": 0.7101,
-        "SSR": 0.1989,
-        "UR": 0.0019,
-        "XR": 1.9623,
-        "PR": 1.3167,
-        "EVENT": 4.791
+        "C": 56.8461,
+        "R": 33.8004,
+        "SR": 5.0979,
+        "SSR": 2.1635,
+        "UR": 0.0945,
+        "XR": 0.6262,
+        "PR": 0.0,
+        "EVENT": 1.3715
       }
     },
     {
@@ -246,37 +244,37 @@
       "packName": "合众卡包",
       "category": "地区卡包",
       "edition": "NO. 06",
-      "poolSize": 301,
+      "poolSize": 309,
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.9887,
+      "guaranteeStatePercentage": 2.237,
       "sourceWeightShare": {
-        "random-species": 91.721,
-        "random-event-encounter": 4.6343,
-        "fixed-legendary": 0.8689,
-        "fixed-mythical": 0.5793,
-        "fixed-event-gift": 2.1965
+        "random-species": 97.1056,
+        "random-event-encounter": 2.0392,
+        "fixed-legendary": 0.1366,
+        "fixed-mythical": 0.0874,
+        "fixed-event-gift": 0.6312
       },
       "noPityPercentages": {
-        "C": 83.6335,
-        "R": 12.2949,
-        "SR": 0.7515,
-        "SSR": 0.0282,
-        "UR": 0.001,
-        "XR": 0.8047,
-        "PR": 0.2896,
-        "EVENT": 2.1965
+        "C": 58.6726,
+        "R": 34.8864,
+        "SR": 5.2421,
+        "SSR": 0.5103,
+        "UR": 0.002,
+        "XR": 0.0455,
+        "PR": 0.0,
+        "EVENT": 0.641
       },
       "withPityPercentages": {
-        "C": 81.9703,
-        "R": 12.0504,
-        "SR": 0.7366,
-        "SSR": 0.0775,
-        "UR": 0.0028,
-        "XR": 2.2131,
-        "PR": 0.7965,
-        "EVENT": 2.1528
+        "C": 57.3601,
+        "R": 34.106,
+        "SR": 5.1248,
+        "SSR": 2.5454,
+        "UR": 0.0099,
+        "XR": 0.227,
+        "PR": 0.0,
+        "EVENT": 0.6267
       }
     },
     {
@@ -284,37 +282,37 @@
       "packName": "卡洛斯卡包",
       "category": "地区卡包",
       "edition": "NO. 07",
-      "poolSize": 154,
+      "poolSize": 168,
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 2.0371,
+      "guaranteeStatePercentage": 2.1964,
       "sourceWeightShare": {
-        "random-species": 90.9211,
-        "random-event-encounter": 4.6383,
-        "fixed-legendary": 0.6325,
-        "fixed-mythical": 0.9487,
-        "fixed-event-gift": 2.8594
+        "random-species": 97.0468,
+        "random-event-encounter": 1.8918,
+        "fixed-legendary": 0.1228,
+        "fixed-mythical": 0.1769,
+        "fixed-event-gift": 0.7616
       },
       "noPityPercentages": {
-        "C": 83.1922,
-        "R": 12.1934,
-        "SR": 0.7453,
-        "SSR": 0.0279,
-        "UR": 0.001,
-        "XR": 0.5592,
-        "PR": 0.4217,
-        "EVENT": 2.8594
+        "C": 58.5506,
+        "R": 34.8138,
+        "SR": 5.2167,
+        "SSR": 0.5091,
+        "UR": 0.0315,
+        "XR": 0.1069,
+        "PR": 0.0,
+        "EVENT": 0.7714
       },
       "withPityPercentages": {
-        "C": 81.4974,
-        "R": 11.945,
-        "SR": 0.7301,
-        "SSR": 0.0837,
-        "UR": 0.003,
-        "XR": 1.6758,
-        "PR": 1.2637,
-        "EVENT": 2.8012
+        "C": 57.2646,
+        "R": 34.0492,
+        "SR": 5.1021,
+        "SSR": 2.225,
+        "UR": 0.1375,
+        "XR": 0.4671,
+        "PR": 0.0,
+        "EVENT": 0.7545
       }
     },
     {
@@ -322,37 +320,37 @@
       "packName": "阿罗拉卡包",
       "category": "地区卡包",
       "edition": "NO. 08",
-      "poolSize": 158,
+      "poolSize": 170,
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.4995,
+      "guaranteeStatePercentage": 2.0356,
       "sourceWeightShare": {
-        "random-species": 88.6999,
-        "random-event-encounter": 5.8323,
-        "fixed-legendary": 2.1385,
-        "fixed-mythical": 1.4581,
-        "fixed-event-gift": 1.8712
+        "random-species": 96.0773,
+        "random-event-encounter": 2.6548,
+        "fixed-legendary": 0.3476,
+        "fixed-mythical": 0.3641,
+        "fixed-event-gift": 0.5562
       },
       "noPityPercentages": {
-        "C": 82.6443,
-        "R": 12.0623,
-        "SR": 1.0289,
-        "SSR": 0.2221,
-        "UR": 0.001,
-        "XR": 1.7814,
-        "PR": 0.3888,
-        "EVENT": 1.8712
+        "C": 58.4283,
+        "R": 34.7411,
+        "SR": 5.2513,
+        "SSR": 0.8115,
+        "UR": 0.093,
+        "XR": 0.1087,
+        "PR": 0.0,
+        "EVENT": 0.566
       },
       "withPityPercentages": {
-        "C": 81.405,
-        "R": 11.8814,
-        "SR": 1.0135,
-        "SSR": 0.3578,
-        "UR": 0.0016,
-        "XR": 2.8709,
-        "PR": 0.6266,
-        "EVENT": 1.8431
+        "C": 57.2389,
+        "R": 34.0339,
+        "SR": 5.1444,
+        "SSR": 2.4253,
+        "UR": 0.278,
+        "XR": 0.3249,
+        "PR": 0.0,
+        "EVENT": 0.5545
       }
     },
     {
@@ -360,37 +358,37 @@
       "packName": "伽勒尔卡包",
       "category": "地区卡包",
       "edition": "NO. 09",
-      "poolSize": 216,
+      "poolSize": 217,
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.7829,
+      "guaranteeStatePercentage": 2.2118,
       "sourceWeightShare": {
-        "random-species": 71.4954,
-        "random-event-encounter": 26.1469,
-        "fixed-legendary": 1.498,
-        "fixed-mythical": 0.2043,
-        "fixed-event-gift": 0.6554
+        "random-species": 85.8837,
+        "random-event-encounter": 13.5797,
+        "fixed-legendary": 0.2779,
+        "fixed-mythical": 0.0364,
+        "fixed-event-gift": 0.2223
       },
       "noPityPercentages": {
-        "C": 84.4955,
-        "R": 12.4592,
-        "SR": 0.7616,
-        "SSR": 0.1647,
-        "UR": 0.001,
-        "XR": 1.0541,
-        "PR": 0.4085,
-        "EVENT": 0.6554
+        "C": 58.8612,
+        "R": 35.0238,
+        "SR": 5.2696,
+        "SSR": 0.5355,
+        "UR": 0.002,
+        "XR": 0.0758,
+        "PR": 0.0,
+        "EVENT": 0.2322
       },
       "withPityPercentages": {
-        "C": 82.989,
-        "R": 12.237,
-        "SR": 0.748,
-        "SSR": 0.3422,
-        "UR": 0.0021,
-        "XR": 2.1895,
-        "PR": 0.8486,
-        "EVENT": 0.6437
+        "C": 57.5593,
+        "R": 34.2491,
+        "SR": 5.153,
+        "SSR": 2.455,
+        "UR": 0.0092,
+        "XR": 0.3474,
+        "PR": 0.0,
+        "EVENT": 0.227
       }
     },
     {
@@ -398,37 +396,37 @@
       "packName": "帕底亚卡包",
       "category": "地区卡包",
       "edition": "NO. 10",
-      "poolSize": 198,
+      "poolSize": 204,
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.8117,
+      "guaranteeStatePercentage": 2.2233,
       "sourceWeightShare": {
-        "random-species": 87.6588,
-        "random-event-encounter": 9.61,
-        "fixed-legendary": 1.4285,
-        "fixed-mythical": 0.1948,
-        "fixed-event-gift": 1.1079
+        "random-species": 95.0943,
+        "random-event-encounter": 4.321,
+        "fixed-legendary": 0.2294,
+        "fixed-mythical": 0.03,
+        "fixed-event-gift": 0.3253
       },
       "noPityPercentages": {
-        "C": 84.1664,
-        "R": 12.4115,
-        "SR": 0.7586,
-        "SSR": 0.1583,
-        "UR": 0.001,
-        "XR": 1.1365,
-        "PR": 0.2597,
-        "EVENT": 1.1079
+        "C": 58.8327,
+        "R": 35.0024,
+        "SR": 5.2418,
+        "SSR": 0.5443,
+        "UR": 0.002,
+        "XR": 0.0417,
+        "PR": 0.0,
+        "EVENT": 0.3352
       },
       "withPityPercentages": {
-        "C": 82.6416,
-        "R": 12.1866,
-        "SR": 0.7449,
-        "SSR": 0.3398,
-        "UR": 0.0022,
-        "XR": 2.4395,
-        "PR": 0.5575,
-        "EVENT": 1.0878
+        "C": 57.5246,
+        "R": 34.2242,
+        "SR": 5.1253,
+        "SSR": 2.5902,
+        "UR": 0.0095,
+        "XR": 0.1985,
+        "PR": 0.0,
+        "EVENT": 0.3277
       }
     },
     {
@@ -436,37 +434,37 @@
       "packName": "一般属性卡包",
       "category": "属性卡包",
       "edition": "TYPE · NORMAL",
-      "poolSize": 292,
+      "poolSize": 298,
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 2.2144,
+      "guaranteeStatePercentage": 2.286,
       "sourceWeightShare": {
-        "random-species": 89.4045,
-        "random-event-encounter": 6.9886,
-        "fixed-legendary": 0.4368,
-        "fixed-mythical": 0.3276,
-        "fixed-event-gift": 2.8425
+        "random-species": 95.9102,
+        "random-event-encounter": 3.1363,
+        "fixed-legendary": 0.07,
+        "fixed-mythical": 0.0504,
+        "fixed-event-gift": 0.8331
       },
       "noPityPercentages": {
-        "C": 83.4984,
-        "R": 12.2998,
-        "SR": 0.7518,
-        "SSR": 0.1374,
-        "UR": 0.001,
-        "XR": 0.3054,
-        "PR": 0.1638,
-        "EVENT": 2.8425
+        "C": 58.6144,
+        "R": 34.8693,
+        "SR": 5.2223,
+        "SSR": 0.4063,
+        "UR": 0.002,
+        "XR": 0.0427,
+        "PR": 0.0,
+        "EVENT": 0.8429
       },
       "withPityPercentages": {
-        "C": 81.6494,
-        "R": 12.0274,
-        "SR": 0.7352,
-        "SSR": 0.6351,
-        "UR": 0.0047,
-        "XR": 1.4116,
-        "PR": 0.7572,
-        "EVENT": 2.7796
+        "C": 57.2745,
+        "R": 34.0722,
+        "SR": 5.103,
+        "SSR": 2.4564,
+        "UR": 0.012,
+        "XR": 0.2582,
+        "PR": 0.0,
+        "EVENT": 0.8236
       }
     },
     {
@@ -474,37 +472,37 @@
       "packName": "火属性卡包",
       "category": "属性卡包",
       "edition": "TYPE · FIRE",
-      "poolSize": 262,
+      "poolSize": 273,
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.9484,
+      "guaranteeStatePercentage": 2.2153,
       "sourceWeightShare": {
-        "random-species": 80.7662,
-        "random-event-encounter": 12.9226,
-        "fixed-legendary": 0.994,
-        "fixed-mythical": 0.497,
-        "fixed-event-gift": 4.8201
+        "random-species": 92.5955,
+        "random-event-encounter": 5.7451,
+        "fixed-legendary": 0.1841,
+        "fixed-mythical": 0.0758,
+        "fixed-event-gift": 1.3995
       },
       "noPityPercentages": {
-        "C": 81.275,
-        "R": 11.9547,
-        "SR": 0.7307,
-        "SSR": 0.0274,
-        "UR": 0.001,
-        "XR": 0.8598,
-        "PR": 0.3313,
-        "EVENT": 4.8201
+        "C": 58.1967,
+        "R": 34.6034,
+        "SR": 5.1851,
+        "SSR": 0.5246,
+        "UR": 0.002,
+        "XR": 0.0789,
+        "PR": 0.0,
+        "EVENT": 1.4092
       },
       "withPityPercentages": {
-        "C": 79.6914,
-        "R": 11.7218,
-        "SR": 0.7165,
-        "SSR": 0.0706,
-        "UR": 0.0025,
-        "XR": 2.2168,
-        "PR": 0.8543,
-        "EVENT": 4.7262
+        "C": 56.9075,
+        "R": 33.8368,
+        "SR": 5.0703,
+        "SSR": 2.4324,
+        "UR": 0.0092,
+        "XR": 0.3659,
+        "PR": 0.0,
+        "EVENT": 1.378
       }
     },
     {
@@ -512,37 +510,37 @@
       "packName": "水属性卡包",
       "category": "属性卡包",
       "edition": "TYPE · WATER",
-      "poolSize": 385,
+      "poolSize": 396,
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 2.206,
+      "guaranteeStatePercentage": 2.2831,
       "sourceWeightShare": {
-        "random-species": 87.1229,
-        "random-event-encounter": 8.2884,
-        "fixed-legendary": 0.3767,
-        "fixed-mythical": 0.5651,
-        "fixed-event-gift": 3.6468
+        "random-species": 95.1105,
+        "random-event-encounter": 3.6848,
+        "fixed-legendary": 0.0598,
+        "fixed-mythical": 0.0861,
+        "fixed-event-gift": 1.0588
       },
       "noPityPercentages": {
-        "C": 82.8085,
-        "R": 12.1745,
-        "SR": 0.7442,
-        "SSR": 0.075,
-        "UR": 0.001,
-        "XR": 0.3617,
-        "PR": 0.1884,
-        "EVENT": 3.6468
+        "C": 58.4658,
+        "R": 34.7634,
+        "SR": 5.245,
+        "SSR": 0.4254,
+        "UR": 0.002,
+        "XR": 0.0299,
+        "PR": 0.0,
+        "EVENT": 1.0686
       },
       "withPityPercentages": {
-        "C": 80.9817,
-        "R": 11.9059,
-        "SR": 0.7277,
-        "SSR": 0.3376,
-        "UR": 0.0045,
-        "XR": 1.6282,
-        "PR": 0.848,
-        "EVENT": 3.5663
+        "C": 57.1309,
+        "R": 33.9697,
+        "SR": 5.1252,
+        "SSR": 2.5395,
+        "UR": 0.0118,
+        "XR": 0.1786,
+        "PR": 0.0,
+        "EVENT": 1.0442
       }
     },
     {
@@ -550,37 +548,37 @@
       "packName": "草属性卡包",
       "category": "属性卡包",
       "edition": "TYPE · GRASS",
-      "poolSize": 269,
+      "poolSize": 276,
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 2.1246,
+      "guaranteeStatePercentage": 2.2632,
       "sourceWeightShare": {
-        "random-species": 89.0645,
-        "random-event-encounter": 7.355,
-        "fixed-legendary": 0.5746,
-        "fixed-mythical": 0.5171,
-        "fixed-event-gift": 2.4888
+        "random-species": 95.8282,
+        "random-event-encounter": 3.2772,
+        "fixed-legendary": 0.0914,
+        "fixed-mythical": 0.079,
+        "fixed-event-gift": 0.7242
       },
       "noPityPercentages": {
-        "C": 83.6475,
-        "R": 12.3031,
-        "SR": 0.752,
-        "SSR": 0.0282,
-        "UR": 0.001,
-        "XR": 0.7794,
+        "C": 58.6493,
+        "R": 34.8725,
+        "SR": 5.2437,
+        "SSR": 0.4985,
+        "UR": 0.002,
+        "XR": 0.0,
         "PR": 0.0,
-        "EVENT": 2.4888
+        "EVENT": 0.734
       },
       "withPityPercentages": {
-        "C": 81.8703,
-        "R": 12.0417,
-        "SR": 0.736,
-        "SSR": 0.1017,
-        "UR": 0.0037,
-        "XR": 2.8107,
+        "C": 57.3219,
+        "R": 34.0833,
+        "SR": 5.1251,
+        "SSR": 2.7414,
+        "UR": 0.0109,
+        "XR": 0.0,
         "PR": 0.0,
-        "EVENT": 2.4359
+        "EVENT": 0.7174
       }
     },
     {
@@ -588,37 +586,37 @@
       "packName": "电属性卡包",
       "category": "属性卡包",
       "edition": "TYPE · ELECTRIC",
-      "poolSize": 212,
+      "poolSize": 220,
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.8031,
+      "guaranteeStatePercentage": 2.1869,
       "sourceWeightShare": {
-        "random-species": 84.735,
-        "random-event-encounter": 8.4988,
-        "fixed-legendary": 1.4165,
-        "fixed-mythical": 0.3035,
-        "fixed-event-gift": 5.0462
+        "random-species": 94.331,
+        "random-event-encounter": 3.8518,
+        "fixed-legendary": 0.2293,
+        "fixed-mythical": 0.0943,
+        "fixed-event-gift": 1.4936
       },
       "noPityPercentages": {
-        "C": 80.7529,
-        "R": 11.8966,
-        "SR": 0.7272,
-        "SSR": 0.0273,
-        "UR": 0.001,
-        "XR": 1.1442,
-        "PR": 0.4047,
-        "EVENT": 5.0462
+        "C": 58.1033,
+        "R": 34.5479,
+        "SR": 5.1768,
+        "SSR": 0.554,
+        "UR": 0.0334,
+        "XR": 0.0812,
+        "PR": 0.0,
+        "EVENT": 1.5033
       },
       "withPityPercentages": {
-        "C": 79.2968,
-        "R": 11.6821,
-        "SR": 0.7141,
-        "SSR": 0.0579,
-        "UR": 0.0021,
-        "XR": 2.4317,
-        "PR": 0.8601,
-        "EVENT": 4.9552
+        "C": 56.8327,
+        "R": 33.7924,
+        "SR": 5.0636,
+        "SSR": 2.3538,
+        "UR": 0.142,
+        "XR": 0.3451,
+        "PR": 0.0,
+        "EVENT": 1.4704
       }
     },
     {
@@ -626,37 +624,37 @@
       "packName": "冰属性卡包",
       "category": "属性卡包",
       "edition": "TYPE · ICE",
-      "poolSize": 98,
+      "poolSize": 103,
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.8418,
+      "guaranteeStatePercentage": 2.234,
       "sourceWeightShare": {
-        "random-species": 90.4175,
-        "random-event-encounter": 6.2406,
-        "fixed-legendary": 1.4183,
+        "random-species": 96.5934,
+        "random-event-encounter": 2.6563,
+        "fixed-legendary": 0.2156,
         "fixed-mythical": 0.0,
-        "fixed-event-gift": 1.9236
+        "fixed-event-gift": 0.5347
       },
       "noPityPercentages": {
-        "C": 83.5089,
-        "R": 12.3336,
-        "SR": 0.7539,
-        "SSR": 0.0283,
-        "UR": 0.001,
-        "XR": 1.1671,
-        "PR": 0.2837,
-        "EVENT": 1.9236
+        "C": 58.7347,
+        "R": 34.9233,
+        "SR": 5.2331,
+        "SSR": 0.5193,
+        "UR": 0.002,
+        "XR": 0.0431,
+        "PR": 0.0,
+        "EVENT": 0.5446
       },
       "withPityPercentages": {
-        "C": 81.9708,
-        "R": 12.1064,
-        "SR": 0.74,
-        "SSR": 0.0629,
-        "UR": 0.0023,
-        "XR": 2.598,
-        "PR": 0.6314,
-        "EVENT": 1.8882
+        "C": 57.4226,
+        "R": 34.1431,
+        "SR": 5.1162,
+        "SSR": 2.5631,
+        "UR": 0.0098,
+        "XR": 0.2128,
+        "PR": 0.0,
+        "EVENT": 0.5324
       }
     },
     {
@@ -664,37 +662,37 @@
       "packName": "格斗属性卡包",
       "category": "属性卡包",
       "edition": "TYPE · FIGHTING",
-      "poolSize": 159,
+      "poolSize": 175,
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.6126,
+      "guaranteeStatePercentage": 2.192,
       "sourceWeightShare": {
-        "random-species": 88.2112,
-        "random-event-encounter": 6.8553,
-        "fixed-legendary": 1.8146,
-        "fixed-mythical": 0.6049,
-        "fixed-event-gift": 2.514
+        "random-species": 96.2933,
+        "random-event-encounter": 2.6962,
+        "fixed-legendary": 0.2832,
+        "fixed-mythical": 0.0816,
+        "fixed-event-gift": 0.6457
       },
       "noPityPercentages": {
-        "C": 82.5371,
-        "R": 12.1305,
-        "SR": 0.7415,
-        "SSR": 0.2294,
-        "UR": 0.001,
-        "XR": 1.4433,
-        "PR": 0.4033,
-        "EVENT": 2.514
+        "C": 58.5807,
+        "R": 34.8601,
+        "SR": 5.2465,
+        "SSR": 0.5702,
+        "UR": 0.002,
+        "XR": 0.085,
+        "PR": 0.0,
+        "EVENT": 0.6556
       },
       "withPityPercentages": {
-        "C": 81.2061,
-        "R": 11.9349,
-        "SR": 0.7295,
-        "SSR": 0.4039,
-        "UR": 0.0018,
-        "XR": 2.5406,
-        "PR": 0.7098,
-        "EVENT": 2.4735
+        "C": 57.2966,
+        "R": 34.0959,
+        "SR": 5.1315,
+        "SSR": 2.4597,
+        "UR": 0.0086,
+        "XR": 0.3665,
+        "PR": 0.0,
+        "EVENT": 0.6412
       }
     },
     {
@@ -702,37 +700,37 @@
       "packName": "毒属性卡包",
       "category": "属性卡包",
       "edition": "TYPE · POISON",
-      "poolSize": 174,
+      "poolSize": 181,
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 2.125,
+      "guaranteeStatePercentage": 2.2685,
       "sourceWeightShare": {
-        "random-species": 89.0684,
-        "random-event-encounter": 7.954,
-        "fixed-legendary": 0.6628,
-        "fixed-mythical": 0.2486,
-        "fixed-event-gift": 2.0662
+        "random-species": 95.8111,
+        "random-event-encounter": 3.4616,
+        "fixed-legendary": 0.103,
+        "fixed-mythical": 0.0371,
+        "fixed-event-gift": 0.5872
       },
       "noPityPercentages": {
-        "C": 83.9894,
-        "R": 12.3801,
-        "SR": 0.7567,
-        "SSR": 0.0284,
-        "UR": 0.001,
-        "XR": 0.6126,
-        "PR": 0.1657,
-        "EVENT": 2.0662
+        "C": 58.7483,
+        "R": 34.9314,
+        "SR": 5.2343,
+        "SSR": 0.4612,
+        "UR": 0.002,
+        "XR": 0.0258,
+        "PR": 0.0,
+        "EVENT": 0.5971
       },
       "withPityPercentages": {
-        "C": 82.2046,
-        "R": 12.117,
-        "SR": 0.7406,
-        "SSR": 0.1024,
-        "UR": 0.0037,
-        "XR": 2.2112,
-        "PR": 0.5982,
-        "EVENT": 2.0223
+        "C": 57.4156,
+        "R": 34.139,
+        "SR": 5.1155,
+        "SSR": 2.5905,
+        "UR": 0.0112,
+        "XR": 0.1447,
+        "PR": 0.0,
+        "EVENT": 0.5835
       }
     },
     {
@@ -740,37 +738,37 @@
       "packName": "地面属性卡包",
       "category": "属性卡包",
       "edition": "TYPE · GROUND",
-      "poolSize": 149,
+      "poolSize": 156,
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 2.1152,
+      "guaranteeStatePercentage": 2.2652,
       "sourceWeightShare": {
-        "random-species": 91.2036,
-        "random-event-encounter": 5.7602,
-        "fixed-legendary": 0.768,
+        "random-species": 96.738,
+        "random-event-encounter": 2.4774,
+        "fixed-legendary": 0.1475,
         "fixed-mythical": 0.0,
-        "fixed-event-gift": 2.2681
+        "fixed-event-gift": 0.6371
       },
       "noPityPercentages": {
-        "C": 83.7731,
-        "R": 12.3726,
-        "SR": 0.7563,
-        "SSR": 0.0284,
-        "UR": 0.001,
-        "XR": 0.6086,
-        "PR": 0.192,
-        "EVENT": 2.2681
+        "C": 58.7144,
+        "R": 34.9113,
+        "SR": 5.2313,
+        "SSR": 0.4352,
+        "UR": 0.002,
+        "XR": 0.059,
+        "PR": 0.0,
+        "EVENT": 0.6469
       },
       "withPityPercentages": {
-        "C": 82.0011,
-        "R": 12.1109,
-        "SR": 0.7403,
-        "SSR": 0.1,
-        "UR": 0.0036,
-        "XR": 2.1467,
-        "PR": 0.6773,
-        "EVENT": 2.2201
+        "C": 57.3844,
+        "R": 34.1205,
+        "SR": 5.1128,
+        "SSR": 2.4121,
+        "UR": 0.011,
+        "XR": 0.327,
+        "PR": 0.0,
+        "EVENT": 0.6322
       }
     },
     {
@@ -778,37 +776,37 @@
       "packName": "飞行属性卡包",
       "category": "属性卡包",
       "edition": "TYPE · FLYING",
-      "poolSize": 278,
+      "poolSize": 289,
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.6327,
+      "guaranteeStatePercentage": 2.1844,
       "sourceWeightShare": {
-        "random-species": 86.7356,
-        "random-event-encounter": 7.0089,
-        "fixed-legendary": 1.9625,
+        "random-species": 95.3839,
+        "random-event-encounter": 3.0628,
+        "fixed-legendary": 0.3282,
         "fixed-mythical": 0.0,
-        "fixed-event-gift": 4.293
+        "fixed-event-gift": 1.2251
       },
       "noPityPercentages": {
-        "C": 80.9917,
-        "R": 11.9618,
-        "SR": 0.7312,
-        "SSR": 0.0274,
-        "UR": 0.001,
-        "XR": 1.4333,
-        "PR": 0.5607,
-        "EVENT": 4.293
+        "C": 58.2595,
+        "R": 34.6408,
+        "SR": 5.1907,
+        "SSR": 0.5628,
+        "UR": 0.002,
+        "XR": 0.1094,
+        "PR": 0.0,
+        "EVENT": 1.2349
       },
       "withPityPercentages": {
-        "C": 79.6694,
-        "R": 11.7665,
-        "SR": 0.7192,
-        "SSR": 0.0491,
-        "UR": 0.0018,
-        "XR": 2.5669,
-        "PR": 1.0042,
-        "EVENT": 4.2229
+        "C": 56.9869,
+        "R": 33.8841,
+        "SR": 5.0773,
+        "SSR": 2.374,
+        "UR": 0.0083,
+        "XR": 0.4614,
+        "PR": 0.0,
+        "EVENT": 1.2079
       }
     },
     {
@@ -816,37 +814,37 @@
       "packName": "超能力属性卡包",
       "category": "属性卡包",
       "edition": "TYPE · PSYCHIC",
-      "poolSize": 327,
+      "poolSize": 342,
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.2948,
+      "guaranteeStatePercentage": 2.0133,
       "sourceWeightShare": {
-        "random-species": 82.3903,
-        "random-event-encounter": 7.5761,
-        "fixed-legendary": 2.5759,
-        "fixed-mythical": 1.591,
-        "fixed-event-gift": 5.8668
+        "random-species": 94.1882,
+        "random-event-encounter": 3.3639,
+        "fixed-legendary": 0.5046,
+        "fixed-mythical": 0.2422,
+        "fixed-event-gift": 1.7012
       },
       "noPityPercentages": {
-        "C": 78.7882,
-        "R": 11.4797,
-        "SR": 0.8532,
-        "SSR": 0.1778,
-        "UR": 0.0009,
-        "XR": 2.2273,
-        "PR": 0.6061,
-        "EVENT": 5.8668
+        "C": 57.73,
+        "R": 34.3259,
+        "SR": 5.1676,
+        "SSR": 0.8714,
+        "UR": 0.002,
+        "XR": 0.1922,
+        "PR": 0.0,
+        "EVENT": 1.7108
       },
       "withPityPercentages": {
-        "C": 77.7681,
-        "R": 11.3311,
-        "SR": 0.8422,
-        "SSR": 0.252,
-        "UR": 0.0013,
-        "XR": 3.1558,
-        "PR": 0.8588,
-        "EVENT": 5.7908
+        "C": 56.5678,
+        "R": 33.6349,
+        "SR": 5.0635,
+        "SSR": 2.5002,
+        "UR": 0.0056,
+        "XR": 0.5515,
+        "PR": 0.0,
+        "EVENT": 1.6764
       }
     },
     {
@@ -854,37 +852,37 @@
       "packName": "虫属性卡包",
       "category": "属性卡包",
       "edition": "TYPE · BUG",
-      "poolSize": 156,
+      "poolSize": 162,
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 2.431,
+      "guaranteeStatePercentage": 2.3162,
       "sourceWeightShare": {
-        "random-species": 91.5539,
-        "random-event-encounter": 6.7609,
+        "random-species": 96.627,
+        "random-event-encounter": 2.9287,
         "fixed-legendary": 0.0,
-        "fixed-mythical": 0.2415,
-        "fixed-event-gift": 1.4437
+        "fixed-mythical": 0.0359,
+        "fixed-event-gift": 0.4084
       },
       "noPityPercentages": {
-        "C": 85.1012,
-        "R": 12.545,
-        "SR": 0.7668,
-        "SSR": 0.0287,
-        "UR": 0.001,
-        "XR": 0.1135,
+        "C": 58.9158,
+        "R": 35.031,
+        "SR": 5.2492,
+        "SSR": 0.3837,
+        "UR": 0.002,
+        "XR": 0.0,
         "PR": 0.0,
-        "EVENT": 1.4437
+        "EVENT": 0.4183
       },
       "withPityPercentages": {
-        "C": 83.0325,
-        "R": 12.24,
-        "SR": 0.7482,
-        "SSR": 0.5158,
-        "UR": 0.0185,
-        "XR": 2.0364,
+        "C": 57.5512,
+        "R": 34.2196,
+        "SR": 5.1276,
+        "SSR": 2.6791,
+        "UR": 0.014,
+        "XR": 0.0,
         "PR": 0.0,
-        "EVENT": 1.4086
+        "EVENT": 0.4086
       }
     },
     {
@@ -892,37 +890,37 @@
       "packName": "岩石属性卡包",
       "category": "属性卡包",
       "edition": "TYPE · ROCK",
-      "poolSize": 152,
+      "poolSize": 159,
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 2.2516,
+      "guaranteeStatePercentage": 2.2666,
       "sourceWeightShare": {
-        "random-species": 89.2443,
-        "random-event-encounter": 8.1595,
-        "fixed-legendary": 0.3709,
-        "fixed-mythical": 0.2782,
-        "fixed-event-gift": 1.9471
+        "random-species": 95.652,
+        "random-event-encounter": 3.6371,
+        "fixed-legendary": 0.059,
+        "fixed-mythical": 0.085,
+        "fixed-event-gift": 0.5668
       },
       "noPityPercentages": {
-        "C": 84.3386,
-        "R": 12.4287,
-        "SR": 0.7597,
-        "SSR": 0.0285,
-        "UR": 0.001,
-        "XR": 0.4963,
+        "C": 58.758,
+        "R": 34.9372,
+        "SR": 5.2351,
+        "SSR": 0.4485,
+        "UR": 0.0303,
+        "XR": 0.0142,
         "PR": 0.0,
-        "EVENT": 1.9471
+        "EVENT": 0.5767
       },
       "withPityPercentages": {
-        "C": 82.4397,
-        "R": 12.1489,
-        "SR": 0.7426,
-        "SSR": 0.1498,
-        "UR": 0.0054,
-        "XR": 2.6104,
+        "C": 57.4262,
+        "R": 34.1453,
+        "SR": 5.1165,
+        "SSR": 2.5003,
+        "UR": 0.1691,
+        "XR": 0.079,
         "PR": 0.0,
-        "EVENT": 1.9033
+        "EVENT": 0.5636
       }
     },
     {
@@ -930,37 +928,37 @@
       "packName": "幽灵属性卡包",
       "category": "属性卡包",
       "edition": "TYPE · GHOST",
-      "poolSize": 166,
+      "poolSize": 173,
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 2.0488,
+      "guaranteeStatePercentage": 2.2245,
       "sourceWeightShare": {
-        "random-species": 83.1734,
-        "random-event-encounter": 12.6935,
-        "fixed-legendary": 0.6142,
-        "fixed-mythical": 0.9213,
-        "fixed-event-gift": 2.5976
+        "random-species": 93.3816,
+        "random-event-encounter": 5.6288,
+        "fixed-legendary": 0.0973,
+        "fixed-mythical": 0.1401,
+        "fixed-event-gift": 0.7522
       },
       "noPityPercentages": {
-        "C": 83.4396,
-        "R": 12.2326,
-        "SR": 0.7477,
-        "SSR": 0.028,
-        "UR": 0.001,
-        "XR": 0.544,
-        "PR": 0.4095,
-        "EVENT": 2.5976
+        "C": 58.5931,
+        "R": 34.8391,
+        "SR": 5.2204,
+        "SSR": 0.5185,
+        "UR": 0.002,
+        "XR": 0.0648,
+        "PR": 0.0,
+        "EVENT": 0.7621
       },
       "withPityPercentages": {
-        "C": 81.7301,
-        "R": 11.982,
-        "SR": 0.7324,
-        "SSR": 0.0859,
-        "UR": 0.0031,
-        "XR": 1.6673,
-        "PR": 1.2549,
-        "EVENT": 2.5443
+        "C": 57.2897,
+        "R": 34.0641,
+        "SR": 5.1043,
+        "SSR": 2.4774,
+        "UR": 0.0095,
+        "XR": 0.3099,
+        "PR": 0.0,
+        "EVENT": 0.7451
       }
     },
     {
@@ -968,37 +966,37 @@
       "packName": "龙属性卡包",
       "category": "属性卡包",
       "edition": "TYPE · DRAGON",
-      "poolSize": 225,
+      "poolSize": 244,
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.3267,
+      "guaranteeStatePercentage": 2.0857,
       "sourceWeightShare": {
-        "random-species": 75.1305,
-        "random-event-encounter": 17.1145,
-        "fixed-legendary": 2.8524,
+        "random-species": 90.8756,
+        "random-event-encounter": 7.2209,
+        "fixed-legendary": 0.5526,
         "fixed-mythical": 0.0,
-        "fixed-event-gift": 4.9026
+        "fixed-event-gift": 1.3509
       },
       "noPityPercentages": {
-        "C": 79.6962,
-        "R": 11.7705,
-        "SR": 0.7195,
-        "SSR": 0.027,
-        "UR": 0.001,
-        "XR": 0.8459,
-        "PR": 2.0374,
-        "EVENT": 4.9026
+        "C": 58.0523,
+        "R": 34.5175,
+        "SR": 5.1723,
+        "SSR": 0.4656,
+        "UR": 0.002,
+        "XR": 0.4298,
+        "PR": 0.0,
+        "EVENT": 1.3606
       },
       "withPityPercentages": {
-        "C": 78.6389,
-        "R": 11.6143,
-        "SR": 0.7099,
-        "SSR": 0.0389,
-        "UR": 0.0014,
-        "XR": 1.2202,
-        "PR": 2.9388,
-        "EVENT": 4.8375
+        "C": 56.8415,
+        "R": 33.7976,
+        "SR": 5.0644,
+        "SSR": 1.538,
+        "UR": 0.0065,
+        "XR": 1.4198,
+        "PR": 0.0,
+        "EVENT": 1.3322
       }
     },
     {
@@ -1006,37 +1004,37 @@
       "packName": "恶属性卡包",
       "category": "属性卡包",
       "edition": "TYPE · DARK",
-      "poolSize": 199,
+      "poolSize": 212,
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.8026,
+      "guaranteeStatePercentage": 2.1836,
       "sourceWeightShare": {
-        "random-species": 84.203,
-        "random-event-encounter": 10.2467,
-        "fixed-legendary": 1.3283,
-        "fixed-mythical": 0.5693,
-        "fixed-event-gift": 3.6528
+        "random-species": 94.2485,
+        "random-event-encounter": 4.3983,
+        "fixed-legendary": 0.2036,
+        "fixed-mythical": 0.1257,
+        "fixed-event-gift": 1.0239
       },
       "noPityPercentages": {
-        "C": 81.9805,
-        "R": 12.0518,
-        "SR": 0.7367,
-        "SSR": 0.0276,
-        "UR": 0.001,
-        "XR": 1.36,
-        "PR": 0.1898,
-        "EVENT": 3.6528
+        "C": 58.3779,
+        "R": 34.7111,
+        "SR": 5.2013,
+        "SSR": 0.603,
+        "UR": 0.0299,
+        "XR": 0.0431,
+        "PR": 0.0,
+        "EVENT": 1.0337
       },
       "withPityPercentages": {
-        "C": 80.5027,
-        "R": 11.8345,
-        "SR": 0.7234,
-        "SSR": 0.0587,
-        "UR": 0.0021,
-        "XR": 2.8887,
-        "PR": 0.4031,
-        "EVENT": 3.5869
+        "C": 57.1032,
+        "R": 33.9532,
+        "SR": 5.0877,
+        "SSR": 2.5378,
+        "UR": 0.1259,
+        "XR": 0.1812,
+        "PR": 0.0,
+        "EVENT": 1.0111
       }
     },
     {
@@ -1044,37 +1042,37 @@
       "packName": "钢属性卡包",
       "category": "属性卡包",
       "edition": "TYPE · STEEL",
-      "poolSize": 197,
+      "poolSize": 215,
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.8192,
+      "guaranteeStatePercentage": 2.1236,
       "sourceWeightShare": {
-        "random-species": 83.0806,
-        "random-event-encounter": 10.1279,
-        "fixed-legendary": 1.055,
-        "fixed-mythical": 1.5825,
-        "fixed-event-gift": 4.154
+        "random-species": 94.0734,
+        "random-event-encounter": 4.2714,
+        "fixed-legendary": 0.1907,
+        "fixed-mythical": 0.3204,
+        "fixed-event-gift": 1.1441
       },
       "noPityPercentages": {
-        "C": 81.5836,
-        "R": 11.8934,
-        "SR": 0.8325,
-        "SSR": 0.0273,
-        "UR": 0.001,
-        "XR": 1.0863,
-        "PR": 0.422,
-        "EVENT": 4.154
+        "C": 58.1992,
+        "R": 34.6049,
+        "SR": 5.2311,
+        "SSR": 0.6221,
+        "UR": 0.063,
+        "XR": 0.1259,
+        "PR": 0.0,
+        "EVENT": 1.1539
       },
       "withPityPercentages": {
-        "C": 80.0994,
-        "R": 11.677,
-        "SR": 0.8173,
-        "SSR": 0.059,
-        "UR": 0.0021,
-        "XR": 2.3527,
-        "PR": 0.914,
-        "EVENT": 4.0785
+        "C": 56.9633,
+        "R": 33.87,
+        "SR": 5.12,
+        "SSR": 2.2379,
+        "UR": 0.2266,
+        "XR": 0.4528,
+        "PR": 0.0,
+        "EVENT": 1.1294
       }
     },
     {
@@ -1082,37 +1080,186 @@
       "packName": "妖精属性卡包",
       "category": "属性卡包",
       "edition": "TYPE · FAIRY",
-      "poolSize": 166,
+      "poolSize": 182,
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.6105,
+      "guaranteeStatePercentage": 2.0875,
       "sourceWeightShare": {
-        "random-species": 80.0506,
-        "random-event-encounter": 14.381,
-        "fixed-legendary": 1.7976,
-        "fixed-mythical": 0.6741,
-        "fixed-event-gift": 3.0967
+        "random-species": 92.0996,
+        "random-event-encounter": 6.447,
+        "fixed-legendary": 0.2878,
+        "fixed-mythical": 0.259,
+        "fixed-event-gift": 0.9066
       },
       "noPityPercentages": {
-        "C": 82.0347,
-        "R": 12.0495,
-        "SR": 0.7365,
-        "SSR": 0.0276,
-        "UR": 0.001,
-        "XR": 1.6046,
-        "PR": 0.4494,
-        "EVENT": 3.0967
+        "C": 58.3186,
+        "R": 34.6759,
+        "SR": 5.196,
+        "SSR": 0.6638,
+        "UR": 0.1056,
+        "XR": 0.1238,
+        "PR": 0.0,
+        "EVENT": 0.9164
       },
       "withPityPercentages": {
-        "C": 80.7135,
-        "R": 11.8554,
-        "SR": 0.7246,
-        "SSR": 0.0485,
-        "UR": 0.0017,
-        "XR": 2.8196,
-        "PR": 0.7897,
-        "EVENT": 3.0468
+        "C": 57.1012,
+        "R": 33.952,
+        "SR": 5.0875,
+        "SSR": 2.2015,
+        "UR": 0.3502,
+        "XR": 0.4104,
+        "PR": 0.0,
+        "EVENT": 0.8973
+      }
+    },
+    {
+      "packId": "premium-discovery",
+      "packName": "稀有发掘",
+      "category": "进阶卡包",
+      "edition": "PREMIUM · R",
+      "poolSize": 2650,
+      "minimumRarity": "R",
+      "pityLimit": 40,
+      "pityMinimumRarity": "SSR",
+      "guaranteeStatePercentage": 1.7047,
+      "sourceWeightShare": {
+        "random-species": 94.2515,
+        "random-event-encounter": 4.8245,
+        "fixed-legendary": 0.2857,
+        "fixed-mythical": 0.1481,
+        "fixed-event-gift": 0.4902
+      },
+      "noPityPercentages": {
+        "C": 0.0,
+        "R": 84.2901,
+        "SR": 12.6705,
+        "SSR": 1.5019,
+        "UR": 0.0474,
+        "XR": 0.2813,
+        "PR": 0.0,
+        "EVENT": 1.2088
+      },
+      "withPityPercentages": {
+        "C": 0.0,
+        "R": 82.8533,
+        "SR": 12.4545,
+        "SSR": 2.8748,
+        "UR": 0.0908,
+        "XR": 0.5385,
+        "PR": 0.0,
+        "EVENT": 1.1882
+      }
+    },
+    {
+      "packId": "premium-radiance",
+      "packName": "璀璨珍藏",
+      "category": "进阶卡包",
+      "edition": "PREMIUM · SR",
+      "poolSize": 2650,
+      "minimumRarity": "SR",
+      "pityLimit": 40,
+      "pityMinimumRarity": "SSR",
+      "guaranteeStatePercentage": 0.0,
+      "sourceWeightShare": {
+        "random-species": 90.7609,
+        "random-event-encounter": 5.1621,
+        "fixed-legendary": 2.0631,
+        "fixed-mythical": 1.0698,
+        "fixed-event-gift": 0.9441
+      },
+      "noPityPercentages": {
+        "C": 0.0,
+        "R": 0.0,
+        "SR": 54.9821,
+        "SSR": 24.6216,
+        "UR": 1.3709,
+        "XR": 8.9131,
+        "PR": 0.0,
+        "EVENT": 10.1124
+      },
+      "withPityPercentages": {
+        "C": 0.0,
+        "R": 0.0,
+        "SR": 54.9821,
+        "SSR": 24.6216,
+        "UR": 1.3709,
+        "XR": 8.9131,
+        "PR": 0.0,
+        "EVENT": 10.1124
+      }
+    },
+    {
+      "packId": "premium-master",
+      "packName": "星耀秘藏",
+      "category": "进阶卡包",
+      "edition": "PREMIUM · SSR",
+      "poolSize": 1538,
+      "minimumRarity": "SSR",
+      "pityLimit": 20,
+      "pityMinimumRarity": "SSR",
+      "guaranteeStatePercentage": 0.0,
+      "sourceWeightShare": {
+        "random-species": 90.8936,
+        "random-event-encounter": 3.8772,
+        "fixed-legendary": 3.4436,
+        "fixed-mythical": 1.7856
+      },
+      "noPityPercentages": {
+        "C": 0.0,
+        "R": 0.0,
+        "SR": 0.0,
+        "SSR": 69.2777,
+        "UR": 4.0738,
+        "XR": 26.6485,
+        "PR": 0.0,
+        "EVENT": 0.0
+      },
+      "withPityPercentages": {
+        "C": 0.0,
+        "R": 0.0,
+        "SR": 0.0,
+        "SSR": 69.2777,
+        "UR": 4.0738,
+        "XR": 26.6485,
+        "PR": 0.0,
+        "EVENT": 0.0
+      }
+    },
+    {
+      "packId": "theme-mega",
+      "packName": "超级进化",
+      "category": "主题卡包",
+      "edition": "THEME · MEGA",
+      "poolSize": 203,
+      "minimumRarity": "SSR",
+      "pityLimit": 40,
+      "pityMinimumRarity": "SSR",
+      "guaranteeStatePercentage": 0.0,
+      "sourceWeightShare": {
+        "random-species": 94.539,
+        "fixed-legendary": 3.0828,
+        "fixed-mythical": 2.3782
+      },
+      "noPityPercentages": {
+        "C": 0.0,
+        "R": 0.0,
+        "SR": 0.0,
+        "SSR": 38.1376,
+        "UR": 15.2368,
+        "XR": 46.6256,
+        "PR": 0.0,
+        "EVENT": 0.0
+      },
+      "withPityPercentages": {
+        "C": 0.0,
+        "R": 0.0,
+        "SR": 0.0,
+        "SSR": 38.1376,
+        "UR": 15.2368,
+        "XR": 46.6256,
+        "PR": 0.0,
+        "EVENT": 0.0
       }
     },
     {
@@ -1120,7 +1267,7 @@
       "packName": "传说回响",
       "category": "主题卡包",
       "edition": "THEME · LEGEND",
-      "poolSize": 74,
+      "poolSize": 81,
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
@@ -1130,22 +1277,22 @@
       },
       "noPityPercentages": {
         "C": 0.0,
-        "R": 0.0,
-        "SR": 1.3514,
-        "SSR": 4.0541,
+        "R": 2.4691,
+        "SR": 1.2346,
+        "SSR": 60.4938,
         "UR": 0.0,
-        "XR": 64.8649,
-        "PR": 29.7297,
+        "XR": 35.8025,
+        "PR": 0.0,
         "EVENT": 0.0
       },
       "withPityPercentages": {
         "C": 0.0,
-        "R": 0.0,
-        "SR": 1.3514,
-        "SSR": 4.0541,
+        "R": 2.4691,
+        "SR": 1.2346,
+        "SSR": 60.4938,
         "UR": 0.0,
-        "XR": 64.8649,
-        "PR": 29.7297,
+        "XR": 35.8025,
+        "PR": 0.0,
         "EVENT": 0.0
       }
     },
@@ -1154,7 +1301,7 @@
       "packName": "幻之踪迹",
       "category": "主题卡包",
       "edition": "THEME · MYTH",
-      "poolSize": 69,
+      "poolSize": 84,
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
@@ -1163,23 +1310,23 @@
         "fixed-mythical": 100.0
       },
       "noPityPercentages": {
-        "C": 66.6667,
+        "C": 0.0,
         "R": 0.0,
-        "SR": 1.4493,
-        "SSR": 1.4493,
-        "UR": 0.0,
-        "XR": 28.9855,
-        "PR": 1.4493,
+        "SR": 9.5238,
+        "SSR": 69.0476,
+        "UR": 11.9048,
+        "XR": 9.5238,
+        "PR": 0.0,
         "EVENT": 0.0
       },
       "withPityPercentages": {
-        "C": 66.6667,
+        "C": 0.0,
         "R": 0.0,
-        "SR": 1.4493,
-        "SSR": 1.4493,
-        "UR": 0.0,
-        "XR": 28.9855,
-        "PR": 1.4493,
+        "SR": 9.5238,
+        "SSR": 69.0476,
+        "UR": 11.9048,
+        "XR": 9.5238,
+        "PR": 0.0,
         "EVENT": 0.0
       }
     },
@@ -1192,30 +1339,30 @@
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 2.499,
+      "guaranteeStatePercentage": 2.4832,
       "sourceWeightShare": {
         "fixed-event-gift": 87.9747,
         "random-event-encounter": 12.0253
       },
       "noPityPercentages": {
-        "C": 10.3894,
-        "R": 1.5344,
-        "SR": 0.0938,
-        "SSR": 0.0035,
-        "UR": 0.0001,
-        "XR": 0.004,
+        "C": 7.1164,
+        "R": 4.2314,
+        "SR": 0.634,
+        "SSR": 0.042,
+        "UR": 0.0002,
+        "XR": 0.0,
         "PR": 0.0,
-        "EVENT": 87.9747
+        "EVENT": 87.9759
       },
       "withPityPercentages": {
-        "C": 10.1298,
-        "R": 1.4961,
-        "SR": 0.0914,
-        "SSR": 1.1476,
-        "UR": 0.0413,
-        "XR": 1.3176,
+        "C": 6.9397,
+        "R": 4.1263,
+        "SR": 0.6183,
+        "SSR": 2.51,
+        "UR": 0.0144,
+        "XR": 0.0,
         "PR": 0.0,
-        "EVENT": 85.7762
+        "EVENT": 85.7912
       }
     },
     {
@@ -1227,7 +1374,7 @@
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 2.4714,
+      "guaranteeStatePercentage": 2.3322,
       "sourceWeightShare": {
         "random-species": 100.0,
         "random-event-encounter": 0.0,
@@ -1236,24 +1383,24 @@
         "fixed-event-gift": 0.0
       },
       "noPityPercentages": {
-        "C": 86.3962,
-        "R": 12.76,
-        "SR": 0.7799,
-        "SSR": 0.0292,
-        "UR": 0.0011,
-        "XR": 0.0336,
+        "C": 59.1787,
+        "R": 35.1873,
+        "SR": 5.2726,
+        "SSR": 0.3494,
+        "UR": 0.002,
+        "XR": 0.0,
         "PR": 0.0,
-        "EVENT": 0.0
+        "EVENT": 0.0099
       },
       "withPityPercentages": {
-        "C": 84.261,
-        "R": 12.4446,
-        "SR": 0.7607,
-        "SSR": 1.1601,
-        "UR": 0.0417,
-        "XR": 1.3319,
+        "C": 57.7985,
+        "R": 34.3667,
+        "SR": 5.1497,
+        "SSR": 2.6602,
+        "UR": 0.0153,
+        "XR": 0.0,
         "PR": 0.0,
-        "EVENT": 0.0
+        "EVENT": 0.0097
       }
     },
     {
@@ -1265,33 +1412,33 @@
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.7793,
+      "guaranteeStatePercentage": 2.2179,
       "sourceWeightShare": {
-        "random-species": 98.4252,
+        "random-species": 99.7506,
         "random-event-encounter": 0.0,
-        "fixed-legendary": 1.5748,
+        "fixed-legendary": 0.2494,
         "fixed-mythical": 0.0,
         "fixed-event-gift": 0.0
       },
       "noPityPercentages": {
-        "C": 85.0356,
-        "R": 12.559,
-        "SR": 0.7677,
-        "SSR": 0.0288,
-        "UR": 0.001,
-        "XR": 0.033,
-        "PR": 1.5748,
-        "EVENT": 0.0
+        "C": 59.0311,
+        "R": 35.0996,
+        "SR": 5.2595,
+        "SSR": 0.3486,
+        "UR": 0.002,
+        "XR": 0.2494,
+        "PR": 0.0,
+        "EVENT": 0.0099
       },
       "withPityPercentages": {
-        "C": 83.5226,
-        "R": 12.3356,
-        "SR": 0.754,
-        "SSR": 0.0595,
-        "UR": 0.0021,
-        "XR": 0.0684,
-        "PR": 3.2578,
-        "EVENT": 0.0
+        "C": 57.7219,
+        "R": 34.3211,
+        "SR": 5.1428,
+        "SSR": 1.6294,
+        "UR": 0.0094,
+        "XR": 1.1657,
+        "PR": 0.0,
+        "EVENT": 0.0097
       }
     },
     {
@@ -1299,11 +1446,11 @@
       "packName": "最初伙伴",
       "category": "主题卡包",
       "edition": "THEME · STARTER",
-      "poolSize": 86,
+      "poolSize": 99,
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 2.4714,
+      "guaranteeStatePercentage": 2.3322,
       "sourceWeightShare": {
         "random-species": 100.0,
         "random-event-encounter": 0.0,
@@ -1312,24 +1459,24 @@
         "fixed-event-gift": 0.0
       },
       "noPityPercentages": {
-        "C": 86.3962,
-        "R": 12.76,
-        "SR": 0.7799,
-        "SSR": 0.0292,
-        "UR": 0.0011,
-        "XR": 0.0336,
+        "C": 59.1787,
+        "R": 35.1873,
+        "SR": 5.2726,
+        "SSR": 0.3494,
+        "UR": 0.002,
+        "XR": 0.0,
         "PR": 0.0,
-        "EVENT": 0.0
+        "EVENT": 0.0099
       },
       "withPityPercentages": {
-        "C": 84.261,
-        "R": 12.4446,
-        "SR": 0.7607,
-        "SSR": 1.1601,
-        "UR": 0.0417,
-        "XR": 1.3319,
+        "C": 57.7985,
+        "R": 34.3667,
+        "SR": 5.1497,
+        "SSR": 2.6602,
+        "UR": 0.0153,
+        "XR": 0.0,
         "PR": 0.0,
-        "EVENT": 0.0
+        "EVENT": 0.0097
       }
     }
   ]

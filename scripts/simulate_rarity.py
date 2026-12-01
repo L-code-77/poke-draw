@@ -55,6 +55,15 @@ class BasePackSimulator:
             record["speciesId"]: record for record in species
         }
         self.base_stats = load_json(data_dir / "base-stats.json")["values"]
+        mega_path = data_dir / "mega-evolutions.json"
+        mega_forms = (
+            load_json(mega_path).get("forms", [])
+            if mega_path.exists()
+            else []
+        )
+        self.mega_by_species = {
+            form["speciesId"]: form for form in mega_forms
+        }
         self.source_weights = {
             key: float(value)
             for key, value in self.pack.get("sourceWeights", {}).items()
@@ -63,7 +72,7 @@ class BasePackSimulator:
         self.cumulative_weights: list[float] = []
         cumulative = 0.0
         for card in self.candidates:
-            cumulative += self.source_weights[card["generationPolicy"]]
+            cumulative += self.card_weight(card)
             self.cumulative_weights.append(cumulative)
         self.total_weight = cumulative
         if not self.candidates or self.total_weight <= 0:
@@ -88,7 +97,22 @@ class BasePackSimulator:
         if filters.get("tags"):
             if not any(tag in tags for tag in filters["tags"]):
                 return False
+        if filters.get("excludeTags"):
+            if tags.intersection(filters["excludeTags"]):
+                return False
         return True
+
+    def card_weight(self, card: dict[str, Any]) -> float:
+        weight = self.source_weights[card["generationPolicy"]]
+        base_stat_total = int(card.get("baseStatTotal") or 0)
+        for band in self.pack.get("cardWeights", {}).get(
+            "baseStatTotalBands",
+            [],
+        ):
+            if base_stat_total <= int(band["maximumTotal"]):
+                weight *= float(band["weight"])
+                break
+        return weight
 
     def _candidates(self) -> list[dict[str, Any]]:
         return [card for card in self.cards if self._matches_pack(card)]
@@ -106,15 +130,31 @@ class BasePackSimulator:
         policy = card["generationPolicy"]
         if policy in {"random-species", "random-event-encounter"}:
             species = self.species_by_id[card["speciesId"]]
+            mega = self.mega_by_species.get(species["speciesId"])
             base_stats = validate_stat_map(
-                self.base_stats[species["baseSpeciesId"]],
+                (
+                    mega.get("baseStats", {}).get("values")
+                    if mega
+                    else self.base_stats[species["baseSpeciesId"]]
+                ),
                 f"baseStats:{species['speciesId']}",
             )
+            family_stats = dict(base_stats)
+            family_total = int(card.get("familyFinalBaseStatTotal") or 0)
+            if family_total > 0:
+                family_stats["hp"] = max(
+                    1,
+                    family_stats["hp"] + family_total - sum(base_stats.values()),
+                )
             specimen = generate_random_specimen(
                 base_stats,
                 rng,
                 level_min=int(card.get("levelMin", 1)),
                 level_max=int(card.get("levelMax", 100)),
+                evolution_stage=int(card.get("evolutionStage", 1)),
+                evolution_stage_count=int(card.get("evolutionStageCount", 1)),
+                is_mega_evolution=bool(species.get("isMegaEvolution")),
+                family_final_base_stats=family_stats,
             )
             return specimen["rarity"], float(specimen["potentialScore"])
         if policy in {"fixed-legendary", "fixed-mythical"}:
@@ -224,7 +264,7 @@ def main() -> int:
     source_weight_share = {}
     for policy in simulator.source_weights:
         policy_weight = sum(
-            simulator.source_weights[card["generationPolicy"]]
+            simulator.card_weight(card)
             for card in simulator.candidates
             if card["generationPolicy"] == policy
         )

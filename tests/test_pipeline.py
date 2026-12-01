@@ -6,6 +6,7 @@ import unittest
 from pathlib import Path
 
 from scripts.card_rules import (
+    BASE_STAT_RARITY_POLICY,
     HIGH_IV_SPECIMEN_POLICY,
     RARITY_BANDS,
     RANDOM_SPECIMEN_POLICY,
@@ -413,18 +414,18 @@ class WikitextParserTests(unittest.TestCase):
         self.assertEqual(sum(normalized.values()), 510)
         self.assertEqual(normalized, normalize_effort_values(normalized))
 
-    def test_variant_rates_use_one_percent_and_event_gifts_skip_shiny(self) -> None:
+    def test_variant_rates_and_event_gifts_skip_shiny(self) -> None:
         self.assertEqual(
             VARIANT_POLICY["rates"]["standard"],
-            {"shiny": 0.01, "foil": 0.01},
+            {"shiny": 0.01, "foil": 0.05},
         )
         self.assertEqual(
             VARIANT_POLICY["rates"]["elite"],
-            {"shiny": 0.01, "foil": 0.01},
+            {"shiny": 0.01, "foil": 0.05},
         )
         self.assertEqual(
             VARIANT_POLICY["rates"]["eventGift"],
-            {"shiny": 0.0, "foil": 0.01},
+            {"shiny": 0.0, "foil": 0.05},
         )
 
     def test_shiny_and_foil_are_independent_rarity_variants(self) -> None:
@@ -487,6 +488,14 @@ class WikitextParserTests(unittest.TestCase):
         self.assertTrue({4, 5}.intersection(perfect_counts))
 
     def test_elite_rarity_allowance_lets_five_v_reach_pr(self) -> None:
+        base_stats = {
+            "hp": 130,
+            "attack": 130,
+            "defense": 130,
+            "specialAttack": 130,
+            "specialDefense": 130,
+            "speed": 130,
+        }
         stats = {
             "hp": 341,
             "attack": 350,
@@ -511,12 +520,19 @@ class WikitextParserTests(unittest.TestCase):
             "specialDefense": 0,
             "speed": 6,
         }
-        score, normal_rarity = calculate_rarity(100, ivs, evs, stats)
+        score, normal_rarity = calculate_rarity(
+            100,
+            ivs,
+            evs,
+            stats,
+            base_stats=base_stats,
+        )
         _, elite_rarity = calculate_rarity(
             100,
             ivs,
             evs,
             stats,
+            base_stats=base_stats,
             perfect_iv_allowance=1,
         )
         self.assertGreaterEqual(score, RARITY_BANDS[-1]["minimumScore"])
@@ -664,15 +680,28 @@ class WikitextParserTests(unittest.TestCase):
             "speed": 30,
         }
         evs = {key: 84 for key in final_stats}
+        top_base_stats = {key: 120 for key in final_stats}
         _, low_rarity = calculate_rarity(100, low_ivs, evs, final_stats)
         self.assertEqual(low_rarity["code"], "C")
 
         five_perfect = {**low_ivs, "hp": 31, "attack": 31, "defense": 31, "specialAttack": 31, "specialDefense": 31}
-        _, capped_rarity = calculate_rarity(100, five_perfect, evs, final_stats)
+        _, capped_rarity = calculate_rarity(
+            100,
+            five_perfect,
+            evs,
+            final_stats,
+            base_stats=top_base_stats,
+        )
         self.assertEqual(capped_rarity["code"], "XR")
 
         perfect_ivs = {key: 31 for key in final_stats}
-        _, perfect_rarity = calculate_rarity(100, perfect_ivs, evs, final_stats)
+        _, perfect_rarity = calculate_rarity(
+            100,
+            perfect_ivs,
+            evs,
+            final_stats,
+            base_stats=top_base_stats,
+        )
         self.assertEqual(perfect_rarity["code"], "PR")
 
         _, shiny_rarity = calculate_rarity(
@@ -692,6 +721,158 @@ class WikitextParserTests(unittest.TestCase):
         )
         self.assertEqual(shiny_rarity["code"], "R")
         self.assertEqual(shiny_foil_rarity["code"], "SR")
+
+    def test_higher_base_stats_raise_floor_and_potential_score(self) -> None:
+        low_base = {
+            "hp": 50,
+            "attack": 50,
+            "defense": 50,
+            "specialAttack": 50,
+            "specialDefense": 50,
+            "speed": 50,
+        }
+        high_base = {
+            "hp": 100,
+            "attack": 110,
+            "defense": 100,
+            "specialAttack": 100,
+            "specialDefense": 100,
+            "speed": 90,
+        }
+        low_ivs = {key: 0 for key in low_base}
+        high_ivs = {key: 8 for key in high_base}
+        evs = {key: 0 for key in low_base}
+        low_stats = calculate_final_stats(
+            low_base,
+            50,
+            low_ivs,
+            evs,
+            find_nature("认真"),
+        )
+        high_stats = calculate_final_stats(
+            high_base,
+            50,
+            high_ivs,
+            evs,
+            find_nature("认真"),
+        )
+
+        low_score, low_rarity = calculate_rarity(
+            50,
+            low_ivs,
+            evs,
+            low_stats,
+            base_stats=low_base,
+        )
+        high_score, high_rarity = calculate_rarity(
+            50,
+            high_ivs,
+            evs,
+            high_stats,
+            base_stats=high_base,
+        )
+
+        self.assertGreater(high_score, low_score)
+        self.assertLess(low_rarity["rank"], high_rarity["rank"])
+        self.assertGreater(
+            high_rarity["scoreBreakdown"]["baseStats"],
+            low_rarity["scoreBreakdown"]["baseStats"],
+        )
+        self.assertEqual(high_rarity["minimumRarity"], "SSR")
+        self.assertEqual(low_rarity["minimumRarity"], "C")
+
+    def test_family_final_evolution_also_raises_rarity(self) -> None:
+        current_base = {
+            "hp": 45,
+            "attack": 49,
+            "defense": 49,
+            "specialAttack": 65,
+            "specialDefense": 65,
+            "speed": 45,
+        }
+        family_final = {
+            "hp": 80,
+            "attack": 82,
+            "defense": 83,
+            "specialAttack": 100,
+            "specialDefense": 100,
+            "speed": 80,
+        }
+        ivs = {
+            "hp": 18,
+            "attack": 16,
+            "defense": 15,
+            "specialAttack": 20,
+            "specialDefense": 19,
+            "speed": 17,
+        }
+        evs = {key: 0 for key in current_base}
+        final_stats = calculate_final_stats(
+            current_base,
+            35,
+            ivs,
+            evs,
+            find_nature("认真"),
+        )
+        standalone_score, standalone_rarity = calculate_rarity(
+            35,
+            ivs,
+            evs,
+            final_stats,
+            base_stats=current_base,
+            family_final_base_stats=current_base,
+        )
+        family_score, family_rarity = calculate_rarity(
+            35,
+            ivs,
+            evs,
+            final_stats,
+            base_stats=current_base,
+            family_final_base_stats=family_final,
+        )
+        self.assertGreater(family_score, standalone_score)
+        self.assertGreater(
+            family_rarity["scoreBreakdown"]["familyFinalStats"],
+            standalone_rarity["scoreBreakdown"]["familyFinalStats"],
+        )
+        self.assertEqual(family_rarity["minimumRarity"], "R")
+        self.assertEqual(
+            family_rarity["minimumRaritySource"],
+            "family-final-evolution",
+        )
+
+    def test_mega_forms_cannot_fall_below_ssr(self) -> None:
+        base_stats = {
+            "hp": 60,
+            "attack": 65,
+            "defense": 70,
+            "specialAttack": 75,
+            "specialDefense": 70,
+            "speed": 60,
+        }
+        low_ivs = {key: 0 for key in base_stats}
+        evs = {key: 0 for key in base_stats}
+        final_stats = calculate_final_stats(
+            base_stats,
+            20,
+            low_ivs,
+            evs,
+            find_nature("认真"),
+        )
+        _, rarity = calculate_rarity(
+            20,
+            low_ivs,
+            evs,
+            final_stats,
+            base_stats=base_stats,
+            is_mega_evolution=True,
+        )
+        self.assertGreaterEqual(
+            rarity["rank"],
+            BASE_STAT_RARITY_POLICY["megaMinimumRank"],
+        )
+        self.assertEqual(rarity["minimumRarity"], "SSR")
+        self.assertEqual(rarity["minimumRaritySource"], "mega-evolution")
 
 
 class MegaEvolutionDataTests(unittest.TestCase):

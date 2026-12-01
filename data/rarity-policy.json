@@ -1,13 +1,15 @@
 {
   "schemaVersion": 1,
   "rarityPolicy": {
-    "version": "potential-variant-v4",
-    "description": "Level, individual values, effort values, computed final stats, shiny coloring, and foil card finish produce a 0-100 potential score. Perfect IV count caps ordinary cards, while shiny and foil variants receive rarity allowances and minimum variant floors. Every newly generated random specimen uses exactly 510 effort-value points.",
+    "version": "potential-base-stat-v1",
+    "description": "Level, species base-stat total, individual values, effort values, computed final stats, shiny coloring, and foil card finish produce a 0-100 potential score. Higher base-stat totals add a minimum rarity floor, perfect IV count caps ordinary cards, and shiny/foil variants receive rarity allowances and minimum variant floors. Every newly generated random specimen uses exactly 510 effort-value points.",
     "scoreFormula": {
-      "level": 0.3,
-      "individualValues": 0.25,
-      "effortValues": 0.1,
-      "finalStats": 0.25,
+      "level": 0.23,
+      "baseStats": 0.12,
+      "familyFinalStats": 0.08,
+      "individualValues": 0.19,
+      "effortValues": 0.06,
+      "finalStats": 0.22,
       "shiny": 0.06,
       "foil": 0.04
     },
