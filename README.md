@@ -112,7 +112,7 @@ node --check icons.js
 
 预期结果：
 
-- `45 passed`
+- `46 passed`
 - 数据校验 `valid: true`、`errors: 0`
 - 普通图 `1178/1178`
 - 异色图 `1178/1178`

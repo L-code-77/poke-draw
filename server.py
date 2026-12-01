@@ -1170,9 +1170,10 @@ class GameDatabase:
                 mythical_count += 1
             if card.get("isMegaEvolution"):
                 mega_count += 1
-            rank = rarity_rank(rarity)
-            if rank is not None and (best is None or rank > best[0]):
-                best = (rank, rarity)
+            if rarity in RARITY_ORDER:
+                rank = rarity_rank(rarity)
+                if rank is not None and (best is None or rank > best[0]):
+                    best = (rank, rarity)
         user_row = connection.execute(
             "SELECT level FROM users WHERE id = ?",
             (user_id,),

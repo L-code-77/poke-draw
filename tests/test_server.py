@@ -399,6 +399,50 @@ class ServerApiTests(unittest.TestCase):
         self.assertTrue(trophies["mega-first"]["unlocked"])
         self.assertTrue(trophies["six-v"]["unlocked"])
 
+    def test_best_rarity_ignores_event_card_category(self) -> None:
+        self.client.get("/api/bootstrap")
+        player_id = self.player_id()
+        database = self.app.extensions["database"]
+        rows = (
+            ("event-only-instance", "event-only-card", "mew", "EVENT", {}),
+            (
+                "rarity-r-instance",
+                "rarity-r-card",
+                "pikachu",
+                "R",
+                {"types": ["electric"], "region": "关都", "primaryRegionId": "kanto"},
+            ),
+        )
+        with database.session() as connection:
+            database.ensure_user(connection, player_id)
+            for index, (instance_id, card_id, species_id, rarity, card) in enumerate(
+                rows,
+                start=1,
+            ):
+                connection.execute(
+                    """
+                    INSERT INTO collection(
+                        instance_id, user_id, card_id, species_id, rarity, favorite,
+                        pack_id, serial_no, card_json, obtained_at
+                    ) VALUES (?, ?, ?, ?, ?, 0, ?, ?, ?, ?)
+                    """,
+                    (
+                        instance_id,
+                        player_id,
+                        card_id,
+                        species_id,
+                        rarity,
+                        "archive-starlight",
+                        f"{index:06d}",
+                        json.dumps(card, ensure_ascii=False),
+                        "2026-12-01T00:00:00+00:00",
+                    ),
+                )
+            stats = database.collection_stats(connection, player_id)
+        self.assertEqual(stats["rarityCounts"]["EVENT"], 1)
+        self.assertEqual(stats["rarityCounts"]["R"], 1)
+        self.assertEqual(stats["bestRarity"], "R")
+
     def test_random_draw_contains_complete_specimen(self) -> None:
         response = self.client.post(
             "/api/packs/archive-starlight/draw",
