@@ -123,6 +123,8 @@ class ServerApiTests(unittest.TestCase):
         self.assertLessEqual(payload["shop"]["secondsUntilReset"], 600)
         self.assertEqual(payload["progression"]["xpPerLevel"], 10)
         self.assertEqual(payload["progression"]["xpByRarity"], XP_GAIN_BY_RARITY)
+        self.assertEqual(XP_GAIN_BY_RARITY["XR"], 8)
+        self.assertEqual(XP_GAIN_BY_RARITY["PR"], 10)
         self.assertEqual(len(payload["trophies"]), 23)
         self.assertEqual(
             len({trophy["id"] for trophy in payload["trophies"]}),
@@ -133,15 +135,15 @@ class ServerApiTests(unittest.TestCase):
         kanto_pack = next(pack for pack in payload["packs"] if pack["id"] == "region-kanto")
         self.assertEqual(kanto_pack["filters"]["regions"], ["kanto"])
         expected_region_pools = {
-            "kanto": 601,
-            "johto": 300,
-            "hoenn": 386,
-            "sinnoh": 295,
-            "unova": 309,
-            "kalos": 168,
-            "alola": 170,
-            "galar": 217,
-            "paldea": 204,
+            "kanto": 3639,
+            "johto": 1833,
+            "hoenn": 2047,
+            "sinnoh": 1409,
+            "unova": 1079,
+            "kalos": 516,
+            "alola": 424,
+            "galar": 407,
+            "paldea": 364,
         }
         for region_id, expected_size in expected_region_pools.items():
             pack = next(
@@ -177,6 +179,13 @@ class ServerApiTests(unittest.TestCase):
         self.assertEqual(endpoint.status_code, 200)
         self.assertEqual(endpoint.get_json()["formCode"], "mega-x")
 
+    def test_mega_delphox_name_is_clean(self) -> None:
+        app_data = self.app.extensions["app_data"]
+        detail = app_data.species_detail("delphox-mega")
+        self.assertEqual(detail["form"], "超级妖火红狐")
+        self.assertEqual(detail["name"], "超级妖火红狐")
+        self.assertNotIn("<!--", detail["name"])
+
     def test_mega_floette_uses_real_52poke_shiny_sprite(self) -> None:
         app_data = self.app.extensions["app_data"]
         species = app_data.species_for("floette-mega")
@@ -209,6 +218,44 @@ class ServerApiTests(unittest.TestCase):
         )
         self.assertTrue(public["shinyImage"]["sourceUrl"].endswith("_s.png"))
 
+    def test_card_artwork_uses_matching_home_asset_family(self) -> None:
+        app_data = self.app.extensions["app_data"]
+        public = app_data.species_public(app_data.species_for("garchomp"))
+        self.assertEqual(
+            public["homeImage"]["url"],
+            "/api/pokemon-images/garchomp?variant=home",
+        )
+        self.assertTrue(
+            public["homeImage"]["sourceUrl"].endswith("HOME_445.png")
+        )
+        self.assertTrue(
+            public["shinyImage"]["sourceUrl"].endswith("HOME_445_s.png")
+        )
+
+    def test_generation_artwork_uses_gallery_specific_proxy(self) -> None:
+        app_data = self.app.extensions["app_data"]
+        public = app_data.species_public(
+            app_data.species_for("garchomp"),
+            "gen-4-4d",
+        )
+        self.assertEqual(public["artwork"]["generation"], 4)
+        self.assertEqual(
+            public["homeImage"]["url"],
+            "/api/pokemon-images/garchomp?variant=art-gen-4-4d",
+        )
+        self.assertTrue(
+            public["homeImage"]["sourceUrl"].endswith("Spr_4d_445_m.png")
+        )
+        self.assertEqual(
+            public["shinyImage"]["url"],
+            "/api/pokemon-images/garchomp?variant=art-shiny-gen-4-4d",
+        )
+        self.assertTrue(
+            public["shinyImage"]["sourceUrl"].endswith(
+                "Spr_4d_445_m_s.png"
+            )
+        )
+
     def test_shiny_image_endpoint_uses_independent_variant(self) -> None:
         image_proxy = self.app.extensions["image_proxy"]
         with patch.object(
@@ -221,7 +268,21 @@ class ServerApiTests(unittest.TestCase):
             )
         self.assertEqual(response.status_code, 200)
         self.assertEqual(response.content_type, "image/png")
-        read.assert_called_once_with("pikachu", True)
+        read.assert_called_once_with("pikachu", "shiny")
+
+    def test_home_image_endpoint_uses_matching_variant(self) -> None:
+        image_proxy = self.app.extensions["image_proxy"]
+        with patch.object(
+            image_proxy,
+            "read",
+            return_value=(b"png", "image/png"),
+        ) as read:
+            response = self.client.get(
+                "/api/pokemon-images/pikachu?variant=home"
+            )
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.content_type, "image/png")
+        read.assert_called_once_with("pikachu", "home")
 
     def test_rarity_reconciliation_updates_collection_and_draw_record(self) -> None:
         self.client.get("/api/bootstrap")
@@ -501,6 +562,7 @@ class ServerApiTests(unittest.TestCase):
         payload = response.get_json()
         card = payload["card"]
         progression = payload["progression"]
+        self.assertEqual(card["packName"], "宝可梦卡包")
         self.assertEqual(
             progression["xpGain"],
             XP_GAIN_BY_RARITY[card["rarity"]],

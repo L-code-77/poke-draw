@@ -22,10 +22,17 @@ from scripts.card_rules import (
 )
 from scripts.build_card_pool import MYTHICAL_VARIANTS, mythical_policies
 from scripts.build_mega_evolutions import parse_mega_manifest
-from scripts.build_pokemon_images import home_shiny_titles
+from scripts.build_pokemon_images import (
+    home_regular_titles,
+    home_shiny_titles,
+    image_art_metadata,
+)
+from scripts.scrape_artwork_galleries import parse_gallery
 from scripts.evolution_rules import evolution_constraints_for_species
 from scripts.scrape_pokemon import (
     build_event_index,
+    clean_value,
+    clean_wiki_text,
     parse_event_page,
     parse_event_distributions,
     parse_profile,
@@ -35,6 +42,14 @@ from scripts.scrape_pokemon import (
 
 
 class WikitextParserTests(unittest.TestCase):
+    def test_display_text_cleanup_removes_comments_and_aliases(self) -> None:
+        self.assertEqual(
+            clean_value("超级妖火紅狐\n<!-- 妖火紅狐地区图鉴编号 -->"),
+            "超级妖火红狐",
+        )
+        self.assertEqual(clean_wiki_text("<!--踩影-->穿透"), "穿透")
+        self.assertEqual(clean_wiki_text("说明<!--"), "说明")
+
     def test_home_shiny_titles_cover_regional_and_breed_forms(self) -> None:
         self.assertEqual(home_shiny_titles(25, "default"), ["HOME_025_s.png"])
         self.assertEqual(
@@ -52,6 +67,98 @@ class WikitextParserTests(unittest.TestCase):
         self.assertEqual(
             home_shiny_titles(670, "mega", "M"),
             ["HOME_670M_s.png", "Spr_9l_0670M_s.png"],
+        )
+
+    def test_home_regular_titles_match_shiny_asset_family(self) -> None:
+        self.assertEqual(home_regular_titles(445, "default"), ["HOME_445.png"])
+        self.assertEqual(
+            home_regular_titles(445, "mega", "M"),
+            ["HOME_445M.png", "Spr_9l_0445M.png"],
+        )
+        self.assertEqual(
+            home_regular_titles(128, "combat-breed"),
+            ["HOME_128PA.png", "HOME_128.png"],
+        )
+
+    def test_image_art_metadata_comes_from_gallery_family(self) -> None:
+        self.assertEqual(
+            image_art_metadata("HOME 445 s.png"),
+            {
+                "artGeneration": None,
+                "artGenerationLabel": "跨世代",
+                "gallery": "Pokémon HOME",
+            },
+        )
+        self.assertEqual(
+            image_art_metadata("Spr 9l 0670M s.png"),
+            {
+                "artGeneration": None,
+                "artGenerationLabel": "未标注",
+                "gallery": "52poke 游戏精灵",
+            },
+        )
+
+    def test_artwork_gallery_skips_generations_without_images(self) -> None:
+        document = """
+        <h3><span class="mw-headline" id="形象">形象</span></h3>
+        <table>
+          <tr><th><a title="第四世代">第四世代</a></th></tr>
+          <tr>
+            <td><a href="/wiki/File:Spr_4d_445_m.png">
+              <img src="//media.52poke.com/wiki/4d.png">
+            </a></td>
+            <td><a href="/wiki/File:Spr_4d_445_m_s.png">
+              <img src="//media.52poke.com/wiki/4ds.png">
+            </a></td>
+          </tr>
+        </table>
+        <table>
+          <tr><th><b><a title="第五世代">第五世代</a></b></th></tr>
+          <tr>
+            <td><img alt="445.gif" src="https://s1.52poke.com/assets/sprite/gen5/445.gif"></td>
+            <td><img alt="445s.gif" src="https://s1.52poke.com/assets/sprite/gen5/445s.gif"></td>
+          </tr>
+        </table>
+        <table>
+          <tr><th><a title="第八世代">第八世代</a></th></tr>
+          <tr><td>暂无图片</td></tr>
+        </table>
+        <table>
+          <tr><th><a title="第九世代">第九世代</a></th></tr>
+          <tr>
+            <td><a href="/wiki/File:Spr_9l_0445_m.png">
+              <img src="//media.52poke.com/wiki/9l.png">
+            </a></td>
+          </tr>
+        </table>
+        <h2><span id="名字">名字</span></h2>
+        """
+        artworks = parse_gallery(
+            document,
+            {
+                "speciesId": "garchomp",
+                "nationalDex": 445,
+                "formCode": "default",
+                "homeFormCode": None,
+            },
+        )
+        self.assertEqual(
+            [artwork["generation"] for artwork in artworks],
+            [4, 5, 9],
+        )
+        self.assertNotIn(
+            8,
+            [artwork["generation"] for artwork in artworks],
+        )
+        self.assertEqual(artworks[0]["normalTitle"], "Spr 4d 445 m.png")
+        self.assertEqual(artworks[0]["shinyTitle"], "Spr 4d 445 m s.png")
+        self.assertEqual(
+            artworks[1]["normalUrl"],
+            "https://s1.52poke.com/assets/sprite/gen5/445.gif",
+        )
+        self.assertEqual(
+            artworks[1]["shinyUrl"],
+            "https://s1.52poke.com/assets/sprite/gen5/445s.gif",
         )
 
     def test_mega_manifest_keeps_each_branch_and_ignores_base_artwork(self) -> None:

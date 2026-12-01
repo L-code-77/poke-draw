@@ -158,6 +158,66 @@ def species_policy(species: dict[str, Any]) -> dict[str, str] | None:
     return None
 
 
+def artwork_variants_for_species(
+    species_id: str,
+    image_document: dict[str, Any],
+) -> list[dict[str, Any]]:
+    image = image_document.get("images", {}).get(species_id, {})
+    variants = [
+        {
+            "artworkId": artwork.get("id"),
+            "artGeneration": artwork.get("generation"),
+            "artGenerationLabel": artwork.get("generationLabel") or "未标注",
+            "artGallery": artwork.get("gallery") or "52poke 游戏形象",
+            "artworkLabel": artwork.get("label"),
+        }
+        for artwork in image.get("artworks", [])
+        if artwork.get("normal")
+    ]
+    if image.get("home"):
+        variants.append({
+            "artworkId": "home",
+            "artGeneration": None,
+            "artGenerationLabel": "跨世代",
+            "artGallery": "Pokémon HOME",
+            "artworkLabel": "Pokémon HOME · 跨世代",
+        })
+    if not variants:
+        variants.append({
+            "artworkId": None,
+            "artGeneration": None,
+            "artGenerationLabel": "未标注",
+            "artGallery": "52poke",
+            "artworkLabel": "52poke · 未标注",
+        })
+    return variants
+
+
+def expand_artwork_cards(
+    cards: list[dict[str, Any]],
+    variants: list[dict[str, Any]],
+) -> list[dict[str, Any]]:
+    expanded: list[dict[str, Any]] = []
+    subject_weight = 1.0 / len(variants)
+    for card in cards:
+        for index, variant in enumerate(variants):
+            artwork_id = variant.get("artworkId")
+            suffix = (
+                f"-art-{artwork_id}"
+                if index > 0 and artwork_id
+                else ""
+            )
+            expanded.append({
+                **card,
+                "cardId": f"{card['cardId']}{suffix}",
+                "variantId": f"{card['variantId']}{suffix}",
+                **variant,
+                "artVariantCount": len(variants),
+                "subjectWeight": subject_weight,
+            })
+    return expanded
+
+
 def profile_for_species(
     species: dict[str, Any],
     profiles_by_species: dict[str, dict[str, Any]],
@@ -515,17 +575,29 @@ def main() -> int:
     }
     base_stats_index = load_json(data_dir / "base-stats.json")["values"]
     events = event_index["events"]
+    image_path = data_dir / "pokemon-images.json"
+    image_document = (
+        load_json(image_path)
+        if image_path.exists()
+        else {"images": {}}
+    )
 
-    cards = [
-        card
-        for species in species_records
-        for card in species_cards(
-            species,
-            profiles_by_species,
-            base_stats_index,
-            default_species_by_dex,
+    cards: list[dict[str, Any]] = []
+    for species in species_records:
+        cards.extend(
+            expand_artwork_cards(
+                species_cards(
+                    species,
+                    profiles_by_species,
+                    base_stats_index,
+                    default_species_by_dex,
+                ),
+                artwork_variants_for_species(
+                    species["speciesId"],
+                    image_document,
+                ),
+            )
         )
-    ]
 
     for event in events:
         species = species_by_base_id.get(event["speciesId"])
@@ -555,14 +627,6 @@ def main() -> int:
             if card["generationPolicy"] == "fixed-mythical"
         }
     )
-    expected_total = (
-        len(species_records)
-        + mythical_species_count * (len(MYTHICAL_VARIANTS) - 1)
-        + len(events)
-    )
-    if len(cards) != expected_total:
-        raise RuntimeError(f"Expected {expected_total} cards, generated {len(cards)}")
-
     policy_counts = Counter(card["generationPolicy"] for card in cards)
     source_counts = Counter(card["sourceKind"] for card in cards)
     rarity_counts = Counter(card["rarity"] for card in cards)
@@ -603,6 +667,22 @@ def main() -> int:
     counts = {
         "cardPoolEntries": len(cards),
         "speciesEntries": source_counts.get("species", 0),
+        "artworkVariantEntries": sum(
+            bool(card.get("artworkId"))
+            for card in cards
+            if card["sourceKind"] == "species"
+        ),
+        "speciesWithMultipleArtworkVariants": len({
+            card["speciesId"]
+            for card in cards
+            if card["sourceKind"] == "species"
+            and int(card.get("artVariantCount", 1)) > 1
+        }),
+        "generationSpecificEntries": sum(
+            card["sourceKind"] == "species"
+            and card.get("artGeneration") is not None
+            for card in cards
+        ),
         "eventEntries": source_counts.get("event", 0),
         "randomSpeciesEntries": policy_counts.get("random-species", 0),
         "fixedLegendaryEntries": policy_counts.get("fixed-legendary", 0),
@@ -636,6 +716,21 @@ def main() -> int:
                 "Legendary and mythical species generate high-IV specimens with "
                 "random nature and species abilities."
             ),
+            "artworkPolicy": {
+                "description": (
+                    "Generation artwork cards are created only from images "
+                    "actually present in each 52poke generation gallery "
+                    "section. Missing-image generations are omitted."
+                ),
+                "homePolicy": (
+                    "Pokémon HOME artwork is labeled as cross-generation and "
+                    "is never assigned a numbered generation."
+                ),
+                "weightPolicy": (
+                    "Each species keeps the same total draw weight; its "
+                    "available artwork variants divide that weight."
+                ),
+            },
             "rarityPolicy": RARITY_POLICY,
             "randomSpecimenPolicy": RANDOM_SPECIMEN_POLICY,
             "fixedSpeciesSpecimenPolicy": FIXED_SPECIMEN_POLICY,

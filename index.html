@@ -7,8 +7,8 @@
   <meta name="description" content="宝可梦卡牌：收录全国图鉴、地区卡包、属性卡包、随机能力数据与活动赠送记录的宝可梦卡包抽取应用。">
   <title>宝可梦卡牌 · 卡包抽取</title>
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./styles.css?v=20261202-21">
-  <link rel="stylesheet" href="./theme-100b.css?v=20261202-21">
+  <link rel="stylesheet" href="./styles.css?v=20261202-22">
+  <link rel="stylesheet" href="./theme-100b.css?v=20261202-22">
 </head>
 <body>
   <div class="app-shell">
@@ -398,6 +398,22 @@
     <div class="card-dialog-body" id="cardDialogBody"></div>
   </dialog>
 
-  <script type="module" src="./app.js?v=20261202-21"></script>
+  <dialog id="imagePreviewDialog" class="image-preview-dialog" aria-labelledby="imagePreviewTitle">
+    <div class="image-preview-dialog__head">
+      <div>
+        <span class="section-kicker">POKÉMON ARTWORK</span>
+        <h2 id="imagePreviewTitle">宝可梦形象</h2>
+        <p id="imagePreviewMeta"></p>
+      </div>
+      <button class="icon-button" type="button" data-close-dialog aria-label="关闭大图预览">
+        <span data-icon="close"></span>
+      </button>
+    </div>
+    <div class="image-preview-dialog__stage">
+      <img id="imagePreviewImage" alt="宝可梦大图" decoding="async">
+    </div>
+  </dialog>
+
+  <script type="module" src="./app.js?v=20261202-22"></script>
 </body>
 </html>

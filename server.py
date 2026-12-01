@@ -42,6 +42,7 @@ from scripts.card_rules import (
     normalize_effort_values,
     roll_finish_variants,
 )
+from scripts.text_cleanup import apply_display_replacements, remove_html_comments
 
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -93,8 +94,8 @@ XP_GAIN_BY_RARITY = {
     "EVENT": 3,
     "SSR": 4,
     "UR": 5,
-    "XR": 6,
-    "PR": 7,
+    "XR": 8,
+    "PR": 10,
 }
 BASE_PACK_ID = "archive-starlight"
 SHOP_PERIOD_SECONDS = 10 * 60
@@ -229,8 +230,10 @@ def clean_text(value: Any) -> str | None:
     if not text:
         return None
     text = html.unescape(text)
+    text = remove_html_comments(text)
     text = re.sub(r"<br\s*/?>", " ", text, flags=re.IGNORECASE)
     text = re.sub(r"<[^>]+>", "", text)
+    text = apply_display_replacements(text)
     return re.sub(r"\s+", " ", text).strip()
 
 
@@ -442,10 +445,42 @@ class AppData:
         meta["cover"] = self.species_public(cover) if cover else None
         return meta
 
-    def species_public(self, species: dict[str, Any]) -> dict[str, Any]:
+    def artwork_for_species(
+        self,
+        species_id: str,
+        artwork_id: str | None = None,
+    ) -> dict[str, Any] | None:
+        source_image = self.images.get(species_id)
+        if not source_image or not artwork_id:
+            return None
+        return next(
+            (
+                artwork
+                for artwork in source_image.get("artworks", [])
+                if artwork.get("id") == artwork_id
+            ),
+            None,
+        )
+
+    def artwork_for_card(self, card: dict[str, Any]) -> dict[str, Any] | None:
+        return self.artwork_for_species(
+            card.get("speciesId", ""),
+            card.get("artworkId"),
+        )
+
+    def species_public(
+        self,
+        species: dict[str, Any],
+        artwork_id: str | None = None,
+    ) -> dict[str, Any]:
         source_image = self.images.get(species["speciesId"])
         image = None
+        home_image = None
         shiny_image = None
+        artwork = self.artwork_for_species(
+            species["speciesId"],
+            artwork_id,
+        )
         if source_image:
             proxy_url = f"/api/pokemon-images/{species['speciesId']}"
             image = {
@@ -459,10 +494,40 @@ class AppData:
                 "url": proxy_url,
                 "thumbUrl": proxy_url,
             }
-            shiny_source = source_image.get("shiny")
+            home_source = (
+                artwork.get("normal")
+                if artwork
+                else source_image.get("home")
+            )
+            if home_source:
+                variant = (
+                    f"art-{urllib.parse.quote(str(artwork_id), safe='')}"
+                    if artwork
+                    else "home"
+                )
+                home_proxy_url = (
+                    f"/api/pokemon-images/{species['speciesId']}?variant={variant}"
+                )
+                home_image = {
+                    **home_source,
+                    "sourceUrl": home_source.get("url"),
+                    "sourceThumbUrl": home_source.get("thumbUrl"),
+                    "url": home_proxy_url,
+                    "thumbUrl": home_proxy_url,
+                }
+            shiny_source = (
+                artwork.get("shiny")
+                if artwork
+                else source_image.get("shiny")
+            )
             if shiny_source:
+                variant = (
+                    f"art-shiny-{urllib.parse.quote(str(artwork_id), safe='')}"
+                    if artwork
+                    else "shiny"
+                )
                 shiny_proxy_url = (
-                    f"/api/pokemon-images/{species['speciesId']}?variant=shiny"
+                    f"/api/pokemon-images/{species['speciesId']}?variant={variant}"
                 )
                 shiny_image = {
                     **shiny_source,
@@ -471,17 +536,21 @@ class AppData:
                     "url": shiny_proxy_url,
                     "thumbUrl": shiny_proxy_url,
                 }
+        names = {
+            language: clean_text(value) or value
+            for language, value in species["names"].items()
+        }
         return {
             "speciesId": species["speciesId"],
             "nationalDex": species["nationalDex"],
-            "names": species["names"],
-            "name": species["names"]["zh"],
+            "names": names,
+            "name": names["zh"],
             "types": species["types"],
             "typeNames": species["typeNames"],
             "type": species["types"][0],
             "region": species["primaryRegion"],
             "regionId": species["primaryRegionId"],
-            "form": species["form"],
+            "form": clean_text(species["form"]) or species["form"],
             "formCode": species["formCode"],
             "homeFormCode": species.get("homeFormCode"),
             "isMegaEvolution": bool(species.get("isMegaEvolution")),
@@ -489,7 +558,23 @@ class AppData:
             "tags": species.get("tags", []),
             "tagCodes": species.get("tagCodes", []),
             "image": image,
+            "homeImage": home_image,
             "shinyImage": shiny_image,
+            "artwork": (
+                {
+                    "id": artwork.get("id"),
+                    "generation": artwork.get("generation"),
+                    "generationLabel": artwork.get("generationLabel"),
+                    "gallery": artwork.get("gallery"),
+                    "label": artwork.get("label"),
+                    "shortLabel": (
+                        artwork.get("generationLabel")
+                        or "跨世代"
+                    ),
+                }
+                if artwork
+                else None
+            ),
         }
 
     def species_detail(self, species_id: str) -> dict[str, Any]:
@@ -509,8 +594,9 @@ class AppData:
 
 
 class PokemonImageProxy:
-    """Cache 52poke artwork behind a same-origin endpoint."""
+    """Cache 52poke artwork variants behind a same-origin endpoint."""
 
+    BASE_VARIANTS = {"artwork", "home", "shiny"}
     CONTENT_TYPES = {
         "image/avif": ".avif",
         "image/gif": ".gif",
@@ -524,8 +610,60 @@ class PokemonImageProxy:
         self.cache_dir = cache_dir
         self.cache_dir.mkdir(parents=True, exist_ok=True)
 
-    def _cached_path(self, species_id: str, shiny: bool) -> Path | None:
-        stem = f"{species_id}-shiny" if shiny else species_id
+    def valid_variant(self, variant: str) -> bool:
+        return (
+            variant in self.BASE_VARIANTS
+            or variant.startswith("art-")
+            or variant.startswith("art-shiny-")
+        )
+
+    def _source(self, species_id: str, variant: str) -> dict[str, Any]:
+        if not self.valid_variant(variant):
+            raise LookupError("宝可梦图片版本不存在")
+        image = self.images.get(species_id)
+        if not image:
+            raise LookupError("宝可梦图片不存在")
+        if variant in self.BASE_VARIANTS:
+            source = image if variant == "artwork" else image.get(variant)
+        else:
+            is_shiny = variant.startswith("art-shiny-")
+            artwork_id = (
+                variant[len("art-shiny-"):]
+                if is_shiny
+                else variant[len("art-"):]
+            )
+            artwork = next(
+                (
+                    item
+                    for item in image.get("artworks", [])
+                    if item.get("id") == artwork_id
+                ),
+                None,
+            )
+            source = (
+                artwork.get("shiny" if is_shiny else "normal")
+                if artwork
+                else None
+            )
+        if not source:
+            raise LookupError("宝可梦图片版本不存在")
+        return source
+
+    def _cache_stem(self, species_id: str, variant: str) -> str:
+        source = self._source(species_id, variant)
+        source_url = source.get("url") or source.get("thumbUrl") or variant
+        source_token = hashlib.sha1(
+            str(source_url).encode("utf-8")
+        ).hexdigest()[:10]
+        variant_token = re.sub(
+            r"[^0-9A-Za-z_.-]+",
+            "-",
+            variant,
+        ).strip("-")[:96]
+        return f"{species_id}-{variant_token}-{source_token}"
+
+    def _cached_path(self, species_id: str, variant: str) -> Path | None:
+        stem = self._cache_stem(species_id, variant)
         for extension in dict.fromkeys(self.CONTENT_TYPES.values()):
             path = self.cache_dir / f"{stem}{extension}"
             if path.is_file():
@@ -533,8 +671,12 @@ class PokemonImageProxy:
         return None
 
     @lru_cache(maxsize=256)
-    def read(self, species_id: str, shiny: bool = False) -> tuple[bytes, str]:
-        cached = self._cached_path(species_id, shiny)
+    def read(
+        self,
+        species_id: str,
+        variant: str = "artwork",
+    ) -> tuple[bytes, str]:
+        cached = self._cached_path(species_id, variant)
         if cached:
             content_type = next(
                 (
@@ -546,12 +688,7 @@ class PokemonImageProxy:
             )
             return cached.read_bytes(), content_type
 
-        image = self.images.get(species_id)
-        if not image:
-            raise LookupError("宝可梦图片不存在")
-        source = image.get("shiny") if shiny else image
-        if not source:
-            raise LookupError("宝可梦异色图片不存在")
+        source = self._source(species_id, variant)
         upstreams = list(
             dict.fromkeys(
                 value
@@ -564,7 +701,14 @@ class PokemonImageProxy:
         last_error: Exception | None = None
         for upstream in upstreams:
             parsed = urllib.parse.urlsplit(upstream)
-            if parsed.scheme != "https" or parsed.hostname != "media.52poke.com":
+            hostname = parsed.hostname or ""
+            if (
+                parsed.scheme != "https"
+                or not (
+                    hostname == "52poke.com"
+                    or hostname.endswith(".52poke.com")
+                )
+            ):
                 raise RuntimeError("图片源不在允许的 52poke 媒体域名内")
             upstream_request = urllib.request.Request(
                 upstream,
@@ -602,7 +746,7 @@ class PokemonImageProxy:
         extension = self.CONTENT_TYPES.get(content_type)
         if not extension or not body:
             raise RuntimeError("52poke 返回了无效的图片内容")
-        stem = f"{species_id}-shiny" if shiny else species_id
+        stem = self._cache_stem(species_id, variant)
         cache_path = self.cache_dir / f"{stem}{extension}"
         temporary_path = self.cache_dir / (
             f"{stem}-{uuid.uuid4().hex}{extension}.tmp"
@@ -1489,9 +1633,14 @@ class GameDatabase:
         card.setdefault("rarityBreakdown", None)
         species = self.app_data.species.get(card.get("speciesId"))
         if species:
-            public_species = self.app_data.species_public(species)
-            card["image"] = public_species.get("image")
-            card["shinyImage"] = public_species.get("shinyImage")
+            public_species = self.app_data.species_public(
+                species,
+                card.get("artworkId"),
+            )
+            card.update(public_species)
+        pack = self.app_data.packs.get(row["pack_id"])
+        card["packId"] = row["pack_id"]
+        card["packName"] = pack["name"] if pack else card.get("packName")
         card["instanceId"] = row["instance_id"]
         card["favorite"] = bool(row["favorite"])
         card["obtainedAt"] = row["obtained_at"]
@@ -1508,7 +1657,8 @@ class GameDatabase:
         serial_no: str,
     ) -> dict[str, Any]:
         species = self.app_data.species_public(
-            self.app_data.species_for(card["speciesId"])
+            self.app_data.species_for(card["speciesId"]),
+            card.get("artworkId"),
         )
         rarity = (
             "EVENT"
@@ -1525,12 +1675,18 @@ class GameDatabase:
             "cardId": card["cardId"],
             "variantId": card.get("variantId"),
             "variantName": card.get("variantName"),
+            "artworkId": card.get("artworkId"),
+            "artGeneration": card.get("artGeneration"),
+            "artGenerationLabel": card.get("artGenerationLabel"),
+            "artGallery": card.get("artGallery"),
+            "artworkLabel": card.get("artworkLabel"),
             "eventId": card.get("eventId"),
             "sourceKind": card.get("sourceKind"),
             "generationPolicy": card.get("generationPolicy"),
             "attributePolicy": card.get("attributePolicy"),
             "fixedFamily": card.get("fixedFamily"),
             "packId": pack_id,
+            "packName": self.app_data.packs[pack_id]["name"],
             "serialNo": serial_no,
             "rarity": rarity,
             "rarityName": rarity_meta["name"],
@@ -1633,6 +1789,7 @@ class GameDatabase:
             weight = float(
                 source_weights.get(card.get("generationPolicy"), 0.0)
             )
+            weight *= float(card.get("subjectWeight", 1.0))
             base_stat_total = int(card.get("baseStatTotal") or 0)
             for band in (card_weights or {}).get(
                 "baseStatTotalBands",
@@ -1669,8 +1826,13 @@ class GameDatabase:
             )
         )
         ability_pool = profile.get("abilities", [])
+        artwork = self.app_data.artwork_for_card(card)
         has_shiny_art = bool(
-            (self.app_data.images.get(card["speciesId"]) or {}).get("shiny")
+            artwork.get("shiny")
+            if artwork
+            else (
+                self.app_data.images.get(card["speciesId"]) or {}
+            ).get("shiny")
         )
         variant_options = {} if has_shiny_art else {"shiny_rate": 0}
         if policy in {"random-species", "random-event-encounter"}:
@@ -2366,9 +2528,13 @@ def create_app(
 
     @app.get("/api/pokemon-images/<species_id>")
     def api_pokemon_image(species_id: str) -> Any:
-        shiny = request.args.get("variant", default="") == "shiny"
+        variant = request.args.get("variant", default="artwork")
+        if not image_proxy.valid_variant(variant):
+            return jsonify(
+                {"error": "宝可梦图片版本不存在", "code": "not_found"}
+            ), 404
         try:
-            body, content_type = image_proxy.read(species_id, shiny)
+            body, content_type = image_proxy.read(species_id, variant)
         except RuntimeError as error:
             return jsonify({"error": str(error), "code": "image_unavailable"}), 502
         response = Response(body, mimetype=content_type)

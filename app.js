@@ -401,7 +401,37 @@ function pokemonImage(card) {
   if (card?.shiny && card?.shinyImage) {
     return card.shinyImage.thumbUrl || card.shinyImage.url || "";
   }
+  if (card?.homeImage) {
+    return card.homeImage.thumbUrl || card.homeImage.url || "";
+  }
   return card?.image?.thumbUrl || card?.image?.url || "";
+}
+
+function cardArtworkMeta(card) {
+  const source = card?.shiny && card?.shinyImage
+    ? card.shinyImage
+    : card?.homeImage || card?.image;
+  const artwork = card?.artwork || {};
+  const generationLabel =
+    card?.artGenerationLabel ||
+    artwork.generationLabel ||
+    source?.artGenerationLabel ||
+    "未标注";
+  const gallery =
+    card?.artGallery ||
+    artwork.gallery ||
+    source?.gallery ||
+    "52poke";
+  const explicitLabel = card?.artworkLabel || artwork.label;
+  return {
+    generation: Number(card?.artGeneration ?? artwork.generation ?? source?.artGeneration) || null,
+    generationLabel,
+    gallery,
+    label: explicitLabel || `${gallery} · ${generationLabel}`,
+    shortLabel: card?.artworkId === "home" || gallery === "Pokémon HOME"
+      ? "HOME 跨世代"
+      : (artwork.shortLabel || generationLabel)
+  };
 }
 
 function packTierMeta(pack) {
@@ -641,6 +671,7 @@ function cardMarkup(card, options = {}) {
   const staticCard = Boolean(options.static);
   const tag = staticCard ? "div" : "button";
   const isMega = Boolean(card.isMegaEvolution);
+  const artwork = cardArtworkMeta(card);
   const variantClasses = [
     card.shiny ? "is-shiny" : "",
     card.foil ? "is-foil" : "",
@@ -667,7 +698,7 @@ function cardMarkup(card, options = {}) {
   const imageUrl = pokemonImage(card);
   const imageMarkup = imageUrl
     ? `<img class="card-photo" src="${escapeHtml(imageUrl)}"
-        alt="${escapeHtml(cardName(card))}${card.shiny && card.shinyImage ? "异色" : ""}官方绘图" data-pokemon-image
+        alt="${escapeHtml(cardName(card))}${card.shiny && card.shinyImage ? "异色" : ""}官方形象" data-pokemon-image
         loading="${mini ? "lazy" : "eager"}" decoding="async">`
     : "";
 
@@ -699,6 +730,7 @@ function cardMarkup(card, options = {}) {
         <span class="card-companion-line">
           <span>性格 ${escapeHtml(cardNatureName(card))}</span>
           <span>特性 ${escapeHtml(cardAbilityName(card))}</span>
+          <span>立绘 ${escapeHtml(artwork.shortLabel)}</span>
         </span>
         <span class="card-quick-stats">
           <span><b>${levelCopy}</b><small>等级</small></span>
@@ -975,7 +1007,11 @@ function navigate(route, { updateHash = true } = {}) {
 
 function detailSection(card, options = {}) {
   const rarity = rarityMeta(card.rarity);
-  const policy = POLICY_LABELS[card.generationPolicy] || card.generationPolicy;
+  const sourceLabel =
+    card.packName ||
+    store.state.bootstrap?.packs.find((pack) => pack.id === card.packId)?.name ||
+    POLICY_LABELS[card.generationPolicy] ||
+    "卡包记录";
   const profile = card.profile || {};
   const type = typeMeta(card.types?.[0] || card.type);
   const stats = card.finalStats || {};
@@ -990,6 +1026,7 @@ function detailSection(card, options = {}) {
   const selectedNature = cardNatureName(card);
   const shinyLabel = card.shiny ? "异色" : "普通色";
   const foilLabel = card.foil ? "闪光卡面" : "标准卡面";
+  const artwork = cardArtworkMeta(card);
   const imageUrl = pokemonImage(card);
   const obtainedDate = card.obtainedAt && !Number.isNaN(new Date(card.obtainedAt).getTime())
     ? new Intl.DateTimeFormat("zh-CN", {
@@ -1002,6 +1039,12 @@ function detailSection(card, options = {}) {
   const fixedStatLabel = card.fixedStats?.system === "champions-training-points"
     ? "Champions 能力点"
     : "活动固定能力值";
+  const ivTotalCopy = card.ivTotal == null
+    ? "—"
+    : `${formatNumber(card.ivTotal)} / 186`;
+  const evTotalCopy = card.evTotal == null
+    ? "—"
+    : `${formatNumber(card.evTotal)} / 510`;
   return `
     <div class="detail-layout">
       <section class="detail-summary-card ${card.shiny ? "is-shiny" : ""} ${card.foil ? "is-foil" : ""} ${card.isMegaEvolution ? "is-mega" : ""}"
@@ -1011,15 +1054,25 @@ function detailSection(card, options = {}) {
             <div class="detail-portrait">
               <span class="detail-portrait__dex">${dexLabel(card)}</span>
               ${imageUrl ? `
-                <img class="detail-portrait__image" src="${escapeHtml(imageUrl)}"
-                  alt="${escapeHtml(cardName(card))}${card.shiny && card.shinyImage ? "异色" : ""}官方绘图" data-pokemon-image loading="eager" decoding="async">
+                <button class="detail-portrait__image-button" type="button"
+                  data-image-preview
+                  data-image-url="${escapeHtml(imageUrl)}"
+                  data-image-title="${escapeHtml(cardName(card))}"
+                  data-image-meta="${escapeHtml(`${dexLabel(card)} · ${shinyLabel} · ${foilLabel}`)}"
+                  aria-label="查看${escapeHtml(cardName(card))}大图">
+                  <img class="detail-portrait__image" src="${escapeHtml(imageUrl)}"
+                    alt="${escapeHtml(cardName(card))}${card.shiny && card.shinyImage ? "异色" : ""}官方形象" data-pokemon-image loading="eager" decoding="async">
+                  <span class="detail-portrait__zoom" aria-hidden="true">
+                    <span data-icon="search"></span>
+                  </span>
+                </button>
               ` : `<span class="detail-portrait__fallback">${escapeHtml(type.name)}</span>`}
               ${typeIconMarkup(card)}
             </div>
           `}
           <div class="detail-heading detail-identity">
             <div class="detail-titleline">
-              <span class="section-kicker">${escapeHtml(policy)}</span>
+              <span class="section-kicker">${escapeHtml(sourceLabel)}</span>
               ${card.isMegaEvolution ? '<span class="detail-mega-label">MEGA EVOLUTION</span>' : ""}
               ${rarityBadge(card.rarity)}
             </div>
@@ -1049,14 +1102,16 @@ function detailSection(card, options = {}) {
         </div>
         <div class="detail-metrics">
           <div><span>等级</span><strong>${card.level || card.fixedLevel || "—"}</strong></div>
-          <div><span>6V</span><strong>${card.perfectIVCount ?? "—"}</strong></div>
-          <div><span>IV 总量</span><strong>${card.ivTotal ?? "—"}</strong></div>
-          <div><span>EV 总量</span><strong>${card.evTotal ?? "—"}</strong></div>
+          <div><span>满个体项</span><strong>${card.perfectIVCount ?? "—"}</strong></div>
+          <div><span>个体值总量</span><strong>${ivTotalCopy}</strong></div>
+          <div><span>努力值总量</span><strong>${evTotalCopy}</strong></div>
           <div><span>潜力</span><strong>${card.potentialScore ?? "—"}</strong></div>
           <div><span>能力总值</span><strong>${card.finalStatTotal ?? "—"}</strong></div>
           <div><span>性格</span><strong>${escapeHtml(selectedNature)}</strong></div>
           <div><span>卡面</span><strong>${escapeHtml(`${shinyLabel} · ${foilLabel}`)}</strong></div>
+          <div><span>立绘来源</span><strong>${escapeHtml(artwork.label)}</strong></div>
         </div>
+        <p class="detail-metrics-note">个体值总量为六项个体值之和，上限 186；努力值总量为六项基础点数之和，上限 510。</p>
         <div class="detail-record-meta">
           <span>获得日期 <strong>${escapeHtml(obtainedDate)}</strong></span>
           <span>卡牌编号 <strong>${escapeHtml(card.serialNo || "—")}</strong></span>
@@ -1151,7 +1206,7 @@ function detailSection(card, options = {}) {
             </div>
           </section>
         ` : ""}
-        <p class="source-line">数据来源：${escapeHtml(card.profile?.source?.site || "52poke")} · 卡牌编号 ${escapeHtml(card.serialNo || "")}</p>
+        <p class="source-line">数据来源：${escapeHtml(card.profile?.source?.site || "52poke")} · 立绘：${escapeHtml(artwork.label)} · 卡牌编号 ${escapeHtml(card.serialNo || "")}</p>
       </div>
     </div>
   `;
@@ -1162,7 +1217,12 @@ function resultBriefMarkup(card) {
     ? "固定记录"
     : `${card.perfectIVCount}V`;
   const levelCopy = card.level || card.fixedLevel || "—";
-  const sourceCopy = POLICY_LABELS[card.generationPolicy] || "卡包记录";
+  const artwork = cardArtworkMeta(card);
+  const sourceCopy =
+    card.packName ||
+    store.state.bootstrap?.packs.find((pack) => pack.id === card.packId)?.name ||
+    POLICY_LABELS[card.generationPolicy] ||
+    "卡包记录";
   const finishCopy = [
     card.shiny ? "异色" : "",
     card.foil ? "闪光卡面" : ""
@@ -1175,7 +1235,8 @@ function resultBriefMarkup(card) {
       <div><span>性格</span><strong>${escapeHtml(cardNatureName(card))}</strong></div>
       <div><span>特性</span><strong>${escapeHtml(cardAbilityName(card))}</strong></div>
       <div><span>卡面</span><strong>${escapeHtml(finishCopy)}</strong></div>
-      <div class="result-brief__source"><span>来源</span><strong>${escapeHtml(sourceCopy)}</strong></div>
+      <div><span>立绘来源</span><strong>${escapeHtml(artwork.shortLabel)}</strong></div>
+      <div class="result-brief__source"><span>卡包</span><strong>${escapeHtml(sourceCopy)}</strong></div>
     </div>
   `;
 }
@@ -1398,17 +1459,19 @@ function resultPackCardsMarkup(cards, activeIndex) {
         const viewed = ui.resultViewedCards.has(card.instanceId);
         const imageUrl = pokemonImage(card);
         const active = index === activeIndex;
+        const cardAccent = viewed ? rarity.accent : "#8b8175";
+        const cardGlow = viewed ? rarity.glow : "rgba(139, 129, 117, .18)";
         return `
           <button class="result-pack-card ${active ? "is-active" : ""} ${viewed ? "is-viewed" : "is-unseen"}"
             type="button" data-result-card="${index}"
-            style="--result-card-rarity:${rarity.accent};--result-card-glow:${rarity.glow}"
-            aria-label="查看本包第 ${index + 1} 张卡牌${viewed ? `，${cardName(card)}` : ""}"
+            style="--result-card-rarity:${cardAccent};--result-card-glow:${cardGlow}"
+            aria-label="查看本包第 ${index + 1} 张卡牌${viewed ? `，${cardName(card)}` : "，尚未揭晓"}"
             aria-pressed="${active}">
             <span class="result-pack-card__art">
               ${viewed && imageUrl
                 ? `<img src="${escapeHtml(imageUrl)}" alt="" data-pokemon-image loading="eager" decoding="async">`
-                : `<span class="result-pack-card__back"><b>${escapeHtml(card.rarity)}</b><small>POKÉMON</small></span>`}
-              <i>${escapeHtml(card.rarity)}</i>
+                : `<span class="result-pack-card__back"><b>?</b><small>SEALED</small></span>`}
+              <i>${viewed ? escapeHtml(card.rarity) : "?"}</i>
             </span>
             <span class="result-pack-card__copy">
               <strong>${viewed ? escapeHtml(cardName(card)) : `第 ${index + 1} 张`}</strong>
@@ -1894,8 +1957,22 @@ function setupImageFallbacks() {
       return;
     }
     image.hidden = true;
-    image.closest(".card-art, .pack-cover, .recent-orb")?.classList.add("image-failed");
+    image.closest(".card-art, .pack-cover, .recent-orb, .detail-portrait, .image-preview-dialog")?.classList.add("image-failed");
   }, true);
+}
+
+function openImagePreview(button) {
+  const dialog = $("#imagePreviewDialog");
+  const image = $("#imagePreviewImage");
+  const title = $("#imagePreviewTitle");
+  const meta = $("#imagePreviewMeta");
+  title.textContent = button.dataset.imageTitle || "宝可梦形象";
+  meta.textContent = button.dataset.imageMeta || "";
+  image.alt = button.dataset.imageTitle || "宝可梦大图";
+  image.src = button.dataset.imageUrl || "";
+  image.hidden = false;
+  dialog.classList.remove("image-failed");
+  if (!dialog.open) dialog.showModal();
 }
 
 function setupEvents() {
@@ -1903,6 +1980,11 @@ function setupEvents() {
     const routeButton = event.target.closest("[data-route]");
     if (routeButton) {
       navigate(routeButton.dataset.route);
+      return;
+    }
+    const imagePreviewButton = event.target.closest("[data-image-preview]");
+    if (imagePreviewButton) {
+      openImagePreview(imagePreviewButton);
       return;
     }
     const packButton = event.target.closest("[data-select-pack]");

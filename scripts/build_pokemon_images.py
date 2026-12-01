@@ -7,6 +7,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -178,6 +179,136 @@ def home_shiny_titles(
     return list(dict.fromkeys(titles))
 
 
+def home_regular_titles(
+    national_dex: int,
+    form_code: str,
+    home_form_code: str | None = None,
+) -> list[str]:
+    return list(
+        dict.fromkeys(
+            title[: -len("_s.png")] + ".png"
+            if title.endswith("_s.png")
+            else title
+            for title in home_shiny_titles(
+                national_dex,
+                form_code,
+                home_form_code,
+            )
+        )
+    )
+
+
+def image_art_metadata(title: str) -> dict[str, Any]:
+    normalized = normalized_title(title)
+    if normalized.startswith("HOME "):
+        return {
+            "artGeneration": None,
+            "artGenerationLabel": "跨世代",
+            "gallery": "Pokémon HOME",
+        }
+    if normalized.startswith("Spr 9"):
+        return {
+            "artGeneration": None,
+            "artGenerationLabel": "未标注",
+            "gallery": "52poke 游戏精灵",
+        }
+    if " Dream " in f" {normalized} ":
+        return {
+            "artGeneration": 5,
+            "artGenerationLabel": "第五世代",
+            "gallery": "宝可梦梦境世界",
+        }
+    return {
+        "artGeneration": None,
+        "artGenerationLabel": "未标注",
+        "gallery": "52poke",
+    }
+
+
+def cached_image_info(data_dir: Path) -> dict[str, dict[str, Any]]:
+    path = data_dir / "pokemon-images.json"
+    if not path.exists():
+        return {}
+    document = load_json(path)
+    cached: dict[str, dict[str, Any]] = {}
+    for record in document.get("images", {}).values():
+        candidates = [
+            record,
+            record.get("home"),
+            record.get("shiny"),
+            *[
+                image
+                for artwork in record.get("artworks", [])
+                for image in (artwork.get("normal"), artwork.get("shiny"))
+            ],
+        ]
+        for image in candidates:
+            if not isinstance(image, dict):
+                continue
+            title = image.get("title")
+            url = image.get("url")
+            if not title or not url:
+                continue
+            cached[normalized_title(title).casefold()] = {
+                "title": title,
+                "url": url,
+                "thumbUrl": image.get("thumbUrl") or thumbnail_url(url, title),
+                "width": image.get("width"),
+                "height": image.get("height"),
+            }
+    return cached
+
+
+def gallery_artworks(
+    data_dir: Path,
+    species_id: str,
+) -> list[dict[str, Any]]:
+    path = data_dir / "artwork-galleries.json"
+    if not path.exists():
+        return []
+    document = load_json(path)
+    return document.get("species", {}).get(species_id, [])
+
+
+def image_payload(
+    info: dict[str, Any],
+    *,
+    source: str,
+    generation: int | None,
+    generation_label: str,
+    gallery: str,
+    artwork_label: str | None = None,
+) -> dict[str, Any]:
+    payload = {
+        "title": info["title"],
+        "url": info["url"],
+        "thumbUrl": thumbnail_url(info["url"], info["title"]),
+        "width": info.get("width"),
+        "height": info.get("height"),
+        "source": source,
+        "artGeneration": generation,
+        "artGenerationLabel": generation_label,
+        "gallery": gallery,
+    }
+    if artwork_label:
+        payload["artworkLabel"] = artwork_label
+    return payload
+
+
+def direct_image_info(
+    title: str,
+    url: str | None,
+) -> dict[str, Any] | None:
+    if not title or not url:
+        return None
+    return {
+        "title": title,
+        "url": url,
+        "width": None,
+        "height": None,
+    }
+
+
 def query_imageinfo(titles: list[str]) -> dict[str, dict[str, Any]]:
     if not titles:
         return {}
@@ -237,6 +368,29 @@ def chunked(items: list[str], size: int = 40) -> list[list[str]]:
     return [items[index : index + size] for index in range(0, len(items), size)]
 
 
+def resolve_image_batches(
+    batches: list[list[str]],
+    *,
+    label: str,
+) -> dict[str, dict[str, Any]]:
+    if not batches:
+        return {}
+    print(f"{label}: 0/{len(batches)}", flush=True)
+    resolved: dict[str, dict[str, Any]] = {}
+    with ThreadPoolExecutor(max_workers=6) as executor:
+        futures = {
+            executor.submit(query_imageinfo, batch): index
+            for index, batch in enumerate(batches, start=1)
+        }
+        completed = 0
+        for future in as_completed(futures):
+            resolved.update(future.result())
+            completed += 1
+            if completed % 20 == 0 or completed == len(batches):
+                print(f"{label}: {completed}/{len(batches)}", flush=True)
+    return resolved
+
+
 def build_index(data_dir: Path) -> dict[str, Any]:
     species_document = load_json(data_dir / "species-index.json")
     species_by_id = {
@@ -247,6 +401,12 @@ def build_index(data_dir: Path) -> dict[str, Any]:
     raw_cache: dict[str, str] = {}
     selections: dict[str, dict[str, Any]] = {}
     wanted_titles: set[str] = set()
+    gallery_document_path = data_dir / "artwork-galleries.json"
+    gallery_document = (
+        load_json(gallery_document_path)
+        if gallery_document_path.exists()
+        else {"species": {}}
+    )
 
     for species in species_document["species"]:
         national_dex = int(species["nationalDex"])
@@ -282,6 +442,11 @@ def build_index(data_dir: Path) -> dict[str, Any]:
         wanted_titles.update(unique_titles)
         selections[species["speciesId"]] = {
             "candidates": unique_titles,
+            "homeCandidates": home_regular_titles(
+                national_dex,
+                form_code,
+                species.get("homeFormCode"),
+            ),
             "shinyCandidates": home_shiny_titles(
                 national_dex,
                 form_code,
@@ -291,15 +456,31 @@ def build_index(data_dir: Path) -> dict[str, Any]:
             "baseSpeciesId": base_species_id,
             "formCode": form_code,
             "explicitArtwork": bool(artwork_title),
+            "artworks": gallery_document.get("species", {}).get(
+                species["speciesId"],
+                [],
+            ),
         }
+        wanted_titles.update(selections[species["speciesId"]]["homeCandidates"])
         wanted_titles.update(selections[species["speciesId"]]["shinyCandidates"])
+        for artwork in selections[species["speciesId"]]["artworks"]:
+            for key in ("normalTitle", "shinyTitle"):
+                if artwork.get(key):
+                    wanted_titles.add(artwork[key])
 
-    resolved: dict[str, dict[str, Any]] = {}
-    batches = chunked(sorted(wanted_titles), size=50)
-    for index, batch in enumerate(batches, start=1):
-        print(f"Resolving 52poke images: {index}/{len(batches)}", flush=True)
-        resolved.update(query_imageinfo(batch))
-        time.sleep(0.12)
+    resolved: dict[str, dict[str, Any]] = cached_image_info(data_dir)
+    unresolved_titles = sorted(
+        title
+        for title in wanted_titles
+        if normalized_title(title).casefold() not in resolved
+    )
+    batches = chunked(unresolved_titles, size=50)
+    resolved.update(
+        resolve_image_batches(
+            batches,
+            label="Resolving 52poke images",
+        )
+    )
 
     unresolved = [
         species_id
@@ -336,14 +517,19 @@ def build_index(data_dir: Path) -> dict[str, Any]:
             for title in titles
         }
     )
-    for index, batch in enumerate(chunked(unresolved_titles, size=50), start=1):
-        print(f"Resolving image fallbacks: {index}", flush=True)
-        resolved.update(query_imageinfo(batch))
-        time.sleep(0.12)
+    resolved.update(
+        resolve_image_batches(
+            chunked(unresolved_titles, size=50),
+            label="Resolving image fallbacks",
+        )
+    )
 
     images: dict[str, dict[str, Any]] = {}
     missing: list[str] = []
+    home_missing: list[str] = []
     shiny_missing: list[str] = []
+    artwork_missing = 0
+    artworks_by_generation: dict[str, int] = {}
     for species_id, selection in selections.items():
         lookups = [
             *selection["candidates"],
@@ -369,6 +555,29 @@ def build_index(data_dir: Path) -> dict[str, Any]:
             "formCode": selection["formCode"],
             "homeFormCode": species_by_id[species_id].get("homeFormCode"),
         }
+        home = None
+        for title in selection["homeCandidates"]:
+            info = resolved.get(normalized_title(title).casefold())
+            if info:
+                home = info
+                break
+        if home:
+            home_metadata = image_art_metadata(home["title"])
+            record["home"] = {
+                "title": home["title"],
+                "url": home["url"],
+                "thumbUrl": thumbnail_url(home["url"], home["title"]),
+                "width": home.get("width"),
+                "height": home.get("height"),
+                "source": (
+                    "52poke-home"
+                    if home["title"].startswith("HOME ")
+                    else "52poke-game-sprite"
+                ),
+                **home_metadata,
+            }
+        else:
+            home_missing.append(species_id)
         shiny = None
         for title in selection["shinyCandidates"]:
             info = resolved.get(normalized_title(title).casefold())
@@ -376,6 +585,7 @@ def build_index(data_dir: Path) -> dict[str, Any]:
                 shiny = info
                 break
         if shiny:
+            shiny_metadata = image_art_metadata(shiny["title"])
             shiny_source = (
                 "52poke-home-shiny"
                 if shiny["title"].startswith("HOME ")
@@ -388,32 +598,113 @@ def build_index(data_dir: Path) -> dict[str, Any]:
                 "width": shiny.get("width"),
                 "height": shiny.get("height"),
                 "source": shiny_source,
+                **shiny_metadata,
             }
         else:
             shiny_missing.append(species_id)
+        artwork_records: list[dict[str, Any]] = []
+        for artwork in selection.get("artworks", []):
+            normal = resolved.get(
+                normalized_title(artwork.get("normalTitle", "")).casefold()
+            )
+            if not normal:
+                normal = direct_image_info(
+                    artwork.get("normalTitle", ""),
+                    artwork.get("normalUrl"),
+                )
+            if not normal:
+                artwork_missing += 1
+                continue
+            shiny_title = artwork.get("shinyTitle")
+            shiny = (
+                resolved.get(normalized_title(shiny_title).casefold())
+                if shiny_title
+                else None
+            )
+            if not shiny and shiny_title:
+                shiny = direct_image_info(
+                    shiny_title,
+                    artwork.get("shinyUrl"),
+                )
+            generation = artwork.get("generation")
+            label = artwork.get("label") or artwork.get("generationLabel")
+            artwork_records.append({
+                "id": artwork.get("id"),
+                "generation": generation,
+                "generationLabel": artwork.get("generationLabel"),
+                "gallery": artwork.get("gallery") or "52poke 游戏形象",
+                "label": label,
+                "normal": image_payload(
+                    normal,
+                    source="52poke-game-sprite",
+                    generation=generation,
+                    generation_label=artwork.get("generationLabel") or "未标注",
+                    gallery=artwork.get("gallery") or "52poke 游戏形象",
+                    artwork_label=label,
+                ),
+                "shiny": (
+                    image_payload(
+                        shiny,
+                        source="52poke-shiny-sprite",
+                        generation=generation,
+                        generation_label=artwork.get("generationLabel")
+                        or "未标注",
+                        gallery=artwork.get("gallery") or "52poke 游戏形象",
+                        artwork_label=label,
+                    )
+                    if shiny
+                    else None
+                ),
+            })
+            if generation:
+                key = str(generation)
+                artworks_by_generation[key] = (
+                    artworks_by_generation.get(key, 0) + 1
+                )
+        if artwork_records:
+            record["artworks"] = artwork_records
         images[species_id] = record
 
     return {
-        "schemaVersion": 2,
+        "schemaVersion": 4,
         "generatedAt": datetime.now(timezone.utc).isoformat(),
         "source": {
             "site": "52poke",
             "api": API_URL,
             "note": (
-                "Standard artwork is resolved from 52poke species pages; shiny "
-                "artwork uses 52poke HOME or Legends sprite media files."
+                "Standard artwork is resolved from 52poke species pages; card "
+                "imagery uses matching non-shiny and shiny HOME assets so both "
+                "finishes keep the same visual style."
             ),
         },
         "counts": {
             "species": len(selections),
             "resolved": len(images),
             "missing": len(missing),
+            "homeResolved": len(images) - len(home_missing),
+            "homeMissing": len(home_missing),
             "shinyResolved": len(images) - len(shiny_missing),
             "shinyMissing": len(shiny_missing),
+            "artworkVariants": sum(
+                len(record.get("artworks", []))
+                for record in images.values()
+            ),
+            "speciesWithArtworkVariants": sum(
+                bool(record.get("artworks"))
+                for record in images.values()
+            ),
+            "artworkMissing": artwork_missing,
+            "artworksByGeneration": artworks_by_generation,
         },
         "missing": missing,
+        "homeMissing": home_missing,
         "shinyMissing": shiny_missing,
         "images": images,
+        "artworkGallery": {
+            "path": "artwork-galleries.json",
+            "counts": gallery_document.get("counts", {}),
+            "failures": gallery_document.get("failures", {}),
+        },
     }
 
 

@@ -25,6 +25,12 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Iterable
 
+from scripts.text_cleanup import (
+    apply_display_replacements,
+    clean_display_value,
+    remove_html_comments,
+)
+
 
 SCHEMA_VERSION = 1
 SOURCE_SITE = "52poke"
@@ -264,7 +270,7 @@ def read_wikitext_cache(path: Path) -> str:
 
 
 def clean_value(value: str) -> str:
-    return value.replace("\u200e", "").strip()
+    return clean_display_value(value).replace("\u200e", "").strip()
 
 
 def slugify(value: str) -> str:
@@ -556,6 +562,7 @@ def parse_species_index(text: str, source_name: str) -> dict[str, Any]:
 
 def clean_wiki_text(value: str) -> str:
     value = html.unescape(value)
+    value = remove_html_comments(value)
     value = value.replace("{{!}}", "|")
     value = re.sub(r"<ref[^>]*>.*?</ref>", "", value, flags=re.DOTALL | re.IGNORECASE)
     value = re.sub(r"<ref[^>]*/>", "", value, flags=re.IGNORECASE)
@@ -566,7 +573,7 @@ def clean_wiki_text(value: str) -> str:
     value = re.sub(r"'{2,}", "", value)
     value = re.sub(r"[ \t]+", " ", value)
     value = re.sub(r"\n{3,}", "\n\n", value)
-    return value.strip()
+    return apply_display_replacements(value).strip()
 
 
 def render_wiki_value(value: str) -> str:

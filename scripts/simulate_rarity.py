@@ -104,6 +104,7 @@ class BasePackSimulator:
 
     def card_weight(self, card: dict[str, Any]) -> float:
         weight = self.source_weights[card["generationPolicy"]]
+        weight *= float(card.get("subjectWeight", 1.0))
         base_stat_total = int(card.get("baseStatTotal") or 0)
         for band in self.pack.get("cardWeights", {}).get(
             "baseStatTotalBands",

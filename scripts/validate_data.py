@@ -42,6 +42,17 @@ def load_json(path: Path) -> Any:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def iter_string_locations(value: Any, path: str = "$"):
+    if isinstance(value, str):
+        yield path, value
+    elif isinstance(value, dict):
+        for key, child in value.items():
+            yield from iter_string_locations(child, f"{path}.{key}")
+    elif isinstance(value, list):
+        for index, child in enumerate(value):
+            yield from iter_string_locations(child, f"{path}[{index}]")
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Validate generated Pokemon JSON.")
     parser.add_argument("--data", type=Path, default=Path("data"))
@@ -183,47 +194,84 @@ def main() -> int:
         if duplicate_card_ids:
             errors.append(f"Duplicate card IDs: {duplicate_card_ids[:20]}")
 
-        expected_mythical_count = sum(
-            "mythical" in record["tagCodes"]
-            for record in species_records
-        )
-        expected_cards = (
-            len(species_records)
-            + expected_mythical_count * 2
-            + len(events)
-        )
-        if len(cards) != expected_cards:
-            errors.append(f"Expected {expected_cards} cards, found {len(cards)}")
-
         policy_counts = Counter(card["generationPolicy"] for card in cards)
         expected_gift_count = event_kind_counts.get("gift", 0)
         expected_encounter_count = event_kind_counts.get("event-encounter", 0)
-        fixed_species_records = [
-            record
-            for record in species_records
-            if {"legendary", "mythical"}.intersection(record["tagCodes"])
-        ]
-        expected_legendary_count = sum(
-            "legendary" in record["tagCodes"]
-            and "mythical" not in record["tagCodes"]
-            for record in fixed_species_records
+        image_path = data_dir / "pokemon-images.json"
+        image_document = (
+            load_json(image_path)
+            if image_path.exists()
+            else {"images": {}}
         )
-        expected_random_species_count = (
-            len(species_records) - len(fixed_species_records)
-        )
-        expected_policy_counts = {
-            "random-species": expected_random_species_count,
-            "fixed-legendary": expected_legendary_count,
-            "fixed-mythical": expected_mythical_count * 3,
-            "fixed-event-gift": expected_gift_count,
-            "random-event-encounter": expected_encounter_count,
-        }
-        for policy, expected in expected_policy_counts.items():
-            if policy_counts.get(policy, 0) != expected:
+        expected_artwork_counts: dict[str, int] = {}
+        for record in species_records:
+            image = image_document.get("images", {}).get(
+                record["speciesId"],
+                {},
+            )
+            count = sum(
+                bool(artwork.get("normal"))
+                for artwork in image.get("artworks", [])
+            )
+            if image.get("home"):
+                count += 1
+            expected_artwork_counts[record["speciesId"]] = max(1, count)
+
+        cards_by_species: dict[str, list[dict[str, Any]]] = {}
+        for card in cards:
+            if card.get("sourceKind") == "species":
+                cards_by_species.setdefault(card["speciesId"], []).append(card)
+
+        for record in species_records:
+            species_id = record["speciesId"]
+            species_cards = cards_by_species.get(species_id, [])
+            expected_per_policy = expected_artwork_counts[species_id]
+            if "mythical" in record["tagCodes"]:
+                expected_per_policy *= 3
+            actual = len(species_cards)
+            if actual != expected_per_policy:
                 errors.append(
-                    f"Policy {policy} has {policy_counts.get(policy, 0)} cards, "
-                    f"expected {expected}"
+                    f"{species_id} has {actual} artwork cards, expected "
+                    f"{expected_per_policy}"
                 )
+            artwork_ids = {card.get("artworkId") for card in species_cards}
+            if len(artwork_ids) != expected_artwork_counts[species_id]:
+                errors.append(
+                    f"{species_id} artwork IDs do not match gallery index"
+                )
+
+        if policy_counts.get("fixed-event-gift", 0) != expected_gift_count:
+            errors.append(
+                f"Policy fixed-event-gift has "
+                f"{policy_counts.get('fixed-event-gift', 0)} cards, "
+                f"expected {expected_gift_count}"
+            )
+        if (
+            policy_counts.get("random-event-encounter", 0)
+            != expected_encounter_count
+        ):
+            errors.append(
+                f"Policy random-event-encounter has "
+                f"{policy_counts.get('random-event-encounter', 0)} cards, "
+                f"expected {expected_encounter_count}"
+            )
+
+        generated_documents: dict[str, Any] = {
+            "species-index.json": index,
+            "event-pokemon.json": event_index,
+            "card-pool.json": card_pool,
+            "mega-evolutions.json": load_json(
+                data_dir / "mega-evolutions.json"
+            ),
+        }
+        for path in profile_files:
+            generated_documents[str(path.relative_to(data_dir))] = load_json(path)
+        for document_name, document in generated_documents.items():
+            for location, text in iter_string_locations(document):
+                if "<!--" in text or "-->" in text:
+                    errors.append(
+                        f"Unclean HTML comment in {document_name} at {location}"
+                    )
 
         card_species_ids = {card["speciesId"] for card in cards}
         missing_card_species = sorted(card_species_ids - set(species_by_id))
@@ -380,13 +428,20 @@ def main() -> int:
             for card in fixed_species_cards
             if card.get("generationPolicy") == "fixed-mythical"
         ]
-        mythical_cards_by_species: dict[str, list[dict[str, Any]]] = {}
+        mythical_cards_by_species: dict[
+            tuple[str, str | None],
+            list[dict[str, Any]],
+        ] = {}
         for card in mythical_cards:
-            mythical_cards_by_species.setdefault(card["speciesId"], []).append(card)
-        for species_id, variant_cards in mythical_cards_by_species.items():
+            key = (card["speciesId"], card.get("artworkId"))
+            mythical_cards_by_species.setdefault(key, []).append(card)
+        for (species_id, artwork_id), variant_cards in (
+            mythical_cards_by_species.items()
+        ):
             if len(variant_cards) != 3:
                 errors.append(
-                    f"Mythical {species_id} has {len(variant_cards)} cards, expected 3"
+                    f"Mythical {species_id}/{artwork_id} has "
+                    f"{len(variant_cards)} cards, expected 3"
                 )
             variant_codes = {card.get("variantCode") for card in variant_cards}
             if len(variant_codes) != len(variant_cards):

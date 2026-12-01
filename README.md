@@ -14,12 +14,13 @@
 
 ## 功能
 
-- 34 个可用卡包：基础包、9 个地区包、18 个属性包和 6 个主题/活动包。
+- 39 个卡包定义：基础包、每日补给、9 个地区包、18 个属性包、4 个稀有包和 6 个主题/活动包。
 - 新玩家只有基础包；升级和每十分钟轮换的免费补给站会发放其他卡包。
 - 卡片按进化阶段和长尾概率生成等级，再随机生成六项个体值、努力值、性格、特性、异色和闪光卡面。
 - 稀有度由等级、个体值、努力值、最终能力值、异色和闪光共同结算。
 - 传说、幻兽、活动赠送、异色图和丰富卡牌详情均使用已抓取数据。
 - 96 个 Mega 形态拥有独立属性、特性、种族值和官方绘图，并自动进入对应卡池。
+- 每只宝可梦按 52poke“形象”图库生成可用的世代/游戏版本立绘卡；没有图片的世代不会生成卡片，HOME 图统一标记为跨世代。
 - 支持逐张翻牌、高稀有度演出与 SSR 以上专属音效、个体值与最终能力值双六维图、收藏、图鉴筛选和音效。
 - 玩家库存、经验、收藏、保底和抽卡记录保存在服务端 SQLite 中。
 
@@ -30,7 +31,8 @@
 | 物种与形态记录 | 1178 |
 | 基础物种 | 1025 |
 | Mega 形态 | 96 |
-| 可抽取卡池主体 | 2650 |
+| 52poke 世代立绘变体 | 8758 |
+| 可抽取卡池主体 | 11718 |
 | 活动赠送/活动遭遇 | 1416 |
 | 普通绘图 | 1178 |
 | 真实异色绘图 | 1178 |
@@ -41,7 +43,7 @@
 
 - [52poke 全国图鉴](https://wiki.52poke.com/wiki/宝可梦列表（按全国图鉴编号）)
 - [52poke 超级进化](https://wiki.52poke.com/wiki/超级进化)
-- 52poke 宝可梦详情页、活动赠送页面与 `media.52poke.com` 媒体文件
+- 52poke 宝可梦详情页、活动赠送页面与 `media.52poke.com` / `s1.52poke.com` 媒体文件
 
 ## 本地运行
 
@@ -62,7 +64,11 @@ py server.py --host 0.0.0.0 --port 8000
 ```powershell
 py scripts\build_mega_evolutions.py --data data
 py scripts\build_app_assets.py
+py scripts\scrape_artwork_galleries.py --data data --output data\artwork-galleries.json
+py scripts\build_pokemon_images.py --data data --output data\pokemon-images.json
 py scripts\build_card_pool.py --data data
+py scripts\simulate_rarity.py --data data --samples 100000
+py scripts\simulate_pack_probabilities.py --data data
 ```
 
 ## 玩家存档
@@ -104,7 +110,7 @@ Render 免费实例没有持久磁盘，休眠、重启或重新部署后 SQLite
 $env:PYTHONDONTWRITEBYTECODE = "1"
 py -m pytest -q -p no:cacheprovider
 py scripts\validate_data.py --data data
-py -m py_compile server.py wsgi.py scripts\build_mega_evolutions.py scripts\build_app_assets.py scripts\build_card_pool.py
+py -m py_compile server.py wsgi.py scripts\scrape_artwork_galleries.py scripts\build_pokemon_images.py scripts\build_card_pool.py
 node --check app.js
 node --check store.js
 node --check icons.js
@@ -112,8 +118,9 @@ node --check icons.js
 
 预期结果：
 
-- `46 passed`
+- `59 passed`
 - 数据校验 `valid: true`、`errors: 0`
+- 世代立绘变体 `8758/8758`
 - 普通图 `1178/1178`
 - 异色图 `1178/1178`
 
