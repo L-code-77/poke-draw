@@ -167,13 +167,29 @@ VARIANT_POLICY = {
 }
 
 RANDOM_SPECIMEN_POLICY = {
+    "version": "stage-weighted-level-v1",
     "level": {
         "minimum": 1,
         "maximum": 100,
+        "distribution": "stage-weighted-long-tail",
         "cardRange": (
             "Random species and event encounters use the levelMin/levelMax "
             "recorded on their card-pool entry."
         ),
+        "bands": [
+            {"minimum": 1, "maximum": 19},
+            {"minimum": 20, "maximum": 39},
+            {"minimum": 40, "maximum": 59},
+            {"minimum": 60, "maximum": 79},
+            {"minimum": 80, "maximum": 100},
+        ],
+        "stageBandWeights": {
+            "first": [0.62, 0.29, 0.075, 0.014, 0.001],
+            "middle": [0.05, 0.50, 0.33, 0.10, 0.02],
+            "final-two": [0.03, 0.17, 0.46, 0.28, 0.06],
+            "final": [0.01, 0.04, 0.34, 0.42, 0.19],
+            "single": [0.08, 0.40, 0.35, 0.145, 0.025],
+        },
     },
     "individualValues": {
         "minimumPerStat": 0,
@@ -412,12 +428,72 @@ def normalize_effort_values(
     return normalized
 
 
+def level_profile_for_evolution(
+    evolution_stage: int,
+    evolution_stage_count: int,
+) -> str:
+    if (
+        not isinstance(evolution_stage, int)
+        or isinstance(evolution_stage, bool)
+        or not isinstance(evolution_stage_count, int)
+        or isinstance(evolution_stage_count, bool)
+    ):
+        raise ValueError("evolution stage values must be integers")
+    if evolution_stage_count < 1:
+        raise ValueError("evolution_stage_count must be at least 1")
+    if not 1 <= evolution_stage <= evolution_stage_count:
+        raise ValueError("evolution_stage must be within the evolution chain")
+    if evolution_stage_count == 1:
+        return "single"
+    if evolution_stage == 1:
+        return "first"
+    if evolution_stage < evolution_stage_count:
+        return "middle"
+    if evolution_stage_count == 2:
+        return "final-two"
+    return "final"
+
+
+def random_level_for_evolution(
+    rng: random.Random,
+    *,
+    level_min: int,
+    level_max: int,
+    evolution_stage: int = 1,
+    evolution_stage_count: int = 1,
+) -> int:
+    profile = level_profile_for_evolution(
+        evolution_stage,
+        evolution_stage_count,
+    )
+    level_policy = RANDOM_SPECIMEN_POLICY["level"]
+    weights = level_policy["stageBandWeights"][profile]
+    weighted_ranges: list[tuple[int, int, float]] = []
+    for band, weight in zip(level_policy["bands"], weights):
+        band_minimum = max(level_min, int(band["minimum"]))
+        band_maximum = min(level_max, int(band["maximum"]))
+        if weight > 0 and band_minimum <= band_maximum:
+            weighted_ranges.append((band_minimum, band_maximum, float(weight)))
+    if not weighted_ranges:
+        return rng.randint(level_min, level_max)
+
+    marker = rng.random() * sum(item[2] for item in weighted_ranges)
+    for band_minimum, band_maximum, weight in weighted_ranges:
+        marker -= weight
+        if marker <= 0:
+            return rng.randint(band_minimum, band_maximum)
+    band_minimum, band_maximum, _ = weighted_ranges[-1]
+    return rng.randint(band_minimum, band_maximum)
+
+
 def generate_random_specimen(
     base_stats: dict[str, int],
     rng: random.Random | None = None,
     *,
     level_min: int = 1,
     level_max: int = 100,
+    evolution_stage: int = 1,
+    evolution_stage_count: int = 1,
     ability_pool: list[Any] | tuple[Any, ...] | None = None,
     shiny_rate: float = VARIANT_POLICY["rates"]["standard"]["shiny"],
     foil_rate: float = VARIANT_POLICY["rates"]["standard"]["foil"],
@@ -434,7 +510,13 @@ def generate_random_specimen(
         raise ValueError(
             "level range must satisfy 1 <= level_min <= level_max <= 100"
         )
-    level = rng.randint(level_min, level_max)
+    level = random_level_for_evolution(
+        rng,
+        level_min=level_min,
+        level_max=level_max,
+        evolution_stage=evolution_stage,
+        evolution_stage_count=evolution_stage_count,
+    )
     ivs = {key: rng.randint(0, 31) for key in STAT_KEYS}
     evs = random_effort_values(rng)
     nature = random_nature(rng)

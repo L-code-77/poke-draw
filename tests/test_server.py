@@ -482,6 +482,39 @@ class ServerApiTests(unittest.TestCase):
         self.assertEqual(snapshot["evolutionStage"], 3)
         self.assertEqual(snapshot["evolutionStageCount"], 3)
 
+    def test_draw_pipeline_applies_stage_weighted_levels(self) -> None:
+        app_data = self.app.extensions["app_data"]
+        database = self.app.extensions["database"]
+        cards = (
+            app_data.cards["species-random-0001-bulbasaur"],
+            app_data.cards["species-random-0006-charizard"],
+        )
+        rng = random.Random(20261202)
+        levels_by_stage: list[list[int]] = []
+        for card in cards:
+            levels = []
+            for _ in range(2500):
+                specimen, selected = database._resolve_candidate(card, rng)
+                self.assertEqual(selected["cardId"], card["cardId"])
+                levels.append(specimen["level"])
+            levels_by_stage.append(levels)
+
+        first_levels, final_levels = levels_by_stage
+        self.assertGreaterEqual(min(first_levels), 1)
+        self.assertGreaterEqual(min(final_levels), 36)
+        self.assertLess(
+            sum(level >= 80 for level in first_levels) / len(first_levels),
+            0.02,
+        )
+        self.assertGreater(
+            sum(level >= 80 for level in final_levels),
+            sum(level >= 80 for level in first_levels) * 5,
+        )
+        self.assertGreater(
+            sum(final_levels) / len(final_levels),
+            sum(first_levels) / len(first_levels) + 20,
+        )
+
     def test_favorite_and_collection_round_trip(self) -> None:
         draw = self.client.post(
             "/api/packs/archive-starlight/draw",

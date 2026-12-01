@@ -74,10 +74,71 @@
       ]
     },
     "randomSpecimenPolicy": {
+      "version": "stage-weighted-level-v1",
       "level": {
         "minimum": 1,
         "maximum": 100,
-        "cardRange": "Random species and event encounters use the levelMin/levelMax recorded on their card-pool entry."
+        "distribution": "stage-weighted-long-tail",
+        "cardRange": "Random species and event encounters use the levelMin/levelMax recorded on their card-pool entry.",
+        "bands": [
+          {
+            "minimum": 1,
+            "maximum": 19
+          },
+          {
+            "minimum": 20,
+            "maximum": 39
+          },
+          {
+            "minimum": 40,
+            "maximum": 59
+          },
+          {
+            "minimum": 60,
+            "maximum": 79
+          },
+          {
+            "minimum": 80,
+            "maximum": 100
+          }
+        ],
+        "stageBandWeights": {
+          "first": [
+            0.62,
+            0.29,
+            0.075,
+            0.014,
+            0.001
+          ],
+          "middle": [
+            0.05,
+            0.5,
+            0.33,
+            0.1,
+            0.02
+          ],
+          "final-two": [
+            0.03,
+            0.17,
+            0.46,
+            0.28,
+            0.06
+          ],
+          "final": [
+            0.01,
+            0.04,
+            0.34,
+            0.42,
+            0.19
+          ],
+          "single": [
+            0.08,
+            0.4,
+            0.35,
+            0.145,
+            0.025
+          ]
+        }
       },
       "individualValues": {
         "minimumPerStat": 0,

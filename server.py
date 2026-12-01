@@ -1571,6 +1571,8 @@ class GameDatabase:
                 rng,
                 level_min=int(card.get("levelMin", 1)),
                 level_max=int(card.get("levelMax", 100)),
+                evolution_stage=int(card.get("evolutionStage", 1)),
+                evolution_stage_count=int(card.get("evolutionStageCount", 1)),
                 ability_pool=ability_pool,
                 **variant_options,
             )

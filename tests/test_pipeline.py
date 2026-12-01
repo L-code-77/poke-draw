@@ -17,6 +17,7 @@ from scripts.card_rules import (
     generate_random_specimen,
     normalize_effort_values,
     random_effort_values,
+    random_level_for_evolution,
 )
 from scripts.build_card_pool import MYTHICAL_VARIANTS, mythical_policies
 from scripts.build_mega_evolutions import parse_mega_manifest
@@ -351,6 +352,44 @@ class WikitextParserTests(unittest.TestCase):
         })
         self.assertIsInstance(specimen["shiny"], bool)
         self.assertIsInstance(specimen["foil"], bool)
+
+    def test_level_distribution_is_stage_aware_and_high_levels_are_rare(self) -> None:
+        sample_size = 6000
+        profiles = {
+            "first": (1, 3, 1),
+            "middle": (2, 3, 16),
+            "final-two": (2, 2, 16),
+            "final": (3, 3, 36),
+            "single": (1, 1, 1),
+        }
+        rates: dict[str, float] = {}
+        averages: dict[str, float] = {}
+        for index, (profile, (stage, count, minimum)) in enumerate(
+            profiles.items()
+        ):
+            rng = random.Random(2026 + index)
+            levels = [
+                random_level_for_evolution(
+                    rng,
+                    level_min=minimum,
+                    level_max=100,
+                    evolution_stage=stage,
+                    evolution_stage_count=count,
+                )
+                for _ in range(sample_size)
+            ]
+            self.assertGreaterEqual(min(levels), minimum)
+            self.assertLessEqual(max(levels), 100)
+            rates[profile] = sum(level >= 80 for level in levels) / sample_size
+            averages[profile] = sum(levels) / sample_size
+
+        self.assertLess(rates["first"], 0.01)
+        self.assertLess(rates["middle"], 0.05)
+        self.assertLess(rates["final-two"], 0.10)
+        self.assertLess(rates["final"], 0.25)
+        self.assertLess(rates["single"], 0.06)
+        self.assertGreater(rates["final"], rates["middle"])
+        self.assertGreater(averages["final"], averages["first"])
 
     def test_effort_values_always_total_exactly_510(self) -> None:
         self.assertEqual(
