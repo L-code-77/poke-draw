@@ -25,21 +25,16 @@
   "contentCoverage": {
     "withFlavorText": 1025,
     "withAbilities": 1025,
-    "withSummary": 1023
+    "withSummary": 1025
   },
   "samples": {
     "withoutStats": [],
     "withoutFlavor": [],
     "withoutAbilities": [],
-    "withoutSummary": [
-      "ivysaur",
-      "vivillon"
-    ],
+    "withoutSummary": [],
     "profileWarnings": {}
   },
   "errors": [],
-  "warnings": [
-    "2 profiles have no summary"
-  ],
+  "warnings": [],
   "valid": true
 }
