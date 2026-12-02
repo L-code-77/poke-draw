@@ -116,7 +116,8 @@ RARITY_POLICY = {
         "0-100 potential score. Higher base-stat totals add a minimum rarity "
         "floor, perfect IV count caps ordinary cards, and shiny/foil variants "
         "receive rarity allowances and minimum variant floors. Every newly "
-        "generated random specimen uses exactly 510 effort-value points."
+        "generated random specimen uses exactly 510 effort-value points. "
+        "Family-specific balance rules can adjust the final rarity rank."
     ),
     "scoreFormula": {
         "level": 0.23,
@@ -164,6 +165,12 @@ BASE_STAT_RARITY_POLICY = {
     ),
 }
 
+RARITY_FAMILY_RANK_ADJUSTMENTS = {
+    "slakoth": -1,
+    "vigoroth": -1,
+    "slaking": -1,
+}
+
 VARIANT_POLICY = {
     "version": "variant-finish-v2",
     "rates": {
@@ -193,6 +200,12 @@ VARIANT_POLICY = {
         "variant rarity to SR."
     ),
 }
+
+
+def rarity_rank_adjustment_for_species(species_id: str) -> int:
+    """Return a family-specific rarity adjustment for final draw settlement."""
+    return int(RARITY_FAMILY_RANK_ADJUSTMENTS.get(str(species_id), 0))
+
 
 RANDOM_SPECIMEN_POLICY = {
     "version": "stage-weighted-level-v1",
@@ -527,6 +540,7 @@ def generate_random_specimen(
     foil_rate: float = VARIANT_POLICY["rates"]["standard"]["foil"],
     is_mega_evolution: bool = False,
     family_final_base_stats: dict[str, int] | None = None,
+    rarity_rank_adjustment: int = 0,
 ) -> dict[str, Any]:
     rng = rng or random.SystemRandom()
     if (
@@ -567,6 +581,7 @@ def generate_random_specimen(
         is_mega_evolution=is_mega_evolution,
         shiny=shiny,
         foil=foil,
+        rarity_rank_adjustment=rarity_rank_adjustment,
     )
     return {
         "attributePolicy": "random",
@@ -599,6 +614,8 @@ def generate_random_specimen(
         "rarityRank": rarity["rank"],
         "rarityFloorRank": rarity["minimumRank"],
         "rarityFloorCode": rarity["minimumRarity"],
+        "rarityRankAdjustment": rarity["rankAdjustment"],
+        "rarityUnadjustedRank": rarity["unadjustedRank"],
     }
 
 
@@ -611,6 +628,7 @@ def generate_fixed_specimen(
     foil: bool = False,
     is_mega_evolution: bool = False,
     family_final_base_stats: dict[str, int] | None = None,
+    rarity_rank_adjustment: int = 0,
 ) -> dict[str, Any]:
     policy = {**FIXED_SPECIMEN_POLICY, **(policy or {})}
     base = validate_stat_map(base_stats, "baseStats")
@@ -639,6 +657,7 @@ def generate_fixed_specimen(
         is_mega_evolution=is_mega_evolution,
         shiny=shiny,
         foil=foil,
+        rarity_rank_adjustment=rarity_rank_adjustment,
     )
     return {
         "attributePolicy": "archive-fixed",
@@ -672,6 +691,8 @@ def generate_fixed_specimen(
         "rarityRank": rarity["rank"],
         "rarityFloorRank": rarity["minimumRank"],
         "rarityFloorCode": rarity["minimumRarity"],
+        "rarityRankAdjustment": rarity["rankAdjustment"],
+        "rarityUnadjustedRank": rarity["unadjustedRank"],
     }
 
 
@@ -687,6 +708,7 @@ def generate_high_iv_specimen(
     foil_rate: float = VARIANT_POLICY["rates"]["elite"]["foil"],
     is_mega_evolution: bool = False,
     family_final_base_stats: dict[str, int] | None = None,
+    rarity_rank_adjustment: int = 0,
 ) -> dict[str, Any]:
     rng = rng or random.SystemRandom()
     base = validate_stat_map(base_stats, "baseStats")
@@ -741,6 +763,7 @@ def generate_high_iv_specimen(
         perfect_iv_allowance=HIGH_IV_SPECIMEN_POLICY["rarityPerfectIVAllowance"],
         shiny=shiny,
         foil=foil,
+        rarity_rank_adjustment=rarity_rank_adjustment,
     )
     return {
         "attributePolicy": "elite-high-iv-random",
@@ -774,6 +797,8 @@ def generate_high_iv_specimen(
         "rarityRank": rarity["rank"],
         "rarityFloorRank": rarity["minimumRank"],
         "rarityFloorCode": rarity["minimumRarity"],
+        "rarityRankAdjustment": rarity["rankAdjustment"],
+        "rarityUnadjustedRank": rarity["unadjustedRank"],
     }
 
 
@@ -814,6 +839,7 @@ def calculate_rarity(
     perfect_iv_allowance: int = 0,
     shiny: bool = False,
     foil: bool = False,
+    rarity_rank_adjustment: int = 0,
 ) -> tuple[float, dict[str, Any]]:
     iv_values = validate_stat_map(ivs, "ivs")
     ev_values = validate_stat_map(evs, "evs")
@@ -968,11 +994,24 @@ def calculate_rarity(
         "none",
     )
     final_rank = max(final_rank, minimum_rank)
+    unadjusted_rank = final_rank
+    adjustment = int(rarity_rank_adjustment)
+    if adjustment:
+        final_rank = max(
+            0,
+            min(len(RARITY_BANDS) - 1, final_rank + adjustment),
+        )
+        minimum_rank = max(
+            0,
+            min(len(RARITY_BANDS) - 1, minimum_rank + adjustment),
+        )
     rarity = {
         **RARITY_BANDS[final_rank],
         "scoreBreakdown": score_breakdown,
         "perfectIVCount": perfect_iv_count,
         "scoredRank": scored_rank,
+        "unadjustedRank": unadjusted_rank,
+        "rankAdjustment": adjustment,
         "minimumRank": minimum_rank,
         "minimumRarity": RARITY_BANDS[minimum_rank]["code"],
         "minimumRaritySource": minimum_rarity_source,

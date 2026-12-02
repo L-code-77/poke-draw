@@ -116,7 +116,20 @@ export class GameStore extends EventTarget {
       method: "POST",
       body: "{}"
     });
-    await this.bootstrap();
+    const bootstrap = this.state.bootstrap;
+    if (bootstrap) {
+      const packs = bootstrap.packs.map((pack) =>
+        pack.id === payload.pack?.id
+          ? { ...pack, ...payload.pack }
+          : pack
+      );
+      this.state.bootstrap = {
+        ...bootstrap,
+        user: payload.user || bootstrap.user,
+        shop: payload.shop || bootstrap.shop,
+        packs
+      };
+    }
     this.emit("shop-claim");
     return payload;
   }

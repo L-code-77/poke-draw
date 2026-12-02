@@ -122,7 +122,7 @@ class ServerApiTests(unittest.TestCase):
             [offer["slot"] for offer in payload["shop"]["offers"]],
             [1, 2, 3, 4],
         )
-        self.assertLessEqual(payload["shop"]["secondsUntilReset"], 600)
+        self.assertLessEqual(payload["shop"]["secondsUntilReset"], 300)
         self.assertEqual(payload["progression"]["xpPerLevel"], 10)
         self.assertEqual(payload["progression"]["xpByRarity"], XP_GAIN_BY_RARITY)
         self.assertEqual(
@@ -970,13 +970,32 @@ class ServerApiTests(unittest.TestCase):
         self.assertEqual(quantities[3], SHOP_SPECIAL_PACK_QUANTITY)
         self.assertEqual(quantities[4], SHOP_SPECIAL_PACK_QUANTITY)
 
-    def test_shop_period_refreshes_every_ten_minutes(self) -> None:
+    def test_shop_period_refreshes_every_five_minutes(self) -> None:
         moment = datetime(2026, 12, 1, 0, 3, tzinfo=timezone.utc)
         first = shop_period(moment)
-        second = shop_period(moment + timedelta(minutes=10))
-        self.assertEqual(SHOP_PERIOD_SECONDS, 600)
-        self.assertLessEqual(first["secondsUntilReset"], 600)
+        second = shop_period(moment + timedelta(minutes=5))
+        self.assertEqual(SHOP_PERIOD_SECONDS, 300)
+        self.assertLessEqual(first["secondsUntilReset"], 300)
         self.assertNotEqual(first["periodKey"], second["periodKey"])
+
+    def test_slaking_family_is_downgraded_by_one_rarity_rank(self) -> None:
+        database = self.app.extensions["database"]
+        for species_id in ("slakoth", "vigoroth", "slaking"):
+            card = next(
+                card
+                for card in database.app_data.card_pool["cards"]
+                if card["speciesId"] == species_id
+                and card["generationPolicy"] == "random-species"
+            )
+            specimen, _ = database._resolve_candidate(
+                card,
+                random.Random(f"slaking-family:{species_id}"),
+            )
+            self.assertEqual(specimen["rarityRankAdjustment"], -1)
+            self.assertEqual(
+                specimen["rarityRank"],
+                max(0, specimen["rarityUnadjustedRank"] - 1),
+            )
 
     def test_champions_event_fixed_stats_are_preserved(self) -> None:
         app_data = self.app.extensions["app_data"]

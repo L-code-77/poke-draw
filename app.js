@@ -10,7 +10,7 @@ import {
   typeMeta
 } from "./data.js";
 import { iconPath } from "./icons.js";
-import { store } from "./store.js";
+import { store } from "./store.js?v=20261202-31";
 
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
@@ -46,10 +46,10 @@ function audioOutput(context) {
   if (audioFx.output) return audioFx.output;
   const gain = context.createGain();
   const compressor = context.createDynamicsCompressor();
-  gain.gain.value = 1.8;
-  compressor.threshold.value = -14;
+  gain.gain.value = 2.35;
+  compressor.threshold.value = -12;
   compressor.knee.value = 16;
-  compressor.ratio.value = 8;
+  compressor.ratio.value = 10;
   compressor.attack.value = 0.003;
   compressor.release.value = 0.25;
   gain.connect(compressor).connect(context.destination);
@@ -224,7 +224,10 @@ const ui = {
   resultProgression: null,
   resultRevealTimer: null,
   resultRevealTimers: [],
-  levelRewardTimer: null
+  levelRewardTimer: null,
+  shopClaimPending: new Set(),
+  shopRefreshPending: false,
+  packSelectorDirty: false
 };
 const stageParticleController = {
   setActive: () => {}
@@ -747,13 +750,16 @@ function hydrateIcons(root = document) {
   });
 }
 
-function showToast(message, tone = "default") {
+function showToast(message, tone = "default", duration = 2600) {
   const toast = $("#toast");
   toast.textContent = message;
   toast.dataset.tone = tone;
   toast.classList.add("is-visible");
   clearTimeout(showToast.timer);
-  showToast.timer = setTimeout(() => toast.classList.remove("is-visible"), 2600);
+  showToast.timer = setTimeout(
+    () => toast.classList.remove("is-visible"),
+    duration
+  );
 }
 
 function cacheCards(cards) {
@@ -944,20 +950,49 @@ function renderShopCountdown() {
     `领取 ${shop.claimedCount} / ${shop.offers.length} · 下次刷新 ${formatCountdown(shop.secondsUntilReset)}`;
 }
 
-function renderMarket() {
+function renderMarketSummary() {
   const shop = store.state.bootstrap.shop;
   const packs = store.state.bootstrap.packs;
   const ownedCount = packs.reduce((total, pack) => total + pack.inventory, 0);
   renderShopCountdown();
   $("#ownedPackSummary").textContent =
     `领取 ${shop.claimedCount} / ${shop.offers.length} · 库存 ${formatNumber(ownedCount)} 包`;
+}
+
+function shopOfferCard(packId) {
+  return $$("[data-shop-offer-card]").find(
+    (card) => card.dataset.shopOfferCard === packId
+  ) || null;
+}
+
+function syncShopOfferCard(offer) {
+  if (!offer) return;
+  const card = shopOfferCard(offer.packId);
+  if (!card) return;
+  card.querySelector(".market-pack__meta span").textContent =
+    `持有 ${formatNumber(offer.pack.inventory)} 包`;
+  const button = card.querySelector("[data-claim-shop-offer]");
+  if (!button) return;
+  button.disabled = Boolean(
+    offer.claimed || ui.shopClaimPending.has(offer.packId)
+  );
+  button.removeAttribute("aria-busy");
+  button.innerHTML = offer.claimed
+    ? "<span>本期已领取</span><small>已加入库存</small>"
+    : `<span>免费领取</span><small>+${formatNumber(offer.quantity || 1)} 包</small>`;
+}
+
+function renderMarket() {
+  const shop = store.state.bootstrap.shop;
+  renderMarketSummary();
   $("#marketGrid").innerHTML = `
     <div class="market-pack-grid shop-offer-grid">
       ${shop.offers.map((offer) => {
         const pack = offer.pack;
         const tier = packTierMeta(pack);
         return `
-          <article class="market-pack" style="${settingStyle(pack)}">
+          <article class="market-pack" style="${settingStyle(pack)}"
+            data-shop-offer-card="${escapeHtml(pack.id)}">
             <div class="market-pack__art">
               ${packCoverMarkup(pack, "market")}
               <i class="market-pack__edition">${escapeHtml(pack.edition)}</i>
@@ -1103,6 +1138,10 @@ function navigate(route, { updateHash = true } = {}) {
   if (updateHash) {
     const nextHash = route === "home" ? "" : `#${route}`;
     history.pushState({ route }, "", `${location.pathname}${nextHash}`);
+  }
+  if (route === "home" && ui.packSelectorDirty) {
+    renderChrome();
+    ui.packSelectorDirty = false;
   }
   if (route === "binder") {
     loadBinder().catch(handleError);
@@ -1929,15 +1968,36 @@ async function toggleFavorite(instanceId, forceValue) {
 }
 
 async function claimShopOffer(packId) {
+  if (ui.shopClaimPending.has(packId)) return;
+  const card = shopOfferCard(packId);
+  const button = card?.querySelector("[data-claim-shop-offer]");
+  ui.shopClaimPending.add(packId);
+  if (button) {
+    button.disabled = true;
+    button.setAttribute("aria-busy", "true");
+    button.innerHTML = "<span>领取中…</span><small>请稍候</small>";
+  }
   try {
     const result = await store.claimShopOffer(packId);
-    renderCurrentRoute();
+    ui.packSelectorDirty = true;
+    const offer = store.state.bootstrap.shop.offers.find(
+      (item) => item.packId === packId
+    );
+    syncShopOfferCard(offer);
+    renderMarketSummary();
     showToast(
       `「${result.pack.name}」×${formatNumber(result.quantity || 1)} 已加入库存`,
-      "success"
+      "success",
+      3200
     );
   } catch (error) {
     handleError(error);
+  } finally {
+    ui.shopClaimPending.delete(packId);
+    const offer = store.state.bootstrap?.shop?.offers.find(
+      (item) => item.packId === packId
+    );
+    syncShopOfferCard(offer);
   }
 }
 
@@ -1962,7 +2022,7 @@ function showInfoDialog(kind) {
           <div><span>活动记录</span><strong>1,416</strong></div>
         </div>
         <p>普通宝可梦在抽中后会随机生成等级、六项个体值、合计 510 的努力值、性格、种族特性、异色与闪光卡面；传说与幻兽使用每项至少 24 的精英样本，并以 4V、5V、6V 分布结算稀有度；活动赠送保留来源固定数据。</p>
-        <p>基础卡包始终可以开启。其他卡包来自等级奖励、固定稀有里程碑与每 10 分钟刷新的免费补给站。</p>
+        <p>基础卡包始终可以开启。其他卡包来自等级奖励、固定稀有里程碑与每 5 分钟刷新的免费补给站。</p>
         <p class="dialog-source">来源站点：${escapeHtml(store.state.bootstrap.source.site)}。宝可梦图片从百科页面解析，经本地代理按需缓存，不使用自绘替代图。</p>
       </div>
     `;
@@ -2426,16 +2486,36 @@ async function init() {
     renderChrome();
     const initialRoute = location.hash.replace("#", "") || "home";
     navigate(initialRoute, { updateHash: false });
-    setInterval(() => {
+    const updateShopClock = () => {
       const shop = store.state.bootstrap?.shop;
       if (!shop) return;
-      shop.secondsUntilReset = Math.max(0, shop.secondsUntilReset - 15);
-      if (shop.secondsUntilReset === 0) {
-        store.bootstrap().then(renderCurrentRoute).catch(handleError);
+      const endsAt = Date.parse(shop.endsAt);
+      shop.secondsUntilReset = Number.isFinite(endsAt)
+        ? Math.max(0, Math.ceil((endsAt - Date.now()) / 1000))
+        : Math.max(0, shop.secondsUntilReset - 15);
+      if (shop.secondsUntilReset === 0 && !ui.shopRefreshPending) {
+        ui.shopRefreshPending = true;
+        store.bootstrap()
+          .then(() => {
+            ui.packSelectorDirty = true;
+            if (ui.route === "market") renderMarket();
+            else renderShopCountdown();
+            showToast(
+              "补给站已刷新，新的 4 个免费卡包可以领取了",
+              "success",
+              4200
+            );
+          })
+          .catch(handleError)
+          .finally(() => {
+            ui.shopRefreshPending = false;
+          });
       } else if (ui.route === "market") {
         renderShopCountdown();
       }
-    }, 15000);
+    };
+    updateShopClock();
+    setInterval(updateShopClock, 15000);
   } catch (error) {
     handleError(error);
     $("#homeTitle").textContent = "卡包服务暂时不可用";

@@ -40,6 +40,7 @@ from scripts.card_rules import (
     generate_high_iv_specimen,
     generate_random_specimen,
     normalize_effort_values,
+    rarity_rank_adjustment_for_species,
     roll_finish_variants,
 )
 from scripts.text_cleanup import apply_display_replacements, remove_html_comments
@@ -98,7 +99,7 @@ XP_GAIN_BY_RARITY = {
     "PR": 10,
 }
 BASE_PACK_ID = "archive-starlight"
-SHOP_PERIOD_SECONDS = 10 * 60
+SHOP_PERIOD_SECONDS = 5 * 60
 PACK_CARD_COUNTS = {
     "archive-starlight": 1,
     "archive-daily": 2,
@@ -959,6 +960,9 @@ class GameDatabase:
                         card["speciesId"]
                     )
                 )
+                rarity_rank_adjustment = rarity_rank_adjustment_for_species(
+                    card["speciesId"]
+                )
                 final_stats = calculate_final_stats(
                     base_stats,
                     level,
@@ -980,6 +984,7 @@ class GameDatabase:
                     ),
                     shiny=bool(card.get("shiny")),
                     foil=bool(card.get("foil")),
+                    rarity_rank_adjustment=rarity_rank_adjustment,
                 )
             except (KeyError, TypeError, ValueError):
                 continue
@@ -988,6 +993,8 @@ class GameDatabase:
                 or final_stats != card.get("finalStats")
                 or card.get("evTotal") != sum(evs.values())
                 or card.get("finalStatTotal") != sum(final_stats.values())
+                or card.get("rarityRankAdjustment", 0)
+                != rarity_rank_adjustment
             )
             if (
                 row["rarity"] == rarity["code"]
@@ -1013,6 +1020,8 @@ class GameDatabase:
                     "rarityBreakdown": rarity.get("scoreBreakdown"),
                     "rarityFloorRank": rarity["minimumRank"],
                     "rarityFloorCode": rarity["minimumRarity"],
+                    "rarityRankAdjustment": rarity["rankAdjustment"],
+                    "rarityUnadjustedRank": rarity["unadjustedRank"],
                     "shiny": bool(card.get("shiny")),
                     "foil": bool(card.get("foil")),
                 }
@@ -1176,6 +1185,8 @@ class GameDatabase:
         user_id: str,
         *,
         moment: datetime | None = None,
+        inventory: dict[str, int] | None = None,
+        pity: dict[str, int] | None = None,
     ) -> dict[str, Any]:
         period = shop_period(moment)
         offers = self._ensure_shop_offers(
@@ -1183,8 +1194,16 @@ class GameDatabase:
             user_id,
             period["periodKey"],
         )
-        inventory = self.inventory_map(connection, user_id)
-        pity = self.pity_map(connection, user_id)
+        inventory = (
+            self.inventory_map(connection, user_id)
+            if inventory is None
+            else inventory
+        )
+        pity = (
+            self.pity_map(connection, user_id)
+            if pity is None
+            else pity
+        )
         offer_payloads = []
         for row in offers:
             pack = self.app_data.packs.get(row["pack_id"])
@@ -1720,6 +1739,8 @@ class GameDatabase:
             "rarityPolicyVersion": RARITY_POLICY["version"],
             "rarityFloorRank": None,
             "rarityFloorCode": None,
+            "rarityRankAdjustment": 0,
+            "rarityUnadjustedRank": None,
             "perfectIVCount": None,
             "level": None,
             "ivs": None,
@@ -1770,6 +1791,12 @@ class GameDatabase:
                     "rarityBreakdown": specimen.get("rarityBreakdown"),
                     "rarityFloorRank": specimen.get("rarityFloorRank"),
                     "rarityFloorCode": specimen.get("rarityFloorCode"),
+                    "rarityRankAdjustment": specimen.get(
+                        "rarityRankAdjustment"
+                    ),
+                    "rarityUnadjustedRank": specimen.get(
+                        "rarityUnadjustedRank"
+                    ),
                 }
             )
         if card["generationPolicy"] == "fixed-event-gift":
@@ -1851,6 +1878,9 @@ class GameDatabase:
                 profile,
             )
         )
+        rarity_rank_adjustment = rarity_rank_adjustment_for_species(
+            card["speciesId"]
+        )
         ability_pool = profile.get("abilities", [])
         artwork = self.app_data.artwork_for_card(card)
         has_shiny_art = bool(
@@ -1872,6 +1902,7 @@ class GameDatabase:
                 ability_pool=ability_pool,
                 is_mega_evolution=is_mega_evolution,
                 family_final_base_stats=family_final_base_stats,
+                rarity_rank_adjustment=rarity_rank_adjustment,
                 **variant_options,
             )
             return specimen, card
@@ -1888,6 +1919,7 @@ class GameDatabase:
                 ability_pool=ability_pool,
                 is_mega_evolution=is_mega_evolution,
                 family_final_base_stats=family_final_base_stats,
+                rarity_rank_adjustment=rarity_rank_adjustment,
                 **variant_options,
             )
             return specimen, card
@@ -2295,6 +2327,8 @@ class GameDatabase:
                     connection,
                     user_id,
                     moment=local_now(),
+                    inventory=inventory,
+                    pity=pity,
                 ),
             }
 

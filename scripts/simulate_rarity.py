@@ -17,6 +17,7 @@ try:
         RARITY_BANDS,
         RARITY_POLICY,
         generate_random_specimen,
+        rarity_rank_adjustment_for_species,
         validate_stat_map,
     )
 except ModuleNotFoundError:
@@ -24,6 +25,7 @@ except ModuleNotFoundError:
         RARITY_BANDS,
         RARITY_POLICY,
         generate_random_specimen,
+        rarity_rank_adjustment_for_species,
         validate_stat_map,
     )
 
@@ -156,6 +158,9 @@ class BasePackSimulator:
                 evolution_stage_count=int(card.get("evolutionStageCount", 1)),
                 is_mega_evolution=bool(species.get("isMegaEvolution")),
                 family_final_base_stats=family_stats,
+                rarity_rank_adjustment=rarity_rank_adjustment_for_species(
+                    species["speciesId"]
+                ),
             )
             return specimen["rarity"], float(specimen["potentialScore"])
         if policy in {"fixed-legendary", "fixed-mythical"}:
