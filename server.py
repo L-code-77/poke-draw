@@ -311,6 +311,12 @@ class AppData:
         selected: list[dict[str, Any]] = []
         for card in self.card_pool["cards"]:
             tags = set(card.get("packTags", []))
+            if "isMegaEvolution" in filters:
+                species = self.species.get(card.get("speciesId"), {})
+                if bool(species.get("isMegaEvolution")) != bool(
+                    filters["isMegaEvolution"]
+                ):
+                    continue
             if filters.get("sourceKinds") and card.get("sourceKind") not in filters["sourceKinds"]:
                 continue
             if filters.get("policies") and card.get("generationPolicy") not in filters["policies"]:

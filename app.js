@@ -10,7 +10,7 @@ import {
   typeMeta
 } from "./data.js";
 import { iconPath } from "./icons.js";
-import { store } from "./store.js?v=20261202-32";
+import { store } from "./store.js?v=20261202-34";
 
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
@@ -1478,14 +1478,16 @@ function paintResultRadars() {
     const accent = canvas.dataset.accent || "#8e806e";
     const centerX = rect.width / 2;
     const centerY = rect.height / 2 + 1;
-    const radiusX = Math.max(22, rect.width * 0.29);
-    const radiusY = Math.max(14, rect.height * 0.27);
+    const radius = Math.max(
+      14,
+      Math.min(rect.width * 0.29, rect.height * 0.31)
+    );
     const angleAt = (index) => (
       -Math.PI / 2 + (Math.PI * 2 * index) / STAT_KEYS.length
     );
     const pointAt = (index, ratio) => [
-      centerX + Math.cos(angleAt(index)) * radiusX * ratio,
-      centerY + Math.sin(angleAt(index)) * radiusY * ratio
+      centerX + Math.cos(angleAt(index)) * radius * ratio,
+      centerY + Math.sin(angleAt(index)) * radius * ratio
     ];
     const tracePolygon = (ratio) => {
       context.beginPath();
@@ -1545,7 +1547,7 @@ function paintResultRadars() {
       });
     } else {
       context.beginPath();
-      context.arc(centerX, centerY, Math.min(radiusX, radiusY) * 0.42, 0, Math.PI * 2);
+      context.arc(centerX, centerY, radius * 0.42, 0, Math.PI * 2);
       context.fillStyle = "rgba(55, 48, 40, .035)";
       context.fill();
       context.setLineDash([3, 4]);
@@ -1558,8 +1560,8 @@ function paintResultRadars() {
     context.fillStyle = "rgba(55, 48, 40, .72)";
     STAT_KEYS.forEach((key, index) => {
       const angle = angleAt(index);
-      const x = centerX + Math.cos(angle) * (radiusX + 10);
-      const y = centerY + Math.sin(angle) * (radiusY + 8);
+      const x = centerX + Math.cos(angle) * (radius + 10);
+      const y = centerY + Math.sin(angle) * (radius + 8);
       context.textAlign = Math.cos(angle) < -0.25
         ? "right"
         : Math.cos(angle) > 0.25

@@ -698,6 +698,32 @@ class ServerApiTests(unittest.TestCase):
                 ],
             )
 
+    def test_mega_pack_and_base_pack_filter_actual_forms(self) -> None:
+        app_data = self.app.extensions["app_data"]
+        mega_cards = app_data.candidates["theme-mega"]
+        base_cards = app_data.candidates["archive-starlight"]
+        mega_card_ids = {card["cardId"] for card in mega_cards}
+        base_card_ids = {card["cardId"] for card in base_cards}
+
+        self.assertTrue(mega_cards)
+        self.assertTrue(base_cards)
+        self.assertTrue(
+            all(
+                app_data.species_for(card["speciesId"]).get("isMegaEvolution")
+                for card in mega_cards
+            )
+        )
+        self.assertTrue(
+            all(
+                not app_data.species_for(card["speciesId"]).get("isMegaEvolution")
+                for card in base_cards
+            )
+        )
+        self.assertIn("species-random-0006-charizard-mega-x", mega_card_ids)
+        self.assertNotIn("species-random-0006-charizard", mega_card_ids)
+        self.assertIn("species-random-0006-charizard", base_card_ids)
+        self.assertNotIn("species-random-0006-charizard-mega-x", base_card_ids)
+
     def test_draw_pipeline_applies_stage_weighted_levels(self) -> None:
         app_data = self.app.extensions["app_data"]
         database = self.app.extensions["database"]

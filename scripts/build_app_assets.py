@@ -142,7 +142,7 @@ def build_packs() -> dict[str, Any]:
             accent_deep="#6f501b",
             glow="#ffe69a",
             symbol="✦",
-            filters={"excludeTags": ["mega-evolution"]},
+            filters={"isMegaEvolution": False},
             edition="NO. 01",
             featured=True,
             cover_species_id="pikachu",
@@ -348,7 +348,7 @@ def build_packs() -> dict[str, Any]:
                 accent_deep="#613711",
                 glow="#ffd99a",
                 symbol="◆",
-                filters={"tags": ["mega-evolution"]},
+                filters={"isMegaEvolution": True},
                 edition="THEME · MEGA",
                 source_weights={
                     "random-species": 1.0,

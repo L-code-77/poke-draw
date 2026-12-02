@@ -51,9 +51,7 @@
       "glow": "#ffe69a",
       "symbol": "✦",
       "filters": {
-        "excludeTags": [
-          "mega-evolution"
-        ]
+        "isMegaEvolution": false
       },
       "sourceWeights": {
         "random-species": 1.0,
@@ -1344,9 +1342,7 @@
       "glow": "#ffd99a",
       "symbol": "◆",
       "filters": {
-        "tags": [
-          "mega-evolution"
-        ]
+        "isMegaEvolution": true
       },
       "sourceWeights": {
         "random-species": 1.0,

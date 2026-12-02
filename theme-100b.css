@@ -8572,7 +8572,7 @@ body[data-active-route="result"] .mobile-dock {
   }
 
   .page-result.has-multi-result #resultCardStage .card-art {
-    aspect-ratio: 5;
+    aspect-ratio: 6.2;
   }
 
   .page-result.has-multi-result #resultCardStage .result-stat-radars {
@@ -8595,11 +8595,11 @@ body[data-active-route="result"] .mobile-dock {
   }
 }
 
-/* Keep the radar charts compact while preserving readable axis labels. */
+/* Keep radar axes proportional with enough height for circular hexagons and labels. */
 @media (max-width: 720px) {
   #resultCardStage .result-stat-radars {
     --result-radar-head: 26px;
-    --result-radar-chart: 64px;
+    --result-radar-chart: 92px;
   }
 
   #resultCardStage .iv-radar {
@@ -8612,39 +8612,53 @@ body[data-active-route="result"] .mobile-dock {
   }
 
   #resultCardStage .iv-radar__chart {
-    width: min(100%, 150px);
+    width: min(100%, 154px);
     height: var(--result-radar-chart);
     max-height: var(--result-radar-chart);
-  }
-
-  #resultCardStage .iv-radar__axis-label {
-    display: block;
-    font-size: 42px;
-    font-weight: 850;
   }
 }
 
 @media (max-width: 720px) and (max-height: 720px) {
   #resultCardStage .result-stat-radars {
     --result-radar-head: 24px;
-    --result-radar-chart: 60px;
+    --result-radar-chart: 88px;
   }
 }
 
 @media (max-width: 720px) and (max-height: 600px) {
   #resultCardStage .result-stat-radars {
     --result-radar-head: 24px;
-    --result-radar-chart: 56px;
+    --result-radar-chart: 80px;
   }
 
   #resultCardStage .iv-radar {
     height: calc(var(--result-radar-head) + var(--result-radar-chart) + 6px);
     padding: 2px 3px;
   }
+}
 
-  #resultCardStage .iv-radar__chart {
-    width: min(100%, 145px);
-    height: var(--result-radar-chart);
-    max-height: var(--result-radar-chart);
+@media (max-width: 720px) {
+  .page-result.has-multi-result #resultCardStage .result-stat-radars {
+    --result-radar-head: 24px;
+    --result-radar-chart: 84px;
+  }
+
+  .page-result.has-multi-result #resultCardStage .iv-radar {
+    height: calc(var(--result-radar-head) + var(--result-radar-chart) + 6px);
+    padding: 2px 3px;
+  }
+}
+
+@media (max-width: 720px) and (max-height: 720px) {
+  .page-result.has-multi-result #resultCardStage .result-stat-radars {
+    --result-radar-head: 22px;
+    --result-radar-chart: 84px;
+  }
+}
+
+@media (max-width: 720px) and (max-height: 600px) {
+  .page-result.has-multi-result #resultCardStage .result-stat-radars {
+    --result-radar-head: 22px;
+    --result-radar-chart: 80px;
   }
 }
