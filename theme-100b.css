@@ -7814,7 +7814,7 @@ body[data-active-route="result"] .mobile-dock {
   }
 }
 
-@media (max-height: 600px) {
+@media (max-width: 720px) and (max-height: 820px) {
   .page-result .result-toolbar {
     min-height: 28px;
   }
@@ -7878,6 +7878,10 @@ body[data-active-route="result"] .mobile-dock {
   }
 
   #resultCardStage .iv-radar__head span {
+    display: none;
+  }
+
+  #resultCardStage .iv-radar__axis-label {
     display: none;
   }
 
