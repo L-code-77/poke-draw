@@ -9,6 +9,22 @@ Render 免费 PostgreSQL 只有 30 天有效期，不能作为长期存档方案
 
 Render 重启只会清空临时 Web 容器，不会影响 Neon 中的数据。
 
+## 使用本仓库的 Neon CLI 配置
+
+在项目根目录执行：
+
+```powershell
+npm i -g neon@latest
+neon login
+neon init -y --org-id <ORG_ID> --project-id <PROJECT_ID> --branch production --services postgres
+neon deploy
+```
+
+`neon deploy` 会把数据库连接地址写入 `.env.local`。本地执行 `npm start` 时，
+应用会自动加载该文件；部署到 Render 等平台时，仍需把 `DATABASE_URL` 添加到
+平台环境变量，不能上传 `.env.local`。如果同时提供 `DATABASE_URL_UNPOOLED`，
+应用会把普通请求继续交给 pooled 地址，只在初始化数据表时使用 direct 地址。
+
 ## 1. 创建数据库
 
 1. 打开 [Neon](https://neon.tech/) 并登录。

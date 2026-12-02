@@ -1,0 +1,17 @@
+{
+  "name": "poke-draw",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@neon/config": "^1.14.14",
+    "@neon/env": "^2.1.17"
+  },
+  "scripts": {
+    "build": "python scripts/validate_data.py --data data && python -m py_compile server.py wsgi.py scripts/card_rules.py scripts/evolution_rules.py scripts/build_app_assets.py scripts/build_card_pool.py scripts/build_pokemon_images.py scripts/scrape_pokemon.py && node --check app.js && node --check store.js && node --check icons.js",
+    "start": "python server.py",
+    "test": "python -m pytest -q -p no:cacheprovider"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}

@@ -19,6 +19,7 @@ from server import (
     create_app,
     prepare_postgres_query,
     resolve_database_url,
+    resolve_migration_database_url,
     shop_period,
 )
 
@@ -65,6 +66,29 @@ class DatabaseConfigurationTests(unittest.TestCase):
     def test_database_url_rejects_non_postgres_values(self) -> None:
         with self.assertRaises(ValueError):
             resolve_database_url("mysql://localhost/poke-draw")
+
+    def test_migration_url_prefers_direct_and_falls_back_to_pooled(self) -> None:
+        with patch.dict(
+            "os.environ",
+            {
+                "DATABASE_URL": "postgresql://pooled/db",
+                "DATABASE_URL_UNPOOLED": "postgresql://direct/db",
+            },
+            clear=True,
+        ):
+            self.assertEqual(
+                resolve_migration_database_url(),
+                "postgresql://direct/db",
+            )
+        with patch.dict(
+            "os.environ",
+            {"DATABASE_URL": "postgresql://pooled/db"},
+            clear=True,
+        ):
+            self.assertEqual(
+                resolve_migration_database_url(),
+                "postgresql://pooled/db",
+            )
 
 
 class ServerApiTests(unittest.TestCase):

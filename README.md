@@ -58,10 +58,13 @@ cd C:\Users\86187\Desktop\poke-draw
 py -m venv .venv
 .\.venv\Scripts\Activate.ps1
 py -m pip install -r requirements.txt
-py server.py --host 0.0.0.0 --port 8000
+npm install
+npm run build
+npm start
 ```
 
 打开 [http://127.0.0.1:8000/](http://127.0.0.1:8000/)。同一局域网的其他设备可使用 `http://本机局域网IP:8000/` 访问。
+如果项目根目录存在 `.env.local` 或 `.env`，服务会自动加载其中的环境变量；系统环境变量优先级最高。
 
 仓库已包含运行所需生成数据，正常启动不需要重新抓取。需要重建数据时执行：
 

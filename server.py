@@ -25,6 +25,7 @@ from pathlib import Path
 from typing import Any
 from zoneinfo import ZoneInfo
 
+from dotenv import load_dotenv
 from flask import Flask, Response, g, jsonify, request, send_from_directory, session
 from werkzeug.middleware.proxy_fix import ProxyFix
 
@@ -50,6 +51,7 @@ BASE_DIR = Path(__file__).resolve().parent
 DATA_DIR = BASE_DIR / "data"
 DEFAULT_DB = DATA_DIR / "poke-draw.sqlite3"
 APP_TIMEZONE = ZoneInfo("Asia/Shanghai")
+
 RARITY_BY_CODE = {band["code"]: band for band in RARITY_BANDS}
 RARITY_ORDER = ["C", "R", "SR", "SSR", "UR", "XR", "PR"]
 STANDARD_DYNAMIC_POLICIES = {
@@ -61,6 +63,13 @@ STANDARD_DYNAMIC_POLICIES = {
 PLAYER_SESSION_KEY = "player_id"
 PLAYER_ID_PATTERN = re.compile(r"^player-[0-9a-f]{32}$")
 POSTGRES_QUERY_LOCK_ID = 1_347_371_845
+
+
+def load_local_environment() -> None:
+    """Load local Neon credentials at process startup, not on test imports."""
+    load_dotenv(BASE_DIR / ".env.local")
+    load_dotenv(BASE_DIR / ".env")
+
 
 TYPE_NAMES = {
     "normal": "一般",
@@ -213,6 +222,18 @@ def resolve_database_url(explicit_url: str | None = None) -> str | None:
     if not database_url.startswith(("postgres://", "postgresql://")):
         raise ValueError("DATABASE_URL 必须使用 PostgreSQL 连接地址")
     return database_url
+
+
+def resolve_migration_database_url(explicit_url: str | None = None) -> str | None:
+    """Prefer Neon's direct endpoint for schema changes and migrations."""
+    configured = (
+        explicit_url
+        or os.environ.get("POKE_DRAW_DATABASE_URL_UNPOOLED")
+        or os.environ.get("DATABASE_URL_UNPOOLED")
+    )
+    if configured and configured.strip():
+        return resolve_database_url(configured)
+    return resolve_database_url()
 
 
 def prepare_postgres_query(query: str) -> str:
@@ -887,18 +908,28 @@ class GameDatabase:
         db_path: Path,
         *,
         database_url: str | None = None,
+        migration_database_url: str | None = None,
     ) -> None:
         self.app_data = app_data
         self.db_path = db_path
         self.database_url = resolve_database_url(database_url)
+        self.migration_database_url = (
+            resolve_migration_database_url(migration_database_url)
+            if self.database_url
+            else None
+        )
         self.backend = "postgresql" if self.database_url else "sqlite"
         if not self.database_url:
             self.db_path.parent.mkdir(parents=True, exist_ok=True)
         self.init_schema()
 
-    def connect(self) -> sqlite3.Connection | PostgresConnection:
-        if self.database_url:
-            return PostgresConnection(self.database_url)
+    def connect(
+        self,
+        database_url: str | None = None,
+    ) -> sqlite3.Connection | PostgresConnection:
+        selected_database_url = database_url or self.database_url
+        if selected_database_url:
+            return PostgresConnection(selected_database_url)
         connection = sqlite3.connect(self.db_path, timeout=15)
         connection.row_factory = sqlite3.Row
         connection.execute("PRAGMA journal_mode=WAL")
@@ -906,8 +937,8 @@ class GameDatabase:
         return connection
 
     @contextmanager
-    def session(self):
-        connection = self.connect()
+    def session(self, database_url: str | None = None):
+        connection = self.connect(database_url)
         try:
             yield connection
             connection.commit()
@@ -918,7 +949,7 @@ class GameDatabase:
             connection.close()
 
     def init_schema(self) -> None:
-        with self.session() as connection:
+        with self.session(self.migration_database_url) as connection:
             connection.executescript(
                 """
                 CREATE TABLE IF NOT EXISTS users (
@@ -1402,7 +1433,7 @@ class GameDatabase:
                 INSERT INTO inventory(user_id, pack_id, quantity)
                 VALUES (?, ?, ?)
                 ON CONFLICT(user_id, pack_id)
-                DO UPDATE SET quantity = quantity + excluded.quantity
+                DO UPDATE SET quantity = inventory.quantity + excluded.quantity
                 """,
                 (user_id, pack_id, reward_quantity),
             )
@@ -2481,7 +2512,7 @@ class GameDatabase:
                 INSERT INTO inventory(user_id, pack_id, quantity)
                 VALUES (?, ?, ?)
                 ON CONFLICT(user_id, pack_id)
-                DO UPDATE SET quantity = quantity + excluded.quantity
+                DO UPDATE SET quantity = inventory.quantity + excluded.quantity
                 """,
                 (user_id, pack_id, claim_quantity),
             )
@@ -2679,6 +2710,7 @@ def create_app(
     data_dir: Path = DATA_DIR,
     db_path: Path | None = None,
     database_url: str | None = None,
+    migration_database_url: str | None = None,
     secret_key: str | None = None,
 ) -> Flask:
     app = Flask(
@@ -2710,6 +2742,7 @@ def create_app(
         app_data,
         resolved_db_path,
         database_url=database_url,
+        migration_database_url=migration_database_url,
     )
     app.extensions["app_data"] = app_data
     app.extensions["image_proxy"] = image_proxy
@@ -2837,6 +2870,7 @@ def create_app(
 
 
 def main() -> int:
+    load_local_environment()
     parser = argparse.ArgumentParser(description="Run the Pokémon card-pack app.")
     parser.add_argument(
         "--host",
@@ -2859,11 +2893,17 @@ def main() -> int:
         default=os.environ.get("POKE_DRAW_DATABASE_URL")
         or os.environ.get("DATABASE_URL"),
     )
+    parser.add_argument(
+        "--migration-database-url",
+        default=os.environ.get("POKE_DRAW_DATABASE_URL_UNPOOLED")
+        or os.environ.get("DATABASE_URL_UNPOOLED"),
+    )
     parser.add_argument("--debug", action="store_true")
     args = parser.parse_args()
     app = create_app(
         db_path=args.db,
         database_url=args.database_url,
+        migration_database_url=args.migration_database_url,
     )
     app.run(
         host=args.host,
