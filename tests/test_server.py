@@ -8,6 +8,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from unittest.mock import patch
 
+from scripts.card_rules import RARITY_BANDS
 from server import (
     RARE_LEVEL_REWARD_QUANTITY,
     RARE_LEVEL_REWARD_CYCLE,
@@ -18,6 +19,14 @@ from server import (
     create_app,
     shop_period,
 )
+
+
+def rarity_for_score(score: float) -> str:
+    return next(
+        band["code"]
+        for band in RARITY_BANDS
+        if score <= band["maximumScore"]
+    )
 
 
 class ServerApiTests(unittest.TestCase):
@@ -456,16 +465,19 @@ class ServerApiTests(unittest.TestCase):
                 (instance_id,),
             ).fetchone()
         self.assertEqual(migrated, 1)
-        self.assertEqual(collection_row["rarity"], "R")
         migrated_card = json.loads(collection_row["card_json"])
-        self.assertEqual(migrated_card["rarity"], "R")
+        expected_rarity = rarity_for_score(
+            migrated_card["potentialScore"]
+        )
+        self.assertEqual(collection_row["rarity"], expected_rarity)
+        self.assertEqual(migrated_card["rarity"], expected_rarity)
         self.assertEqual(
             migrated_card["familyFinalBaseStatTotal"],
             525,
         )
         self.assertEqual(sum(migrated_card["evs"].values()), 510)
         self.assertEqual(migrated_card["evTotal"], 510)
-        self.assertEqual(draw_row["rarity"], "R")
+        self.assertEqual(draw_row["rarity"], expected_rarity)
 
     def test_rarity_reconciliation_clears_legacy_event_gift_shiny(self) -> None:
         self.client.get("/api/bootstrap")
@@ -706,7 +718,9 @@ class ServerApiTests(unittest.TestCase):
         self.assertEqual(snapshot["evolutionStage"], 3)
         self.assertEqual(snapshot["evolutionStageCount"], 3)
 
-    def test_server_keeps_mega_specimens_at_ssr_or_higher(self) -> None:
+    def test_server_mega_specimens_use_score_bands_with_modifier(
+        self,
+    ) -> None:
         app_data = self.app.extensions["app_data"]
         database = self.app.extensions["database"]
         card = app_data.cards["species-random-0006-charizard-mega-x"]
@@ -714,13 +728,12 @@ class ServerApiTests(unittest.TestCase):
         for _ in range(60):
             specimen, selected = database._resolve_candidate(card, rng)
             self.assertEqual(selected["cardId"], card["cardId"])
-            self.assertGreaterEqual(
-                ["C", "R", "SR", "SSR", "UR", "XR", "PR"].index(
-                    specimen["rarity"]
-                ),
-                3,
+            self.assertEqual(
+                specimen["rarity"],
+                rarity_for_score(specimen["potentialScore"]),
             )
-            self.assertEqual(specimen["rarityFloorCode"], "SSR")
+            self.assertEqual(specimen["rarityFloorCode"], None)
+            self.assertGreaterEqual(specimen["rarityScoreAdjustment"], 10)
             self.assertEqual(
                 specimen["baseStats"]["attack"],
                 app_data.mega_forms[card["speciesId"]]["baseStats"]["values"][
@@ -751,6 +764,10 @@ class ServerApiTests(unittest.TestCase):
                 self.assertIn(
                     specimen["rarity"],
                     {"C", "R", "SR", "SSR", "UR", "XR", "PR"},
+                )
+                self.assertEqual(
+                    specimen["rarity"],
+                    rarity_for_score(specimen["potentialScore"]),
                 )
                 self.assertEqual(
                     card["rarityPolicyVersion"],
@@ -1184,7 +1201,7 @@ class ServerApiTests(unittest.TestCase):
         self.assertLessEqual(first["secondsUntilReset"], 300)
         self.assertNotEqual(first["periodKey"], second["periodKey"])
 
-    def test_slaking_family_is_downgraded_by_one_rarity_rank(self) -> None:
+    def test_slaking_family_receives_five_point_score_deduction(self) -> None:
         database = self.app.extensions["database"]
         for species_id in ("slakoth", "vigoroth", "slaking"):
             card = next(
@@ -1197,10 +1214,15 @@ class ServerApiTests(unittest.TestCase):
                 card,
                 random.Random(f"slaking-family:{species_id}"),
             )
-            self.assertEqual(specimen["rarityRankAdjustment"], -1)
             self.assertEqual(
-                specimen["rarityRank"],
-                max(0, specimen["rarityUnadjustedRank"] - 1),
+                specimen["rarityScoreBeforeModifiers"]
+                + specimen["rarityScoreAdjustment"],
+                specimen["potentialScore"],
+            )
+            self.assertEqual(specimen["rarityScoreAdjustment"], -5)
+            self.assertEqual(
+                specimen["rarity"],
+                rarity_for_score(specimen["potentialScore"]),
             )
 
     def test_champions_event_fixed_stats_are_preserved(self) -> None:

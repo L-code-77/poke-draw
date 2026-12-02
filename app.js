@@ -2161,7 +2161,7 @@ function showInfoDialog(kind) {
   } else {
     $("#infoDialogBody").innerHTML = `
       <div class="dialog-copy">
-        <p>稀有度由等级 30%、六项个体值 25%、努力值 10%、最终能力值 25%、异色 6%、闪光卡面 4% 共同形成潜力分。异色和闪光卡面各自提供稀有度补偿，两者同时出现时至少为 SR。</p>
+        <p>稀有度严格由潜力分所在的区间决定。潜力分包含等级 23%、当前种族值 12%、家族最终形态种族值 8%、六项个体值 19%、努力值 6%、最终能力值 22%、异色 6% 与闪光卡面 4%；Mega 形态额外加 10 分，请假王家族减 5 分。标准卡不会在潜力分之外强制改档，活动赠送仍使用独立的 EVENT 分类。</p>
         <div class="rarity-scale">
           ${RARITY_ORDER.map((code) => {
             const band = policy.bands.find((item) => item.code === code);

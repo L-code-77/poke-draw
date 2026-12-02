@@ -40,7 +40,7 @@ from scripts.card_rules import (
     generate_high_iv_specimen,
     generate_random_specimen,
     normalize_effort_values,
-    rarity_rank_adjustment_for_species,
+    rarity_score_adjustment_for_species,
     roll_finish_variants,
 )
 from scripts.text_cleanup import apply_display_replacements, remove_html_comments
@@ -1001,7 +1001,7 @@ class GameDatabase:
                         card["speciesId"]
                     )
                 )
-                rarity_rank_adjustment = rarity_rank_adjustment_for_species(
+                rarity_score_adjustment = rarity_score_adjustment_for_species(
                     card["speciesId"]
                 )
                 final_stats = calculate_final_stats(
@@ -1025,7 +1025,7 @@ class GameDatabase:
                     ),
                     shiny=bool(card.get("shiny")),
                     foil=bool(card.get("foil")),
-                    rarity_rank_adjustment=rarity_rank_adjustment,
+                    rarity_score_adjustment=rarity_score_adjustment,
                 )
             except (KeyError, TypeError, ValueError):
                 continue
@@ -1034,8 +1034,9 @@ class GameDatabase:
                 or final_stats != card.get("finalStats")
                 or card.get("evTotal") != sum(evs.values())
                 or card.get("finalStatTotal") != sum(final_stats.values())
-                or card.get("rarityRankAdjustment", 0)
-                != rarity_rank_adjustment
+                or card.get("potentialScore") != score
+                or card.get("rarityScoreAdjustment", 0)
+                != rarity_score_adjustment
             )
             if (
                 row["rarity"] == rarity["code"]
@@ -1063,6 +1064,10 @@ class GameDatabase:
                     "rarityFloorCode": rarity["minimumRarity"],
                     "rarityRankAdjustment": rarity["rankAdjustment"],
                     "rarityUnadjustedRank": rarity["unadjustedRank"],
+                    "rarityScoreAdjustment": rarity["scoreAdjustment"],
+                    "rarityScoreBeforeModifiers": rarity[
+                        "scoreBeforeModifiers"
+                    ],
                     "shiny": bool(card.get("shiny")),
                     "foil": bool(card.get("foil")),
                 }
@@ -1807,6 +1812,8 @@ class GameDatabase:
             "rarityFloorCode": None,
             "rarityRankAdjustment": 0,
             "rarityUnadjustedRank": None,
+            "rarityScoreAdjustment": 0,
+            "rarityScoreBeforeModifiers": None,
             "perfectIVCount": None,
             "level": None,
             "ivs": None,
@@ -1862,6 +1869,12 @@ class GameDatabase:
                     ),
                     "rarityUnadjustedRank": specimen.get(
                         "rarityUnadjustedRank"
+                    ),
+                    "rarityScoreAdjustment": specimen.get(
+                        "rarityScoreAdjustment"
+                    ),
+                    "rarityScoreBeforeModifiers": specimen.get(
+                        "rarityScoreBeforeModifiers"
                     ),
                 }
             )
@@ -1944,7 +1957,7 @@ class GameDatabase:
                 profile,
             )
         )
-        rarity_rank_adjustment = rarity_rank_adjustment_for_species(
+        rarity_score_adjustment = rarity_score_adjustment_for_species(
             card["speciesId"]
         )
         ability_pool = profile.get("abilities", [])
@@ -1968,7 +1981,7 @@ class GameDatabase:
                 ability_pool=ability_pool,
                 is_mega_evolution=is_mega_evolution,
                 family_final_base_stats=family_final_base_stats,
-                rarity_rank_adjustment=rarity_rank_adjustment,
+                rarity_score_adjustment=rarity_score_adjustment,
                 **variant_options,
             )
             return specimen, card
@@ -1990,7 +2003,7 @@ class GameDatabase:
                 ability_pool=ability_pool,
                 is_mega_evolution=is_mega_evolution,
                 family_final_base_stats=family_final_base_stats,
-                rarity_rank_adjustment=rarity_rank_adjustment,
+                rarity_score_adjustment=rarity_score_adjustment,
                 **variant_options,
             )
             return specimen, card

@@ -109,15 +109,16 @@ RARITY_BANDS = (
 )
 
 RARITY_POLICY = {
-    "version": "potential-base-stat-v3",
+    "version": "potential-base-stat-v4",
     "description": (
         "Level, species base-stat total, individual values, effort values, "
         "computed final stats, shiny coloring, and foil card finish produce a "
-        "0-100 potential score. Higher base-stat totals add a minimum rarity "
-        "floor, perfect IV count caps ordinary cards, and shiny/foil variants "
-        "receive rarity allowances and minimum variant floors. Every "
+        "0-100 potential score. Higher base-stat totals add score directly, "
+        "perfect IV count contributes through the IV component, and shiny/foil "
+        "variants add score instead of changing the final rarity band. Every "
         "newly generated random specimen uses exactly 510 effort-value points. "
-        "Family-specific balance rules can adjust the final rarity rank."
+        "Mega Evolution and family-specific balance rules are score modifiers, "
+        "so the displayed score and rarity band always match."
     ),
     "scoreFormula": {
         "level": 0.23,
@@ -128,6 +129,10 @@ RARITY_POLICY = {
         "finalStats": 0.22,
         "shiny": 0.06,
         "foil": 0.04,
+    },
+    "scoreModifiers": {
+        "megaEvolution": 10.0,
+        "slakingFamily": -5.0,
     },
     "normalization": {
         "levelMinimum": 1,
@@ -141,34 +146,22 @@ RARITY_POLICY = {
 }
 
 BASE_STAT_RARITY_POLICY = {
-    "version": "base-stat-floor-v1",
+    "version": "base-stat-score-v2",
     "normalization": {
         "minimumTotal": 180,
         "maximumTotal": 780,
     },
-    "minimumRankBands": [
-        {"minimumTotal": 0, "minimumRank": 0},
-        {"minimumTotal": 460, "minimumRank": 1},
-        {"minimumTotal": 520, "minimumRank": 2},
-        {"minimumTotal": 600, "minimumRank": 3},
-        {"minimumTotal": 670, "minimumRank": 4},
-        {"minimumTotal": 720, "minimumRank": 5},
-    ],
-    "megaMinimumRank": 3,
-    "familyFinalRankPenalty": 1,
     "description": (
         "Current base-stat total contributes 12 points and family-final "
-        "base-stat total contributes another 8 points. Species at 460, 520, "
-        "600, 670, and 720 BST receive minimum rarity floors of R, SR, SSR, "
-        "UR, and XR. A family-final floor is one rank lower than its own "
-        "floor, while Mega forms cannot fall below SSR."
+        "base-stat total contributes another 8 points. Base-stat totals do "
+        "not override the final rarity band."
     ),
 }
 
-RARITY_FAMILY_RANK_ADJUSTMENTS = {
-    "slakoth": -1,
-    "vigoroth": -1,
-    "slaking": -1,
+RARITY_FAMILY_SCORE_ADJUSTMENTS = {
+    "slakoth": RARITY_POLICY["scoreModifiers"]["slakingFamily"],
+    "vigoroth": RARITY_POLICY["scoreModifiers"]["slakingFamily"],
+    "slaking": RARITY_POLICY["scoreModifiers"]["slakingFamily"],
 }
 
 VARIANT_POLICY = {
@@ -187,24 +180,18 @@ VARIANT_POLICY = {
             "foil": 0.05,
         },
     },
-    "rarity": {
-        "shinyPerfectIVAllowance": 1,
-        "foilPerfectIVAllowance": 1,
-        "shinyMinimumRank": 1,
-        "foilMinimumRank": 1,
-        "combinedMinimumRank": 2,
-    },
     "description": (
-        "Shiny coloring and foil finish are independent variants. Shiny and "
-        "foil each add a rarity allowance; having both raises the minimum "
-        "variant rarity to SR."
+        "Shiny coloring and foil finish are independent variants. Each adds "
+        "potential score directly and never changes the final rarity band."
     ),
 }
 
 
-def rarity_rank_adjustment_for_species(species_id: str) -> int:
-    """Return a family-specific rarity adjustment for final draw settlement."""
-    return int(RARITY_FAMILY_RANK_ADJUSTMENTS.get(str(species_id), 0))
+def rarity_score_adjustment_for_species(species_id: str) -> float:
+    """Return a family-specific score adjustment for draw settlement."""
+    return float(
+        RARITY_FAMILY_SCORE_ADJUSTMENTS.get(str(species_id), 0.0)
+    )
 
 
 RANDOM_SPECIMEN_POLICY = {
@@ -266,9 +253,8 @@ ELITE_TEMPLATE_POLICY = {
 }
 
 HIGH_IV_SPECIMEN_POLICY = {
-    "version": "elite-high-iv-v2",
+    "version": "elite-high-iv-v3",
     "minimumPerStat": 24,
-    "rarityPerfectIVAllowance": 1,
     "perfectIVCount": {
         "minimum": 4,
         "maximum": 6,
@@ -281,8 +267,8 @@ HIGH_IV_SPECIMEN_POLICY = {
     "description": (
         "Legendary and mythical draws use a fresh high-IV specimen. Every "
         "stat is at least 24, with four to six perfect IVs selected per draw. "
-        "Elite cards receive one extra perfect-IV allowance when the rarity "
-        "cap is applied, so PR can vary between five and six perfect IVs."
+        "Perfect IVs contribute through the score formula but never apply a "
+        "rarity cap or allowance."
     ),
 }
 
@@ -538,7 +524,7 @@ def generate_random_specimen(
     foil_rate: float = VARIANT_POLICY["rates"]["standard"]["foil"],
     is_mega_evolution: bool = False,
     family_final_base_stats: dict[str, int] | None = None,
-    rarity_rank_adjustment: int = 0,
+    rarity_score_adjustment: float = 0.0,
 ) -> dict[str, Any]:
     rng = rng or random.SystemRandom()
     if (
@@ -579,7 +565,7 @@ def generate_random_specimen(
         is_mega_evolution=is_mega_evolution,
         shiny=shiny,
         foil=foil,
-        rarity_rank_adjustment=rarity_rank_adjustment,
+        rarity_score_adjustment=rarity_score_adjustment,
     )
     return {
         "attributePolicy": "random",
@@ -614,6 +600,8 @@ def generate_random_specimen(
         "rarityFloorCode": rarity["minimumRarity"],
         "rarityRankAdjustment": rarity["rankAdjustment"],
         "rarityUnadjustedRank": rarity["unadjustedRank"],
+        "rarityScoreAdjustment": rarity["scoreAdjustment"],
+        "rarityScoreBeforeModifiers": rarity["scoreBeforeModifiers"],
     }
 
 
@@ -666,7 +654,7 @@ def generate_high_iv_specimen(
     foil_rate: float = VARIANT_POLICY["rates"]["elite"]["foil"],
     is_mega_evolution: bool = False,
     family_final_base_stats: dict[str, int] | None = None,
-    rarity_rank_adjustment: int = 0,
+    rarity_score_adjustment: float = 0.0,
 ) -> dict[str, Any]:
     rng = rng or random.SystemRandom()
     base = validate_stat_map(base_stats, "baseStats")
@@ -718,10 +706,9 @@ def generate_high_iv_specimen(
         base_stats=base,
         family_final_base_stats=family_final_base_stats,
         is_mega_evolution=is_mega_evolution,
-        perfect_iv_allowance=HIGH_IV_SPECIMEN_POLICY["rarityPerfectIVAllowance"],
         shiny=shiny,
         foil=foil,
-        rarity_rank_adjustment=rarity_rank_adjustment,
+        rarity_score_adjustment=rarity_score_adjustment,
     )
     return {
         "attributePolicy": "elite-high-iv-random",
@@ -757,32 +744,9 @@ def generate_high_iv_specimen(
         "rarityFloorCode": rarity["minimumRarity"],
         "rarityRankAdjustment": rarity["rankAdjustment"],
         "rarityUnadjustedRank": rarity["unadjustedRank"],
+        "rarityScoreAdjustment": rarity["scoreAdjustment"],
+        "rarityScoreBeforeModifiers": rarity["scoreBeforeModifiers"],
     }
-
-
-def minimum_rank_for_base_stats(
-    base_stats: dict[str, int],
-    *,
-    is_mega_evolution: bool = False,
-) -> tuple[int, str]:
-    base = validate_stat_map(base_stats, "baseStats")
-    total = sum(base.values())
-    base_policy = BASE_STAT_RARITY_POLICY
-    minimum_rank = next(
-        (
-            int(band["minimumRank"])
-            for band in reversed(base_policy["minimumRankBands"])
-            if total >= int(band["minimumTotal"])
-        ),
-        0,
-    )
-    source = "base-stats"
-    if is_mega_evolution:
-        mega_rank = int(base_policy["megaMinimumRank"])
-        if mega_rank > minimum_rank:
-            minimum_rank = mega_rank
-            source = "mega-evolution"
-    return minimum_rank, source
 
 
 def calculate_rarity(
@@ -794,10 +758,9 @@ def calculate_rarity(
     base_stats: dict[str, int] | None = None,
     family_final_base_stats: dict[str, int] | None = None,
     is_mega_evolution: bool = False,
-    perfect_iv_allowance: int = 0,
     shiny: bool = False,
     foil: bool = False,
-    rarity_rank_adjustment: int = 0,
+    rarity_score_adjustment: float = 0.0,
 ) -> tuple[float, dict[str, Any]]:
     iv_values = validate_stat_map(ivs, "ivs")
     ev_values = validate_stat_map(evs, "evs")
@@ -823,13 +786,10 @@ def calculate_rarity(
         * 100
     )
     if base_stats is None:
-        base_total = 0
+        base_total = None
         base_score = 0.0
-        base_minimum_rank = 0
-        base_floor_source = "unavailable"
-        family_base_total = 0
+        family_base_total = None
         family_score = 0.0
-        family_minimum_rank = 0
     else:
         base_values = validate_stat_map(base_stats, "baseStats")
         base_total = sum(base_values.values())
@@ -846,10 +806,6 @@ def calculate_rarity(
             * 100,
             0,
             100,
-        )
-        base_minimum_rank, base_floor_source = minimum_rank_for_base_stats(
-            base_values,
-            is_mega_evolution=is_mega_evolution,
         )
         family_base_values = validate_stat_map(
             family_final_base_stats or base_values,
@@ -869,14 +825,6 @@ def calculate_rarity(
             * 100,
             0,
             100,
-        )
-        family_floor_rank, _ = minimum_rank_for_base_stats(
-            family_base_values,
-        )
-        family_minimum_rank = max(
-            0,
-            family_floor_rank
-            - int(BASE_STAT_RARITY_POLICY["familyFinalRankPenalty"]),
         )
     stat_score = clamp(
         (
@@ -906,7 +854,22 @@ def calculate_rarity(
         "shiny": round(shiny_score * weights["shiny"], 2),
         "foil": round(foil_score * weights["foil"], 2),
     }
-    score = round(sum(score_breakdown.values()), 2)
+    score_before_modifiers = round(sum(score_breakdown.values()), 2)
+    mega_adjustment = (
+        float(RARITY_POLICY["scoreModifiers"]["megaEvolution"])
+        if is_mega_evolution
+        else 0.0
+    )
+    family_adjustment = float(rarity_score_adjustment)
+    score_adjustment = round(mega_adjustment + family_adjustment, 2)
+    score = round(
+        clamp(
+            score_before_modifiers + score_adjustment,
+            0,
+            100,
+        ),
+        2,
+    )
     score_band = next(
         (
             band
@@ -916,77 +879,26 @@ def calculate_rarity(
         RARITY_BANDS[-1],
     )
     perfect_iv_count = sum(value == 31 for value in iv_values.values())
-    variant_policy = VARIANT_POLICY["rarity"]
-    effective_iv_rank = min(
-        len(STAT_KEYS),
-        perfect_iv_count
-        + max(0, int(perfect_iv_allowance))
-        + (variant_policy["shinyPerfectIVAllowance"] if shiny else 0)
-        + (variant_policy["foilPerfectIVAllowance"] if foil else 0),
-    )
-    scored_rank = min(score_band["rank"], effective_iv_rank)
-    final_rank = scored_rank
-    if shiny and foil:
-        final_rank = max(final_rank, variant_policy["combinedMinimumRank"])
-    elif shiny:
-        final_rank = max(final_rank, variant_policy["shinyMinimumRank"])
-    elif foil:
-        final_rank = max(final_rank, variant_policy["foilMinimumRank"])
-    mega_minimum_rank = (
-        int(BASE_STAT_RARITY_POLICY["megaMinimumRank"])
-        if is_mega_evolution
-        else 0
-    )
-    floor_candidates = [
-        (base_minimum_rank, base_floor_source),
-        (family_minimum_rank, "family-final-evolution"),
-        (mega_minimum_rank, "mega-evolution"),
-    ]
-    minimum_rank = max(rank for rank, _ in floor_candidates)
-    minimum_rarity_source = next(
-        (
-            source
-            for rank, source in floor_candidates
-            if rank == minimum_rank and rank > 0
-        ),
-        "none",
-    )
-    final_rank = max(final_rank, minimum_rank)
-    unadjusted_rank = final_rank
-    adjustment = int(rarity_rank_adjustment)
-    if adjustment:
-        final_rank = max(
-            0,
-            min(len(RARITY_BANDS) - 1, final_rank + adjustment),
-        )
-        minimum_rank = max(
-            0,
-            min(len(RARITY_BANDS) - 1, minimum_rank + adjustment),
-        )
     rarity = {
-        **RARITY_BANDS[final_rank],
+        **score_band,
         "scoreBreakdown": score_breakdown,
+        "scoreBeforeModifiers": score_before_modifiers,
+        "scoreAdjustment": score_adjustment,
+        "megaEvolutionScoreAdjustment": mega_adjustment,
+        "familyScoreAdjustment": family_adjustment,
         "perfectIVCount": perfect_iv_count,
-        "scoredRank": scored_rank,
-        "unadjustedRank": unadjusted_rank,
-        "rankAdjustment": adjustment,
-        "minimumRank": minimum_rank,
-        "minimumRarity": RARITY_BANDS[minimum_rank]["code"],
-        "minimumRaritySource": minimum_rarity_source,
-        "baseStatMinimumRank": base_minimum_rank,
-        "familyFinalMinimumRank": family_minimum_rank,
-        "megaMinimumRank": mega_minimum_rank,
-        "baseStatTotal": base_total or None,
-        "familyFinalBaseStatTotal": family_base_total or None,
+        "scoredRank": score_band["rank"],
+        "unadjustedRank": score_band["rank"],
+        "rankAdjustment": 0,
+        "minimumRank": None,
+        "minimumRarity": None,
+        "minimumRaritySource": "none",
+        "baseStatMinimumRank": None,
+        "familyFinalMinimumRank": None,
+        "megaMinimumRank": None,
+        "baseStatTotal": base_total,
+        "familyFinalBaseStatTotal": family_base_total,
         "isMegaEvolution": bool(is_mega_evolution),
-        "variantMinimumRank": (
-            variant_policy["combinedMinimumRank"]
-            if shiny and foil
-            else (
-                variant_policy["shinyMinimumRank"]
-                if shiny
-                else variant_policy["foilMinimumRank"] if foil else 0
-            )
-        ),
+        "variantMinimumRank": None,
     }
     return score, rarity

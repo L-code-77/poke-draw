@@ -6,7 +6,6 @@ import unittest
 from pathlib import Path
 
 from scripts.card_rules import (
-    BASE_STAT_RARITY_POLICY,
     HIGH_IV_SPECIMEN_POLICY,
     RARITY_BANDS,
     RARITY_POLICY,
@@ -41,6 +40,14 @@ from scripts.scrape_pokemon import (
     parse_species_index,
     split_top_level,
 )
+
+
+def rarity_for_score(score: float) -> str:
+    return next(
+        band["code"]
+        for band in RARITY_BANDS
+        if score <= band["maximumScore"]
+    )
 
 
 class WikitextParserTests(unittest.TestCase):
@@ -581,7 +588,7 @@ class WikitextParserTests(unittest.TestCase):
             {"shiny": 0.0, "foil": 0.05},
         )
 
-    def test_shiny_and_foil_are_independent_rarity_variants(self) -> None:
+    def test_shiny_and_foil_add_score_without_overriding_band(self) -> None:
         base_stats = {
             "hp": 45,
             "attack": 49,
@@ -599,11 +606,9 @@ class WikitextParserTests(unittest.TestCase):
         )
         self.assertTrue(specimen["shiny"])
         self.assertTrue(specimen["foil"])
-        self.assertGreaterEqual(
-            ["C", "R", "SR", "SSR", "UR", "XR", "PR"].index(
-                specimen["rarity"]
-            ),
-            2,
+        self.assertEqual(
+            specimen["rarity"],
+            rarity_for_score(specimen["potentialScore"]),
         )
         self.assertGreater(specimen["rarityBreakdown"]["shiny"], 0)
         self.assertGreater(specimen["rarityBreakdown"]["foil"], 0)
@@ -640,7 +645,9 @@ class WikitextParserTests(unittest.TestCase):
         self.assertNotEqual(perfect_counts, {6})
         self.assertTrue({4, 5}.intersection(perfect_counts))
 
-    def test_elite_rarity_allowance_lets_five_v_reach_pr(self) -> None:
+    def test_perfect_iv_count_does_not_change_a_shared_score_band(
+        self,
+    ) -> None:
         base_stats = {
             "hp": 130,
             "attack": 130,
@@ -673,24 +680,17 @@ class WikitextParserTests(unittest.TestCase):
             "specialDefense": 0,
             "speed": 6,
         }
-        score, normal_rarity = calculate_rarity(
+        score, rarity = calculate_rarity(
             100,
             ivs,
             evs,
             stats,
             base_stats=base_stats,
         )
-        _, elite_rarity = calculate_rarity(
-            100,
-            ivs,
-            evs,
-            stats,
-            base_stats=base_stats,
-            perfect_iv_allowance=1,
-        )
-        self.assertGreaterEqual(score, RARITY_BANDS[-1]["minimumScore"])
-        self.assertEqual(normal_rarity["code"], "XR")
-        self.assertEqual(elite_rarity["code"], "PR")
+        self.assertEqual(rarity["perfectIVCount"], 5)
+        self.assertEqual(rarity["code"], rarity_for_score(score))
+        self.assertEqual(rarity["minimumRank"], None)
+        self.assertEqual(rarity["variantMinimumRank"], None)
 
     def test_low_base_six_iv_max_level_specimen_uses_score_not_species_lock(
         self,
@@ -727,10 +727,9 @@ class WikitextParserTests(unittest.TestCase):
             stats,
             base_stats=base_stats,
             family_final_base_stats=base_stats,
-            perfect_iv_allowance=1,
         )
         self.assertGreaterEqual(score, RARITY_BANDS[4]["minimumScore"])
-        self.assertEqual(rarity["code"], "UR")
+        self.assertEqual(rarity["code"], rarity_for_score(score))
         self.assertNotIn("perfectionMinimumRank", rarity)
         self.assertNotIn("maximumLevelPerfectIVFloor", RARITY_POLICY)
 
@@ -900,7 +899,7 @@ class WikitextParserTests(unittest.TestCase):
                 )
                 self.assertIn("specimenTemplate", card)
 
-    def test_perfect_iv_count_caps_rarity(self) -> None:
+    def test_perfect_iv_count_contributes_without_capping_rarity(self) -> None:
         final_stats = {
             "hp": 400,
             "attack": 350,
@@ -919,48 +918,49 @@ class WikitextParserTests(unittest.TestCase):
         }
         evs = {key: 84 for key in final_stats}
         top_base_stats = {key: 120 for key in final_stats}
-        _, low_rarity = calculate_rarity(100, low_ivs, evs, final_stats)
-        self.assertEqual(low_rarity["code"], "C")
+        low_score, low_rarity = calculate_rarity(
+            100,
+            low_ivs,
+            evs,
+            final_stats,
+        )
+        self.assertEqual(low_rarity["code"], rarity_for_score(low_score))
+        self.assertEqual(low_rarity["minimumRank"], None)
 
-        five_perfect = {**low_ivs, "hp": 31, "attack": 31, "defense": 31, "specialAttack": 31, "specialDefense": 31}
-        _, capped_rarity = calculate_rarity(
+        five_perfect = {
+            **low_ivs,
+            "hp": 31,
+            "attack": 31,
+            "defense": 31,
+            "specialAttack": 31,
+            "specialDefense": 31,
+        }
+        five_score, five_rarity = calculate_rarity(
             100,
             five_perfect,
             evs,
             final_stats,
             base_stats=top_base_stats,
         )
-        self.assertEqual(capped_rarity["code"], "XR")
+        self.assertEqual(five_rarity["code"], rarity_for_score(five_score))
 
         perfect_ivs = {key: 31 for key in final_stats}
-        _, perfect_rarity = calculate_rarity(
+        perfect_score, perfect_rarity = calculate_rarity(
             100,
             perfect_ivs,
             evs,
             final_stats,
             base_stats=top_base_stats,
         )
-        self.assertEqual(perfect_rarity["code"], "PR")
-
-        _, shiny_rarity = calculate_rarity(
-            100,
-            low_ivs,
-            evs,
-            final_stats,
-            shiny=True,
+        self.assertGreater(perfect_score, five_score)
+        self.assertEqual(
+            perfect_rarity["code"],
+            rarity_for_score(perfect_score),
         )
-        _, shiny_foil_rarity = calculate_rarity(
-            100,
-            low_ivs,
-            evs,
-            final_stats,
-            shiny=True,
-            foil=True,
-        )
-        self.assertEqual(shiny_rarity["code"], "R")
-        self.assertEqual(shiny_foil_rarity["code"], "SR")
 
-    def test_higher_base_stats_raise_floor_and_potential_score(self) -> None:
+    def test_higher_base_stats_raise_potential_score_without_floor(
+        self,
+    ) -> None:
         low_base = {
             "hp": 50,
             "attack": 50,
@@ -1016,10 +1016,12 @@ class WikitextParserTests(unittest.TestCase):
             high_rarity["scoreBreakdown"]["baseStats"],
             low_rarity["scoreBreakdown"]["baseStats"],
         )
-        self.assertEqual(high_rarity["minimumRarity"], "SSR")
-        self.assertEqual(low_rarity["minimumRarity"], "C")
+        self.assertEqual(high_rarity["minimumRarity"], None)
+        self.assertEqual(low_rarity["minimumRarity"], None)
+        self.assertEqual(high_rarity["code"], rarity_for_score(high_score))
+        self.assertEqual(low_rarity["code"], rarity_for_score(low_score))
 
-    def test_family_final_evolution_also_raises_rarity(self) -> None:
+    def test_family_final_stats_add_score_without_floor(self) -> None:
         current_base = {
             "hp": 45,
             "attack": 49,
@@ -1073,13 +1075,14 @@ class WikitextParserTests(unittest.TestCase):
             family_rarity["scoreBreakdown"]["familyFinalStats"],
             standalone_rarity["scoreBreakdown"]["familyFinalStats"],
         )
-        self.assertEqual(family_rarity["minimumRarity"], "R")
+        self.assertEqual(family_rarity["minimumRarity"], None)
+        self.assertEqual(family_rarity["minimumRaritySource"], "none")
         self.assertEqual(
-            family_rarity["minimumRaritySource"],
-            "family-final-evolution",
+            family_rarity["code"],
+            rarity_for_score(family_score),
         )
 
-    def test_mega_forms_cannot_fall_below_ssr(self) -> None:
+    def test_mega_evolution_adds_ten_potential_points(self) -> None:
         base_stats = {
             "hp": 60,
             "attack": 65,
@@ -1097,7 +1100,14 @@ class WikitextParserTests(unittest.TestCase):
             evs,
             find_nature("认真"),
         )
-        _, rarity = calculate_rarity(
+        normal_score, normal_rarity = calculate_rarity(
+            20,
+            low_ivs,
+            evs,
+            final_stats,
+            base_stats=base_stats,
+        )
+        mega_score, mega_rarity = calculate_rarity(
             20,
             low_ivs,
             evs,
@@ -1105,12 +1115,20 @@ class WikitextParserTests(unittest.TestCase):
             base_stats=base_stats,
             is_mega_evolution=True,
         )
-        self.assertGreaterEqual(
-            rarity["rank"],
-            BASE_STAT_RARITY_POLICY["megaMinimumRank"],
+        self.assertEqual(
+            mega_score,
+            round(normal_score + RARITY_POLICY["scoreModifiers"]["megaEvolution"], 2),
         )
-        self.assertEqual(rarity["minimumRarity"], "SSR")
-        self.assertEqual(rarity["minimumRaritySource"], "mega-evolution")
+        self.assertEqual(
+            mega_rarity["code"],
+            rarity_for_score(mega_score),
+        )
+        self.assertEqual(
+            normal_rarity["code"],
+            rarity_for_score(normal_score),
+        )
+        self.assertEqual(mega_rarity["minimumRarity"], None)
+        self.assertEqual(mega_rarity["minimumRaritySource"], "none")
 
 
 class MegaEvolutionDataTests(unittest.TestCase):

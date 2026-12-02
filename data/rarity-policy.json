@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "rarityPolicy": {
-    "version": "potential-base-stat-v3",
-    "description": "Level, species base-stat total, individual values, effort values, computed final stats, shiny coloring, and foil card finish produce a 0-100 potential score. Higher base-stat totals add a minimum rarity floor, perfect IV count caps ordinary cards, and shiny/foil variants receive rarity allowances and minimum variant floors. Every newly generated random specimen uses exactly 510 effort-value points. Family-specific balance rules can adjust the final rarity rank.",
+    "version": "potential-base-stat-v4",
+    "description": "Level, species base-stat total, individual values, effort values, computed final stats, shiny coloring, and foil card finish produce a 0-100 potential score. Higher base-stat totals add score directly, perfect IV count contributes through the IV component, and shiny/foil variants add score instead of changing the final rarity band. Every newly generated random specimen uses exactly 510 effort-value points. Mega Evolution and family-specific balance rules are score modifiers, so the displayed score and rarity band always match.",
     "scoreFormula": {
       "level": 0.23,
       "baseStats": 0.12,
@@ -12,6 +12,10 @@
       "finalStats": 0.22,
       "shiny": 0.06,
       "foil": 0.04
+    },
+    "scoreModifiers": {
+      "megaEvolution": 10.0,
+      "slakingFamily": -5.0
     },
     "normalization": {
       "levelMinimum": 1,
@@ -194,9 +198,8 @@
     "description": "Legendary and mythical card-pool entries store only a draw template: level band and effort-value allocation. IVs, nature, ability, final stats, variants, and the final rarity are generated and calculated for every draw."
   },
   "highIvSpecimenPolicy": {
-    "version": "elite-high-iv-v2",
+    "version": "elite-high-iv-v3",
     "minimumPerStat": 24,
-    "rarityPerfectIVAllowance": 1,
     "perfectIVCount": {
       "minimum": 4,
       "maximum": 6,
@@ -206,6 +209,6 @@
         "6": 12
       }
     },
-    "description": "Legendary and mythical draws use a fresh high-IV specimen. Every stat is at least 24, with four to six perfect IVs selected per draw. Elite cards receive one extra perfect-IV allowance when the rarity cap is applied, so PR can vary between five and six perfect IVs."
+    "description": "Legendary and mythical draws use a fresh high-IV specimen. Every stat is at least 24, with four to six perfect IVs selected per draw. Perfect IVs contribute through the score formula but never apply a rarity cap or allowance."
   }
 }
