@@ -594,6 +594,14 @@ class ServerApiTests(unittest.TestCase):
         card = payload["card"]
         progression = payload["progression"]
         self.assertEqual(card["packName"], "宝可梦卡包")
+        self.assertEqual(payload["pack"]["id"], "archive-starlight")
+        self.assertTrue(payload["pack"]["unlimited"])
+        self.assertEqual(payload["stats"]["totalPulls"], 1)
+        self.assertEqual(payload["stats"]["totalCards"], 1)
+        self.assertEqual(
+            len(payload["trophies"]),
+            len(self.client.get("/api/bootstrap").get_json()["trophies"]),
+        )
         self.assertEqual(
             progression["xpGain"],
             XP_GAIN_BY_RARITY[card["rarity"]],
@@ -865,6 +873,9 @@ class ServerApiTests(unittest.TestCase):
         payload = first.get_json()
         self.assertEqual(payload["cardCount"], 3)
         self.assertEqual(len(payload["cards"]), 3)
+        self.assertEqual(payload["pack"]["id"], "region-kanto")
+        self.assertEqual(payload["pack"]["inventory"], 0)
+        self.assertEqual(payload["stats"]["totalCards"], 3)
         self.assertEqual(len({card["instanceId"] for card in payload["cards"]}), 3)
         self.assertEqual(
             payload["progression"]["xpGain"],

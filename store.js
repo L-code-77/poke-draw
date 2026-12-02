@@ -103,10 +103,38 @@ export class GameStore extends EventTarget {
       method: "POST",
       body: JSON.stringify({ requestId: requestId() })
     });
-    this.state.currentCards = payload.cards || (payload.card ? [payload.card] : []);
+    const cards = payload.cards || (payload.card ? [payload.card] : []);
+    this.state.currentCards = cards;
     this.state.currentCard = this.state.currentCards[0] || null;
     this.state.lastDraw = payload;
-    await this.bootstrap();
+    const bootstrap = this.state.bootstrap;
+    if (bootstrap) {
+      const rewards = payload.progression?.rewards || [];
+      const packs = bootstrap.packs.map((pack) => {
+        const reward = rewards.find((item) => item.packId === pack.id);
+        if (payload.pack?.id !== pack.id && !reward) return pack;
+        const nextPack = payload.pack?.id === pack.id
+          ? { ...pack, ...payload.pack }
+          : pack;
+        return reward
+          ? { ...nextPack, inventory: Number(reward.inventory) || 0 }
+          : nextPack;
+      });
+      this.state.bootstrap = {
+        ...bootstrap,
+        user: payload.user || bootstrap.user,
+        packs,
+        stats: payload.stats || bootstrap.stats,
+        trophies: payload.trophies || bootstrap.trophies,
+        recent: [...cards, ...(bootstrap.recent || [])].slice(0, 12)
+      };
+      const selectable = this.selectablePacks(this.state.bootstrap);
+      if (!selectable.some((pack) => pack.id === this.state.activePackId)) {
+        const selection = selectable[0];
+        this.state.activePackId = selection?.id || "archive-starlight";
+        localStorage.setItem("poke-draw-active-pack", this.state.activePackId);
+      }
+    }
     this.emit("draw");
     return payload;
   }

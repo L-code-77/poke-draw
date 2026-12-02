@@ -2022,11 +2022,23 @@ class GameDatabase:
                     "SELECT * FROM users WHERE id = ?",
                     (user_id,),
                 ).fetchone()
+                inventory = self.inventory_map(connection, user_id)
+                pity = self.pity_map(connection, user_id)
+                stats = self.collection_stats(connection, user_id)
+                pack_payload = self.app_data.pack_meta(
+                    pack,
+                    inventory=inventory.get(pack_id, 0),
+                    pity=pity.get(pack_id, 0),
+                    unlimited=pack_id == BASE_PACK_ID,
+                )
                 return {
                     "card": cards[0] if cards else None,
                     "cards": cards,
                     "cardCount": len(cards),
                     "user": self.user_snapshot(updated_user),
+                    "pack": pack_payload,
+                    "stats": stats,
+                    "trophies": self.trophy_payload(stats),
                     "duplicate": True,
                     "progression": None,
                 }
@@ -2232,11 +2244,22 @@ class GameDatabase:
                 "SELECT * FROM users WHERE id = ?",
                 (user_id,),
             ).fetchone()
+            final_inventory = self.inventory_map(connection, user_id)
+            final_pity = self.pity_map(connection, user_id)
+            stats = self.collection_stats(connection, user_id)
             return {
                 "card": cards[0],
                 "cards": cards,
                 "cardCount": len(cards),
                 "user": self.user_snapshot(updated_user),
+                "pack": self.app_data.pack_meta(
+                    pack,
+                    inventory=final_inventory.get(pack_id, 0),
+                    pity=final_pity.get(pack_id, 0),
+                    unlimited=unlimited,
+                ),
+                "stats": stats,
+                "trophies": self.trophy_payload(stats),
                 "pity": {
                     "before": pity_before,
                     "after": pity_after,

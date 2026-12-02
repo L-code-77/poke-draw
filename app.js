@@ -10,7 +10,7 @@ import {
   typeMeta
 } from "./data.js";
 import { iconPath } from "./icons.js";
-import { store } from "./store.js?v=20261202-31";
+import { store } from "./store.js?v=20261202-32";
 
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
@@ -224,6 +224,7 @@ const ui = {
   resultProgression: null,
   resultRevealTimer: null,
   resultRevealTimers: [],
+  resultRadarFrame: 0,
   levelRewardTimer: null,
   shopClaimPending: new Set(),
   shopRefreshPending: false,
@@ -915,7 +916,7 @@ function renderActivePack() {
   $("#packCoverMount").innerHTML = packCoverMarkup(pack);
 }
 
-function renderChrome() {
+function renderPersistentChrome() {
   const user = store.user;
   const stats = store.stats;
   const levelNeed = user.xpNeeded || 10;
@@ -938,6 +939,10 @@ function renderChrome() {
   );
   $("#soundButton").innerHTML = `<span data-icon="${store.state.soundEnabled ? "sound" : "mute"}"></span>`;
   hydrateIcons($("#soundButton"));
+}
+
+function renderChrome() {
+  renderPersistentChrome();
   renderPackSelector();
   renderActivePack();
 }
@@ -1100,12 +1105,6 @@ async function loadBinder() {
       </div>
     `;
   hydrateIcons($("#binderGrid"));
-}
-
-function renderCurrentRoute() {
-  renderChrome();
-  if (ui.route === "market") renderMarket();
-  if (ui.route === "trophies") renderTrophies();
 }
 
 function navigate(route, { updateHash = true } = {}) {
@@ -1408,41 +1407,6 @@ function statRadarMarkup({
   const safeValues = values.map((value) => (
     hasData ? Math.max(0, Math.min(chartMax, value)) : 0
   ));
-  const centerX = 160;
-  const centerY = 130;
-  const radius = 86;
-  const pointAt = (index, ratio) => {
-    const angle = -Math.PI / 2 + (Math.PI * 2 * index) / STAT_KEYS.length;
-    return [
-      centerX + Math.cos(angle) * radius * ratio,
-      centerY + Math.sin(angle) * radius * ratio
-    ];
-  };
-  const formatPoints = (points) => points
-    .map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`)
-    .join(" ");
-  const rings = [0.34, 0.67, 1].map((ratio) => (
-    `<polygon class="iv-radar__ring" points="${formatPoints(
-      STAT_KEYS.map((_, index) => pointAt(index, ratio))
-    )}"></polygon>`
-  )).join("");
-  const axes = STAT_KEYS.map((_, index) => {
-    const [x, y] = pointAt(index, 1);
-    return `<line class="iv-radar__axis" x1="${centerX}" y1="${centerY}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}"></line>`;
-  }).join("");
-  const dataPoints = safeValues.map((value, index) => (
-    pointAt(index, hasData ? value / chartMax : 0)
-  ));
-  const points = dataPoints.map(([x, y]) => (
-    `<circle class="iv-radar__point" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="3.4"></circle>`
-  )).join("");
-  const labels = STAT_KEYS.map((key, index) => {
-    const angle = -Math.PI / 2 + (Math.PI * 2 * index) / STAT_KEYS.length;
-    const x = centerX + Math.cos(angle) * (radius + 29);
-    const y = centerY + Math.sin(angle) * (radius + 29);
-    const anchor = x < centerX - 4 ? "end" : x > centerX + 4 ? "start" : "middle";
-    return `<text class="iv-radar__axis-label" x="${x.toFixed(1)}" y="${(y + 3.5).toFixed(1)}" text-anchor="${anchor}">${escapeHtml(STAT_NAMES[key])}</text>`;
-  }).join("");
   const statItems = !showStats
     ? ""
     : hasData
@@ -1476,27 +1440,155 @@ function statRadarMarkup({
         <em>${escapeHtml(hasData ? summary : emptySummary)}</em>
       </div>
       <div class="iv-radar__chart-wrap">
-        <svg class="iv-radar__chart" viewBox="0 0 320 260" role="img"
+        <canvas class="iv-radar__chart" role="img"
+          data-stat-radar
+          data-values="${escapeHtml(JSON.stringify(safeValues))}"
+          data-max="${chartMax}"
+          data-has-data="${hasData}"
+          data-accent="${escapeHtml(accent)}"
+          data-empty-label="${escapeHtml(emptySummary)}"
           aria-label="${escapeHtml(hasData
             ? ariaSummary
-            : `${title}${emptySummary}`)}">
-          <g aria-hidden="true">
-            ${rings}
-            ${axes}
-            ${hasData ? `
-              <polygon class="iv-radar__shape" points="${formatPoints(dataPoints)}"></polygon>
-              ${points}
-            ` : `
-              <circle class="iv-radar__empty-core" cx="${centerX}" cy="${centerY}" r="28"></circle>
-              <text class="iv-radar__empty-label" x="${centerX}" y="${centerY + 4}" text-anchor="middle">未公开</text>
-            `}
-            ${labels}
-          </g>
-        </svg>
+            : `${title}${emptySummary}`)}"></canvas>
       </div>
       ${statItems}
     </section>
   `;
+}
+
+function paintResultRadars() {
+  const canvases = $$("#resultIvPanel canvas[data-stat-radar]");
+  for (const canvas of canvases) {
+    const rect = canvas.getBoundingClientRect();
+    if (!rect.width || !rect.height) continue;
+    const dpr = Math.min(2, window.devicePixelRatio || 1);
+    const pixelWidth = Math.max(1, Math.round(rect.width * dpr));
+    const pixelHeight = Math.max(1, Math.round(rect.height * dpr));
+    if (canvas.width !== pixelWidth) canvas.width = pixelWidth;
+    if (canvas.height !== pixelHeight) canvas.height = pixelHeight;
+
+    const context = canvas.getContext("2d");
+    if (!context) continue;
+    context.setTransform(dpr, 0, 0, dpr, 0, 0);
+    context.clearRect(0, 0, rect.width, rect.height);
+
+    const values = JSON.parse(canvas.dataset.values || "[]");
+    const hasData = canvas.dataset.hasData === "true";
+    const chartMax = Math.max(1, Number(canvas.dataset.max) || 1);
+    const accent = canvas.dataset.accent || "#8e806e";
+    const centerX = rect.width / 2;
+    const centerY = rect.height / 2 + 1;
+    const radiusX = Math.max(22, rect.width * 0.29);
+    const radiusY = Math.max(14, rect.height * 0.27);
+    const angleAt = (index) => (
+      -Math.PI / 2 + (Math.PI * 2 * index) / STAT_KEYS.length
+    );
+    const pointAt = (index, ratio) => [
+      centerX + Math.cos(angleAt(index)) * radiusX * ratio,
+      centerY + Math.sin(angleAt(index)) * radiusY * ratio
+    ];
+    const tracePolygon = (ratio) => {
+      context.beginPath();
+      STAT_KEYS.forEach((_, index) => {
+        const [x, y] = pointAt(index, ratio);
+        if (index === 0) context.moveTo(x, y);
+        else context.lineTo(x, y);
+      });
+      context.closePath();
+    };
+
+    context.lineWidth = 1;
+    context.strokeStyle = "rgba(55, 48, 40, .16)";
+    [0.34, 0.67, 1].forEach((ratio) => {
+      tracePolygon(ratio);
+      context.stroke();
+    });
+    context.strokeStyle = "rgba(55, 48, 40, .12)";
+    STAT_KEYS.forEach((_, index) => {
+      const [x, y] = pointAt(index, 1);
+      context.beginPath();
+      context.moveTo(centerX, centerY);
+      context.lineTo(x, y);
+      context.stroke();
+    });
+
+    if (hasData) {
+      context.beginPath();
+      values.forEach((value, index) => {
+        const [x, y] = pointAt(
+          index,
+          Math.max(0, Math.min(1, Number(value) / chartMax))
+        );
+        if (index === 0) context.moveTo(x, y);
+        else context.lineTo(x, y);
+      });
+      context.closePath();
+      context.globalAlpha = 0.22;
+      context.fillStyle = accent;
+      context.fill();
+      context.globalAlpha = 1;
+      context.strokeStyle = accent;
+      context.lineWidth = 1.5;
+      context.stroke();
+      values.forEach((value, index) => {
+        const [x, y] = pointAt(
+          index,
+          Math.max(0, Math.min(1, Number(value) / chartMax))
+        );
+        context.beginPath();
+        context.arc(x, y, 2, 0, Math.PI * 2);
+        context.fillStyle = "#fffaf0";
+        context.fill();
+        context.lineWidth = 1.4;
+        context.strokeStyle = accent;
+        context.stroke();
+      });
+    } else {
+      context.beginPath();
+      context.arc(centerX, centerY, Math.min(radiusX, radiusY) * 0.42, 0, Math.PI * 2);
+      context.fillStyle = "rgba(55, 48, 40, .035)";
+      context.fill();
+      context.setLineDash([3, 4]);
+      context.strokeStyle = "rgba(55, 48, 40, .18)";
+      context.stroke();
+      context.setLineDash([]);
+    }
+
+    context.font = `700 ${rect.width < 130 ? 6.5 : 7.5}px ${getComputedStyle(canvas).fontFamily}`;
+    context.fillStyle = "rgba(55, 48, 40, .72)";
+    STAT_KEYS.forEach((key, index) => {
+      const angle = angleAt(index);
+      const x = centerX + Math.cos(angle) * (radiusX + 10);
+      const y = centerY + Math.sin(angle) * (radiusY + 8);
+      context.textAlign = Math.cos(angle) < -0.25
+        ? "right"
+        : Math.cos(angle) > 0.25
+          ? "left"
+          : "center";
+      context.textBaseline = Math.sin(angle) < -0.25
+        ? "bottom"
+        : Math.sin(angle) > 0.25
+          ? "top"
+          : "middle";
+      context.fillText(STAT_NAMES[key], x, y);
+    });
+
+    if (!hasData) {
+      context.font = `700 ${rect.width < 130 ? 7 : 8}px ${getComputedStyle(canvas).fontFamily}`;
+      context.fillStyle = "rgba(55, 48, 40, .56)";
+      context.textAlign = "center";
+      context.textBaseline = "middle";
+      context.fillText(canvas.dataset.emptyLabel || "未公开", centerX, centerY);
+    }
+  }
+}
+
+function scheduleResultRadarPaint() {
+  cancelAnimationFrame(ui.resultRadarFrame);
+  ui.resultRadarFrame = requestAnimationFrame(() => {
+    ui.resultRadarFrame = 0;
+    if (ui.route === "result") paintResultRadars();
+  });
 }
 
 function ivRadarMarkup(card, { showStats = true } = {}) {
@@ -1815,6 +1907,7 @@ function renderResultCard(index, { animate = true } = {}) {
     renderResultPackCards();
   }, revealDuration);
   navigate("result", { updateHash: false });
+  scheduleResultRadarPaint();
 }
 
 function renderResult(cards, progression = null) {
@@ -1850,6 +1943,7 @@ async function performDraw({ preserveTear = false } = {}) {
   ui.isDrawing = true;
   unlockAudio();
   playSfx("tear");
+  stageParticleController.setActive(false);
   const packObject = $("#packObject");
   const flash = $("#drawFlash");
   packObject.classList.remove(
@@ -1867,15 +1961,15 @@ async function performDraw({ preserveTear = false } = {}) {
   flash.className = "draw-flash";
   try {
     const drawPromise = store.draw(pack.id);
-    await sleep(460);
+    await sleep(300);
     void flash.offsetWidth;
     flash.classList.add("is-active");
-    await sleep(130);
+    await sleep(90);
     packObject.classList.add("is-opened");
     const payload = await drawPromise;
-    await sleep(380);
     packObject.classList.remove("is-opening");
-    renderCurrentRoute();
+    ui.packSelectorDirty = true;
+    renderPersistentChrome();
     const cards = payload.cards || (payload.card ? [payload.card] : []);
     renderResult(cards, payload.progression);
     const bestCard = [...cards].sort(
@@ -1906,6 +2000,9 @@ async function performDraw({ preserveTear = false } = {}) {
   } finally {
     ui.isDrawing = false;
     flash.classList.remove("is-active");
+    if (ui.route === "home") {
+      stageParticleController.setActive(!document.hidden);
+    }
     setTimeout(() => {
       packObject.classList.remove("is-opened", "is-gesture-opening");
       packObject.style.setProperty("--tear", "0%");
@@ -2312,6 +2409,7 @@ function openImagePreview(button) {
 
 function setupEvents() {
   window.addEventListener("resize", () => {
+    if (ui.route === "result") scheduleResultRadarPaint();
     const dialog = $("#imagePreviewDialog");
     const image = $("#imagePreviewImage");
     if (!dialog.open || !image.naturalWidth || !image.naturalHeight) return;
