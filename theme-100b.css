@@ -9345,3 +9345,346 @@ body[data-active-route="result"] .mobile-dock {
     animation: none;
   }
 }
+
+/* PR uses one shared spectral foil language across cards and reveal effects. */
+.rarity-badge--PR {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid transparent;
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, .82), rgba(255, 249, 255, .5)) padding-box,
+    conic-gradient(
+      from 215deg,
+      #ff5f9f,
+      #ff8a63,
+      #ffe36b,
+      #66efb1,
+      #63d9ff,
+      #9b82ff,
+      #ff5f9f
+    ) border-box;
+  color: #352044;
+  box-shadow:
+    0 0 0 2px rgba(255, 255, 255, .38),
+    0 0 13px rgba(255, 120, 203, .38),
+    0 0 20px rgba(100, 218, 255, .2);
+  text-shadow: 0 1px 0 rgba(255, 255, 255, .7);
+}
+
+.rarity-badge--PR::after {
+  position: absolute;
+  inset: -45% -20%;
+  background: linear-gradient(
+    112deg,
+    transparent 30%,
+    rgba(255, 255, 255, .94) 47%,
+    rgba(255, 255, 255, .3) 53%,
+    transparent 69%
+  );
+  mix-blend-mode: screen;
+  pointer-events: none;
+  content: "";
+  transform: translateX(-52%);
+  animation: pr-badge-shimmer 4.6s ease-in-out infinite;
+}
+
+.rarity-badge--PR b,
+.rarity-badge--PR small {
+  position: relative;
+  z-index: 1;
+}
+
+.rarity-badge--PR small {
+  color: #513268;
+  border-left-color: rgba(72, 40, 94, .24);
+}
+
+.collector-card.rarity-PR,
+.rarity-PR .collector-card {
+  border-color: transparent;
+  background:
+    linear-gradient(155deg, rgba(255, 255, 255, .78), transparent 38%) padding-box,
+    linear-gradient(180deg, #f7efff, #ebe0f3) padding-box,
+    conic-gradient(
+      from 210deg,
+      #ff5f9f,
+      #ff9567,
+      #ffe56f,
+      #70efb8,
+      #65dcff,
+      #9e82ff,
+      #ff5f9f
+    ) border-box;
+  box-shadow:
+    0 24px 42px -17px rgba(48, 38, 56, .46),
+    0 0 0 3px rgba(255, 255, 255, .66),
+    0 0 18px rgba(255, 112, 196, .3),
+    0 0 36px rgba(105, 218, 255, .22),
+    0 0 54px rgba(166, 126, 255, .18);
+}
+
+.collector-card.rarity-PR::before,
+.rarity-PR .collector-card::before {
+  border-color: rgba(255, 255, 255, .68);
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 119, 201, .24),
+    inset 0 0 18px rgba(102, 220, 255, .14);
+}
+
+.collector-card.rarity-PR::after,
+.rarity-PR .collector-card::after {
+  box-shadow:
+    inset 0 0 38px rgba(255, 255, 255, .22),
+    inset 0 0 0 6px rgba(255, 255, 255, .18);
+}
+
+.collector-card.rarity-PR .card-art::after,
+.rarity-PR .collector-card .card-art::after {
+  opacity: .58;
+  background:
+    linear-gradient(
+      118deg,
+      rgba(255, 92, 160, .15),
+      transparent 22%,
+      rgba(255, 226, 103, .14) 38%,
+      transparent 52%,
+      rgba(92, 229, 190, .13) 66%,
+      transparent 78%,
+      rgba(144, 118, 255, .15)
+    ),
+    linear-gradient(to bottom, transparent 76%, rgba(74, 57, 89, .14));
+  mix-blend-mode: screen;
+}
+
+.collector-card.rarity-PR .card-copy,
+.rarity-PR .collector-card .card-copy {
+  background:
+    linear-gradient(
+      112deg,
+      rgba(255, 113, 185, .1),
+      transparent 24%,
+      rgba(255, 228, 105, .09) 41%,
+      transparent 58%,
+      rgba(99, 224, 204, .1) 72%,
+      rgba(150, 125, 255, .1)
+    ),
+    rgba(245, 238, 249, .96);
+}
+
+.collector-card.rarity-PR .card-sheen,
+.rarity-PR .collector-card .card-sheen {
+  opacity: .52;
+  background:
+    linear-gradient(108deg, transparent 27%, rgba(255, 255, 255, .94) 43%, rgba(255, 184, 232, .38) 49%, transparent 62%),
+    linear-gradient(76deg, transparent 34%, rgba(117, 236, 212, .2) 48%, transparent 62%);
+  mix-blend-mode: screen;
+}
+
+.detail-summary-card.rarity-PR {
+  border-color: transparent;
+  background:
+    linear-gradient(118deg, rgba(255, 255, 255, .82), transparent 40%) padding-box,
+    linear-gradient(150deg, rgba(255, 250, 255, .88), rgba(242, 234, 249, .78)) padding-box,
+    conic-gradient(
+      from 215deg,
+      #ff5f9f,
+      #ff9869,
+      #ffe36b,
+      #66efb1,
+      #63d9ff,
+      #9b82ff,
+      #ff5f9f
+    ) border-box;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, .94),
+    0 0 0 1px rgba(255, 255, 255, .58),
+    0 0 24px rgba(255, 115, 196, .2),
+    0 0 42px rgba(102, 220, 255, .16),
+    0 12px 32px -20px rgba(74, 53, 88, .5);
+}
+
+.detail-summary-card.rarity-PR::before {
+  width: 4px;
+  background: linear-gradient(
+    180deg,
+    #ff5f9f,
+    #ff9869,
+    #ffe36b,
+    #66efb1,
+    #63d9ff,
+    #9b82ff
+  );
+  box-shadow: 0 0 14px rgba(255, 126, 201, .48);
+}
+
+.result-card-stage.rarity-PR::before {
+  opacity: .82;
+  background: repeating-conic-gradient(
+    from 10deg,
+    transparent 0deg 10deg,
+    rgba(255, 95, 159, .48) 10deg 13deg,
+    transparent 13deg 22deg,
+    rgba(255, 227, 107, .42) 22deg 25deg,
+    transparent 25deg 34deg,
+    rgba(99, 217, 255, .46) 34deg 37deg,
+    transparent 37deg 48deg,
+    rgba(155, 130, 255, .46) 48deg 51deg,
+    transparent 51deg 62deg
+  );
+}
+
+.result-card-stage.rarity-PR::after {
+  background:
+    radial-gradient(circle at 42% 45%, rgba(255, 110, 191, .24), transparent 34%),
+    radial-gradient(circle at 60% 54%, rgba(97, 220, 255, .2), transparent 38%),
+    radial-gradient(circle at 51% 48%, rgba(176, 130, 255, .2), transparent 58%);
+}
+
+.result-ceremony--pr .result-ceremony__dim {
+  background:
+    radial-gradient(circle at 34% 40%, rgba(255, 90, 165, .24), transparent 31%),
+    radial-gradient(circle at 63% 34%, rgba(255, 224, 102, .18), transparent 29%),
+    radial-gradient(circle at 66% 66%, rgba(86, 226, 194, .2), transparent 30%),
+    radial-gradient(circle at 39% 68%, rgba(100, 174, 255, .21), transparent 31%),
+    radial-gradient(circle at 50% 50%, transparent 0 28%, rgba(8, 5, 22, .34) 63%, rgba(5, 3, 14, .9) 100%),
+    rgba(13, 8, 31, .82);
+}
+
+.result-ceremony--pr .result-ceremony__rays {
+  filter: saturate(1.45) brightness(1.12);
+}
+
+.result-ceremony--pr .result-ceremony__ring {
+  border-color: rgba(255, 255, 255, .92);
+  box-shadow:
+    0 0 16px rgba(255, 104, 187, .92),
+    0 0 42px rgba(104, 224, 209, .64),
+    inset 0 0 22px rgba(255, 225, 104, .48),
+    inset 0 0 34px rgba(139, 121, 255, .42);
+}
+
+.result-ceremony--pr .result-ceremony__ring::before {
+  border-color: rgba(255, 119, 198, .7);
+}
+
+.result-ceremony--pr .result-ceremony__ring::after {
+  border-color: rgba(105, 223, 255, .62);
+}
+
+.result-ceremony--pr .result-ceremony__shockwave {
+  border-color: rgba(255, 255, 255, .94);
+  box-shadow:
+    0 0 24px rgba(255, 105, 188, .9),
+    0 0 58px rgba(255, 226, 105, .44),
+    0 0 96px rgba(89, 218, 255, .64),
+    inset 0 0 34px rgba(255, 255, 255, .52);
+}
+
+.result-ceremony--pr .result-ceremony__spark--one {
+  background: #ff6cb2;
+}
+
+.result-ceremony--pr .result-ceremony__spark--two {
+  background: #ffe36f;
+}
+
+.result-ceremony--pr .result-ceremony__spark--three {
+  background: #70e8ff;
+}
+
+.result-ceremony--pr .result-ceremony__word b {
+  filter:
+    drop-shadow(0 5px 0 rgba(37, 15, 53, .38))
+    drop-shadow(0 0 16px rgba(255, 107, 190, .46))
+    drop-shadow(0 0 30px rgba(102, 222, 255, .32));
+}
+
+.rarity-PR .result-foil-skin {
+  background:
+    linear-gradient(112deg, transparent 10%, rgba(255, 255, 255, .92) 25%, rgba(255, 196, 238, .38) 32%, transparent 42%),
+    conic-gradient(
+      from 195deg at 50% 48%,
+      rgba(255, 91, 161, .48),
+      rgba(255, 154, 104, .38),
+      rgba(255, 229, 107, .42),
+      rgba(103, 238, 178, .38),
+      rgba(94, 219, 255, .46),
+      rgba(156, 128, 255, .48),
+      rgba(255, 91, 161, .48)
+    ),
+    repeating-linear-gradient(
+      62deg,
+      rgba(255, 83, 158, .32) 0 5px,
+      rgba(255, 202, 88, .3) 5px 10px,
+      rgba(79, 229, 188, .3) 10px 15px,
+      rgba(90, 169, 255, .32) 15px 20px,
+      rgba(174, 112, 255, .32) 20px 25px
+    );
+  background-size: 240% 100%, 170% 170%, auto;
+  box-shadow:
+    inset 0 0 36px rgba(255, 255, 255, .4),
+    inset 0 0 0 2px rgba(255, 255, 255, .58),
+    0 0 22px rgba(255, 105, 189, .38),
+    0 0 48px rgba(86, 221, 255, .26),
+    0 0 62px rgba(168, 126, 255, .2);
+}
+
+.rarity-PR .result-foil-skin::after {
+  border-color: rgba(255, 255, 255, .72);
+  background:
+    linear-gradient(105deg, rgba(255, 94, 166, .3), transparent 20%, rgba(255, 228, 104, .22) 38%, transparent 55%, rgba(90, 225, 202, .26) 72%, rgba(151, 126, 255, .3)),
+    linear-gradient(180deg, rgba(255, 255, 255, .34), transparent 28%, transparent 72%, rgba(255, 209, 242, .24));
+  box-shadow:
+    inset 0 0 20px rgba(255, 255, 255, .42),
+    0 0 18px rgba(113, 222, 255, .3);
+}
+
+.rarity-PR .result-twinkles i:nth-child(6n + 1) {
+  background: #ff72b4;
+  filter: drop-shadow(0 0 3px #fff) drop-shadow(0 0 11px rgba(255, 87, 169, .9));
+}
+
+.rarity-PR .result-twinkles i:nth-child(6n + 2) {
+  background: #ffe675;
+  filter: drop-shadow(0 0 3px #fff) drop-shadow(0 0 11px rgba(255, 219, 91, .9));
+}
+
+.rarity-PR .result-twinkles i:nth-child(6n + 3) {
+  background: #78efbf;
+  filter: drop-shadow(0 0 3px #fff) drop-shadow(0 0 11px rgba(83, 236, 177, .9));
+}
+
+.rarity-PR .result-twinkles i:nth-child(6n + 4) {
+  background: #6fdcff;
+  filter: drop-shadow(0 0 3px #fff) drop-shadow(0 0 11px rgba(75, 205, 255, .9));
+}
+
+.rarity-PR .result-twinkles i:nth-child(6n + 5) {
+  background: #b08cff;
+  filter: drop-shadow(0 0 3px #fff) drop-shadow(0 0 11px rgba(155, 112, 255, .9));
+}
+
+.rarity-PR .result-twinkles i:nth-child(6n) {
+  background: #ff9b70;
+  filter: drop-shadow(0 0 3px #fff) drop-shadow(0 0 11px rgba(255, 129, 95, .9));
+}
+
+@keyframes pr-badge-shimmer {
+  0%, 34% {
+    transform: translateX(-54%);
+    opacity: 0;
+  }
+  48% {
+    opacity: .86;
+  }
+  72%, 100% {
+    transform: translateX(54%);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rarity-badge--PR::after {
+    animation: none;
+  }
+}

@@ -8,9 +8,9 @@ import {
   TYPES,
   rarityMeta,
   typeMeta
-} from "./data.js";
-import { iconPath } from "./icons.js";
-import { store } from "./store.js?v=20261202-41";
+} from "./data.js?v=20261202-42";
+import { iconPath } from "./icons.js?v=20261202-42";
+import { store } from "./store.js?v=20261202-42";
 
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
@@ -1518,7 +1518,7 @@ function detailSection(card, options = {}) {
   const profileFlavor = cleanPokedexText(card.profile?.flavor);
   return `
     <div class="detail-layout">
-      <section class="detail-summary-card ${card.shiny ? "is-shiny" : ""} ${card.foil ? "is-foil" : ""} ${card.isMegaEvolution ? "is-mega" : ""} ${card.isGigantamax ? "is-gigantamax" : ""}"
+      <section class="detail-summary-card rarity-${escapeHtml(card.rarity)} ${card.shiny ? "is-shiny" : ""} ${card.foil ? "is-foil" : ""} ${card.isMegaEvolution ? "is-mega" : ""} ${card.isGigantamax ? "is-gigantamax" : ""}"
         style="--detail-type:${type.color};--detail-type-ink:${type.ink};--detail-rarity:${rarity.accent}">
         <div class="detail-hero">
           ${options.includeCard === false ? "" : `

@@ -51,9 +51,9 @@ export const RARITIES = {
     code: "PR",
     name: "完美稀有",
     rank: 6,
-    accent: "#f0d17b",
-    glow: "rgba(240, 209, 123, .4)",
-    finish: "全幅烫金"
+    accent: "#dd7dff",
+    glow: "rgba(221, 125, 255, .46)",
+    finish: "彩虹棱镜"
   },
   EVENT: {
     code: "EVENT",
