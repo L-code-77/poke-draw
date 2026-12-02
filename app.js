@@ -18,7 +18,8 @@ const sleep = (milliseconds) => new Promise((resolve) => setTimeout(resolve, mil
 
 const audioFx = {
   context: null,
-  noiseBuffer: null
+  noiseBuffer: null,
+  output: null
 };
 
 function audioContext() {
@@ -39,6 +40,21 @@ function unlockAudio() {
   if (context?.state === "suspended") {
     context.resume().catch(() => {});
   }
+}
+
+function audioOutput(context) {
+  if (audioFx.output) return audioFx.output;
+  const gain = context.createGain();
+  const compressor = context.createDynamicsCompressor();
+  gain.gain.value = 1.8;
+  compressor.threshold.value = -14;
+  compressor.knee.value = 16;
+  compressor.ratio.value = 8;
+  compressor.attack.value = 0.003;
+  compressor.release.value = 0.25;
+  gain.connect(compressor).connect(context.destination);
+  audioFx.output = gain;
+  return gain;
 }
 
 function noiseBuffer(context) {
@@ -72,7 +88,7 @@ function scheduleTone(context, {
   gain.gain.setValueAtTime(0.0001, at);
   gain.gain.exponentialRampToValueAtTime(volume, at + 0.012);
   gain.gain.exponentialRampToValueAtTime(0.0001, at + duration);
-  oscillator.connect(gain).connect(context.destination);
+  oscillator.connect(gain).connect(audioOutput(context));
   oscillator.start(at);
   oscillator.stop(at + duration + 0.03);
 }
@@ -93,7 +109,7 @@ function playSfx(kind, options = {}) {
     gain.gain.setValueAtTime(0.0001, at);
     gain.gain.exponentialRampToValueAtTime(0.08, at + 0.025);
     gain.gain.exponentialRampToValueAtTime(0.0001, at + 0.42);
-    source.connect(filter).connect(gain).connect(context.destination);
+    source.connect(filter).connect(gain).connect(audioOutput(context));
     source.start(at);
     source.stop(at + 0.45);
     scheduleTone(context, { frequency: 190, endFrequency: 105, duration: 0.28, volume: 0.025, type: "triangle" });
@@ -182,7 +198,7 @@ function playSfx(kind, options = {}) {
     sparkleGain.gain.setValueAtTime(0.0001, sparkleAt);
     sparkleGain.gain.exponentialRampToValueAtTime(0.026, sparkleAt + 0.035);
     sparkleGain.gain.exponentialRampToValueAtTime(0.0001, sparkleAt + 0.56);
-    sparkle.connect(sparkleFilter).connect(sparkleGain).connect(context.destination);
+    sparkle.connect(sparkleFilter).connect(sparkleGain).connect(audioOutput(context));
     sparkle.start(sparkleAt);
     sparkle.stop(sparkleAt + 0.58);
   }
