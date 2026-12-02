@@ -8,9 +8,9 @@ import {
   TYPES,
   rarityMeta,
   typeMeta
-} from "./data.js?v=20261203-52";
-import { iconPath } from "./icons.js?v=20261203-52";
-import { store } from "./store.js?v=20261203-52";
+} from "./data.js?v=20261203-53";
+import { iconPath } from "./icons.js?v=20261203-53";
+import { store } from "./store.js?v=20261203-53";
 
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
@@ -188,74 +188,102 @@ function playSfx(kind, options = {}) {
   const highRarityFx = {
     SSR: {
       sequence: [523.25, 659.25, 783.99, 1046.5],
-      noteStep: 0.072,
-      noteDuration: 0.28,
-      noteVolume: 0.026,
+      noteStart: 0,
+      noteStep: 0.064,
+      noteDuration: 0.22,
+      noteVolume: 0.028,
       noteLayers: [1],
       noteTypes: ["triangle"],
       impact: 92.5,
-      impactVolume: 0.052,
-      impactDuration: 0.68,
+      impactAt: 0.32,
+      impactVolume: 0.04,
+      impactDuration: 0.38,
+      chordAt: 0.3,
       chord: [261.63, 392, 523.25],
-      chordVolume: 0.017,
+      chordVolume: 0.014,
+      bellAt: 0.35,
       bells: [1046.5, 1318.51, 1568, 2093],
-      bellStep: 0.058,
-      bellDuration: 0.58,
-      bellVolume: 0.029,
-      shimmer: 0.03,
-      shimmerDuration: 0.72,
+      bellStep: 0.046,
+      bellDuration: 0.44,
+      bellVolume: 0.032,
+      shimmer: 0.028,
+      shimmerAt: 0.28,
+      shimmerDuration: 0.58,
       echoDelays: [],
       impactPulses: [],
-      noise: { start: 0.08, duration: 0.62, volume: 0.024, from: 1600, to: 9200 }
+      riser: { start: 0.01, duration: 0.25, volume: 0.013, from: 680, to: 3400, type: "triangle" },
+      postlude: [],
+      noise: { start: 0.24, duration: 0.5, volume: 0.021, from: 1900, to: 9400 }
     },
     UR: {
       sequence: [440, 554.37, 659.25, 880, 1174.66],
-      noteStep: 0.084,
-      noteDuration: 0.32,
-      noteVolume: 0.028,
+      noteStart: 0.02,
+      noteStep: 0.076,
+      noteDuration: 0.29,
+      noteVolume: 0.029,
       noteLayers: [1, 1.5],
       noteTypes: ["sine", "triangle"],
       impact: 82.41,
-      impactVolume: 0.066,
-      impactDuration: 0.84,
-      chord: [293.66, 440, 587.33],
-      chordVolume: 0.019,
+      impactAt: 0.46,
+      impactVolume: 0.072,
+      impactDuration: 0.72,
+      chordAt: 0.47,
+      chord: [293.66, 440, 587.33, 880],
+      chordVolume: 0.021,
+      bellAt: 0.54,
       bells: [1174.66, 1396.91, 1760, 2093, 2349.32],
-      bellStep: 0.063,
-      bellDuration: 0.63,
-      bellVolume: 0.032,
-      shimmer: 0.035,
-      shimmerDuration: 0.9,
-      echoDelays: [1.16],
+      bellStep: 0.058,
+      bellDuration: 0.58,
+      bellVolume: 0.034,
+      shimmer: 0.037,
+      shimmerAt: 0.48,
+      shimmerDuration: 0.86,
+      echoDelays: [1.08, 1.36],
       impactPulses: [
-        { start: 0.98, frequency: 164.81, duration: 0.38, volume: 0.022 }
+        { start: 0.94, frequency: 164.81, duration: 0.4, volume: 0.025 },
+        { start: 1.34, frequency: 329.63, duration: 0.32, volume: 0.019 }
       ],
-      noise: { start: 0.08, duration: 0.78, volume: 0.03, from: 1300, to: 9800 }
+      riser: { start: 0.02, duration: 0.44, volume: 0.021, from: 220, to: 1760, type: "sawtooth" },
+      postlude: [],
+      noise: { start: 0.04, duration: 0.86, volume: 0.032, from: 1200, to: 10200 }
     },
     XR: {
       sequence: [493.88, 622.25, 739.99, 987.77, 1244.51, 1479.98],
-      noteStep: 0.104,
-      noteDuration: 0.39,
-      noteVolume: 0.03,
-      noteLayers: [1, 1.006, 1.5],
-      noteTypes: ["sine", "triangle", "sine"],
-      impact: 65.41,
-      impactVolume: 0.082,
-      impactDuration: 1,
-      chord: [311.13, 466.16, 622.25],
-      chordVolume: 0.021,
+      noteStart: 0.8,
+      noteStep: 0.09,
+      noteDuration: 0.37,
+      noteVolume: 0.032,
+      noteLayers: [1, 1.006, 1.5, 2],
+      noteTypes: ["sine", "triangle", "sine", "triangle"],
+      impact: 49,
+      impactAt: 0.69,
+      impactVolume: 0.096,
+      impactDuration: 0.98,
+      chordAt: 0.74,
+      chord: [311.13, 466.16, 622.25, 932.33],
+      chordVolume: 0.024,
+      bellAt: 0.82,
       bells: [1318.51, 1567.98, 1975.53, 2349.32, 2793.83, 3135.96],
-      bellStep: 0.07,
-      bellDuration: 0.7,
-      bellVolume: 0.034,
-      shimmer: 0.041,
-      shimmerDuration: 1.08,
-      echoDelays: [1.24, 1.58],
+      bellStep: 0.064,
+      bellDuration: 0.66,
+      bellVolume: 0.037,
+      shimmer: 0.046,
+      shimmerAt: 0.73,
+      shimmerDuration: 1.14,
+      echoDelays: [1.32, 1.62, 1.94],
       impactPulses: [
-        { start: 0.92, frequency: 49, duration: 0.7, volume: 0.03 },
-        { start: 1.54, frequency: 130.81, duration: 0.48, volume: 0.024 }
+        { start: 0.74, frequency: 49, duration: 0.74, volume: 0.036 },
+        { start: 1.28, frequency: 98, duration: 0.52, volume: 0.027 },
+        { start: 1.84, frequency: 196, duration: 0.42, volume: 0.022 }
       ],
-      noise: { start: 0.08, duration: 1.02, volume: 0.045, from: 900, to: 11800 }
+      riser: { start: 0, duration: 0.7, volume: 0.035, from: 61.74, to: 1975.53, type: "sawtooth" },
+      postlude: [
+        { start: 1.46, frequency: 987.77, duration: 0.3, volume: 0.027, type: "triangle" },
+        { start: 1.58, frequency: 739.99, duration: 0.34, volume: 0.026, type: "triangle" },
+        { start: 1.72, frequency: 493.88, duration: 0.42, volume: 0.025, type: "sine" },
+        { start: 1.86, frequency: 246.94, duration: 0.72, volume: 0.029, type: "sine" }
+      ],
+      noise: { start: 0, duration: 1.3, volume: 0.048, from: 620, to: 12600 }
     },
     PR: {
       sequence: [
@@ -271,29 +299,43 @@ function playSfx(kind, options = {}) {
         1318.51,
         1567.98
       ],
-      noteStep: 0.092,
-      noteDuration: 0.46,
-      noteVolume: 0.033,
+      noteStart: 0.06,
+      noteStep: 0.074,
+      noteDuration: 0.48,
+      noteVolume: 0.035,
       noteLayers: [1, 1.004, 1.25, 1.5, 2],
       noteTypes: ["sine", "triangle", "sine", "triangle", "sine"],
-      impact: 55,
-      impactVolume: 0.092,
-      impactDuration: 1.2,
-      chord: [329.63, 493.88, 659.25, 987.77],
-      chordVolume: 0.024,
+      impact: 41.2,
+      impactAt: 0.82,
+      impactVolume: 0.11,
+      impactDuration: 1.22,
+      chordAt: 0.84,
+      chord: [329.63, 493.88, 659.25, 987.77, 1318.51],
+      chordVolume: 0.027,
+      bellAt: 0.86,
       bells: [1396.91, 1760, 2093, 2637.02, 3135.96, 3520, 4186.01],
-      bellStep: 0.064,
-      bellDuration: 0.8,
-      bellVolume: 0.036,
-      shimmer: 0.05,
-      shimmerDuration: 1.48,
-      echoDelays: [1.2, 1.52, 1.9],
+      bellStep: 0.052,
+      bellDuration: 0.86,
+      bellVolume: 0.04,
+      shimmer: 0.058,
+      shimmerAt: 0.76,
+      shimmerDuration: 1.78,
+      echoDelays: [1.18, 1.46, 1.78, 2.12],
       impactPulses: [
-        { start: 0.9, frequency: 41.2, duration: 0.82, volume: 0.034 },
-        { start: 1.42, frequency: 110, duration: 0.62, volume: 0.028 },
-        { start: 1.88, frequency: 659.25, duration: 0.46, volume: 0.022 }
+        { start: 0.84, frequency: 41.2, duration: 0.88, volume: 0.038 },
+        { start: 1.4, frequency: 82.41, duration: 0.7, volume: 0.031 },
+        { start: 1.92, frequency: 164.81, duration: 0.58, volume: 0.026 },
+        { start: 2.36, frequency: 659.25, duration: 0.5, volume: 0.022 }
       ],
-      noise: { start: 0.06, duration: 1.46, volume: 0.055, from: 700, to: 13200 }
+      riser: { start: 0, duration: 0.82, volume: 0.039, from: 98, to: 2637.02, type: "sawtooth" },
+      postlude: [
+        { start: 1.58, frequency: 783.99, duration: 0.42, volume: 0.03, type: "sine" },
+        { start: 1.7, frequency: 987.77, duration: 0.44, volume: 0.031, type: "sine" },
+        { start: 1.82, frequency: 1174.66, duration: 0.46, volume: 0.032, type: "triangle" },
+        { start: 1.94, frequency: 1567.98, duration: 0.54, volume: 0.033, type: "sine" },
+        { start: 2.08, frequency: 2093, duration: 0.78, volume: 0.035, type: "sine" }
+      ],
+      noise: { start: 0, duration: 1.72, volume: 0.06, from: 520, to: 14200 }
     }
   }[rarity];
   const notes = highRarityFx?.sequence || baseSequences[rarity] || baseSequences.C;
@@ -307,7 +349,7 @@ function playSfx(kind, options = {}) {
     noteLayers.forEach((ratio, layerIndex) => {
       scheduleTone(context, {
         frequency: frequency * ratio,
-        start: index * noteStep + layerIndex * 0.003,
+        start: (highRarityFx?.noteStart || 0) + index * noteStep + layerIndex * 0.003,
         duration: Math.max(0.14, noteDuration - layerIndex * 0.018),
         volume: noteVolume * (layerIndex === 0 ? 1 : 0.56 / layerIndex),
         type: noteTypes[layerIndex % noteTypes.length]
@@ -318,17 +360,17 @@ function playSfx(kind, options = {}) {
   if (highRarityFx) {
     scheduleNoiseSweep(context, highRarityFx.noise);
     scheduleTone(context, {
-      frequency: 196,
-      endFrequency: highRarityFx.bells[0] * 1.25,
-      start: 0.08,
-      duration: 0.58 + highRarityFx.echoDelays.length * 0.06,
-      volume: 0.018 + highRarityFx.echoDelays.length * 0.003,
-      type: "sawtooth"
+      frequency: highRarityFx.riser.from,
+      endFrequency: highRarityFx.riser.to,
+      start: highRarityFx.riser.start,
+      duration: highRarityFx.riser.duration,
+      volume: highRarityFx.riser.volume,
+      type: highRarityFx.riser.type
     });
     highRarityFx.chord.forEach((frequency, index) => {
       scheduleTone(context, {
         frequency,
-        start: 0.56 + index * 0.018,
+        start: highRarityFx.chordAt + index * 0.018,
         duration: 1.08 + highRarityFx.echoDelays.length * 0.14 - index * 0.06,
         volume: highRarityFx.chordVolume + index * 0.0015,
         type: index === 0 ? "triangle" : "sine"
@@ -337,7 +379,7 @@ function playSfx(kind, options = {}) {
     scheduleTone(context, {
       frequency: highRarityFx.impact,
       endFrequency: Math.max(30, highRarityFx.impact * 0.3),
-      start: 0.58,
+      start: highRarityFx.impactAt,
       duration: highRarityFx.impactDuration,
       volume: highRarityFx.impactVolume,
       type: "sine"
@@ -345,7 +387,7 @@ function playSfx(kind, options = {}) {
     scheduleTone(context, {
       frequency: highRarityFx.impact * 2.02,
       endFrequency: highRarityFx.impact * 0.62,
-      start: 0.6,
+      start: highRarityFx.impactAt + 0.02,
       duration: 0.46 + highRarityFx.echoDelays.length * 0.05,
       volume: 0.022 + highRarityFx.echoDelays.length * 0.003,
       type: "triangle"
@@ -353,7 +395,7 @@ function playSfx(kind, options = {}) {
     highRarityFx.bells.forEach((frequency, index) => {
       scheduleTone(context, {
         frequency,
-        start: 0.64 + index * highRarityFx.bellStep,
+        start: highRarityFx.bellAt + index * highRarityFx.bellStep,
         duration: Math.max(0.24, highRarityFx.bellDuration - index * 0.035),
         volume: highRarityFx.bellVolume + index * 0.001,
         type: "sine"
@@ -361,7 +403,7 @@ function playSfx(kind, options = {}) {
     });
     scheduleTone(context, {
       frequency: highRarityFx.bells.at(-1) * 1.5,
-      start: 1.14 + highRarityFx.echoDelays.length * 0.06,
+      start: highRarityFx.bellAt + 0.5 + highRarityFx.echoDelays.length * 0.05,
       duration: 0.78 + highRarityFx.echoDelays.length * 0.18,
       volume: highRarityFx.bellVolume * 0.72,
       type: "sine"
@@ -376,6 +418,15 @@ function playSfx(kind, options = {}) {
         type: "sine"
       });
     });
+    highRarityFx.postlude.forEach((tone) => {
+      scheduleTone(context, {
+        frequency: tone.frequency,
+        start: tone.start,
+        duration: tone.duration,
+        volume: tone.volume,
+        type: tone.type
+      });
+    });
     highRarityFx.echoDelays.forEach((delay, index) => {
       scheduleTone(context, {
         frequency: highRarityFx.bells[(index + 1) % highRarityFx.bells.length]
@@ -387,7 +438,7 @@ function playSfx(kind, options = {}) {
       });
     });
     scheduleNoiseSweep(context, {
-      start: 0.57,
+      start: highRarityFx.shimmerAt,
       duration: highRarityFx.shimmerDuration,
       volume: highRarityFx.shimmer,
       from: 1800,

@@ -1321,6 +1321,15 @@ class ServerApiTests(unittest.TestCase):
                 (draw["card"]["instanceId"],),
             ).fetchone()
             source_card = json.loads(source["card_json"])
+            source_card["shiny"] = False
+            source_card["foil"] = False
+            connection.execute(
+                "UPDATE collection SET card_json = ? WHERE instance_id = ?",
+                (
+                    json.dumps(source_card, ensure_ascii=False),
+                    source["instance_id"],
+                ),
+            )
             source_types = set(source_card.get("types") or [])
             target_type = next(
                 type_id
