@@ -21,6 +21,7 @@ from server import (
     resolve_database_url,
     resolve_migration_database_url,
     shop_period,
+    stable_legacy_effort_value_total,
 )
 
 
@@ -358,6 +359,10 @@ class ServerApiTests(unittest.TestCase):
             public["shinyImage"]["url"],
             "/api/pokemon-images/pikachu?variant=shiny",
         )
+        self.assertEqual(
+            public["shinyImage"]["thumbUrl"],
+            "/api/pokemon-images/pikachu?variant=shiny&size=thumb",
+        )
         self.assertTrue(
             public["shinyImage"]["sourceUrl"].startswith(
                 "https://media.52poke.com/"
@@ -498,6 +503,14 @@ class ServerApiTests(unittest.TestCase):
         )
         self.assertTrue(source["url"].endswith("Spr_2g_158.png"))
 
+    def test_image_proxy_uses_the_smaller_asset_for_card_thumbnails(self) -> None:
+        image_proxy = self.app.extensions["image_proxy"]
+        source = image_proxy._source("bulbasaur", "artwork")
+        self.assertEqual(
+            image_proxy._upstream_urls(source, "thumb"),
+            [source["thumbUrl"], source["url"]],
+        )
+
     def test_shiny_image_endpoint_uses_independent_variant(self) -> None:
         image_proxy = self.app.extensions["image_proxy"]
         with patch.object(
@@ -510,7 +523,11 @@ class ServerApiTests(unittest.TestCase):
             )
         self.assertEqual(response.status_code, 200)
         self.assertEqual(response.content_type, "image/png")
-        read.assert_called_once_with("pikachu", "shiny")
+        read.assert_called_once_with("pikachu", "shiny", "original")
+        self.assertEqual(
+            response.headers["Cache-Control"],
+            "public, max-age=31536000, immutable",
+        )
 
     def test_home_image_endpoint_uses_matching_variant(self) -> None:
         image_proxy = self.app.extensions["image_proxy"]
@@ -524,7 +541,7 @@ class ServerApiTests(unittest.TestCase):
             )
         self.assertEqual(response.status_code, 200)
         self.assertEqual(response.content_type, "image/png")
-        read.assert_called_once_with("pikachu", "home")
+        read.assert_called_once_with("pikachu", "home", "original")
 
     def test_rarity_reconciliation_updates_collection_and_draw_record(self) -> None:
         self.client.get("/api/bootstrap")
@@ -647,8 +664,13 @@ class ServerApiTests(unittest.TestCase):
             migrated_card["familyFinalBaseStatTotal"],
             525,
         )
-        self.assertEqual(sum(migrated_card["evs"].values()), 510)
-        self.assertEqual(migrated_card["evTotal"], 510)
+        expected_ev_total = stable_legacy_effort_value_total(instance_id)
+        self.assertEqual(
+            sum(migrated_card["evs"].values()),
+            expected_ev_total,
+        )
+        self.assertEqual(migrated_card["evTotal"], expected_ev_total)
+        self.assertLessEqual(migrated_card["evTotal"], 510)
         self.assertEqual(draw_row["rarity"], expected_rarity)
 
     def test_rarity_reconciliation_clears_legacy_event_gift_shiny(self) -> None:
@@ -834,8 +856,11 @@ class ServerApiTests(unittest.TestCase):
             self.assertLessEqual(card["level"], card["levelMax"])
             self.assertEqual(len(card["ivs"]), 6)
             self.assertEqual(len(card["evs"]), 6)
-            self.assertEqual(sum(card["evs"].values()), 510)
-            self.assertEqual(card["evTotal"], 510)
+            self.assertLessEqual(sum(card["evs"].values()), 510)
+            self.assertEqual(
+                card["evTotal"],
+                sum(card["evs"].values()),
+            )
             self.assertEqual(len(card["finalStats"]), 6)
             self.assertIn(
                 card["rarity"],

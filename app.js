@@ -8,17 +8,21 @@ import {
   TYPES,
   rarityMeta,
   typeMeta
-} from "./data.js?v=20261202-47";
-import { iconPath } from "./icons.js?v=20261202-47";
-import { store } from "./store.js?v=20261202-47";
+} from "./data.js?v=20261203-49";
+import { iconPath } from "./icons.js?v=20261203-49";
+import { store } from "./store.js?v=20261203-49";
 
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
 const sleep = (milliseconds) => new Promise((resolve) => setTimeout(resolve, milliseconds));
 const BINDER_CACHE_TTL = 12000;
 const BINDER_CACHE_LIMIT = 6;
-const BINDER_PAGE_SIZE = 120;
-const CARD_ART_PRELOAD_TIMEOUT = 1200;
+const BINDER_PAGE_SIZE = window.matchMedia("(max-width: 720px)").matches
+  ? 60
+  : 120;
+const CARD_ART_PRELOAD_TIMEOUT = 700;
+const CARD_ART_RENDER_GRACE = 160;
+const AUDIO_MASTER_GAIN = 3.35;
 const afterNextPaint = () => new Promise((resolve) => {
   requestAnimationFrame(() => requestAnimationFrame(resolve));
 });
@@ -61,7 +65,7 @@ function audioOutput(context) {
   if (audioFx.output) return audioFx.output;
   const gain = context.createGain();
   const compressor = context.createDynamicsCompressor();
-  gain.gain.value = 2.35;
+  gain.gain.value = AUDIO_MASTER_GAIN;
   compressor.threshold.value = -12;
   compressor.knee.value = 16;
   compressor.ratio.value = 10;
@@ -306,6 +310,8 @@ const ui = {
   resultCardIndex: 0,
   resultViewedCards: new Set(),
   resultCeremonyPlayed: new Set(),
+  resultHoldPending: false,
+  resultPendingLevelReward: null,
   resultProgression: null,
   resultRevealTimer: null,
   resultRevealTimers: [],
@@ -547,7 +553,7 @@ const FORM_CODE_REGIONS = {
   hisui: "洗翠",
   paldea: "帕底亚"
 };
-const POKEMON_IMAGE_CACHE_VERSION = "original-3";
+const POKEMON_IMAGE_CACHE_VERSION = "thumb-4";
 
 function normalizeFormText(value) {
   return String(value || "")
@@ -622,10 +628,10 @@ function versionedPokemonImageUrl(value) {
   }
 }
 
-function pokemonImage(card) {
+function pokemonImage(card, { full = false } = {}) {
   const source = pokemonArtworkSource(card);
   return versionedPokemonImageUrl(
-    source?.thumbUrl || source?.url || ""
+    (full ? source?.url : source?.thumbUrl || source?.url) || ""
   );
 }
 
@@ -758,10 +764,10 @@ function revealTier(rarity) {
 }
 
 const RESULT_CEREMONIES = {
-  SSR: { theme: "gold", duration: 2750, cardDelay: 720 },
-  UR: { theme: "holo", duration: 2950, cardDelay: 840 },
-  XR: { theme: "holo", duration: 3300, cardDelay: 1020 },
-  PR: { theme: "prism", duration: 3550, cardDelay: 1140 }
+  SSR: { theme: "gold", duration: 3000, cardDelay: 720, holdReadyDelay: 2450 },
+  UR: { theme: "holo", duration: 3300, cardDelay: 840, holdReadyDelay: 2750 },
+  XR: { theme: "holo", duration: 3700, cardDelay: 1020, holdReadyDelay: 3150 },
+  PR: { theme: "prism", duration: 4050, cardDelay: 1140, holdReadyDelay: 3500 }
 };
 
 function resultCeremonyMeta(rarity) {
@@ -785,18 +791,36 @@ function clearResultCeremony() {
   clearTimeout(ui.resultRevealTimer);
   ui.resultRevealTimers.forEach((timer) => clearTimeout(timer));
   ui.resultRevealTimers = [];
+  ui.resultHoldPending = false;
   cancelResultDetails();
   const resultPage = $('[data-page="result"]');
-  resultPage?.classList.remove("is-revealing", "is-high-ceremony");
+  resultPage?.classList.remove(
+    "is-revealing",
+    "is-high-ceremony",
+    "is-ceremony-holding"
+  );
   const ceremony = $("#resultCeremony");
   if (ceremony) ceremony.className = "result-ceremony";
   const mount = $("#resultCardMount");
-  mount?.classList.remove("is-awaiting-ceremony", "is-card-live");
+  mount?.classList.remove(
+    "is-awaiting-ceremony",
+    "is-card-live",
+    "is-ceremony-holding"
+  );
   mount?.querySelector(".result-card-backface")?.remove();
   mount?.querySelector(".result-foil-skin")?.remove();
   mount?.querySelector(".result-twinkles")?.remove();
+  const holdHint = $("#resultCardHoldHint");
+  const holdSurface = $("#resultCardHoldSurface");
+  if (holdHint) holdHint.hidden = true;
+  if (holdSurface) holdSurface.hidden = true;
   const againButton = $("#againButton");
   if (againButton) againButton.disabled = false;
+  const pendingReward = ui.resultPendingLevelReward;
+  ui.resultPendingLevelReward = null;
+  if (pendingReward) {
+    scheduleLevelRewardPopup(pendingReward, 120);
+  }
 }
 
 function cancelResultDetails() {
@@ -1730,6 +1754,7 @@ function detailSection(card, options = {}) {
   const foilLabel = card.foil ? "闪光卡面" : "标准卡面";
   const artwork = cardArtworkMeta(card);
   const imageUrl = pokemonImage(card);
+  const fullImageUrl = pokemonImage(card, { full: true });
   const obtainedDate = card.obtainedAt && !Number.isNaN(new Date(card.obtainedAt).getTime())
     ? new Intl.DateTimeFormat("zh-CN", {
       year: "numeric",
@@ -1760,7 +1785,7 @@ function detailSection(card, options = {}) {
               ${imageUrl ? `
                 <button class="detail-portrait__image-button" type="button"
                   data-image-preview
-                  data-image-url="${escapeHtml(imageUrl)}"
+                  data-image-url="${escapeHtml(fullImageUrl)}"
                   data-image-title="${escapeHtml(cardDisplayName(card))}"
                   data-image-meta="${escapeHtml(`${dexLabel(card)} · ${cardFormLabel(card) || "默认形态"} · ${shinyLabel} · ${foilLabel}`)}"
                   data-image-pixelated="${pokemonImageIsPixelArt(card)}"
@@ -2443,6 +2468,101 @@ function showLevelRewardDialog(progression) {
   playSfx("level");
 }
 
+function resultCardCacheKey(card) {
+  return `${card.instanceId}:${card.favorite ? "favorite" : "standard"}`;
+}
+
+function resultCardNodeFor(card) {
+  const markupKey = resultCardCacheKey(card);
+  let cardNode = ui.resultCardNodeCache.get(markupKey);
+  if (cardNode) return cardNode;
+  const template = document.createElement("template");
+  template.innerHTML = cardMarkup(card, {
+    showArtworkGeneration: true,
+    static: true,
+    showFavorite: true
+  });
+  cardNode = template.content.firstElementChild;
+  hydrateIcons(cardNode);
+  ui.resultCardNodeCache.set(markupKey, cardNode);
+  return cardNode;
+}
+
+function prewarmResultCardNodes(cards) {
+  if (cards.length <= 1) return;
+  scheduleBackgroundTask(() => {
+    for (const card of cards.slice(1)) {
+      resultCardNodeFor(card);
+    }
+  }, 900);
+}
+
+function scheduleLevelRewardPopup(progression, delay) {
+  clearTimeout(ui.levelRewardTimer);
+  ui.levelRewardTimer = null;
+  if (!progression?.levelsGained || !progression.rewards?.length) return;
+  ui.levelRewardTimer = setTimeout(() => {
+    showLevelRewardDialog(progression);
+  }, Math.max(0, delay));
+}
+
+function finishResultReveal(card) {
+  if (ui.resultCards[ui.resultCardIndex]?.instanceId !== card.instanceId) {
+    return;
+  }
+  clearTimeout(ui.resultRevealTimer);
+  ui.resultRevealTimers.forEach((timer) => clearTimeout(timer));
+  ui.resultRevealTimers = [];
+  ui.resultHoldPending = false;
+
+  const resultPage = $('[data-page="result"]');
+  const ceremony = $("#resultCeremony");
+  const mount = $("#resultCardMount");
+  const holdHint = $("#resultCardHoldHint");
+  const holdSurface = $("#resultCardHoldSurface");
+  resultPage.classList.remove(
+    "is-revealing",
+    "is-high-ceremony",
+    "is-ceremony-holding"
+  );
+  ceremony.className = "result-ceremony";
+  mount.classList.remove(
+    "is-awaiting-ceremony",
+    "is-card-live",
+    "is-ceremony-holding"
+  );
+  mount.querySelectorAll(
+    ".result-card-backface, .result-foil-skin, .result-twinkles"
+  ).forEach((node) => node.remove());
+  if (holdHint) holdHint.hidden = true;
+  if (holdSurface) holdSurface.hidden = true;
+  $("#againButton").disabled = false;
+  renderResultPackCards();
+  scheduleResultDetails(card, { delay: 80 });
+
+  const pendingReward = ui.resultPendingLevelReward;
+  ui.resultPendingLevelReward = null;
+  if (pendingReward) {
+    scheduleLevelRewardPopup(pendingReward, 320);
+  }
+}
+
+function armHighRarityHold(card, ceremonyMeta) {
+  const holdHint = $("#resultCardHoldHint");
+  const holdSurface = $("#resultCardHoldSurface");
+  ui.resultRevealTimers.push(setTimeout(() => {
+    if (ui.resultCards[ui.resultCardIndex]?.instanceId !== card.instanceId) {
+      return;
+    }
+    ui.resultHoldPending = true;
+    $('[data-page="result"]').classList.add("is-ceremony-holding");
+    $("#resultCardMount").classList.add("is-ceremony-holding");
+    $("#resultCeremony").classList.add("is-holding");
+    if (holdHint) holdHint.hidden = false;
+    if (holdSurface) holdSurface.hidden = false;
+  }, ceremonyMeta.holdReadyDelay));
+}
+
 function renderResultCard(index, { animate = true } = {}) {
   const card = ui.resultCards[index];
   if (!card) return;
@@ -2477,21 +2597,9 @@ function renderResultCard(index, { animate = true } = {}) {
     && !reducedMotion
   );
   if (playCeremony) ui.resultCeremonyPlayed.add(card.instanceId);
-  const markupKey = `${card.instanceId}:${card.favorite ? "favorite" : "standard"}`;
   const mount = $("#resultCardMount");
   mount.querySelector(":scope > .collector-card")?.remove();
-  let cardNode = ui.resultCardNodeCache.get(markupKey);
-  if (!cardNode) {
-    const template = document.createElement("template");
-    template.innerHTML = cardMarkup(card, {
-      showArtworkGeneration: true,
-      static: true,
-      showFavorite: true
-    });
-    cardNode = template.content.firstElementChild;
-    hydrateIcons(cardNode);
-    ui.resultCardNodeCache.set(markupKey, cardNode);
-  }
+  const cardNode = resultCardNodeFor(card);
   mount.append(cardNode);
   if (playCeremony) {
     const ceremonyCardTemplate = document.createElement("template");
@@ -2548,19 +2656,14 @@ function renderResultCard(index, { animate = true } = {}) {
       $("#resultCardMount").classList.add("is-card-live");
       ceremony.classList.add("is-card-live");
     }, ceremonyMeta.cardDelay));
+    armHighRarityHold(card, ceremonyMeta);
   }
   navigate("result", { updateHash: false });
-  scheduleResultDetails(card, { delay: revealDuration });
-  ui.resultRevealTimer = setTimeout(() => {
-    resultPage.classList.remove("is-revealing", "is-high-ceremony");
-    $("#resultCardMount").classList.remove("is-awaiting-ceremony");
-    $("#resultCeremony").className = "result-ceremony";
-    $("#resultCardMount").querySelectorAll(
-      ".result-card-backface, .result-foil-skin, .result-twinkles"
-    ).forEach((node) => node.remove());
-    againButton.disabled = false;
-    renderResultPackCards();
-  }, revealDuration);
+  if (!playCeremony) {
+    ui.resultRevealTimer = setTimeout(() => {
+      finishResultReveal(card);
+    }, revealDuration);
+  }
 }
 
 function renderResult(cards, progression = null) {
@@ -2575,12 +2678,24 @@ function renderResult(cards, progression = null) {
   ui.resultCardIndex = 0;
   ui.resultViewedCards = new Set();
   ui.resultCeremonyPlayed = new Set();
+  ui.resultHoldPending = false;
+  ui.resultPendingLevelReward = null;
   ui.resultProgression = progression;
   renderResultCard(0);
+  prewarmResultCardNodes(resultCards);
   if (progression?.levelsGained && progression.rewards?.length) {
-    ui.levelRewardTimer = setTimeout(() => {
-      showLevelRewardDialog(progression);
-    }, resultRevealDuration(resultCards[0]) + 420);
+    const initialCeremony = Boolean(
+      resultCeremonyMeta(resultCards[0].rarity)
+      && !window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    );
+    if (initialCeremony) {
+      ui.resultPendingLevelReward = progression;
+    } else {
+      scheduleLevelRewardPopup(
+        progression,
+        resultRevealDuration(resultCards[0]) + 420
+      );
+    }
   }
 }
 
@@ -2636,7 +2751,10 @@ async function performDraw({ preserveTear = false } = {}) {
     )[0];
     await Promise.all([
       openingPromise,
-      artworkPreloads[0] || Promise.resolve(),
+      Promise.race([
+        artworkPreloads[0] || Promise.resolve(),
+        sleep(CARD_ART_RENDER_GRACE)
+      ])
     ]);
     packObject.classList.remove("is-opening");
     renderResult(cards, payload.progression);
@@ -2812,7 +2930,7 @@ function showInfoDialog(kind) {
           <div><span>普通随机</span><strong>985</strong></div>
           <div><span>活动记录</span><strong>1,416</strong></div>
         </div>
-        <p>普通宝可梦在抽中后会随机生成等级、六项个体值、合计 510 的努力值、性格、种族特性、异色与闪光卡面；传说与幻兽使用每项至少 24 的精英样本，并以 4V、5V、6V 分布结算稀有度；活动赠送保留来源固定数据。</p>
+        <p>普通宝可梦在抽中后会随机生成等级、六项个体值、0-510 的努力值总量、性格、种族特性、异色与闪光卡面；传说与幻兽使用每项至少 24 的精英样本，并以 4V、5V、6V 分布结算稀有度；活动赠送保留来源固定数据。</p>
         <p>基础卡包始终可以开启。其他卡包来自等级奖励、固定稀有里程碑与每 5 分钟刷新的免费补给站。</p>
         <p class="dialog-source">来源站点：${escapeHtml(store.state.bootstrap.source.site)}。宝可梦图片从百科页面解析，经本地代理按需缓存，不使用自绘替代图。</p>
       </div>
@@ -2836,7 +2954,7 @@ function showInfoDialog(kind) {
             `;
           }).join("")}
         </div>
-        <p>等级范围 ${randomPolicy.level.minimum}-${randomPolicy.level.maximum}；六项个体值各自 ${randomPolicy.individualValues.minimumPerStat}-${randomPolicy.individualValues.maximumPerStat}；六项努力值合计 ${randomPolicy.effortValues.total}，单项最多 ${randomPolicy.effortValues.maximumPerStat}；性格和特性均从该宝可梦可用数据中随机选择。</p>
+        <p>等级范围 ${randomPolicy.level.minimum}-${randomPolicy.level.maximum}；六项个体值各自 ${randomPolicy.individualValues.minimumPerStat}-${randomPolicy.individualValues.maximumPerStat}；六项努力值合计 ${randomPolicy.effortValues.minimumTotal}-${randomPolicy.effortValues.maximumTotal}，单项最多 ${randomPolicy.effortValues.maximumPerStat}；性格和特性均从该宝可梦可用数据中随机选择。</p>
         <p>HP 能力值 = ⌊(种族值 × 2 + 个体值 + ⌊努力值 ÷ 4⌋) × 等级 ÷ 100⌋ + 10 + 等级；其他能力值 = (⌊(种族值 × 2 + 个体值 + ⌊努力值 ÷ 4⌋) × 等级 ÷ 100⌋ + 5) × 性格修正。</p>
         <p>活动固定卡显示 EVENT 分类，其来源没有公开的 IV/EV 会保持未知；Champions 的 ST 字段按能力点原样保存。活动赠送不生成异色，闪光卡面单独判定。</p>
         <div class="xp-rule-list">
@@ -3252,6 +3370,20 @@ function setupEvents() {
     if (resultCardButton) {
       if ($("#againButton").disabled) return;
       renderResultCard(Number(resultCardButton.dataset.resultCard));
+      return;
+    }
+    if (
+      ui.resultHoldPending
+      && event.target.closest("[data-complete-ceremony]")
+    ) {
+      finishResultReveal(activeResultCard());
+      return;
+    }
+    if (
+      ui.resultHoldPending
+      && event.target.closest("#resultCardStage")
+    ) {
+      finishResultReveal(activeResultCard());
       return;
     }
     const detailFavoriteButton = event.target.closest("[data-favorite-toggle]");

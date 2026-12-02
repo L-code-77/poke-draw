@@ -319,6 +319,17 @@ def rarity_rank(code: str | None) -> float | None:
     return float(RARITY_META[code]["rank"])
 
 
+def stable_legacy_effort_value_total(instance_id: str) -> int:
+    """Pick a repeatable non-full EV budget for one-time card migrations."""
+    policy = RANDOM_SPECIMEN_POLICY["effortValues"]
+    minimum = int(policy["minimumTotal"])
+    maximum = int(policy["maximumTotal"])
+    step = int(policy.get("remainder", 2))
+    choices = ((maximum - minimum) // step) + 1
+    digest = hashlib.sha256(str(instance_id).encode("utf-8")).digest()
+    return minimum + (int.from_bytes(digest[:4], "big") % choices) * step
+
+
 def collection_search_text(card: dict[str, Any]) -> str:
     """Build the searchable label index shown throughout the binder."""
     names = card.get("names") or {}
@@ -666,6 +677,7 @@ class AppData:
         )
         if source_image:
             proxy_url = f"/api/pokemon-images/{species['speciesId']}"
+            thumb_proxy_url = f"{proxy_url}?size=thumb"
             image = {
                 **{
                     key: value
@@ -675,7 +687,7 @@ class AppData:
                 "sourceUrl": source_image.get("url"),
                 "sourceThumbUrl": source_image.get("thumbUrl"),
                 "url": proxy_url,
-                "thumbUrl": proxy_url,
+                "thumbUrl": thumb_proxy_url,
             }
             home_source = (
                 artwork.get("normal")
@@ -696,7 +708,7 @@ class AppData:
                     "sourceUrl": home_source.get("url"),
                     "sourceThumbUrl": home_source.get("thumbUrl"),
                     "url": home_proxy_url,
-                    "thumbUrl": home_proxy_url,
+                    "thumbUrl": f"{home_proxy_url}&size=thumb",
                 }
             shiny_source = (
                 artwork.get("shiny")
@@ -717,7 +729,7 @@ class AppData:
                     "sourceUrl": shiny_source.get("url"),
                     "sourceThumbUrl": shiny_source.get("thumbUrl"),
                     "url": shiny_proxy_url,
-                    "thumbUrl": shiny_proxy_url,
+                    "thumbUrl": f"{shiny_proxy_url}&size=thumb",
                 }
         names = {
             language: clean_text(value) or value
@@ -794,6 +806,7 @@ class PokemonImageProxy:
     """Cache 52poke artwork variants behind a same-origin endpoint."""
 
     BASE_VARIANTS = {"artwork", "home", "shiny"}
+    SIZES = {"original", "thumb"}
     CACHE_VERSION = "original-images-v3"
     CONTENT_TYPES = {
         "image/avif": ".avif",
@@ -814,6 +827,9 @@ class PokemonImageProxy:
             or variant.startswith("art-")
             or variant.startswith("art-shiny-")
         )
+
+    def valid_size(self, size: str) -> bool:
+        return size in self.SIZES
 
     def _source(self, species_id: str, variant: str) -> dict[str, Any]:
         if not self.valid_variant(variant):
@@ -847,9 +863,15 @@ class PokemonImageProxy:
             raise LookupError("宝可梦图片版本不存在")
         return source
 
-    def _cache_stem(self, species_id: str, variant: str) -> str:
+    def _cache_stem(
+        self,
+        species_id: str,
+        variant: str,
+        size: str,
+    ) -> str:
         source = self._source(species_id, variant)
-        source_url = source.get("url") or source.get("thumbUrl") or variant
+        upstreams = self._upstream_urls(source, size)
+        source_url = upstreams[0] if upstreams else variant
         source_token = hashlib.sha1(
             str(source_url).encode("utf-8")
         ).hexdigest()[:10]
@@ -859,25 +881,33 @@ class PokemonImageProxy:
             variant,
         ).strip("-")[:96]
         return (
-            f"{species_id}-{variant_token}-{source_token}-"
+            f"{species_id}-{variant_token}-{size}-{source_token}-"
             f"{self.CACHE_VERSION}"
         )
 
-    def _cached_path(self, species_id: str, variant: str) -> Path | None:
-        stem = self._cache_stem(species_id, variant)
+    def _cached_path(
+        self,
+        species_id: str,
+        variant: str,
+        size: str,
+    ) -> Path | None:
+        stem = self._cache_stem(species_id, variant, size)
         for extension in dict.fromkeys(self.CONTENT_TYPES.values()):
             path = self.cache_dir / f"{stem}{extension}"
             if path.is_file():
                 return path
         return None
 
-    @lru_cache(maxsize=256)
+    @lru_cache(maxsize=96)
     def read(
         self,
         species_id: str,
         variant: str = "artwork",
+        size: str = "original",
     ) -> tuple[bytes, str]:
-        cached = self._cached_path(species_id, variant)
+        if not self.valid_size(size):
+            raise LookupError("宝可梦图片尺寸不存在")
+        cached = self._cached_path(species_id, variant, size)
         if cached:
             content_type = next(
                 (
@@ -890,7 +920,7 @@ class PokemonImageProxy:
             return cached.read_bytes(), content_type
 
         source = self._source(species_id, variant)
-        upstreams = self._upstream_urls(source)
+        upstreams = self._upstream_urls(source, size)
         body = b""
         content_type = ""
         last_error: Exception | None = None
@@ -941,7 +971,7 @@ class PokemonImageProxy:
         extension = self.CONTENT_TYPES.get(content_type)
         if not extension or not body:
             raise RuntimeError("52poke 返回了无效的图片内容")
-        stem = self._cache_stem(species_id, variant)
+        stem = self._cache_stem(species_id, variant, size)
         cache_path = self.cache_dir / f"{stem}{extension}"
         temporary_path = self.cache_dir / (
             f"{stem}-{uuid.uuid4().hex}{extension}.tmp"
@@ -951,14 +981,24 @@ class PokemonImageProxy:
         return body, content_type
 
     @staticmethod
-    def _upstream_urls(source: dict[str, Any]) -> list[str]:
-        return list(
-            dict.fromkeys(
-                value
-                for value in (source.get("url"), source.get("thumbUrl"))
-                if value
-            )
+    def _upstream_urls(
+        source: dict[str, Any],
+        size: str = "original",
+    ) -> list[str]:
+        original = source.get("url")
+        thumbnail = source.get("thumbUrl")
+        width = source.get("width")
+        thumb_is_smaller = bool(
+            thumbnail
+            and thumbnail != original
+            and (not isinstance(width, (int, float)) or width > 700)
         )
+        values = (
+            (thumbnail, original)
+            if size == "thumb" and thumb_is_smaller
+            else (original, thumbnail)
+        )
+        return list(dict.fromkeys(value for value in values if value))
 
 
 class GameDatabase:
@@ -1181,7 +1221,12 @@ class GameDatabase:
                 continue
             try:
                 level = int(card["level"])
-                evs = normalize_effort_values(card["evs"])
+                evs = normalize_effort_values(
+                    card["evs"],
+                    total=stable_legacy_effort_value_total(
+                        row["instance_id"]
+                    ),
+                )
                 base_stats = (
                     card.get("baseStats")
                     or self.app_data.base_stats_for(card["speciesId"])
@@ -2974,16 +3019,23 @@ def create_app(
     @app.get("/api/pokemon-images/<species_id>")
     def api_pokemon_image(species_id: str) -> Any:
         variant = request.args.get("variant", default="artwork")
+        size = request.args.get("size", default="original")
         if not image_proxy.valid_variant(variant):
             return jsonify(
                 {"error": "宝可梦图片版本不存在", "code": "not_found"}
             ), 404
+        if not image_proxy.valid_size(size):
+            return jsonify(
+                {"error": "宝可梦图片尺寸不存在", "code": "not_found"}
+            ), 404
         try:
-            body, content_type = image_proxy.read(species_id, variant)
+            body, content_type = image_proxy.read(species_id, variant, size)
         except RuntimeError as error:
             return jsonify({"error": str(error), "code": "image_unavailable"}), 502
         response = Response(body, mimetype=content_type)
-        response.headers["Cache-Control"] = "public, max-age=604800, immutable"
+        response.headers["Cache-Control"] = (
+            "public, max-age=31536000, immutable"
+        )
         response.headers["X-Content-Type-Options"] = "nosniff"
         return response
 

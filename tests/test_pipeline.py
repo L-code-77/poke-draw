@@ -513,7 +513,11 @@ class WikitextParserTests(unittest.TestCase):
         self.assertGreaterEqual(specimen["level"], 36)
         self.assertLessEqual(specimen["level"], 100)
         self.assertTrue(all(0 <= value <= 31 for value in specimen["ivs"].values()))
-        self.assertEqual(sum(specimen["evs"].values()), 510)
+        self.assertLessEqual(sum(specimen["evs"].values()), 510)
+        self.assertEqual(
+            specimen["evTotal"],
+            sum(specimen["evs"].values()),
+        )
         self.assertTrue(all(0 <= value <= 252 for value in specimen["evs"].values()))
         self.assertTrue(all(value % 4 in {0, 2} for value in specimen["evs"].values()))
         self.assertIn(specimen["rarity"], {band["code"] for band in RARITY_BANDS})
@@ -567,15 +571,20 @@ class WikitextParserTests(unittest.TestCase):
         self.assertGreater(rates["final"], rates["middle"])
         self.assertGreater(averages["final"], averages["first"])
 
-    def test_effort_values_always_total_exactly_510(self) -> None:
-        self.assertEqual(
-            RANDOM_SPECIMEN_POLICY["effortValues"]["total"],
-            510,
-        )
+    def test_effort_values_vary_within_the_game_cap(self) -> None:
+        policy = RANDOM_SPECIMEN_POLICY["effortValues"]
+        self.assertEqual(policy["minimumTotal"], 0)
+        self.assertEqual(policy["maximumTotal"], 510)
+        totals = set()
         for seed in range(256):
             evs = random_effort_values(random.Random(seed))
-            self.assertEqual(sum(evs.values()), 510)
+            total = sum(evs.values())
+            totals.add(total)
+            self.assertGreaterEqual(total, policy["minimumTotal"])
+            self.assertLessEqual(total, policy["maximumTotal"])
             self.assertTrue(all(0 <= value <= 252 for value in evs.values()))
+        self.assertGreater(len(totals), 1)
+        self.assertTrue(any(total < 510 for total in totals))
 
         legacy = {
             "hp": 84,
@@ -585,7 +594,7 @@ class WikitextParserTests(unittest.TestCase):
             "specialDefense": 84,
             "speed": 84,
         }
-        normalized = normalize_effort_values(legacy)
+        normalized = normalize_effort_values(legacy, total=510)
         self.assertEqual(sum(normalized.values()), 510)
         self.assertEqual(normalized, normalize_effort_values(normalized))
 
@@ -670,6 +679,7 @@ class WikitextParserTests(unittest.TestCase):
             "speed": 130,
         }
         allocations = set()
+        totals = set()
         for seed in range(40):
             specimen = generate_high_iv_specimen(
                 base_stats,
@@ -678,10 +688,15 @@ class WikitextParserTests(unittest.TestCase):
             )
             allocation = tuple(specimen["evs"][key] for key in specimen["evs"])
             allocations.add(allocation)
-            self.assertEqual(specimen["evTotal"], 510)
-            self.assertEqual(sum(specimen["evs"].values()), 510)
+            totals.add(specimen["evTotal"])
+            self.assertLessEqual(specimen["evTotal"], 510)
+            self.assertEqual(
+                sum(specimen["evs"].values()),
+                specimen["evTotal"],
+            )
             self.assertTrue(all(0 <= value <= 252 for value in specimen["evs"].values()))
         self.assertGreater(len(allocations), 1)
+        self.assertGreater(len(totals), 1)
 
     def test_perfect_iv_count_does_not_change_a_shared_score_band(
         self,

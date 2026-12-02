@@ -109,14 +109,15 @@ RARITY_BANDS = (
 )
 
 RARITY_POLICY = {
-    "version": "potential-base-stat-v4",
+    "version": "potential-base-stat-v5",
     "description": (
         "Level, species base-stat total, individual values, effort values, "
         "computed final stats, shiny coloring, and foil card finish produce a "
         "0-100 potential score. Higher base-stat totals add score directly, "
         "perfect IV count contributes through the IV component, and shiny/foil "
         "variants add score instead of changing the final rarity band. Every "
-        "newly generated random specimen uses exactly 510 effort-value points. "
+        "newly generated random specimen receives a varying effort-value total "
+        "between 0 and 510. "
         "Mega Evolution and family-specific balance rules are score modifiers, "
         "so the displayed score and rarity band always match."
     ),
@@ -225,11 +226,12 @@ RANDOM_SPECIMEN_POLICY = {
         "distribution": "uniform-independent",
     },
     "effortValues": {
-        "total": 510,
+        "minimumTotal": 0,
+        "maximumTotal": 510,
         "allocationStep": 4,
         "remainder": 2,
         "maximumPerStat": 252,
-        "distribution": "random-exact-total",
+        "distribution": "uniform-even-total",
     },
     "nature": "random-from-standard-25",
     "ability": "random-from-species-ability-pool",
@@ -247,8 +249,9 @@ ELITE_TEMPLATE_POLICY = {
     "effortValues": {key: 85 for key in STAT_KEYS},
     "description": (
         "Legendary and mythical card-pool entries store level bands. Every "
-        "live draw generates a fresh 510-point effort-value allocation, IVs, "
-        "nature, ability, final stats, variants, and final rarity."
+        "live draw generates a fresh effort-value allocation with a random "
+        "total up to 510 points, IVs, nature, ability, final stats, variants, "
+        "and final rarity."
     ),
 }
 
@@ -267,9 +270,9 @@ HIGH_IV_SPECIMEN_POLICY = {
     "description": (
         "Legendary and mythical draws use a fresh high-IV specimen. Every "
         "stat is at least 24, with four to six perfect IVs selected per draw. "
-        "Effort values are allocated randomly to exactly 510 points. Perfect "
-        "IVs contribute through the score formula but never apply a rarity "
-        "cap or allowance."
+        "Effort values use a random total up to 510 points. Perfect IVs "
+        "contribute through the score formula but never apply a rarity cap or "
+        "allowance."
     ),
 }
 
@@ -380,9 +383,16 @@ def roll_finish_variants(
 
 
 def random_effort_values(rng: random.Random) -> dict[str, int]:
-    total = int(RANDOM_SPECIMEN_POLICY["effortValues"]["total"])
-    maximum = int(RANDOM_SPECIMEN_POLICY["effortValues"]["maximumPerStat"])
-    step = int(RANDOM_SPECIMEN_POLICY["effortValues"]["allocationStep"])
+    policy = RANDOM_SPECIMEN_POLICY["effortValues"]
+    minimum_total = int(policy["minimumTotal"])
+    maximum_total = int(policy["maximumTotal"])
+    maximum = int(policy["maximumPerStat"])
+    step = int(policy["allocationStep"])
+    total_step = int(policy.get("remainder", 2))
+    total_choices = (
+        (maximum_total - minimum_total) // total_step
+    ) + 1
+    total = minimum_total + rng.randrange(total_choices) * total_step
     values = {key: 0 for key in STAT_KEYS}
     remaining = total
     while remaining >= step:
@@ -407,12 +417,17 @@ def random_effort_values(rng: random.Random) -> dict[str, int]:
 def normalize_effort_values(
     values: dict[str, Any],
     *,
-    total: int = 510,
+    total: int | None = None,
 ) -> dict[str, int]:
     """Preserve legal EVs where possible and normalize their total."""
     normalized = validate_stat_map(values, "evs")
     maximum = int(RANDOM_SPECIMEN_POLICY["effortValues"]["maximumPerStat"])
-    if not 0 <= total <= 510:
+    maximum_total = int(
+        RANDOM_SPECIMEN_POLICY["effortValues"]["maximumTotal"]
+    )
+    if total is None:
+        total = min(sum(normalized.values()), maximum_total)
+    if not 0 <= total <= maximum_total:
         raise ValueError("EV total must be between 0 and 510")
     if any(value < 0 or value > maximum for value in normalized.values()):
         raise ValueError(f"evs values must be between 0 and {maximum}")
