@@ -420,6 +420,7 @@ const FORM_CODE_REGIONS = {
   hisui: "洗翠",
   paldea: "帕底亚"
 };
+const POKEMON_IMAGE_CACHE_VERSION = "original-2";
 
 function normalizeFormText(value) {
   return String(value || "")
@@ -459,14 +460,47 @@ function cardDisplayName(card) {
   return formLabel ? `${cardName(card)}（${formLabel}）` : cardName(card);
 }
 
+function pokemonArtworkSource(card) {
+  if (card?.shiny && card?.shinyImage) return card.shinyImage;
+  return card?.homeImage || card?.image || null;
+}
+
+function versionedPokemonImageUrl(value) {
+  const raw = String(value || "").trim();
+  if (!raw) return "";
+  try {
+    const url = new URL(raw, window.location.href);
+    if (
+      url.origin !== window.location.origin
+      || !url.pathname.startsWith("/api/pokemon-images/")
+    ) {
+      return raw;
+    }
+    if (!url.searchParams.has("v")) {
+      url.searchParams.set("v", POKEMON_IMAGE_CACHE_VERSION);
+    }
+    return `${url.pathname}${url.search}${url.hash}`;
+  } catch {
+    return raw;
+  }
+}
+
 function pokemonImage(card) {
-  if (card?.shiny && card?.shinyImage) {
-    return card.shinyImage.thumbUrl || card.shinyImage.url || "";
-  }
-  if (card?.homeImage) {
-    return card.homeImage.thumbUrl || card.homeImage.url || "";
-  }
-  return card?.image?.thumbUrl || card?.image?.url || "";
+  const source = pokemonArtworkSource(card);
+  return versionedPokemonImageUrl(
+    source?.thumbUrl || source?.url || ""
+  );
+}
+
+function pokemonImageIsPixelArt(card) {
+  const source = pokemonArtworkSource(card);
+  const sourceType = String(source?.source || "").toLowerCase();
+  const gallery = String(source?.gallery || "");
+  return sourceType.includes("sprite") || /游戏形象|游戏精灵/.test(gallery);
+}
+
+function pokemonImageClassName(card, baseClass) {
+  return `${baseClass}${pokemonImageIsPixelArt(card) ? " is-pixel-art" : ""}`;
 }
 
 function cardArtworkMeta(card) {
@@ -564,7 +598,7 @@ function packCoverMarkup(pack, variant = "stage") {
     inner = `
       <span class="pack-cover__halo" aria-hidden="true"></span>
       ${coverUrl ? `
-        <img class="pack-cover__mascot" src="${escapeHtml(coverUrl)}"
+        <img class="${pokemonImageClassName(pack.cover, "pack-cover__mascot")}" src="${escapeHtml(coverUrl)}"
           alt="" data-pokemon-image loading="${["market", "tray"].includes(variant) ? "lazy" : "eager"}"
           decoding="async">
       ` : ""}
@@ -760,7 +794,7 @@ function cardMarkup(card, options = {}) {
         : "活动记录";
   const imageUrl = pokemonImage(card);
   const imageMarkup = imageUrl
-    ? `<img class="card-photo" src="${escapeHtml(imageUrl)}"
+    ? `<img class="${pokemonImageClassName(card, "card-photo")}" src="${escapeHtml(imageUrl)}"
         alt="${escapeHtml(cardName(card))}${card.shiny && card.shinyImage ? "异色" : ""}官方形象" data-pokemon-image
         loading="${mini ? "lazy" : "eager"}" decoding="async">`
     : "";
@@ -1127,8 +1161,9 @@ function detailSection(card, options = {}) {
                   data-image-url="${escapeHtml(imageUrl)}"
                   data-image-title="${escapeHtml(cardDisplayName(card))}"
                   data-image-meta="${escapeHtml(`${dexLabel(card)} · ${cardFormLabel(card) || "默认形态"} · ${shinyLabel} · ${foilLabel}`)}"
+                  data-image-pixelated="${pokemonImageIsPixelArt(card)}"
                   aria-label="查看${escapeHtml(cardDisplayName(card))}大图">
-                  <img class="detail-portrait__image" src="${escapeHtml(imageUrl)}"
+                  <img class="${pokemonImageClassName(card, "detail-portrait__image")}" src="${escapeHtml(imageUrl)}"
                     alt="${escapeHtml(cardDisplayName(card))}${card.shiny && card.shinyImage ? "异色" : ""}官方形象" data-pokemon-image loading="eager" decoding="async">
                   <span class="detail-portrait__zoom" aria-hidden="true">
                     <span data-icon="search"></span>
@@ -1582,7 +1617,7 @@ function resultPackCardsMarkup(cards, activeIndex) {
             aria-pressed="${active}">
             <span class="result-pack-card__art">
               ${viewed && imageUrl
-                ? `<img src="${escapeHtml(imageUrl)}" alt="" data-pokemon-image loading="eager" decoding="async">`
+                ? `<img class="${pokemonImageIsPixelArt(card) ? "is-pixel-art" : ""}" src="${escapeHtml(imageUrl)}" alt="" data-pokemon-image loading="eager" decoding="async">`
                 : `<span class="result-pack-card__back"><b>?</b><small>SEALED</small></span>`}
               <i>${viewed ? escapeHtml(card.rarity) : "?"}</i>
             </span>
@@ -2088,16 +2123,69 @@ function openImagePreview(button) {
   const image = $("#imagePreviewImage");
   const title = $("#imagePreviewTitle");
   const meta = $("#imagePreviewMeta");
+  const syncLayout = () => {
+    if (!image.naturalWidth || !image.naturalHeight) return;
+    const ratio = image.naturalWidth / image.naturalHeight;
+    const stage = image.closest(".image-preview-dialog__stage");
+    const head = dialog.querySelector(".image-preview-dialog__head");
+    const stageStyle = getComputedStyle(stage);
+    const horizontalPadding = (
+      Number.parseFloat(stageStyle.paddingLeft)
+      + Number.parseFloat(stageStyle.paddingRight)
+    );
+    const verticalPadding = (
+      Number.parseFloat(stageStyle.paddingTop)
+      + Number.parseFloat(stageStyle.paddingBottom)
+    );
+    const availableWidth = Math.max(
+      1,
+      stage.clientWidth - horizontalPadding
+    );
+    const availableHeight = Math.max(
+      120,
+      Math.min(
+        760,
+        window.innerHeight - head.getBoundingClientRect().height - 32
+      ) - verticalPadding
+    );
+    const width = Math.min(availableWidth, availableHeight * ratio);
+    const height = width / ratio;
+    dialog.style.setProperty("--image-preview-aspect", String(ratio));
+    dialog.style.setProperty("--image-preview-width", `${width}px`);
+    dialog.style.setProperty("--image-preview-height", `${height}px`);
+    dialog.dataset.imageShape = ratio > 1.08
+      ? "landscape"
+      : ratio < 0.92
+        ? "portrait"
+        : "square";
+  };
   title.textContent = button.dataset.imageTitle || "宝可梦形象";
   meta.textContent = button.dataset.imageMeta || "";
   image.alt = button.dataset.imageTitle || "宝可梦大图";
+  image.onload = syncLayout;
+  image.classList.toggle(
+    "is-pixel-art",
+    button.dataset.imagePixelated === "true"
+  );
+  dialog.style.removeProperty("--image-preview-aspect");
+  dialog.style.removeProperty("--image-preview-width");
+  dialog.style.removeProperty("--image-preview-height");
+  delete dialog.dataset.imageShape;
   image.src = button.dataset.imageUrl || "";
   image.hidden = false;
   dialog.classList.remove("image-failed");
   if (!dialog.open) dialog.showModal();
+  if (image.complete) requestAnimationFrame(syncLayout);
 }
 
 function setupEvents() {
+  window.addEventListener("resize", () => {
+    const dialog = $("#imagePreviewDialog");
+    const image = $("#imagePreviewImage");
+    if (!dialog.open || !image.naturalWidth || !image.naturalHeight) return;
+    requestAnimationFrame(() => image.onload?.());
+  });
+
   document.addEventListener("click", (event) => {
     const routeButton = event.target.closest("[data-route]");
     if (routeButton) {

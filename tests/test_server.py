@@ -268,6 +268,15 @@ class ServerApiTests(unittest.TestCase):
             )
         )
 
+    def test_image_proxy_prefers_the_original_sprite_over_upscaled_thumb(self) -> None:
+        image_proxy = self.app.extensions["image_proxy"]
+        source = image_proxy._source("totodile", "art-gen-2-2g")
+        self.assertEqual(
+            image_proxy._upstream_urls(source),
+            [source["url"], source["thumbUrl"]],
+        )
+        self.assertTrue(source["url"].endswith("Spr_2g_158.png"))
+
     def test_shiny_image_endpoint_uses_independent_variant(self) -> None:
         image_proxy = self.app.extensions["image_proxy"]
         with patch.object(

@@ -602,6 +602,7 @@ class PokemonImageProxy:
     """Cache 52poke artwork variants behind a same-origin endpoint."""
 
     BASE_VARIANTS = {"artwork", "home", "shiny"}
+    CACHE_VERSION = "original-images-v2"
     CONTENT_TYPES = {
         "image/avif": ".avif",
         "image/gif": ".gif",
@@ -665,7 +666,10 @@ class PokemonImageProxy:
             "-",
             variant,
         ).strip("-")[:96]
-        return f"{species_id}-{variant_token}-{source_token}"
+        return (
+            f"{species_id}-{variant_token}-{source_token}-"
+            f"{self.CACHE_VERSION}"
+        )
 
     def _cached_path(self, species_id: str, variant: str) -> Path | None:
         stem = self._cache_stem(species_id, variant)
@@ -694,13 +698,7 @@ class PokemonImageProxy:
             return cached.read_bytes(), content_type
 
         source = self._source(species_id, variant)
-        upstreams = list(
-            dict.fromkeys(
-                value
-                for value in (source.get("thumbUrl"), source.get("url"))
-                if value
-            )
-        )
+        upstreams = self._upstream_urls(source)
         body = b""
         content_type = ""
         last_error: Exception | None = None
@@ -759,6 +757,16 @@ class PokemonImageProxy:
         temporary_path.write_bytes(body)
         temporary_path.replace(cache_path)
         return body, content_type
+
+    @staticmethod
+    def _upstream_urls(source: dict[str, Any]) -> list[str]:
+        return list(
+            dict.fromkeys(
+                value
+                for value in (source.get("url"), source.get("thumbUrl"))
+                if value
+            )
+        )
 
 
 class GameDatabase:

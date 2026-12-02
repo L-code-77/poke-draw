@@ -5308,6 +5308,12 @@ body[data-active-route="result"] .mobile-dock {
   filter: drop-shadow(0 8px 8px rgba(50, 41, 31, .2));
 }
 
+[data-pokemon-image].is-pixel-art,
+.image-preview-dialog__stage img.is-pixel-art {
+  image-rendering: crisp-edges;
+  image-rendering: pixelated;
+}
+
 .detail-portrait__image-button {
   position: absolute;
   inset: 0;
@@ -5358,8 +5364,8 @@ body[data-active-route="result"] .mobile-dock {
 .image-preview-dialog {
   width: min(1040px, calc(100vw - 28px));
   max-width: none;
-  height: min(860px, calc(100dvh - 28px));
-  max-height: none;
+  height: auto;
+  max-height: calc(100dvh - 28px);
   overflow: hidden;
   border-radius: 14px;
   background:
@@ -5369,7 +5375,7 @@ body[data-active-route="result"] .mobile-dock {
 
 .image-preview-dialog[open] {
   display: grid;
-  grid-template-rows: auto minmax(0, 1fr);
+  grid-template-rows: auto auto;
 }
 
 .image-preview-dialog::backdrop {
@@ -5424,8 +5430,10 @@ body[data-active-route="result"] .mobile-dock {
 .image-preview-dialog__stage img {
   position: relative;
   z-index: 1;
-  width: 100%;
-  height: 100%;
+  width: var(--image-preview-width, auto);
+  height: var(--image-preview-height, auto);
+  max-width: 100%;
+  max-height: calc(100dvh - 100px);
   object-fit: contain;
   filter: drop-shadow(0 22px 24px rgba(49, 39, 29, .2));
 }
@@ -5934,8 +5942,13 @@ body[data-active-route="result"] .mobile-dock {
 @media (max-width: 720px) {
   .image-preview-dialog {
     width: calc(100vw - 12px);
-    height: calc(100dvh - 12px);
+    height: fit-content;
+    max-height: calc(100dvh - 12px);
     border-radius: 10px;
+  }
+
+  .image-preview-dialog[open] {
+    grid-template-rows: auto auto;
   }
 
   .image-preview-dialog__head {
@@ -5948,7 +5961,17 @@ body[data-active-route="result"] .mobile-dock {
   }
 
   .image-preview-dialog__stage {
-    padding: 8px;
+    width: 100%;
+    max-height: none;
+    padding: 10px;
+  }
+
+  .image-preview-dialog__stage::before {
+    width: min(74%, 300px);
+  }
+
+  .image-preview-dialog__stage img {
+    max-height: calc(100dvh - 92px);
   }
 
   .card-dialog {
