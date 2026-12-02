@@ -414,6 +414,51 @@ function cardName(card) {
   return card.name || card.names?.zh || "未知宝可梦";
 }
 
+const FORM_CODE_REGIONS = {
+  alola: "阿罗拉",
+  galar: "伽勒尔",
+  hisui: "洗翠",
+  paldea: "帕底亚"
+};
+
+function normalizeFormText(value) {
+  return String(value || "")
+    .trim()
+    .replace(/亞/g, "亚")
+    .replace(/羅/g, "罗")
+    .replace(/爾/g, "尔")
+    .replace(/歐/g, "欧")
+    .replace(/鎧/g, "铠")
+    .replace(/島/g, "岛")
+    .replace(/樣子/g, "样子")
+    .replace(/\s+/g, " ");
+}
+
+function cardFormLabel(card) {
+  const formCode = normalizeFormText(card?.formCode);
+  const form = normalizeFormText(card?.form);
+  if (!formCode || formCode === "default" || !form || form === "默认") {
+    return "";
+  }
+  const formRegion = normalizeFormText(
+    card?.formRegion || FORM_CODE_REGIONS[formCode]
+  );
+  if (!formRegion) return form;
+  const detail = form
+    .replace(formRegion, "")
+    .replace(/^的?样子$/, "")
+    .replace(/^[（(](.+?)[）)]$/, "$1")
+    .replace(/^一般形态$/, "")
+    .trim();
+  const regionalDetail = detail ? `（${detail}）` : "";
+  return `${formRegion}的样子${regionalDetail}`;
+}
+
+function cardDisplayName(card) {
+  const formLabel = cardFormLabel(card);
+  return formLabel ? `${cardName(card)}（${formLabel}）` : cardName(card);
+}
+
 function pokemonImage(card) {
   if (card?.shiny && card?.shinyImage) {
     return card.shinyImage.thumbUrl || card.shinyImage.url || "";
@@ -747,7 +792,7 @@ function cardMarkup(card, options = {}) {
             <small>${escapeHtml(card.names?.en || "")}</small>
             <strong>${escapeHtml(cardName(card))}</strong>
           </span>
-          <span class="card-form">${escapeHtml(card.form && card.form !== "默认" ? card.form : card.region || "")}</span>
+          <span class="card-form">${escapeHtml(cardFormLabel(card) || card.region || "")}</span>
         </span>
         <span class="card-tags">${typeBadges(card)}</span>
         <span class="card-companion-line">
@@ -1080,11 +1125,11 @@ function detailSection(card, options = {}) {
                 <button class="detail-portrait__image-button" type="button"
                   data-image-preview
                   data-image-url="${escapeHtml(imageUrl)}"
-                  data-image-title="${escapeHtml(cardName(card))}"
-                  data-image-meta="${escapeHtml(`${dexLabel(card)} · ${shinyLabel} · ${foilLabel}`)}"
-                  aria-label="查看${escapeHtml(cardName(card))}大图">
+                  data-image-title="${escapeHtml(cardDisplayName(card))}"
+                  data-image-meta="${escapeHtml(`${dexLabel(card)} · ${cardFormLabel(card) || "默认形态"} · ${shinyLabel} · ${foilLabel}`)}"
+                  aria-label="查看${escapeHtml(cardDisplayName(card))}大图">
                   <img class="detail-portrait__image" src="${escapeHtml(imageUrl)}"
-                    alt="${escapeHtml(cardName(card))}${card.shiny && card.shinyImage ? "异色" : ""}官方形象" data-pokemon-image loading="eager" decoding="async">
+                    alt="${escapeHtml(cardDisplayName(card))}${card.shiny && card.shinyImage ? "异色" : ""}官方形象" data-pokemon-image loading="eager" decoding="async">
                   <span class="detail-portrait__zoom" aria-hidden="true">
                     <span data-icon="search"></span>
                   </span>
@@ -1100,7 +1145,7 @@ function detailSection(card, options = {}) {
               ${rarityBadge(card.rarity)}
             </div>
             <h3>${escapeHtml(cardName(card))}</h3>
-            <p>${dexLabel(card)} · ${escapeHtml(card.region || "")} · ${escapeHtml(card.form || "默认形态")}</p>
+            <p>${dexLabel(card)} · ${escapeHtml(card.region || "")} · ${escapeHtml(cardFormLabel(card) || "默认形态")}</p>
             <div class="detail-tags">
               ${typeBadges(card)}
               ${(card.tags || []).slice(0, 4).map((tag) =>
@@ -1276,7 +1321,8 @@ function statRadarMarkup({
   ariaSummary,
   accent,
   highlight = () => false,
-  highlightClass = ""
+  highlightClass = "",
+  showStats = true
 }) {
   const hasData = values.every(Number.isFinite);
   const chartMax = hasData ? Math.max(1, Number(scaleMax) || 0) : 1;
@@ -1318,7 +1364,9 @@ function statRadarMarkup({
     const anchor = x < centerX - 4 ? "end" : x > centerX + 4 ? "start" : "middle";
     return `<text class="iv-radar__axis-label" x="${x.toFixed(1)}" y="${(y + 3.5).toFixed(1)}" text-anchor="${anchor}">${escapeHtml(STAT_NAMES[key])}</text>`;
   }).join("");
-  const statItems = hasData
+  const statItems = !showStats
+    ? ""
+    : hasData
     ? `
       <div class="iv-stat-grid">
         ${STAT_KEYS.map((key, index) => `
@@ -1372,7 +1420,7 @@ function statRadarMarkup({
   `;
 }
 
-function ivRadarMarkup(card) {
+function ivRadarMarkup(card, { showStats = true } = {}) {
   const values = STAT_KEYS.map((key) => Number(card.ivs?.[key]));
   const hasIV = values.every(Number.isFinite);
   const perfectCount = hasIV
@@ -1387,7 +1435,7 @@ function ivRadarMarkup(card) {
     title: "个体值六维分布",
     values,
     scaleMax: 31,
-    summary: `${perfectCount}V · ${ivTotal} / 186`,
+    summary: `${perfectCount}V · ${ivTotal}/186`,
     emptySummary: "未公开",
     emptyCopy: card.fixedStats
       ? "此活动卡记录的是固定能力数据，原始个体值未公开。"
@@ -1397,11 +1445,12 @@ function ivRadarMarkup(card) {
       : "个体值未公开",
     accent: rarityMeta(card.rarity).accent,
     highlight: (value) => value === 31,
-    highlightClass: "is-perfect"
+    highlightClass: "is-perfect",
+    showStats
   });
 }
 
-function abilityRadarMarkup(card) {
+function abilityRadarMarkup(card, { showStats = true } = {}) {
   const values = STAT_KEYS.map((key) => Number(card.finalStats?.[key]));
   const hasAbilityStats = values.every(Number.isFinite);
   const total = hasAbilityStats
@@ -1415,7 +1464,7 @@ function abilityRadarMarkup(card) {
     title: "能力值六维分布",
     values,
     scaleMax: peak,
-    summary: `${formatNumber(total)} 总值 · 峰值 ${formatNumber(peak)}`,
+    summary: `${formatNumber(total)} / 峰 ${formatNumber(peak)}`,
     emptySummary: "未公开",
     emptyCopy: card.fixedStats
       ? "固定能力点已单独记录，来源未公开最终六维能力值。"
@@ -1425,15 +1474,56 @@ function abilityRadarMarkup(card) {
       : "最终能力值未公开",
     accent: type.color,
     highlight: (value) => value === peak,
-    highlightClass: "is-peak"
+    highlightClass: "is-peak",
+    showStats
   });
+}
+
+function resultStatTableMarkup(card) {
+  const ivValues = STAT_KEYS.map((key) => Number(card.ivs?.[key]));
+  const abilityValues = STAT_KEYS.map((key) => Number(card.finalStats?.[key]));
+  const hasIV = ivValues.every(Number.isFinite);
+  const hasAbility = abilityValues.every(Number.isFinite);
+  const abilityPeak = hasAbility ? Math.max(...abilityValues) : null;
+  const ivAccent = rarityMeta(card.rarity).accent;
+  const abilityAccent = typeMeta(card.types?.[0] || card.type).color;
+  const valueCopy = (values, index, available) => (
+    available ? formatNumber(values[index]) : "—"
+  );
+  return `
+    <div class="result-stat-table" role="table" aria-label="宝可梦六项个体值和能力值">
+      <div class="result-stat-table__row result-stat-table__header" role="row">
+        <span class="result-stat-table__corner" role="columnheader">六维</span>
+        ${STAT_KEYS.map((key) => `
+          <span class="result-stat-table__name" role="columnheader">${escapeHtml(STAT_NAMES[key])}</span>
+        `).join("")}
+      </div>
+      <div class="result-stat-table__row" role="row" style="--stat-accent:${ivAccent}">
+        <span class="result-stat-table__row-label" role="rowheader">个体值</span>
+        ${STAT_KEYS.map((key, index) => `
+          <span class="result-stat-table__value ${hasIV && ivValues[index] === 31 ? "is-perfect" : ""}"
+            role="cell">${escapeHtml(valueCopy(ivValues, index, hasIV))}</span>
+        `).join("")}
+      </div>
+      <div class="result-stat-table__row" role="row" style="--stat-accent:${abilityAccent}">
+        <span class="result-stat-table__row-label" role="rowheader">能力值</span>
+        ${STAT_KEYS.map((key, index) => `
+          <span class="result-stat-table__value ${hasAbility && abilityValues[index] === abilityPeak ? "is-peak" : ""}"
+            role="cell">${escapeHtml(valueCopy(abilityValues, index, hasAbility))}</span>
+        `).join("")}
+      </div>
+    </div>
+  `;
 }
 
 function resultStatRadarsMarkup(card) {
   return `
-    <div class="result-stat-radars">
-      ${ivRadarMarkup(card)}
-      ${abilityRadarMarkup(card)}
+    <div class="result-stat-block">
+      <div class="result-stat-radars">
+        ${ivRadarMarkup(card, { showStats: false })}
+        ${abilityRadarMarkup(card, { showStats: false })}
+      </div>
+      ${resultStatTableMarkup(card)}
     </div>
   `;
 }
@@ -1566,8 +1656,8 @@ function renderResultCard(index, { animate = true } = {}) {
   $("#resultRarityLabel").textContent = `${card.rarity} · ${rarity.name}`;
   $("#resultRarityLabel").style.setProperty("--rarity", rarity.accent);
   $("#resultTitle").textContent = card.isNew
-    ? `${cardName(card)}加入了卡牌收藏`
-    : `再次遇见${cardName(card)}`;
+    ? `${cardDisplayName(card)}加入了卡牌收藏`
+    : `再次遇见${cardDisplayName(card)}`;
   $("#resultFlavor").textContent = card.isNew
     ? "这一次相遇已被写入个人收藏，属性与能力值均来自服务端结算。"
     : "相同的名字，也可能留下完全不同的属性记录。";
@@ -2103,7 +2193,7 @@ function setupEvents() {
       const card = store.state.currentCard;
       if (!card) return;
       const text = [
-        `${dexLabel(card)} ${cardName(card)}`,
+        `${dexLabel(card)} ${cardDisplayName(card)}`,
         `${card.rarity} · ${rarityMeta(card.rarity).name}`,
         card.level ? `Lv.${card.level} · ${card.perfectIVCount}V` : "固定卡牌",
         card.finalStats ? `潜力 ${card.potentialScore}` : "活动来源数据",

@@ -552,6 +552,11 @@ class AppData:
             "regionId": species["primaryRegionId"],
             "form": clean_text(species["form"]) or species["form"],
             "formCode": species["formCode"],
+            "formRegion": (
+                clean_text(species.get("formRegion"))
+                or species.get("formRegion")
+            ),
+            "formRegionId": species.get("formRegionId"),
             "homeFormCode": species.get("homeFormCode"),
             "isMegaEvolution": bool(species.get("isMegaEvolution")),
             "generation": species["generation"],

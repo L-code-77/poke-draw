@@ -186,6 +186,18 @@ class ServerApiTests(unittest.TestCase):
         self.assertEqual(detail["name"], "超级妖火红狐")
         self.assertNotIn("<!--", detail["name"])
 
+    def test_regional_form_exposes_its_origin_region(self) -> None:
+        app_data = self.app.extensions["app_data"]
+        detail = app_data.species_detail("decidueye-hisui")
+        self.assertEqual(detail["region"], "阿罗拉")
+        self.assertEqual(detail["formRegion"], "洗翠")
+        self.assertEqual(detail["formRegionId"], "hisui")
+        endpoint = self.client.get("/api/species/decidueye-hisui")
+        self.assertEqual(endpoint.status_code, 200)
+        payload = endpoint.get_json()
+        self.assertEqual(payload["formRegion"], "洗翠")
+        self.assertEqual(payload["formRegionId"], "hisui")
+
     def test_mega_floette_uses_real_52poke_shiny_sprite(self) -> None:
         app_data = self.app.extensions["app_data"]
         species = app_data.species_for("floette-mega")
