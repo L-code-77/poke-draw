@@ -32,8 +32,11 @@ ssh -R 80:127.0.0.1:8000 serveo.net
 线上部署必须配置 PostgreSQL。应用会优先读取
 `POKE_DRAW_DATABASE_URL`，也会兼容标准的 `DATABASE_URL`；未配置时才会退回本地 SQLite。
 
-可使用 Neon、Supabase、Render Postgres 或任意 PostgreSQL 服务。以免费
-Neon 为例：
+不要使用 Render 免费 PostgreSQL：它会在 30 天后到期，只适合测试。
+长期免费方案推荐 Neon；Supabase 免费数据库也可用，但项目长期闲置后可能暂停，
+恢复后数据通常仍然保留。
+
+以 Neon 为例：
 
 1. 在 Neon 创建免费 PostgreSQL 项目。
 2. 复制带 SSL 参数的连接地址，例如
