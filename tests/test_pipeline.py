@@ -59,6 +59,21 @@ class WikitextParserTests(unittest.TestCase):
         self.assertEqual(clean_wiki_text("<!--踩影-->穿透"), "穿透")
         self.assertEqual(clean_wiki_text("说明<!--"), "说明")
 
+    def test_display_text_cleanup_removes_wikitext_tables_and_templates(
+        self,
+    ) -> None:
+        raw = """
+        红莲铠骑使用{{type|超能力}}招式。
+        {|class="bd-火" style="table-layout:fixed"
+        |-
+        |class="bgwhite"|64px
+        |}
+        """
+        self.assertEqual(
+            clean_wiki_text(raw),
+            "红莲铠骑使用超能力招式。",
+        )
+
     def test_home_shiny_titles_cover_regional_and_breed_forms(self) -> None:
         self.assertEqual(home_shiny_titles(25, "default"), ["HOME_025_s.png"])
         self.assertEqual(

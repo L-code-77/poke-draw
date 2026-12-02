@@ -7,8 +7,8 @@
   <meta name="description" content="宝可梦卡牌：收录全国图鉴、地区卡包、属性卡包、随机能力数据与活动赠送记录的宝可梦卡包抽取应用。">
   <title>宝可梦卡牌 · 卡包抽取</title>
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./styles.css?v=20261202-35">
-  <link rel="stylesheet" href="./theme-100b.css?v=20261202-35">
+  <link rel="stylesheet" href="./styles.css?v=20261202-39">
+  <link rel="stylesheet" href="./theme-100b.css?v=20261202-39">
 </head>
 <body>
   <div class="app-shell">
@@ -156,8 +156,18 @@
               <div class="pack-tray">
                 <div class="pack-tray__head">
                   <span>可开启卡包</span>
+                  <div class="pack-tray__nav" aria-label="浏览卡包">
+                    <button class="pack-tray__nav-button" type="button" data-pack-scroll="-1"
+                      aria-label="查看前面的卡包" title="查看前面的卡包">
+                      <span data-icon="arrowLeft"></span>
+                    </button>
+                    <button class="pack-tray__nav-button" type="button" data-pack-scroll="1"
+                      aria-label="查看后面的卡包" title="查看后面的卡包">
+                      <span data-icon="arrowRight"></span>
+                    </button>
+                  </div>
                 </div>
-                <div class="pack-selector" id="packSelector" aria-label="选择卡包系列"></div>
+                <div class="pack-selector" id="packSelector" tabindex="0" aria-label="选择卡包系列"></div>
               </div>
               <p class="pack-hint" id="packHint">从卡包顶端向下拖动，或直接点击开包</p>
             </div>
@@ -414,6 +424,6 @@
     </div>
   </dialog>
 
-  <script type="module" src="./app.js?v=20261202-35"></script>
+  <script type="module" src="./app.js?v=20261202-39"></script>
 </body>
 </html>

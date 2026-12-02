@@ -43,7 +43,7 @@ from scripts.card_rules import (
     rarity_score_adjustment_for_species,
     roll_finish_variants,
 )
-from scripts.text_cleanup import apply_display_replacements, remove_html_comments
+from scripts.text_cleanup import clean_scraped_text
 
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -248,11 +248,8 @@ def clean_text(value: Any) -> str | None:
     if not text:
         return None
     text = html.unescape(text)
-    text = remove_html_comments(text)
-    text = re.sub(r"<br\s*/?>", " ", text, flags=re.IGNORECASE)
-    text = re.sub(r"<[^>]+>", "", text)
-    text = apply_display_replacements(text)
-    return re.sub(r"\s+", " ", text).strip()
+    text = clean_scraped_text(text)
+    return text or None
 
 
 def localized_flavor(profile: dict[str, Any]) -> str | None:
@@ -2398,13 +2395,14 @@ class GameDatabase:
             if offer["claimed_at"]:
                 raise PermissionError("这个免费卡包本期已经领取")
             claim_quantity = shop_pack_quantity(pack_id)
+            claimed_at = utc_now()
             connection.execute(
                 """
                 UPDATE shop_offers
                 SET claimed_at = ?
                 WHERE user_id = ? AND period_key = ? AND pack_id = ?
                 """,
-                (utc_now(), user_id, period["periodKey"], pack_id),
+                (claimed_at, user_id, period["periodKey"], pack_id),
             )
             connection.execute(
                 """
@@ -2415,28 +2413,44 @@ class GameDatabase:
                 """,
                 (user_id, pack_id, claim_quantity),
             )
-            inventory = self.inventory_map(connection, user_id)
-            pity = self.pity_map(connection, user_id)
-            pack = self.app_data.pack_meta(
-                self.app_data.packs[pack_id],
-                inventory=inventory.get(pack_id, 0),
-                pity=pity.get(pack_id, 0),
-            )
+            inventory_row = connection.execute(
+                """
+                SELECT quantity
+                FROM inventory
+                WHERE user_id = ? AND pack_id = ?
+                """,
+                (user_id, pack_id),
+            ).fetchone()
             updated = connection.execute(
                 "SELECT * FROM users WHERE id = ?",
                 (user_id,),
             ).fetchone()
+            pack = self.app_data.packs[pack_id]
+            claimed_count = connection.execute(
+                """
+                SELECT COUNT(*) AS claimed_count
+                FROM shop_offers
+                WHERE user_id = ? AND period_key = ? AND claimed_at IS NOT NULL
+                """,
+                (user_id, period["periodKey"]),
+            ).fetchone()["claimed_count"]
             return {
                 "user": self.user_snapshot(updated),
-                "pack": pack,
+                "pack": {
+                    "id": pack_id,
+                    "name": pack["name"],
+                    "inventory": int(inventory_row["quantity"]),
+                },
                 "quantity": claim_quantity,
-                "shop": self.shop_snapshot(
-                    connection,
-                    user_id,
-                    moment=local_now(),
-                    inventory=inventory,
-                    pity=pity,
-                ),
+                "offer": {
+                    "packId": pack_id,
+                    "claimed": True,
+                    "claimedAt": claimed_at,
+                },
+                "shopPatch": {
+                    "periodKey": period["periodKey"],
+                    "claimedCount": int(claimed_count),
+                },
             }
 
     def collection(

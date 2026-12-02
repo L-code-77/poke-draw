@@ -26,9 +26,10 @@ from pathlib import Path
 from typing import Any, Iterable
 
 from scripts.text_cleanup import (
-    apply_display_replacements,
     clean_display_value,
+    clean_scraped_text,
     remove_html_comments,
+    remove_wikitext_tables,
 )
 
 
@@ -573,7 +574,7 @@ def clean_wiki_text(value: str) -> str:
     value = re.sub(r"'{2,}", "", value)
     value = re.sub(r"[ \t]+", " ", value)
     value = re.sub(r"\n{3,}", "\n\n", value)
-    return apply_display_replacements(value).strip()
+    return clean_scraped_text(value)
 
 
 def render_wiki_value(value: str) -> str:
@@ -655,7 +656,8 @@ def extract_section_paragraph(text: str, heading: str) -> str | None:
     match = pattern.search(text)
     if not match:
         return None
-    for block in re.split(r"\n\s*\n", match.group(1)):
+    body = remove_wikitext_tables(match.group(1))
+    for block in re.split(r"\n\s*\n", body):
         block = block.strip()
         if not block or block.startswith(("{|", "{{", "|", "!", "*", "[[File:", "[[文件:")):
             continue

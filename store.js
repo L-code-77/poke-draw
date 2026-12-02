@@ -148,13 +148,37 @@ export class GameStore extends EventTarget {
     if (bootstrap) {
       const packs = bootstrap.packs.map((pack) =>
         pack.id === payload.pack?.id
-          ? { ...pack, ...payload.pack }
+          ? {
+            ...pack,
+            ...payload.pack,
+            pity: pack.pity
+          }
           : pack
       );
+      const shopPatch = payload.shopPatch || {};
+      const shop = bootstrap.shop
+        ? {
+          ...bootstrap.shop,
+          ...shopPatch,
+          offers: bootstrap.shop.offers.map((offer) =>
+            offer.packId === payload.offer?.packId
+              ? {
+                ...offer,
+                claimed: true,
+                claimedAt: payload.offer?.claimedAt || null,
+                pack: {
+                  ...offer.pack,
+                  inventory: payload.pack?.inventory ?? offer.pack.inventory
+                }
+              }
+              : offer
+          )
+        }
+        : bootstrap.shop;
       this.state.bootstrap = {
         ...bootstrap,
         user: payload.user || bootstrap.user,
-        shop: payload.shop || bootstrap.shop,
+        shop,
         packs
       };
     }

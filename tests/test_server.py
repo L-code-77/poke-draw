@@ -980,13 +980,9 @@ class ServerApiTests(unittest.TestCase):
         )
         self.assertEqual(first.status_code, 200)
         self.assertEqual(first.get_json()["pack"]["inventory"], 1)
-        self.assertTrue(
-            next(
-                item
-                for item in first.get_json()["shop"]["offers"]
-                if item["packId"] == pack_id
-            )["claimed"]
-        )
+        self.assertTrue(first.get_json()["offer"]["claimed"])
+        self.assertEqual(first.get_json()["shopPatch"]["claimedCount"], 1)
+        self.assertNotIn("shop", first.get_json())
 
         special_offer = next(
             offer

@@ -10,7 +10,7 @@ import {
   typeMeta
 } from "./data.js";
 import { iconPath } from "./icons.js";
-import { store } from "./store.js?v=20261202-35";
+import { store } from "./store.js?v=20261202-39";
 
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
@@ -226,11 +226,16 @@ const ui = {
   resultProgression: null,
   resultRevealTimer: null,
   resultRevealTimers: [],
+  resultDetailCancel: null,
   resultRadarFrame: 0,
+  resultCardMarkupCache: new Map(),
   levelRewardTimer: null,
   shopClaimPending: new Set(),
   shopRefreshPending: false,
-  packSelectorDirty: false
+  packSelectorDirty: false,
+  packSelectorScrollId: null,
+  suppressPackChipClick: false,
+  packDrag: null
 };
 const stageParticleController = {
   setActive: () => {}
@@ -404,15 +409,34 @@ function escapeHtml(value) {
     .replaceAll("'", "&#039;");
 }
 
+function cleanPokedexText(value) {
+  return String(value ?? "")
+    .replace(/<!--.*?(?:-->|$)/gs, "")
+    .replace(/\{\|[\s\S]*?\|\}/g, "")
+    .replace(/\{\{tt\|([^|}]+)(?:\|[^{}]*)?\}\}/gi, "$1")
+    .replace(/\{\{[^{}]*\}\}/g, "")
+    .replace(/\[\[(?:File|Image|文件|檔案|图像|圖像|Category|分类|分類):[^\]]*\]\]/gi, "")
+    .replace(/\[\[[^|\]]+\|([^\]]+)\]\]/g, "$1")
+    .replace(/\[\[([^\]]+)\]\]/g, "$1")
+    .replace(/<br\s*\/?>/gi, " ")
+    .replace(/<[^>]+>/g, "")
+    .replace(/^[|!]\S*/gm, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
 function formatNumber(value) {
   return new Intl.NumberFormat("zh-CN").format(Number(value) || 0);
 }
 
 function formatCountdown(totalSeconds) {
   const seconds = Math.max(0, Number(totalSeconds) || 0);
-  const hours = Math.floor(seconds / 3600);
-  const minutes = Math.floor((seconds % 3600) / 60);
-  return `${String(hours).padStart(2, "0")}:${String(minutes).padStart(2, "0")}`;
+  const minutes = Math.floor(seconds / 60);
+  const remainingSeconds = Math.floor(seconds % 60);
+  return [
+    String(minutes).padStart(2, "0"),
+    String(remainingSeconds).padStart(2, "0")
+  ].join(":");
 }
 
 function dexLabel(card) {
@@ -667,6 +691,7 @@ function clearResultCeremony() {
   clearTimeout(ui.resultRevealTimer);
   ui.resultRevealTimers.forEach((timer) => clearTimeout(timer));
   ui.resultRevealTimers = [];
+  cancelResultDetails();
   const resultPage = $('[data-page="result"]');
   resultPage?.classList.remove("is-revealing", "is-high-ceremony");
   const ceremony = $("#resultCeremony");
@@ -678,6 +703,65 @@ function clearResultCeremony() {
   mount?.querySelector(".result-twinkles")?.remove();
   const againButton = $("#againButton");
   if (againButton) againButton.disabled = false;
+}
+
+function cancelResultDetails() {
+  if (typeof ui.resultDetailCancel === "function") {
+    ui.resultDetailCancel();
+  }
+  ui.resultDetailCancel = null;
+}
+
+function resultDetailsPlaceholderMarkup() {
+  return `
+    <div class="result-details-placeholder" aria-live="polite">
+      <span></span><span></span><span></span>
+      <small>正在整理六维数据</small>
+    </div>
+  `;
+}
+
+function scheduleResultDetails(card) {
+  cancelResultDetails();
+  const instanceId = card.instanceId;
+  let frame = 0;
+  let idle = 0;
+  let timeout = 0;
+  let settled = false;
+  const render = () => {
+    if (
+      settled
+      || store.state.currentCard?.instanceId !== instanceId
+      || ui.resultCards[ui.resultCardIndex]?.instanceId !== instanceId
+    ) {
+      return;
+    }
+    settled = true;
+    ui.resultDetailCancel = null;
+    $("#resultIvPanel").innerHTML = resultStatRadarsMarkup(card);
+    $("#resultFacts").innerHTML = resultBriefMarkup(card);
+    scheduleResultRadarPaint();
+  };
+  const onIdle = () => {
+    idle = 0;
+    frame = requestAnimationFrame(render);
+  };
+  const schedule = () => {
+    if ("requestIdleCallback" in window) {
+      idle = window.requestIdleCallback(onIdle, { timeout: 180 });
+    } else {
+      timeout = window.setTimeout(onIdle, 32);
+    }
+  };
+  ui.resultDetailCancel = () => {
+    settled = true;
+    if (frame) cancelAnimationFrame(frame);
+    if (idle && "cancelIdleCallback" in window) {
+      window.cancelIdleCallback(idle);
+    }
+    if (timeout) clearTimeout(timeout);
+  };
+  schedule();
 }
 
 function rarityBadge(code) {
@@ -887,14 +971,28 @@ function settingStyle(pack) {
   return `--pack-accent:${pack.accent};--pack-deep:${pack.accentDeep};--pack-glow:${pack.glow}`;
 }
 
-function renderPackSelector() {
-  const selectable = store.selectablePacks();
-  const container = $("#packSelector");
-  container.innerHTML = selectable.map((pack) => `
-    <button class="pack-chip ${pack.id === store.state.activePackId ? "is-active" : ""}"
+function packChipStructure(pack) {
+  const cover = pack.cover || {};
+  return [
+    pack.id,
+    pack.kind,
+    pack.packTier,
+    pack.filters?.regions?.[0] || "",
+    pack.filters?.types?.[0] || "",
+    pack.accent,
+    pack.glow,
+    cover.artworkId || cover.cardId || cover.speciesId || cover.thumbUrl || ""
+  ].join(":");
+}
+
+function packChipMarkup(pack) {
+  const active = pack.id === store.state.activePackId;
+  return `
+    <button class="pack-chip ${active ? "is-active" : ""}"
       type="button" data-select-pack="${escapeHtml(pack.id)}"
+      data-pack-structure="${escapeHtml(packChipStructure(pack))}"
       style="${settingStyle(pack)}"
-      aria-pressed="${pack.id === store.state.activePackId}"
+      aria-pressed="${active}"
       aria-label="选择${escapeHtml(pack.name)}，${pack.unlimited ? "无限开启" : `持有 ${pack.inventory} 包`}"
       title="${escapeHtml(pack.name)}">
       <span class="pack-chip__art">
@@ -906,17 +1004,100 @@ function renderPackSelector() {
         <small>${pack.unlimited ? "常驻开放" : `持有 ${formatNumber(pack.inventory)} 包`}</small>
       </span>
     </button>
-  `).join("");
-  requestAnimationFrame(() => {
-    const activeChip = container.querySelector(".pack-chip.is-active");
-    if (!activeChip) return;
-    const left = activeChip.offsetLeft
-      - (container.clientWidth - activeChip.offsetWidth) / 2;
-    container.scrollTo({
-      left: Math.max(0, left),
-      behavior: "smooth"
-    });
+  `;
+}
+
+function syncPackChip(chip, pack) {
+  const active = pack.id === store.state.activePackId;
+  chip.classList.toggle("is-active", active);
+  chip.setAttribute("aria-pressed", String(active));
+  chip.setAttribute(
+    "aria-label",
+    `选择${pack.name}，${pack.unlimited ? "无限开启" : `持有 ${pack.inventory} 包`}`
+  );
+  chip.title = pack.name;
+  chip.style.cssText = settingStyle(pack);
+  const count = chip.querySelector(".pack-chip__count");
+  if (count) {
+    count.textContent = pack.unlimited ? "∞" : formatNumber(pack.inventory);
+  }
+  const name = chip.querySelector(".pack-chip__copy strong");
+  if (name) name.textContent = pack.name;
+  const inventory = chip.querySelector(".pack-chip__copy small");
+  if (inventory) {
+    inventory.textContent = pack.unlimited
+      ? "常驻开放"
+      : `持有 ${formatNumber(pack.inventory)} 包`;
+  }
+}
+
+function scrollToPackChip(chip, { animate = true } = {}) {
+  const container = $("#packSelector");
+  if (!container || !chip) return;
+  const left = chip.offsetLeft
+    - (container.clientWidth - chip.offsetWidth) / 2;
+  const maximum = Math.max(0, container.scrollWidth - container.clientWidth);
+  container.scrollTo({
+    left: Math.max(0, Math.min(maximum, left)),
+    behavior: animate && !window.matchMedia("(prefers-reduced-motion: reduce)").matches
+      ? "smooth"
+      : "auto"
   });
+}
+
+function renderPackSelector() {
+  const selectable = store.selectablePacks();
+  const container = $("#packSelector");
+  const existing = new Map(
+    [...container.children].map((chip) => [
+      chip.dataset.selectPack,
+      chip
+    ])
+  );
+  const nextChips = [];
+  let structureChanged = false;
+
+  for (const pack of selectable) {
+    const signature = packChipStructure(pack);
+    let chip = existing.get(pack.id);
+    existing.delete(pack.id);
+    if (!chip || chip.dataset.packStructure !== signature) {
+      const template = document.createElement("template");
+      template.innerHTML = packChipMarkup(pack).trim();
+      chip = template.content.firstElementChild;
+      structureChanged = true;
+    }
+    syncPackChip(chip, pack);
+    nextChips.push(chip);
+  }
+
+  const nextOrder = selectable.map((pack) => pack.id).join("|");
+  const orderChanged = container.dataset.packOrder !== nextOrder;
+  if (structureChanged || existing.size || orderChanged) {
+    const fragment = document.createDocumentFragment();
+    nextChips.forEach((chip) => fragment.append(chip));
+    const previousScroll = container.scrollLeft;
+    container.replaceChildren(fragment);
+    container.dataset.packOrder = nextOrder;
+    container.scrollLeft = Math.min(
+      previousScroll,
+      Math.max(0, container.scrollWidth - container.clientWidth)
+    );
+  }
+  requestAnimationFrame(updatePackScrollControls);
+
+  const activeChip = container.querySelector(".pack-chip.is-active");
+  if (!activeChip) {
+    ui.packSelectorScrollId = null;
+    return;
+  }
+  if (ui.packSelectorScrollId !== store.state.activePackId || structureChanged) {
+    const shouldAnimate = ui.packSelectorScrollId !== null;
+    ui.packSelectorScrollId = store.state.activePackId;
+    requestAnimationFrame(() => {
+      scrollToPackChip(activeChip, { animate: shouldAnimate });
+    });
+  }
 }
 
 function renderActivePack() {
@@ -998,17 +1179,23 @@ function syncShopOfferCard(offer) {
   if (!offer) return;
   const card = shopOfferCard(offer.packId);
   if (!card) return;
+  const pending = ui.shopClaimPending.has(offer.packId);
   card.querySelector(".market-pack__meta span").textContent =
     `持有 ${formatNumber(offer.pack.inventory)} 包`;
   const button = card.querySelector("[data-claim-shop-offer]");
   if (!button) return;
   button.disabled = Boolean(
-    offer.claimed || ui.shopClaimPending.has(offer.packId)
+    offer.claimed || pending
   );
-  button.removeAttribute("aria-busy");
-  button.innerHTML = offer.claimed
-    ? "<span>本期已领取</span><small>已加入库存</small>"
-    : `<span>免费领取</span><small>+${formatNumber(offer.quantity || 1)} 包</small>`;
+  if (pending) {
+    button.setAttribute("aria-busy", "true");
+    button.innerHTML = "<span>已加入库存</span><small>正在同步</small>";
+  } else {
+    button.removeAttribute("aria-busy");
+    button.innerHTML = offer.claimed
+      ? "<span>本期已领取</span><small>已加入库存</small>"
+      : `<span>免费领取</span><small>+${formatNumber(offer.quantity || 1)} 包</small>`;
+  }
 }
 
 function renderMarket() {
@@ -1171,7 +1358,10 @@ function navigate(route, { updateHash = true } = {}) {
   }
   if (route === "market") renderMarket();
   if (route === "trophies") renderTrophies();
-  window.scrollTo({ top: 0, behavior: "smooth" });
+  window.scrollTo({
+    top: 0,
+    behavior: route === "result" ? "auto" : "smooth"
+  });
 }
 
 function detailSection(card, options = {}) {
@@ -1214,6 +1404,8 @@ function detailSection(card, options = {}) {
   const evTotalCopy = card.evTotal == null
     ? "—"
     : `${formatNumber(card.evTotal)} / 510`;
+  const profileSummary = cleanPokedexText(card.profile?.summary);
+  const profileFlavor = cleanPokedexText(card.profile?.flavor);
   return `
     <div class="detail-layout">
       <section class="detail-summary-card ${card.shiny ? "is-shiny" : ""} ${card.foil ? "is-foil" : ""} ${card.isMegaEvolution ? "is-mega" : ""} ${card.isGigantamax ? "is-gigantamax" : ""}"
@@ -1365,14 +1557,14 @@ function detailSection(card, options = {}) {
             <p>${escapeHtml(card.obtainMethod || "领取方式未公开")}</p>
           </section>
         ` : ""}
-        ${card.profile?.summary || card.profile?.flavor ? `
+        ${profileSummary || profileFlavor ? `
           <section class="pokedex-record">
             <div class="pokedex-record__head">
               <span>POKÉDEX RECORD</span>
               <strong>${escapeHtml(card.profile.category || "宝可梦资料")}</strong>
             </div>
-            ${card.profile.summary ? `<p class="pokedex-record__summary">${escapeHtml(card.profile.summary)}</p>` : ""}
-            ${card.profile.flavor ? `<p class="pokedex-record__flavor">“${escapeHtml(card.profile.flavor)}”</p>` : ""}
+            ${profileSummary ? `<p class="pokedex-record__summary">${escapeHtml(profileSummary)}</p>` : ""}
+            ${profileFlavor ? `<p class="pokedex-record__flavor">“${escapeHtml(profileFlavor)}”</p>` : ""}
             <div class="pokedex-record__meta">
               <span>身高 ${escapeHtml(card.profile.heightM ?? "—")} m</span>
               <span>体重 ${escapeHtml(card.profile.weightKg ?? "—")} kg</span>
@@ -1787,7 +1979,7 @@ function resultPackCardsMarkup(cards, activeIndex) {
             aria-pressed="${active}">
             <span class="result-pack-card__art">
               ${viewed && imageUrl
-                ? `<img class="${pokemonImageIsPixelArt(card) ? "is-pixel-art" : ""}" src="${escapeHtml(imageUrl)}" alt="" data-pokemon-image loading="eager" decoding="async">`
+                ? `<img class="${pokemonImageIsPixelArt(card) ? "is-pixel-art" : ""}" src="${escapeHtml(imageUrl)}" alt="" data-pokemon-image loading="${active ? "eager" : "lazy"}" fetchpriority="${active ? "high" : "low"}" decoding="async">`
                 : `<span class="result-pack-card__back"><b>?</b><small>SEALED</small></span>`}
               <i>${viewed ? escapeHtml(card.rarity) : "?"}</i>
             </span>
@@ -1886,8 +2078,18 @@ function renderResultCard(index, { animate = true } = {}) {
     && !reducedMotion
   );
   if (playCeremony) ui.resultCeremonyPlayed.add(card.instanceId);
+  const markupKey = `${card.instanceId}:${card.favorite ? "favorite" : "standard"}`;
+  let cardMarkupHtml = ui.resultCardMarkupCache.get(markupKey);
+  if (!cardMarkupHtml) {
+    cardMarkupHtml = cardMarkup(card, {
+      showArtworkGeneration: true,
+      static: true,
+      showFavorite: true
+    });
+    ui.resultCardMarkupCache.set(markupKey, cardMarkupHtml);
+  }
   $("#resultCardMount").innerHTML =
-    `${cardMarkup(card, { showArtworkGeneration: true, static: true, showFavorite: true })}${playCeremony ? resultCeremonyCardMarkup(card.rarity) : ""}`;
+    `${cardMarkupHtml}${playCeremony ? resultCeremonyCardMarkup(card.rarity) : ""}`;
   hydrateIcons($("#resultCardMount"));
   $("#resultCardMount").className =
     `card-mount reveal-${revealTier(card.rarity)}`
@@ -1897,14 +2099,14 @@ function renderResultCard(index, { animate = true } = {}) {
   $("#resultCardStage").className =
     `result-card-stage rarity-tier-${revealTier(card.rarity)} rarity-${card.rarity}`;
   $("#resultCardStage").style.setProperty("--result-rarity", rarityMeta(card.rarity).accent);
-  $("#resultIvPanel").innerHTML = resultStatRadarsMarkup(card);
+  $("#resultIvPanel").innerHTML = resultDetailsPlaceholderMarkup();
   $("#favoriteButton").classList.toggle("is-active", Boolean(card.favorite));
   $("#favoriteButton").setAttribute("aria-pressed", String(Boolean(card.favorite)));
   $("#favoriteButton").setAttribute(
     "aria-label",
     card.favorite ? "取消收藏这张卡" : "收藏这张卡"
   );
-  $("#resultFacts").innerHTML = resultBriefMarkup(card);
+  $("#resultFacts").innerHTML = resultDetailsPlaceholderMarkup();
   const resultPage = $('[data-page="result"]');
   const againButton = $("#againButton");
   const revealDuration = resultRevealDuration(card, { ceremony: playCeremony });
@@ -1930,15 +2132,18 @@ function renderResultCard(index, { animate = true } = {}) {
       ceremony.classList.add("is-card-live");
     }, ceremonyMeta.cardDelay));
   }
+  navigate("result", { updateHash: false });
+  scheduleResultDetails(card);
   ui.resultRevealTimer = setTimeout(() => {
     resultPage.classList.remove("is-revealing", "is-high-ceremony");
     $("#resultCardMount").classList.remove("is-awaiting-ceremony");
     $("#resultCeremony").className = "result-ceremony";
+    $("#resultCardMount").querySelectorAll(
+      ".result-card-backface, .result-foil-skin, .result-twinkles"
+    ).forEach((node) => node.remove());
     againButton.disabled = false;
     renderResultPackCards();
   }, revealDuration);
-  navigate("result", { updateHash: false });
-  scheduleResultRadarPaint();
 }
 
 function renderResult(cards, progression = null) {
@@ -1946,6 +2151,7 @@ function renderResult(cards, progression = null) {
   if (!resultCards.length) throw new Error("开包结果为空");
   clearTimeout(ui.levelRewardTimer);
   ui.levelRewardTimer = null;
+  ui.resultCardMarkupCache.clear();
   ui.resultCards = resultCards;
   ui.resultCardIndex = 0;
   ui.resultViewedCards = new Set();
@@ -2103,19 +2309,31 @@ async function claimShopOffer(packId) {
   if (ui.shopClaimPending.has(packId)) return;
   const card = shopOfferCard(packId);
   const button = card?.querySelector("[data-claim-shop-offer]");
+  const shop = store.state.bootstrap?.shop;
+  const offer = shop?.offers.find((item) => item.packId === packId);
+  const inventory = store.state.bootstrap?.packs.find((pack) => pack.id === packId);
+  if (!offer || offer.claimed) return;
+  const quantity = Math.max(1, Number(offer.quantity) || 1);
+  const inventoryBefore = Number(offer.pack?.inventory) || 0;
+  const packInventoryBefore = Number(inventory?.inventory) || 0;
+
+  // Apply the local claim immediately; the API response only confirms it.
+  offer.claimed = true;
+  offer.claimedAt = null;
+  if (offer.pack) offer.pack.inventory = inventoryBefore + quantity;
+  if (inventory) inventory.inventory = packInventoryBefore + quantity;
+  shop.claimedCount = shop.offers.filter((item) => item.claimed).length;
   ui.shopClaimPending.add(packId);
-  if (button) {
-    button.disabled = true;
-    button.setAttribute("aria-busy", "true");
-    button.innerHTML = "<span>领取中…</span><small>请稍候</small>";
-  }
+  syncShopOfferCard(offer);
+  renderMarketSummary();
   try {
     const result = await store.claimShopOffer(packId);
     ui.packSelectorDirty = true;
-    const offer = store.state.bootstrap.shop.offers.find(
+    ui.shopClaimPending.delete(packId);
+    const confirmedOffer = store.state.bootstrap.shop.offers.find(
       (item) => item.packId === packId
     );
-    syncShopOfferCard(offer);
+    syncShopOfferCard(confirmedOffer);
     renderMarketSummary();
     showToast(
       `「${result.pack.name}」×${formatNumber(result.quantity || 1)} 已加入库存`,
@@ -2123,13 +2341,21 @@ async function claimShopOffer(packId) {
       3200
     );
   } catch (error) {
+    ui.shopClaimPending.delete(packId);
+    offer.claimed = false;
+    offer.claimedAt = null;
+    if (offer.pack) offer.pack.inventory = inventoryBefore;
+    if (inventory) inventory.inventory = packInventoryBefore;
+    shop.claimedCount = shop.offers.filter((item) => item.claimed).length;
+    syncShopOfferCard(offer);
+    renderMarketSummary();
     handleError(error);
   } finally {
     ui.shopClaimPending.delete(packId);
-    const offer = store.state.bootstrap?.shop?.offers.find(
+    const currentOffer = store.state.bootstrap?.shop?.offers.find(
       (item) => item.packId === packId
     );
-    syncShopOfferCard(offer);
+    syncShopOfferCard(currentOffer);
   }
 }
 
@@ -2442,7 +2668,104 @@ function openImagePreview(button) {
   if (image.complete) requestAnimationFrame(syncLayout);
 }
 
+function scrollPackSelector(direction) {
+  const container = $("#packSelector");
+  if (!container) return;
+  const amount = Math.max(180, container.clientWidth * 0.72);
+  container.scrollBy({
+    left: amount * Math.sign(direction || 1),
+    behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
+      ? "auto"
+      : "smooth"
+  });
+}
+
+function updatePackScrollControls() {
+  const container = $("#packSelector");
+  if (!container) return;
+  const maximum = Math.max(0, container.scrollWidth - container.clientWidth);
+  const previous = $('[data-pack-scroll="-1"]');
+  const next = $('[data-pack-scroll="1"]');
+  if (previous) previous.disabled = container.scrollLeft <= 2;
+  if (next) next.disabled = container.scrollLeft >= maximum - 2;
+}
+
+function setupPackSelectorInteractions() {
+  const selector = $("#packSelector");
+  if (!selector) return;
+  let scrollFrame = 0;
+
+  selector.addEventListener("scroll", () => {
+    if (scrollFrame) return;
+    scrollFrame = requestAnimationFrame(() => {
+      scrollFrame = 0;
+      updatePackScrollControls();
+    });
+  }, { passive: true });
+
+  selector.addEventListener("pointerdown", (event) => {
+    if (event.pointerType !== "mouse" || event.button !== 0) return;
+    ui.packDrag = {
+      pointerId: event.pointerId,
+      startX: event.clientX,
+      startScroll: selector.scrollLeft,
+      moved: false
+    };
+  });
+
+  selector.addEventListener("pointermove", (event) => {
+    const drag = ui.packDrag;
+    if (!drag || drag.pointerId !== event.pointerId) return;
+    const delta = event.clientX - drag.startX;
+    if (!drag.moved && Math.abs(delta) < 5) return;
+    if (!drag.moved) {
+      drag.moved = true;
+      selector.setPointerCapture?.(event.pointerId);
+      selector.classList.add("is-dragging");
+    }
+    event.preventDefault();
+    selector.scrollLeft = drag.startScroll - delta;
+  });
+
+  const finishDrag = (event) => {
+    const drag = ui.packDrag;
+    if (!drag || drag.pointerId !== event.pointerId) return;
+    ui.packDrag = null;
+    selector.classList.remove("is-dragging");
+    if (selector.hasPointerCapture?.(event.pointerId)) {
+      selector.releasePointerCapture(event.pointerId);
+    }
+    if (drag.moved) {
+      ui.suppressPackChipClick = true;
+      setTimeout(() => {
+        ui.suppressPackChipClick = false;
+      }, 80);
+    }
+  };
+
+  selector.addEventListener("pointerup", finishDrag);
+  selector.addEventListener("pointercancel", finishDrag);
+
+  selector.addEventListener("wheel", (event) => {
+    if (event.ctrlKey || Math.abs(event.deltaY) <= Math.abs(event.deltaX)) {
+      return;
+    }
+    const maximum = selector.scrollWidth - selector.clientWidth;
+    if (maximum <= 0) return;
+    event.preventDefault();
+    selector.scrollLeft += event.deltaY;
+  }, { passive: false });
+
+  selector.addEventListener("keydown", (event) => {
+    if (!["ArrowLeft", "ArrowRight"].includes(event.key)) return;
+    event.preventDefault();
+    scrollPackSelector(event.key === "ArrowRight" ? 1 : -1);
+  });
+  updatePackScrollControls();
+}
+
 function setupEvents() {
+  setupPackSelectorInteractions();
   window.addEventListener("resize", () => {
     if (ui.route === "result") scheduleResultRadarPaint();
     const dialog = $("#imagePreviewDialog");
@@ -2462,10 +2785,18 @@ function setupEvents() {
       openImagePreview(imagePreviewButton);
       return;
     }
+    const packScrollButton = event.target.closest("[data-pack-scroll]");
+    if (packScrollButton) {
+      scrollPackSelector(Number(packScrollButton.dataset.packScroll));
+      return;
+    }
     const packButton = event.target.closest("[data-select-pack]");
     if (packButton) {
-      store.setActivePack(packButton.dataset.selectPack);
-      renderChrome();
+      if (ui.suppressPackChipClick) return;
+      if (store.setActivePack(packButton.dataset.selectPack)) {
+        renderPackSelector();
+        renderActivePack();
+      }
       return;
     }
     const shopClaimButton = event.target.closest("[data-claim-shop-offer]");
@@ -2534,7 +2865,7 @@ function setupEvents() {
     if (event.target.closest("#soundButton")) {
       const nextSoundState = !store.state.soundEnabled;
       store.setSoundEnabled(nextSoundState);
-      renderChrome();
+      renderPersistentChrome();
       if (nextSoundState) {
         unlockAudio();
         playSfx("deal");
@@ -2651,7 +2982,7 @@ async function init() {
       }
     };
     updateShopClock();
-    setInterval(updateShopClock, 15000);
+    setInterval(updateShopClock, 1000);
   } catch (error) {
     handleError(error);
     $("#homeTitle").textContent = "卡包服务暂时不可用";
