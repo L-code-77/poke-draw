@@ -5,7 +5,7 @@
   "packName": "宝可梦卡包",
   "seed": 20261201,
   "rarityPolicy": {
-    "version": "potential-base-stat-v1",
+    "version": "potential-base-stat-v3",
     "description": "Level, species base-stat total, individual values, effort values, computed final stats, shiny coloring, and foil card finish produce a 0-100 potential score. Higher base-stat totals add a minimum rarity floor, perfect IV count caps ordinary cards, and shiny/foil variants receive rarity allowances and minimum variant floors. Every newly generated random specimen uses exactly 510 effort-value points. Family-specific balance rules can adjust the final rarity rank."
   },
   "cardSubjects": 10662,

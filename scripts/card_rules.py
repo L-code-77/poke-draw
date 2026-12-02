@@ -109,14 +109,14 @@ RARITY_BANDS = (
 )
 
 RARITY_POLICY = {
-    "version": "potential-base-stat-v1",
+    "version": "potential-base-stat-v3",
     "description": (
         "Level, species base-stat total, individual values, effort values, "
         "computed final stats, shiny coloring, and foil card finish produce a "
         "0-100 potential score. Higher base-stat totals add a minimum rarity "
         "floor, perfect IV count caps ordinary cards, and shiny/foil variants "
-        "receive rarity allowances and minimum variant floors. Every newly "
-        "generated random specimen uses exactly 510 effort-value points. "
+        "receive rarity allowances and minimum variant floors. Every "
+        "newly generated random specimen uses exactly 510 effort-value points. "
         "Family-specific balance rules can adjust the final rarity rank."
     ),
     "scoreFormula": {
@@ -247,8 +247,8 @@ RANDOM_SPECIMEN_POLICY = {
     "ability": "random-from-species-ability-pool",
 }
 
-FIXED_SPECIMEN_POLICY = {
-    "version": "archive-specimen-v1",
+ELITE_TEMPLATE_POLICY = {
+    "version": "elite-draw-template-v1",
     "levelByBaseStatTotal": [
         {"minimum": 0, "maximum": 499, "level": 40},
         {"minimum": 500, "maximum": 579, "level": 50},
@@ -256,14 +256,12 @@ FIXED_SPECIMEN_POLICY = {
         {"minimum": 620, "maximum": 659, "level": 70},
         {"minimum": 660, "maximum": 999, "level": 80},
     ],
-    "individualValues": {key: 31 for key in STAT_KEYS},
     "effortValues": {key: 85 for key in STAT_KEYS},
-    "nature": "认真",
     "description": (
-        "Deterministic catalog specimen for legendary and mythical species. "
-        "Level is selected from the scraped base-stat-total band; IVs and EVs "
-        "are fixed by the archive policy. This is a product rule, not a claim "
-        "that every game encounter had these exact values."
+        "Legendary and mythical card-pool entries store only a draw template: "
+        "level band and effort-value allocation. IVs, nature, ability, final "
+        "stats, variants, and the final rarity are generated and calculated "
+        "for every draw."
     ),
 }
 
@@ -619,18 +617,13 @@ def generate_random_specimen(
     }
 
 
-def generate_fixed_specimen(
+def generate_elite_template(
     base_stats: dict[str, int],
     *,
     policy: dict[str, Any] | None = None,
-    ability_pool: list[Any] | tuple[Any, ...] | None = None,
-    shiny: bool = False,
-    foil: bool = False,
-    is_mega_evolution: bool = False,
     family_final_base_stats: dict[str, int] | None = None,
-    rarity_rank_adjustment: int = 0,
 ) -> dict[str, Any]:
-    policy = {**FIXED_SPECIMEN_POLICY, **(policy or {})}
+    policy = {**ELITE_TEMPLATE_POLICY, **(policy or {})}
     base = validate_stat_map(base_stats, "baseStats")
     if "level" in policy:
         level = int(policy["level"])
@@ -642,37 +635,13 @@ def generate_fixed_specimen(
             if band["minimum"] <= base_stat_total <= band["maximum"]
         )
         level = max(1, min(100, level + int(policy.get("levelOffset", 0))))
-    ivs = validate_stat_map(policy["individualValues"], "fixedIVs")
-    evs = validate_stat_map(policy["effortValues"], "fixedEVs")
-    nature = find_nature(str(policy.get("nature", "认真")))
-    ability = select_ability(ability_pool, random.SystemRandom()) if ability_pool else None
-    final_stats = calculate_final_stats(base, level, ivs, evs, nature)
-    score, rarity = calculate_rarity(
-        level,
-        ivs,
-        evs,
-        final_stats,
-        base_stats=base,
-        family_final_base_stats=family_final_base_stats,
-        is_mega_evolution=is_mega_evolution,
-        shiny=shiny,
-        foil=foil,
-        rarity_rank_adjustment=rarity_rank_adjustment,
-    )
+    evs = validate_stat_map(policy["effortValues"], "eliteTemplateEVs")
     return {
-        "attributePolicy": "archive-fixed",
+        "attributePolicy": "elite-draw-template",
         "policyVersion": policy.get("version"),
         "level": level,
-        "ivs": ivs,
-        "perfectIVCount": sum(value == 31 for value in ivs.values()),
-        "ivTotal": sum(ivs.values()),
         "evs": evs,
         "evTotal": sum(evs.values()),
-        "nature": nature,
-        "ability": ability,
-        "shiny": shiny,
-        "foil": foil,
-        "shinyHue": 0,
         "baseStats": base,
         "familyFinalBaseStatTotal": (
             sum(validate_stat_map(
@@ -682,17 +651,6 @@ def generate_fixed_specimen(
             if family_final_base_stats
             else sum(base.values())
         ),
-        "finalStats": final_stats,
-        "finalStatTotal": sum(final_stats.values()),
-        "potentialScore": score,
-        "rarityBreakdown": rarity.get("scoreBreakdown"),
-        "rarity": rarity["code"],
-        "rarityName": rarity["name"],
-        "rarityRank": rarity["rank"],
-        "rarityFloorRank": rarity["minimumRank"],
-        "rarityFloorCode": rarity["minimumRarity"],
-        "rarityRankAdjustment": rarity["rankAdjustment"],
-        "rarityUnadjustedRank": rarity["unadjustedRank"],
     }
 
 

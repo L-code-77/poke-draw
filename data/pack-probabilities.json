@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
   "method": "live-weights-analytic-rarity-blend",
-  "rarityPolicyVersion": "potential-base-stat-v1",
+  "rarityPolicyVersion": "potential-base-stat-v3",
   "dynamicDistribution": {
-    "C": 57.1903,
-    "R": 36.1505,
-    "SR": 5.7273,
-    "SSR": 0.9085,
+    "C": 57.1985,
+    "R": 36.1557,
+    "SR": 5.7281,
+    "SSR": 0.9087,
     "UR": 0.009,
     "XR": 0.0,
     "PR": 0.0,
-    "EVENT": 0.0143
+    "EVENT": 0.0
   },
   "packs": [
     {
@@ -28,25 +28,26 @@
         "random-event-encounter": 1.6554,
         "fixed-event-gift": 0.3888
       },
+      "eliteSampleCountPerPolicy": 0,
       "noPityPercentages": {
-        "C": 56.968,
-        "R": 36.01,
-        "SR": 5.705,
-        "SSR": 0.905,
+        "C": 56.9761,
+        "R": 36.0151,
+        "SR": 5.7058,
+        "SSR": 0.9051,
         "UR": 0.009,
         "XR": 0.0,
         "PR": 0.0,
-        "EVENT": 0.403
+        "EVENT": 0.3888
       },
       "withPityPercentages": {
-        "C": 56.4835,
-        "R": 35.7037,
-        "SR": 5.6565,
-        "SSR": 1.7394,
+        "C": 56.4916,
+        "R": 35.7089,
+        "SR": 5.6573,
+        "SSR": 1.7395,
         "UR": 0.0173,
         "XR": 0.0,
         "PR": 0.0,
-        "EVENT": 0.3996
+        "EVENT": 0.3855
       }
     },
     {
@@ -58,7 +59,7 @@
       "minimumRarity": "R",
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.4057,
+      "guaranteeStatePercentage": 1.4166,
       "sourceWeightShare": {
         "random-species": 95.0857,
         "random-event-encounter": 3.6823,
@@ -66,25 +67,26 @@
         "fixed-mythical": 0.0903,
         "fixed-event-gift": 0.9621
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
         "C": 0.0,
-        "R": 82.064,
-        "SR": 13.0237,
-        "SSR": 2.4612,
-        "UR": 0.0444,
-        "XR": 0.1632,
-        "PR": 0.0,
-        "EVENT": 2.2434
+        "R": 82.0908,
+        "SR": 13.0618,
+        "SSR": 2.3691,
+        "UR": 0.1251,
+        "XR": 0.1402,
+        "PR": 0.0015,
+        "EVENT": 2.2114
       },
       "withPityPercentages": {
         "C": 0.0,
-        "R": 80.9104,
-        "SR": 12.8407,
-        "SSR": 3.723,
-        "UR": 0.0671,
-        "XR": 0.2469,
-        "PR": 0.0,
-        "EVENT": 2.2119
+        "R": 80.9279,
+        "SR": 12.8768,
+        "SSR": 3.6087,
+        "UR": 0.1906,
+        "XR": 0.2136,
+        "PR": 0.0023,
+        "EVENT": 2.1801
       }
     },
     {
@@ -96,7 +98,7 @@
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 2.0326,
+      "guaranteeStatePercentage": 2.0325,
       "sourceWeightShare": {
         "random-species": 94.441,
         "random-event-encounter": 3.9665,
@@ -104,25 +106,26 @@
         "fixed-mythical": 0.0162,
         "fixed-event-gift": 1.4751
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
-        "C": 56.2796,
-        "R": 35.5749,
-        "SR": 5.6361,
-        "SSR": 0.9777,
-        "UR": 0.0089,
-        "XR": 0.0337,
-        "PR": 0.0,
-        "EVENT": 1.4891
+        "C": 56.2876,
+        "R": 35.5799,
+        "SR": 5.6369,
+        "SSR": 0.9686,
+        "UR": 0.0192,
+        "XR": 0.0319,
+        "PR": 0.0008,
+        "EVENT": 1.4751
       },
       "withPityPercentages": {
-        "C": 55.1357,
-        "R": 34.8518,
-        "SR": 5.5215,
-        "SSR": 2.9055,
-        "UR": 0.0264,
-        "XR": 0.1002,
-        "PR": 0.0,
-        "EVENT": 1.4589
+        "C": 55.1436,
+        "R": 34.8568,
+        "SR": 5.5223,
+        "SSR": 2.8781,
+        "UR": 0.057,
+        "XR": 0.0949,
+        "PR": 0.0023,
+        "EVENT": 1.4451
       }
     },
     {
@@ -142,25 +145,26 @@
         "fixed-mythical": 0.0314,
         "fixed-event-gift": 1.3419
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
-        "C": 56.3427,
-        "R": 35.6147,
-        "SR": 5.6424,
-        "SSR": 0.9918,
-        "UR": 0.0089,
-        "XR": 0.0436,
-        "PR": 0.0,
-        "EVENT": 1.356
+        "C": 56.3507,
+        "R": 35.6198,
+        "SR": 5.6432,
+        "SSR": 0.9776,
+        "UR": 0.0271,
+        "XR": 0.0395,
+        "PR": 0.0002,
+        "EVENT": 1.3419
       },
       "withPityPercentages": {
-        "C": 55.2032,
-        "R": 34.8945,
-        "SR": 5.5283,
-        "SSR": 2.8925,
-        "UR": 0.026,
-        "XR": 0.1271,
-        "PR": 0.0,
-        "EVENT": 1.3286
+        "C": 55.2111,
+        "R": 34.8995,
+        "SR": 5.5291,
+        "SSR": 2.8508,
+        "UR": 0.0789,
+        "XR": 0.1152,
+        "PR": 0.0006,
+        "EVENT": 1.3148
       }
     },
     {
@@ -172,7 +176,7 @@
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.9844,
+      "guaranteeStatePercentage": 1.9843,
       "sourceWeightShare": {
         "random-species": 97.2445,
         "random-event-encounter": 1.119,
@@ -180,25 +184,26 @@
         "fixed-mythical": 0.048,
         "fixed-event-gift": 1.4054
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
-        "C": 56.2544,
-        "R": 35.5589,
-        "SR": 5.6335,
-        "SSR": 1.0249,
-        "UR": 0.0089,
-        "XR": 0.0999,
-        "PR": 0.0,
-        "EVENT": 1.4194
+        "C": 56.2625,
+        "R": 35.564,
+        "SR": 5.6343,
+        "SSR": 1.005,
+        "UR": 0.0573,
+        "XR": 0.0706,
+        "PR": 0.0009,
+        "EVENT": 1.4054
       },
       "withPityPercentages": {
-        "C": 55.1381,
-        "R": 34.8533,
-        "SR": 5.5217,
-        "SSR": 2.7985,
-        "UR": 0.0243,
-        "XR": 0.2728,
-        "PR": 0.0,
-        "EVENT": 1.3913
+        "C": 55.146,
+        "R": 34.8583,
+        "SR": 5.5225,
+        "SSR": 2.7439,
+        "UR": 0.1565,
+        "XR": 0.1928,
+        "PR": 0.0023,
+        "EVENT": 1.3775
       }
     },
     {
@@ -210,7 +215,7 @@
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.9129,
+      "guaranteeStatePercentage": 1.9127,
       "sourceWeightShare": {
         "random-species": 95.9314,
         "random-event-encounter": 2.2384,
@@ -218,25 +223,26 @@
         "fixed-mythical": 0.2031,
         "fixed-event-gift": 1.3919
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
-        "C": 56.1436,
-        "R": 35.4889,
-        "SR": 5.6563,
-        "SSR": 1.111,
-        "UR": 0.0314,
-        "XR": 0.1627,
-        "PR": 0.0,
-        "EVENT": 1.406
+        "C": 56.1517,
+        "R": 35.494,
+        "SR": 5.6567,
+        "SSR": 1.0717,
+        "UR": 0.0922,
+        "XR": 0.1401,
+        "PR": 0.0017,
+        "EVENT": 1.3919
       },
       "withPityPercentages": {
-        "C": 55.0696,
-        "R": 34.81,
-        "SR": 5.5481,
-        "SSR": 2.7182,
-        "UR": 0.0769,
-        "XR": 0.3981,
-        "PR": 0.0,
-        "EVENT": 1.3791
+        "C": 55.0776,
+        "R": 34.8151,
+        "SR": 5.5485,
+        "SSR": 2.6212,
+        "UR": 0.2255,
+        "XR": 0.3427,
+        "PR": 0.0041,
+        "EVENT": 1.3653
       }
     },
     {
@@ -248,7 +254,7 @@
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.9911,
+      "guaranteeStatePercentage": 1.9851,
       "sourceWeightShare": {
         "random-species": 97.1231,
         "random-event-encounter": 2.0269,
@@ -256,25 +262,26 @@
         "fixed-mythical": 0.0869,
         "fixed-event-gift": 0.6274
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
-        "C": 56.7042,
-        "R": 35.8433,
-        "SR": 5.6931,
-        "SSR": 1.0637,
-        "UR": 0.009,
-        "XR": 0.0452,
-        "PR": 0.0,
-        "EVENT": 0.6415
+        "C": 56.7123,
+        "R": 35.8484,
+        "SR": 5.6798,
+        "SSR": 1.049,
+        "UR": 0.051,
+        "XR": 0.032,
+        "PR": 0.0001,
+        "EVENT": 0.6274
       },
       "withPityPercentages": {
-        "C": 55.5752,
-        "R": 35.1296,
-        "SR": 5.5797,
-        "SSR": 2.937,
-        "UR": 0.0247,
-        "XR": 0.1249,
-        "PR": 0.0,
-        "EVENT": 0.6288
+        "C": 55.5866,
+        "R": 35.1368,
+        "SR": 5.5671,
+        "SSR": 2.8676,
+        "UR": 0.1393,
+        "XR": 0.0875,
+        "PR": 0.0002,
+        "EVENT": 0.6149
       }
     },
     {
@@ -286,7 +293,7 @@
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.9534,
+      "guaranteeStatePercentage": 1.9533,
       "sourceWeightShare": {
         "random-species": 97.0468,
         "random-event-encounter": 1.8918,
@@ -294,25 +301,26 @@
         "fixed-mythical": 0.1769,
         "fixed-event-gift": 0.7616
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
-        "C": 56.5833,
-        "R": 35.7669,
-        "SR": 5.6665,
-        "SSR": 1.0623,
-        "UR": 0.0384,
-        "XR": 0.1069,
-        "PR": 0.0,
-        "EVENT": 0.7758
+        "C": 56.5914,
+        "R": 35.772,
+        "SR": 5.6673,
+        "SSR": 1.0156,
+        "UR": 0.0755,
+        "XR": 0.1151,
+        "PR": 0.0015,
+        "EVENT": 0.7616
       },
       "withPityPercentages": {
-        "C": 55.478,
-        "R": 35.0682,
-        "SR": 5.5558,
-        "SSR": 2.7599,
-        "UR": 0.0998,
-        "XR": 0.2777,
-        "PR": 0.0,
-        "EVENT": 0.7606
+        "C": 55.486,
+        "R": 35.0732,
+        "SR": 5.5566,
+        "SSR": 2.6383,
+        "UR": 0.1961,
+        "XR": 0.2991,
+        "PR": 0.004,
+        "EVENT": 0.7468
       }
     },
     {
@@ -324,7 +332,7 @@
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.7874,
+      "guaranteeStatePercentage": 1.8099,
       "sourceWeightShare": {
         "random-species": 96.0336,
         "random-event-encounter": 2.6536,
@@ -332,25 +340,26 @@
         "fixed-mythical": 0.4094,
         "fixed-event-gift": 0.556
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
-        "C": 56.4395,
-        "R": 35.6759,
-        "SR": 5.6976,
-        "SSR": 1.4084,
-        "UR": 0.0999,
-        "XR": 0.1087,
-        "PR": 0.0,
-        "EVENT": 0.5701
+        "C": 56.4476,
+        "R": 35.681,
+        "SR": 5.7555,
+        "SSR": 1.2729,
+        "UR": 0.1568,
+        "XR": 0.1286,
+        "PR": 0.0016,
+        "EVENT": 0.556
       },
       "withPityPercentages": {
-        "C": 55.4307,
-        "R": 35.0383,
-        "SR": 5.5957,
-        "SSR": 2.94,
-        "UR": 0.2085,
-        "XR": 0.2269,
-        "PR": 0.0,
-        "EVENT": 0.5599
+        "C": 55.4259,
+        "R": 35.0352,
+        "SR": 5.6513,
+        "SSR": 2.7268,
+        "UR": 0.3358,
+        "XR": 0.2755,
+        "PR": 0.0035,
+        "EVENT": 0.5459
       }
     },
     {
@@ -362,7 +371,7 @@
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.9645,
+      "guaranteeStatePercentage": 1.9836,
       "sourceWeightShare": {
         "random-species": 87.9151,
         "random-event-encounter": 11.5841,
@@ -370,25 +379,26 @@
         "fixed-mythical": 0.031,
         "fixed-event-gift": 0.1896
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
-        "C": 56.9039,
-        "R": 35.9911,
-        "SR": 5.7201,
-        "SSR": 1.1074,
-        "UR": 0.009,
-        "XR": 0.0646,
-        "PR": 0.0,
-        "EVENT": 0.2038
+        "C": 56.9121,
+        "R": 35.9965,
+        "SR": 5.7662,
+        "SSR": 1.0461,
+        "UR": 0.0538,
+        "XR": 0.0355,
+        "PR": 0.0002,
+        "EVENT": 0.1896
       },
       "withPityPercentages": {
-        "C": 55.7861,
-        "R": 35.284,
-        "SR": 5.6078,
-        "SSR": 2.9277,
-        "UR": 0.0238,
-        "XR": 0.1709,
-        "PR": 0.0,
-        "EVENT": 0.1998
+        "C": 55.7832,
+        "R": 35.2825,
+        "SR": 5.6518,
+        "SSR": 2.8526,
+        "UR": 0.1468,
+        "XR": 0.0967,
+        "PR": 0.0006,
+        "EVENT": 0.1859
       }
     },
     {
@@ -400,7 +410,7 @@
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.9772,
+      "guaranteeStatePercentage": 2.0084,
       "sourceWeightShare": {
         "random-species": 95.0943,
         "random-event-encounter": 4.321,
@@ -408,25 +418,26 @@
         "fixed-mythical": 0.03,
         "fixed-event-gift": 0.3253
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
-        "C": 56.8559,
-        "R": 35.96,
-        "SR": 5.6938,
-        "SSR": 1.1001,
-        "UR": 0.009,
-        "XR": 0.0417,
+        "C": 56.864,
+        "R": 35.9641,
+        "SR": 5.7695,
+        "SSR": 1.0151,
+        "UR": 0.0367,
+        "XR": 0.0252,
         "PR": 0.0,
-        "EVENT": 0.3395
+        "EVENT": 0.3253
       },
       "withPityPercentages": {
-        "C": 55.7318,
-        "R": 35.249,
-        "SR": 5.5812,
-        "SSR": 2.9684,
-        "UR": 0.0242,
-        "XR": 0.1125,
-        "PR": 0.0,
-        "EVENT": 0.3328
+        "C": 55.722,
+        "R": 35.2418,
+        "SR": 5.6536,
+        "SSR": 2.8875,
+        "UR": 0.1045,
+        "XR": 0.0718,
+        "PR": 0.0001,
+        "EVENT": 0.3188
       }
     },
     {
@@ -438,7 +449,7 @@
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 2.0371,
+      "guaranteeStatePercentage": 2.0445,
       "sourceWeightShare": {
         "random-species": 95.9943,
         "random-event-encounter": 3.0718,
@@ -446,25 +457,26 @@
         "fixed-mythical": 0.0494,
         "fixed-event-gift": 0.816
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
-        "C": 56.6562,
-        "R": 35.8301,
-        "SR": 5.6738,
-        "SSR": 0.959,
-        "UR": 0.009,
-        "XR": 0.0418,
-        "PR": 0.0,
-        "EVENT": 0.8301
+        "C": 56.6643,
+        "R": 35.8346,
+        "SR": 5.6926,
+        "SSR": 0.9335,
+        "UR": 0.0238,
+        "XR": 0.0347,
+        "PR": 0.0006,
+        "EVENT": 0.816
       },
       "withPityPercentages": {
-        "C": 55.5021,
-        "R": 35.1002,
-        "SR": 5.5582,
-        "SSR": 2.8741,
-        "UR": 0.0268,
-        "XR": 0.1254,
-        "PR": 0.0,
-        "EVENT": 0.8132
+        "C": 55.5058,
+        "R": 35.1019,
+        "SR": 5.5762,
+        "SSR": 2.8372,
+        "UR": 0.0723,
+        "XR": 0.1054,
+        "PR": 0.0018,
+        "EVENT": 0.7993
       }
     },
     {
@@ -476,7 +488,7 @@
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.9765,
+      "guaranteeStatePercentage": 1.9786,
       "sourceWeightShare": {
         "random-species": 92.8946,
         "random-event-encounter": 5.5131,
@@ -484,25 +496,26 @@
         "fixed-mythical": 0.0727,
         "fixed-event-gift": 1.3429
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
-        "C": 56.2797,
-        "R": 35.5749,
-        "SR": 5.6361,
-        "SSR": 1.0677,
-        "UR": 0.0089,
-        "XR": 0.0757,
-        "PR": 0.0,
-        "EVENT": 1.357
+        "C": 56.2877,
+        "R": 35.58,
+        "SR": 5.6418,
+        "SSR": 1.034,
+        "UR": 0.0565,
+        "XR": 0.0568,
+        "PR": 0.0003,
+        "EVENT": 1.3429
       },
       "withPityPercentages": {
-        "C": 55.1673,
-        "R": 34.8718,
-        "SR": 5.5247,
-        "SSR": 2.878,
-        "UR": 0.024,
-        "XR": 0.2041,
-        "PR": 0.0,
-        "EVENT": 1.3302
+        "C": 55.174,
+        "R": 34.876,
+        "SR": 5.5302,
+        "SSR": 2.7962,
+        "UR": 0.1529,
+        "XR": 0.1535,
+        "PR": 0.0007,
+        "EVENT": 1.3164
       }
     },
     {
@@ -514,7 +527,7 @@
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 2.0293,
+      "guaranteeStatePercentage": 2.0292,
       "sourceWeightShare": {
         "random-species": 95.2386,
         "random-event-encounter": 3.5773,
@@ -522,25 +535,26 @@
         "fixed-mythical": 0.0836,
         "fixed-event-gift": 1.0279
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
-        "C": 56.5132,
-        "R": 35.7225,
-        "SR": 5.6943,
-        "SSR": 0.9901,
-        "UR": 0.0089,
-        "XR": 0.029,
-        "PR": 0.0,
-        "EVENT": 1.042
+        "C": 56.5212,
+        "R": 35.7276,
+        "SR": 5.6951,
+        "SSR": 0.973,
+        "UR": 0.0333,
+        "XR": 0.0218,
+        "PR": 0.0001,
+        "EVENT": 1.0279
       },
       "withPityPercentages": {
-        "C": 55.3663,
-        "R": 34.9976,
-        "SR": 5.5787,
-        "SSR": 2.9243,
-        "UR": 0.0264,
-        "XR": 0.0858,
-        "PR": 0.0,
-        "EVENT": 1.0209
+        "C": 55.3743,
+        "R": 35.0026,
+        "SR": 5.5795,
+        "SSR": 2.8736,
+        "UR": 0.0984,
+        "XR": 0.0644,
+        "PR": 0.0002,
+        "EVENT": 1.007
       }
     },
     {
@@ -552,7 +566,7 @@
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 2.0167,
+      "guaranteeStatePercentage": 2.025,
       "sourceWeightShare": {
         "random-species": 95.9468,
         "random-event-encounter": 3.184,
@@ -560,25 +574,26 @@
         "fixed-mythical": 0.0768,
         "fixed-event-gift": 0.7036
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
-        "C": 56.6932,
-        "R": 35.8363,
-        "SR": 5.6953,
-        "SSR": 1.0485,
-        "UR": 0.009,
-        "XR": 0.0,
+        "C": 56.7013,
+        "R": 35.8414,
+        "SR": 5.7156,
+        "SSR": 1.0026,
+        "UR": 0.0349,
+        "XR": 0.0005,
         "PR": 0.0,
-        "EVENT": 0.7178
+        "EVENT": 0.7036
       },
       "withPityPercentages": {
-        "C": 55.5499,
-        "R": 35.1136,
-        "SR": 5.5804,
-        "SSR": 3.027,
-        "UR": 0.0259,
-        "XR": 0.0,
+        "C": 55.5531,
+        "R": 35.1156,
+        "SR": 5.5998,
+        "SSR": 2.9383,
+        "UR": 0.1023,
+        "XR": 0.0014,
         "PR": 0.0,
-        "EVENT": 0.7033
+        "EVENT": 0.6894
       }
     },
     {
@@ -590,7 +605,7 @@
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.9496,
+      "guaranteeStatePercentage": 1.9525,
       "sourceWeightShare": {
         "random-species": 94.4757,
         "random-event-encounter": 3.7535,
@@ -598,25 +613,26 @@
         "fixed-mythical": 0.0919,
         "fixed-event-gift": 1.4554
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
-        "C": 56.1776,
-        "R": 35.5104,
-        "SR": 5.6258,
-        "SSR": 1.098,
-        "UR": 0.0395,
-        "XR": 0.0792,
-        "PR": 0.0,
-        "EVENT": 1.4695
+        "C": 56.1856,
+        "R": 35.5155,
+        "SR": 5.6336,
+        "SSR": 1.0686,
+        "UR": 0.0697,
+        "XR": 0.0709,
+        "PR": 0.0006,
+        "EVENT": 1.4554
       },
       "withPityPercentages": {
-        "C": 55.0824,
-        "R": 34.8181,
-        "SR": 5.5162,
-        "SSR": 2.836,
-        "UR": 0.1021,
-        "XR": 0.2045,
-        "PR": 0.0,
-        "EVENT": 1.4408
+        "C": 55.0886,
+        "R": 34.822,
+        "SR": 5.5237,
+        "SSR": 2.7723,
+        "UR": 0.1809,
+        "XR": 0.184,
+        "PR": 0.0015,
+        "EVENT": 1.427
       }
     },
     {
@@ -628,7 +644,7 @@
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.989,
+      "guaranteeStatePercentage": 1.9927,
       "sourceWeightShare": {
         "random-species": 96.6511,
         "random-event-encounter": 2.6113,
@@ -636,25 +652,26 @@
         "fixed-mythical": 0.0,
         "fixed-event-gift": 0.5256
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
-        "C": 56.7685,
-        "R": 35.8839,
-        "SR": 5.685,
-        "SSR": 1.0714,
-        "UR": 0.009,
-        "XR": 0.0424,
+        "C": 56.7766,
+        "R": 35.889,
+        "SR": 5.6948,
+        "SSR": 1.0544,
+        "UR": 0.045,
+        "XR": 0.0145,
         "PR": 0.0,
-        "EVENT": 0.5398
+        "EVENT": 0.5256
       },
       "withPityPercentages": {
-        "C": 55.6394,
-        "R": 35.1702,
-        "SR": 5.5719,
-        "SSR": 2.9481,
-        "UR": 0.0247,
-        "XR": 0.1166,
-        "PR": 0.0,
-        "EVENT": 0.5291
+        "C": 55.6452,
+        "R": 35.1739,
+        "SR": 5.5813,
+        "SSR": 2.9195,
+        "UR": 0.1247,
+        "XR": 0.0403,
+        "PR": 0.0001,
+        "EVENT": 0.5152
       }
     },
     {
@@ -666,7 +683,7 @@
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.9276,
+      "guaranteeStatePercentage": 1.9494,
       "sourceWeightShare": {
         "random-species": 96.2809,
         "random-event-encounter": 2.6645,
@@ -674,25 +691,26 @@
         "fixed-mythical": 0.0806,
         "fixed-event-gift": 0.6381
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
-        "C": 56.5872,
-        "R": 35.7973,
-        "SR": 5.6937,
-        "SSR": 1.1766,
-        "UR": 0.0089,
-        "XR": 0.084,
-        "PR": 0.0,
-        "EVENT": 0.6523
+        "C": 56.5953,
+        "R": 35.8017,
+        "SR": 5.7477,
+        "SSR": 1.0996,
+        "UR": 0.0637,
+        "XR": 0.0529,
+        "PR": 0.001,
+        "EVENT": 0.6381
       },
       "withPityPercentages": {
-        "C": 55.4964,
-        "R": 35.1072,
-        "SR": 5.584,
-        "SSR": 2.9405,
-        "UR": 0.0223,
-        "XR": 0.2098,
-        "PR": 0.0,
-        "EVENT": 0.6397
+        "C": 55.492,
+        "R": 35.1038,
+        "SR": 5.6357,
+        "SSR": 2.8392,
+        "UR": 0.1645,
+        "XR": 0.1366,
+        "PR": 0.0025,
+        "EVENT": 0.6257
       }
     },
     {
@@ -704,7 +722,7 @@
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 2.0217,
+      "guaranteeStatePercentage": 2.0426,
       "sourceWeightShare": {
         "random-species": 95.9769,
         "random-event-encounter": 3.3246,
@@ -712,25 +730,26 @@
         "fixed-mythical": 0.0356,
         "fixed-event-gift": 0.564
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
-        "C": 56.7908,
-        "R": 35.898,
-        "SR": 5.6873,
-        "SSR": 1.012,
-        "UR": 0.009,
-        "XR": 0.0247,
-        "PR": 0.0,
-        "EVENT": 0.5782
+        "C": 56.7989,
+        "R": 35.9031,
+        "SR": 5.737,
+        "SSR": 0.9515,
+        "UR": 0.0211,
+        "XR": 0.0241,
+        "PR": 0.0002,
+        "EVENT": 0.564
       },
       "withPityPercentages": {
-        "C": 55.6427,
-        "R": 35.1723,
-        "SR": 5.5723,
-        "SSR": 2.9481,
-        "UR": 0.0261,
-        "XR": 0.0721,
-        "PR": 0.0,
-        "EVENT": 0.5665
+        "C": 55.6388,
+        "R": 35.1698,
+        "SR": 5.6198,
+        "SSR": 2.8818,
+        "UR": 0.0638,
+        "XR": 0.0731,
+        "PR": 0.0006,
+        "EVENT": 0.5525
       }
     },
     {
@@ -742,7 +761,7 @@
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 2.0173,
+      "guaranteeStatePercentage": 2.02,
       "sourceWeightShare": {
         "random-species": 96.7761,
         "random-event-encounter": 2.4486,
@@ -750,25 +769,26 @@
         "fixed-mythical": 0.0,
         "fixed-event-gift": 0.6296
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
-        "C": 56.7469,
-        "R": 35.8702,
-        "SR": 5.6829,
-        "SSR": 0.9889,
-        "UR": 0.009,
-        "XR": 0.0583,
-        "PR": 0.0,
-        "EVENT": 0.6438
+        "C": 56.755,
+        "R": 35.8754,
+        "SR": 5.6902,
+        "SSR": 0.9791,
+        "UR": 0.0239,
+        "XR": 0.0464,
+        "PR": 0.0004,
+        "EVENT": 0.6296
       },
       "withPityPercentages": {
-        "C": 55.6022,
-        "R": 35.1466,
-        "SR": 5.5682,
-        "SSR": 2.8578,
-        "UR": 0.0259,
-        "XR": 0.1685,
-        "PR": 0.0,
-        "EVENT": 0.6308
+        "C": 55.6086,
+        "R": 35.1507,
+        "SR": 5.5753,
+        "SSR": 2.8432,
+        "UR": 0.0694,
+        "XR": 0.1349,
+        "PR": 0.0011,
+        "EVENT": 0.6169
       }
     },
     {
@@ -780,7 +800,7 @@
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.9468,
+      "guaranteeStatePercentage": 1.9467,
       "sourceWeightShare": {
         "random-species": 95.502,
         "random-event-encounter": 2.9844,
@@ -788,25 +808,26 @@
         "fixed-mythical": 0.0,
         "fixed-event-gift": 1.1938
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
-        "C": 56.3247,
-        "R": 35.6034,
-        "SR": 5.6406,
-        "SSR": 1.108,
-        "UR": 0.0089,
-        "XR": 0.1066,
-        "PR": 0.0,
-        "EVENT": 1.2078
+        "C": 56.3328,
+        "R": 35.6085,
+        "SR": 5.6414,
+        "SSR": 1.0946,
+        "UR": 0.0312,
+        "XR": 0.0967,
+        "PR": 0.0011,
+        "EVENT": 1.1938
       },
       "withPityPercentages": {
-        "C": 55.2282,
-        "R": 34.9103,
-        "SR": 5.5308,
-        "SSR": 2.8494,
-        "UR": 0.0229,
-        "XR": 0.2741,
-        "PR": 0.0,
-        "EVENT": 1.1843
+        "C": 55.2361,
+        "R": 34.9153,
+        "SR": 5.5316,
+        "SSR": 2.8148,
+        "UR": 0.0801,
+        "XR": 0.2487,
+        "PR": 0.0028,
+        "EVENT": 1.1705
       }
     },
     {
@@ -818,7 +839,7 @@
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.7923,
+      "guaranteeStatePercentage": 1.7995,
       "sourceWeightShare": {
         "random-species": 94.2978,
         "random-event-encounter": 3.3004,
@@ -826,25 +847,26 @@
         "fixed-mythical": 0.2376,
         "fixed-event-gift": 1.6691
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
-        "C": 55.8168,
-        "R": 35.2823,
-        "SR": 5.6133,
-        "SSR": 1.4072,
-        "UR": 0.0088,
-        "XR": 0.1886,
-        "PR": 0.0,
-        "EVENT": 1.683
+        "C": 55.8247,
+        "R": 35.2873,
+        "SR": 5.6325,
+        "SSR": 1.3006,
+        "UR": 0.1254,
+        "XR": 0.1579,
+        "PR": 0.0025,
+        "EVENT": 1.6691
       },
       "withPityPercentages": {
-        "C": 54.8164,
-        "R": 34.6499,
-        "SR": 5.5127,
-        "SSR": 2.9538,
-        "UR": 0.0185,
-        "XR": 0.3959,
-        "PR": 0.0,
-        "EVENT": 1.6528
+        "C": 54.8202,
+        "R": 34.6523,
+        "SR": 5.5312,
+        "SSR": 2.7526,
+        "UR": 0.2653,
+        "XR": 0.3342,
+        "PR": 0.0052,
+        "EVENT": 1.639
       }
     },
     {
@@ -864,25 +886,26 @@
         "fixed-mythical": 0.0348,
         "fixed-event-gift": 0.3966
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
-        "C": 56.9436,
-        "R": 35.9946,
-        "SR": 5.7026,
-        "SSR": 0.9394,
-        "UR": 0.009,
-        "XR": 0.0,
+        "C": 56.9518,
+        "R": 35.9997,
+        "SR": 5.7034,
+        "SSR": 0.9281,
+        "UR": 0.0202,
+        "XR": 0.0002,
         "PR": 0.0,
-        "EVENT": 0.4108
+        "EVENT": 0.3966
       },
       "withPityPercentages": {
-        "C": 55.7686,
-        "R": 35.2518,
-        "SR": 5.5849,
-        "SSR": 2.964,
-        "UR": 0.0284,
-        "XR": 0.0,
+        "C": 55.7766,
+        "R": 35.2569,
+        "SR": 5.5857,
+        "SSR": 2.928,
+        "UR": 0.0638,
+        "XR": 0.0006,
         "PR": 0.0,
-        "EVENT": 0.4023
+        "EVENT": 0.3884
       }
     },
     {
@@ -894,7 +917,7 @@
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 2.0191,
+      "guaranteeStatePercentage": 2.019,
       "sourceWeightShare": {
         "random-species": 95.7523,
         "random-event-encounter": 3.5532,
@@ -902,25 +925,26 @@
         "fixed-mythical": 0.0831,
         "fixed-event-gift": 0.5537
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
-        "C": 56.7932,
-        "R": 35.8995,
-        "SR": 5.6875,
-        "SSR": 1.0014,
-        "UR": 0.0367,
-        "XR": 0.0138,
-        "PR": 0.0,
-        "EVENT": 0.5679
+        "C": 56.8013,
+        "R": 35.9046,
+        "SR": 5.6883,
+        "SSR": 0.984,
+        "UR": 0.0403,
+        "XR": 0.027,
+        "PR": 0.0008,
+        "EVENT": 0.5537
       },
       "withPityPercentages": {
-        "C": 55.6465,
-        "R": 35.1746,
-        "SR": 5.5727,
-        "SSR": 2.9033,
-        "UR": 0.1063,
-        "XR": 0.0401,
-        "PR": 0.0,
-        "EVENT": 0.5565
+        "C": 55.6544,
+        "R": 35.1797,
+        "SR": 5.5735,
+        "SSR": 2.8524,
+        "UR": 0.1169,
+        "XR": 0.0782,
+        "PR": 0.0023,
+        "EVENT": 0.5426
       }
     },
     {
@@ -940,25 +964,26 @@
         "fixed-mythical": 0.1383,
         "fixed-event-gift": 0.7426
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
-        "C": 56.6316,
-        "R": 35.7974,
-        "SR": 5.6713,
-        "SSR": 1.0699,
-        "UR": 0.0089,
-        "XR": 0.064,
-        "PR": 0.0,
-        "EVENT": 0.7568
+        "C": 56.6397,
+        "R": 35.8025,
+        "SR": 5.6721,
+        "SSR": 1.0234,
+        "UR": 0.0612,
+        "XR": 0.058,
+        "PR": 0.0004,
+        "EVENT": 0.7426
       },
       "withPityPercentages": {
-        "C": 55.51,
-        "R": 35.0884,
-        "SR": 5.559,
-        "SSR": 2.9028,
-        "UR": 0.0243,
-        "XR": 0.1737,
-        "PR": 0.0,
-        "EVENT": 0.7418
+        "C": 55.518,
+        "R": 35.0934,
+        "SR": 5.5598,
+        "SSR": 2.7763,
+        "UR": 0.1661,
+        "XR": 0.1574,
+        "PR": 0.001,
+        "EVENT": 0.7279
       }
     },
     {
@@ -970,7 +995,7 @@
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.8605,
+      "guaranteeStatePercentage": 1.8604,
       "sourceWeightShare": {
         "random-species": 91.1998,
         "random-event-encounter": 6.9643,
@@ -978,25 +1003,26 @@
         "fixed-mythical": 0.0,
         "fixed-event-gift": 1.3029
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
-        "C": 56.1404,
-        "R": 35.4869,
-        "SR": 5.6221,
-        "SSR": 1.0103,
-        "UR": 0.0089,
-        "XR": 0.4145,
-        "PR": 0.0,
-        "EVENT": 1.3169
+        "C": 56.1484,
+        "R": 35.4919,
+        "SR": 5.6229,
+        "SSR": 1.0028,
+        "UR": 0.1,
+        "XR": 0.3286,
+        "PR": 0.0025,
+        "EVENT": 1.3029
       },
       "withPityPercentages": {
-        "C": 55.0959,
-        "R": 34.8266,
-        "SR": 5.5175,
-        "SSR": 2.3025,
-        "UR": 0.0202,
-        "XR": 0.9448,
-        "PR": 0.0,
-        "EVENT": 1.2924
+        "C": 55.1038,
+        "R": 34.8316,
+        "SR": 5.5183,
+        "SSR": 2.2852,
+        "UR": 0.2278,
+        "XR": 0.7489,
+        "PR": 0.0056,
+        "EVENT": 1.2786
       }
     },
     {
@@ -1008,7 +1034,7 @@
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.9319,
+      "guaranteeStatePercentage": 1.9596,
       "sourceWeightShare": {
         "random-species": 94.2876,
         "random-event-encounter": 4.3464,
@@ -1016,25 +1042,26 @@
         "fixed-mythical": 0.1242,
         "fixed-event-gift": 1.0119
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
-        "C": 56.4091,
-        "R": 35.6567,
-        "SR": 5.649,
-        "SSR": 1.1801,
-        "UR": 0.0365,
-        "XR": 0.0425,
-        "PR": 0.0,
-        "EVENT": 1.026
+        "C": 56.4172,
+        "R": 35.6618,
+        "SR": 5.7164,
+        "SSR": 1.0833,
+        "UR": 0.0595,
+        "XR": 0.0493,
+        "PR": 0.0007,
+        "EVENT": 1.0119
       },
       "withPityPercentages": {
-        "C": 55.3193,
-        "R": 34.9679,
-        "SR": 5.5399,
-        "SSR": 2.968,
-        "UR": 0.0918,
-        "XR": 0.107,
-        "PR": 0.0,
-        "EVENT": 1.0061
+        "C": 55.3116,
+        "R": 34.963,
+        "SR": 5.6043,
+        "SSR": 2.8418,
+        "UR": 0.1561,
+        "XR": 0.1294,
+        "PR": 0.0017,
+        "EVENT": 0.992
       }
     },
     {
@@ -1046,7 +1073,7 @@
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.8763,
+      "guaranteeStatePercentage": 1.8762,
       "sourceWeightShare": {
         "random-species": 94.2496,
         "random-event-encounter": 4.1127,
@@ -1054,25 +1081,26 @@
         "fixed-mythical": 0.3525,
         "fixed-event-gift": 1.1016
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
-        "C": 56.2537,
-        "R": 35.5585,
-        "SR": 5.6775,
-        "SSR": 1.2058,
-        "UR": 0.0676,
-        "XR": 0.1212,
-        "PR": 0.0,
-        "EVENT": 1.1157
+        "C": 56.2617,
+        "R": 35.5636,
+        "SR": 5.6782,
+        "SSR": 1.1284,
+        "UR": 0.1487,
+        "XR": 0.1166,
+        "PR": 0.0013,
+        "EVENT": 1.1016
       },
       "withPityPercentages": {
-        "C": 55.1982,
-        "R": 34.8913,
-        "SR": 5.571,
-        "SSR": 2.8055,
-        "UR": 0.1574,
-        "XR": 0.2819,
-        "PR": 0.0,
-        "EVENT": 1.0947
+        "C": 55.2061,
+        "R": 34.8963,
+        "SR": 5.5717,
+        "SSR": 2.6249,
+        "UR": 0.3458,
+        "XR": 0.2712,
+        "PR": 0.003,
+        "EVENT": 1.0809
       }
     },
     {
@@ -1084,7 +1112,7 @@
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.8624,
+      "guaranteeStatePercentage": 1.8831,
       "sourceWeightShare": {
         "random-species": 92.4265,
         "random-event-encounter": 6.1802,
@@ -1092,25 +1120,26 @@
         "fixed-mythical": 0.2483,
         "fixed-event-gift": 0.8691
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
-        "C": 56.3935,
-        "R": 35.6469,
-        "SR": 5.6475,
-        "SSR": 1.2021,
-        "UR": 0.1082,
-        "XR": 0.1186,
-        "PR": 0.0,
-        "EVENT": 0.8832
+        "C": 56.4016,
+        "R": 35.652,
+        "SR": 5.6995,
+        "SSR": 1.1173,
+        "UR": 0.1313,
+        "XR": 0.1272,
+        "PR": 0.0021,
+        "EVENT": 0.8691
       },
       "withPityPercentages": {
-        "C": 55.3432,
-        "R": 34.983,
-        "SR": 5.5423,
-        "SSR": 2.7465,
-        "UR": 0.2473,
-        "XR": 0.271,
-        "PR": 0.0,
-        "EVENT": 0.8667
+        "C": 55.3394,
+        "R": 34.9806,
+        "SR": 5.5922,
+        "SSR": 2.6234,
+        "UR": 0.3082,
+        "XR": 0.2986,
+        "PR": 0.005,
+        "EVENT": 0.8527
       }
     },
     {
@@ -1122,7 +1151,7 @@
       "minimumRarity": "R",
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.2843,
+      "guaranteeStatePercentage": 1.3005,
       "sourceWeightShare": {
         "random-species": 94.3882,
         "random-event-encounter": 4.6997,
@@ -1130,25 +1159,26 @@
         "fixed-mythical": 0.1494,
         "fixed-event-gift": 0.4775
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
         "C": 0.0,
-        "R": 82.6832,
-        "SR": 13.1365,
-        "SSR": 2.7237,
-        "UR": 0.0603,
-        "XR": 0.2616,
-        "PR": 0.0,
-        "EVENT": 1.1347
+        "R": 82.7104,
+        "SR": 13.1933,
+        "SSR": 2.5751,
+        "UR": 0.1936,
+        "XR": 0.2226,
+        "PR": 0.0026,
+        "EVENT": 1.1022
       },
       "withPityPercentages": {
         "C": 0.0,
-        "R": 81.6213,
-        "SR": 12.9678,
-        "SSR": 3.8373,
-        "UR": 0.085,
-        "XR": 0.3686,
-        "PR": 0.0,
-        "EVENT": 1.1201
+        "R": 81.6348,
+        "SR": 13.0218,
+        "SSR": 3.6602,
+        "UR": 0.2752,
+        "XR": 0.3165,
+        "PR": 0.0037,
+        "EVENT": 1.0879
       }
     },
     {
@@ -1168,25 +1198,26 @@
         "fixed-mythical": 1.0795,
         "fixed-event-gift": 0.9199
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
         "C": 0.0,
         "R": 0.0,
-        "SR": 54.0362,
-        "SSR": 27.8333,
-        "UR": 1.2767,
-        "XR": 7.8757,
-        "PR": 0.0,
-        "EVENT": 8.9781
+        "SR": 55.7035,
+        "SSR": 23.5089,
+        "UR": 5.2623,
+        "XR": 6.5973,
+        "PR": 0.0718,
+        "EVENT": 8.8561
       },
       "withPityPercentages": {
         "C": 0.0,
         "R": 0.0,
-        "SR": 54.0362,
-        "SSR": 27.8333,
-        "UR": 1.2767,
-        "XR": 7.8757,
-        "PR": 0.0,
-        "EVENT": 8.9781
+        "SR": 55.7035,
+        "SSR": 23.5089,
+        "UR": 5.2623,
+        "XR": 6.5973,
+        "PR": 0.0718,
+        "EVENT": 8.8561
       }
     },
     {
@@ -1205,24 +1236,25 @@
         "fixed-legendary": 3.4359,
         "fixed-mythical": 1.8007
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
         "C": 0.0,
         "R": 0.0,
         "SR": 0.0,
-        "SSR": 72.8075,
-        "UR": 3.7058,
-        "XR": 23.4867,
-        "PR": 0.0,
+        "SSR": 62.6295,
+        "UR": 15.8478,
+        "XR": 21.2321,
+        "PR": 0.2906,
         "EVENT": 0.0
       },
       "withPityPercentages": {
         "C": 0.0,
         "R": 0.0,
         "SR": 0.0,
-        "SSR": 72.8075,
-        "UR": 3.7058,
-        "XR": 23.4867,
-        "PR": 0.0,
+        "SSR": 62.6295,
+        "UR": 15.8478,
+        "XR": 21.2321,
+        "PR": 0.2906,
         "EVENT": 0.0
       }
     },
@@ -1241,24 +1273,25 @@
         "fixed-legendary": 2.5458,
         "fixed-mythical": 1.1436
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
         "C": 0.0,
         "R": 0.0,
         "SR": 0.0,
-        "SSR": 74.0672,
-        "UR": 3.2028,
-        "XR": 22.73,
-        "PR": 0.0,
+        "SSR": 65.1582,
+        "UR": 14.5948,
+        "XR": 19.9921,
+        "PR": 0.2549,
         "EVENT": 0.0
       },
       "withPityPercentages": {
         "C": 0.0,
         "R": 0.0,
         "SR": 0.0,
-        "SSR": 74.0672,
-        "UR": 3.2028,
-        "XR": 22.73,
-        "PR": 0.0,
+        "SSR": 65.1582,
+        "UR": 14.5948,
+        "XR": 19.9921,
+        "PR": 0.2549,
         "EVENT": 0.0
       }
     },
@@ -1277,24 +1310,25 @@
         "fixed-legendary": 2.5458,
         "fixed-mythical": 1.1436
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
         "C": 0.0,
         "R": 0.0,
         "SR": 0.0,
-        "SSR": 74.0672,
-        "UR": 3.2028,
-        "XR": 22.73,
-        "PR": 0.0,
+        "SSR": 64.8845,
+        "UR": 14.8771,
+        "XR": 20.0168,
+        "PR": 0.2216,
         "EVENT": 0.0
       },
       "withPityPercentages": {
         "C": 0.0,
         "R": 0.0,
         "SR": 0.0,
-        "SSR": 74.0672,
-        "UR": 3.2028,
-        "XR": 22.73,
-        "PR": 0.0,
+        "SSR": 64.8845,
+        "UR": 14.8771,
+        "XR": 20.0168,
+        "PR": 0.2216,
         "EVENT": 0.0
       }
     },
@@ -1311,24 +1345,25 @@
       "sourceWeightShare": {
         "fixed-legendary": 100.0
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
         "C": 0.0,
-        "R": 2.4096,
-        "SR": 1.2048,
-        "SSR": 61.4458,
-        "UR": 0.0,
-        "XR": 34.9398,
-        "PR": 0.0,
+        "R": 2.23,
+        "SR": 10.24,
+        "SSR": 50.165,
+        "UR": 10.205,
+        "XR": 26.97,
+        "PR": 0.19,
         "EVENT": 0.0
       },
       "withPityPercentages": {
         "C": 0.0,
-        "R": 2.4096,
-        "SR": 1.2048,
-        "SSR": 61.4458,
-        "UR": 0.0,
-        "XR": 34.9398,
-        "PR": 0.0,
+        "R": 2.23,
+        "SR": 10.24,
+        "SSR": 50.165,
+        "UR": 10.205,
+        "XR": 26.97,
+        "PR": 0.19,
         "EVENT": 0.0
       }
     },
@@ -1345,24 +1380,25 @@
       "sourceWeightShare": {
         "fixed-mythical": 100.0
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
         "C": 0.0,
         "R": 0.0,
-        "SR": 9.1954,
-        "SSR": 70.1149,
-        "UR": 11.4943,
-        "XR": 9.1954,
-        "PR": 0.0,
+        "SR": 6.755,
+        "SSR": 49.08,
+        "UR": 30.15,
+        "XR": 13.745,
+        "PR": 0.27,
         "EVENT": 0.0
       },
       "withPityPercentages": {
         "C": 0.0,
         "R": 0.0,
-        "SR": 9.1954,
-        "SSR": 70.1149,
-        "UR": 11.4943,
-        "XR": 9.1954,
-        "PR": 0.0,
+        "SR": 6.755,
+        "SSR": 49.08,
+        "UR": 30.15,
+        "XR": 13.745,
+        "PR": 0.27,
         "EVENT": 0.0
       }
     },
@@ -1380,25 +1416,26 @@
         "fixed-event-gift": 87.9747,
         "random-event-encounter": 12.0253
       },
+      "eliteSampleCountPerPolicy": 0,
       "noPityPercentages": {
-        "C": 6.8773,
-        "R": 4.3472,
-        "SR": 0.6887,
+        "C": 6.8783,
+        "R": 4.3478,
+        "SR": 0.6888,
         "SSR": 0.1093,
         "UR": 0.0011,
         "XR": 0.0,
         "PR": 0.0,
-        "EVENT": 87.9764
+        "EVENT": 87.9747
       },
       "withPityPercentages": {
-        "C": 6.709,
-        "R": 4.2408,
-        "SR": 0.6719,
+        "C": 6.71,
+        "R": 4.2414,
+        "SR": 0.672,
         "SSR": 2.5297,
         "UR": 0.0252,
         "XR": 0.0,
         "PR": 0.0,
-        "EVENT": 85.8234
+        "EVENT": 85.8218
       }
     },
     {
@@ -1418,25 +1455,26 @@
         "fixed-mythical": 0.0,
         "fixed-event-gift": 0.0
       },
+      "eliteSampleCountPerPolicy": 0,
       "noPityPercentages": {
-        "C": 57.1903,
-        "R": 36.1505,
-        "SR": 5.7273,
-        "SSR": 0.9085,
+        "C": 57.1985,
+        "R": 36.1557,
+        "SR": 5.7281,
+        "SSR": 0.9087,
         "UR": 0.009,
         "XR": 0.0,
         "PR": 0.0,
-        "EVENT": 0.0143
+        "EVENT": 0.0
       },
       "withPityPercentages": {
-        "C": 56.0025,
-        "R": 35.3997,
-        "SR": 5.6083,
-        "SSR": 2.9461,
+        "C": 56.0106,
+        "R": 35.4048,
+        "SR": 5.6091,
+        "SSR": 2.9462,
         "UR": 0.0293,
         "XR": 0.0,
         "PR": 0.0,
-        "EVENT": 0.014
+        "EVENT": 0.0
       }
     },
     {
@@ -1448,7 +1486,7 @@
       "minimumRarity": null,
       "pityLimit": 40,
       "pityMinimumRarity": "SSR",
-      "guaranteeStatePercentage": 1.9714,
+      "guaranteeStatePercentage": 1.9713,
       "sourceWeightShare": {
         "random-species": 99.7506,
         "random-event-encounter": 0.0,
@@ -1456,25 +1494,26 @@
         "fixed-mythical": 0.0,
         "fixed-event-gift": 0.0
       },
+      "eliteSampleCountPerPolicy": 20000,
       "noPityPercentages": {
-        "C": 57.0477,
-        "R": 36.0604,
-        "SR": 5.713,
-        "SSR": 0.9063,
-        "UR": 0.009,
-        "XR": 0.2494,
-        "PR": 0.0,
-        "EVENT": 0.0143
+        "C": 57.0559,
+        "R": 36.0655,
+        "SR": 5.7138,
+        "SSR": 0.9064,
+        "UR": 0.1086,
+        "XR": 0.1491,
+        "PR": 0.0006,
+        "EVENT": 0.0
       },
       "withPityPercentages": {
-        "C": 55.9231,
-        "R": 35.3495,
-        "SR": 5.6004,
-        "SSR": 2.4224,
-        "UR": 0.0241,
-        "XR": 0.6666,
-        "PR": 0.0,
-        "EVENT": 0.014
+        "C": 55.9311,
+        "R": 35.3546,
+        "SR": 5.6012,
+        "SSR": 2.4225,
+        "UR": 0.2903,
+        "XR": 0.3986,
+        "PR": 0.0017,
+        "EVENT": 0.0
       }
     },
     {
@@ -1494,25 +1533,26 @@
         "fixed-mythical": 0.0,
         "fixed-event-gift": 0.0
       },
+      "eliteSampleCountPerPolicy": 0,
       "noPityPercentages": {
-        "C": 57.1903,
-        "R": 36.1505,
-        "SR": 5.7273,
-        "SSR": 0.9085,
+        "C": 57.1985,
+        "R": 36.1557,
+        "SR": 5.7281,
+        "SSR": 0.9087,
         "UR": 0.009,
         "XR": 0.0,
         "PR": 0.0,
-        "EVENT": 0.0143
+        "EVENT": 0.0
       },
       "withPityPercentages": {
-        "C": 56.0025,
-        "R": 35.3997,
-        "SR": 5.6083,
-        "SSR": 2.9461,
+        "C": 56.0106,
+        "R": 35.4048,
+        "SR": 5.6091,
+        "SSR": 2.9462,
         "UR": 0.0293,
         "XR": 0.0,
         "PR": 0.0,
-        "EVENT": 0.014
+        "EVENT": 0.0
       }
     }
   ]

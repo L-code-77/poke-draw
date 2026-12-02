@@ -52,6 +52,12 @@ DEFAULT_DB = DATA_DIR / "poke-draw.sqlite3"
 APP_TIMEZONE = ZoneInfo("Asia/Shanghai")
 RARITY_BY_CODE = {band["code"]: band for band in RARITY_BANDS}
 RARITY_ORDER = ["C", "R", "SR", "SSR", "UR", "XR", "PR"]
+STANDARD_DYNAMIC_POLICIES = {
+    "random-species",
+    "random-event-encounter",
+    "fixed-legendary",
+    "fixed-mythical",
+}
 PLAYER_SESSION_KEY = "player_id"
 PLAYER_ID_PATTERN = re.compile(r"^player-[0-9a-f]{32}$")
 
@@ -981,10 +987,7 @@ class GameDatabase:
                     )
                     updated += 1
                 continue
-            if policy not in {
-                "random-species",
-                "random-event-encounter",
-            }:
+            if policy not in STANDARD_DYNAMIC_POLICIES:
                 continue
             try:
                 level = int(card["level"])
@@ -1786,6 +1789,11 @@ class GameDatabase:
             "eventId": card.get("eventId"),
             "sourceKind": card.get("sourceKind"),
             "generationPolicy": card.get("generationPolicy"),
+            "ratingCategory": (
+                "event-fixed"
+                if card["generationPolicy"] == "fixed-event-gift"
+                else "standard"
+            ),
             "attributePolicy": card.get("attributePolicy"),
             "fixedFamily": card.get("fixedFamily"),
             "packId": pack_id,
@@ -1965,9 +1973,14 @@ class GameDatabase:
             )
             return specimen, card
         if policy in {"fixed-legendary", "fixed-mythical"}:
-            template = card.get("specimen")
+            template = (
+                card.get("specimenTemplate")
+                or card.get("specimen")
+            )
             if not template:
-                raise RuntimeError(f"Missing specimen for {card['cardId']}")
+                raise RuntimeError(
+                    f"Missing elite template for {card['cardId']}"
+                )
             specimen = generate_high_iv_specimen(
                 template["baseStats"],
                 rng,

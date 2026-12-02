@@ -728,6 +728,37 @@ class ServerApiTests(unittest.TestCase):
                 ],
             )
 
+    def test_legendary_and_mythical_rarity_is_recalculated_per_draw(
+        self,
+    ) -> None:
+        app_data = self.app.extensions["app_data"]
+        database = self.app.extensions["database"]
+        for policy in ("fixed-legendary", "fixed-mythical"):
+            card = next(
+                card
+                for card in app_data.card_pool["cards"]
+                if card["generationPolicy"] == policy
+            )
+            self.assertEqual(card["rarity"], "DYNAMIC")
+            self.assertFalse(card.get("specimen"))
+            self.assertIn("specimenTemplate", card)
+            for seed in range(12):
+                specimen, selected = database._resolve_candidate(
+                    card,
+                    random.Random(f"{policy}:{seed}"),
+                )
+                self.assertIs(selected, card)
+                self.assertIn(
+                    specimen["rarity"],
+                    {"C", "R", "SR", "SSR", "UR", "XR", "PR"},
+                )
+                self.assertEqual(
+                    card["rarityPolicyVersion"],
+                    app_data.card_pool["generationRule"][
+                        "rarityPolicy"
+                    ]["version"],
+                )
+
     def test_mega_pack_and_base_pack_filter_actual_forms(self) -> None:
         app_data = self.app.extensions["app_data"]
         mega_cards = app_data.candidates["theme-mega"]

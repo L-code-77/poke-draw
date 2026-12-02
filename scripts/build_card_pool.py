@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build drawable card subjects using random, event-fixed, and species-fixed rules."""
+"""Build drawable card subjects and source-specific draw templates."""
 
 from __future__ import annotations
 
@@ -13,23 +13,25 @@ from typing import Any
 
 try:
     from scripts.card_rules import (
-        FIXED_SPECIMEN_POLICY,
+        ELITE_TEMPLATE_POLICY,
+        HIGH_IV_SPECIMEN_POLICY,
         RANDOM_SPECIMEN_POLICY,
         RARITY_BANDS,
         RARITY_POLICY,
         STAT_KEYS,
-        generate_fixed_specimen,
+        generate_elite_template,
         validate_stat_map,
     )
     from scripts.evolution_rules import evolution_constraints_for_species
 except ModuleNotFoundError:
     from card_rules import (  # type: ignore[no-redef]
-        FIXED_SPECIMEN_POLICY,
+        ELITE_TEMPLATE_POLICY,
+        HIGH_IV_SPECIMEN_POLICY,
         RANDOM_SPECIMEN_POLICY,
         RARITY_BANDS,
         RARITY_POLICY,
         STAT_KEYS,
-        generate_fixed_specimen,
+        generate_elite_template,
         validate_stat_map,
     )
     from evolution_rules import evolution_constraints_for_species  # type: ignore[no-redef]
@@ -332,16 +334,16 @@ def species_cards(
         "baseStatTotal": sum(base_stats.values()),
         "familyFinalBaseStatTotal": sum(family_final_base_stats.values()),
         "rarityPolicyVersion": RARITY_POLICY["version"],
+        "ratingCategory": "standard",
         "packTags": base_pack_tags(species, source_kind="species"),
     }
 
     if fixed_policy and fixed_policy["policy"] == "fixed-mythical":
         cards = []
         for index, policy in enumerate(mythical_policies(base_stats), start=1):
-            specimen = generate_fixed_specimen(
+            template = generate_elite_template(
                 base_stats,
                 policy=policy,
-                is_mega_evolution=bool(species.get("isMegaEvolution")),
                 family_final_base_stats=family_final_base_stats,
             )
             cards.append(
@@ -356,24 +358,23 @@ def species_cards(
                         f"{policy['code']}"
                     ),
                     "generationPolicy": fixed_policy["policy"],
-                    "attributePolicy": "fixed",
+                    "attributePolicy": "elite-random",
                     "fixedFamily": fixed_policy["rarityFamily"],
                     "variantIndex": index,
                     "variantCode": policy["code"],
                     "variantName": policy["name"],
-                    "specimen": specimen,
-                    "rarity": specimen["rarity"],
-                    "rarityName": specimen["rarityName"],
-                    "rarityRank": specimen["rarityRank"],
-                    "perfectIVCount": specimen["perfectIVCount"],
+                    "specimenTemplate": template,
+                    "rarity": "DYNAMIC",
+                    "rarityName": "抽取时评定",
+                    "rarityRank": None,
+                    "perfectIVCount": None,
                 }
             )
         return cards
 
     if fixed_policy:
-        specimen = generate_fixed_specimen(
+        template = generate_elite_template(
             base_stats,
-            is_mega_evolution=bool(species.get("isMegaEvolution")),
             family_final_base_stats=family_final_base_stats,
         )
         return [
@@ -384,7 +385,7 @@ def species_cards(
                     f"{species['speciesId']}"
                 ),
                 "generationPolicy": fixed_policy["policy"],
-                "attributePolicy": "fixed",
+                "attributePolicy": "elite-random",
                 "fixedFamily": fixed_policy["rarityFamily"],
                 "variantIndex": 1,
                 "variantCode": "archive",
@@ -393,11 +394,11 @@ def species_cards(
                     if fixed_policy["policy"] == "fixed-legendary"
                     else "幻兽卡牌"
                 ),
-                "specimen": specimen,
-                "rarity": specimen["rarity"],
-                "rarityName": specimen["rarityName"],
-                "rarityRank": specimen["rarityRank"],
-                "perfectIVCount": specimen["perfectIVCount"],
+                "specimenTemplate": template,
+                "rarity": "DYNAMIC",
+                "rarityName": "抽取时评定",
+                "rarityRank": None,
+                "perfectIVCount": None,
             }
         ]
 
@@ -475,6 +476,9 @@ def event_card(
         "baseStatTotal": sum(base_stats.values()),
         "familyFinalBaseStatTotal": sum(family_final_base_stats.values()),
         "rarityPolicyVersion": RARITY_POLICY["version"],
+        "ratingCategory": (
+            "event-fixed" if is_gift else "standard"
+        ),
         "packTags": tags,
     }
 
@@ -732,8 +736,9 @@ def main() -> int:
                 "IVs, EVs, nature, ability, shiny coloring, foil finish, final "
                 "stats, and rarity at draw time. Event gifts use scraped fixed "
                 "values and preserve explicitly recorded shiny coloring. "
-                "Legendary and mythical species generate high-IV specimens with "
-                "random nature and species abilities."
+                "Legendary and mythical species use fixed draw templates but "
+                "generate high-IV specimens and calculate rarity per draw. No "
+                "standard card stores a final rarity in the catalog."
             ),
             "artworkPolicy": {
                 "description": (
@@ -752,7 +757,19 @@ def main() -> int:
             },
             "rarityPolicy": RARITY_POLICY,
             "randomSpecimenPolicy": RANDOM_SPECIMEN_POLICY,
-            "fixedSpeciesSpecimenPolicy": FIXED_SPECIMEN_POLICY,
+            "eliteTemplatePolicy": ELITE_TEMPLATE_POLICY,
+            "highIvSpecimenPolicy": HIGH_IV_SPECIMEN_POLICY,
+            "ratingCategories": {
+                "standard": (
+                    "All species, artwork, Mega, Gigantamax, legendary, "
+                    "mythical, and random event-encounter cards. Final rarity "
+                    "is calculated from each generated specimen."
+                ),
+                "event-fixed": (
+                    "Fixed event gifts. EVENT is a source-specific rating "
+                    "category, not a standard C-PR rarity band."
+                ),
+            },
             "formProfilePolicy": (
                 "Regional forms reuse the default species profile. Mega "
                 "Evolution and Gigantamax forms use their scraped form "
@@ -793,7 +810,8 @@ def main() -> int:
             "schemaVersion": 1,
             "rarityPolicy": RARITY_POLICY,
             "randomSpecimenPolicy": RANDOM_SPECIMEN_POLICY,
-            "fixedSpeciesSpecimenPolicy": FIXED_SPECIMEN_POLICY,
+            "eliteTemplatePolicy": ELITE_TEMPLATE_POLICY,
+            "highIvSpecimenPolicy": HIGH_IV_SPECIMEN_POLICY,
         },
     )
     write_json(
@@ -801,9 +819,9 @@ def main() -> int:
         {
             "schemaVersion": 1,
             "description": (
-                "Deterministic fixed cards for legendary and mythical species. "
-                "Legendary species have one archive card; each mythical species "
-                "has origin, vanguard, and guardian variants."
+                "Legendary and mythical draw subjects. Card identity and the "
+                "level/EV template are fixed; IVs, nature, final stats, "
+                "variants, and rarity are generated per draw."
             ),
             "counts": {
                 "cards": len(fixed_species_cards),

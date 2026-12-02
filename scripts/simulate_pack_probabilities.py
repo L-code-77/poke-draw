@@ -4,9 +4,11 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
+import random
 import sys
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 from typing import Any, Iterable
 
@@ -26,6 +28,8 @@ except ModuleNotFoundError:
 
 RARITY_IDS = [*RARITY_CODES, "EVENT"]
 DYNAMIC_POLICIES = {"random-species", "random-event-encounter"}
+ELITE_POLICIES = {"fixed-legendary", "fixed-mythical"}
+ELITE_SAMPLES_PER_POLICY = 20000
 SSR_RANK = float(RARITY_META["SSR"]["rank"])
 
 
@@ -42,12 +46,10 @@ def rarity_rank(code: str | None) -> float | None:
 def card_rarity(card: dict[str, Any]) -> str:
     if card["generationPolicy"] == "fixed-event-gift":
         return "EVENT"
-    if card["generationPolicy"] in {"fixed-legendary", "fixed-mythical"}:
-        specimen = card.get("specimen")
-        if not specimen or not specimen.get("rarity"):
-            raise RuntimeError(f"Missing fixed rarity: {card['cardId']}")
-        return str(specimen["rarity"])
-    raise RuntimeError(f"Dynamic rarity requested for: {card['cardId']}")
+    raise RuntimeError(
+        f"Standard card rarity must be calculated at draw time: "
+        f"{card['cardId']}"
+    )
 
 
 def normalize(values: dict[str, float]) -> dict[str, float]:
@@ -57,6 +59,16 @@ def normalize(values: dict[str, float]) -> dict[str, float]:
     return {
         code: max(0.0, values.get(code, 0.0)) / total
         for code in RARITY_IDS
+    }
+
+
+def normalize_standard(values: dict[str, float]) -> dict[str, float]:
+    total = sum(max(0.0, values.get(code, 0.0)) for code in RARITY_CODES)
+    if total <= 0:
+        raise RuntimeError("Cannot normalize an empty standard rarity law")
+    return {
+        code: max(0.0, values.get(code, 0.0)) / total
+        for code in RARITY_CODES
     }
 
 
@@ -99,7 +111,7 @@ def infer_dynamic_distribution(data_dir: Path) -> dict[str, float]:
     }
     fixed = fixed_distribution(
         base,
-        {"fixed-legendary", "fixed-mythical", "fixed-event-gift"},
+        {"fixed-event-gift"},
     )
     fixed_probability = {
         code: fixed.get(code, 0.0) / base.total_weight
@@ -114,10 +126,10 @@ def infer_dynamic_distribution(data_dir: Path) -> dict[str, float]:
         code: max(0.0, observed.get(code, 0.0) - fixed_probability.get(code, 0.0))
         for code in RARITY_IDS
     }
-    return normalize(
+    return normalize_standard(
         {
             code: residual.get(code, 0.0) / dynamic_probability
-            for code in RARITY_IDS
+            for code in RARITY_CODES
         }
     )
 
@@ -125,21 +137,82 @@ def infer_dynamic_distribution(data_dir: Path) -> dict[str, float]:
 def raw_pack_distribution(
     simulator: BasePackSimulator,
     dynamic_distribution: dict[str, float],
+    pack_id: str,
 ) -> dict[str, float]:
     weighted: dict[str, float] = defaultdict(float)
+    dynamic_weight = sum(
+        simulator.card_weight(card)
+        for card in simulator.candidates
+        if card["generationPolicy"] in DYNAMIC_POLICIES
+    )
+    for code in RARITY_IDS:
+        weighted[code] += dynamic_weight * dynamic_distribution.get(code, 0.0)
+
+    for policy in ELITE_POLICIES:
+        cards = [
+            card
+            for card in simulator.candidates
+            if card["generationPolicy"] == policy
+        ]
+        if not cards:
+            continue
+        distribution, policy_weight = elite_policy_distribution(
+            simulator,
+            cards,
+            f"{pack_id}:{policy}",
+        )
+        for code in RARITY_IDS:
+            weighted[code] += policy_weight * distribution.get(code, 0.0)
+
     for card in simulator.candidates:
         policy = card["generationPolicy"]
-        weight = simulator.card_weight(card)
-        if policy in DYNAMIC_POLICIES:
-            for code in RARITY_IDS:
-                weighted[code] += weight * dynamic_distribution.get(code, 0.0)
-        else:
-            weighted[card_rarity(card)] += weight
+        if policy in DYNAMIC_POLICIES or policy in ELITE_POLICIES:
+            continue
+        weighted[card_rarity(card)] += simulator.card_weight(card)
     return normalize(
         {
             code: weighted.get(code, 0.0) / simulator.total_weight
             for code in RARITY_IDS
         }
+    )
+
+
+def elite_policy_distribution(
+    simulator: BasePackSimulator,
+    cards: list[dict[str, Any]],
+    seed_label: str,
+) -> tuple[dict[str, float], float]:
+    weighted_cards = [
+        (card, simulator.card_weight(card))
+        for card in cards
+    ]
+    total_weight = sum(weight for _, weight in weighted_cards)
+    if total_weight <= 0:
+        return {code: 0.0 for code in RARITY_IDS}, 0.0
+    cumulative: list[float] = []
+    running = 0.0
+    for _, weight in weighted_cards:
+        running += weight
+        cumulative.append(running)
+    seed = int.from_bytes(
+        hashlib.sha256(seed_label.encode("utf-8")).digest()[:8],
+        "big",
+    )
+    rng = random.Random(seed)
+    counts: Counter[str] = Counter()
+    for _ in range(ELITE_SAMPLES_PER_POLICY):
+        marker = rng.random() * total_weight
+        index = 0
+        while index < len(cumulative) - 1 and marker > cumulative[index]:
+            index += 1
+        rarity, _ = simulator.resolve_card(weighted_cards[index][0], rng)
+        counts[rarity] += 1
+    return (
+        {
+            code: counts.get(code, 0) / ELITE_SAMPLES_PER_POLICY
+            for code in RARITY_IDS
+        },
+        total_weight,
     )
 
 
@@ -224,7 +297,7 @@ def build_pack_record(
     pack = simulator.pack
     minimum_rarity = pack.get("minimumRarity")
     distribution = apply_minimum_rarity(
-        raw_pack_distribution(simulator, dynamic_distribution),
+        raw_pack_distribution(simulator, dynamic_distribution, pack["id"]),
         minimum_rarity,
     )
     pity_limit = int(pack.get("pity", {}).get("limit", 40))
@@ -245,6 +318,14 @@ def build_pack_record(
         "pityMinimumRarity": pity_minimum,
         "guaranteeStatePercentage": round(guaranteed_share * 100, 4),
         "sourceWeightShare": source_weight_share(simulator),
+        "eliteSampleCountPerPolicy": (
+            ELITE_SAMPLES_PER_POLICY
+            if any(
+                card["generationPolicy"] in ELITE_POLICIES
+                for card in simulator.candidates
+            )
+            else 0
+        ),
         "noPityPercentages": rounded_percentages(distribution),
         "withPityPercentages": rounded_percentages(with_pity),
     }

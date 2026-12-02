@@ -355,6 +355,11 @@ def main() -> int:
                 errors.append(
                     f"Event gift is not fixed/EVENT: {card.get('cardId')}"
                 )
+            if card.get("ratingCategory") != "event-fixed":
+                errors.append(
+                    f"Event gift has the wrong rating category: "
+                    f"{card.get('cardId')}"
+                )
             fixed_level = card.get("fixedLevel")
             if fixed_level is not None and not 1 <= fixed_level <= 100:
                 errors.append(f"Event level out of range: {card.get('cardId')}")
@@ -391,15 +396,27 @@ def main() -> int:
             if card.get("generationPolicy") in {"fixed-legendary", "fixed-mythical"}
         ]
         for card in fixed_species_cards:
-            specimen = card.get("specimen")
-            if not isinstance(specimen, dict):
-                errors.append(f"Fixed species card has no specimen: {card.get('cardId')}")
+            template = card.get("specimenTemplate")
+            if (
+                card.get("attributePolicy") != "elite-random"
+                or card.get("rarity") != "DYNAMIC"
+            ):
+                errors.append(
+                    "Legendary or mythical card stores a fixed final rarity: "
+                    f"{card.get('cardId')}"
+                )
+            if not isinstance(template, dict):
+                errors.append(
+                    "Legendary or mythical card has no draw template: "
+                    f"{card.get('cardId')}"
+                )
                 continue
-            if not 1 <= specimen.get("level", 0) <= 100:
-                errors.append(f"Fixed species level out of range: {card.get('cardId')}")
-            ivs = specimen.get("ivs", {})
-            evs = specimen.get("evs", {})
-            final_stats = specimen.get("finalStats", {})
+            if not 1 <= template.get("level", 0) <= 100:
+                errors.append(
+                    f"Elite template level out of range: {card.get('cardId')}"
+                )
+            evs = template.get("evs", {})
+            base_stats = template.get("baseStats", {})
             expected_stat_keys = {
                 "hp",
                 "attack",
@@ -410,19 +427,33 @@ def main() -> int:
             }
             if not all(
                 set(values) == expected_stat_keys
-                for values in (ivs, evs, final_stats)
+                for values in (evs, base_stats)
             ):
-                errors.append(f"Fixed species stat keys are invalid: {card.get('cardId')}")
-            if any(not 0 <= value <= 31 for value in ivs.values()):
-                errors.append(f"Fixed species IV out of range: {card.get('cardId')}")
+                errors.append(
+                    f"Elite template stat keys are invalid: {card.get('cardId')}"
+                )
             if sum(evs.values()) != 510 or any(
                 not 0 <= value <= 252 for value in evs.values()
             ):
                 errors.append(
-                    f"Fixed species EV total must be 510: {card.get('cardId')}"
+                    f"Elite template EV total must be 510: {card.get('cardId')}"
                 )
-            if card.get("rarity") != specimen.get("rarity"):
-                errors.append(f"Fixed species rarity mismatch: {card.get('cardId')}")
+            if any(not 0 <= value <= 255 for value in base_stats.values()):
+                errors.append(
+                    f"Elite template base stats are invalid: "
+                    f"{card.get('cardId')}"
+                )
+        for card in cards:
+            if card.get("generationPolicy") == "fixed-event-gift":
+                continue
+            if (
+                card.get("rarity") != "DYNAMIC"
+                or card.get("ratingCategory") != "standard"
+            ):
+                errors.append(
+                    "Standard card has a catalog-fixed rarity: "
+                    f"{card.get('cardId')}"
+                )
         mythical_cards = [
             card
             for card in fixed_species_cards

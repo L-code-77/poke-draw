@@ -9,6 +9,7 @@ from scripts.card_rules import (
     BASE_STAT_RARITY_POLICY,
     HIGH_IV_SPECIMEN_POLICY,
     RARITY_BANDS,
+    RARITY_POLICY,
     RANDOM_SPECIMEN_POLICY,
     VARIANT_POLICY,
     calculate_rarity,
@@ -691,6 +692,64 @@ class WikitextParserTests(unittest.TestCase):
         self.assertEqual(normal_rarity["code"], "XR")
         self.assertEqual(elite_rarity["code"], "PR")
 
+    def test_low_base_six_iv_max_level_specimen_uses_score_not_species_lock(
+        self,
+    ) -> None:
+        base_stats = {
+            "hp": 77,
+            "attack": 85,
+            "defense": 51,
+            "specialAttack": 55,
+            "specialDefense": 51,
+            "speed": 65,
+        }
+        perfect_ivs = {key: 31 for key in base_stats}
+        evs = {
+            "hp": 6,
+            "attack": 252,
+            "defense": 0,
+            "specialAttack": 0,
+            "specialDefense": 0,
+            "speed": 252,
+        }
+        nature = find_nature("爽朗")
+        stats = calculate_final_stats(
+            base_stats,
+            100,
+            perfect_ivs,
+            evs,
+            nature,
+        )
+        score, rarity = calculate_rarity(
+            100,
+            perfect_ivs,
+            evs,
+            stats,
+            base_stats=base_stats,
+            family_final_base_stats=base_stats,
+            perfect_iv_allowance=1,
+        )
+        self.assertGreaterEqual(score, RARITY_BANDS[4]["minimumScore"])
+        self.assertEqual(rarity["code"], "UR")
+        self.assertNotIn("perfectionMinimumRank", rarity)
+        self.assertNotIn("maximumLevelPerfectIVFloor", RARITY_POLICY)
+
+    def test_elite_pack_probabilities_include_dynamic_pr_tail(self) -> None:
+        root = Path(__file__).resolve().parent.parent
+        probabilities = json.loads(
+            (root / "data" / "pack-probabilities.json").read_text(
+                encoding="utf-8"
+            )
+        )
+        packs = {
+            pack["packId"]: pack
+            for pack in probabilities["packs"]
+        }
+        legendary = packs["theme-legendary"]
+        self.assertGreater(legendary["eliteSampleCountPerPolicy"], 0)
+        self.assertGreater(legendary["noPityPercentages"]["PR"], 0)
+        self.assertGreater(legendary["noPityPercentages"]["XR"], 0)
+
     def test_evolution_chain_sets_absolute_level_floor(self) -> None:
         species = {
             "speciesId": "blastoise",
@@ -813,6 +872,33 @@ class WikitextParserTests(unittest.TestCase):
             [band["code"] for band in RARITY_BANDS],
             ["C", "R", "SR", "SSR", "UR", "XR", "PR"],
         )
+
+    def test_all_non_event_catalog_cards_require_draw_time_rarity(
+        self,
+    ) -> None:
+        root = Path(__file__).resolve().parent.parent
+        cards = json.loads(
+            (root / "data" / "card-pool.json").read_text(
+                encoding="utf-8"
+            )
+        )["cards"]
+        for card in cards:
+            if card["generationPolicy"] == "fixed-event-gift":
+                self.assertEqual(card["rarity"], "EVENT")
+                self.assertEqual(card["ratingCategory"], "event-fixed")
+                continue
+            self.assertEqual(card["rarity"], "DYNAMIC")
+            self.assertEqual(card["ratingCategory"], "standard")
+            self.assertFalse(card.get("specimen"))
+            if card["generationPolicy"] in {
+                "fixed-legendary",
+                "fixed-mythical",
+            }:
+                self.assertEqual(
+                    card["attributePolicy"],
+                    "elite-random",
+                )
+                self.assertIn("specimenTemplate", card)
 
     def test_perfect_iv_count_caps_rarity(self) -> None:
         final_stats = {

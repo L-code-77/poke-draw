@@ -16,6 +16,7 @@ try:
     from scripts.card_rules import (
         RARITY_BANDS,
         RARITY_POLICY,
+        generate_high_iv_specimen,
         generate_random_specimen,
         rarity_rank_adjustment_for_species,
         validate_stat_map,
@@ -24,6 +25,7 @@ except ModuleNotFoundError:
     from card_rules import (  # type: ignore[no-redef]
         RARITY_BANDS,
         RARITY_POLICY,
+        generate_high_iv_specimen,
         generate_random_specimen,
         rarity_rank_adjustment_for_species,
         validate_stat_map,
@@ -131,24 +133,35 @@ class BasePackSimulator:
         rng: random.Random,
     ) -> tuple[str, float | None]:
         policy = card["generationPolicy"]
-        if policy in {"random-species", "random-event-encounter"}:
-            species = self.species_by_id[card["speciesId"]]
-            mega = self.mega_by_species.get(species["speciesId"])
-            base_stats = validate_stat_map(
-                (
+        species = self.species_by_id[card["speciesId"]]
+        mega = self.mega_by_species.get(species["speciesId"])
+        template = (
+            card.get("specimenTemplate")
+            or card.get("specimen")
+        )
+        base_stats = validate_stat_map(
+            (
+                template["baseStats"]
+                if policy in {"fixed-legendary", "fixed-mythical"} and template
+                else (
                     mega.get("baseStats", {}).get("values")
                     if mega
                     else self.base_stats[species["baseSpeciesId"]]
-                ),
-                f"baseStats:{species['speciesId']}",
-            )
-            family_stats = dict(base_stats)
-            family_total = int(card.get("familyFinalBaseStatTotal") or 0)
-            if family_total > 0:
-                family_stats["hp"] = max(
-                    1,
-                    family_stats["hp"] + family_total - sum(base_stats.values()),
                 )
+            ),
+            f"baseStats:{species['speciesId']}",
+        )
+        family_stats = dict(base_stats)
+        family_total = int(card.get("familyFinalBaseStatTotal") or 0)
+        if family_total > 0:
+            family_stats["hp"] = max(
+                1,
+                family_stats["hp"] + family_total - sum(base_stats.values()),
+            )
+        rarity_rank_adjustment = rarity_rank_adjustment_for_species(
+            species["speciesId"]
+        )
+        if policy in {"random-species", "random-event-encounter"}:
             specimen = generate_random_specimen(
                 base_stats,
                 rng,
@@ -158,15 +171,22 @@ class BasePackSimulator:
                 evolution_stage_count=int(card.get("evolutionStageCount", 1)),
                 is_mega_evolution=bool(species.get("isMegaEvolution")),
                 family_final_base_stats=family_stats,
-                rarity_rank_adjustment=rarity_rank_adjustment_for_species(
-                    species["speciesId"]
-                ),
+                rarity_rank_adjustment=rarity_rank_adjustment,
             )
             return specimen["rarity"], float(specimen["potentialScore"])
         if policy in {"fixed-legendary", "fixed-mythical"}:
-            specimen = card.get("specimen")
-            if not specimen:
+            if not template:
                 raise RuntimeError(f"缺少固定样本：{card['cardId']}")
+            specimen = generate_high_iv_specimen(
+                template["baseStats"],
+                rng,
+                level=int(template["level"]),
+                evs=template["evs"],
+                nature=None,
+                is_mega_evolution=bool(species.get("isMegaEvolution")),
+                family_final_base_stats=family_stats,
+                rarity_rank_adjustment=rarity_rank_adjustment,
+            )
             return specimen["rarity"], float(specimen["potentialScore"])
         if policy == "fixed-event-gift":
             return "EVENT", None
