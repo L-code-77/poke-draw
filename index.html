@@ -7,8 +7,8 @@
   <meta name="description" content="宝可梦卡牌：收录全国图鉴、地区卡包、属性卡包、随机能力数据与活动赠送记录的宝可梦卡包抽取应用。">
   <title>宝可梦卡牌 · 卡包抽取</title>
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./styles.css?v=20261202-34">
-  <link rel="stylesheet" href="./theme-100b.css?v=20261202-34">
+  <link rel="stylesheet" href="./styles.css?v=20261202-35">
+  <link rel="stylesheet" href="./theme-100b.css?v=20261202-35">
 </head>
 <body>
   <div class="app-shell">
@@ -173,9 +173,7 @@
               返回开包
             </button>
             <span class="result-counter" id="resultCounter">NEW ENCOUNTER</span>
-            <button class="icon-button favorite-button" type="button" id="favoriteButton" aria-label="收藏这张卡" aria-pressed="false">
-              <span data-icon="heart"></span>
-            </button>
+            <span class="result-toolbar__spacer" aria-hidden="true"></span>
           </div>
           <div class="result-progress" id="resultProgress"></div>
           <div class="result-pack-cards" id="resultPackCards" aria-label="本包获得的卡牌" hidden></div>
@@ -233,6 +231,8 @@
           <div class="segmented-control" aria-label="收藏筛选">
             <button type="button" class="is-active" data-collection-filter="all" aria-pressed="true">全部</button>
             <button type="button" data-collection-filter="favorites" aria-pressed="false">已收藏</button>
+            <button type="button" data-collection-filter="shiny" aria-pressed="false">异色</button>
+            <button type="button" data-collection-filter="foil" aria-pressed="false">闪光</button>
           </div>
         </div>
 
@@ -414,6 +414,6 @@
     </div>
   </dialog>
 
-  <script type="module" src="./app.js?v=20261202-34"></script>
+  <script type="module" src="./app.js?v=20261202-35"></script>
 </body>
 </html>

@@ -562,6 +562,25 @@ def main() -> int:
             **base_profile,
             **mega,
         }
+    gigantamax_path = data_dir / "gigantamax-forms.json"
+    gigantamax_document = (
+        load_json(gigantamax_path)
+        if gigantamax_path.exists()
+        else {"forms": []}
+    )
+    for gigantamax in gigantamax_document.get("forms", []):
+        base_profile = profiles_by_species.get(
+            gigantamax["baseSpeciesId"]
+        )
+        if base_profile is None:
+            raise RuntimeError(
+                "Missing base profile for Gigantamax form "
+                f"{gigantamax['speciesId']}"
+            )
+        profiles_by_species[gigantamax["speciesId"]] = {
+            **base_profile,
+            **gigantamax,
+        }
     species_records = species_index["species"]
     species_by_base_id = {
         record["baseSpeciesId"]: record
@@ -736,9 +755,10 @@ def main() -> int:
             "fixedSpeciesSpecimenPolicy": FIXED_SPECIMEN_POLICY,
             "formProfilePolicy": (
                 "Regional forms reuse the default species profile. Mega "
-                "Evolution forms use their own scraped types, abilities, "
-                "height, weight, and base stats while retaining the base "
-                "species evolution chain and regional pack metadata."
+                "Evolution and Gigantamax forms use their scraped form "
+                "metadata while retaining the base species evolution chain. "
+                "Gigantamax preserves the species base stats and uses the "
+                "official 52poke G-Max artwork and move data."
             ),
             "evolutionLevelPolicy": {
                 "version": "scraped-evolution-chain-v1",

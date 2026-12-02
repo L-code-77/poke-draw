@@ -86,6 +86,7 @@ class ServerApiTests(unittest.TestCase):
                 "premium-radiance",
                 "premium-master",
                 "theme-mega",
+                "theme-gigantamax",
             )
         }
         self.assertEqual(
@@ -102,6 +103,10 @@ class ServerApiTests(unittest.TestCase):
         )
         self.assertEqual(
             premium_packs["theme-mega"]["minimumRarity"],
+            "SSR",
+        )
+        self.assertEqual(
+            premium_packs["theme-gigantamax"]["minimumRarity"],
             "SSR",
         )
         self.assertEqual(
@@ -135,7 +140,7 @@ class ServerApiTests(unittest.TestCase):
         )
         self.assertEqual(XP_GAIN_BY_RARITY["XR"], 8)
         self.assertEqual(XP_GAIN_BY_RARITY["PR"], 10)
-        self.assertEqual(len(payload["trophies"]), 23)
+        self.assertEqual(len(payload["trophies"]), 24)
         self.assertEqual(
             len({trophy["id"] for trophy in payload["trophies"]}),
             len(payload["trophies"]),
@@ -195,6 +200,31 @@ class ServerApiTests(unittest.TestCase):
         self.assertEqual(detail["form"], "超级妖火红狐")
         self.assertEqual(detail["name"], "超级妖火红狐")
         self.assertNotIn("<!--", detail["name"])
+
+    def test_gigantamax_form_uses_scraped_move_and_matching_artwork(self) -> None:
+        app_data = self.app.extensions["app_data"]
+        detail = app_data.species_detail("charizard-gigantamax")
+        self.assertEqual(detail["form"], "超极巨化喷火龙")
+        self.assertTrue(detail["isGigantamax"])
+        self.assertFalse(detail["isMegaEvolution"])
+        self.assertEqual(detail["gigantamaxMove"], "超极巨深渊灭焰")
+        self.assertEqual(detail["gigantamaxMoveType"], "fire")
+        self.assertEqual(detail["gigantamaxAvailability"], "剑／盾")
+        self.assertEqual(
+            detail["baseStats"]["values"],
+            app_data.species_detail("charizard")["baseStats"]["values"],
+        )
+        self.assertIsNotNone(detail["homeImage"])
+        self.assertIsNotNone(detail["shinyImage"])
+        self.assertTrue(
+            detail["homeImage"]["sourceUrl"].endswith("HOME_006GM.png")
+        )
+        self.assertTrue(
+            detail["shinyImage"]["sourceUrl"].endswith("HOME_006GM_s.png")
+        )
+        endpoint = self.client.get("/api/species/charizard-gigantamax")
+        self.assertEqual(endpoint.status_code, 200)
+        self.assertEqual(endpoint.get_json()["formCode"], "gigantamax")
 
     def test_regional_form_exposes_its_origin_region(self) -> None:
         app_data = self.app.extensions["app_data"]
@@ -724,6 +754,50 @@ class ServerApiTests(unittest.TestCase):
         self.assertIn("species-random-0006-charizard", base_card_ids)
         self.assertNotIn("species-random-0006-charizard-mega-x", base_card_ids)
 
+    def test_gigantamax_pack_is_exclusive_of_regular_forms(self) -> None:
+        app_data = self.app.extensions["app_data"]
+        gigantamax_cards = app_data.candidates["theme-gigantamax"]
+        base_cards = app_data.candidates["archive-starlight"]
+        mega_cards = app_data.candidates["theme-mega"]
+        gigantamax_ids = {
+            card["cardId"] for card in gigantamax_cards
+        }
+
+        self.assertEqual(len(gigantamax_cards), 35)
+        self.assertTrue(
+            all(
+                app_data.species_for(card["speciesId"]).get(
+                    "isGigantamax"
+                )
+                for card in gigantamax_cards
+            )
+        )
+        self.assertTrue(
+            all(
+                not app_data.species_for(card["speciesId"]).get(
+                    "isGigantamax"
+                )
+                for card in base_cards
+            )
+        )
+        self.assertTrue(
+            all(
+                not app_data.species_for(card["speciesId"]).get(
+                    "isGigantamax"
+                )
+                for card in mega_cards
+            )
+        )
+        self.assertIn(
+            "species-random-0006-charizard-gigantamax",
+            gigantamax_ids,
+        )
+        self.assertNotIn("species-random-0006-charizard", gigantamax_ids)
+        self.assertNotIn(
+            "species-fixed-0892-urshifu-gigantamax-rapid-strike",
+            {card["cardId"] for card in base_cards},
+        )
+
     def test_draw_pipeline_applies_stage_weighted_levels(self) -> None:
         app_data = self.app.extensions["app_data"]
         database = self.app.extensions["database"]
@@ -778,6 +852,69 @@ class ServerApiTests(unittest.TestCase):
         detail = self.client.get(f"/api/cards/{instance_id}")
         self.assertEqual(detail.status_code, 200)
         self.assertIn("profile", detail.get_json())
+
+    def test_collection_can_filter_shiny_and_foil_finishes(self) -> None:
+        self.client.get("/api/bootstrap")
+        player_id = self.player_id()
+        database = self.app.extensions["database"]
+        card = next(
+            card
+            for card in self.app.extensions["app_data"].cards.values()
+            if card["generationPolicy"] == "random-species"
+        )
+        with database.session() as connection:
+            database.ensure_user(connection, player_id)
+            for suffix, shiny, foil in (
+                ("shiny", True, False),
+                ("foil", False, True),
+                ("plain", False, False),
+            ):
+                snapshot = database.card_snapshot(
+                    card,
+                    specimen={
+                        "shiny": shiny,
+                        "foil": foil,
+                        "shinyHue": 180 if shiny else 0,
+                    },
+                    pack_id="archive-starlight",
+                    serial_no=f"00{suffix}",
+                )
+                snapshot["shiny"] = shiny
+                snapshot["foil"] = foil
+                connection.execute(
+                    """
+                    INSERT INTO collection(
+                        instance_id, user_id, card_id, species_id, rarity,
+                        favorite, pack_id, serial_no, card_json, obtained_at
+                    ) VALUES (?, ?, ?, ?, ?, 0, ?, ?, ?, ?)
+                    """,
+                    (
+                        f"finish-filter-{suffix}",
+                        player_id,
+                        card["cardId"],
+                        card["speciesId"],
+                        "C",
+                        "archive-starlight",
+                        f"00{suffix}",
+                        json.dumps(snapshot, ensure_ascii=False),
+                        "2026-12-02T00:00:00+00:00",
+                    ),
+                )
+
+        shiny_cards = self.client.get(
+            "/api/collection?shiny=1"
+        ).get_json()["cards"]
+        foil_cards = self.client.get(
+            "/api/collection?foil=1"
+        ).get_json()["cards"]
+        self.assertEqual(
+            {card["instanceId"] for card in shiny_cards},
+            {"finish-filter-shiny"},
+        )
+        self.assertEqual(
+            {card["instanceId"] for card in foil_cards},
+            {"finish-filter-foil"},
+        )
 
     def test_unowned_pack_is_rejected_and_shop_claim_is_once(self) -> None:
         denied = self.client.post(
@@ -993,6 +1130,7 @@ class ServerApiTests(unittest.TestCase):
             "premium-radiance",
             "premium-master",
             "theme-mega",
+            "theme-gigantamax",
         ):
             self.assertIn(pack_id, SHOP_SPECIAL_PACK_WEIGHTS)
             self.assertGreater(counts.get(pack_id, 0), 0)

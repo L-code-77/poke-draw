@@ -6,93 +6,93 @@
   "seed": 20261201,
   "rarityPolicy": {
     "version": "potential-base-stat-v1",
-    "description": "Level, species base-stat total, individual values, effort values, computed final stats, shiny coloring, and foil card finish produce a 0-100 potential score. Higher base-stat totals add a minimum rarity floor, perfect IV count caps ordinary cards, and shiny/foil variants receive rarity allowances and minimum variant floors. Every newly generated random specimen uses exactly 510 effort-value points."
+    "description": "Level, species base-stat total, individual values, effort values, computed final stats, shiny coloring, and foil card finish produce a 0-100 potential score. Higher base-stat totals add a minimum rarity floor, perfect IV count caps ordinary cards, and shiny/foil variants receive rarity allowances and minimum variant floors. Every newly generated random specimen uses exactly 510 effort-value points. Family-specific balance rules can adjust the final rarity rank."
   },
-  "cardSubjects": 9427,
+  "cardSubjects": 10662,
   "sourceWeights": {
     "random-species": 1.0,
     "random-event-encounter": 0.08,
     "fixed-event-gift": 0.005
   },
   "sourceWeightShare": {
-    "random-species": 97.8435,
-    "random-event-encounter": 1.7463,
-    "fixed-event-gift": 0.4101
+    "random-species": 97.9558,
+    "random-event-encounter": 1.6554,
+    "fixed-event-gift": 0.3888
   },
   "pity": {
     "limit": 80,
     "minimumRarity": "SSR",
-    "guaranteeTriggers": 1864,
-    "guaranteeTriggerPercentage": 1.864
+    "guaranteeTriggers": 929,
+    "guaranteeTriggerPercentage": 0.929
   },
   "noPity": {
     "samples": 100000,
     "counts": {
-      "C": 58936,
-      "R": 35043,
-      "SR": 5251,
-      "SSR": 348,
-      "UR": 2,
+      "C": 56968,
+      "R": 36010,
+      "SR": 5705,
+      "SSR": 905,
+      "UR": 9,
       "XR": 0,
       "PR": 0,
-      "EVENT": 420
+      "EVENT": 403
     },
     "percentages": {
-      "C": 58.936,
-      "R": 35.043,
-      "SR": 5.251,
-      "SSR": 0.348,
-      "UR": 0.002,
+      "C": 56.968,
+      "R": 36.01,
+      "SR": 5.705,
+      "SSR": 0.905,
+      "UR": 0.009,
       "XR": 0.0,
       "PR": 0.0,
-      "EVENT": 0.42
+      "EVENT": 0.403
     },
-    "averagePotentialScore": 39.92,
-    "scoredDraws": 99580
+    "averagePotentialScore": 40.75,
+    "scoredDraws": 99597
   },
   "sequential40PullPity": {
     "samples": 100000,
     "counts": {
-      "C": 58293,
-      "R": 34630,
-      "SR": 5241,
-      "SSR": 1428,
-      "UR": 9,
+      "C": 56575,
+      "R": 35693,
+      "SR": 5592,
+      "SSR": 1707,
+      "UR": 27,
       "XR": 0,
       "PR": 0,
-      "EVENT": 399
+      "EVENT": 406
     },
     "percentages": {
-      "C": 58.293,
-      "R": 34.63,
-      "SR": 5.241,
-      "SSR": 1.428,
-      "UR": 0.009,
+      "C": 56.575,
+      "R": 35.693,
+      "SR": 5.592,
+      "SSR": 1.707,
+      "UR": 0.027,
       "XR": 0.0,
       "PR": 0.0,
-      "EVENT": 0.399
+      "EVENT": 0.406
     },
-    "averagePotentialScore": 39.91,
-    "scoredDraws": 99601
+    "averagePotentialScore": 40.88,
+    "scoredDraws": 99594
   },
   "counts": {
-    "C": 58936,
-    "R": 35043,
-    "SR": 5251,
-    "SSR": 348,
-    "UR": 2,
+    "C": 56968,
+    "R": 36010,
+    "SR": 5705,
+    "SSR": 905,
+    "UR": 9,
     "XR": 0,
     "PR": 0,
-    "EVENT": 420
+    "EVENT": 403
   },
   "percentages": {
-    "C": 58.936,
-    "R": 35.043,
-    "SR": 5.251,
-    "SSR": 0.348,
-    "UR": 0.002,
+    "C": 56.968,
+    "R": 36.01,
+    "SR": 5.705,
+    "SSR": 0.905,
+    "UR": 0.009,
     "XR": 0.0,
     "PR": 0.0,
-    "EVENT": 0.42
+    "EVENT": 0.403
   }
 }

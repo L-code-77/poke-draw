@@ -1149,7 +1149,16 @@ body::after {
     0 0 24px -8px rgba(230, 187, 70, .72);
 }
 
-.card-mega-mark {
+.collector-card.is-gigantamax {
+  border-color: color-mix(in srgb, #9c5ac1 62%, #31213c);
+  box-shadow:
+    0 24px 38px -18px rgba(46, 38, 29, .42),
+    0 0 0 4px rgba(255, 255, 255, .58),
+    0 0 28px -8px rgba(173, 93, 213, .76);
+}
+
+.card-mega-mark,
+.card-gigantamax-mark {
   position: absolute;
   top: 9px;
   left: 9px;
@@ -1167,15 +1176,28 @@ body::after {
   backdrop-filter: blur(5px);
 }
 
-.card-mega-mark b {
+.card-gigantamax-mark {
+  border-color: rgba(240, 203, 255, .72);
+  background:
+    linear-gradient(135deg, rgba(73, 34, 91, .92), rgba(34, 24, 43, .86));
+  color: #f1c7ff;
+}
+
+.card-mega-mark b,
+.card-gigantamax-mark b {
   font-size: 8px;
   letter-spacing: .14em;
 }
 
-.card-mega-mark small {
+.card-mega-mark small,
+.card-gigantamax-mark small {
   color: rgba(255, 243, 197, .66);
   font-size: 5px;
   letter-spacing: .08em;
+}
+
+.card-gigantamax-mark small {
+  color: rgba(244, 215, 255, .7);
 }
 
 .card-photo {
@@ -1312,6 +1334,59 @@ body::after {
   border-color: #b88a3d;
   background: #d3a857;
   box-shadow: 0 0 5px rgba(184,138,61,.32);
+}
+
+.card-inline-favorite {
+  display: inline-flex;
+  min-height: 27px;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  margin-left: auto;
+  padding: 0 10px;
+  border: 1px solid #8d2852;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #a73563, #d35d8c);
+  color: #fff9fc;
+  font-size: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(126, 34, 73, .25);
+  transition:
+    color .18s ease,
+    border-color .18s ease,
+    background .18s ease,
+    transform .18s ease;
+}
+
+.card-inline-favorite span {
+  width: 14px;
+  height: 14px;
+}
+
+.card-inline-favorite b {
+  font-size: 8px;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.card-inline-favorite:hover {
+  transform: translateY(-1px);
+  border-color: #6f1b3f;
+  color: #fff;
+  filter: brightness(1.06);
+}
+
+.card-inline-favorite.is-active {
+  border-color: #5f1435;
+  background: linear-gradient(135deg, #711a42, #a92e63);
+  color: #fff;
+  box-shadow:
+    0 4px 10px rgba(111, 26, 65, .28),
+    inset 0 0 0 1px rgba(255, 255, 255, .18);
+}
+
+.card-inline-favorite.is-active svg {
+  fill: currentColor;
 }
 
 .rarity-SR .collector-card,
@@ -5506,7 +5581,8 @@ body[data-active-route="result"] .mobile-dock {
   font-size: 7px;
 }
 
-.detail-mega-label {
+.detail-mega-label,
+.detail-gigantamax-label {
   display: inline-flex;
   min-height: 18px;
   align-items: center;
@@ -5520,8 +5596,25 @@ body[data-active-route="result"] .mobile-dock {
   letter-spacing: .08em;
 }
 
+.detail-gigantamax-label {
+  border-color: rgba(132, 72, 163, .42);
+  background: linear-gradient(135deg, #f1c7ff, #9858bd);
+  color: #3f1852;
+}
+
 .detail-summary-card.is-mega {
   border-color: color-mix(in srgb, #d4a72c 56%, var(--detail-rarity));
+}
+
+.detail-summary-card.is-gigantamax {
+  border-color: color-mix(in srgb, #9858bd 58%, var(--detail-rarity));
+}
+
+.detail-gigantamax-move {
+  margin-top: 4px;
+  color: #653a78;
+  font-size: 8px;
+  font-weight: 700;
 }
 
 .detail-titleline .rarity-badge {
@@ -7668,7 +7761,8 @@ body[data-active-route="result"] .mobile-dock {
   font-size: 6.5px;
 }
 
-#resultCardStage .card-mega-mark {
+#resultCardStage .card-mega-mark,
+#resultCardStage .card-gigantamax-mark {
   top: 29px;
   left: 6px;
 }
@@ -7903,6 +7997,7 @@ body[data-active-route="result"] .mobile-dock {
 
   #resultCardStage .card-artwork-generation,
   #resultCardStage .card-mega-mark,
+  #resultCardStage .card-gigantamax-mark,
   #resultCardStage .variant-seal {
     backdrop-filter: none;
   }
@@ -7987,9 +8082,30 @@ body[data-active-route="result"] .mobile-dock {
     padding: 5px 8px;
   }
 
-  #resultCardStage .card-tags,
-  #resultCardStage .card-footline {
+  #resultCardStage .card-tags {
     display: none;
+  }
+
+  #resultCardStage .card-footline {
+    display: flex;
+    min-height: 30px;
+    align-items: center;
+    justify-content: flex-end;
+  }
+
+  #resultCardStage .card-footline > :not(.card-inline-favorite) {
+    display: none;
+  }
+
+  #resultCardStage .card-inline-favorite {
+    min-width: 76px;
+    min-height: 28px;
+    padding-inline: 11px;
+    font-size: 9px;
+  }
+
+  #resultCardStage .card-inline-favorite b {
+    font-size: 9px;
   }
 
   #resultCardStage .result-stat-radars {

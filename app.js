@@ -10,7 +10,7 @@ import {
   typeMeta
 } from "./data.js";
 import { iconPath } from "./icons.js";
-import { store } from "./store.js?v=20261202-34";
+import { store } from "./store.js?v=20261202-35";
 
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
@@ -213,7 +213,9 @@ const ui = {
     search: "",
     type: "",
     rarity: "",
-    favorite: false
+    favorite: false,
+    shiny: false,
+    foil: false
   },
   cards: new Map(),
   lastFocus: null,
@@ -443,6 +445,13 @@ function normalizeFormText(value) {
 }
 
 function cardFormLabel(card) {
+  if (card?.isGigantamax) {
+    const style = normalizeFormText(card.form)
+      .match(/[（(]([^）)]+)[）)]/)?.[1]
+      ?.trim();
+    return style ? `超极巨化 · ${style}` : "超极巨化";
+  }
+  if (card?.isMegaEvolution) return "超级进化";
   const formCode = normalizeFormText(card?.formCode);
   const form = normalizeFormText(card?.form);
   if (!formCode || formCode === "default" || !form || form === "默认") {
@@ -463,6 +472,9 @@ function cardFormLabel(card) {
 }
 
 function cardDisplayName(card) {
+  if (card?.isGigantamax || card?.isMegaEvolution) {
+    return cardName(card);
+  }
   const formLabel = cardFormLabel(card);
   return formLabel ? `${cardName(card)}（${formLabel}）` : cardName(card);
 }
@@ -777,12 +789,14 @@ function cardMarkup(card, options = {}) {
   const staticCard = Boolean(options.static);
   const tag = staticCard ? "div" : "button";
   const isMega = Boolean(card.isMegaEvolution);
+  const isGigantamax = Boolean(card.isGigantamax);
   const artwork = cardArtworkMeta(card);
   const showArtworkGeneration = Boolean(options.showArtworkGeneration);
   const variantClasses = [
     card.shiny ? "is-shiny" : "",
     card.foil ? "is-foil" : "",
-    isMega ? "is-mega" : ""
+    isMega ? "is-mega" : "",
+    isGigantamax ? "is-gigantamax" : ""
   ].filter(Boolean).join(" ");
   const interaction = staticCard
     ? `class="collector-card collector-card--${mini ? "mini" : "full"} rarity-${escapeHtml(card.rarity)} ${variantClasses}"`
@@ -830,6 +844,7 @@ function cardMarkup(card, options = {}) {
         ${isNew}
         <span class="card-variant-seals">${variantSealsMarkup(card)}</span>
         ${isMega ? '<span class="card-mega-mark"><b>MEGA</b><small>EVOLUTION</small></span>' : ""}
+        ${isGigantamax ? '<span class="card-gigantamax-mark"><b>G-MAX</b><small>GIGANTAMAX</small></span>' : ""}
       </span>
       <span class="card-copy">
         <span class="card-title-row">
@@ -853,6 +868,15 @@ function cardMarkup(card, options = {}) {
         <span class="card-footline">
           <span>${perfectDots(card.perfectIVCount)}</span>
           <small>${escapeHtml(statPrimary)}</small>
+          ${options.showFavorite && card.instanceId ? `
+            <button class="card-inline-favorite ${card.favorite ? "is-active" : ""}"
+              type="button" id="favoriteButton" data-favorite-toggle="${escapeHtml(card.instanceId)}"
+              aria-label="${card.favorite ? "取消收藏这张卡" : "收藏这张卡"}"
+              aria-pressed="${Boolean(card.favorite)}">
+              <span data-icon="heart"></span>
+              <b>${card.favorite ? "已收藏" : "收藏"}</b>
+            </button>
+          ` : ""}
         </span>
       </span>
     </${tag}>
@@ -1192,7 +1216,7 @@ function detailSection(card, options = {}) {
     : `${formatNumber(card.evTotal)} / 510`;
   return `
     <div class="detail-layout">
-      <section class="detail-summary-card ${card.shiny ? "is-shiny" : ""} ${card.foil ? "is-foil" : ""} ${card.isMegaEvolution ? "is-mega" : ""}"
+      <section class="detail-summary-card ${card.shiny ? "is-shiny" : ""} ${card.foil ? "is-foil" : ""} ${card.isMegaEvolution ? "is-mega" : ""} ${card.isGigantamax ? "is-gigantamax" : ""}"
         style="--detail-type:${type.color};--detail-type-ink:${type.ink};--detail-rarity:${rarity.accent}">
         <div class="detail-hero">
           ${options.includeCard === false ? "" : `
@@ -1220,10 +1244,14 @@ function detailSection(card, options = {}) {
             <div class="detail-titleline">
               <span class="section-kicker">${escapeHtml(sourceLabel)}</span>
               ${card.isMegaEvolution ? '<span class="detail-mega-label">MEGA EVOLUTION</span>' : ""}
+              ${card.isGigantamax ? '<span class="detail-gigantamax-label">GIGANTAMAX</span>' : ""}
               ${rarityBadge(card.rarity)}
             </div>
             <h3>${escapeHtml(cardName(card))}</h3>
             <p>${dexLabel(card)} · ${escapeHtml(card.region || "")} · ${escapeHtml(cardFormLabel(card) || "默认形态")}</p>
+            ${card.isGigantamax && card.gigantamaxMove ? `
+              <p class="detail-gigantamax-move">超极巨招式：${escapeHtml(card.gigantamaxMove)}${card.gigantamaxMoveTypeName ? ` · ${escapeHtml(card.gigantamaxMoveTypeName)}属性` : ""}</p>
+            ` : ""}
             <div class="detail-tags">
               ${typeBadges(card)}
               ${(card.tags || []).slice(0, 4).map((tag) =>
@@ -1859,7 +1887,8 @@ function renderResultCard(index, { animate = true } = {}) {
   );
   if (playCeremony) ui.resultCeremonyPlayed.add(card.instanceId);
   $("#resultCardMount").innerHTML =
-    `${cardMarkup(card, { showArtworkGeneration: true })}${playCeremony ? resultCeremonyCardMarkup(card.rarity) : ""}`;
+    `${cardMarkup(card, { showArtworkGeneration: true, static: true, showFavorite: true })}${playCeremony ? resultCeremonyCardMarkup(card.rarity) : ""}`;
+  hydrateIcons($("#resultCardMount"));
   $("#resultCardMount").className =
     `card-mount reveal-${revealTier(card.rarity)}`
     + `${playCeremony ? " is-awaiting-ceremony" : ""}`
@@ -2042,6 +2071,8 @@ async function toggleFavorite(instanceId, forceValue) {
         "aria-label",
         nextValue ? "取消收藏这张卡" : "收藏这张卡"
       );
+      const inlineLabel = $("#favoriteButton b");
+      if (inlineLabel) inlineLabel.textContent = nextValue ? "已收藏" : "收藏";
     }
     const cachedCard = ui.cards.get(instanceId);
     if (cachedCard) ui.cards.set(instanceId, { ...cachedCard, favorite: nextValue });
@@ -2049,6 +2080,8 @@ async function toggleFavorite(instanceId, forceValue) {
       if (button.dataset.favoriteToggle !== instanceId) return;
       button.classList.toggle("is-active", nextValue);
       button.setAttribute("aria-pressed", String(nextValue));
+      const buttonLabel = button.querySelector("b");
+      if (buttonLabel) buttonLabel.textContent = nextValue ? "已收藏" : "收藏";
       const label = button.querySelector("span:last-child");
       if (label) label.textContent = nextValue ? "已收藏" : "加入收藏";
     });
@@ -2545,7 +2578,10 @@ function setupEvents() {
     }
     const collectionFilter = event.target.closest("[data-collection-filter]");
     if (collectionFilter) {
-      ui.binderFilters.favorite = collectionFilter.dataset.collectionFilter === "favorites";
+      const filter = collectionFilter.dataset.collectionFilter;
+      ui.binderFilters.favorite = filter === "favorites";
+      ui.binderFilters.shiny = filter === "shiny";
+      ui.binderFilters.foil = filter === "foil";
       $$("[data-collection-filter]").forEach((button) => {
         const active = button === collectionFilter;
         button.classList.toggle("is-active", active);

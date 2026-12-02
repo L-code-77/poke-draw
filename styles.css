@@ -1541,6 +1541,7 @@ div.collector-card {
 
 .segmented-control {
   display: inline-flex;
+  flex-wrap: wrap;
   padding: 3px;
   border: 1px solid var(--line);
   border-radius: 5px;

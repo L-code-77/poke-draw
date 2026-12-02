@@ -453,11 +453,19 @@ def build_mega_record(
         form_slug=suffix,
     )
     tag_codes = list(dict.fromkeys([
-        *base_species.get("tagCodes", []),
+        *[
+            code
+            for code in base_species.get("tagCodes", [])
+            if code != "gigantamax"
+        ],
         "mega-evolution",
     ]))
     tags = list(dict.fromkeys([
-        *base_species.get("tags", []),
+        *[
+            tag
+            for tag in base_species.get("tags", [])
+            if tag != "超极巨化"
+        ],
         "超级进化",
     ]))
     height = form_value(named, "height", form_number)

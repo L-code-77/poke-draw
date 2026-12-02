@@ -21,6 +21,7 @@ from scripts.card_rules import (
     random_level_for_evolution,
 )
 from scripts.build_card_pool import MYTHICAL_VARIANTS, mythical_policies
+from scripts.build_gigantamax_forms import parse_manifest as parse_gigantamax_manifest
 from scripts.build_mega_evolutions import parse_mega_manifest
 from scripts.build_pokemon_images import (
     home_regular_titles,
@@ -67,6 +68,10 @@ class WikitextParserTests(unittest.TestCase):
         self.assertEqual(
             home_shiny_titles(670, "mega", "M"),
             ["HOME_670M_s.png", "Spr_9l_0670M_s.png"],
+        )
+        self.assertEqual(
+            home_shiny_titles(6, "gigantamax", "GM"),
+            ["HOME_006GM_s.png", "Spr_9l_0006GM_s.png"],
         )
 
     def test_home_regular_titles_match_shiny_asset_family(self) -> None:
@@ -180,6 +185,46 @@ class WikitextParserTests(unittest.TestCase):
             ],
         )
         self.assertEqual(forms[0]["formSlug"], "mega-x")
+
+    def test_gigantamax_manifest_reads_both_source_tables(self) -> None:
+        text = """
+==超极巨化==
+======{{game|SWSH}}起======
+{|
+|-
+|#006
+|[[喷火龙]]
+|[[File:006Charizard.png]]
+|↔
+|[[File:006Charizard-Gigantamax.png]]<br>{{typelink|火}}{{typelink|飞行}}
+|[[超极巨深渊灭焰]]
+|{{typelink|火}}
+|}
+======{{game|Ar}}起======
+{|
+|-
+|#003
+|[[妙蛙花]]
+|[[File:003Venusaur.png]]
+|↔
+|[[File:003Venusaur-Gigantamax.png]]<br>{{typelink|草}}{{typelink|毒}}
+|[[超极巨灰飞鞭灭]]
+|{{typelink|草}}
+|}
+==無極巨化==
+"""
+        forms = parse_gigantamax_manifest(text)
+        self.assertEqual(
+            [form["artworkTitle"] for form in forms],
+            [
+                "006Charizard-Gigantamax.png",
+                "003Venusaur-Gigantamax.png",
+            ],
+        )
+        self.assertEqual(forms[0]["gigantamaxMove"], "超极巨深渊灭焰")
+        self.assertEqual(forms[0]["moveType"], "火")
+        self.assertEqual(forms[0]["availability"], "剑／盾")
+        self.assertEqual(forms[1]["availability"], "铠之孤岛")
 
     def test_split_top_level_preserves_nested_values(self) -> None:
         value = "a|{{tt|b|c}}|[[Page|Label]]|d"
@@ -1026,6 +1071,83 @@ class MegaEvolutionDataTests(unittest.TestCase):
         self.assertEqual(self.index["counts"]["baseSpecies"], 1025)
         self.assertEqual(self.index["counts"]["megaForms"], 96)
         self.assertTrue(all(not record["isDefaultForm"] for record in mega_records))
+
+
+class GigantamaxDataTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls) -> None:
+        root = Path(__file__).resolve().parent.parent
+        cls.data_dir = root / "data"
+        cls.gigantamax = json.loads(
+            (cls.data_dir / "gigantamax-forms.json").read_text(
+                encoding="utf-8"
+            )
+        )
+        cls.index = json.loads(
+            (cls.data_dir / "species-index.json").read_text(
+                encoding="utf-8"
+            )
+        )
+        cls.card_pool = json.loads(
+            (cls.data_dir / "card-pool.json").read_text(
+                encoding="utf-8"
+            )
+        )
+        cls.images = json.loads(
+            (cls.data_dir / "pokemon-images.json").read_text(
+                encoding="utf-8"
+            )
+        )
+
+    def test_gigantamax_data_contains_all_scraped_forms(self) -> None:
+        forms = self.gigantamax["forms"]
+        self.assertEqual(len(forms), 33)
+        self.assertEqual(len({form["speciesId"] for form in forms}), 33)
+        by_id = {form["speciesId"]: form for form in forms}
+        self.assertEqual(
+            by_id["charizard-gigantamax"]["gigantamaxMove"],
+            "超极巨深渊灭焰",
+        )
+        self.assertEqual(
+            by_id["appletun-gigantamax"]["artworkTitle"],
+            by_id["flapple-gigantamax"]["artworkTitle"],
+        )
+        self.assertEqual(
+            by_id["urshifu-gigantamax-single-strike"]["types"],
+            ["fighting", "dark"],
+        )
+        self.assertEqual(
+            by_id["urshifu-gigantamax-rapid-strike"]["types"],
+            ["fighting", "water"],
+        )
+
+    def test_gigantamax_forms_are_independent_index_records(self) -> None:
+        records = [
+            record
+            for record in self.index["species"]
+            if record.get("isGigantamax")
+        ]
+        self.assertEqual(len(records), 33)
+        self.assertEqual(self.index["counts"]["gigantamaxForms"], 33)
+        self.assertTrue(all(not record["isDefaultForm"] for record in records))
+        self.assertTrue(all(not record["isMegaEvolution"] for record in records))
+
+    def test_gigantamax_cards_use_official_matching_artwork(self) -> None:
+        gigantamax_ids = {
+            record["speciesId"]
+            for record in self.index["species"]
+            if record.get("isGigantamax")
+        }
+        cards = [
+            card
+            for card in self.card_pool["cards"]
+            if card["speciesId"] in gigantamax_ids
+        ]
+        self.assertEqual(len(cards), 35)
+        image = self.images["images"]["charizard-gigantamax"]
+        self.assertEqual(image["home"]["title"], "HOME 006GM.png")
+        self.assertEqual(image["shiny"]["title"], "HOME 006GM s.png")
+        self.assertEqual(image["home"]["artGeneration"], 8)
 
 
 if __name__ == "__main__":

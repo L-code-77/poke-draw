@@ -531,6 +531,8 @@ def build_index(data_dir: Path) -> dict[str, Any]:
     artwork_missing = 0
     artworks_by_generation: dict[str, int] = {}
     for species_id, selection in selections.items():
+        species_record = species_by_id[species_id]
+        is_gigantamax = bool(species_record.get("isGigantamax"))
         lookups = [
             *selection["candidates"],
             *fallback_titles_by_species.get(species_id, []),
@@ -563,6 +565,12 @@ def build_index(data_dir: Path) -> dict[str, Any]:
                 break
         if home:
             home_metadata = image_art_metadata(home["title"])
+            if is_gigantamax:
+                home_metadata = {
+                    "artGeneration": 8,
+                    "artGenerationLabel": "第八世代",
+                    "gallery": "52poke 超极巨化",
+                }
             record["home"] = {
                 "title": home["title"],
                 "url": home["url"],
@@ -575,6 +583,11 @@ def build_index(data_dir: Path) -> dict[str, Any]:
                     else "52poke-game-sprite"
                 ),
                 **home_metadata,
+                "artworkLabel": (
+                    "超极巨化 · 第八世代"
+                    if is_gigantamax
+                    else home_metadata.get("artworkLabel")
+                ),
             }
         else:
             home_missing.append(species_id)
@@ -586,6 +599,12 @@ def build_index(data_dir: Path) -> dict[str, Any]:
                 break
         if shiny:
             shiny_metadata = image_art_metadata(shiny["title"])
+            if is_gigantamax:
+                shiny_metadata = {
+                    "artGeneration": 8,
+                    "artGenerationLabel": "第八世代",
+                    "gallery": "52poke 超极巨化",
+                }
             shiny_source = (
                 "52poke-home-shiny"
                 if shiny["title"].startswith("HOME ")
@@ -599,6 +618,11 @@ def build_index(data_dir: Path) -> dict[str, Any]:
                 "height": shiny.get("height"),
                 "source": shiny_source,
                 **shiny_metadata,
+                "artworkLabel": (
+                    "超极巨化异色 · 第八世代"
+                    if is_gigantamax
+                    else shiny_metadata.get("artworkLabel")
+                ),
             }
         else:
             shiny_missing.append(species_id)

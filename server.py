@@ -107,6 +107,7 @@ PACK_CARD_COUNTS = {
     "premium-radiance": 2,
     "premium-master": 1,
     "theme-mega": 2,
+    "theme-gigantamax": 2,
     "theme-legendary": 1,
     "theme-mythical": 1,
     "theme-paradox": 2,
@@ -118,6 +119,7 @@ RARE_LEVEL_REWARD_CYCLE = (
     "premium-discovery",
     "premium-radiance",
     "theme-mega",
+    "theme-gigantamax",
     "premium-master",
     "theme-legendary",
     "premium-radiance",
@@ -130,6 +132,7 @@ SHOP_SPECIAL_PACK_WEIGHTS = {
     "premium-radiance": 18.0,
     "premium-master": 4.0,
     "theme-mega": 3.0,
+    "theme-gigantamax": 2.5,
     "theme-starter": 5.0,
     "theme-paradox": 2.0,
     "theme-event": 2.0,
@@ -295,6 +298,20 @@ class AppData:
             form["speciesId"]: form
             for form in self.mega_document.get("forms", [])
         }
+        gigantamax_path = data_dir / "gigantamax-forms.json"
+        self.gigantamax_document = (
+            load_json(gigantamax_path)
+            if gigantamax_path.exists()
+            else {"forms": [], "counts": {}}
+        )
+        self.gigantamax_forms = {
+            form["speciesId"]: form
+            for form in self.gigantamax_document.get("forms", [])
+        }
+        self.special_forms = {
+            **self.mega_forms,
+            **self.gigantamax_forms,
+        }
         self.events_by_id = {
             event["eventId"]: event for event in self.events["events"]
         }
@@ -315,6 +332,12 @@ class AppData:
                 species = self.species.get(card.get("speciesId"), {})
                 if bool(species.get("isMegaEvolution")) != bool(
                     filters["isMegaEvolution"]
+                ):
+                    continue
+            if "isGigantamax" in filters:
+                species = self.species.get(card.get("speciesId"), {})
+                if bool(species.get("isGigantamax")) != bool(
+                    filters["isGigantamax"]
                 ):
                     continue
             if filters.get("sourceKinds") and card.get("sourceKind") not in filters["sourceKinds"]:
@@ -345,9 +368,9 @@ class AppData:
 
     def base_stats_for(self, species_id: str) -> dict[str, int]:
         species = self.species_for(species_id)
-        mega = self.mega_forms.get(species_id)
-        if mega:
-            stats = mega.get("baseStats", {}).get("values")
+        special_form = self.special_forms.get(species_id)
+        if special_form:
+            stats = special_form.get("baseStats", {}).get("values")
             if stats:
                 return stats
         profile_id = species["baseSpeciesId"]
@@ -388,12 +411,12 @@ class AppData:
         if not path.exists():
             raise FileNotFoundError(f"Profile not found for {species_id}")
         profile = load_json(path)
-        mega = self.mega_forms.get(species_id)
-        if mega:
+        special_form = self.special_forms.get(species_id)
+        if special_form:
             profile = {
                 **profile,
                 **{
-                    key: mega.get(key)
+                    key: special_form.get(key)
                     for key in (
                         "speciesId",
                         "nationalDex",
@@ -410,7 +433,7 @@ class AppData:
                         "evolution",
                         "source",
                     )
-                    if mega.get(key) is not None
+                    if special_form.get(key) is not None
                 },
             }
         return profile
@@ -574,6 +597,15 @@ class AppData:
             "formRegionId": species.get("formRegionId"),
             "homeFormCode": species.get("homeFormCode"),
             "isMegaEvolution": bool(species.get("isMegaEvolution")),
+            "isGigantamax": bool(species.get("isGigantamax")),
+            "gigantamaxMove": species.get("gigantamaxMove"),
+            "gigantamaxMoveType": species.get("gigantamaxMoveType"),
+            "gigantamaxMoveTypeName": species.get(
+                "gigantamaxMoveTypeName"
+            ),
+            "gigantamaxAvailability": species.get(
+                "gigantamaxAvailability"
+            ),
             "generation": species["generation"],
             "tags": species.get("tags", []),
             "tagCodes": species.get("tagCodes", []),
@@ -1374,6 +1406,14 @@ class GameDatabase:
                 "source": {
                     "site": "52poke",
                     "speciesRecords": self.app_data.species_index["counts"]["records"],
+                    "megaForms": self.app_data.species_index["counts"].get(
+                        "megaForms",
+                        0,
+                    ),
+                    "gigantamaxForms": self.app_data.species_index["counts"].get(
+                        "gigantamaxForms",
+                        0,
+                    ),
                     "cardPoolEntries": self.app_data.card_pool["counts"]["cardPoolEntries"],
                     "imageRecords": self.app_data.image_document.get("counts", {}).get(
                         "species",
@@ -1414,6 +1454,7 @@ class GameDatabase:
         legendary_count = 0
         mythical_count = 0
         mega_count = 0
+        gigantamax_count = 0
         perfect_iv_count = 0
         best: tuple[float, str] | None = None
         for row in rows:
@@ -1445,6 +1486,8 @@ class GameDatabase:
                 mythical_count += 1
             if card.get("isMegaEvolution"):
                 mega_count += 1
+            if card.get("isGigantamax"):
+                gigantamax_count += 1
             if rarity in RARITY_ORDER:
                 rank = rarity_rank(rarity)
                 if rank is not None and (best is None or rank > best[0]):
@@ -1463,6 +1506,7 @@ class GameDatabase:
             "legendaryCount": legendary_count,
             "mythicalCount": mythical_count,
             "megaCount": mega_count,
+            "gigantamaxCount": gigantamax_count,
             "perfectIVCount": perfect_iv_count,
             "trainerLevel": int(user_row["level"]) if user_row else 1,
             "typeVariety": sum(count > 0 for count in type_counts.values()),
@@ -1633,6 +1677,14 @@ class GameDatabase:
                 "收藏任意超级进化卡牌。",
                 "bolt",
                 stats["megaCount"],
+                1,
+            ),
+            (
+                "gigantamax-first",
+                "巨影降临",
+                "收藏任意超极巨化卡牌。",
+                "crown",
+                stats["gigantamaxCount"],
                 1,
             ),
             (
@@ -2370,6 +2422,8 @@ class GameDatabase:
         type_id: str = "",
         rarity: str = "",
         favorite_only: bool = False,
+        shiny_only: bool = False,
+        foil_only: bool = False,
     ) -> dict[str, Any]:
         clauses = ["user_id = ?"]
         params: list[Any] = [user_id]
@@ -2400,11 +2454,16 @@ class GameDatabase:
                     f"{card.get('name', '')} "
                     f"{card.get('names', {}).get('en', '')} "
                     f"{card.get('region', '')} "
-                    f"{card.get('variantName') or ''}"
+                    f"{card.get('variantName') or ''} "
+                    f"{card.get('gigantamaxMove') or ''}"
                 ).lower()
             ]
         if type_id:
             cards = [card for card in cards if type_id in card.get("types", [])]
+        if shiny_only:
+            cards = [card for card in cards if card.get("shiny")]
+        if foil_only:
+            cards = [card for card in cards if card.get("foil")]
         stats = self.bootstrap(user_id=user_id)["stats"]
         return {
             "cards": cards[:limit],
@@ -2595,6 +2654,8 @@ def create_app(
                 type_id=request.args.get("type", default=""),
                 rarity=request.args.get("rarity", default=""),
                 favorite_only=request.args.get("favorite", default="0") == "1",
+                shiny_only=request.args.get("shiny", default="0") == "1",
+                foil_only=request.args.get("foil", default="0") == "1",
             )
         )
 

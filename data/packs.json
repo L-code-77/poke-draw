@@ -51,7 +51,8 @@
       "glow": "#ffe69a",
       "symbol": "✦",
       "filters": {
-        "isMegaEvolution": false
+        "isMegaEvolution": false,
+        "isGigantamax": false
       },
       "sourceWeights": {
         "random-species": 1.0,
@@ -114,7 +115,9 @@
       "accentDeep": "#245166",
       "glow": "#bcecff",
       "symbol": "☼",
-      "filters": {},
+      "filters": {
+        "isGigantamax": false
+      },
       "sourceWeights": {
         "random-species": 1.0,
         "random-event-encounter": 0.14,
@@ -154,7 +157,8 @@
       "filters": {
         "regions": [
           "kanto"
-        ]
+        ],
+        "isGigantamax": false
       },
       "sourceWeights": {
         "random-species": 1.0,
@@ -194,7 +198,8 @@
       "filters": {
         "regions": [
           "johto"
-        ]
+        ],
+        "isGigantamax": false
       },
       "sourceWeights": {
         "random-species": 1.0,
@@ -234,7 +239,8 @@
       "filters": {
         "regions": [
           "hoenn"
-        ]
+        ],
+        "isGigantamax": false
       },
       "sourceWeights": {
         "random-species": 1.0,
@@ -274,7 +280,8 @@
       "filters": {
         "regions": [
           "sinnoh"
-        ]
+        ],
+        "isGigantamax": false
       },
       "sourceWeights": {
         "random-species": 1.0,
@@ -314,7 +321,8 @@
       "filters": {
         "regions": [
           "unova"
-        ]
+        ],
+        "isGigantamax": false
       },
       "sourceWeights": {
         "random-species": 1.0,
@@ -354,7 +362,8 @@
       "filters": {
         "regions": [
           "kalos"
-        ]
+        ],
+        "isGigantamax": false
       },
       "sourceWeights": {
         "random-species": 1.0,
@@ -394,7 +403,8 @@
       "filters": {
         "regions": [
           "alola"
-        ]
+        ],
+        "isGigantamax": false
       },
       "sourceWeights": {
         "random-species": 1.0,
@@ -434,7 +444,8 @@
       "filters": {
         "regions": [
           "galar"
-        ]
+        ],
+        "isGigantamax": false
       },
       "sourceWeights": {
         "random-species": 1.0,
@@ -474,7 +485,8 @@
       "filters": {
         "regions": [
           "paldea"
-        ]
+        ],
+        "isGigantamax": false
       },
       "sourceWeights": {
         "random-species": 1.0,
@@ -514,7 +526,8 @@
       "filters": {
         "types": [
           "normal"
-        ]
+        ],
+        "isGigantamax": false
       },
       "sourceWeights": {
         "random-species": 1.0,
@@ -554,7 +567,8 @@
       "filters": {
         "types": [
           "fire"
-        ]
+        ],
+        "isGigantamax": false
       },
       "sourceWeights": {
         "random-species": 1.0,
@@ -594,7 +608,8 @@
       "filters": {
         "types": [
           "water"
-        ]
+        ],
+        "isGigantamax": false
       },
       "sourceWeights": {
         "random-species": 1.0,
@@ -634,7 +649,8 @@
       "filters": {
         "types": [
           "grass"
-        ]
+        ],
+        "isGigantamax": false
       },
       "sourceWeights": {
         "random-species": 1.0,
@@ -674,7 +690,8 @@
       "filters": {
         "types": [
           "electric"
-        ]
+        ],
+        "isGigantamax": false
       },
       "sourceWeights": {
         "random-species": 1.0,
@@ -714,7 +731,8 @@
       "filters": {
         "types": [
           "ice"
-        ]
+        ],
+        "isGigantamax": false
       },
       "sourceWeights": {
         "random-species": 1.0,
@@ -754,7 +772,8 @@
       "filters": {
         "types": [
           "fighting"
-        ]
+        ],
+        "isGigantamax": false
       },
       "sourceWeights": {
         "random-species": 1.0,
@@ -794,7 +813,8 @@
       "filters": {
         "types": [
           "poison"
-        ]
+        ],
+        "isGigantamax": false
       },
       "sourceWeights": {
         "random-species": 1.0,
@@ -834,7 +854,8 @@
       "filters": {
         "types": [
           "ground"
-        ]
+        ],
+        "isGigantamax": false
       },
       "sourceWeights": {
         "random-species": 1.0,
@@ -874,7 +895,8 @@
       "filters": {
         "types": [
           "flying"
-        ]
+        ],
+        "isGigantamax": false
       },
       "sourceWeights": {
         "random-species": 1.0,
@@ -914,7 +936,8 @@
       "filters": {
         "types": [
           "psychic"
-        ]
+        ],
+        "isGigantamax": false
       },
       "sourceWeights": {
         "random-species": 1.0,
@@ -954,7 +977,8 @@
       "filters": {
         "types": [
           "bug"
-        ]
+        ],
+        "isGigantamax": false
       },
       "sourceWeights": {
         "random-species": 1.0,
@@ -994,7 +1018,8 @@
       "filters": {
         "types": [
           "rock"
-        ]
+        ],
+        "isGigantamax": false
       },
       "sourceWeights": {
         "random-species": 1.0,
@@ -1034,7 +1059,8 @@
       "filters": {
         "types": [
           "ghost"
-        ]
+        ],
+        "isGigantamax": false
       },
       "sourceWeights": {
         "random-species": 1.0,
@@ -1074,7 +1100,8 @@
       "filters": {
         "types": [
           "dragon"
-        ]
+        ],
+        "isGigantamax": false
       },
       "sourceWeights": {
         "random-species": 1.0,
@@ -1114,7 +1141,8 @@
       "filters": {
         "types": [
           "dark"
-        ]
+        ],
+        "isGigantamax": false
       },
       "sourceWeights": {
         "random-species": 1.0,
@@ -1154,7 +1182,8 @@
       "filters": {
         "types": [
           "steel"
-        ]
+        ],
+        "isGigantamax": false
       },
       "sourceWeights": {
         "random-species": 1.0,
@@ -1194,7 +1223,8 @@
       "filters": {
         "types": [
           "fairy"
-        ]
+        ],
+        "isGigantamax": false
       },
       "sourceWeights": {
         "random-species": 1.0,
@@ -1231,7 +1261,9 @@
       "accentDeep": "#234d69",
       "glow": "#b9ebff",
       "symbol": "✦",
-      "filters": {},
+      "filters": {
+        "isGigantamax": false
+      },
       "sourceWeights": {
         "random-species": 1.0,
         "random-event-encounter": 0.18,
@@ -1268,7 +1300,9 @@
       "accentDeep": "#46266a",
       "glow": "#e4c6ff",
       "symbol": "✧",
-      "filters": {},
+      "filters": {
+        "isGigantamax": false
+      },
       "sourceWeights": {
         "random-species": 1.0,
         "random-event-encounter": 0.2,
@@ -1305,7 +1339,9 @@
       "accentDeep": "#6a4a08",
       "glow": "#fff0a8",
       "symbol": "✺",
-      "filters": {},
+      "filters": {
+        "isGigantamax": false
+      },
       "sourceWeights": {
         "random-species": 1.0,
         "random-event-encounter": 0.15,
@@ -1342,7 +1378,8 @@
       "glow": "#ffd99a",
       "symbol": "◆",
       "filters": {
-        "isMegaEvolution": true
+        "isMegaEvolution": true,
+        "isGigantamax": false
       },
       "sourceWeights": {
         "random-species": 1.0,
@@ -1351,6 +1388,43 @@
       },
       "featured": false,
       "coverSpeciesId": null,
+      "packTier": "master",
+      "pity": {
+        "limit": 40,
+        "minimumRarity": "SSR"
+      },
+      "minimumRarity": "SSR",
+      "unlock": {
+        "level": 1
+      },
+      "cardCount": 2
+    },
+    {
+      "id": "theme-gigantamax",
+      "name": "超极巨化",
+      "series": "GIGANTAMAX FORMS",
+      "edition": "THEME · G-MAX",
+      "kicker": "GIGANTAMAX PACK · SSR+",
+      "tagline": "让巨大化的身影覆盖整片竞技场",
+      "description": "收录 52poke 超极巨化表中的独立形态、超极巨招式与对应异色形象，每次开启至少出现 SSR 稀有度。",
+      "category": "主题卡包",
+      "kind": "theme",
+      "price": 960,
+      "initialInventory": 0,
+      "accent": "#8f4eb5",
+      "accentDeep": "#3f1b56",
+      "glow": "#efb6ff",
+      "symbol": "⬢",
+      "filters": {
+        "isGigantamax": true
+      },
+      "sourceWeights": {
+        "random-species": 1.0,
+        "fixed-legendary": 0.35,
+        "fixed-mythical": 0.15
+      },
+      "featured": false,
+      "coverSpeciesId": "charizard-gigantamax",
       "packTier": "master",
       "pity": {
         "limit": 40,
@@ -1387,7 +1461,8 @@
         ],
         "policies": [
           "fixed-legendary"
-        ]
+        ],
+        "isGigantamax": false
       },
       "sourceWeights": {
         "fixed-legendary": 1.0
@@ -1429,7 +1504,8 @@
         ],
         "policies": [
           "fixed-mythical"
-        ]
+        ],
+        "isGigantamax": false
       },
       "sourceWeights": {
         "fixed-mythical": 1.0
@@ -1465,7 +1541,8 @@
       "filters": {
         "sourceKinds": [
           "event"
-        ]
+        ],
+        "isGigantamax": false
       },
       "sourceWeights": {
         "fixed-event-gift": 1.0,
@@ -1505,7 +1582,8 @@
         ],
         "regions": [
           "alola"
-        ]
+        ],
+        "isGigantamax": false
       },
       "sourceWeights": {
         "random-species": 1.0,
@@ -1548,7 +1626,8 @@
         ],
         "regions": [
           "paldea"
-        ]
+        ],
+        "isGigantamax": false
       },
       "sourceWeights": {
         "random-species": 1.0,
@@ -1588,7 +1667,8 @@
       "filters": {
         "tags": [
           "starter"
-        ]
+        ],
+        "isGigantamax": false
       },
       "sourceWeights": {
         "random-species": 1.0,

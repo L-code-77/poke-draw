@@ -359,6 +359,35 @@ def build_packs() -> dict[str, Any]:
                 pack_tier="master",
                 card_count=2,
             ),
+            base_pack(
+                pack_id="theme-gigantamax",
+                name="超极巨化",
+                series="GIGANTAMAX FORMS",
+                kicker="GIGANTAMAX PACK · SSR+",
+                tagline="让巨大化的身影覆盖整片竞技场",
+                description=(
+                    "收录 52poke 超极巨化表中的独立形态、超极巨招式与"
+                    "对应异色形象，每次开启至少出现 SSR 稀有度。"
+                ),
+                category="主题卡包",
+                kind="theme",
+                price=960,
+                accent="#8f4eb5",
+                accent_deep="#3f1b56",
+                glow="#efb6ff",
+                symbol="⬢",
+                filters={"isGigantamax": True},
+                edition="THEME · G-MAX",
+                source_weights={
+                    "random-species": 1.0,
+                    "fixed-legendary": 0.35,
+                    "fixed-mythical": 0.15,
+                },
+                minimum_rarity="SSR",
+                pack_tier="master",
+                cover_species_id="charizard-gigantamax",
+                card_count=2,
+            ),
         ]
     )
 
@@ -487,6 +516,12 @@ def build_packs() -> dict[str, Any]:
         ]
     )
 
+    for pack in packs:
+        if pack["id"] == "theme-gigantamax":
+            continue
+        filters = pack.setdefault("filters", {})
+        filters["isGigantamax"] = False
+
     return {
         "schemaVersion": 1,
         "categories": [
@@ -511,6 +546,12 @@ def build_base_stats(data_dir: Path) -> dict[str, Any]:
     mega_path = data_dir / "mega-evolutions.json"
     if mega_path.exists():
         for form in load_json(mega_path).get("forms", []):
+            stats = form.get("baseStats", {}).get("values")
+            if isinstance(stats, dict):
+                values[form["speciesId"]] = stats
+    gigantamax_path = data_dir / "gigantamax-forms.json"
+    if gigantamax_path.exists():
+        for form in load_json(gigantamax_path).get("forms", []):
             stats = form.get("baseStats", {}).get("values")
             if isinstance(stats, dict):
                 values[form["speciesId"]] = stats
