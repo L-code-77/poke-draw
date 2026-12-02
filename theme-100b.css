@@ -4987,7 +4987,11 @@ body[data-active-route="result"] .mobile-dock {
 .page-result.is-revealing #resultCardStage .collector-card.is-foil .card-art::before,
 .page-result.is-revealing #resultCardStage .collector-card.is-foil .card-art::after,
 .page-result.is-revealing #resultCardStage .collector-card.is-foil .card-sheen {
-  animation: none !important;
+  animation-play-state: paused !important;
+}
+
+#resultCardStage .collector-card.is-foil .card-sheen {
+  will-change: transform;
 }
 
 #resultCardStage .collector-card::before {
@@ -8548,9 +8552,12 @@ body[data-active-route="result"] .mobile-dock {
   }
 
   #resultCardStage .collector-card.is-foil .card-art::before,
-  #resultCardStage .collector-card.is-foil .card-art::after,
-  #resultCardStage .collector-card.is-foil .card-sheen {
+  #resultCardStage .collector-card.is-foil .card-art::after {
     animation: none !important;
+  }
+
+  #resultCardStage .collector-card.is-foil .card-sheen {
+    animation: card-foil-sheen 4.6s ease-in-out infinite;
   }
 
   .page-result .result-pack-card {

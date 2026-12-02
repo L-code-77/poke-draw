@@ -8,9 +8,9 @@ import {
   TYPES,
   rarityMeta,
   typeMeta
-} from "./data.js?v=20261202-44";
-import { iconPath } from "./icons.js?v=20261202-44";
-import { store } from "./store.js?v=20261202-44";
+} from "./data.js?v=20261202-45";
+import { iconPath } from "./icons.js?v=20261202-45";
+import { store } from "./store.js?v=20261202-45";
 
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
