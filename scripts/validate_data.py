@@ -187,6 +187,19 @@ def main() -> int:
     if card_pool_path.exists():
         card_pool = load_json(card_pool_path)
         cards = card_pool["cards"]
+        featured_path = data_dir / "featured-cards.json"
+        featured_document = (
+            load_json(featured_path)
+            if featured_path.exists()
+            else {"eventVariants": {}}
+        )
+        featured_counts = {
+            event_id: max(1, len(variants))
+            for event_id, variants in featured_document.get(
+                "eventVariants",
+                {},
+            ).items()
+        }
         card_ids = [card["cardId"] for card in cards]
         duplicate_card_ids = sorted(
             card_id for card_id, count in Counter(card_ids).items() if count > 1
@@ -195,8 +208,16 @@ def main() -> int:
             errors.append(f"Duplicate card IDs: {duplicate_card_ids[:20]}")
 
         policy_counts = Counter(card["generationPolicy"] for card in cards)
-        expected_gift_count = event_kind_counts.get("gift", 0)
-        expected_encounter_count = event_kind_counts.get("event-encounter", 0)
+        expected_gift_count = sum(
+            featured_counts.get(event["eventId"], 1)
+            for event in events
+            if event["kind"] == "gift"
+        )
+        expected_encounter_count = sum(
+            featured_counts.get(event["eventId"], 1)
+            for event in events
+            if event["kind"] == "event-encounter"
+        )
         image_path = data_dir / "pokemon-images.json"
         image_document = (
             load_json(image_path)
@@ -211,6 +232,7 @@ def main() -> int:
             )
             count = sum(
                 bool(artwork.get("normal"))
+                and not artwork.get("eventOnly")
                 for artwork in image.get("artworks", [])
             )
             if image.get("home"):
@@ -291,11 +313,12 @@ def main() -> int:
         duplicate_event_cards = sorted(
             event_id
             for event_id, count in event_card_counts.items()
-            if count != 1
+            if count != featured_counts.get(event_id, 1)
         )
         if duplicate_event_cards:
             errors.append(
-                f"Event cards must be fixed single cards: {duplicate_event_cards[:20]}"
+                "Event card groups do not match their configured variants: "
+                f"{duplicate_event_cards[:20]}"
             )
         fixed_event_cards = [
             card

@@ -155,52 +155,120 @@ function playSfx(kind, options = {}) {
   });
 
   const highRarityFx = {
-    SSR: { impact: 92.5, bells: [1046.5, 1318.51, 1568], volume: 0.026 },
-    UR: { impact: 98, bells: [1174.66, 1396.91, 1760, 2093], volume: 0.029 },
-    XR: { impact: 103.83, bells: [1318.51, 1567.98, 1975.53, 2349.32], volume: 0.032 },
-    PR: { impact: 110, bells: [1396.91, 1760, 2093, 2637.02, 3135.96], volume: 0.034 }
+    SSR: {
+      impact: 92.5,
+      chord: [261.63, 392, 523.25],
+      bells: [1046.5, 1318.51, 1568, 2093],
+      volume: 0.031,
+      shimmer: 0.032
+    },
+    UR: {
+      impact: 98,
+      chord: [293.66, 440, 587.33],
+      bells: [1174.66, 1396.91, 1760, 2093, 2349.32],
+      volume: 0.034,
+      shimmer: 0.037
+    },
+    XR: {
+      impact: 103.83,
+      chord: [311.13, 466.16, 622.25],
+      bells: [1318.51, 1567.98, 1975.53, 2349.32, 2793.83],
+      volume: 0.037,
+      shimmer: 0.043,
+      echo: 0.026
+    },
+    PR: {
+      impact: 110,
+      chord: [329.63, 493.88, 659.25],
+      bells: [1396.91, 1760, 2093, 2637.02, 3135.96, 3520],
+      volume: 0.04,
+      shimmer: 0.05,
+      echo: 0.034
+    }
   }[rarity];
 
   if (highRarityFx) {
     scheduleTone(context, {
-      frequency: 246.94,
-      endFrequency: 987.77,
-      start: 0.16,
-      duration: 0.48,
-      volume: 0.012,
+      frequency: 196,
+      endFrequency: 1568,
+      start: 0.08,
+      duration: 0.58,
+      volume: 0.018,
       type: "sawtooth"
+    });
+    highRarityFx.chord.forEach((frequency, index) => {
+      scheduleTone(context, {
+        frequency,
+        start: 0.56 + index * 0.018,
+        duration: 1.08 - index * 0.08,
+        volume: 0.018 + index * 0.002,
+        type: index === 0 ? "triangle" : "sine"
+      });
     });
     scheduleTone(context, {
       frequency: highRarityFx.impact,
-      endFrequency: highRarityFx.impact * 0.5,
-      start: 0.62,
-      duration: 0.62,
-      volume: 0.048,
+      endFrequency: Math.max(36, highRarityFx.impact * 0.34),
+      start: 0.58,
+      duration: 0.88,
+      volume: 0.072,
       type: "sine"
+    });
+    scheduleTone(context, {
+      frequency: highRarityFx.impact * 2.02,
+      endFrequency: highRarityFx.impact * 0.7,
+      start: 0.6,
+      duration: 0.46,
+      volume: 0.022,
+      type: "triangle"
     });
     highRarityFx.bells.forEach((frequency, index) => {
       scheduleTone(context, {
         frequency,
-        start: 0.64 + index * 0.085,
-        duration: 0.48 - index * 0.025,
+        start: 0.64 + index * 0.072,
+        duration: 0.72 - index * 0.035,
         volume: highRarityFx.volume + index * 0.0015,
         type: "sine"
       });
     });
+    scheduleTone(context, {
+      frequency: highRarityFx.bells.at(-1) * 1.5,
+      start: 1.14,
+      duration: 0.92,
+      volume: highRarityFx.volume * 0.72,
+      type: "sine"
+    });
+    if (highRarityFx.echo) {
+      scheduleTone(context, {
+        frequency: highRarityFx.impact * 1.42,
+        endFrequency: highRarityFx.impact * 0.48,
+        start: 1.16,
+        duration: 0.58,
+        volume: highRarityFx.echo,
+        type: "triangle"
+      });
+      scheduleTone(context, {
+        frequency: highRarityFx.bells[1] * 1.5,
+        start: 1.34,
+        duration: 0.74,
+        volume: highRarityFx.volume * 0.82,
+        type: "sine"
+      });
+    }
 
     const sparkle = context.createBufferSource();
     const sparkleFilter = context.createBiquadFilter();
     const sparkleGain = context.createGain();
-    const sparkleAt = context.currentTime + 0.61;
+    const sparkleAt = context.currentTime + 0.57;
     sparkle.buffer = noiseBuffer(context);
     sparkleFilter.type = "highpass";
-    sparkleFilter.frequency.setValueAtTime(2300, sparkleAt);
+    sparkleFilter.frequency.setValueAtTime(1800, sparkleAt);
+    sparkleFilter.frequency.exponentialRampToValueAtTime(9200, sparkleAt + 0.82);
     sparkleGain.gain.setValueAtTime(0.0001, sparkleAt);
-    sparkleGain.gain.exponentialRampToValueAtTime(0.026, sparkleAt + 0.035);
-    sparkleGain.gain.exponentialRampToValueAtTime(0.0001, sparkleAt + 0.56);
+    sparkleGain.gain.exponentialRampToValueAtTime(highRarityFx.shimmer, sparkleAt + 0.032);
+    sparkleGain.gain.exponentialRampToValueAtTime(0.0001, sparkleAt + 0.92);
     sparkle.connect(sparkleFilter).connect(sparkleGain).connect(audioOutput(context));
     sparkle.start(sparkleAt);
-    sparkle.stop(sparkleAt + 0.58);
+    sparkle.stop(sparkleAt + 0.94);
   }
 }
 
@@ -444,7 +512,7 @@ function dexLabel(card) {
 }
 
 function cardName(card) {
-  return card.name || card.names?.zh || "未知宝可梦";
+  return card.cardTitle || card.name || card.names?.zh || "未知宝可梦";
 }
 
 const FORM_CODE_REGIONS = {
@@ -453,7 +521,7 @@ const FORM_CODE_REGIONS = {
   hisui: "洗翠",
   paldea: "帕底亚"
 };
-const POKEMON_IMAGE_CACHE_VERSION = "original-2";
+const POKEMON_IMAGE_CACHE_VERSION = "original-3";
 
 function normalizeFormText(value) {
   return String(value || "")
@@ -664,10 +732,10 @@ function revealTier(rarity) {
 }
 
 const RESULT_CEREMONIES = {
-  SSR: { theme: "gold", duration: 2600, cardDelay: 680 },
-  UR: { theme: "holo", duration: 2800, cardDelay: 860 },
-  XR: { theme: "holo", duration: 3000, cardDelay: 900 },
-  PR: { theme: "prism", duration: 3100, cardDelay: 940 }
+  SSR: { theme: "gold", duration: 2750, cardDelay: 720 },
+  UR: { theme: "holo", duration: 2950, cardDelay: 840 },
+  XR: { theme: "holo", duration: 3300, cardDelay: 1020 },
+  PR: { theme: "prism", duration: 3550, cardDelay: 1140 }
 };
 
 function resultCeremonyMeta(rarity) {
@@ -683,7 +751,7 @@ function resultCeremonyCardMarkup(rarity) {
       <small>CARD PACKS</small>
     </span>
     <span class="result-foil-skin" aria-hidden="true"><i></i></span>
-    <span class="result-twinkles" aria-hidden="true">${"<i></i>".repeat(12)}</span>
+    <span class="result-twinkles" aria-hidden="true">${"<i></i>".repeat(16)}</span>
   `;
 }
 
@@ -1421,6 +1489,8 @@ function detailSection(card, options = {}) {
                   data-image-title="${escapeHtml(cardDisplayName(card))}"
                   data-image-meta="${escapeHtml(`${dexLabel(card)} · ${cardFormLabel(card) || "默认形态"} · ${shinyLabel} · ${foilLabel}`)}"
                   data-image-pixelated="${pokemonImageIsPixelArt(card)}"
+                  data-image-shiny="${Boolean(card.shiny && card.shinyImage)}"
+                  data-image-foil="${Boolean(card.foil)}"
                   aria-label="查看${escapeHtml(cardDisplayName(card))}大图">
                   <img class="${pokemonImageClassName(card, "detail-portrait__image")}" src="${escapeHtml(imageUrl)}"
                     alt="${escapeHtml(cardDisplayName(card))}${card.shiny && card.shinyImage ? "异色" : ""}官方形象" data-pokemon-image loading="eager" decoding="async">
@@ -2099,6 +2169,7 @@ function renderResultCard(index, { animate = true } = {}) {
   $("#resultCardStage").className =
     `result-card-stage rarity-tier-${revealTier(card.rarity)} rarity-${card.rarity}`;
   $("#resultCardStage").style.setProperty("--result-rarity", rarityMeta(card.rarity).accent);
+  $("#resultDetailButton").style.setProperty("--rarity", rarity.accent);
   $("#resultIvPanel").innerHTML = resultDetailsPlaceholderMarkup();
   $("#favoriteButton").classList.toggle("is-active", Boolean(card.favorite));
   $("#favoriteButton").setAttribute("aria-pressed", String(Boolean(card.favorite)));
@@ -2120,7 +2191,11 @@ function renderResultCard(index, { animate = true } = {}) {
   playSfx(firstView ? "reveal" : "deal", { rarity: card.rarity });
   if (playCeremony) {
     const ceremony = $("#resultCeremony");
-    ceremony.className = `result-ceremony result-ceremony--${ceremonyMeta.theme}`;
+    ceremony.className = [
+      "result-ceremony",
+      `result-ceremony--${ceremonyMeta.theme}`,
+      `result-ceremony--${card.rarity.toLowerCase()}`
+    ].join(" ");
     $("#resultCeremonySplashWord").textContent = card.rarity;
     $("#resultCeremonySplashLabel").textContent = rarity.name;
     void ceremony.offsetWidth;
@@ -2657,6 +2732,8 @@ function openImagePreview(button) {
     "is-pixel-art",
     button.dataset.imagePixelated === "true"
   );
+  dialog.classList.toggle("is-shiny", button.dataset.imageShiny === "true");
+  dialog.classList.toggle("is-foil", button.dataset.imageFoil === "true");
   dialog.style.removeProperty("--image-preview-aspect");
   dialog.style.removeProperty("--image-preview-width");
   dialog.style.removeProperty("--image-preview-height");

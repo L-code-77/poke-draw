@@ -3281,6 +3281,8 @@ body {
   --ceremony-ray-1: rgba(255, 240, 186, .72);
   --ceremony-ray-2: rgba(244, 185, 68, .5);
   --ceremony-shadow: rgba(255, 199, 75, .65);
+  --ceremony-flare: rgba(255, 245, 204, .96);
+  --ceremony-star: rgba(255, 237, 170, .82);
   position: fixed;
   inset: 0;
   z-index: 65;
@@ -3312,6 +3314,8 @@ body {
   --ceremony-ray-1: rgba(255, 93, 166, .7);
   --ceremony-ray-2: rgba(63, 214, 255, .58);
   --ceremony-shadow: rgba(117, 220, 255, .72);
+  --ceremony-flare: rgba(255, 255, 255, .98);
+  --ceremony-star: rgba(255, 247, 183, .9);
 }
 
 .result-ceremony--prism {
@@ -3323,6 +3327,8 @@ body {
   --ceremony-ray-1: rgba(255, 119, 193, .68);
   --ceremony-ray-2: rgba(94, 232, 213, .58);
   --ceremony-shadow: rgba(196, 151, 255, .78);
+  --ceremony-flare: rgba(255, 250, 226, .98);
+  --ceremony-star: rgba(255, 189, 236, .92);
 }
 
 .result-ceremony__dim {
@@ -3338,6 +3344,36 @@ body {
 
 .result-ceremony.is-active .result-ceremony__dim {
   animation: ceremony-dim-in .8s ease-out both;
+}
+
+.result-ceremony__stars {
+  position: absolute;
+  inset: -18%;
+  opacity: 0;
+  background:
+    radial-gradient(circle at 8% 18%, #fff 0 1.4px, transparent 2.3px),
+    radial-gradient(circle at 19% 72%, var(--ceremony-star) 0 1.1px, transparent 2px),
+    radial-gradient(circle at 32% 26%, #fff 0 1px, transparent 1.8px),
+    radial-gradient(circle at 44% 84%, var(--ceremony-star) 0 1.5px, transparent 2.4px),
+    radial-gradient(circle at 57% 14%, #fff 0 1.2px, transparent 2px),
+    radial-gradient(circle at 68% 62%, var(--ceremony-star) 0 1.4px, transparent 2.3px),
+    radial-gradient(circle at 79% 31%, #fff 0 1px, transparent 1.8px),
+    radial-gradient(circle at 91% 78%, var(--ceremony-star) 0 1.2px, transparent 2px);
+  background-size:
+    143px 167px,
+    191px 211px,
+    233px 197px,
+    179px 229px,
+    251px 181px,
+    163px 239px,
+    217px 193px,
+    277px 223px;
+  mix-blend-mode: screen;
+  transform: scale(.82) rotate(0deg);
+}
+
+.result-ceremony.is-burst .result-ceremony__stars {
+  animation: ceremony-stars-in 1.45s ease-out both;
 }
 
 .result-ceremony__rays {
@@ -3393,6 +3429,35 @@ body {
     ceremony-spin 13s linear .9s infinite;
 }
 
+.result-ceremony__flare {
+  position: absolute;
+  left: 50%;
+  top: 46%;
+  width: 180vmax;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  opacity: 0;
+  background:
+    linear-gradient(90deg, transparent 48.8%, var(--ceremony-flare) 49.7% 50.3%, transparent 51.2%),
+    linear-gradient(27deg, transparent 49.1%, color-mix(in srgb, var(--ceremony-a) 70%, transparent) 49.8% 50.2%, transparent 50.9%),
+    linear-gradient(153deg, transparent 49.1%, color-mix(in srgb, var(--ceremony-b) 62%, transparent) 49.8% 50.2%, transparent 50.9%),
+    repeating-conic-gradient(
+      from 0deg,
+      transparent 0deg 22deg,
+      color-mix(in srgb, var(--ceremony-flare) 34%, transparent) 22deg 23.4deg,
+      transparent 23.4deg 47deg
+    ),
+    radial-gradient(circle, rgba(255, 255, 255, .76) 0 2%, color-mix(in srgb, var(--ceremony-b) 30%, transparent) 8%, transparent 31%);
+  mask-image: radial-gradient(circle, #000 0 9%, rgba(0, 0, 0, .88) 20%, transparent 64%);
+  mix-blend-mode: screen;
+  transform: translate(-50%, -50%) scale(.18);
+  will-change: transform, opacity;
+}
+
+.result-ceremony.is-burst .result-ceremony__flare {
+  animation: ceremony-flare-burst 1.25s cubic-bezier(.08, .72, .18, 1) both;
+}
+
 .result-ceremony__ring {
   position: absolute;
   left: 50%;
@@ -3424,6 +3489,57 @@ body {
 
 .result-ceremony.is-burst .result-ceremony__ring {
   animation: ceremony-ring-burst 1.15s cubic-bezier(.1, .72, .18, 1) both;
+}
+
+.result-ceremony__shockwave {
+  position: absolute;
+  left: 50%;
+  top: 46%;
+  width: min(70vmin, 620px);
+  aspect-ratio: 1;
+  border: 2px solid color-mix(in srgb, var(--ceremony-a) 84%, transparent);
+  border-radius: 50%;
+  opacity: 0;
+  box-shadow:
+    0 0 24px color-mix(in srgb, var(--ceremony-b) 78%, transparent),
+    0 0 68px color-mix(in srgb, var(--ceremony-c) 44%, transparent),
+    inset 0 0 30px color-mix(in srgb, var(--ceremony-a) 42%, transparent);
+  transform: translate(-50%, -50%) scale(.12);
+  will-change: transform, opacity;
+}
+
+.result-ceremony__shockwave::before,
+.result-ceremony__shockwave::after {
+  position: absolute;
+  border-radius: inherit;
+  content: "";
+}
+
+.result-ceremony__shockwave::before {
+  inset: -7%;
+  border: 1px solid color-mix(in srgb, var(--ceremony-a) 54%, transparent);
+}
+
+.result-ceremony__shockwave::after {
+  inset: 18%;
+  border: 2px dashed color-mix(in srgb, var(--ceremony-b) 64%, transparent);
+}
+
+.result-ceremony.is-burst .result-ceremony__shockwave {
+  animation: ceremony-shockwave 1.38s cubic-bezier(.08, .7, .18, 1) .04s both;
+}
+
+.result-ceremony--xr .result-ceremony__shockwave,
+.result-ceremony--pr .result-ceremony__shockwave {
+  border-width: 3px;
+  box-shadow:
+    0 0 30px color-mix(in srgb, var(--ceremony-b) 84%, transparent),
+    0 0 92px color-mix(in srgb, var(--ceremony-c) 56%, transparent),
+    inset 0 0 38px color-mix(in srgb, var(--ceremony-a) 52%, transparent);
+}
+
+.result-ceremony--pr .result-ceremony__flare {
+  animation-duration: 1.42s;
 }
 
 .result-ceremony__spark {
@@ -3653,6 +3769,14 @@ body {
   animation: ceremony-card-holo 1.42s cubic-bezier(.14, .8, .2, 1) both;
 }
 
+.rarity-XR .card-mount.is-card-live .collector-card {
+  animation: ceremony-card-shake-xr 1.78s cubic-bezier(.14, .8, .2, 1) both;
+}
+
+.rarity-PR .card-mount.is-card-live .collector-card {
+  animation: ceremony-card-shake-pr 1.94s cubic-bezier(.12, .8, .18, 1) both;
+}
+
 .result-foil-skin {
   position: absolute;
   inset: 0;
@@ -3778,6 +3902,10 @@ body {
 .result-twinkles i:nth-child(10) { left: 67%; top: 36%; --twinkle-size: 16px; --twinkle-delay: -.3s; }
 .result-twinkles i:nth-child(11) { left: 35%; top: 55%; --twinkle-size: 7px; --twinkle-delay: -1.25s; }
 .result-twinkles i:nth-child(12) { left: 52%; top: 79%; --twinkle-size: 11px; --twinkle-delay: -.55s; }
+.result-twinkles i:nth-child(13) { left: 24%; top: 18%; --twinkle-size: 12px; --twinkle-delay: -1.55s; }
+.result-twinkles i:nth-child(14) { left: 73%; top: 48%; --twinkle-size: 7px; --twinkle-delay: -.15s; }
+.result-twinkles i:nth-child(15) { left: 48%; top: 67%; --twinkle-size: 14px; --twinkle-delay: -1.75s; }
+.result-twinkles i:nth-child(16) { left: 89%; top: 87%; --twinkle-size: 9px; --twinkle-delay: -1.05s; }
 
 .card-mount.is-card-live .result-twinkles {
   opacity: 1;
@@ -3807,6 +3935,19 @@ body {
   100% { opacity: .42; transform: translate(-50%, -50%) scale(.94) rotate(90deg); }
 }
 
+@keyframes ceremony-stars-in {
+  0% { opacity: 0; transform: scale(.72) rotate(0deg); }
+  24% { opacity: .92; }
+  100% { opacity: .45; transform: scale(1.08) rotate(7deg); }
+}
+
+@keyframes ceremony-flare-burst {
+  0% { opacity: 0; transform: translate(-50%, -50%) scale(.16) rotate(0deg); }
+  11% { opacity: 1; }
+  32% { opacity: .82; transform: translate(-50%, -50%) scale(.72) rotate(18deg); }
+  100% { opacity: 0; transform: translate(-50%, -50%) scale(1.24) rotate(42deg); }
+}
+
 @keyframes ceremony-rays-live {
   0% { opacity: .52; transform: translate(-50%, -50%) scale(.94) rotate(90deg); }
   38% { opacity: .78; transform: translate(-50%, -50%) scale(1.08) rotate(122deg); }
@@ -3822,6 +3963,13 @@ body {
   18% { opacity: .92; }
   62% { opacity: .54; transform: translate(-50%, -50%) scale(1.24); }
   100% { opacity: 0; transform: translate(-50%, -50%) scale(2.25); }
+}
+
+@keyframes ceremony-shockwave {
+  0% { opacity: 0; transform: translate(-50%, -50%) scale(.12); }
+  12% { opacity: .98; }
+  56% { opacity: .58; transform: translate(-50%, -50%) scale(1.08); }
+  100% { opacity: 0; transform: translate(-50%, -50%) scale(1.72); }
 }
 
 @keyframes ceremony-spark {
@@ -3860,6 +4008,33 @@ body {
   42% { opacity: 1; transform: translateY(-18px) scale(1.1) rotateY(-16deg) rotateZ(1deg); filter: brightness(1.28) saturate(1.18); }
   64% { transform: translateY(6px) scale(.98) rotateY(4deg); }
   82% { transform: translateY(-3px) scale(1.012) rotateY(-1deg); }
+  100% { opacity: 1; transform: none; filter: none; }
+}
+
+@keyframes ceremony-card-shake-xr {
+  0% { opacity: 0; transform: translateY(54px) scale(.3) rotateY(-165deg) rotateZ(-5deg); filter: brightness(1.9) saturate(1.45); }
+  18% { opacity: 0; transform: translateY(44px) scale(.42) rotateY(-128deg) rotateZ(-3deg); }
+  42% { opacity: 1; transform: translateY(-20px) scale(1.12) rotateY(-14deg) rotateZ(1.5deg); filter: brightness(1.38) saturate(1.24); }
+  50% { transform: translate(-9px, 5px) scale(1.02) rotateY(3deg) rotateZ(-1.8deg); }
+  55% { transform: translate(8px, -3px) scale(1.035) rotateY(-2deg) rotateZ(1.4deg); }
+  60% { transform: translate(-6px, 2px) scale(1.01) rotateZ(-1deg); }
+  65% { transform: translate(4px, -1px) scale(1.018) rotateZ(.7deg); }
+  71% { transform: translate(-2px, 1px) scale(1.006); }
+  78% { transform: translateY(-2px) scale(1.01); }
+  100% { opacity: 1; transform: none; filter: none; }
+}
+
+@keyframes ceremony-card-shake-pr {
+  0% { opacity: 0; transform: translateY(58px) scale(.24) rotateY(-178deg) rotateZ(-6deg); filter: brightness(2.05) saturate(1.55); }
+  16% { opacity: 0; transform: translateY(48px) scale(.36) rotateY(-145deg) rotateZ(-4deg); }
+  40% { opacity: 1; transform: translateY(-24px) scale(1.15) rotateY(-17deg) rotateZ(2deg); filter: brightness(1.48) saturate(1.32); }
+  48% { transform: translate(-13px, 6px) scale(1.025) rotateY(4deg) rotateZ(-2.4deg); }
+  53% { transform: translate(12px, -4px) scale(1.045) rotateY(-3deg) rotateZ(2deg); }
+  58% { transform: translate(-9px, 3px) scale(1.015) rotateZ(-1.6deg); }
+  63% { transform: translate(7px, -2px) scale(1.026) rotateZ(1.1deg); }
+  69% { transform: translate(-4px, 1px) scale(1.008); }
+  76% { transform: translateY(-3px) scale(1.014); }
+  83% { transform: translateY(2px) scale(.996); }
   100% { opacity: 1; transform: none; filter: none; }
 }
 
@@ -3919,6 +4094,19 @@ body {
     display: none;
   }
 
+  .result-ceremony__stars {
+    opacity: 0;
+    transform: scale(.9);
+  }
+
+  .result-ceremony__flare {
+    width: 145vmax;
+  }
+
+  .result-ceremony__shockwave {
+    width: min(78vmin, 420px);
+  }
+
   .result-ceremony__ring {
     top: 42%;
     width: min(62vmin, 300px);
@@ -3946,7 +4134,10 @@ body {
   .result-card-backface,
   .result-foil-skin,
   .result-twinkles,
-  .result-twinkles i {
+  .result-twinkles i,
+  .result-ceremony__stars,
+  .result-ceremony__flare,
+  .result-ceremony__shockwave {
     animation: none !important;
     transition: none !important;
   }
@@ -5166,6 +5357,42 @@ body[data-active-route="result"] .mobile-dock {
   height: 17px;
 }
 
+#resultDetailButton {
+  flex: 0 0 auto;
+  width: auto;
+  min-width: 108px;
+  padding: 0 15px;
+  gap: 7px;
+  border-color: color-mix(in srgb, var(--rarity, #b28a3e) 42%, #8d7a5d);
+  border-radius: 999px;
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, .96), rgba(246, 241, 228, .92));
+  color: #2f261b;
+  box-shadow:
+    0 7px 18px rgba(65, 52, 35, .12),
+    inset 0 0 0 1px rgba(255, 255, 255, .7);
+  font-size: 11px;
+  font-weight: 900;
+}
+
+#resultDetailButton b {
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  letter-spacing: .02em;
+  white-space: nowrap;
+}
+
+#resultDetailButton:hover,
+#resultDetailButton:focus-visible {
+  border-color: color-mix(in srgb, var(--rarity, #b28a3e) 64%, #716047);
+  background: #fffdf7;
+  color: #17130f;
+  box-shadow:
+    0 9px 22px rgba(65, 52, 35, .17),
+    inset 0 0 0 1px rgba(255, 255, 255, .82);
+}
+
 .page-result .reveal-rise .collector-card {
   animation-duration: .48s;
 }
@@ -5273,6 +5500,13 @@ body[data-active-route="result"] .mobile-dock {
 @media (max-width: 380px) {
   .page-result .result-shell {
     width: 100%;
+  }
+
+  #resultDetailButton {
+    min-width: 99px;
+    padding-inline: 12px;
+    gap: 5px;
+    font-size: 10px;
   }
 
   .page-result .result-counter {
@@ -5652,10 +5886,78 @@ body[data-active-route="result"] .mobile-dock {
   filter: drop-shadow(0 22px 24px rgba(49, 39, 29, .2));
 }
 
+.image-preview-dialog__stage::after {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  opacity: 0;
+  pointer-events: none;
+  content: "";
+}
+
+.image-preview-dialog.is-shiny {
+  box-shadow:
+    0 0 0 1px rgba(255, 237, 173, .62),
+    0 0 52px rgba(235, 184, 63, .3);
+}
+
+.image-preview-dialog.is-shiny .image-preview-dialog__stage {
+  background:
+    radial-gradient(circle at 50% 48%, rgba(255, 230, 127, .32), transparent 47%),
+    linear-gradient(125deg, rgba(255, 247, 198, .18), transparent 34%, rgba(123, 232, 217, .12) 76%, transparent);
+}
+
+.image-preview-dialog.is-shiny .image-preview-dialog__stage::after {
+  opacity: .72;
+  background:
+    radial-gradient(circle at 12% 18%, rgba(255, 255, 255, .94) 0 1.5px, transparent 3px),
+    radial-gradient(circle at 82% 22%, rgba(255, 239, 156, .9) 0 2px, transparent 3.5px),
+    radial-gradient(circle at 74% 82%, rgba(167, 255, 235, .82) 0 1.5px, transparent 3px),
+    radial-gradient(circle at 22% 76%, rgba(255, 191, 235, .8) 0 1.2px, transparent 2.6px);
+  background-size: 138px 151px, 177px 163px, 211px 193px, 157px 181px;
+  mix-blend-mode: screen;
+  animation: preview-shiny-drift 7s linear infinite;
+}
+
+.image-preview-dialog.is-shiny .image-preview-dialog__stage img {
+  filter:
+    saturate(1.1)
+    drop-shadow(0 24px 25px rgba(49, 39, 29, .22))
+    drop-shadow(0 0 18px rgba(255, 218, 100, .28));
+}
+
+.image-preview-dialog.is-foil .image-preview-dialog__stage::after {
+  opacity: .8;
+  background:
+    linear-gradient(112deg, transparent 18%, rgba(255, 255, 255, .82) 34%, rgba(255, 203, 240, .32) 42%, transparent 54%),
+    conic-gradient(
+      from 210deg at 50% 50%,
+      transparent 0deg,
+      rgba(255, 207, 93, .38) 34deg,
+      rgba(121, 241, 222, .3) 94deg,
+      rgba(127, 169, 255, .3) 156deg,
+      rgba(225, 153, 255, .34) 218deg,
+      rgba(255, 130, 184, .24) 276deg,
+      transparent 330deg
+    );
+  mix-blend-mode: screen;
+  animation: preview-foil-sweep 5.4s ease-in-out infinite alternate;
+}
+
+.image-preview-dialog.is-shiny.is-foil .image-preview-dialog__stage::after {
+  opacity: .92;
+}
+
 .image-preview-dialog.image-failed .image-preview-dialog__stage::after {
+  inset: 0;
+  display: grid;
+  place-items: center;
+  opacity: 1;
+  background: none;
   color: var(--ink-faint);
   font-size: 12px;
   content: "图片暂时无法读取";
+  animation: none;
 }
 
 .detail-portrait__fallback {
@@ -7672,6 +7974,69 @@ body[data-active-route="result"] .mobile-dock {
     0 0 20px rgba(147, 230, 218, .2);
 }
 
+.detail-summary-card.is-shiny {
+  border-color: color-mix(in srgb, #e7b73f 54%, var(--detail-rarity));
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, .95),
+    inset 0 0 42px rgba(255, 232, 148, .14),
+    0 0 0 1px rgba(255, 244, 195, .34),
+    0 0 30px rgba(226, 178, 57, .2),
+    0 12px 28px -22px rgba(53, 43, 31, .55);
+}
+
+.detail-summary-card.is-shiny::after {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  opacity: .68;
+  pointer-events: none;
+  background:
+    linear-gradient(118deg, transparent 24%, rgba(255, 255, 255, .62) 39%, rgba(255, 224, 139, .2) 47%, transparent 60%),
+    radial-gradient(circle at 18% 20%, rgba(255, 255, 255, .8) 0 1px, transparent 2.5px),
+    radial-gradient(circle at 82% 34%, rgba(255, 235, 148, .76) 0 1.5px, transparent 3px),
+    radial-gradient(circle at 70% 84%, rgba(147, 242, 225, .66) 0 1px, transparent 2.5px);
+  background-size: 220% 100%, 117px 131px, 149px 139px, 173px 157px;
+  mix-blend-mode: screen;
+  content: "";
+  animation: detail-shiny-sweep 6.4s ease-in-out infinite alternate;
+}
+
+.detail-summary-card.is-shiny .detail-hero {
+  position: relative;
+  z-index: 1;
+}
+
+.detail-summary-card.is-shiny .detail-portrait {
+  border-color: color-mix(in srgb, #f3d270 56%, var(--detail-type));
+  box-shadow:
+    inset 0 0 0 3px rgba(255, 255, 255, .42),
+    0 0 22px rgba(245, 200, 72, .28);
+}
+
+.detail-summary-card.is-shiny .detail-portrait::after {
+  position: absolute;
+  inset: 6%;
+  z-index: 3;
+  border-radius: 50%;
+  opacity: .72;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 20% 24%, #fff 0 1px, transparent 2.5px),
+    radial-gradient(circle at 78% 32%, #ffecaa 0 1.5px, transparent 3px),
+    radial-gradient(circle at 68% 82%, #baffee 0 1px, transparent 2.5px);
+  background-size: 63px 71px, 83px 77px, 97px 89px;
+  mix-blend-mode: screen;
+  content: "";
+  animation: detail-shiny-portrait 5.6s linear infinite;
+}
+
+.detail-summary-card.is-shiny .detail-portrait__image {
+  filter:
+    saturate(1.1)
+    drop-shadow(0 8px 8px rgba(50, 41, 31, .2))
+    drop-shadow(0 0 9px rgba(255, 220, 106, .34));
+}
+
 .card-variant-seals {
   position: absolute;
   right: 10px;
@@ -7832,6 +8197,48 @@ body[data-active-route="result"] .mobile-dock {
   }
 }
 
+@keyframes detail-shiny-sweep {
+  from {
+    background-position: 0 0, 0 0, 0 0, 0 0;
+    opacity: .46;
+  }
+  to {
+    background-position: 100% 0, 58px 31px, -39px 52px, 47px -33px;
+    opacity: .78;
+  }
+}
+
+@keyframes detail-shiny-portrait {
+  from {
+    background-position: 0 0, 0 0, 0 0;
+    transform: rotate(0deg);
+  }
+  to {
+    background-position: 46px 31px, -34px 42px, 29px -38px;
+    transform: rotate(6deg);
+  }
+}
+
+@keyframes preview-shiny-drift {
+  from {
+    background-position: 0 0, 0 0, 0 0, 0 0;
+  }
+  to {
+    background-position: 138px 151px, -177px 163px, 211px -193px, -157px -181px;
+  }
+}
+
+@keyframes preview-foil-sweep {
+  from {
+    background-position: 0 0, 0 0;
+    filter: hue-rotate(0deg);
+  }
+  to {
+    background-position: 220% 0, 0 0;
+    filter: hue-rotate(24deg);
+  }
+}
+
 @media (max-width: 720px) {
   .card-variant-seals {
     right: 7px;
@@ -7858,6 +8265,9 @@ body[data-active-route="result"] .mobile-dock {
   .collector-card.is-foil .card-art::after,
   .collector-card.is-foil .card-sheen,
   .detail-summary-card.is-foil,
+  .detail-summary-card.is-shiny::after,
+  .detail-summary-card.is-shiny .detail-portrait::after,
+  .image-preview-dialog__stage::after,
   .result-foil-skin,
   .result-foil-skin::before,
   .result-foil-skin::after {

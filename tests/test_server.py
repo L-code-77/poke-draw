@@ -221,7 +221,7 @@ class ServerApiTests(unittest.TestCase):
         kanto_pack = next(pack for pack in payload["packs"] if pack["id"] == "region-kanto")
         self.assertEqual(kanto_pack["filters"]["regions"], ["kanto"])
         expected_region_pools = {
-            "kanto": 3639,
+            "kanto": 3646,
             "johto": 1833,
             "hoenn": 2047,
             "sinnoh": 1409,
@@ -364,6 +364,92 @@ class ServerApiTests(unittest.TestCase):
             )
         )
         self.assertTrue(public["shinyImage"]["sourceUrl"].endswith("_s.png"))
+
+    def test_ash_cap_pikachu_variants_are_distinct_cards(self) -> None:
+        app_data = self.app.extensions["app_data"]
+        image_proxy = self.app.extensions["image_proxy"]
+        cards = sorted(
+            (
+                card
+                for card in app_data.cards.values()
+                if card.get("eventId") == "pikachu-gift-037"
+            ),
+            key=lambda card: card["variantCode"],
+        )
+        self.assertEqual(
+            {card["variantCode"] for card in cards},
+            {
+                "alola",
+                "hoenn",
+                "kalos",
+                "original",
+                "partner",
+                "sinnoh",
+                "unova",
+                "world",
+            },
+        )
+        self.assertNotIn(
+            "event-pikachu-gift-037-fixed",
+            app_data.cards,
+        )
+        expected_levels = {
+            "original": "1",
+            "hoenn": "6",
+            "sinnoh": "9 / 10",
+            "unova": "13 / 14",
+            "kalos": "17",
+            "alola": "19",
+            "partner": "20",
+            "world": "25",
+        }
+        expected_moves = {
+            "original": {"电光一闪", "高速移动"},
+            "hoenn": {"电光一闪"},
+            **{
+                code: {"伏特攻击"}
+                for code in (
+                    "sinnoh",
+                    "unova",
+                    "kalos",
+                    "alola",
+                    "partner",
+                    "world",
+                )
+            },
+        }
+        for card in cards:
+            code = card["variantCode"]
+            self.assertEqual(card["cardTitle"], f"小智的皮卡丘（{card['variantName']}）")
+            self.assertEqual(card["levelText"], expected_levels[code])
+            self.assertEqual(
+                {move["name"] for move in card["moves"]},
+                expected_moves[code],
+            )
+            artwork = app_data.artwork_for_card(card)
+            self.assertIsNotNone(artwork)
+            self.assertEqual(artwork["id"], f"ash-cap-{code}")
+            self.assertEqual(
+                artwork["normal"]["url"],
+                (
+                    "https://media.52poke.com/wiki/"
+                    + {
+                        "original": "1/17/025Pikachu-Original.png",
+                        "hoenn": "4/44/025Pikachu-Hoenn.png",
+                        "sinnoh": "a/a4/025Pikachu-Sinnoh.png",
+                        "unova": "e/e6/025Pikachu-Unova.png",
+                        "kalos": "4/44/025Pikachu-Kalos.png",
+                        "alola": "e/e3/025Pikachu-Alola.png",
+                        "partner": "7/75/025Pikachu-Partner.png",
+                        "world": "4/4c/025Pikachu-World.png",
+                    }[code]
+                ),
+            )
+            source = image_proxy._source(
+                "pikachu",
+                f"art-{artwork['id']}",
+            )
+            self.assertEqual(source["url"], artwork["normal"]["url"])
 
     def test_card_artwork_uses_matching_home_asset_family(self) -> None:
         app_data = self.app.extensions["app_data"]

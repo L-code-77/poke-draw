@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "description": "Source-backed card presentations that expand one 52poke event record into distinct collectible subjects.",
+  "eventVariants": {
+    "pikachu-gift-037": [
+      {
+        "speciesId": "pikachu",
+        "code": "original",
+        "label": "初始帽",
+        "cardTitle": "小智的皮卡丘（初始帽）",
+        "levelText": "1",
+        "nature": "勤奋",
+        "moves": [
+          {
+            "name": "电光一闪",
+            "type": "normal",
+            "typeName": "一般",
+            "categoryName": "物理"
+          },
+          {
+            "name": "高速移动",
+            "type": "psychic",
+            "typeName": "超能力",
+            "categoryName": "变化"
+          }
+        ],
+        "artwork": {
+          "id": "ash-cap-original",
+          "title": "025Pikachu-Original.png",
+          "url": "https://media.52poke.com/wiki/1/17/025Pikachu-Original.png",
+          "generation": 7,
+          "generationLabel": "第七世代",
+          "gallery": "52poke 小智帽子皮卡丘",
+          "label": "52poke 原画 · 初始帽"
+        }
+      },
+      {
+        "speciesId": "pikachu",
+        "code": "hoenn",
+        "label": "丰缘帽",
+        "cardTitle": "小智的皮卡丘（丰缘帽）",
+        "levelText": "6",
+        "nature": "勤奋",
+        "moves": [
+          {
+            "name": "电光一闪",
+            "type": "normal",
+            "typeName": "一般",
+            "categoryName": "物理"
+          }
+        ],
+        "artwork": {
+          "id": "ash-cap-hoenn",
+          "title": "025Pikachu-Hoenn.png",
+          "url": "https://media.52poke.com/wiki/4/44/025Pikachu-Hoenn.png",
+          "generation": 7,
+          "generationLabel": "第七世代",
+          "gallery": "52poke 小智帽子皮卡丘",
+          "label": "52poke 原画 · 丰缘帽"
+        }
+      },
+      {
+        "speciesId": "pikachu",
+        "code": "sinnoh",
+        "label": "神奥帽",
+        "cardTitle": "小智的皮卡丘（神奥帽）",
+        "levelText": "9 / 10",
+        "nature": "勤奋",
+        "moves": [
+          {
+            "name": "伏特攻击",
+            "type": "electric",
+            "typeName": "电",
+            "categoryName": "物理"
+          }
+        ],
+        "artwork": {
+          "id": "ash-cap-sinnoh",
+          "title": "025Pikachu-Sinnoh.png",
+          "url": "https://media.52poke.com/wiki/a/a4/025Pikachu-Sinnoh.png",
+          "generation": 7,
+          "generationLabel": "第七世代",
+          "gallery": "52poke 小智帽子皮卡丘",
+          "label": "52poke 原画 · 神奥帽"
+        }
+      },
+      {
+        "speciesId": "pikachu",
+        "code": "unova",
+        "label": "合众帽",
+        "cardTitle": "小智的皮卡丘（合众帽）",
+        "levelText": "13 / 14",
+        "nature": "勤奋",
+        "moves": [
+          {
+            "name": "伏特攻击",
+            "type": "electric",
+            "typeName": "电",
+            "categoryName": "物理"
+          }
+        ],
+        "artwork": {
+          "id": "ash-cap-unova",
+          "title": "025Pikachu-Unova.png",
+          "url": "https://media.52poke.com/wiki/e/e6/025Pikachu-Unova.png",
+          "generation": 7,
+          "generationLabel": "第七世代",
+          "gallery": "52poke 小智帽子皮卡丘",
+          "label": "52poke 原画 · 合众帽"
+        }
+      },
+      {
+        "speciesId": "pikachu",
+        "code": "kalos",
+        "label": "卡洛斯帽",
+        "cardTitle": "小智的皮卡丘（卡洛斯帽）",
+        "levelText": "17",
+        "nature": "勤奋",
+        "moves": [
+          {
+            "name": "伏特攻击",
+            "type": "electric",
+            "typeName": "电",
+            "categoryName": "物理"
+          }
+        ],
+        "artwork": {
+          "id": "ash-cap-kalos",
+          "title": "025Pikachu-Kalos.png",
+          "url": "https://media.52poke.com/wiki/4/44/025Pikachu-Kalos.png",
+          "generation": 7,
+          "generationLabel": "第七世代",
+          "gallery": "52poke 小智帽子皮卡丘",
+          "label": "52poke 原画 · 卡洛斯帽"
+        }
+      },
+      {
+        "speciesId": "pikachu",
+        "code": "alola",
+        "label": "阿罗拉帽",
+        "cardTitle": "小智的皮卡丘（阿罗拉帽）",
+        "levelText": "19",
+        "nature": "勤奋",
+        "moves": [
+          {
+            "name": "伏特攻击",
+            "type": "electric",
+            "typeName": "电",
+            "categoryName": "物理"
+          }
+        ],
+        "artwork": {
+          "id": "ash-cap-alola",
+          "title": "025Pikachu-Alola.png",
+          "url": "https://media.52poke.com/wiki/e/e3/025Pikachu-Alola.png",
+          "generation": 7,
+          "generationLabel": "第七世代",
+          "gallery": "52poke 小智帽子皮卡丘",
+          "label": "52poke 原画 · 阿罗拉帽"
+        }
+      },
+      {
+        "speciesId": "pikachu",
+        "code": "partner",
+        "label": "电影帽",
+        "cardTitle": "小智的皮卡丘（电影帽）",
+        "levelText": "20",
+        "nature": "勤奋",
+        "moves": [
+          {
+            "name": "伏特攻击",
+            "type": "electric",
+            "typeName": "电",
+            "categoryName": "物理"
+          }
+        ],
+        "artwork": {
+          "id": "ash-cap-partner",
+          "title": "025Pikachu-Partner.png",
+          "url": "https://media.52poke.com/wiki/7/75/025Pikachu-Partner.png",
+          "generation": 7,
+          "generationLabel": "第七世代",
+          "gallery": "52poke 小智帽子皮卡丘",
+          "label": "52poke 原画 · 电影帽"
+        }
+      },
+      {
+        "speciesId": "pikachu",
+        "code": "world",
+        "label": "世界帽",
+        "cardTitle": "小智的皮卡丘（世界帽）",
+        "levelText": "25",
+        "nature": "勤奋",
+        "moves": [
+          {
+            "name": "伏特攻击",
+            "type": "electric",
+            "typeName": "电",
+            "categoryName": "物理"
+          }
+        ],
+        "artwork": {
+          "id": "ash-cap-world",
+          "title": "025Pikachu-World.png",
+          "url": "https://media.52poke.com/wiki/4/4c/025Pikachu-World.png",
+          "generation": 7,
+          "generationLabel": "第七世代",
+          "gallery": "52poke 小智帽子皮卡丘",
+          "label": "52poke 原画 · 世界帽"
+        }
+      }
+    ]
+  }
+}

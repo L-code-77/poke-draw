@@ -734,7 +734,7 @@ class PokemonImageProxy:
     """Cache 52poke artwork variants behind a same-origin endpoint."""
 
     BASE_VARIANTS = {"artwork", "home", "shiny"}
-    CACHE_VERSION = "original-images-v2"
+    CACHE_VERSION = "original-images-v3"
     CONTENT_TYPES = {
         "image/avif": ".avif",
         "image/gif": ".gif",
@@ -1884,7 +1884,9 @@ class GameDatabase:
         payload: dict[str, Any] = {
             **species,
             "cardId": card["cardId"],
+            "cardTitle": card.get("cardTitle"),
             "variantId": card.get("variantId"),
+            "variantCode": card.get("variantCode"),
             "variantName": card.get("variantName"),
             "artworkId": card.get("artworkId"),
             "artGeneration": card.get("artGeneration"),

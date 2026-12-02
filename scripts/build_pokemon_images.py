@@ -77,6 +77,32 @@ def write_json(path: Path, payload: Any) -> None:
         handle.write("\n")
 
 
+def featured_artwork_index(data_dir: Path) -> dict[str, list[dict[str, Any]]]:
+    path = data_dir / "featured-cards.json"
+    if not path.exists():
+        return {}
+    document = load_json(path)
+    grouped: dict[str, list[dict[str, Any]]] = {}
+    for variants in document.get("eventVariants", {}).values():
+        for variant in variants:
+            artwork = variant.get("artwork") or {}
+            species_id = variant.get("speciesId")
+            if not species_id or not artwork.get("id"):
+                continue
+            grouped.setdefault(species_id, []).append({
+                "id": artwork["id"],
+                "normalTitle": artwork.get("title"),
+                "normalUrl": artwork.get("url"),
+                "normalSource": "52poke-event-artwork",
+                "eventOnly": True,
+                "generation": artwork.get("generation"),
+                "generationLabel": artwork.get("generationLabel"),
+                "gallery": artwork.get("gallery"),
+                "label": artwork.get("label"),
+            })
+    return grouped
+
+
 def dex_prefix(national_dex: int) -> str:
     return f"{national_dex:03d}"
 
@@ -407,6 +433,7 @@ def build_index(data_dir: Path) -> dict[str, Any]:
         if gallery_document_path.exists()
         else {"species": {}}
     )
+    featured_artworks = featured_artwork_index(data_dir)
 
     for species in species_document["species"]:
         national_dex = int(species["nationalDex"])
@@ -468,7 +495,33 @@ def build_index(data_dir: Path) -> dict[str, Any]:
                 if artwork.get(key):
                     wanted_titles.add(artwork[key])
 
+    for species_id, artworks in featured_artworks.items():
+        selection = selections.get(species_id)
+        if not selection:
+            continue
+        existing_ids = {
+            artwork.get("id")
+            for artwork in selection["artworks"]
+        }
+        for artwork in artworks:
+            if artwork.get("id") in existing_ids:
+                continue
+            selection["artworks"].append(artwork)
+            existing_ids.add(artwork.get("id"))
+            if artwork.get("normalTitle"):
+                wanted_titles.add(artwork["normalTitle"])
+
     resolved: dict[str, dict[str, Any]] = cached_image_info(data_dir)
+    for artworks in featured_artworks.values():
+        for artwork in artworks:
+            title = artwork.get("normalTitle")
+            url = artwork.get("normalUrl")
+            if not title or not url:
+                continue
+            resolved[normalized_title(title).casefold()] = direct_image_info(
+                title,
+                url,
+            )
     unresolved_titles = sorted(
         title
         for title in wanted_titles
@@ -654,13 +707,14 @@ def build_index(data_dir: Path) -> dict[str, Any]:
             label = artwork.get("label") or artwork.get("generationLabel")
             artwork_records.append({
                 "id": artwork.get("id"),
+                "eventOnly": bool(artwork.get("eventOnly")),
                 "generation": generation,
                 "generationLabel": artwork.get("generationLabel"),
                 "gallery": artwork.get("gallery") or "52poke 游戏形象",
                 "label": label,
                 "normal": image_payload(
                     normal,
-                    source="52poke-game-sprite",
+                    source=artwork.get("normalSource") or "52poke-game-sprite",
                     generation=generation,
                     generation_label=artwork.get("generationLabel") or "未标注",
                     gallery=artwork.get("gallery") or "52poke 游戏形象",
@@ -669,7 +723,10 @@ def build_index(data_dir: Path) -> dict[str, Any]:
                 "shiny": (
                     image_payload(
                         shiny,
-                        source="52poke-shiny-sprite",
+                        source=(
+                            artwork.get("shinySource")
+                            or "52poke-shiny-sprite"
+                        ),
                         generation=generation,
                         generation_label=artwork.get("generationLabel")
                         or "未标注",

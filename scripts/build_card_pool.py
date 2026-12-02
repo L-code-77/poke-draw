@@ -101,6 +101,20 @@ def load_json(path: Path) -> Any:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def featured_event_variants(
+    data_dir: Path,
+) -> dict[str, list[dict[str, Any]]]:
+    path = data_dir / "featured-cards.json"
+    if not path.exists():
+        return {}
+    document = load_json(path)
+    return {
+        event_id: variants
+        for event_id, variants in document.get("eventVariants", {}).items()
+        if isinstance(variants, list)
+    }
+
+
 def write_json(path: Path, data: Any) -> None:
     path.write_text(
         json.dumps(data, ensure_ascii=False, indent=2) + "\n",
@@ -174,7 +188,7 @@ def artwork_variants_for_species(
             "artworkLabel": artwork.get("label"),
         }
         for artwork in image.get("artworks", [])
-        if artwork.get("normal")
+        if artwork.get("normal") and not artwork.get("eventOnly")
     ]
     if image.get("home"):
         variants.append({
@@ -537,6 +551,70 @@ def event_card(
     }
 
 
+def expanded_event_cards(
+    event: dict[str, Any],
+    species: dict[str, Any],
+    profile: dict[str, Any],
+    base_stats_index: dict[str, dict[str, int]],
+    default_species_by_dex: dict[int, dict[str, Any]],
+    variants: list[dict[str, Any]] | None = None,
+) -> list[dict[str, Any]]:
+    base_card = event_card(
+        event,
+        species,
+        profile,
+        base_stats_index,
+        default_species_by_dex,
+    )
+    if (
+        not variants
+        or base_card["generationPolicy"] != "fixed-event-gift"
+    ):
+        return [base_card]
+
+    cards: list[dict[str, Any]] = []
+    seen_codes: set[str] = set()
+    for variant in variants:
+        code = str(variant.get("code") or "").strip()
+        artwork = variant.get("artwork") or {}
+        if not code or code in seen_codes:
+            raise RuntimeError(
+                f"Invalid featured variant for {event['eventId']}: {code}"
+            )
+        if not artwork.get("id") or not artwork.get("url"):
+            raise RuntimeError(
+                f"Missing artwork for {event['eventId']} variant {code}"
+            )
+        seen_codes.add(code)
+        level_text = str(variant.get("levelText") or "")
+        cards.append({
+            **base_card,
+            "cardId": f"event-{event['eventId']}-{code}-fixed",
+            "variantId": f"event:{event['eventId']}:{code}",
+            "variantCode": code,
+            "variantName": variant.get("label"),
+            "cardTitle": variant.get("cardTitle"),
+            "artworkId": artwork["id"],
+            "artGeneration": artwork.get("generation"),
+            "artGenerationLabel": artwork.get("generationLabel"),
+            "artGallery": artwork.get("gallery"),
+            "artworkLabel": artwork.get("label"),
+            "levelText": level_text or None,
+            "fixedLevel": (
+                int(level_text)
+                if level_text.strip().isdigit()
+                else None
+            ),
+            "nature": variant.get("nature") or base_card.get("nature"),
+            "moves": variant.get("moves", []),
+            "distribution": {
+                **(base_card.get("distribution") or {}),
+                "title": variant.get("label") or event.get("title"),
+            },
+        })
+    return cards
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(
         description="Build card subjects for random and fixed draw policies."
@@ -604,6 +682,7 @@ def main() -> int:
         if image_path.exists()
         else {"images": {}}
     )
+    event_variants = featured_event_variants(data_dir)
 
     cards: list[dict[str, Any]] = []
     for species in species_records:
@@ -626,13 +705,14 @@ def main() -> int:
         species = species_by_base_id.get(event["speciesId"])
         if species is None:
             raise RuntimeError(f"Missing species for event {event['eventId']}")
-        cards.append(
-            event_card(
+        cards.extend(
+            expanded_event_cards(
                 event,
                 species,
                 profile_for_species(species, profiles_by_species),
                 base_stats_index,
                 default_species_by_dex,
+                event_variants.get(event["eventId"]),
             )
         )
 
