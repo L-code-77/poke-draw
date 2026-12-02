@@ -186,16 +186,17 @@ export class GameStore extends EventTarget {
     return payload;
   }
 
-  async loadCollection(filters = {}) {
+  async loadCollection(filters = {}, { includeStats = true } = {}) {
     const params = new URLSearchParams();
     for (const [key, value] of Object.entries(filters)) {
       if (value !== undefined && value !== null && value !== "" && value !== false) {
         params.set(key, value === true ? "1" : String(value));
       }
     }
+    if (!includeStats) params.set("stats", "0");
     const payload = await request(`/api/collection?${params}`);
     this.state.collection = payload.cards;
-    this.state.collectionStats = payload.stats;
+    if (payload.stats) this.state.collectionStats = payload.stats;
     this.emit("collection");
     return payload;
   }
@@ -216,7 +217,14 @@ export class GameStore extends EventTarget {
         ? { ...card, favorite: payload.favorite }
         : card
     );
-    await this.bootstrap();
+    const bootstrap = this.state.bootstrap;
+    if (bootstrap && payload.stats) {
+      this.state.bootstrap = {
+        ...bootstrap,
+        stats: payload.stats,
+        trophies: payload.trophies || bootstrap.trophies
+      };
+    }
     this.emit("favorite");
     return payload;
   }

@@ -1062,6 +1062,9 @@ class ServerApiTests(unittest.TestCase):
             json={"favorite": True},
         )
         self.assertEqual(favorite.status_code, 200)
+        favorite_payload = favorite.get_json()
+        self.assertEqual(favorite_payload["stats"]["favoriteCount"], 1)
+        self.assertTrue(favorite_payload["trophies"])
         collection = self.client.get("/api/collection").get_json()
         target = next(
             card
@@ -1072,6 +1075,23 @@ class ServerApiTests(unittest.TestCase):
         detail = self.client.get(f"/api/cards/{instance_id}")
         self.assertEqual(detail.status_code, 200)
         self.assertIn("profile", detail.get_json())
+
+    def test_collection_filters_skip_full_bootstrap_stats(self) -> None:
+        self.client.post(
+            "/api/packs/archive-starlight/draw",
+            json={"requestId": "collection-fast-path"},
+        )
+        database = self.app.extensions["database"]
+        with patch.object(
+            database,
+            "bootstrap",
+            side_effect=AssertionError("collection should not rebuild bootstrap"),
+        ):
+            response = self.client.get("/api/collection?stats=0&limit=20")
+        self.assertEqual(response.status_code, 200)
+        payload = response.get_json()
+        self.assertEqual(len(payload["cards"]), 1)
+        self.assertIsNone(payload["stats"])
 
     def test_collection_can_filter_shiny_and_foil_finishes(self) -> None:
         self.client.get("/api/bootstrap")

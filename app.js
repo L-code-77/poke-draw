@@ -10,11 +10,13 @@ import {
   typeMeta
 } from "./data.js";
 import { iconPath } from "./icons.js";
-import { store } from "./store.js?v=20261202-39";
+import { store } from "./store.js?v=20261202-41";
 
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
 const sleep = (milliseconds) => new Promise((resolve) => setTimeout(resolve, milliseconds));
+const BINDER_CACHE_TTL = 12000;
+const BINDER_CACHE_LIMIT = 6;
 
 const audioFx = {
   context: null,
@@ -297,6 +299,8 @@ const ui = {
   resultDetailCancel: null,
   resultRadarFrame: 0,
   resultCardMarkupCache: new Map(),
+  binderCache: new Map(),
+  binderRequestId: 0,
   levelRewardTimer: null,
   shopClaimPending: new Set(),
   shopRefreshPending: false,
@@ -1337,41 +1341,55 @@ function renderTrophies() {
 function renderBinderFilters() {
   const typeContainer = $("#typeFilters");
   const rarityContainer = $("#rarityFilters");
-  const typeButtons = [
-    { id: "", name: "全部属性" },
-    ...TYPE_ORDER.map((typeId) => ({ id: typeId, name: TYPES[typeId].name }))
-  ];
-  typeContainer.innerHTML = typeButtons.map((type) => `
-    <button type="button" class="filter-chip ${ui.binderFilters.type === type.id ? "is-active" : ""}"
-      data-type-filter="${escapeHtml(type.id)}"
-      aria-pressed="${ui.binderFilters.type === type.id}">
-      ${type.id ? `<i style="background:${TYPES[type.id].color}"></i>` : ""}
-      ${escapeHtml(type.name)}
-    </button>
-  `).join("");
-  const rarityButtons = [
-    { id: "", name: "全部稀有度" },
-    ...RARITY_ORDER.map((code) => ({ id: code, name: code }))
-  ];
-  rarityContainer.innerHTML = rarityButtons.map((rarity) => `
-    <button type="button" class="filter-chip ${ui.binderFilters.rarity === rarity.id ? "is-active" : ""}"
-      data-rarity-filter="${escapeHtml(rarity.id)}"
-      aria-pressed="${ui.binderFilters.rarity === rarity.id}">
-      ${escapeHtml(rarity.name)}
-    </button>
-  `).join("");
+  if (!typeContainer.children.length) {
+    const typeButtons = [
+      { id: "", name: "全部属性" },
+      ...TYPE_ORDER.map((typeId) => ({ id: typeId, name: TYPES[typeId].name }))
+    ];
+    typeContainer.innerHTML = typeButtons.map((type) => `
+      <button type="button" class="filter-chip"
+        data-type-filter="${escapeHtml(type.id)}"
+        aria-pressed="false">
+        ${type.id ? `<i style="background:${TYPES[type.id].color}"></i>` : ""}
+        ${escapeHtml(type.name)}
+      </button>
+    `).join("");
+  }
+  if (!rarityContainer.children.length) {
+    const rarityButtons = [
+      { id: "", name: "全部稀有度" },
+      ...RARITY_ORDER.map((code) => ({ id: code, name: code }))
+    ];
+    rarityContainer.innerHTML = rarityButtons.map((rarity) => `
+      <button type="button" class="filter-chip"
+        data-rarity-filter="${escapeHtml(rarity.id)}"
+        aria-pressed="false">
+        ${escapeHtml(rarity.name)}
+      </button>
+    `).join("");
+  }
+  $$("[data-type-filter]", typeContainer).forEach((button) => {
+    const active = button.dataset.typeFilter === ui.binderFilters.type;
+    button.classList.toggle("is-active", active);
+    button.setAttribute("aria-pressed", String(active));
+  });
+  $$("[data-rarity-filter]", rarityContainer).forEach((button) => {
+    const active = button.dataset.rarityFilter === ui.binderFilters.rarity;
+    button.classList.toggle("is-active", active);
+    button.setAttribute("aria-pressed", String(active));
+  });
 }
 
-async function loadBinder() {
-  renderBinderFilters();
-  const payload = await store.loadCollection({
-    ...ui.binderFilters,
-    limit: 240
-  });
-  cacheCards(payload.cards);
-  $("#binderCount").textContent = formatNumber(payload.stats.uniqueSpecies);
+function invalidateBinderCache() {
+  ui.binderCache.clear();
+  ui.binderRequestId += 1;
+}
+
+function renderBinderPayload(payload) {
+  const stats = payload.stats || store.stats;
+  $("#binderCount").textContent = formatNumber(stats.uniqueSpecies);
   $("#binderSubtitle").textContent = payload.total
-    ? `当前筛选显示 ${formatNumber(payload.total)} 张卡牌，来自 ${formatNumber(payload.stats.uniqueSpecies)} 种宝可梦。`
+    ? `当前筛选显示 ${formatNumber(payload.total)} 张卡牌，来自 ${formatNumber(stats.uniqueSpecies)} 种宝可梦。`
     : "每一张卡，都是一次相遇留下的证据。";
   $("#binderGrid").innerHTML = payload.cards.length
     ? payload.cards.map((card) => cardMarkup(card, { mini: true })).join("")
@@ -1384,6 +1402,30 @@ async function loadBinder() {
       </div>
     `;
   hydrateIcons($("#binderGrid"));
+}
+
+async function loadBinder({ force = false } = {}) {
+  renderBinderFilters();
+  const requestId = ++ui.binderRequestId;
+  const filters = {
+    ...ui.binderFilters,
+    limit: 240
+  };
+  const cacheKey = JSON.stringify(filters);
+  const cached = ui.binderCache.get(cacheKey);
+  if (!force && cached && Date.now() - cached.at < BINDER_CACHE_TTL) {
+    renderBinderPayload(cached.payload);
+    return;
+  }
+  const payload = await store.loadCollection(filters, { includeStats: false });
+  if (requestId !== ui.binderRequestId || ui.route !== "binder") return;
+  ui.binderCache.delete(cacheKey);
+  ui.binderCache.set(cacheKey, { at: Date.now(), payload });
+  while (ui.binderCache.size > BINDER_CACHE_LIMIT) {
+    ui.binderCache.delete(ui.binderCache.keys().next().value);
+  }
+  cacheCards(payload.cards);
+  renderBinderPayload(payload);
 }
 
 function navigate(route, { updateHash = true } = {}) {
@@ -2279,6 +2321,7 @@ async function performDraw({ preserveTear = false } = {}) {
     await sleep(90);
     packObject.classList.add("is-opened");
     const payload = await drawPromise;
+    invalidateBinderCache();
     packObject.classList.remove("is-opening");
     ui.packSelectorDirty = true;
     renderPersistentChrome();
@@ -2373,7 +2416,10 @@ async function toggleFavorite(instanceId, forceValue) {
       card.instanceId === instanceId ? { ...card, favorite: nextValue } : card
     );
     cacheCards(ui.resultCards);
-    if (ui.route === "binder") await loadBinder();
+    invalidateBinderCache();
+    if (ui.route === "binder" && ui.binderFilters.favorite) {
+      await loadBinder({ force: true });
+    }
     showToast(nextValue ? "已加入收藏" : "已取消收藏", "success");
   } catch (error) {
     handleError(error);
@@ -2499,6 +2545,7 @@ function setupParticles() {
   const context = canvas.getContext("2d");
   const particles = [];
   let frame = 0;
+  let frameTimer = 0;
   let active = false;
   let lastFrame = 0;
   let width = 0;
@@ -2559,27 +2606,34 @@ function setupParticles() {
     }
   }
 
+  function schedule() {
+    if (!active || frame || frameTimer) return;
+    frameTimer = window.setTimeout(() => {
+      frameTimer = 0;
+      frame = requestAnimationFrame(draw);
+    }, frameInterval);
+  }
+
   function draw(time = 0) {
     frame = 0;
     if (!active) return;
-    if (time - lastFrame < frameInterval) {
-      frame = requestAnimationFrame(draw);
-      return;
-    }
+    if (time - lastFrame < frameInterval) return schedule();
     lastFrame = time;
     paint(time);
-    frame = requestAnimationFrame(draw);
+    schedule();
   }
 
   function setActive(nextActive) {
     const shouldRun = Boolean(nextActive) && !reducedMotion;
     if (active === shouldRun) {
-      if (active && !frame) frame = requestAnimationFrame(draw);
+      if (active && !frame && !frameTimer) schedule();
       return;
     }
     active = shouldRun;
     cancelAnimationFrame(frame);
+    clearTimeout(frameTimer);
     frame = 0;
+    frameTimer = 0;
     lastFrame = 0;
     if (active) {
       frame = requestAnimationFrame(draw);
@@ -2603,6 +2657,7 @@ function setupParticles() {
   stageParticleController.setActive(ui.route === "home");
   window.addEventListener("beforeunload", () => {
     cancelAnimationFrame(frame);
+    clearTimeout(frameTimer);
   }, { once: true });
 }
 
@@ -2974,18 +3029,21 @@ function setupEvents() {
     }
     const typeFilter = event.target.closest("[data-type-filter]");
     if (typeFilter) {
+      clearTimeout(ui.searchTimer);
       ui.binderFilters.type = typeFilter.dataset.typeFilter;
       loadBinder().catch(handleError);
       return;
     }
     const rarityFilter = event.target.closest("[data-rarity-filter]");
     if (rarityFilter) {
+      clearTimeout(ui.searchTimer);
       ui.binderFilters.rarity = rarityFilter.dataset.rarityFilter;
       loadBinder().catch(handleError);
       return;
     }
     const collectionFilter = event.target.closest("[data-collection-filter]");
     if (collectionFilter) {
+      clearTimeout(ui.searchTimer);
       const filter = collectionFilter.dataset.collectionFilter;
       ui.binderFilters.favorite = filter === "favorites";
       ui.binderFilters.shiny = filter === "shiny";
@@ -3000,11 +3058,12 @@ function setupEvents() {
   });
 
   $("#binderSearch").addEventListener("input", (event) => {
+    ui.binderFilters.search = event.target.value.trim();
+    ui.binderRequestId += 1;
     clearTimeout(ui.searchTimer);
     ui.searchTimer = setTimeout(() => {
-      ui.binderFilters.search = event.target.value.trim();
       loadBinder().catch(handleError);
-    }, 240);
+    }, 320);
   });
 
   $$("dialog").forEach((dialog) => {

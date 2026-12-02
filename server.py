@@ -2569,6 +2569,7 @@ class GameDatabase:
         favorite_only: bool = False,
         shiny_only: bool = False,
         foil_only: bool = False,
+        include_stats: bool = True,
     ) -> dict[str, Any]:
         clauses = ["user_id = ?"]
         params: list[Any] = [user_id]
@@ -2590,6 +2591,11 @@ class GameDatabase:
                 params,
             ).fetchall()
             cards = [self.collection_payload(row) for row in rows]
+            stats = (
+                self.collection_stats(connection, user_id)
+                if include_stats
+                else None
+            )
         query = search.strip().lower()
         if query:
             cards = [
@@ -2609,7 +2615,6 @@ class GameDatabase:
             cards = [card for card in cards if card.get("shiny")]
         if foil_only:
             cards = [card for card in cards if card.get("foil")]
-        stats = self.bootstrap(user_id=user_id)["stats"]
         return {
             "cards": cards[:limit],
             "total": len(cards),
@@ -2634,10 +2639,13 @@ class GameDatabase:
                 "UPDATE collection SET favorite = ? WHERE instance_id = ?",
                 (1 if favorite else 0, instance_id),
             )
+            stats = self.collection_stats(connection, user_id)
             connection.commit()
             return {
                 "instanceId": instance_id,
                 "favorite": bool(favorite),
+                "stats": stats,
+                "trophies": self.trophy_payload(stats),
             }
 
     def card_detail(
@@ -2818,6 +2826,7 @@ def create_app(
                 favorite_only=request.args.get("favorite", default="0") == "1",
                 shiny_only=request.args.get("shiny", default="0") == "1",
                 foil_only=request.args.get("foil", default="0") == "1",
+                include_stats=request.args.get("stats", default="1") != "0",
             )
         )
 

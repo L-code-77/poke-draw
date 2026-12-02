@@ -7484,7 +7484,7 @@ body[data-active-route="result"] .mobile-dock {
   --tear-ratio: 0;
   position: relative;
   transform-style: preserve-3d;
-  will-change: transform, opacity, filter;
+  will-change: auto;
   transition:
     transform .3s cubic-bezier(.2, .8, .2, 1),
     box-shadow .3s ease,
@@ -7498,6 +7498,7 @@ body[data-active-route="result"] .mobile-dock {
 .pack-object.is-gripped,
 .pack-object.is-gesture-opening {
   transition: none;
+  will-change: transform, opacity, filter;
 }
 
 .pack-object.is-pulling-top {
@@ -9325,5 +9326,22 @@ body[data-active-route="result"] .mobile-dock {
   .page-result.has-multi-result #resultCardStage .result-stat-radars {
     --result-radar-head: 22px;
     --result-radar-chart: 80px;
+  }
+}
+
+/* Collection grids keep the finish styling but avoid dozens of perpetual animations. */
+.binder-grid .collector-card.is-foil .card-art::before,
+.binder-grid .collector-card.is-foil .card-art::after,
+.binder-grid .collector-card.is-foil .card-sheen {
+  animation: none;
+}
+
+@media (max-width: 720px), (prefers-reduced-motion: reduce) {
+  .detail-summary-card.is-foil,
+  .detail-summary-card.is-shiny::after,
+  .detail-summary-card.is-shiny .detail-portrait::after,
+  .image-preview-dialog.is-shiny .image-preview-dialog__stage::after,
+  .image-preview-dialog.is-foil .image-preview-dialog__stage::after {
+    animation: none;
   }
 }
