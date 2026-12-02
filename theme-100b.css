@@ -7598,3 +7598,300 @@ body[data-active-route="result"] .mobile-dock {
     animation: none;
   }
 }
+
+/* Result artwork metadata, aligned stat sheets, and one-screen multi-card results. */
+.card-artwork-generation {
+  position: absolute;
+  left: 7px;
+  top: 7px;
+  z-index: 7;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  max-width: calc(52% - 8px);
+  min-height: 19px;
+  padding: 0 7px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, .48);
+  border-radius: 999px;
+  background: rgba(25, 22, 28, .72);
+  color: #fff8df;
+  box-shadow: 0 4px 12px rgba(35, 28, 22, .2);
+  font-size: 7px;
+  font-weight: 800;
+  line-height: 1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  backdrop-filter: blur(6px);
+}
+
+#resultCardStage .card-artwork-generation {
+  left: 6px;
+  top: 6px;
+  min-height: 18px;
+  max-width: 54%;
+  padding-inline: 6px;
+  font-size: 6.5px;
+}
+
+#resultCardStage .card-mega-mark {
+  top: 29px;
+  left: 6px;
+}
+
+#resultCardStage .result-stat-radars {
+  --result-radar-head: 32px;
+  --result-radar-chart: 142px;
+  --result-radar-stats: 30px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+}
+
+#resultCardStage .iv-radar {
+  display: grid;
+  grid-template-rows:
+    var(--result-radar-head)
+    var(--result-radar-chart)
+    var(--result-radar-stats);
+  min-width: 0;
+  height: calc(
+    var(--result-radar-head)
+    + var(--result-radar-chart)
+    + var(--result-radar-stats)
+    + 8px
+  );
+  padding: 4px;
+  overflow: hidden;
+  border: 0;
+}
+
+#resultCardStage .result-stat-radars > .iv-radar:first-child {
+  border-right: 1px solid transparent;
+}
+
+#resultCardStage .result-stat-radars > .iv-radar + .iv-radar {
+  padding-left: 4px;
+  border-left: 1px solid rgba(49, 42, 34, .12);
+}
+
+#resultCardStage .iv-radar__head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(48px, 43%);
+  align-items: center;
+  gap: 3px;
+  min-height: 0;
+  padding: 0 1px 3px;
+  overflow: hidden;
+}
+
+#resultCardStage .iv-radar__head > div {
+  min-width: 0;
+  align-content: center;
+}
+
+#resultCardStage .iv-radar__head strong {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#resultCardStage .iv-radar__head em {
+  display: block;
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  overflow: hidden;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#resultCardStage .iv-radar__chart-wrap {
+  display: grid;
+  min-height: 0;
+  height: auto;
+  margin-top: 0;
+  padding: 0;
+  place-items: center;
+}
+
+#resultCardStage .iv-radar__chart {
+  width: min(100%, 174px);
+  height: 100%;
+  max-height: none;
+}
+
+#resultCardStage .iv-stat-grid {
+  align-self: stretch;
+  min-height: 0;
+  margin-top: 0;
+  overflow: hidden;
+}
+
+#resultCardStage .iv-stat {
+  align-content: center;
+}
+
+#resultCardStage .iv-radar__empty-copy {
+  display: grid;
+  height: 100%;
+  margin: 0;
+  place-items: center;
+  text-align: center;
+}
+
+#resultCardStage .result-brief {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+#resultCardStage .result-brief > div {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  min-height: 30px;
+  padding: 3px 2px;
+  border-top: 0;
+  border-left: 0;
+}
+
+#resultCardStage .result-brief > div:nth-child(4n + 1) {
+  border-left: 0;
+}
+
+#resultCardStage .result-brief > div:not(:nth-child(4n + 1)) {
+  border-left: 1px solid rgba(49, 42, 34, .16);
+}
+
+#resultCardStage .result-brief > div:nth-child(n + 5) {
+  border-top: 1px solid rgba(49, 42, 34, .16);
+}
+
+#resultCardStage .result-brief > .result-brief__source {
+  display: grid;
+  grid-column: auto;
+  align-items: center;
+  justify-content: stretch;
+  gap: 0;
+  border-left: 1px solid rgba(49, 42, 34, .16);
+  background: rgba(221, 210, 193, .3);
+}
+
+@media (max-width: 720px) {
+  body[data-active-route="result"] .result-card-stage {
+    overflow: hidden;
+    overscroll-behavior: none;
+  }
+
+  #resultCardStage .result-stat-radars {
+    --result-radar-head: 30px;
+    --result-radar-chart: 126px;
+    --result-radar-stats: 28px;
+  }
+
+  body[data-active-route="result"] .result-shell,
+  body[data-active-route="result"] .result-content {
+    max-height: 100%;
+    overflow: hidden;
+  }
+
+  .page-result.is-revealing .result-pack-cards {
+    opacity: .88;
+  }
+}
+
+@media (max-height: 720px) {
+  #resultCardStage .result-stat-radars {
+    --result-radar-head: 28px;
+    --result-radar-chart: 104px;
+    --result-radar-stats: 27px;
+  }
+
+  #resultCardStage .result-brief > div {
+    min-height: 27px;
+    padding-block: 2px;
+  }
+}
+
+@media (max-height: 600px) {
+  .page-result .result-toolbar {
+    min-height: 28px;
+  }
+
+  .page-result .result-progress {
+    min-height: 14px;
+  }
+
+  .page-result .result-content {
+    gap: 3px;
+    margin-top: 2px;
+  }
+
+  body[data-active-route="result"] .result-pack-cards {
+    gap: 0;
+    margin-top: 1px;
+    padding: 3px;
+  }
+
+  body[data-active-route="result"] .result-pack-cards__head,
+  body[data-active-route="result"] .result-pack-card__copy {
+    display: none;
+  }
+
+  body[data-active-route="result"] .result-pack-card {
+    display: block;
+    flex-basis: 38px;
+    min-width: 38px;
+    min-height: 38px;
+    max-width: 38px;
+    padding: 2px;
+  }
+
+  body[data-active-route="result"] .result-pack-card__art {
+    width: 32px;
+    height: 32px;
+  }
+
+  #resultCardStage .card-art {
+    aspect-ratio: 3.15;
+  }
+
+  #resultCardStage .card-photo {
+    padding-inline: clamp(34px, 12%, 44px);
+  }
+
+  #resultCardStage .card-copy {
+    gap: 3px;
+    padding: 5px 8px;
+  }
+
+  #resultCardStage .card-tags,
+  #resultCardStage .card-footline {
+    display: none;
+  }
+
+  #resultCardStage .result-stat-radars {
+    --result-radar-head: 24px;
+    --result-radar-chart: 76px;
+    --result-radar-stats: 22px;
+  }
+
+  #resultCardStage .iv-radar__head span {
+    display: none;
+  }
+
+  #resultCardStage .iv-radar__head strong {
+    font-size: 9px;
+  }
+
+  #resultCardStage .result-brief > div {
+    min-height: 22px;
+  }
+
+  .page-result #againButton,
+  .page-result .result-icon-action {
+    min-height: 36px;
+    height: 36px;
+  }
+}

@@ -204,6 +204,7 @@ const ui = {
   resultCards: [],
   resultCardIndex: 0,
   resultViewedCards: new Set(),
+  resultCeremonyPlayed: new Set(),
   resultProgression: null,
   resultRevealTimer: null,
   resultRevealTimers: [],
@@ -672,6 +673,7 @@ function cardMarkup(card, options = {}) {
   const tag = staticCard ? "div" : "button";
   const isMega = Boolean(card.isMegaEvolution);
   const artwork = cardArtworkMeta(card);
+  const showArtworkGeneration = Boolean(options.showArtworkGeneration);
   const variantClasses = [
     card.shiny ? "is-shiny" : "",
     card.foil ? "is-foil" : "",
@@ -712,6 +714,11 @@ function cardMarkup(card, options = {}) {
         ${rarityBadge(card.rarity)}
       </span>
       <span class="card-art">
+        ${showArtworkGeneration ? `
+          <span class="card-artwork-generation" title="立绘来源：${escapeHtml(artwork.label)}">
+            ${escapeHtml(artwork.shortLabel)}
+          </span>
+        ` : ""}
         ${imageMarkup}
         ${typeIconMarkup(card)}
         ${isNew}
@@ -730,7 +737,7 @@ function cardMarkup(card, options = {}) {
         <span class="card-companion-line">
           <span>性格 ${escapeHtml(cardNatureName(card))}</span>
           <span>特性 ${escapeHtml(cardAbilityName(card))}</span>
-          <span>立绘 ${escapeHtml(artwork.shortLabel)}</span>
+          ${showArtworkGeneration ? "" : `<span>立绘 ${escapeHtml(artwork.shortLabel)}</span>`}
         </span>
         <span class="card-quick-stats">
           <span><b>${levelCopy}</b><small>等级</small></span>
@@ -1415,10 +1422,10 @@ function resultStatRadarsMarkup(card) {
   `;
 }
 
-function resultRevealDuration(card) {
+function resultRevealDuration(card, { ceremony = true } = {}) {
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return 260;
   const ceremonyMeta = resultCeremonyMeta(card.rarity);
-  if (ceremonyMeta) return ceremonyMeta.duration;
+  if (ceremonyMeta && ceremony) return ceremonyMeta.duration;
   const tier = revealTier(card.rarity);
   if (tier === "nova") return 900;
   if (tier === "bloom") return 780;
@@ -1556,11 +1563,19 @@ function renderResultCard(index, { animate = true } = {}) {
   $("#resultCounter").style.setProperty("--rarity", rarity.accent);
   $("#resultProgress").innerHTML = resultProgressMarkup(ui.resultProgression);
   const ceremonyMeta = resultCeremonyMeta(card.rarity);
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const playCeremony = Boolean(
+    ceremonyMeta
+    && firstView
+    && !ui.resultCeremonyPlayed.has(card.instanceId)
+    && !reducedMotion
+  );
+  if (playCeremony) ui.resultCeremonyPlayed.add(card.instanceId);
   $("#resultCardMount").innerHTML =
-    `${cardMarkup(card)}${resultCeremonyCardMarkup(card.rarity)}`;
+    `${cardMarkup(card, { showArtworkGeneration: true })}${playCeremony ? resultCeremonyCardMarkup(card.rarity) : ""}`;
   $("#resultCardMount").className =
     `card-mount reveal-${revealTier(card.rarity)}`
-    + `${ceremonyMeta ? " is-awaiting-ceremony" : ""}`
+    + `${playCeremony ? " is-awaiting-ceremony" : ""}`
     + `${card.foil ? " is-foil-variant" : ""}`
     + `${card.shiny ? " is-shiny-variant" : ""}`;
   $("#resultCardStage").className =
@@ -1576,16 +1591,16 @@ function renderResultCard(index, { animate = true } = {}) {
   $("#resultFacts").innerHTML = resultBriefMarkup(card);
   const resultPage = $('[data-page="result"]');
   const againButton = $("#againButton");
-  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const revealDuration = resultRevealDuration(card);
+  const revealDuration = resultRevealDuration(card, { ceremony: playCeremony });
   const lastCard = index === ui.resultCards.length - 1;
   $("#againLabel").textContent = lastCard ? "再来一包" : "查看下一张";
   renderResultPackCards();
+  resultPage.classList.toggle("has-multi-result", ui.resultCards.length > 1);
   resultPage.classList.add("is-revealing");
-  resultPage.classList.toggle("is-high-ceremony", Boolean(ceremonyMeta) && !reducedMotion);
+  resultPage.classList.toggle("is-high-ceremony", playCeremony);
   againButton.disabled = true;
   playSfx(firstView ? "reveal" : "deal", { rarity: card.rarity });
-  if (ceremonyMeta && !reducedMotion) {
+  if (playCeremony) {
     const ceremony = $("#resultCeremony");
     ceremony.className = `result-ceremony result-ceremony--${ceremonyMeta.theme}`;
     $("#resultCeremonySplashWord").textContent = card.rarity;
@@ -1617,6 +1632,7 @@ function renderResult(cards, progression = null) {
   ui.resultCards = resultCards;
   ui.resultCardIndex = 0;
   ui.resultViewedCards = new Set();
+  ui.resultCeremonyPlayed = new Set();
   ui.resultProgression = progression;
   renderResultCard(0);
   if (progression?.levelsGained && progression.rewards?.length) {
