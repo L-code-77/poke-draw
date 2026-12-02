@@ -122,6 +122,8 @@ RARE_LEVEL_REWARD_CYCLE = (
     "premium-radiance",
     "theme-mythical",
 )
+RARE_LEVEL_REWARD_QUANTITY = 2
+SHOP_SPECIAL_PACK_QUANTITY = 2
 SHOP_SPECIAL_PACK_WEIGHTS = {
     "premium-discovery": 32.0,
     "premium-radiance": 18.0,
@@ -211,6 +213,12 @@ def shop_period(moment: datetime | None = None) -> dict[str, Any]:
 
 def xp_gain_for_rarity(rarity: str) -> int:
     return int(XP_GAIN_BY_RARITY.get(rarity, 1))
+
+
+def shop_pack_quantity(pack_id: str) -> int:
+    if pack_id in SHOP_SPECIAL_PACK_WEIGHTS:
+        return SHOP_SPECIAL_PACK_QUANTITY
+    return 1
 
 
 def rarity_rank(code: str | None) -> float | None:
@@ -1189,6 +1197,7 @@ class GameDatabase:
                     "reason": row["reason"],
                     "claimed": bool(row["claimed_at"]),
                     "claimedAt": row["claimed_at"],
+                    "quantity": shop_pack_quantity(row["pack_id"]),
                     "pack": self.app_data.pack_meta(
                         pack,
                         inventory=inventory.get(pack["id"], 0),
@@ -1231,6 +1240,7 @@ class GameDatabase:
         rng: random.Random,
     ) -> dict[str, Any]:
         pack_id, guaranteed = self._level_reward_pack(level, rng)
+        reward_quantity = RARE_LEVEL_REWARD_QUANTITY if guaranteed else 1
         existing = connection.execute(
             "SELECT * FROM level_rewards WHERE user_id = ? AND level = ?",
             (user_id, level),
@@ -1256,11 +1266,11 @@ class GameDatabase:
             connection.execute(
                 """
                 INSERT INTO inventory(user_id, pack_id, quantity)
-                VALUES (?, ?, 1)
+                VALUES (?, ?, ?)
                 ON CONFLICT(user_id, pack_id)
-                DO UPDATE SET quantity = quantity + 1
+                DO UPDATE SET quantity = quantity + excluded.quantity
                 """,
-                (user_id, pack_id),
+                (user_id, pack_id, reward_quantity),
             )
         quantity = connection.execute(
             "SELECT quantity FROM inventory WHERE user_id = ? AND pack_id = ?",
@@ -1273,6 +1283,7 @@ class GameDatabase:
             "name": pack["name"],
             "packTier": pack.get("packTier"),
             "guaranteed": guaranteed,
+            "quantity": reward_quantity,
             "inventory": int(quantity),
         }
 
@@ -1322,6 +1333,8 @@ class GameDatabase:
                         for level in range(5, 51, 5)
                     ],
                     "rareMilestonePackIds": list(RARE_LEVEL_REWARD_CYCLE),
+                    "rareMilestonePackQuantity": RARE_LEVEL_REWARD_QUANTITY,
+                    "specialShopPackQuantity": SHOP_SPECIAL_PACK_QUANTITY,
                 },
                 "recent": [
                     self.collection_payload(row)
@@ -2245,6 +2258,7 @@ class GameDatabase:
                 raise LookupError("本期补给站没有这个卡包")
             if offer["claimed_at"]:
                 raise PermissionError("这个免费卡包本期已经领取")
+            claim_quantity = shop_pack_quantity(pack_id)
             connection.execute(
                 """
                 UPDATE shop_offers
@@ -2256,11 +2270,11 @@ class GameDatabase:
             connection.execute(
                 """
                 INSERT INTO inventory(user_id, pack_id, quantity)
-                VALUES (?, ?, 1)
+                VALUES (?, ?, ?)
                 ON CONFLICT(user_id, pack_id)
-                DO UPDATE SET quantity = quantity + 1
+                DO UPDATE SET quantity = quantity + excluded.quantity
                 """,
-                (user_id, pack_id),
+                (user_id, pack_id, claim_quantity),
             )
             inventory = self.inventory_map(connection, user_id)
             pity = self.pity_map(connection, user_id)
@@ -2276,6 +2290,7 @@ class GameDatabase:
             return {
                 "user": self.user_snapshot(updated),
                 "pack": pack,
+                "quantity": claim_quantity,
                 "shop": self.shop_snapshot(
                     connection,
                     user_id,

@@ -6924,6 +6924,21 @@ body[data-active-route="result"] .mobile-dock {
   }
 }
 
+.binder-grid > .collector-card {
+  content-visibility: auto;
+  contain-intrinsic-block-size: auto 440px;
+}
+
+@media (max-width: 720px) {
+  .topbar,
+  .mobile-dock,
+  .result-ceremony__dim,
+  .image-preview-dialog::backdrop,
+  dialog::backdrop {
+    backdrop-filter: none;
+  }
+}
+
 /* Top-edge tear gesture with an uninterrupted foil-peel transition. */
 @property --tear-ratio {
   syntax: "<number>";

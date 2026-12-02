@@ -226,6 +226,9 @@ const ui = {
   resultRevealTimers: [],
   levelRewardTimer: null
 };
+const stageParticleController = {
+  setActive: () => {}
+};
 
 const ROUTE_META = {
   home: { eyebrow: "TODAY'S DRAW", title: "开包" },
@@ -600,7 +603,7 @@ function packCoverMarkup(pack, variant = "stage") {
       ${coverUrl ? `
         <img class="${pokemonImageClassName(pack.cover, "pack-cover__mascot")}" src="${escapeHtml(coverUrl)}"
           alt="" data-pokemon-image loading="${["market", "tray"].includes(variant) ? "lazy" : "eager"}"
-          decoding="async">
+          fetchpriority="${["market", "tray"].includes(variant) ? "low" : "high"}" decoding="async">
       ` : ""}
       ${ballIconMarkup(tier)}
     `;
@@ -796,7 +799,8 @@ function cardMarkup(card, options = {}) {
   const imageMarkup = imageUrl
     ? `<img class="${pokemonImageClassName(card, "card-photo")}" src="${escapeHtml(imageUrl)}"
         alt="${escapeHtml(cardName(card))}${card.shiny && card.shinyImage ? "异色" : ""}官方形象" data-pokemon-image
-        loading="${mini ? "lazy" : "eager"}" decoding="async">`
+        loading="${mini ? "lazy" : "eager"}"
+        fetchpriority="${mini ? "low" : "high"}" decoding="async">`
     : "";
 
   return `
@@ -970,7 +974,7 @@ function renderMarket() {
               data-claim-shop-offer="${escapeHtml(pack.id)}"
               ${offer.claimed ? "disabled" : ""}>
               <span>${offer.claimed ? "本期已领取" : "免费领取"}</span>
-              <small>${offer.claimed ? "已加入库存" : "+1 包"}</small>
+              <small>${offer.claimed ? "已加入库存" : `+${formatNumber(offer.quantity || 1)} 包`}</small>
             </button>
           </article>
         `;
@@ -1063,10 +1067,10 @@ async function loadBinder() {
   hydrateIcons($("#binderGrid"));
 }
 
-function renderAll() {
+function renderCurrentRoute() {
   renderChrome();
-  renderMarket();
-  renderTrophies();
+  if (ui.route === "market") renderMarket();
+  if (ui.route === "trophies") renderTrophies();
 }
 
 function navigate(route, { updateHash = true } = {}) {
@@ -1081,6 +1085,7 @@ function navigate(route, { updateHash = true } = {}) {
   }
   ui.route = route;
   document.body.dataset.activeRoute = route;
+  stageParticleController.setActive(route === "home" && !document.hidden);
   $$(".page").forEach((page) => {
     const active = page.dataset.page === route;
     page.hidden = !active;
@@ -1578,11 +1583,15 @@ function activeResultCard() {
   return ui.resultCards[ui.resultCardIndex] || null;
 }
 
+function rewardQuantity(reward) {
+  return Math.max(1, Number(reward?.quantity) || 1);
+}
+
 function resultProgressMarkup(progression) {
   if (!progression) return "";
   const rewardCopy = progression.rewards?.length
     ? progression.rewards.map((reward) =>
-      `${reward.guaranteed ? "固定稀有奖励" : "随机奖励"} · ${escapeHtml(reward.name)}`
+      `${reward.guaranteed ? "固定稀有奖励" : "随机奖励"} · ${escapeHtml(reward.name)} ×${formatNumber(rewardQuantity(reward))}`
     ).join(" / ")
     : "";
   return `
@@ -1645,8 +1654,12 @@ function showLevelRewardDialog(progression) {
   const rewards = progression?.rewards || [];
   if (!rewards.length) return;
   const packs = store.state.bootstrap?.packs || [];
+  const totalPacks = rewards.reduce(
+    (total, reward) => total + rewardQuantity(reward),
+    0
+  );
   $("#levelRewardCopy").textContent =
-    `已达到 Lv.${formatNumber(progression.levelAfter)}，获得 ${formatNumber(rewards.length)} 个卡包。卡包已直接加入开包库存。`;
+    `已达到 Lv.${formatNumber(progression.levelAfter)}，获得 ${formatNumber(totalPacks)} 个卡包。卡包已直接加入开包库存。`;
   $("#levelRewardPacks").innerHTML = rewards.map((reward) => {
     const pack = packs.find((item) => item.id === reward.packId);
     if (!pack) {
@@ -1667,7 +1680,7 @@ function showLevelRewardDialog(progression) {
         <span class="level-reward-pack__copy">
           <em>${reward.guaranteed ? "固定稀有奖励" : "随机奖励"}</em>
           <strong>${escapeHtml(pack.name)}</strong>
-          <small>${escapeHtml(tier.label)} · 已加入库存</small>
+          <small>${escapeHtml(tier.label)} · ×${formatNumber(rewardQuantity(reward))} · 已加入库存</small>
         </span>
       </article>
     `;
@@ -1823,7 +1836,7 @@ async function performDraw({ preserveTear = false } = {}) {
     const payload = await drawPromise;
     await sleep(380);
     packObject.classList.remove("is-opening");
-    renderAll();
+    renderCurrentRoute();
     const cards = payload.cards || (payload.card ? [payload.card] : []);
     renderResult(cards, payload.progression);
     const bestCard = [...cards].sort(
@@ -1834,10 +1847,13 @@ async function performDraw({ preserveTear = false } = {}) {
         bestCard.rarity === "SSR" ? [22, 35, 32] : [28, 38, 28, 38, 54]
       );
     }
-    const rewardName = payload.progression?.rewards?.[0]?.name;
+    const firstReward = payload.progression?.rewards?.[0];
+    const rewardName = firstReward
+      ? `「${firstReward.name}」×${formatNumber(rewardQuantity(firstReward))}`
+      : "";
     const progressCopy = payload.progression
       ? payload.progression.levelsGained
-        ? ` +${payload.progression.xpGain} XP，升级并获得${rewardName ? `「${rewardName}」` : "卡包"}`
+        ? ` +${payload.progression.xpGain} XP，升级并获得${rewardName || "卡包"}`
         : ` +${payload.progression.xpGain} XP`
       : "";
     showToast(
@@ -1915,8 +1931,11 @@ async function toggleFavorite(instanceId, forceValue) {
 async function claimShopOffer(packId) {
   try {
     const result = await store.claimShopOffer(packId);
-    renderAll();
-    showToast(`「${result.pack.name}」已加入库存，可前往开包页选择`, "success");
+    renderCurrentRoute();
+    showToast(
+      `「${result.pack.name}」×${formatNumber(result.quantity || 1)} 已加入库存`,
+      "success"
+    );
   } catch (error) {
     handleError(error);
   }
@@ -1974,7 +1993,7 @@ function showInfoDialog(kind) {
             <span style="--rarity:${rarityMeta(code).accent}"><b>${escapeHtml(code)}</b>+${formatNumber(xp)} XP</span>
           `).join("")}
         </div>
-        <p>每累计 ${store.state.bootstrap.progression.xpPerLevel} XP 提升一级。普通等级发放随机地区或属性包；每逢 5 级固定发放稀有主题包。</p>
+        <p>每累计 ${store.state.bootstrap.progression.xpPerLevel} XP 提升一级。普通等级发放随机地区或属性包；每逢 5 级固定发放 ${formatNumber(store.state.bootstrap.progression.rareMilestonePackQuantity || 2)} 个稀有主题包。</p>
       </div>
     `;
   }
@@ -1987,20 +2006,32 @@ function setupParticles() {
   const context = canvas.getContext("2d");
   const particles = [];
   let frame = 0;
+  let active = false;
+  let lastFrame = 0;
   let width = 0;
   let height = 0;
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const compactViewport = window.matchMedia("(max-width: 720px)").matches;
+  const frameInterval = compactViewport ? 1000 / 24 : 1000 / 30;
 
   function resize() {
     const rect = canvas.getBoundingClientRect();
-    const dpr = Math.min(2, window.devicePixelRatio || 1);
+    const dpr = Math.min(
+      compactViewport ? 1.25 : 1.6,
+      window.devicePixelRatio || 1
+    );
     width = rect.width;
     height = rect.height;
-    canvas.width = width * dpr;
-    canvas.height = height * dpr;
+    const pixelWidth = Math.max(1, Math.round(width * dpr));
+    const pixelHeight = Math.max(1, Math.round(height * dpr));
+    if (canvas.width !== pixelWidth) canvas.width = pixelWidth;
+    if (canvas.height !== pixelHeight) canvas.height = pixelHeight;
     context.setTransform(dpr, 0, 0, dpr, 0, 0);
     if (!particles.length) {
-      const count = Math.max(24, Math.floor(width / 16));
+      const count = Math.max(
+        compactViewport ? 14 : 20,
+        Math.floor(width / (compactViewport ? 24 : 20))
+      );
       for (let index = 0; index < count; index += 1) {
         particles.push({
           x: Math.random() * width,
@@ -2013,10 +2044,11 @@ function setupParticles() {
     }
   }
 
-  function draw(time = 0) {
+  function paint(time = 0, advance = true) {
+    if (!width || !height) return;
     context.clearRect(0, 0, width, height);
     for (const particle of particles) {
-      if (!reducedMotion) {
+      if (advance && !reducedMotion) {
         particle.y -= particle.speed;
         if (particle.y < -4) particle.y = height + 4;
       }
@@ -2032,13 +2064,53 @@ function setupParticles() {
       );
       context.fill();
     }
+  }
+
+  function draw(time = 0) {
+    frame = 0;
+    if (!active) return;
+    if (time - lastFrame < frameInterval) {
+      frame = requestAnimationFrame(draw);
+      return;
+    }
+    lastFrame = time;
+    paint(time);
     frame = requestAnimationFrame(draw);
   }
 
+  function setActive(nextActive) {
+    const shouldRun = Boolean(nextActive) && !reducedMotion;
+    if (active === shouldRun) {
+      if (active && !frame) frame = requestAnimationFrame(draw);
+      return;
+    }
+    active = shouldRun;
+    cancelAnimationFrame(frame);
+    frame = 0;
+    lastFrame = 0;
+    if (active) {
+      frame = requestAnimationFrame(draw);
+    }
+  }
+
+  stageParticleController.setActive = (nextActive) => {
+    setActive(nextActive && document.visibilityState !== "hidden");
+  };
+  document.addEventListener("visibilitychange", () => {
+    stageParticleController.setActive(
+      ui.route === "home" && document.visibilityState !== "hidden"
+    );
+  });
   resize();
-  new ResizeObserver(resize).observe(canvas);
-  frame = requestAnimationFrame(draw);
-  window.addEventListener("beforeunload", () => cancelAnimationFrame(frame), { once: true });
+  paint(performance.now(), false);
+  new ResizeObserver(() => {
+    resize();
+    if (!active) paint(performance.now(), false);
+  }).observe(canvas);
+  stageParticleController.setActive(ui.route === "home");
+  window.addEventListener("beforeunload", () => {
+    cancelAnimationFrame(frame);
+  }, { once: true });
 }
 
 function setupPackTear() {
@@ -2351,7 +2423,7 @@ async function init() {
   setupParticles();
   try {
     await store.bootstrap();
-    renderAll();
+    renderChrome();
     const initialRoute = location.hash.replace("#", "") || "home";
     navigate(initialRoute, { updateHash: false });
     setInterval(() => {
@@ -2359,7 +2431,7 @@ async function init() {
       if (!shop) return;
       shop.secondsUntilReset = Math.max(0, shop.secondsUntilReset - 15);
       if (shop.secondsUntilReset === 0) {
-        store.bootstrap().then(renderAll).catch(handleError);
+        store.bootstrap().then(renderCurrentRoute).catch(handleError);
       } else if (ui.route === "market") {
         renderShopCountdown();
       }

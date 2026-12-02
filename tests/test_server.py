@@ -9,8 +9,10 @@ from pathlib import Path
 from unittest.mock import patch
 
 from server import (
+    RARE_LEVEL_REWARD_QUANTITY,
     RARE_LEVEL_REWARD_CYCLE,
     SHOP_PERIOD_SECONDS,
+    SHOP_SPECIAL_PACK_QUANTITY,
     SHOP_SPECIAL_PACK_WEIGHTS,
     XP_GAIN_BY_RARITY,
     create_app,
@@ -123,6 +125,14 @@ class ServerApiTests(unittest.TestCase):
         self.assertLessEqual(payload["shop"]["secondsUntilReset"], 600)
         self.assertEqual(payload["progression"]["xpPerLevel"], 10)
         self.assertEqual(payload["progression"]["xpByRarity"], XP_GAIN_BY_RARITY)
+        self.assertEqual(
+            payload["progression"]["rareMilestonePackQuantity"],
+            RARE_LEVEL_REWARD_QUANTITY,
+        )
+        self.assertEqual(
+            payload["progression"]["specialShopPackQuantity"],
+            SHOP_SPECIAL_PACK_QUANTITY,
+        )
         self.assertEqual(XP_GAIN_BY_RARITY["XR"], 8)
         self.assertEqual(XP_GAIN_BY_RARITY["PR"], 10)
         self.assertEqual(len(payload["trophies"]), 23)
@@ -759,6 +769,25 @@ class ServerApiTests(unittest.TestCase):
             )["claimed"]
         )
 
+        special_offer = next(
+            offer
+            for offer in bootstrap["shop"]["offers"]
+            if offer["slot"] >= 3
+        )
+        special = self.client.post(
+            f"/api/shop/offers/{special_offer['packId']}/claim",
+            json={},
+        )
+        self.assertEqual(special.status_code, 200)
+        self.assertEqual(
+            special.get_json()["quantity"],
+            SHOP_SPECIAL_PACK_QUANTITY,
+        )
+        self.assertEqual(
+            special.get_json()["pack"]["inventory"],
+            SHOP_SPECIAL_PACK_QUANTITY,
+        )
+
         second = self.client.post(
             f"/api/shop/offers/{pack_id}/claim",
             json={},
@@ -797,7 +826,8 @@ class ServerApiTests(unittest.TestCase):
         self.assertEqual(reward["level"], 5)
         self.assertEqual(reward["packId"], "premium-discovery")
         self.assertTrue(reward["guaranteed"])
-        self.assertGreaterEqual(reward["inventory"], 1)
+        self.assertEqual(reward["quantity"], RARE_LEVEL_REWARD_QUANTITY)
+        self.assertEqual(reward["inventory"], RARE_LEVEL_REWARD_QUANTITY)
 
         with database.session() as connection:
             stored = connection.execute(
@@ -929,6 +959,16 @@ class ServerApiTests(unittest.TestCase):
         ):
             self.assertIn(pack_id, SHOP_SPECIAL_PACK_WEIGHTS)
             self.assertGreater(counts.get(pack_id, 0), 0)
+
+        bootstrap = self.client.get("/api/bootstrap").get_json()
+        quantities = {
+            offer["slot"]: offer["quantity"]
+            for offer in bootstrap["shop"]["offers"]
+        }
+        self.assertEqual(quantities[1], 1)
+        self.assertEqual(quantities[2], 1)
+        self.assertEqual(quantities[3], SHOP_SPECIAL_PACK_QUANTITY)
+        self.assertEqual(quantities[4], SHOP_SPECIAL_PACK_QUANTITY)
 
     def test_shop_period_refreshes_every_ten_minutes(self) -> None:
         moment = datetime(2026, 12, 1, 0, 3, tzinfo=timezone.utc)
