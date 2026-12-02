@@ -402,7 +402,7 @@ src/
    └─ motion.css
 ```
 
-当前版本由 Flask 签名 Cookie 生成独立玩家 ID，所有库存、经验、收藏与抽卡结果都写入服务端 SQLite。浏览器本地存储只保留当前选中卡包和音效偏好，不保存权威游戏数据。
+当前版本由 Flask 签名 Cookie 生成独立玩家 ID，所有库存、经验、收藏与抽卡结果都写入服务端数据库。线上生产环境使用由 `POKE_DRAW_DATABASE_URL` 或 `DATABASE_URL` 指定的 PostgreSQL，本地开发和测试继续使用 SQLite。浏览器本地存储只保留当前选中卡包和音效偏好，不保存权威游戏数据。
 
 ---
 
@@ -635,7 +635,7 @@ poke-draw/
 ├─ data.js                   18 属性、8 稀有度与展示常量
 ├─ icons.js                  界面图标路径
 ├─ theme-100b.css            100bcards 风格开包、翻牌与响应式视觉
-├─ server.py                 Flask API、抽卡引擎与 SQLite 事务
+├─ server.py                 Flask API、抽卡引擎与数据库事务
 ├─ data/packs.json           40 个卡包定义
 ├─ data/base-stats.json      1154 组紧凑种族值索引
 ├─ data/artwork-galleries.json 8758 个 52poke 世代图库立绘记录
@@ -664,7 +664,7 @@ poke-draw/
 | `GET` | `/api/pokemon-images/:speciesId?variant=shiny` | 52poke 真实异色图代理与独立磁盘缓存 |
 | `GET` | `/api/pokemon-images/:speciesId?variant=art-<artworkId>` | 指定世代立绘代理；异色使用 `art-shiny-<artworkId>` |
 
-抽卡结果、库存扣减、保底更新、收藏写入与审计记录在同一个 SQLite 事务中完成。浏览器只能提交卡包 ID 与请求幂等 ID，不能提交等级、IV、EV、性格或稀有度。玩家 ID 由 Flask 签名 Cookie 维护，不同浏览器的存档互相隔离。图片代理只允许读取 `data/pokemon-images.json` 中登记的 `*.52poke.com` 媒体地址，并携带百科来源页请求头；普通图、异色图和每个世代立绘采用不同缓存键，瞬时断线会自动重试。
+抽卡结果、库存扣减、保底更新、收藏写入与审计记录在同一个数据库事务中完成。生产环境的 PostgreSQL 使用事务级 advisory lock 串行化写操作，SQLite 使用 `BEGIN IMMEDIATE`。浏览器只能提交卡包 ID 与请求幂等 ID，不能提交等级、IV、EV、性格或稀有度。玩家 ID 由 Flask 签名 Cookie 维护，不同浏览器的存档互相隔离。图片代理只允许读取 `data/pokemon-images.json` 中登记的 `*.52poke.com` 媒体地址，并携带百科来源页请求头；普通图、异色图和每个世代立绘采用不同缓存键，瞬时断线会自动重试。
 
 ### 12.4 验证命令
 

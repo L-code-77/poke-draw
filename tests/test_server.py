@@ -17,6 +17,8 @@ from server import (
     SHOP_SPECIAL_PACK_WEIGHTS,
     XP_GAIN_BY_RARITY,
     create_app,
+    prepare_postgres_query,
+    resolve_database_url,
     shop_period,
 )
 
@@ -27,6 +29,42 @@ def rarity_for_score(score: float) -> str:
         for band in RARITY_BANDS
         if score <= band["maximumScore"]
     )
+
+
+class DatabaseConfigurationTests(unittest.TestCase):
+    def test_postgres_query_translation_keeps_modulo_and_expands_placeholders(
+        self,
+    ) -> None:
+        self.assertEqual(
+            prepare_postgres_query(
+                "UPDATE users SET xp = xp % ? WHERE id = ?"
+            ),
+            "UPDATE users SET xp = xp %% %s WHERE id = %s",
+        )
+
+    def test_database_url_accepts_postgres_and_prefers_explicit_value(
+        self,
+    ) -> None:
+        with patch.dict(
+            "os.environ",
+            {
+                "DATABASE_URL": "postgresql://env-user:pass@env-host/db",
+                "POKE_DRAW_DATABASE_URL": "",
+            },
+            clear=True,
+        ):
+            self.assertEqual(
+                resolve_database_url(),
+                "postgresql://env-user:pass@env-host/db",
+            )
+            self.assertEqual(
+                resolve_database_url("postgres://explicit/db"),
+                "postgres://explicit/db",
+            )
+
+    def test_database_url_rejects_non_postgres_values(self) -> None:
+        with self.assertRaises(ValueError):
+            resolve_database_url("mysql://localhost/poke-draw")
 
 
 class ServerApiTests(unittest.TestCase):
@@ -176,6 +214,18 @@ class ServerApiTests(unittest.TestCase):
                 if item["id"] == f"region-{region_id}"
             )
             self.assertEqual(pack["poolSize"], expected_size)
+
+    def test_healthcheck_reports_nonpersistent_local_sqlite(self) -> None:
+        response = self.client.get("/healthz")
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(
+            response.get_json(),
+            {
+                "status": "ok",
+                "storage": "sqlite",
+                "persistent": False,
+            },
+        )
 
     def test_mega_form_uses_its_own_scraped_profile(self) -> None:
         app_data = self.app.extensions["app_data"]

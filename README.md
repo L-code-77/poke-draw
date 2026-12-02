@@ -24,7 +24,7 @@
 - 33 个超极巨化形态拥有 52poke 官方立绘、真实异色图、超极巨招式和专属 SSR+ 卡包。
 - 每只宝可梦按 52poke“形象”图库生成可用的世代/游戏版本立绘卡；没有图片的世代不会生成卡片，HOME 图统一标记为跨世代。
 - 支持逐张翻牌、高稀有度演出与 SSR 以上专属音效、个体值与最终能力值双六维图、卡内收藏按钮、异色/闪光筛选和音效。
-- 玩家库存、经验、收藏、保底和抽卡记录保存在服务端 SQLite 中。
+- 玩家库存、经验、收藏、保底和抽卡记录保存在服务端数据库中；线上推荐 PostgreSQL，本地可使用 SQLite。
 
 ## 数据概览
 
@@ -81,6 +81,7 @@ py scripts\simulate_pack_probabilities.py --data data
 - 每个浏览器通过 Flask 签名 Cookie 获得独立玩家 ID。
 - 默认数据库为 `data/poke-draw.sqlite3`。
 - 可用 `POKE_DRAW_DB` 指定数据库路径。
+- 公网部署必须设置 `POKE_DRAW_DATABASE_URL`（或 `DATABASE_URL`）连接 PostgreSQL；否则 Render 重启后会清空存档。
 - 公网部署必须设置长期稳定的 `POKE_DRAW_SECRET_KEY`。
 - `data/.session-secret`、数据库文件和 `.env` 不会进入发布压缩包。
 
@@ -105,7 +106,7 @@ ssh -R 80:127.0.0.1:8000 serveo.net
 3. Render 会创建免费 Docker Web Service，健康检查为 `/healthz`。
 4. 构建完成后会得到 `https://...onrender.com` 公网地址。
 
-Render 免费实例没有持久磁盘，休眠、重启或重新部署后 SQLite 存档会重置；游戏本身仍可正常运行。需要长期保留玩家数据时，请挂载付费持久磁盘，或把数据层迁移到外部 PostgreSQL。
+Render 免费实例没有持久磁盘，休眠、重启或重新部署后本地 SQLite 存档会重置。永久保存玩家数据需要在 Render 环境变量中配置 `POKE_DRAW_DATABASE_URL`，连接 Neon、Supabase、Render Postgres 或其他 PostgreSQL 数据库。部署后 `/healthz` 应返回 `"persistent": true`。
 
 更完整的 Railway、Docker、自有服务器和备份说明见 [DEPLOY.md](./DEPLOY.md)。
 
@@ -123,7 +124,7 @@ node --check icons.js
 
 预期结果：
 
-- `70 passed`
+- 全部测试通过
 - 数据校验 `valid: true`、`errors: 0`
 - 世代立绘变体 `8758/8758`
 - 普通图 `1211/1211`
@@ -138,7 +139,7 @@ poke-draw/
 ├─ store.js                 服务端 API 客户端
 ├─ styles.css               基础样式
 ├─ theme-100b.css           100bcards 风格主题与移动端适配
-├─ server.py                Flask API、抽卡引擎与 SQLite
+├─ server.py                Flask API、抽卡引擎与 SQLite/PostgreSQL
 ├─ wsgi.py                  Gunicorn 入口
 ├─ Dockerfile               容器运行环境
 ├─ render.yaml              Render 免费实例配置

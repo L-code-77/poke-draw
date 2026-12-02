@@ -25,7 +25,31 @@ ssh -R 80:127.0.0.1:8000 serveo.net
 4. 创建服务并等待 Docker 构建。
 5. 使用 Render 分配的 `https://...onrender.com` 地址访问。
 
-`render.yaml` 会生成 `POKE_DRAW_SECRET_KEY` 并设置 HTTPS Cookie。免费实例使用 `/tmp` 中的 SQLite，实例重启、休眠或重新部署后会丢失存档。
+`render.yaml` 会生成 `POKE_DRAW_SECRET_KEY` 并设置 HTTPS Cookie。Render 免费 Web Service 的本地磁盘是临时的，不能保存玩家存档。
+
+## 永久保存玩家数据
+
+线上部署必须配置 PostgreSQL。应用会优先读取
+`POKE_DRAW_DATABASE_URL`，也会兼容标准的 `DATABASE_URL`；未配置时才会退回本地 SQLite。
+
+可使用 Neon、Supabase、Render Postgres 或任意 PostgreSQL 服务。以免费
+Neon 为例：
+
+1. 在 Neon 创建免费 PostgreSQL 项目。
+2. 复制带 SSL 参数的连接地址，例如
+   `postgresql://user:password@host/database?sslmode=require`。
+3. 打开 Render Web Service 的 **Environment**。
+4. 新增 `POKE_DRAW_DATABASE_URL`，值填写连接地址。
+5. 保存并重新部署。
+
+部署后访问 `/healthz`，应看到：
+
+```json
+{"status":"ok","storage":"postgresql","persistent":true}
+```
+
+应用启动时会自动创建数据表，无需手动执行 SQL。此前放在 Render `/tmp`
+中的存档在实例重启后无法恢复。
 
 ## 持久化部署
 
@@ -34,7 +58,7 @@ ssh -R 80:127.0.0.1:8000 serveo.net
 - Render 付费持久磁盘，挂载到 `/var/data`。
 - Railway/Fly.io 等平台的持久卷。
 - 自有 Linux 服务器。
-- 将 SQLite 数据层迁移到 PostgreSQL。
+- 配置 `POKE_DRAW_DATABASE_URL` 连接 PostgreSQL。
 
 持久卷环境变量：
 

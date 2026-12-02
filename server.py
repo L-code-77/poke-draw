@@ -60,6 +60,7 @@ STANDARD_DYNAMIC_POLICIES = {
 }
 PLAYER_SESSION_KEY = "player_id"
 PLAYER_ID_PATTERN = re.compile(r"^player-[0-9a-f]{32}$")
+POSTGRES_QUERY_LOCK_ID = 1_347_371_845
 
 TYPE_NAMES = {
     "normal": "一般",
@@ -198,6 +199,66 @@ def load_json(path: Path) -> Any:
 
 def utc_now() -> str:
     return datetime.now(tz=ZoneInfo("UTC")).isoformat()
+
+
+def resolve_database_url(explicit_url: str | None = None) -> str | None:
+    configured = (
+        explicit_url
+        or os.environ.get("POKE_DRAW_DATABASE_URL")
+        or os.environ.get("DATABASE_URL")
+    )
+    if not configured or not configured.strip():
+        return None
+    database_url = configured.strip()
+    if not database_url.startswith(("postgres://", "postgresql://")):
+        raise ValueError("DATABASE_URL 必须使用 PostgreSQL 连接地址")
+    return database_url
+
+
+def prepare_postgres_query(query: str) -> str:
+    """Convert DB-API qmark placeholders to psycopg placeholders."""
+    return query.replace("%", "%%").replace("?", "%s")
+
+
+class PostgresConnection:
+    """Small sqlite3-compatible wrapper around a psycopg connection."""
+
+    def __init__(self, database_url: str) -> None:
+        try:
+            import psycopg
+            from psycopg.rows import dict_row
+        except ImportError as error:
+            raise RuntimeError(
+                "PostgreSQL 存档需要安装 requirements.txt 中的 psycopg"
+            ) from error
+        self._connection = psycopg.connect(
+            database_url,
+            row_factory=dict_row,
+            autocommit=False,
+        )
+
+    def execute(self, query: str, params: Any = ()):
+        if query.strip().upper() == "BEGIN IMMEDIATE":
+            return self._connection.execute(
+                f"SELECT pg_advisory_xact_lock({POSTGRES_QUERY_LOCK_ID})"
+            )
+        prepared = prepare_postgres_query(query)
+        parameters = tuple(params) if params else None
+        return self._connection.execute(prepared, parameters)
+
+    def executescript(self, script: str) -> None:
+        for statement in script.split(";"):
+            if statement.strip():
+                self._connection.execute(statement)
+
+    def commit(self) -> None:
+        self._connection.commit()
+
+    def rollback(self) -> None:
+        self._connection.rollback()
+
+    def close(self) -> None:
+        self._connection.close()
 
 
 def local_now() -> datetime:
@@ -820,13 +881,24 @@ class PokemonImageProxy:
 
 
 class GameDatabase:
-    def __init__(self, app_data: AppData, db_path: Path) -> None:
+    def __init__(
+        self,
+        app_data: AppData,
+        db_path: Path,
+        *,
+        database_url: str | None = None,
+    ) -> None:
         self.app_data = app_data
         self.db_path = db_path
-        self.db_path.parent.mkdir(parents=True, exist_ok=True)
+        self.database_url = resolve_database_url(database_url)
+        self.backend = "postgresql" if self.database_url else "sqlite"
+        if not self.database_url:
+            self.db_path.parent.mkdir(parents=True, exist_ok=True)
         self.init_schema()
 
-    def connect(self) -> sqlite3.Connection:
+    def connect(self) -> sqlite3.Connection | PostgresConnection:
+        if self.database_url:
+            return PostgresConnection(self.database_url)
         connection = sqlite3.connect(self.db_path, timeout=15)
         connection.row_factory = sqlite3.Row
         connection.execute("PRAGMA journal_mode=WAL")
@@ -2081,7 +2153,7 @@ class GameDatabase:
                     request_id = ?
                     OR substr(request_id, 1, ?) = ?
                 )
-                ORDER BY rowid
+                ORDER BY created_at, request_id
                 """,
                 (
                     user_id,
@@ -2606,6 +2678,7 @@ def create_app(
     *,
     data_dir: Path = DATA_DIR,
     db_path: Path | None = None,
+    database_url: str | None = None,
     secret_key: str | None = None,
 ) -> Flask:
     app = Flask(
@@ -2633,7 +2706,11 @@ def create_app(
         app_data.images,
         data_dir / "image-cache",
     )
-    database = GameDatabase(app_data, resolved_db_path)
+    database = GameDatabase(
+        app_data,
+        resolved_db_path,
+        database_url=database_url,
+    )
     app.extensions["app_data"] = app_data
     app.extensions["image_proxy"] = image_proxy
     app.extensions["database"] = database
@@ -2651,7 +2728,13 @@ def create_app(
 
     @app.get("/healthz")
     def healthcheck() -> Any:
-        return jsonify({"status": "ok"})
+        return jsonify(
+            {
+                "status": "ok",
+                "storage": database.backend,
+                "persistent": database.backend == "postgresql",
+            }
+        )
 
     @app.get("/api/bootstrap")
     def api_bootstrap() -> Any:
@@ -2767,9 +2850,17 @@ def main() -> int:
         if os.environ.get("POKE_DRAW_DB")
         else None,
     )
+    parser.add_argument(
+        "--database-url",
+        default=os.environ.get("POKE_DRAW_DATABASE_URL")
+        or os.environ.get("DATABASE_URL"),
+    )
     parser.add_argument("--debug", action="store_true")
     args = parser.parse_args()
-    app = create_app(db_path=args.db)
+    app = create_app(
+        db_path=args.db,
+        database_url=args.database_url,
+    )
     app.run(
         host=args.host,
         port=args.port,
