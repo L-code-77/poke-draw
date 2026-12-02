@@ -8,15 +8,16 @@ import {
   TYPES,
   rarityMeta,
   typeMeta
-} from "./data.js?v=20261202-42";
-import { iconPath } from "./icons.js?v=20261202-42";
-import { store } from "./store.js?v=20261202-42";
+} from "./data.js?v=20261202-44";
+import { iconPath } from "./icons.js?v=20261202-44";
+import { store } from "./store.js?v=20261202-44";
 
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
 const sleep = (milliseconds) => new Promise((resolve) => setTimeout(resolve, milliseconds));
 const BINDER_CACHE_TTL = 12000;
 const BINDER_CACHE_LIMIT = 6;
+const CARD_ART_PRELOAD_TIMEOUT = 1200;
 
 const audioFx = {
   context: null,
@@ -793,11 +794,12 @@ function resultDetailsPlaceholderMarkup() {
   `;
 }
 
-function scheduleResultDetails(card) {
+function scheduleResultDetails(card, { delay = 0 } = {}) {
   cancelResultDetails();
   const instanceId = card.instanceId;
   let frame = 0;
   let idle = 0;
+  let delayTimer = 0;
   let timeout = 0;
   let settled = false;
   const render = () => {
@@ -827,13 +829,18 @@ function scheduleResultDetails(card) {
   };
   ui.resultDetailCancel = () => {
     settled = true;
+    if (delayTimer) clearTimeout(delayTimer);
     if (frame) cancelAnimationFrame(frame);
     if (idle && "cancelIdleCallback" in window) {
       window.cancelIdleCallback(idle);
     }
     if (timeout) clearTimeout(timeout);
   };
-  schedule();
+  if (delay > 0) {
+    delayTimer = window.setTimeout(schedule, delay);
+  } else {
+    schedule();
+  }
 }
 
 function rarityBadge(code) {
@@ -935,6 +942,39 @@ function cacheCards(cards) {
   for (const card of cards || []) {
     if (card?.instanceId) ui.cards.set(card.instanceId, card);
   }
+}
+
+function preloadCardArtwork(card) {
+  const source = pokemonImage(card);
+  if (!source) return Promise.resolve();
+  return new Promise((resolve) => {
+    const image = new Image();
+    let settled = false;
+    const complete = () => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timer);
+      resolve();
+    };
+    const finish = () => {
+      if (settled) return;
+      try {
+        const decoded = image.decode?.();
+        if (decoded?.then) {
+          decoded.then(complete, complete);
+        } else {
+          complete();
+        }
+      } catch {
+        complete();
+      }
+    };
+    const timer = setTimeout(complete, CARD_ART_PRELOAD_TIMEOUT);
+    image.decoding = "async";
+    image.onload = finish;
+    image.onerror = finish;
+    image.src = source;
+  });
 }
 
 function cardMarkup(card, options = {}) {
@@ -2250,7 +2290,7 @@ function renderResultCard(index, { animate = true } = {}) {
     }, ceremonyMeta.cardDelay));
   }
   navigate("result", { updateHash: false });
-  scheduleResultDetails(card);
+  scheduleResultDetails(card, { delay: revealDuration });
   ui.resultRevealTimer = setTimeout(() => {
     resultPage.classList.remove("is-revealing", "is-high-ceremony");
     $("#resultCardMount").classList.remove("is-awaiting-ceremony");
@@ -2326,6 +2366,8 @@ async function performDraw({ preserveTear = false } = {}) {
     ui.packSelectorDirty = true;
     renderPersistentChrome();
     const cards = payload.cards || (payload.card ? [payload.card] : []);
+    const artworkPreloads = cards.map(preloadCardArtwork);
+    await artworkPreloads[0];
     renderResult(cards, payload.progression);
     const bestCard = [...cards].sort(
       (left, right) => RARITY_ORDER.indexOf(right.rarity) - RARITY_ORDER.indexOf(left.rarity)
