@@ -1740,6 +1740,16 @@ div.collector-card {
   background: linear-gradient(90deg, rgba(216,180,97,.07), transparent 48%);
 }
 
+.trophy-card.is-maxed {
+  border-color: rgba(255, 218, 122, .54);
+  background:
+    linear-gradient(90deg, rgba(255, 214, 108, .16), rgba(255, 255, 255, .035) 54%),
+    rgba(255, 252, 244, .76);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, .7),
+    0 8px 24px rgba(126, 91, 31, .08);
+}
+
 .trophy-medallion {
   position: relative;
   display: grid;
@@ -1806,6 +1816,30 @@ div.collector-card {
   display: block;
   height: 100%;
   background: var(--gold);
+}
+
+.trophy-tier-copy {
+  color: var(--ink-faint);
+  font-size: 8px;
+  font-weight: 700;
+}
+
+.trophy-card.is-maxed .trophy-tier-copy,
+.trophy-card.is-maxed .trophy-card__copy > span {
+  color: #9a6718;
+}
+
+.trophy-card.is-maxed .trophy-medallion {
+  border-color: rgba(255, 218, 122, .8);
+  color: #fff4bf;
+  background: radial-gradient(circle, rgba(255, 219, 121, .26), rgba(135, 90, 21, .1));
+  box-shadow:
+    0 0 0 4px rgba(255, 218, 122, .08),
+    0 0 24px rgba(191, 138, 36, .2);
+}
+
+.trophy-card.is-maxed .trophy-progress i {
+  background: linear-gradient(90deg, #b67a17, #ffe38e, #c58a24);
 }
 
 .trophy-card > strong {

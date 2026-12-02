@@ -9919,8 +9919,23 @@ body[data-active-route="result"] .mobile-dock {
 }
 
 .page-result.is-ceremony-holding .result-card-stage {
-  border-color: transparent;
-  background: transparent;
+  position: fixed;
+  inset: 0;
+  z-index: 72;
+  display: grid;
+  width: 100%;
+  max-width: none;
+  height: 100dvh;
+  padding:
+    max(54px, env(safe-area-inset-top))
+    12px
+    max(92px, calc(env(safe-area-inset-bottom) + 74px));
+  place-items: center;
+  overflow: hidden;
+  border: 0;
+  background:
+    radial-gradient(circle at 50% 43%, rgba(28, 20, 43, .16) 0 31%, transparent 55%),
+    rgba(8, 6, 14, .7);
   box-shadow: none;
 }
 
@@ -9931,6 +9946,19 @@ body[data-active-route="result"] .mobile-dock {
 
 .page-result.is-ceremony-holding #resultCardStage .collector-card {
   cursor: pointer;
+}
+
+.page-result.is-ceremony-holding #resultCardMount {
+  width: min(
+    430px,
+    calc(100vw - 24px),
+    calc((100dvh - 150px) * .72)
+  );
+}
+
+.page-result.is-ceremony-holding .result-iv-panel,
+.page-result.is-ceremony-holding .result-facts {
+  display: none;
 }
 
 .result-card-hold-surface {
@@ -9954,6 +9982,7 @@ body[data-active-route="result"] .mobile-dock {
 
 .card-mount.is-ceremony-holding {
   animation: ceremony-card-hold-float 2.8s ease-in-out infinite;
+  filter: drop-shadow(0 28px 34px rgba(5, 4, 14, .48));
   will-change: transform;
 }
 
@@ -10029,6 +10058,21 @@ body[data-active-route="result"] .mobile-dock {
     padding: 9px 15px;
   }
 
+  .page-result.is-ceremony-holding .result-card-stage {
+    padding:
+      max(46px, env(safe-area-inset-top))
+      10px
+      max(82px, calc(env(safe-area-inset-bottom) + 68px));
+  }
+
+  .page-result.is-ceremony-holding #resultCardMount {
+    width: min(
+      430px,
+      calc(100vw - 20px),
+      calc((100dvh - 136px) * .72)
+    );
+  }
+
   .card-mount.is-ceremony-holding {
     animation-duration: 3.2s;
   }
@@ -10038,5 +10082,9 @@ body[data-active-route="result"] .mobile-dock {
   .card-mount.is-ceremony-holding,
   .result-card-hold-hint {
     animation: none;
+  }
+
+  .card-mount.is-ceremony-holding {
+    filter: drop-shadow(0 18px 24px rgba(5, 4, 14, .46));
   }
 }

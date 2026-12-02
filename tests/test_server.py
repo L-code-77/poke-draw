@@ -212,12 +212,17 @@ class ServerApiTests(unittest.TestCase):
         )
         self.assertEqual(XP_GAIN_BY_RARITY["XR"], 8)
         self.assertEqual(XP_GAIN_BY_RARITY["PR"], 10)
-        self.assertEqual(len(payload["trophies"]), 24)
+        self.assertEqual(len(payload["trophies"]), 42)
         self.assertEqual(
             len({trophy["id"] for trophy in payload["trophies"]}),
             len(payload["trophies"]),
         )
         self.assertTrue(all(trophy["target"] > 0 for trophy in payload["trophies"]))
+        self.assertTrue(all(trophy["maxLevel"] >= 1 for trophy in payload["trophies"]))
+        self.assertTrue(
+            all(0 <= trophy["level"] <= trophy["maxLevel"] for trophy in payload["trophies"])
+        )
+        self.assertTrue(any(trophy["maxLevel"] > 1 for trophy in payload["trophies"]))
         self.assertEqual(payload["regionNames"]["kanto"], "关都")
         kanto_pack = next(pack for pack in payload["packs"] if pack["id"] == "region-kanto")
         self.assertEqual(kanto_pack["filters"]["regions"], ["kanto"])
@@ -775,6 +780,36 @@ class ServerApiTests(unittest.TestCase):
         self.assertTrue(trophies["foil-first"]["unlocked"])
         self.assertTrue(trophies["mega-first"]["unlocked"])
         self.assertTrue(trophies["six-v"]["unlocked"])
+
+    def test_trophy_levels_advance_and_stop_at_the_configured_cap(self) -> None:
+        self.client.get("/api/bootstrap")
+        player_id = self.player_id()
+        database = self.app.extensions["database"]
+        with database.session() as connection:
+            database.ensure_user(connection, player_id)
+            stats = database.collection_stats(connection, player_id)
+
+        stats["totalPulls"] = 75
+        trophies = {
+            trophy["id"]: trophy
+            for trophy in database.trophy_payload(stats)
+        }
+        first = trophies["first"]
+        self.assertEqual(first["level"], 3)
+        self.assertEqual(first["maxLevel"], 4)
+        self.assertFalse(first["maxed"])
+        self.assertEqual(first["target"], 150)
+        self.assertGreater(first["tierProgress"], 0)
+
+        stats["totalPulls"] = 999
+        maxed = {
+            trophy["id"]: trophy
+            for trophy in database.trophy_payload(stats)
+        }["first"]
+        self.assertTrue(maxed["maxed"])
+        self.assertEqual(maxed["level"], maxed["maxLevel"])
+        self.assertEqual(maxed["progress"], maxed["target"])
+        self.assertEqual(maxed["tierProgress"], 100)
 
     def test_best_rarity_ignores_event_card_category(self) -> None:
         self.client.get("/api/bootstrap")
