@@ -2728,11 +2728,15 @@ def create_app(
 
     @app.get("/healthz")
     def healthcheck() -> Any:
+        persistent_storage = (
+            database.backend == "postgresql"
+            or env_flag("POKE_DRAW_PERSISTENT_STORAGE")
+        )
         return jsonify(
             {
                 "status": "ok",
                 "storage": database.backend,
-                "persistent": database.backend == "postgresql",
+                "persistent": persistent_storage,
             }
         )
 

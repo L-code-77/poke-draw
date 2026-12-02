@@ -216,7 +216,12 @@ class ServerApiTests(unittest.TestCase):
             self.assertEqual(pack["poolSize"], expected_size)
 
     def test_healthcheck_reports_nonpersistent_local_sqlite(self) -> None:
-        response = self.client.get("/healthz")
+        with patch.dict(
+            "os.environ",
+            {"POKE_DRAW_PERSISTENT_STORAGE": "0"},
+            clear=False,
+        ):
+            response = self.client.get("/healthz")
         self.assertEqual(response.status_code, 200)
         self.assertEqual(
             response.get_json(),
@@ -226,6 +231,13 @@ class ServerApiTests(unittest.TestCase):
                 "persistent": False,
             },
         )
+        with patch.dict(
+            "os.environ",
+            {"POKE_DRAW_PERSISTENT_STORAGE": "1"},
+            clear=False,
+        ):
+            persistent = self.client.get("/healthz").get_json()
+        self.assertTrue(persistent["persistent"])
 
     def test_mega_form_uses_its_own_scraped_profile(self) -> None:
         app_data = self.app.extensions["app_data"]

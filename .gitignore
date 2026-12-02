@@ -13,3 +13,6 @@ data/.session-secret
 data/image-cache/
 data/raw/
 .env
+.env.*
+!.env.example
+!.env.aliyun.example

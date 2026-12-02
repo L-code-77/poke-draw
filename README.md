@@ -109,6 +109,7 @@ ssh -R 80:127.0.0.1:8000 serveo.net
 Render 免费实例没有持久磁盘，休眠、重启或重新部署后本地 SQLite 存档会重置。永久保存玩家数据需要在 Render 环境变量中配置 `POKE_DRAW_DATABASE_URL`，连接 Neon、Supabase、Render Postgres 或其他 PostgreSQL 数据库。部署后 `/healthz` 应返回 `"persistent": true`。
 
 更完整的 Railway、Docker、自有服务器和备份说明见 [DEPLOY.md](./DEPLOY.md)。
+阿里云 ECS 的完整步骤见 [ALIYUN.md](./ALIYUN.md)。
 
 ## 验证
 
