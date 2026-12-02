@@ -4981,6 +4981,10 @@ body[data-active-route="result"] .mobile-dock {
   isolation: isolate;
   transform-origin: 50% 50%;
   transform: translateZ(0);
+  will-change: auto;
+}
+
+.page-result.is-revealing #resultCardStage .collector-card {
   will-change: transform, opacity;
 }
 
@@ -9705,5 +9709,115 @@ body[data-active-route="result"] .mobile-dock {
 @media (prefers-reduced-motion: reduce) {
   .rarity-badge--PR::after {
     animation: none;
+  }
+}
+
+/* SSR uses one compact, synchronized timeline instead of painting several effect layers in sequence. */
+.result-ceremony--gold {
+  contain: layout paint;
+}
+
+.result-ceremony--gold .result-ceremony__stars,
+.result-ceremony--gold .result-ceremony__flare,
+.result-ceremony--gold .result-ceremony__shockwave,
+.result-ceremony--gold .result-ceremony__spark {
+  display: none;
+}
+
+.result-ceremony--gold .result-ceremony__rays {
+  width: 160vmax;
+}
+
+.result-ceremony--gold.is-active .result-ceremony__rays {
+  animation: ceremony-rays-in-ssr .72s ease-out both;
+}
+
+.result-ceremony--gold.is-active.is-card-live .result-ceremony__rays {
+  animation: ceremony-rays-live-ssr .54s ease-out both;
+}
+
+.result-ceremony--gold.is-active .result-ceremony__rays,
+.result-ceremony--gold.is-active .result-ceremony__word {
+  will-change: transform, opacity;
+}
+
+.result-ceremony--gold.is-burst .result-ceremony__ring {
+  animation-duration: .86s;
+}
+
+.result-ceremony--gold.is-active .result-ceremony__word {
+  animation: ceremony-word-in-ssr .7s cubic-bezier(.18, .8, .2, 1) both;
+}
+
+.result-ceremony--gold.is-active.is-card-live .result-ceremony__word {
+  animation: ceremony-word-out-ssr .36s ease-in both;
+}
+
+@keyframes ceremony-rays-in-ssr {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(.3) rotate(-7deg);
+  }
+  38% {
+    opacity: .8;
+    transform: translate(-50%, -50%) scale(.98) rotate(2deg);
+  }
+  100% {
+    opacity: .55;
+    transform: translate(-50%, -50%) scale(1) rotate(8deg);
+  }
+}
+
+@keyframes ceremony-rays-live-ssr {
+  from {
+    opacity: .55;
+    transform: translate(-50%, -50%) scale(1) rotate(8deg);
+  }
+  to {
+    opacity: .12;
+    transform: translate(-50%, -50%) scale(1.08) rotate(16deg);
+  }
+}
+
+@keyframes ceremony-word-in-ssr {
+  0% {
+    opacity: 0;
+    filter: none;
+    transform: translateY(10px) scale(.86) rotate(-2deg);
+  }
+  58% {
+    opacity: 1;
+    filter: none;
+    transform: translateY(0) scale(1.035) rotate(.5deg);
+  }
+  100% {
+    opacity: 1;
+    filter: none;
+    transform: none;
+  }
+}
+
+@keyframes ceremony-word-out-ssr {
+  from {
+    opacity: 1;
+    filter: none;
+    transform: none;
+  }
+  to {
+    opacity: 0;
+    filter: none;
+    transform: translateY(-8px) scale(.96);
+  }
+}
+
+@media (max-width: 720px) {
+  .result-ceremony--gold .result-ceremony__rays {
+    top: 44%;
+    width: 118vmax;
+  }
+
+  .result-ceremony--gold .result-ceremony__ring {
+    top: 44%;
+    width: min(58vmin, 280px);
   }
 }

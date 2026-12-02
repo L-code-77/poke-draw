@@ -229,6 +229,7 @@ RANDOM_SPECIMEN_POLICY = {
         "allocationStep": 4,
         "remainder": 2,
         "maximumPerStat": 252,
+        "distribution": "random-exact-total",
     },
     "nature": "random-from-standard-25",
     "ability": "random-from-species-ability-pool",
@@ -245,15 +246,14 @@ ELITE_TEMPLATE_POLICY = {
     ],
     "effortValues": {key: 85 for key in STAT_KEYS},
     "description": (
-        "Legendary and mythical card-pool entries store only a draw template: "
-        "level band and effort-value allocation. IVs, nature, ability, final "
-        "stats, variants, and the final rarity are generated and calculated "
-        "for every draw."
+        "Legendary and mythical card-pool entries store level bands. Every "
+        "live draw generates a fresh 510-point effort-value allocation, IVs, "
+        "nature, ability, final stats, variants, and final rarity."
     ),
 }
 
 HIGH_IV_SPECIMEN_POLICY = {
-    "version": "elite-high-iv-v3",
+    "version": "elite-high-iv-v4",
     "minimumPerStat": 24,
     "perfectIVCount": {
         "minimum": 4,
@@ -267,8 +267,9 @@ HIGH_IV_SPECIMEN_POLICY = {
     "description": (
         "Legendary and mythical draws use a fresh high-IV specimen. Every "
         "stat is at least 24, with four to six perfect IVs selected per draw. "
-        "Perfect IVs contribute through the score formula but never apply a "
-        "rarity cap or allowance."
+        "Effort values are allocated randomly to exactly 510 points. Perfect "
+        "IVs contribute through the score formula but never apply a rarity "
+        "cap or allowance."
     ),
 }
 
@@ -647,7 +648,7 @@ def generate_high_iv_specimen(
     rng: random.Random | None = None,
     *,
     level: int,
-    evs: dict[str, Any],
+    evs: dict[str, Any] | None = None,
     nature: dict[str, Any] | str | None = None,
     ability_pool: list[Any] | tuple[Any, ...] | None = None,
     shiny_rate: float = VARIANT_POLICY["rates"]["elite"]["shiny"],
@@ -658,7 +659,11 @@ def generate_high_iv_specimen(
 ) -> dict[str, Any]:
     rng = rng or random.SystemRandom()
     base = validate_stat_map(base_stats, "baseStats")
-    effort_values = validate_stat_map(evs, "evs")
+    effort_values = (
+        random_effort_values(rng)
+        if evs is None
+        else validate_stat_map(evs, "evs")
+    )
     nature_data = (
         random_nature(rng)
         if nature is None

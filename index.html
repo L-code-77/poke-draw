@@ -7,8 +7,8 @@
   <meta name="description" content="宝可梦卡牌：收录全国图鉴、地区卡包、属性卡包、随机能力数据与活动赠送记录的宝可梦卡包抽取应用。">
   <title>宝可梦卡牌 · 卡包抽取</title>
   <link rel="icon" href="./favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./styles.css?v=20261202-45">
-  <link rel="stylesheet" href="./theme-100b.css?v=20261202-45">
+  <link rel="stylesheet" href="./styles.css?v=20261202-48">
+  <link rel="stylesheet" href="./theme-100b.css?v=20261202-48">
 </head>
 <body>
   <div class="app-shell">
@@ -237,7 +237,7 @@
         <div class="binder-toolbar">
           <label class="search-field">
             <span data-icon="search"></span>
-            <input id="binderSearch" type="search" placeholder="搜索宝可梦、招式或地区" autocomplete="off">
+            <input id="binderSearch" type="search" aria-label="搜索宝可梦、属性、特性、标签或地区" placeholder="搜索宝可梦、属性、特性、标签或地区" autocomplete="off">
           </label>
           <div class="segmented-control" aria-label="收藏筛选">
             <button type="button" class="is-active" data-collection-filter="all" aria-pressed="true">全部</button>
@@ -253,6 +253,12 @@
         </div>
 
         <div class="binder-grid" id="binderGrid"></div>
+        <div class="binder-pagination" id="binderPagination" hidden>
+          <span id="binderLoadedCount"></span>
+          <button class="secondary-action" type="button" id="binderLoadMore">
+            加载更多卡牌
+          </button>
+        </div>
       </section>
 
       <section class="page page-trophies" data-page="trophies" aria-labelledby="trophyTitle" hidden>
@@ -428,6 +434,6 @@
     </div>
   </dialog>
 
-  <script type="module" src="./app.js?v=20261202-45"></script>
+  <script type="module" src="./app.js?v=20261202-48"></script>
 </body>
 </html>

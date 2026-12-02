@@ -8,16 +8,28 @@ import {
   TYPES,
   rarityMeta,
   typeMeta
-} from "./data.js?v=20261202-45";
-import { iconPath } from "./icons.js?v=20261202-45";
-import { store } from "./store.js?v=20261202-45";
+} from "./data.js?v=20261202-47";
+import { iconPath } from "./icons.js?v=20261202-47";
+import { store } from "./store.js?v=20261202-47";
 
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
 const sleep = (milliseconds) => new Promise((resolve) => setTimeout(resolve, milliseconds));
 const BINDER_CACHE_TTL = 12000;
 const BINDER_CACHE_LIMIT = 6;
+const BINDER_PAGE_SIZE = 120;
 const CARD_ART_PRELOAD_TIMEOUT = 1200;
+const afterNextPaint = () => new Promise((resolve) => {
+  requestAnimationFrame(() => requestAnimationFrame(resolve));
+});
+
+function scheduleBackgroundTask(task, timeout = 500) {
+  if ("requestIdleCallback" in window) {
+    window.requestIdleCallback(task, { timeout });
+    return;
+  }
+  window.setTimeout(task, 32);
+}
 
 const audioFx = {
   context: null,
@@ -299,9 +311,18 @@ const ui = {
   resultRevealTimers: [],
   resultDetailCancel: null,
   resultRadarFrame: 0,
-  resultCardMarkupCache: new Map(),
+  resultCardNodeCache: new Map(),
+  cardArtworkPreloads: new Map(),
   binderCache: new Map(),
   binderRequestId: 0,
+  binderView: {
+    key: "",
+    cards: [],
+    total: 0,
+    offset: 0,
+    hasMore: false,
+    loading: false
+  },
   levelRewardTimer: null,
   shopClaimPending: new Set(),
   shopRefreshPending: false,
@@ -947,7 +968,9 @@ function cacheCards(cards) {
 function preloadCardArtwork(card) {
   const source = pokemonImage(card);
   if (!source) return Promise.resolve();
-  return new Promise((resolve) => {
+  const cached = ui.cardArtworkPreloads.get(source);
+  if (cached) return cached;
+  const preload = new Promise((resolve) => {
     const image = new Image();
     let settled = false;
     const complete = () => {
@@ -975,6 +998,11 @@ function preloadCardArtwork(card) {
     image.onerror = finish;
     image.src = source;
   });
+  ui.cardArtworkPreloads.set(source, preload);
+  if (ui.cardArtworkPreloads.size > 80) {
+    ui.cardArtworkPreloads.delete(ui.cardArtworkPreloads.keys().next().value);
+  }
+  return preload;
 }
 
 function cardMarkup(card, options = {}) {
@@ -1423,49 +1451,214 @@ function renderBinderFilters() {
 function invalidateBinderCache() {
   ui.binderCache.clear();
   ui.binderRequestId += 1;
+  ui.binderView.key = "";
 }
 
-function renderBinderPayload(payload) {
-  const stats = payload.stats || store.stats;
-  $("#binderCount").textContent = formatNumber(stats.uniqueSpecies);
-  $("#binderSubtitle").textContent = payload.total
-    ? `当前筛选显示 ${formatNumber(payload.total)} 张卡牌，来自 ${formatNumber(stats.uniqueSpecies)} 种宝可梦。`
-    : "每一张卡，都是一次相遇留下的证据。";
-  $("#binderGrid").innerHTML = payload.cards.length
-    ? payload.cards.map((card) => cardMarkup(card, { mini: true })).join("")
-    : `
-      <div class="empty-state">
-        <span data-icon="collection"></span>
-        <h3>还没有符合条件的卡牌</h3>
-        <p>调整筛选条件，或回到开包页面完成一次抽取。</p>
-        <button class="secondary-action" type="button" data-route="home">前往开包</button>
-      </div>
-    `;
-  hydrateIcons($("#binderGrid"));
+function binderFilterKey(filters = ui.binderFilters) {
+  return JSON.stringify(filters);
 }
 
-async function loadBinder({ force = false } = {}) {
-  renderBinderFilters();
-  const requestId = ++ui.binderRequestId;
-  const filters = {
-    ...ui.binderFilters,
-    limit: 240
+function bindCollectionFilterButtons() {
+  const activeFilter = ui.binderFilters.favorite
+    ? "favorites"
+    : ui.binderFilters.shiny
+      ? "shiny"
+      : ui.binderFilters.foil
+        ? "foil"
+        : "all";
+  $$("[data-collection-filter]").forEach((button) => {
+    const active = button.dataset.collectionFilter === activeFilter;
+    button.classList.toggle("is-active", active);
+    button.setAttribute("aria-pressed", String(active));
+  });
+}
+
+function resetBinderFilters() {
+  clearTimeout(ui.searchTimer);
+  ui.binderFilters = {
+    search: "",
+    type: "",
+    rarity: "",
+    favorite: false,
+    shiny: false,
+    foil: false
   };
-  const cacheKey = JSON.stringify(filters);
+  $("#binderSearch").value = "";
+  renderBinderFilters();
+  bindCollectionFilterButtons();
+}
+
+function mergeBinderCards(existing, incoming) {
+  const merged = [];
+  const seen = new Set();
+  for (const card of [...existing, ...incoming]) {
+    const instanceId = card?.instanceId;
+    if (!instanceId || seen.has(instanceId)) continue;
+    seen.add(instanceId);
+    merged.push(card);
+  }
+  return merged;
+}
+
+function updateBinderPagination() {
+  const footer = $("#binderPagination");
+  if (!footer) return;
+  const view = ui.binderView;
+  footer.hidden = !view.total;
+  $("#binderLoadedCount").textContent = view.total
+    ? `已显示 ${formatNumber(view.cards.length)} / ${formatNumber(view.total)} 张`
+    : "";
+  const button = $("#binderLoadMore");
+  button.hidden = !view.hasMore;
+  button.disabled = view.loading;
+  button.textContent = view.loading ? "读取中…" : "加载更多卡牌";
+}
+
+function emptyBinderMarkup(title, copy, action = "home") {
+  const hasFilters = Boolean(
+    ui.binderFilters.search
+    || ui.binderFilters.type
+    || ui.binderFilters.rarity
+    || ui.binderFilters.favorite
+    || ui.binderFilters.shiny
+    || ui.binderFilters.foil
+  );
+  return `
+    <div class="empty-state">
+      <span data-icon="collection"></span>
+      <h3>${escapeHtml(title)}</h3>
+      <p>${escapeHtml(copy)}</p>
+      <button class="secondary-action" type="button"
+        ${hasFilters ? 'data-clear-binder-filters' : `data-route="${action}"`}>
+        ${hasFilters ? "清除筛选" : "前往开包"}
+      </button>
+    </div>
+  `;
+}
+
+function renderBinderLoading({ append = false } = {}) {
+  if (!append) {
+    $("#binderGrid").innerHTML = emptyBinderMarkup(
+      "正在读取卡包记录",
+      "图鉴数据会按页加载，请稍候。"
+    );
+    hydrateIcons($("#binderGrid"));
+  }
+  updateBinderPagination();
+}
+
+function renderBinderPayload(payload, { append = false, filtersKey = "" } = {}) {
+  const stats = payload.stats || store.stats;
+  const key = filtersKey || binderFilterKey();
+  const incoming = Array.isArray(payload.cards) ? payload.cards : [];
+  const cards = append && ui.binderView.key === key
+    ? mergeBinderCards(ui.binderView.cards, incoming)
+    : mergeBinderCards([], incoming);
+  ui.binderView = {
+    key,
+    cards,
+    total: Number(payload.total) || 0,
+    offset: Number(payload.nextOffset) || cards.length,
+    hasMore: Boolean(payload.hasMore),
+    loading: false
+  };
+  $("#binderCount").textContent = formatNumber(stats.uniqueSpecies);
+  $("#binderSubtitle").textContent = ui.binderView.total
+    ? `共 ${formatNumber(ui.binderView.total)} 张符合条件的卡牌，来自 ${formatNumber(stats.uniqueSpecies)} 种宝可梦。`
+    : "每一张卡，都是一次相遇留下的证据。";
+  const renderedCards = [];
+  for (const card of cards) {
+    if (!card?.instanceId || !card?.rarity) {
+      console.warn("Skipped malformed binder card", card);
+      continue;
+    }
+    try {
+      renderedCards.push(cardMarkup(card, { mini: true }));
+    } catch (error) {
+      console.error("Failed to render binder card", card.instanceId, error);
+    }
+  }
+  $("#binderGrid").innerHTML = renderedCards.length
+    ? renderedCards.join("")
+    : emptyBinderMarkup(
+      "还没有符合条件的卡牌",
+      "调整筛选条件，或回到开包页面完成一次抽取。"
+    );
+  hydrateIcons($("#binderGrid"));
+  updateBinderPagination();
+}
+
+async function loadBinder({ force = false, append = false } = {}) {
+  renderBinderFilters();
+  bindCollectionFilterButtons();
+  const filters = { ...ui.binderFilters };
+  const filtersKey = binderFilterKey(filters);
+  if (append) {
+    if (ui.binderView.loading || !ui.binderView.hasMore) return;
+    if (ui.binderView.key !== filtersKey) {
+      append = false;
+    }
+  }
+  if (!append && ui.binderView.key !== filtersKey) {
+    ui.binderView = {
+      key: filtersKey,
+      cards: [],
+      total: 0,
+      offset: 0,
+      hasMore: false,
+      loading: true
+    };
+    renderBinderLoading();
+  }
+  const requestId = ++ui.binderRequestId;
+  const query = {
+    ...filters,
+    limit: BINDER_PAGE_SIZE,
+    offset: append ? ui.binderView.offset : 0
+  };
+  const cacheKey = filtersKey;
   const cached = ui.binderCache.get(cacheKey);
-  if (!force && cached && Date.now() - cached.at < BINDER_CACHE_TTL) {
-    renderBinderPayload(cached.payload);
+  if (!append && !force && cached && Date.now() - cached.at < BINDER_CACHE_TTL) {
+    cacheCards(cached.payload.cards);
+    renderBinderPayload(cached.payload, { filtersKey });
     return;
   }
-  const payload = await store.loadCollection(filters, { includeStats: false });
-  if (requestId !== ui.binderRequestId || ui.route !== "binder") return;
-  ui.binderCache.delete(cacheKey);
-  ui.binderCache.set(cacheKey, { at: Date.now(), payload });
-  while (ui.binderCache.size > BINDER_CACHE_LIMIT) {
-    ui.binderCache.delete(ui.binderCache.keys().next().value);
+  ui.binderView.loading = true;
+  updateBinderPagination();
+  try {
+    const payload = await store.loadCollection(query, {
+      includeStats: false,
+      append
+    });
+    if (requestId !== ui.binderRequestId || ui.route !== "binder") return;
+    if (!append) {
+      ui.binderCache.delete(cacheKey);
+      ui.binderCache.set(cacheKey, { at: Date.now(), payload });
+      while (ui.binderCache.size > BINDER_CACHE_LIMIT) {
+        ui.binderCache.delete(ui.binderCache.keys().next().value);
+      }
+    }
+    cacheCards(payload.cards);
+    renderBinderPayload(payload, { append, filtersKey });
+  } catch (error) {
+    if (requestId === ui.binderRequestId && ui.route === "binder") {
+      ui.binderView.loading = false;
+      if (!ui.binderView.cards.length) {
+        $("#binderGrid").innerHTML = emptyBinderMarkup(
+          "图鉴读取失败",
+          "服务暂时没有返回数据，请检查网络后重试。"
+        );
+        hydrateIcons($("#binderGrid"));
+      }
+      updateBinderPagination();
+    }
+    throw error;
+  } finally {
+    if (requestId === ui.binderRequestId) {
+      ui.binderView.loading = false;
+      updateBinderPagination();
+    }
   }
-  cacheCards(payload.cards);
-  renderBinderPayload(payload);
 }
 
 function navigate(route, { updateHash = true } = {}) {
@@ -2146,13 +2339,67 @@ function resultPackCardsMarkup(cards, activeIndex) {
   `;
 }
 
+function resultPackCardsKey(cards) {
+  return cards.map((card) => card.instanceId).join("|");
+}
+
+function syncResultPackCards() {
+  const container = $("#resultPackCards");
+  if (container.hidden) return;
+  $$("[data-result-card]", container).forEach((button) => {
+    const index = Number(button.dataset.resultCard);
+    const card = ui.resultCards[index];
+    if (!card) return;
+    const rarity = rarityMeta(card.rarity);
+    const viewed = ui.resultViewedCards.has(card.instanceId);
+    const active = index === ui.resultCardIndex;
+    button.classList.toggle("is-active", active);
+    button.classList.toggle("is-viewed", viewed);
+    button.classList.toggle("is-unseen", !viewed);
+    button.style.setProperty("--result-card-rarity", viewed ? rarity.accent : "#8b8175");
+    button.style.setProperty("--result-card-glow", viewed ? rarity.glow : "rgba(139, 129, 117, .18)");
+    button.setAttribute(
+      "aria-label",
+      `查看本包第 ${index + 1} 张卡牌${viewed ? `，${cardName(card)}` : "，尚未揭晓"}`
+    );
+    button.setAttribute("aria-pressed", String(active));
+    if (!viewed) return;
+    const imageUrl = pokemonImage(card);
+    const art = $(".result-pack-card__art", button);
+    if (art?.querySelector(".result-pack-card__back")) {
+      art.innerHTML = `
+        ${imageUrl
+          ? `<img class="${pokemonImageIsPixelArt(card) ? "is-pixel-art" : ""}" src="${escapeHtml(imageUrl)}" alt="" data-pokemon-image loading="lazy" fetchpriority="low" decoding="async">`
+          : ""}
+        <i>${escapeHtml(card.rarity)}</i>
+      `;
+    }
+    const copy = $(".result-pack-card__copy", button);
+    if (copy) {
+      copy.innerHTML = `
+        <strong>${escapeHtml(cardName(card))}</strong>
+        <small>${escapeHtml(rarity.name)}</small>
+      `;
+    }
+  });
+}
+
 function renderResultPackCards() {
   const container = $("#resultPackCards");
   const show = ui.resultCards.length > 1;
   container.hidden = !show;
-  container.innerHTML = show
-    ? resultPackCardsMarkup(ui.resultCards, ui.resultCardIndex)
-    : "";
+  if (!show) {
+    container.innerHTML = "";
+    delete container.dataset.cardsKey;
+    return;
+  }
+  const cardsKey = resultPackCardsKey(ui.resultCards);
+  if (container.dataset.cardsKey === cardsKey) {
+    syncResultPackCards();
+    return;
+  }
+  container.innerHTML = resultPackCardsMarkup(ui.resultCards, ui.resultCardIndex);
+  container.dataset.cardsKey = cardsKey;
 }
 
 function showLevelRewardDialog(progression) {
@@ -2231,19 +2478,27 @@ function renderResultCard(index, { animate = true } = {}) {
   );
   if (playCeremony) ui.resultCeremonyPlayed.add(card.instanceId);
   const markupKey = `${card.instanceId}:${card.favorite ? "favorite" : "standard"}`;
-  let cardMarkupHtml = ui.resultCardMarkupCache.get(markupKey);
-  if (!cardMarkupHtml) {
-    cardMarkupHtml = cardMarkup(card, {
+  const mount = $("#resultCardMount");
+  mount.querySelector(":scope > .collector-card")?.remove();
+  let cardNode = ui.resultCardNodeCache.get(markupKey);
+  if (!cardNode) {
+    const template = document.createElement("template");
+    template.innerHTML = cardMarkup(card, {
       showArtworkGeneration: true,
       static: true,
       showFavorite: true
     });
-    ui.resultCardMarkupCache.set(markupKey, cardMarkupHtml);
+    cardNode = template.content.firstElementChild;
+    hydrateIcons(cardNode);
+    ui.resultCardNodeCache.set(markupKey, cardNode);
   }
-  $("#resultCardMount").innerHTML =
-    `${cardMarkupHtml}${playCeremony ? resultCeremonyCardMarkup(card.rarity) : ""}`;
-  hydrateIcons($("#resultCardMount"));
-  $("#resultCardMount").className =
+  mount.append(cardNode);
+  if (playCeremony) {
+    const ceremonyCardTemplate = document.createElement("template");
+    ceremonyCardTemplate.innerHTML = resultCeremonyCardMarkup(card.rarity);
+    mount.append(ceremonyCardTemplate.content);
+  }
+  mount.className =
     `card-mount reveal-${revealTier(card.rarity)}`
     + `${playCeremony ? " is-awaiting-ceremony" : ""}`
     + `${card.foil ? " is-foil-variant" : ""}`
@@ -2280,9 +2535,14 @@ function renderResultCard(index, { animate = true } = {}) {
     ].join(" ");
     $("#resultCeremonySplashWord").textContent = card.rarity;
     $("#resultCeremonySplashLabel").textContent = rarity.name;
-    void ceremony.offsetWidth;
-    ceremony.classList.add("is-active");
-    requestAnimationFrame(() => ceremony.classList.add("is-burst"));
+    requestAnimationFrame(() => {
+      if (ui.resultCards[ui.resultCardIndex]?.instanceId !== card.instanceId) return;
+      ceremony.classList.add("is-active");
+      requestAnimationFrame(() => {
+        if (ui.resultCards[ui.resultCardIndex]?.instanceId !== card.instanceId) return;
+        ceremony.classList.add("is-burst");
+      });
+    });
     ui.resultRevealTimers.push(setTimeout(() => {
       $("#resultCardMount").classList.remove("is-awaiting-ceremony");
       $("#resultCardMount").classList.add("is-card-live");
@@ -2308,7 +2568,9 @@ function renderResult(cards, progression = null) {
   if (!resultCards.length) throw new Error("开包结果为空");
   clearTimeout(ui.levelRewardTimer);
   ui.levelRewardTimer = null;
-  ui.resultCardMarkupCache.clear();
+  ui.resultCardNodeCache.clear();
+  $("#resultPackCards").innerHTML = "";
+  delete $("#resultPackCards").dataset.cardsKey;
   ui.resultCards = resultCards;
   ui.resultCardIndex = 0;
   ui.resultViewedCards = new Set();
@@ -2353,25 +2615,32 @@ async function performDraw({ preserveTear = false } = {}) {
     packObject.style.setProperty("--tear-ratio", "0");
   }
   flash.className = "draw-flash";
+  let openingPromise = Promise.resolve();
   try {
     const drawPromise = store.draw(pack.id);
-    await sleep(300);
-    void flash.offsetWidth;
-    flash.classList.add("is-active");
-    await sleep(90);
-    packObject.classList.add("is-opened");
+    openingPromise = (async () => {
+      await afterNextPaint();
+      flash.classList.add("is-active");
+      await sleep(150);
+      packObject.classList.add("is-opened");
+      await sleep(170);
+    })();
     const payload = await drawPromise;
     invalidateBinderCache();
-    packObject.classList.remove("is-opening");
     ui.packSelectorDirty = true;
-    renderPersistentChrome();
     const cards = payload.cards || (payload.card ? [payload.card] : []);
+    if (!cards.length) throw new Error("开包结果为空");
     const artworkPreloads = cards.map(preloadCardArtwork);
-    await artworkPreloads[0];
-    renderResult(cards, payload.progression);
     const bestCard = [...cards].sort(
       (left, right) => RARITY_ORDER.indexOf(right.rarity) - RARITY_ORDER.indexOf(left.rarity)
     )[0];
+    await Promise.all([
+      openingPromise,
+      artworkPreloads[0] || Promise.resolve(),
+    ]);
+    packObject.classList.remove("is-opening");
+    renderResult(cards, payload.progression);
+    scheduleBackgroundTask(renderPersistentChrome);
     if (["SSR", "UR", "XR", "PR"].includes(bestCard.rarity)) {
       navigator.vibrate?.(
         bestCard.rarity === "SSR" ? [22, 35, 32] : [28, 38, 28, 38, 54]
@@ -2393,6 +2662,7 @@ async function performDraw({ preserveTear = false } = {}) {
       cards.some((card) => card.isNew) || payload.progression?.levelsGained ? "success" : "default"
     );
   } catch (error) {
+    await openingPromise.catch(() => {});
     handleError(error);
   } finally {
     ui.isDrawing = false;
@@ -3067,6 +3337,15 @@ function setupEvents() {
     const closeButton = event.target.closest("[data-close-dialog]");
     if (closeButton) {
       closeButton.closest("dialog")?.close();
+      return;
+    }
+    if (event.target.closest("#binderLoadMore")) {
+      loadBinder({ append: true }).catch(handleError);
+      return;
+    }
+    if (event.target.closest("[data-clear-binder-filters]")) {
+      resetBinderFilters();
+      loadBinder({ force: true }).catch(handleError);
       return;
     }
     const typeFilter = event.target.closest("[data-type-filter]");

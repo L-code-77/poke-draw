@@ -1664,6 +1664,30 @@ div.collector-card {
   font-size: 10px;
 }
 
+.binder-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 22px;
+  padding: 16px 2px 4px;
+  border-top: 1px solid var(--line);
+}
+
+.binder-pagination[hidden],
+.binder-pagination button[hidden] {
+  display: none;
+}
+
+.binder-pagination > span {
+  color: var(--ink-faint);
+  font-size: 10px;
+}
+
+.binder-pagination .secondary-action {
+  min-width: 150px;
+}
+
 .trophy-overview {
   display: grid;
   grid-template-columns: repeat(4, 1fr);

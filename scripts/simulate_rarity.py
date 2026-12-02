@@ -181,7 +181,6 @@ class BasePackSimulator:
                 template["baseStats"],
                 rng,
                 level=int(template["level"]),
-                evs=template["evs"],
                 nature=None,
                 is_mega_evolution=bool(species.get("isMegaEvolution")),
                 family_final_base_stats=family_stats,

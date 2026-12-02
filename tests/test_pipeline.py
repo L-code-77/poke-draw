@@ -660,6 +660,29 @@ class WikitextParserTests(unittest.TestCase):
         self.assertNotEqual(perfect_counts, {6})
         self.assertTrue({4, 5}.intersection(perfect_counts))
 
+    def test_high_iv_specimen_randomizes_effort_values(self) -> None:
+        base_stats = {
+            "hp": 106,
+            "attack": 110,
+            "defense": 90,
+            "specialAttack": 154,
+            "specialDefense": 90,
+            "speed": 130,
+        }
+        allocations = set()
+        for seed in range(40):
+            specimen = generate_high_iv_specimen(
+                base_stats,
+                random.Random(seed),
+                level=70,
+            )
+            allocation = tuple(specimen["evs"][key] for key in specimen["evs"])
+            allocations.add(allocation)
+            self.assertEqual(specimen["evTotal"], 510)
+            self.assertEqual(sum(specimen["evs"].values()), 510)
+            self.assertTrue(all(0 <= value <= 252 for value in specimen["evs"].values()))
+        self.assertGreater(len(allocations), 1)
+
     def test_perfect_iv_count_does_not_change_a_shared_score_band(
         self,
     ) -> None:

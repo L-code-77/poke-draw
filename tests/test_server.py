@@ -1093,6 +1093,29 @@ class ServerApiTests(unittest.TestCase):
         self.assertEqual(len(payload["cards"]), 1)
         self.assertIsNone(payload["stats"])
 
+    def test_startup_skips_full_rarity_reconciliation(self) -> None:
+        with tempfile.TemporaryDirectory() as temp_dir:
+            with patch(
+                "server.GameDatabase.reconcile_rarity_policy",
+                side_effect=AssertionError(
+                    "startup must not scan every collection row"
+                ),
+            ):
+                app = create_app(
+                    db_path=Path(temp_dir) / "startup.sqlite3",
+                    secret_key="startup-test-key",
+                )
+            database = app.extensions["database"]
+            with database.session() as connection:
+                marker = connection.execute(
+                    """
+                    SELECT value
+                    FROM app_meta
+                    WHERE key = 'rarity_policy_version'
+                    """
+                ).fetchone()
+        self.assertIsNotNone(marker)
+
     def test_collection_can_filter_shiny_and_foil_finishes(self) -> None:
         self.client.get("/api/bootstrap")
         player_id = self.player_id()
@@ -1155,6 +1178,277 @@ class ServerApiTests(unittest.TestCase):
             {card["instanceId"] for card in foil_cards},
             {"finish-filter-foil"},
         )
+
+    def test_collection_paginates_without_duplicates(self) -> None:
+        draw = self.client.post(
+            "/api/packs/archive-starlight/draw",
+            json={"requestId": "collection-pagination-seed"},
+        ).get_json()
+        player_id = self.player_id()
+        database = self.app.extensions["database"]
+        with database.session() as connection:
+            source = connection.execute(
+                "SELECT * FROM collection WHERE instance_id = ?",
+                (draw["card"]["instanceId"],),
+            ).fetchone()
+            source_card = json.loads(source["card_json"])
+            rows = []
+            for index in range(245):
+                card = {
+                    **source_card,
+                    "name": f"分页测试宝可梦 {index:03d}",
+                }
+                rows.append(
+                    (
+                        f"pagination-{index:03d}",
+                        player_id,
+                        source["card_id"],
+                        source["species_id"],
+                        source["rarity"],
+                        0,
+                        source["pack_id"],
+                        f"P{index:06d}",
+                        json.dumps(card, ensure_ascii=False),
+                        f"2026-12-02T00:{index // 60:02d}:{index % 60:02d}+00:00",
+                    )
+                )
+            connection.executemany(
+                """
+                INSERT INTO collection(
+                    instance_id, user_id, card_id, species_id, rarity,
+                    favorite, pack_id, serial_no, card_json, obtained_at
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                """,
+                rows,
+            )
+
+        first = self.client.get(
+            "/api/collection?limit=120&offset=0&stats=0"
+        ).get_json()
+        second = self.client.get(
+            "/api/collection?limit=120&offset=120&stats=0"
+        ).get_json()
+        third = self.client.get(
+            "/api/collection?limit=120&offset=240&stats=0"
+        ).get_json()
+
+        self.assertEqual(first["total"], 246)
+        self.assertEqual(len(first["cards"]), 120)
+        self.assertTrue(first["hasMore"])
+        self.assertEqual(first["nextOffset"], 120)
+        self.assertEqual(second["offset"], 120)
+        self.assertEqual(len(second["cards"]), 120)
+        self.assertTrue(second["hasMore"])
+        self.assertEqual(len(third["cards"]), 6)
+        self.assertFalse(third["hasMore"])
+        self.assertIsNone(third["nextOffset"])
+        first_ids = {card["instanceId"] for card in first["cards"]}
+        second_ids = {card["instanceId"] for card in second["cards"]}
+        self.assertFalse(first_ids & second_ids)
+
+    def test_collection_filters_before_paging_beyond_eight_hundred_rows(
+        self,
+    ) -> None:
+        draw = self.client.post(
+            "/api/packs/archive-starlight/draw",
+            json={"requestId": "collection-old-match-seed"},
+        ).get_json()
+        player_id = self.player_id()
+        database = self.app.extensions["database"]
+        with database.session() as connection:
+            source = connection.execute(
+                "SELECT * FROM collection WHERE instance_id = ?",
+                (draw["card"]["instanceId"],),
+            ).fetchone()
+            source_card = json.loads(source["card_json"])
+            source_types = set(source_card.get("types") or [])
+            target_type = next(
+                type_id
+                for type_id in (
+                    "fire",
+                    "water",
+                    "grass",
+                    "electric",
+                    "ice",
+                    "fighting",
+                    "poison",
+                    "ground",
+                    "flying",
+                    "psychic",
+                    "bug",
+                    "rock",
+                    "ghost",
+                    "dragon",
+                    "dark",
+                    "steel",
+                    "fairy",
+                    "normal",
+                )
+                if type_id not in source_types
+            )
+            target_card = next(
+                card
+                for card in database.app_data.cards.values()
+                if target_type in (
+                    database.app_data.species_for(card["speciesId"]).get(
+                        "types"
+                    )
+                    or []
+                )
+                and card.get("generationPolicy") != "fixed-event-gift"
+            )
+            old_card = database.card_snapshot(
+                target_card,
+                specimen={
+                    "shiny": True,
+                    "foil": True,
+                    "shinyHue": 180,
+                },
+                pack_id="archive-starlight",
+                serial_no="OLD000001",
+            )
+            old_card["variantName"] = "Ancient Probe Form"
+            rows = [(
+                "old-filter-match",
+                player_id,
+                target_card["cardId"],
+                target_card["speciesId"],
+                old_card["rarity"],
+                0,
+                "archive-starlight",
+                "OLD000001",
+                json.dumps(old_card, ensure_ascii=False),
+                "2020-01-01T00:00:00+00:00",
+            )]
+            for index in range(805):
+                card = {
+                    **source_card,
+                    "name": f"普通记录 {index:03d}",
+                    "types": ["water"],
+                    "shiny": False,
+                    "foil": False,
+                }
+                rows.append(
+                    (
+                        f"recent-{index:03d}",
+                        player_id,
+                        source["card_id"],
+                        source["species_id"],
+                        source["rarity"],
+                        0,
+                        source["pack_id"],
+                        f"R{index:06d}",
+                        json.dumps(card, ensure_ascii=False),
+                        f"2026-12-02T01:{(index // 60) % 60:02d}:{index % 60:02d}+00:00",
+                    )
+                )
+            connection.executemany(
+                """
+                INSERT INTO collection(
+                    instance_id, user_id, card_id, species_id, rarity,
+                    favorite, pack_id, serial_no, card_json, obtained_at
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                """,
+                rows,
+            )
+
+        for query in (
+            {"search": "Ancient Probe"},
+            {"type": target_type},
+            {"shiny": "1"},
+            {"foil": "1"},
+        ):
+            payload = self.client.get(
+                "/api/collection",
+                query_string={"limit": 20, "stats": 0, **query},
+            ).get_json()
+            self.assertEqual(payload["total"], 1, query)
+            self.assertEqual(
+                [card["instanceId"] for card in payload["cards"]],
+                ["old-filter-match"],
+                query,
+            )
+
+    def test_collection_search_matches_binder_labels(self) -> None:
+        draw = self.client.post(
+            "/api/packs/archive-starlight/draw",
+            json={"requestId": "collection-label-search-seed"},
+        ).get_json()
+        player_id = self.player_id()
+        database = self.app.extensions["database"]
+        with database.session() as connection:
+            source = connection.execute(
+                "SELECT * FROM collection WHERE instance_id = ?",
+                (draw["card"]["instanceId"],),
+            ).fetchone()
+            target_card = next(
+                card
+                for card in database.app_data.cards.values()
+                if card.get("speciesId") == "groudon"
+                and card.get("generationPolicy") != "fixed-event-gift"
+            )
+            card = database.card_snapshot(
+                target_card,
+                specimen={
+                    "shiny": True,
+                    "foil": True,
+                    "shinyHue": 180,
+                },
+                pack_id="archive-starlight",
+                serial_no="LABEL00001",
+            )
+            card.update(
+                {
+                    "rarity": "R",
+                    "rarityName": "稀有",
+                    "natureName": "爽朗",
+                    "abilityName": "威吓",
+                    "variantName": "标签形态",
+                }
+            )
+            connection.execute(
+                """
+                INSERT INTO collection(
+                    instance_id, user_id, card_id, species_id, rarity,
+                    favorite, pack_id, serial_no, card_json, obtained_at
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                """,
+                (
+                    "label-search-match",
+                    player_id,
+                    target_card["cardId"],
+                    target_card["speciesId"],
+                    "R",
+                    0,
+                    "archive-starlight",
+                    "LABEL00001",
+                    json.dumps(card, ensure_ascii=False),
+                    "2026-12-02T02:00:00+00:00",
+                ),
+            )
+
+        for label in (
+            "固拉多",
+            "传说的宝可梦",
+            "legendary",
+            "地面",
+            "稀有",
+            "爽朗",
+            "威吓",
+            "标签形态",
+            "超级进化",
+            "异色",
+            "闪光",
+        ):
+            payload = self.client.get(
+                "/api/collection",
+                query_string={"search": label, "limit": 20, "stats": 0},
+            ).get_json()
+            self.assertIn(
+                "label-search-match",
+                {item["instanceId"] for item in payload["cards"]},
+                label,
+            )
 
     def test_unowned_pack_is_rejected_and_shop_claim_is_once(self) -> None:
         denied = self.client.post(

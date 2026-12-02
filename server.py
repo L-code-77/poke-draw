@@ -319,6 +319,66 @@ def rarity_rank(code: str | None) -> float | None:
     return float(RARITY_META[code]["rank"])
 
 
+def collection_search_text(card: dict[str, Any]) -> str:
+    """Build the searchable label index shown throughout the binder."""
+    names = card.get("names") or {}
+    artwork = card.get("artwork") or {}
+    values: list[Any] = [
+        card.get("name"),
+        names.get("zh"),
+        names.get("en"),
+        names.get("ja"),
+        card.get("nationalDex"),
+        card.get("region"),
+        card.get("regionId"),
+        card.get("form"),
+        card.get("formCode"),
+        card.get("formRegion"),
+        card.get("formRegionId"),
+        card.get("types"),
+        card.get("typeNames"),
+        card.get("tags"),
+        card.get("tagCodes"),
+        card.get("generation"),
+        card.get("rarity"),
+        card.get("rarityName"),
+        card.get("nature"),
+        card.get("natureName"),
+        card.get("ability"),
+        card.get("abilityName"),
+        card.get("packName"),
+        card.get("cardTitle"),
+        card.get("variantName"),
+        card.get("variantCode"),
+        card.get("artworkLabel"),
+        card.get("artGeneration"),
+        card.get("artGenerationLabel"),
+        artwork.get("label"),
+        artwork.get("generation"),
+        artwork.get("generationLabel"),
+        card.get("gigantamaxMove"),
+        card.get("gigantamaxMoveType"),
+        card.get("gigantamaxMoveTypeName"),
+    ]
+    if card.get("isMegaEvolution"):
+        values.extend(("Mega", "超级进化", "mega evolution"))
+    if card.get("isGigantamax"):
+        values.extend(("极巨化", "超极巨化", "gigantamax"))
+    if card.get("shiny"):
+        values.extend(("异色", "shiny"))
+    if card.get("foil"):
+        values.extend(("闪光", "foil"))
+    flattened: list[str] = []
+    for value in values:
+        if isinstance(value, (list, tuple, set)):
+            flattened.extend(str(item) for item in value if item is not None)
+        elif isinstance(value, dict):
+            flattened.extend(str(item) for item in value.values() if item)
+        elif value is not None:
+            flattened.append(str(value))
+    return " ".join(flattened).casefold()
+
+
 def normalized_text(value: Any) -> str | None:
     if isinstance(value, str) and value.strip():
         return value.strip()
@@ -1045,13 +1105,43 @@ class GameDatabase:
                     UNIQUE (user_id, period_key, slot),
                     FOREIGN KEY (user_id) REFERENCES users(id)
                 );
+
+                CREATE TABLE IF NOT EXISTS app_meta (
+                    key TEXT PRIMARY KEY,
+                    value TEXT NOT NULL
+                );
                 """
             )
             connection.execute(
                 "UPDATE users SET xp = xp % ? WHERE xp >= ?",
                 (XP_PER_LEVEL, XP_PER_LEVEL),
             )
+            self.ensure_rarity_policy_version(connection)
+
+    def ensure_rarity_policy_version(
+        self,
+        connection: sqlite3.Connection,
+    ) -> None:
+        """Run the expensive rarity migration only after a policy upgrade."""
+        row = connection.execute(
+            """
+            SELECT value
+            FROM app_meta
+            WHERE key = 'rarity_policy_version'
+            """
+        ).fetchone()
+        if row and row["value"] == RARITY_POLICY["version"]:
+            return
+        if row:
             self.reconcile_rarity_policy(connection)
+        connection.execute(
+            """
+            INSERT INTO app_meta(key, value)
+            VALUES ('rarity_policy_version', ?)
+            ON CONFLICT(key) DO UPDATE SET value = excluded.value
+            """,
+            (RARITY_POLICY["version"],),
+        )
 
     def reconcile_rarity_policy(self, connection: sqlite3.Connection) -> int:
         """Align stored dynamic cards with the active potential/IV rarity policy."""
@@ -2100,7 +2190,6 @@ class GameDatabase:
                 template["baseStats"],
                 rng,
                 level=int(template["level"]),
-                evs=template["evs"],
                 nature=None,
                 ability_pool=ability_pool,
                 is_mega_evolution=is_mega_evolution,
@@ -2563,6 +2652,7 @@ class GameDatabase:
         *,
         user_id: str,
         limit: int = 200,
+        offset: int = 0,
         search: str = "",
         type_id: str = "",
         rarity: str = "",
@@ -2579,45 +2669,76 @@ class GameDatabase:
             clauses.append("rarity = ?")
             params.append(rarity)
         limit = max(1, min(limit, 600))
+        offset = max(0, offset)
+        query = search.strip().lower()
+        has_card_filters = bool(
+            query or type_id or shiny_only or foil_only
+        )
         with self.session() as connection:
             self.ensure_user(connection, user_id)
-            rows = connection.execute(
-                f"""
-                SELECT * FROM collection
-                WHERE {' AND '.join(clauses)}
-                ORDER BY obtained_at DESC
-                LIMIT 800
-                """,
-                params,
-            ).fetchall()
-            cards = [self.collection_payload(row) for row in rows]
             stats = (
                 self.collection_stats(connection, user_id)
                 if include_stats
                 else None
             )
-        query = search.strip().lower()
-        if query:
-            cards = [
-                card
-                for card in cards
-                if query in (
-                    f"{card.get('name', '')} "
-                    f"{card.get('names', {}).get('en', '')} "
-                    f"{card.get('region', '')} "
-                    f"{card.get('variantName') or ''} "
-                    f"{card.get('gigantamaxMove') or ''}"
-                ).lower()
-            ]
-        if type_id:
-            cards = [card for card in cards if type_id in card.get("types", [])]
-        if shiny_only:
-            cards = [card for card in cards if card.get("shiny")]
-        if foil_only:
-            cards = [card for card in cards if card.get("foil")]
+            where_clause = " AND ".join(clauses)
+            if has_card_filters:
+                rows = connection.execute(
+                    f"""
+                    SELECT * FROM collection
+                    WHERE {where_clause}
+                    ORDER BY obtained_at DESC, instance_id DESC
+                    """,
+                    params,
+                ).fetchall()
+                cards = [self.collection_payload(row) for row in rows]
+                if query:
+                    cards = [
+                        card
+                        for card in cards
+                        if query in collection_search_text(card)
+                    ]
+                if type_id:
+                    cards = [
+                        card
+                        for card in cards
+                        if type_id in card.get("types", [])
+                    ]
+                if shiny_only:
+                    cards = [card for card in cards if card.get("shiny")]
+                if foil_only:
+                    cards = [card for card in cards if card.get("foil")]
+                total = len(cards)
+                page = cards[offset:offset + limit]
+            else:
+                count_row = connection.execute(
+                    f"""
+                    SELECT COUNT(*) AS total
+                    FROM collection
+                    WHERE {where_clause}
+                    """,
+                    params,
+                ).fetchone()
+                total = int(count_row["total"])
+                rows = connection.execute(
+                    f"""
+                    SELECT * FROM collection
+                    WHERE {where_clause}
+                    ORDER BY obtained_at DESC, instance_id DESC
+                    LIMIT ? OFFSET ?
+                    """,
+                    [*params, limit, offset],
+                ).fetchall()
+                page = [self.collection_payload(row) for row in rows]
+        next_offset = offset + len(page)
+        has_more = next_offset < total
         return {
-            "cards": cards[:limit],
-            "total": len(cards),
+            "cards": page,
+            "total": total,
+            "offset": offset,
+            "limit": limit,
+            "hasMore": has_more,
+            "nextOffset": next_offset if has_more else None,
             "stats": stats,
         }
 
@@ -2820,6 +2941,7 @@ def create_app(
             database.collection(
                 user_id=g.player_id,
                 limit=request.args.get("limit", default=200, type=int),
+                offset=request.args.get("offset", default=0, type=int),
                 search=request.args.get("search", default=""),
                 type_id=request.args.get("type", default=""),
                 rarity=request.args.get("rarity", default=""),

@@ -186,7 +186,10 @@ export class GameStore extends EventTarget {
     return payload;
   }
 
-  async loadCollection(filters = {}, { includeStats = true } = {}) {
+  async loadCollection(
+    filters = {},
+    { includeStats = true, append = false } = {}
+  ) {
     const params = new URLSearchParams();
     for (const [key, value] of Object.entries(filters)) {
       if (value !== undefined && value !== null && value !== "" && value !== false) {
@@ -195,7 +198,17 @@ export class GameStore extends EventTarget {
     }
     if (!includeStats) params.set("stats", "0");
     const payload = await request(`/api/collection?${params}`);
-    this.state.collection = payload.cards;
+    if (append) {
+      const seen = new Set(
+        this.state.collection.map((card) => card.instanceId)
+      );
+      this.state.collection = [
+        ...this.state.collection,
+        ...payload.cards.filter((card) => !seen.has(card.instanceId))
+      ];
+    } else {
+      this.state.collection = payload.cards;
+    }
     if (payload.stats) this.state.collectionStats = payload.stats;
     this.emit("collection");
     return payload;
